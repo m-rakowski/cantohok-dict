@@ -230,8 +230,11 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   words and numbers copied as words between spaces, and punctuation copied
   with no space around it unless the sentence has one there. So
   `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
-  and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A page's own
-  `jyutping` (the word's reading) is syllables only.
+  and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A sentence copied
+  from `corpus/` follows the same rule, so where its line's reading leaves out
+  an English letter the sentence has (`H股` read `gu2`), the page's reading
+  has it (`H gu2`). This is about sentences only: a page's own `jyutping`, the
+  word's reading, follows the rules above.
 - Every example sentence says where it came from, in `source`. A sentence
   written for the dictionary names its writer: `{ "by": "gpt-5.6-luna" }` (the
   model most sentences were written with), or `cantonesellm-v2.0-30b`,
