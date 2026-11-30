@@ -143,7 +143,7 @@ part of speech, one reading and one sense. Here is
           "id": "k3m9x2pq",
           "english": "I wave to him when I leave.",
           "traditional": "我走嗰陣同佢揮手。",
-          "jyutping": "ngo5 zau2 go2 zan6 tung4 keoi5 fai1 sau2",
+          "jyutping": "ngo5 zau2 go2 zan6 tung4 keoi5 fai1 sau2。",
           "source": { "by": "gpt-5.6-luna" }
         }
       ]
@@ -225,6 +225,13 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   brand-new sentence gets a new `id`, and so does a copy: if a sentence is kept
   in two places, the second one gets its own. Sentence ids are not in
   `pages-by-id.json`, and the exports leave them out.
+- An example sentence's `jyutping` keeps everything in the sentence that is
+  not a Chinese character, in place: one syllable per character, English
+  words and numbers copied as words between spaces, and punctuation copied
+  with no space around it unless the sentence has one there. So
+  `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
+  and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A page's own
+  `jyutping` (the word's reading) is syllables only.
 - Every example sentence says where it came from, in `source`. A sentence
   written for the dictionary names its writer: `{ "by": "gpt-5.6-luna" }` (the
   model most sentences were written with), or `cantonesellm-v2.0-30b`,
