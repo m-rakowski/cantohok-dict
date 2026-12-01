@@ -585,6 +585,54 @@ test('pictures.json page listing one Commons file twice', () => {
   )
 })
 
+test('pictures.json generated picture, beside a Commons and a Pexels photo with the same number', () => {
+  assert.deepEqual(
+    checkPictures(pictures => {
+      pictures.ppppppp1 = [
+        { generated: 3 },
+        { commons: 3, license: 'CC0' },
+        { author: 'A', file: 'a-3.jpeg', pexels: 3 },
+      ]
+    }),
+    [],
+  )
+})
+
+test('pictures.json generated picture with a number of 0', () => {
+  assert.deepEqual(
+    checkPictures(pictures => {
+      pictures.ppppppp1 = [{ generated: 0 }]
+    }),
+    [
+      'pictures.json: /ppppppp1/0/generated must be >= 1',
+      'pictures.json: /ppppppp1/0 must match "then" schema',
+      'pictures.json: /ppppppp1/0 must match "else" schema',
+    ],
+  )
+})
+
+test('pictures.json generated picture with an author', () => {
+  assert.deepEqual(
+    checkPictures(pictures => {
+      pictures.ppppppp1 = [{ author: 'A', generated: 3 }]
+    }),
+    [
+      'pictures.json: /ppppppp1/0 must NOT have additional properties "author"',
+      'pictures.json: /ppppppp1/0 must match "then" schema',
+      'pictures.json: /ppppppp1/0 must match "else" schema',
+    ],
+  )
+})
+
+test('pictures.json page listing one generated picture twice', () => {
+  assert.deepEqual(
+    checkPictures(pictures => {
+      pictures.ppppppp1 = [{ generated: 3 }, { generated: 3 }]
+    }),
+    ['pictures.json: page "ppppppp1" lists generated picture 3 twice'],
+  )
+})
+
 const PEXELS_PHOTO = { author: 'Pixabay', file: 'beer-ale-bitter-fermented-52994.jpeg', pexels: 52994 }
 
 test('pictures.json Pexels photo, alone and beside a Commons photo with the same number', () => {
@@ -604,6 +652,7 @@ test('pictures.json Pexels photo with no author', () => {
     [
       "pictures.json: /ppppppp1/0 must have required property 'author'",
       'pictures.json: /ppppppp1/0 must match "else" schema',
+      'pictures.json: /ppppppp1/0 must match "else" schema',
     ],
   )
 })
@@ -615,6 +664,7 @@ test('pictures.json Pexels photo with no file', () => {
     }),
     [
       "pictures.json: /ppppppp1/0 must have required property 'file'",
+      'pictures.json: /ppppppp1/0 must match "else" schema',
       'pictures.json: /ppppppp1/0 must match "else" schema',
     ],
   )
@@ -631,7 +681,9 @@ test('pictures.json Pexels photo whose file is a path or not an image', () => {
     [
       'pictures.json: /ppppppp1/0/file must match pattern "^[A-Za-z0-9][A-Za-z0-9._-]*\\.(jpeg|jpg|png)$"',
       'pictures.json: /ppppppp1/0 must match "else" schema',
+      'pictures.json: /ppppppp1/0 must match "else" schema',
       'pictures.json: /ppppppp1/1/file must match pattern "^[A-Za-z0-9][A-Za-z0-9._-]*\\.(jpeg|jpg|png)$"',
+      'pictures.json: /ppppppp1/1 must match "else" schema',
       'pictures.json: /ppppppp1/1 must match "else" schema',
     ],
   )
@@ -657,6 +709,7 @@ test('pictures.json Pexels photo with a license', () => {
     }),
     [
       'pictures.json: /ppppppp1/0 must NOT have additional properties "license"',
+      'pictures.json: /ppppppp1/0 must match "else" schema',
       'pictures.json: /ppppppp1/0 must match "else" schema',
     ],
   )

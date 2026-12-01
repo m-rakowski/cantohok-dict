@@ -45,8 +45,8 @@ files are laid out and the steps to change them.
 - `aliases.json` — other spellings or forms of a word that should lead to it,
   for example `"child": ["children"]`. Only words that have another form
   listed here appear in this file.
-- `pictures.json` — photos that show a page's word, keyed by the page's `id`,
-  in the order they are shown. A photo comes from one of two places:
+- `pictures.json` — pictures that show a page's word, keyed by the page's `id`,
+  in the order they are shown. A picture is one of three kinds:
   - [Wikimedia Commons](https://commons.wikimedia.org), for things that look
     different in Hong Kong or Macau: `commons` is the file's page id (the
     number in `https://commons.wikimedia.org/?curid=<id>`), with its `license`
@@ -58,8 +58,12 @@ files are laid out and the steps to change them.
     its file name under `https://images.pexels.com/photos/<id>/`, and
     `author` the photographer. Every Pexels photo is under the
     [Pexels License](https://www.pexels.com/license/).
+  - A picture generated with an AI image model for CantoHok, for words no photo
+    can show (grammar words such as "but" or "if"): `generated` is its number,
+    and nothing else is listed. These are added by the maintainers only, and
+    never show a real person.
 
-  The photos themselves are not in this repo: only the ids and the credits
+  The pictures themselves are not in this repo: only the ids and the credits
   are.
 
 - `corpus/<source>/<hh>.jsonl` — real sentences from four open corpora, one
