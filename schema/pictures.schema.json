@@ -45,6 +45,18 @@
       },
       "type": "object"
     },
+    "generated": {
+      "additionalProperties": false,
+      "properties": {
+        "generated": {
+          "maximum": 999999999999999,
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": ["generated"],
+      "type": "object"
+    },
     "pexels": {
       "additionalProperties": false,
       "properties": {
@@ -71,7 +83,15 @@
   "additionalProperties": {
     "items": {
       "else": {
-        "$ref": "#/$defs/pexels"
+        "else": {
+          "$ref": "#/$defs/pexels"
+        },
+        "if": {
+          "required": ["generated"]
+        },
+        "then": {
+          "$ref": "#/$defs/generated"
+        }
       },
       "if": {
         "required": ["commons"]

@@ -569,7 +569,12 @@ function checkPictures(root: string, pages: CheckedPage[], errors: string[]): vo
     if (!someIdUnknown && !pageIds.has(pageId)) errors.push(`pictures.json: "${pageId}" is not a page id`)
     const seen = new Set<string>()
     for (const photo of photos) {
-      const name = 'commons' in photo ? `Commons file ${photo.commons}` : `Pexels photo ${photo.pexels}`
+      const name =
+        'commons' in photo
+          ? `Commons file ${photo.commons}`
+          : 'pexels' in photo
+            ? `Pexels photo ${photo.pexels}`
+            : `generated picture ${photo.generated}`
       if (seen.has(name)) errors.push(`pictures.json: page "${pageId}" lists ${name} twice`)
       seen.add(name)
     }

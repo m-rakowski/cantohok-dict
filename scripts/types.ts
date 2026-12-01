@@ -94,7 +94,15 @@ export interface PexelsPhoto {
   author: string
 }
 
-export type PicturePhoto = CommonsPhoto | PexelsPhoto
+/**
+ * A picture generated with an AI image model for CantoHok: its number alone. It has no author, no
+ * license and no source page; the maintainers add these.
+ */
+export interface GeneratedPicture {
+  generated: number
+}
+
+export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 
 /** pictures.json: a page id → that page's photos, in display order. */
 export type PicturesFile = Record<string, PicturePhoto[]>
