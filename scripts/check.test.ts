@@ -1642,12 +1642,15 @@ test('a page with a "+" or an edge "…" in its headword is refused', () => {
   assert.deepEqual(checkWith(rewrite('的…士', 'dik1 … si2')), [])
 })
 
-test('unknownSyllables: toned runs not in the list, each once; untoned Latin is not a syllable', () => {
-  const known = new Set(['bei2', 'cim1', 'gwo3', 'jeng4', 'seoi2'])
-  assert.deepEqual(unknownSyllables('bei2 one2 cim1 one2', known), ['one2'])
-  assert.deepEqual(unknownSyllables('jeng4 gwo3 b1', known), ['b1'])
-  assert.deepEqual(unknownSyllables('ngaan5 sui2', known), ['ngaan5', 'sui2'])
-  assert.deepEqual(unknownSyllables('jeng4gwo3，OK call CD seoi2。', known), [])
+test('unknownSyllables: words that are neither a known syllable nor in the text, each once', () => {
+  const known = new Set(['bei2', 'cim1', 'gwo3', 'jeng4', 'ngaan5', 'seoi2', 'sik1'])
+  assert.deepEqual(unknownSyllables('bei2 one2 cim1 one2', '俾One2Free簽', known), ['one2'])
+  assert.deepEqual(unknownSyllables('jeng4 gwo3 b1', '贏過 B', known), ['b1'])
+  // Another romanization, another case, a tone outside 1-6, a doubled tone, a dropped tone, an accent, glued words.
+  for (const word of ['sui2', 'Sui2', 'Seoi2', 'B1', 'sik7', 'si12', 'seoi', 'ngó5', 'seoi2s', 'jeng4gwo3'])
+    assert.deepEqual(unknownSyllables(`ngaan5 ${word}`, '眼水', known), [word], word)
+  // English and numbers kept as written are in the text they read.
+  assert.deepEqual(unknownSyllables('OK，call CD 839 ３ seoi2。', '好OK，call部CD 839號３個水。', known), [])
 })
 
 test('a page reading with a syllable that is not Cantonese', () => {
@@ -1657,7 +1660,9 @@ test('a page reading with a syllable that is not Cantonese', () => {
         page.jyutping = 'sing1 kei4 sui2'
       }),
     ),
-    [`${THURSDAY_PAGE}: reading "sing1 kei4 sui2" has "sui2", which is not a Cantonese syllable (syllables.txt)`],
+    [
+      `${THURSDAY_PAGE}: reading "sing1 kei4 sui2" has "sui2", which is not a Cantonese syllable (syllables.txt) nor in "星期四"`,
+    ],
   )
 })
 
@@ -1669,7 +1674,7 @@ test('a sentence reading with a syllable that is not Cantonese', () => {
       }),
     ),
     [
-      `${CAB_PAGE}: sentence reading "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4" has "geot3", which is not a Cantonese syllable (syllables.txt)`,
+      `${CAB_PAGE}: sentence reading "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4" has "geot3", which is not a Cantonese syllable (syllables.txt) nor in "我哋叫咗部的士去機場。"`,
     ],
   )
 })
@@ -1700,11 +1705,16 @@ test('syllables.txt missing', () => {
 test('syllables.txt with a line that is not a toned syllable, and one out of order', () => {
   assert.deepEqual(
     checkWith(files => {
-      files['syllables.txt'] = 'Sui2\nzzz1\n' + files['syllables.txt']
+      files['syllables.txt'] = 'Sui2\nzzz1\n' + files['syllables.txt'].replace('aa2\n', 'aa2\naa2\n')
+      // While the list is broken, no reading is judged against it.
+      editPage(THURSDAY_PAGE, page => {
+        page.jyutping = 'sing1 kei4 sui2'
+      })(files)
     }),
     [
       'syllables.txt:1: "Sui2" is not a lowercase syllable with a tone digit 1-6',
       'syllables.txt:3: "aa1" is out of order or repeated (sort the file)',
+      'syllables.txt:5: "aa2" is out of order or repeated (sort the file)',
     ],
   )
 })

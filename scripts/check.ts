@@ -59,11 +59,11 @@
 //   name on images.pexels.com and its photographer). Every key must be a page
 //   file's own id (an old id that pages-by-id.json maps to a page is not
 //   enough), and no page may list the same photo twice.
-// - Every toned syllable in a page's reading and in its sentences' readings
-//   (a lowercase run ending in a tone digit 1-6: seoi2, not sui2, b1 or one2)
-//   is one of the Cantonese syllables in syllables.txt, one per line, each
-//   with a recording in the jyut.net syllable set. English kept as written
-//   (OK, call, CD) has no tone digit and is not a syllable.
+// - Every word of letters and digits in a page's reading, and in each of its
+//   sentences' readings, is either a Cantonese syllable in syllables.txt
+//   (seoi2) or appears word for word in the text it reads (OK, Esc, 839: kept
+//   as written). So sui2, Sui2, b1, one2, sik7 and an untoned seoi are refused.
+//   Each line of syllables.txt has a recording in the jyut.net syllable set.
 // - A note must read on its own, and an English example must name real
 //   people and things rather than placeholder letters. Those two rules live
 //   in scripts/shown-text.ts, which has no imports so the generator can load
@@ -79,7 +79,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
 import type { ValidateFunction } from 'ajv'
-import { checkCorpus, CORPUS_SOURCES, TONED, type CorpusSource } from './corpus.ts'
+import { checkCorpus, CORPUS_SOURCES, type CorpusSource } from './corpus.ts'
 import { formatSchemaError } from './schema-errors.ts'
 import { listPageFiles } from './repo.ts'
 import { noteProblems, placeholderLetters } from './shown-text.ts'
@@ -516,9 +516,15 @@ function checkPictures(root: string, pages: CheckedPage[], errors: string[]): vo
   }
 }
 
-/** The toned syllables in `reading` that are not in `known`, each once, in order. */
-export function unknownSyllables(reading: string, known: ReadonlySet<string>): string[] {
-  return [...new Set(reading.match(TONED) ?? [])].filter(syllable => !known.has(syllable))
+/** A word of a reading: a run of letters (any case, accents included) and digits (fullwidth included). */
+const READING_WORD = /[\p{Script=Latin}\p{N}]+/gu
+
+/**
+ * The words of `reading` that are neither a known syllable nor in `text` word for word (English or a number kept as
+ * written), each once, in order.
+ */
+export function unknownSyllables(reading: string, text: string, known: ReadonlySet<string>): string[] {
+  return [...new Set(reading.match(READING_WORD) ?? [])].filter(word => !known.has(word) && !text.includes(word))
 }
 
 /** syllables.txt: one toned syllable per line, sorted, no repeats. Null (and reported) when it is missing or malformed. */
@@ -544,15 +550,18 @@ function readSyllables(root: string, errors: string[]): Set<string> | null {
 function checkSyllables(root: string, pages: CheckedPage[], errors: string[]): void {
   const known = readSyllables(root, errors)
   if (!known) return
-  const report = (path: string, what: string, reading: string) => {
-    for (const syllable of unknownSyllables(reading, known))
-      errors.push(`${path}: ${what} "${reading}" has "${syllable}", which is not a Cantonese syllable (syllables.txt)`)
+  const report = (path: string, what: string, reading: string, text: string) => {
+    for (const word of unknownSyllables(reading, text, known))
+      errors.push(
+        `${path}: ${what} "${reading}" has "${word}", which is not a Cantonese syllable (syllables.txt) nor in "${text}"`,
+      )
   }
   for (const { path, file } of pages) {
     if (!file) continue
-    report(path, 'reading', file.jyutping)
+    report(path, 'reading', file.jyutping, file.traditional)
     for (const entry of file.english)
-      for (const sentence of entry.exampleSentences) report(path, 'sentence reading', sentence.jyutping)
+      for (const sentence of entry.exampleSentences)
+        report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
   }
 }
 
