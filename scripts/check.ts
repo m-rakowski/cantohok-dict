@@ -4,14 +4,7 @@
 // it with `pnpm run check` (which also runs Prettier's own formatting check
 // first).
 //
-// Rules enforced here, in plain words. The word-file rules keep the legacy
-// words/ folder (words/README.md) valid; nobody edits it any more.
-// - Every word file (words/<letter>/<word>.json) must be valid JSON.
-// - A word file's name must match its "term" (words/c/cab.json for "cab"),
-//   including the underscore trick for words that are reserved names on
-//   Windows (like "con" -> con_.json).
-// - No two words may have the same term, even if the capitalization differs.
-// - No two rows, anywhere in the dictionary, may share the same "id".
+// Rules enforced here, in plain words.
 // - Every Cantonese page file (cantonese/<traditional>_<partOfSpeech>_<id>.json, or
 //   cantonese/<traditional>_<id>.json for a page with no English word)
 //   must be valid JSON and match schema/page.schema.json: at least one
@@ -36,17 +29,15 @@
 // - Page files live directly in cantonese/ (a file in a subfolder is
 //   refused), and no two page paths may differ only in letter case, because
 //   macOS and Windows would treat them as one file.
-// - No two pages may share an "id", and no page id may equal an English
-//   row's id.
+// - No two pages may share an "id".
 // - A page has one reading, in its "jyutping", compared exactly as stored, and
 //   one sense. Two pages may not have the same characters, part of speech,
 //   reading, and English words with the same meanings (in any order); they
 //   would be the same page twice. A second sense of the same word is a second
 //   page file.
 // - pages-by-id.json (the link lookup) is required once any page file
-//   exists, and must match schema/pages-by-id.schema.json. Every English row
-//   id must have an entry; every value must be an existing page id; every
-//   page id must map to itself.
+//   exists, and must match schema/pages-by-id.schema.json. Every value must
+//   be an existing page id; every page id must map to itself.
 // - The note and example rules below also apply on a page (an English
 //   entry's note is judged against that entry's word and meaning).
 // - A page lists its English words as entries ({ "word": ..., "meaning": ...,
@@ -54,15 +45,12 @@
 //   no entry id may equal a page id, and every entry id must be a key in
 //   pages-by-id.json that maps to the page holding the entry.
 // - frequency.json and aliases.json must exist.
-// - Every row's id must have a matching entry in frequency.json's "rows",
-//   and every id listed there must belong to a real row or to an English
-//   entry on a page (a page-only word needs no word file). Each of those
-//   entries carries an integer "order".
-// - Every word's term must have a rank in frequency.json's "words", and
-//   every term listed there must be some page entry's word or a legacy word
-//   file's term.
+// - Every id listed in frequency.json's "rows" must be an English entry's id
+//   on a page. Each of those entries carries an integer "order".
+// - Every term listed in frequency.json's "words" must be some page entry's
+//   word.
 // - Every term used as a key in aliases.json must likewise be some page
-//   entry's word or a legacy word file's term.
+//   entry's word.
 // - pictures.json (hand-picked photos) must exist and match
 //   schema/pictures.schema.json: each key is a page id, each value the page's
 //   photos in display order. A photo is either a Wikimedia Commons file (its
@@ -71,9 +59,6 @@
 //   name on images.pexels.com and its photographer). Every key must be a page
 //   file's own id (an old id that pages-by-id.json maps to a page is not
 //   enough), and no page may list the same photo twice.
-// - Rows in the same word's file that share the same partOfSpeech and
-//   meaning (so, the same sense of the word) must all list the same
-//   meaningShare number in frequency.json.
 // - A note must read on its own, and an English example must name real
 //   people and things rather than placeholder letters. Those two rules live
 //   in scripts/shown-text.ts, which has no imports so the generator can load
@@ -81,8 +66,7 @@
 //
 // The shape of each file on its own — which fields are required, that text
 // fields can't be empty, that an id is 8 lowercase letters/digits, and so on
-// — is checked separately, against the rules in schema/ (word.schema.json,
-// page.schema.json, pages-by-id.schema.json, frequency.schema.json, aliases.schema.json, pictures.schema.json). This file loads those schemas
+// — is checked separately, against the rules in schema/ (page.schema.json, pages-by-id.schema.json, frequency.schema.json, aliases.schema.json, pictures.schema.json). This file loads those schemas
 // and reports whatever they flag, on top of the checks above that only make
 // sense by comparing files to each other.
 import { patternProblem } from './pattern.ts'
@@ -92,21 +76,18 @@ import { Ajv2020 } from 'ajv/dist/2020.js'
 import type { ValidateFunction } from 'ajv'
 import { checkCorpus, CORPUS_SOURCES, type CorpusSource } from './corpus.ts'
 import { formatSchemaError } from './schema-errors.ts'
-import { listPageFiles, listWordFiles } from './repo.ts'
+import { listPageFiles } from './repo.ts'
 import { noteProblems, placeholderLetters } from './shown-text.ts'
 import {
   ID_PATTERN,
   pageNameProblem,
   pagePath,
-  wordPath,
   type AliasesFile,
   type FrequencyFile,
   type PageFile,
   type PageLookup,
   type PicturesFile,
-  type WordFile,
 } from './types.ts'
-import wordSchema from '../schema/word.schema.json' with { type: 'json' }
 import pageSchema from '../schema/page.schema.json' with { type: 'json' }
 import frequencySchema from '../schema/frequency.schema.json' with { type: 'json' }
 import aliasesSchema from '../schema/aliases.schema.json' with { type: 'json' }
@@ -114,7 +95,6 @@ import pageLookupSchema from '../schema/pages-by-id.schema.json' with { type: 'j
 import picturesSchema from '../schema/pictures.schema.json' with { type: 'json' }
 
 const ajv = new Ajv2020({ allErrors: true })
-const validateWord = ajv.compile(wordSchema)
 const validatePage = ajv.compile(pageSchema)
 /** The allowed `partOfSpeech` values, read from the page schema so the list lives in one place. */
 // The schema's list also holds null (a page with no English word), which is no part of speech.
@@ -146,46 +126,6 @@ function parseJson(root: string, path: string, errors: string[]): unknown | type
     errors.push(`${path}: invalid JSON`)
     return INVALID
   }
-}
-
-/**
- * A word file that parsed into an object with a string `term` and an array
- * `rows` joins the cross-file checks below (file name, duplicate term, and —
- * via the ids collected from `rows` — the frequency.json id checks) even when
- * a row fails the schema, so one bad field is one message rather than a
- * cascade of "no entry"/"in no word file" errors. `valid` is true only when
- * the whole file passed the schema; only then does it join the meaningShare
- * check, which reads fields the schema guarantees are present.
- */
-interface CheckedWord {
-  path: string
-  term: string
-  rowIds: string[]
-  file: WordFile | null
-  valid: boolean
-}
-
-function checkWords(root: string, errors: string[]): CheckedWord[] {
-  const words: CheckedWord[] = []
-  const byLowerTerm = new Map<string, string>()
-  for (const path of listWordFiles(root)) {
-    const json = parseJson(root, path, errors)
-    if (json === INVALID) continue
-    const valid = runSchema(path, json, validateWord, errors)
-    const hasBasicShape = isObject(json) && isFilled(json.term) && Array.isArray(json.rows)
-    if (!hasBasicShape) continue
-    const term = (json as { term: string }).term
-    const rows = (json as { rows: unknown[] }).rows
-    const rowIds = rows.filter(row => isObject(row) && isFilled(row.id)).map(row => (row as { id: string }).id)
-    if (wordPath(term) !== path)
-      errors.push(`${path}: file name does not match term "${term}" (expected ${wordPath(term)})`)
-    const lower = term.toLowerCase()
-    const other = byLowerTerm.get(lower)
-    if (other) errors.push(`${path}: term "${term}" duplicates ${other}`)
-    else byLowerTerm.set(lower, path)
-    words.push({ path, term, rowIds, file: valid ? (json as unknown as WordFile) : null, valid })
-  }
-  return words
 }
 
 /**
@@ -439,18 +379,14 @@ function checkPageReadings(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
-/** No two pages share an id, no page id equals an English row id, and English entry ids are unique and are not page ids. Pages without a usable id are skipped. */
-function checkPageIds(pages: CheckedPage[], words: CheckedWord[], errors: string[]): void {
-  const rowPath = new Map<string, string>()
-  for (const { path, rowIds } of words) for (const id of rowIds) rowPath.set(id, path)
+/** No two pages share an id, and English entry ids are unique and are not page ids. Pages without a usable id are skipped. */
+function checkPageIds(pages: CheckedPage[], errors: string[]): void {
   const idPath = new Map<string, string>()
   for (const { path, id } of pages) {
     if (id === null) continue
     const previous = idPath.get(id)
     if (previous) errors.push(`duplicate page id "${id}" in ${previous} and ${path}`)
     else idPath.set(id, path)
-    const row = rowPath.get(id)
-    if (row) errors.push(`${path}: page id "${id}" is also an English row id (${row})`)
   }
   const entryPath = new Map<string, string>()
   for (const { path, entryIds } of pages)
@@ -468,18 +404,12 @@ function checkPageIds(pages: CheckedPage[], words: CheckedWord[], errors: string
  * known, so while one exists the "points at a non-page" rule stays quiet
  * rather than echo the same page as a lookup error.
  */
-function checkPageLookup(root: string, pages: CheckedPage[], words: CheckedWord[], errors: string[]): void {
+function checkPageLookup(root: string, pages: CheckedPage[], errors: string[]): void {
   if (pages.length === 0) return
   const lookup = readTopLevelFile(root, 'pages-by-id.json', validatePageLookup, errors) as PageLookup | null
   if (!lookup) return
   const pageIds = new Set(pages.flatMap(({ id }) => (id === null ? [] : [id])))
   const someIdUnknown = pages.some(({ id }) => id === null)
-  // A row id that is not 8 lowercase letters/digits is already reported by the
-  // word schema, and the lookup's own schema could not hold it as a key.
-  for (const { path, rowIds } of words)
-    for (const id of rowIds)
-      if (ID_PATTERN.test(id) && !Object.hasOwn(lookup, id))
-        errors.push(`pages-by-id.json: row "${id}" (${path}) has no page`)
   if (!someIdUnknown)
     for (const [key, value] of Object.entries(lookup))
       if (!pageIds.has(value)) errors.push(`pages-by-id.json: "${key}" points at "${value}", which is not a page id`)
@@ -496,17 +426,6 @@ function checkPageLookup(root: string, pages: CheckedPage[], words: CheckedWord[
     }
 }
 
-function checkDuplicateIds(words: CheckedWord[], errors: string[]): void {
-  const idPath = new Map<string, string>()
-  for (const { path, rowIds } of words) {
-    for (const id of rowIds) {
-      const previous = idPath.get(id)
-      if (previous) errors.push(`duplicate id "${id}" in ${previous} and ${path}`)
-      else idPath.set(id, path)
-    }
-  }
-}
-
 function readTopLevelFile(root: string, path: string, validate: ValidateFunction, errors: string[]): unknown | null {
   if (!existsSync(join(root, path))) {
     errors.push(`${path}: missing`)
@@ -517,42 +436,53 @@ function readTopLevelFile(root: string, path: string, validate: ValidateFunction
   return runSchema(path, json, validate, errors) ? json : null
 }
 
-function checkFrequency(
-  root: string,
-  words: CheckedWord[],
-  pages: CheckedPage[],
-  errors: string[],
-): FrequencyFile | null {
-  const json = readTopLevelFile(root, 'frequency.json', validateFrequency, errors) as FrequencyFile | null
-  if (!json) return null
+/**
+ * While a page failed its schema or is not JSON (already reported), its entries cannot be trusted, so the rules
+ * that need every page's English entries (frequency.json's and aliases.json's keys) stay quiet rather than echo
+ * that page as orphaned keys. The cost: an orphaned key elsewhere is reported on the run after the page is fixed.
+ */
+const someEntriesUnknown = (pages: CheckedPage[]): boolean => pages.some(({ valid }) => !valid)
 
-  const idPath = new Map<string, string>()
-  for (const { path, rowIds } of words) for (const id of rowIds) idPath.set(id, path)
-  for (const { path, rowIds } of words) {
-    for (const id of rowIds)
-      if (!Object.hasOwn(json.rows, id)) errors.push(`frequency.json: no entry for id "${id}" (${path})`)
-  }
+function checkFrequency(root: string, pages: CheckedPage[], errors: string[]): void {
+  const json = readTopLevelFile(root, 'frequency.json', validateFrequency, errors) as FrequencyFile | null
+  if (!json || someEntriesUnknown(pages)) return
   const entryIds = new Set(pages.flatMap(page => page.entryIds))
   for (const id of Object.keys(json.rows))
-    if (!idPath.has(id) && !entryIds.has(id)) errors.push(`frequency.json: id "${id}" is in no page entry or word file`)
-
-  const termPath = new Map(words.map(({ term, path }) => [term, path]))
-  for (const { term, path } of words)
-    if (!Object.hasOwn(json.words, term)) errors.push(`frequency.json: no rank for "${term}" (${path})`)
+    if (!entryIds.has(id)) errors.push(`frequency.json: id "${id}" is in no page entry`)
   const entryWords = new Set(pages.flatMap(page => page.entryWords))
   for (const term of Object.keys(json.words))
-    if (!termPath.has(term) && !entryWords.has(term))
-      errors.push(`frequency.json: "${term}" is no page entry's word and has no word file`)
-
-  return json
+    if (!entryWords.has(term)) errors.push(`frequency.json: "${term}" is no page entry's word`)
+  checkMeaningShare(pages, json, errors)
 }
 
-function checkAliases(root: string, words: CheckedWord[], pages: CheckedPage[], errors: string[]): void {
+/**
+ * meaningShare says how common one meaning is for its English word, so every entry for that meaning (same English
+ * word, part of speech and meaning, on any page) lists the same number in frequency.json.
+ */
+function checkMeaningShare(pages: CheckedPage[], frequency: FrequencyFile, errors: string[]): void {
+  const byMeaning = new Map<string, { meaningShare: number; path: string }[]>()
+  for (const { path, file } of pages) {
+    if (!file) continue
+    for (const entry of file.english) {
+      const row = entry.id === undefined ? undefined : frequency.rows[entry.id]
+      if (row === undefined || entry.word === null) continue
+      const key = `"${entry.word}" (${file.partOfSpeech} · ${entry.meaning})`
+      byMeaning.set(key, [...(byMeaning.get(key) ?? []), { meaningShare: row.meaningShare, path }])
+    }
+  }
+  for (const [key, entries] of byMeaning)
+    if (new Set(entries.map(({ meaningShare }) => meaningShare)).size > 1)
+      errors.push(
+        `frequency.json: ${key} has entries with different meaningShare (${entries.map(({ meaningShare, path }) => `${meaningShare} in ${path}`).join(', ')})`,
+      )
+}
+
+function checkAliases(root: string, pages: CheckedPage[], errors: string[]): void {
   const json = readTopLevelFile(root, 'aliases.json', validateAliases, errors) as AliasesFile | null
-  if (!json) return
-  const terms = new Set([...words.map(word => word.term), ...pages.flatMap(page => page.entryWords)])
+  if (!json || someEntriesUnknown(pages)) return
+  const terms = new Set(pages.flatMap(page => page.entryWords))
   for (const term of Object.keys(json))
-    if (!terms.has(term)) errors.push(`aliases.json: "${term}" is no page entry's word and has no word file`)
+    if (!terms.has(term)) errors.push(`aliases.json: "${term}" is no page entry's word`)
 }
 
 /**
@@ -581,37 +511,6 @@ function checkPictures(root: string, pages: CheckedPage[], errors: string[]): vo
   }
 }
 
-function checkMeaningShare(words: CheckedWord[], frequency: FrequencyFile | null, errors: string[]): void {
-  if (!frequency) return
-  for (const { path, valid, file } of words) {
-    if (!valid || !file) continue
-    const byMeaning = new Map<string, number[]>()
-    for (const row of file.rows) {
-      const entry = frequency.rows[row.id]
-      if (!entry) continue
-      const key = `${row.partOfSpeech} · ${row.meaning}`
-      byMeaning.set(key, [...(byMeaning.get(key) ?? []), entry.meaningShare])
-    }
-    for (const [key, values] of byMeaning) {
-      if (new Set(values).size > 1)
-        errors.push(`${path}: meaning "${key}" has rows with different meaningShare (${values.join(', ')})`)
-    }
-  }
-}
-
-function checkShownText(words: CheckedWord[], errors: string[]): void {
-  for (const { path, term, valid, file } of words) {
-    if (!valid || !file) continue
-    for (const row of file.rows) {
-      for (const problem of noteProblems(row.note, term, row.meaning))
-        errors.push(`${path}: row "${row.id}" ${problem}`)
-      const letters = row.example ? placeholderLetters(row.example.english) : []
-      if (letters.length)
-        errors.push(`${path}: row "${row.id}" example.english has a placeholder letter (${letters.join(', ')})`)
-    }
-  }
-}
-
 function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
@@ -633,26 +532,15 @@ function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
 /** Runs every check in this file against the repo at `root` and returns the list of error messages (empty means the repo is clean). */
 export function checkRepo(root: string): string[] {
   const errors: string[] = []
-  const words = checkWords(root, errors)
-  checkDuplicateIds(words, errors)
   const pages = checkPages(root, errors)
-  checkPageIds(pages, words, errors)
+  checkPageIds(pages, errors)
   checkPageReadings(pages, errors)
   checkSentenceIds(pages, errors)
   checkSentenceSources(root, pages, errors)
-  checkPageLookup(root, pages, words, errors)
-  const beforeFrequency = errors.length
-  const frequency = checkFrequency(root, words, pages, errors)
-  const frequencyClean = errors.length === beforeFrequency
-  checkAliases(root, words, pages, errors)
+  checkPageLookup(root, pages, errors)
+  checkFrequency(root, pages, errors)
+  checkAliases(root, pages, errors)
   checkPictures(root, pages, errors)
-  // meaningShare compares rows via the ids frequency.json maps them by, so it
-  // only runs once that map is known complete (no missing/orphaned entries) —
-  // otherwise a row whose id has no frequency.json entry, or a duplicate id
-  // that resolves to the wrong entry, would report an incidental, misleading
-  // mismatch on top of the real problem already reported above.
-  checkMeaningShare(words, frequencyClean ? frequency : null, errors)
-  checkShownText(words, errors)
   checkPageShownText(pages, errors)
   errors.push(...checkCorpus(root))
   return errors

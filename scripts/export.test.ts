@@ -6,18 +6,18 @@ import assert from 'node:assert/strict'
 import { loadValidRepo, toAliasesCsv, toCsv, toJsonl, toPleco } from './export.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
-/** Changes Thursday's note in its word file and on the page entry that copies it, which the check keeps equal. */
+/** Changes the note on Thursday's page entry. */
 function changeThursdayNote(files: Record<string, string>, from: string, to: string): void {
-  for (const path of ['words/t/Thursday.json', 'cantonese/星期四_noun_ppppppp3.json'])
-    files[path] = files[path].replace(from, to)
+  const path = 'cantonese/星期四_noun_ppppppp3.json'
+  files[path] = files[path].replace(from, to)
 }
 
 const repo = () => loadValidRepo(writeTree(validFixture()))
 
 test('loadValidRepo refuses an invalid repo', () => {
   const files = validFixture()
-  files['words/c/cab.json'] = '{ nope'
-  assert.throws(() => loadValidRepo(writeTree(files)), /words\/c\/cab\.json: invalid JSON/)
+  files['cantonese/的士_noun_ppppppp1.json'] = '{ nope'
+  assert.throws(() => loadValidRepo(writeTree(files)), /cantonese\/的士_noun_ppppppp1\.json: invalid JSON/)
 })
 
 test('toCsv: BOM, header, rank order, quoting', () => {
@@ -150,10 +150,9 @@ const shown = (english: string, traditional: string, jyutping: string) => ({
 })
 
 /**
- * A fixture whose pages differ from its word files: the word files know only the
- * three original rows, while the pages also hold entries an editor added (no id),
- * a second page for the same word, and a frequency `order` that disagrees with the
- * order of the word file. Only an export that reads the pages gets all of it right.
+ * A fixture whose pages hold entries an editor added (no id), a second page for the
+ * same word, and a frequency `order` that disagrees with the order the page files
+ * sort in. Only an export that follows the pages and their orders gets all of it right.
  */
 function pagesFixture(): Record<string, string> {
   const files = validFixture()
