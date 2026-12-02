@@ -439,7 +439,7 @@ function readTopLevelFile(root: string, path: string, validate: ValidateFunction
 /**
  * While a page failed its schema or is not JSON (already reported), its entries cannot be trusted, so the rules
  * that need every page's English entries (frequency.json's and aliases.json's keys) stay quiet rather than echo
- * that page as orphaned keys.
+ * that page as orphaned keys. The cost: an orphaned key elsewhere is reported on the run after the page is fixed.
  */
 const someEntriesUnknown = (pages: CheckedPage[]): boolean => pages.some(({ valid }) => !valid)
 
@@ -452,6 +452,29 @@ function checkFrequency(root: string, pages: CheckedPage[], errors: string[]): v
   const entryWords = new Set(pages.flatMap(page => page.entryWords))
   for (const term of Object.keys(json.words))
     if (!entryWords.has(term)) errors.push(`frequency.json: "${term}" is no page entry's word`)
+  checkMeaningShare(pages, json, errors)
+}
+
+/**
+ * meaningShare says how common one meaning is for its English word, so every entry for that meaning (same English
+ * word, part of speech and meaning, on any page) lists the same number in frequency.json.
+ */
+function checkMeaningShare(pages: CheckedPage[], frequency: FrequencyFile, errors: string[]): void {
+  const byMeaning = new Map<string, { meaningShare: number; path: string }[]>()
+  for (const { path, file } of pages) {
+    if (!file) continue
+    for (const entry of file.english) {
+      const row = entry.id === undefined ? undefined : frequency.rows[entry.id]
+      if (row === undefined || entry.word === null) continue
+      const key = `"${entry.word}" (${file.partOfSpeech} · ${entry.meaning})`
+      byMeaning.set(key, [...(byMeaning.get(key) ?? []), { meaningShare: row.meaningShare, path }])
+    }
+  }
+  for (const [key, entries] of byMeaning)
+    if (new Set(entries.map(({ meaningShare }) => meaningShare)).size > 1)
+      errors.push(
+        `frequency.json: ${key} has entries with different meaningShare (${entries.map(({ meaningShare, path }) => `${meaningShare} in ${path}`).join(', ')})`,
+      )
 }
 
 function checkAliases(root: string, pages: CheckedPage[], errors: string[]): void {

@@ -40,6 +40,7 @@ function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, s
     pages.forEach((page, i) => {
       page.english[0].meaning = rows[i].meaning
       page.english[0].note = rows[i].note
+      if (rows[i].example) page.english[0].exampleSentences[0] = rows[i].example
       files[[CAB_PAGE, CAB_PAGE_2][i]] = JSON.stringify(page, null, 2) + '\n'
     })
   }
@@ -165,6 +166,19 @@ test("frequency.json rank for a term that is no page entry's word", () => {
       }),
     ),
     [`frequency.json: "bus" is no page entry's word`],
+  )
+})
+
+test('entries for one meaning disagree on meaningShare', () => {
+  assert.deepEqual(
+    checkWith(
+      editFrequency(freq => {
+        freq.rows.aaaaaaa2.meaningShare = 50
+      }),
+    ),
+    [
+      `frequency.json: "cab" (noun · taxi) has entries with different meaningShare (80 in ${CAB_PAGE}, 50 in ${CAB_PAGE_2})`,
+    ],
   )
 })
 
@@ -477,8 +491,6 @@ test('pictures.json page listing one Pexels photo twice', () => {
   )
 })
 
-// "constructor" is an inherited property of every plain object, so `term in
-// frequency.json.words` sees it even with no own entry. Object.hasOwn is what makes this fail.
 test('note that points at a numbered sense', () => {
   for (const [note, pointer] of [
     ['Use this for the formal side of sense 2.', 'sense 2'],
