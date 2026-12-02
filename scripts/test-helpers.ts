@@ -4,9 +4,11 @@
 // passes every check, for tests to break one thing at a time. Nothing here
 // runs on its own — `pnpm run test` runs it as part of the test files that
 // import it.
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
+
+const SYLLABLES = readFileSync(join(import.meta.dirname, '..', 'syllables.txt'), 'utf8')
 
 /** Writes files (repo-relative path → contents) into a fresh temp dir; returns the dir. */
 export function writeTree(files: Record<string, string>): string {
@@ -98,6 +100,8 @@ export function validFixture(): Record<string, string> {
 `,
     'aliases.json': `{ "Thursday": ["thursdays"] }
 `,
+    // The repo's own list, so a test page may read any real syllable.
+    'syllables.txt': SYLLABLES,
     // Two photos in display order, the larger id first, so a formatter that sorted arrays would show here.
     'pictures.json': `{
   "ppppppp1": [

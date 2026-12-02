@@ -7,7 +7,7 @@ import { mkdtempSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { format } from 'prettier'
-import { casePathDuplicates, checkRepo } from './check.ts'
+import { casePathDuplicates, checkRepo, unknownSyllables } from './check.ts'
 import { pageNameProblem, pagePath } from './types.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
@@ -118,8 +118,8 @@ test('the valid fixture passes', () => {
 test("every fixture file is already in Prettier's canonical layout", async () => {
   const files = validFixture()
   for (const [path, contents] of Object.entries(files)) {
-    // Prettier reads neither a LICENSE nor .jsonl; scripts/corpus.ts owns those lines' form.
-    if (path.startsWith('corpus/')) continue
+    // Prettier reads neither a LICENSE, .jsonl nor .txt; scripts/corpus.ts and check.ts own those files' form.
+    if (path.startsWith('corpus/') || path.endsWith('.txt')) continue
     const formatted = await format(contents, { ...prettierConfig, filepath: path })
     assert.equal(formatted, contents, path)
   }
@@ -1640,4 +1640,71 @@ test('a page with a "+" or an edge "…" in its headword is refused', () => {
     'cantonese/的士…_noun_ppppppp1.json: a "…" at the start or end of the headword: leave an edge slot out (百分之, not 百分之…)',
   ])
   assert.deepEqual(checkWith(rewrite('的…士', 'dik1 … si2')), [])
+})
+
+test('unknownSyllables: toned runs not in the list, each once; untoned Latin is not a syllable', () => {
+  const known = new Set(['bei2', 'cim1', 'gwo3', 'jeng4', 'seoi2'])
+  assert.deepEqual(unknownSyllables('bei2 one2 cim1 one2', known), ['one2'])
+  assert.deepEqual(unknownSyllables('jeng4 gwo3 b1', known), ['b1'])
+  assert.deepEqual(unknownSyllables('ngaan5 sui2', known), ['ngaan5', 'sui2'])
+  assert.deepEqual(unknownSyllables('jeng4gwo3，OK call CD seoi2。', known), [])
+})
+
+test('a page reading with a syllable that is not Cantonese', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage(THURSDAY_PAGE, page => {
+        page.jyutping = 'sing1 kei4 sui2'
+      }),
+    ),
+    [`${THURSDAY_PAGE}: reading "sing1 kei4 sui2" has "sui2", which is not a Cantonese syllable (syllables.txt)`],
+  )
+})
+
+test('a sentence reading with a syllable that is not Cantonese', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage(CAB_PAGE, page => {
+        page.english[0].exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4'
+      }),
+    ),
+    [
+      `${CAB_PAGE}: sentence reading "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4" has "geot3", which is not a Cantonese syllable (syllables.txt)`,
+    ],
+  )
+})
+
+test('English kept as written in a sentence reading is not a syllable', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage(CAB_PAGE, page => {
+        const sentence = page.english[0].exampleSentences[0]
+        sentence.english = 'We called a cab, OK?'
+        sentence.traditional = '我哋叫咗部的士，OK？'
+        sentence.jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2，OK？'
+      }),
+    ),
+    [],
+  )
+})
+
+test('syllables.txt missing', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      delete files['syllables.txt']
+    }),
+    ['syllables.txt: missing'],
+  )
+})
+
+test('syllables.txt with a line that is not a toned syllable, and one out of order', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files['syllables.txt'] = 'Sui2\nzzz1\n' + files['syllables.txt']
+    }),
+    [
+      'syllables.txt:1: "Sui2" is not a lowercase syllable with a tone digit 1-6',
+      'syllables.txt:3: "aa1" is out of order or repeated (sort the file)',
+    ],
+  )
 })
