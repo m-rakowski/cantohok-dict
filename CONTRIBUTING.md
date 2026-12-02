@@ -37,6 +37,18 @@ files are laid out and the steps to change them.
     from counting real text. The word rank, `meaningShare` and `share`
     exist only to decide what order things are shown in. They are
     not a claim about how often people actually say the word.
+- `syllables.txt` — every Cantonese syllable a reading may use, with its tone
+  (`seoi2`), one per line in sorted order. `pnpm run check` reads every word of
+  letters or digits in a page's reading and in its sentences' readings: each
+  must be a syllable listed here, or appear word for word in the Chinese text
+  it reads (English or a number kept as written: `OK`, `Esc`, `839`). So a typo
+  or another romanization (`sui2` or `Sui2` for `seoi2`, `yu2` for `jyu2`,
+  `sik7`, a letter read as `b1`, a dropped tone) cannot get in. Every syllable
+  here has a recording in the
+  [jyut.net syllable set](https://github.com/jyutnet/jyutnet-cantonese-syllables);
+  its spellings that Jyutping never writes (`i`, `u`, `yu` and the like with no
+  initial, which Jyutping writes `ji`, `wu`, `jyu`) are left out. Add a
+  syllable only together with a recording of it.
 - `aliases.json` — other spellings or forms of a word that should lead to it,
   for example `"child": ["children"]`. Only words that have another form
   listed here appear in this file.

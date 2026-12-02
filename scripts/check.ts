@@ -59,6 +59,11 @@
 //   name on images.pexels.com and its photographer). Every key must be a page
 //   file's own id (an old id that pages-by-id.json maps to a page is not
 //   enough), and no page may list the same photo twice.
+// - Every word of letters and digits in a page's reading, and in each of its
+//   sentences' readings, is either a Cantonese syllable in syllables.txt
+//   (seoi2) or appears word for word in the text it reads (OK, Esc, 839: kept
+//   as written). So sui2, Sui2, b1, one2, sik7 and an untoned seoi are refused.
+//   Each line of syllables.txt has a recording in the jyut.net syllable set.
 // - A note must read on its own, and an English example must name real
 //   people and things rather than placeholder letters. Those two rules live
 //   in scripts/shown-text.ts, which has no imports so the generator can load
@@ -511,6 +516,55 @@ function checkPictures(root: string, pages: CheckedPage[], errors: string[]): vo
   }
 }
 
+/** A word of a reading: a run of letters (any case, accents included) and digits (fullwidth included). */
+const READING_WORD = /[\p{Script=Latin}\p{N}]+/gu
+
+/**
+ * The words of `reading` that are neither a known syllable nor in `text` word for word (English or a number kept as
+ * written), each once, in order.
+ */
+export function unknownSyllables(reading: string, text: string, known: ReadonlySet<string>): string[] {
+  return [...new Set(reading.match(READING_WORD) ?? [])].filter(word => !known.has(word) && !text.includes(word))
+}
+
+/** syllables.txt: one toned syllable per line, sorted, no repeats. Null (and reported) when it is missing or malformed. */
+function readSyllables(root: string, errors: string[]): Set<string> | null {
+  const path = 'syllables.txt'
+  if (!existsSync(join(root, path))) {
+    errors.push(`${path}: missing`)
+    return null
+  }
+  const lines = readFileSync(join(root, path), 'utf8').split('\n')
+  if (lines.at(-1) === '') lines.pop()
+  const before = errors.length
+  lines.forEach((line, index) => {
+    if (!/^[a-z]+[1-6]$/u.test(line))
+      errors.push(`${path}:${index + 1}: "${line}" is not a lowercase syllable with a tone digit 1-6`)
+    else if (index > 0 && line <= lines[index - 1]!)
+      errors.push(`${path}:${index + 1}: "${line}" is out of order or repeated (sort the file)`)
+  })
+  return errors.length === before ? new Set(lines) : null
+}
+
+/** Every toned syllable on a page, in its reading and its sentences' readings, is a known Cantonese syllable. */
+function checkSyllables(root: string, pages: CheckedPage[], errors: string[]): void {
+  const known = readSyllables(root, errors)
+  if (!known) return
+  const report = (path: string, what: string, reading: string, text: string) => {
+    for (const word of unknownSyllables(reading, text, known))
+      errors.push(
+        `${path}: ${what} "${reading}" has "${word}", which is not a Cantonese syllable (syllables.txt) nor in "${text}"`,
+      )
+  }
+  for (const { path, file } of pages) {
+    if (!file) continue
+    report(path, 'reading', file.jyutping, file.traditional)
+    for (const entry of file.english)
+      for (const sentence of entry.exampleSentences)
+        report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
+  }
+}
+
 function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
@@ -542,6 +596,7 @@ export function checkRepo(root: string): string[] {
   checkAliases(root, pages, errors)
   checkPictures(root, pages, errors)
   checkPageShownText(pages, errors)
+  checkSyllables(root, pages, errors)
   errors.push(...checkCorpus(root))
   return errors
 }

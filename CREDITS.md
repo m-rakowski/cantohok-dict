@@ -16,6 +16,12 @@ A minority of rows had their Jyutping written mechanically instead, by
 [ToJyutping](https://github.com/CanCLID/ToJyutping) (Cantonese Computational
 Linguistics Infrastructure Development Workgroup, BSD-2-Clause).
 
+The list of Cantonese syllables a reading may use (`syllables.txt`) is taken
+from the names of the syllable recordings in
+[jyutnet-cantonese-syllables](https://github.com/jyutnet/jyutnet-cantonese-syllables)
+(粵音資料集叢 / jyut.net, CC BY 4.0), leaving out the spellings Jyutping never
+writes.
+
 ## Where the English word list and ordering come from
 
 The English words themselves, and the rank each one gets in `frequency.json`,
