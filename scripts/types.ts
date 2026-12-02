@@ -1,15 +1,15 @@
 // The shapes of the dictionary's data, all in one place, so every script
-// agrees on what a "row" or a "word file" looks like. TypeScript uses these
+// agrees on what a page or a row looks like. TypeScript uses these
 // to catch a typo or a missing field while a script is being written, before
 // it ever runs. There's no command to run this file by itself — the other
 // scripts import from it.
 export interface Example {
-  /** A page sentence's permanent name, unique on its page (page.schema.json requires it). Legacy word rows have none. */
+  /** A page sentence's permanent name, unique on its page (page.schema.json requires it). An exported row's copy has none. */
   id?: string
   english: string
   traditional: string
   jyutping: string
-  /** Where a page sentence came from (page.schema.json requires it). Legacy word rows have none. */
+  /** Where a page sentence came from (page.schema.json requires it). */
   source?: SentenceSource
 }
 
@@ -27,16 +27,10 @@ export interface Row {
   example?: Example
 }
 
-export interface WordFile {
-  term: string
-  rows: Row[]
-}
-
 /**
  * One English word on a page, with its own meaning. `exampleSentences` are the sentences shown with
- * this word (always present, possibly empty). An entry with an `id` is the page's copy of that
- * row in words/ (and `meaning`, `note` and `register` repeat the row's); an
- * entry without an `id` is one an editor added.
+ * this word (always present, possibly empty). An entry with an `id` came from the dictionary's
+ * first build; an entry without an `id` is one an editor added.
  */
 export interface EnglishEntry {
   /** Null when English has no word for it (a sentence-final particle like 啊); `meaning` then says what it does. */
@@ -108,17 +102,6 @@ export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 export type PicturesFile = Record<string, PicturePhoto[]>
 
 export const ID_PATTERN = /^[a-z0-9]{8}$/
-
-// Windows device names: Git for Windows refuses to check out a file whose
-// base name (case-insensitively) is one of these, so such words are stored
-// with a trailing "_" before the extension (words/c/con_.json).
-const RESERVED_WINDOWS_NAME = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i
-
-/** Where a word's file lives, relative to the repo root. */
-export function wordPath(term: string): string {
-  const suffix = RESERVED_WINDOWS_NAME.test(term) ? '_' : ''
-  return `words/${term[0].toLowerCase()}/${term}${suffix}.json`
-}
 
 /** Where a Cantonese page's file lives, relative to the repo root. A page with no English type leaves it out (啊_<id>.json). */
 export function pagePath(traditional: string, partOfSpeech: string | null, id: string): string {

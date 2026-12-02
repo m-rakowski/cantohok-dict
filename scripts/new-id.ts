@@ -28,8 +28,7 @@ export function newId(taken: Set<string>, random: (max: number) => number = rand
  * Every id already used in `root`: each page id, each English entry id and
  * each example sentence id on a page, and each key of pages-by-id.json, because a page id must never equal
  * an entry id. A page file that is not valid JSON, or has no string `id`, is
- * skipped here; `pnpm run check` reports it. Word files in the legacy words/
- * folder do not count.
+ * skipped here; `pnpm run check` reports it.
  */
 export function collectTakenIds(root: string): Set<string> {
   const taken = new Set<string>()

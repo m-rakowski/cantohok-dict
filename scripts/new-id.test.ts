@@ -26,9 +26,8 @@ test('newId re-rolls when the injected random source produces a taken id first',
   assert.equal(i, sequence.length)
 })
 
-test('collectTakenIds: page ids, English entry ids, sentence ids and pages-by-id.json keys; not word files', () => {
+test('collectTakenIds: page ids, English entry ids, sentence ids and pages-by-id.json keys', () => {
   const root = writeTree({
-    'words/c/cab.json': JSON.stringify({ term: 'cab', rows: [{ id: 'wwwwwww1' }] }),
     'cantonese/的士_noun_cccccccc.json': JSON.stringify({
       id: 'cccccccc',
       traditional: '的士',

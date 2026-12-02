@@ -1,4 +1,4 @@
-// Tests for check.ts: takes the valid two-word fixture, breaks one thing at
+// Tests for check.ts: takes the valid three-page fixture, breaks one thing at
 // a time, and checks the exact error message check.ts reports. Run with
 // `pnpm run test`.
 import { test } from 'node:test'
@@ -11,8 +11,6 @@ import { casePathDuplicates, checkRepo } from './check.ts'
 import { pageNameProblem, pagePath } from './types.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
-const CAB = 'words/c/cab.json'
-const THURSDAY = 'words/t/Thursday.json'
 const CAB_PAGE = 'cantonese/的士_noun_ppppppp1.json'
 const THURSDAY_PAGE = 'cantonese/星期四_noun_ppppppp3.json'
 const CAB_PAGE_2 = 'cantonese/車頭_noun_ppppppp2.json'
@@ -27,43 +25,23 @@ function checkWith(change: (files: Record<string, string>) => void): string[] {
   return checkRepo(writeTree(files))
 }
 
-/** The page-form of a row's text: pages write "／" where a row has "/". */
-const pageForm = (text: string): string => text.replaceAll('/', '／')
-
-/** Parses CAB, lets `edit` mutate the object, writes it back (use `editCabRaw` to leave the pages' copies alone). */
-function editCabRaw(edit: (cab: any) => void): (files: Record<string, string>) => void {
+/**
+ * Lets `edit` change the two cab pages' English entries as `{ rows }` (row 0 on the 的士 page, row 1 on the 車頭
+ * page; `example` is the entry's first sentence), then writes their meaning and note back.
+ */
+function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, string>) => void {
   return files => {
-    const cab = JSON.parse(files[CAB])
-    edit(cab)
-    files[CAB] = JSON.stringify(cab, null, 2) + '\n'
-  }
-}
-
-/** Like `editCabRaw`, then copies each CAB row's word, meaning, note and register onto the page entry with its id, so the edit changes the row and the page together. */
-function editCab(edit: (cab: any) => void): (files: Record<string, string>) => void {
-  return files => {
-    editCabRaw(edit)(files)
-    const cab = JSON.parse(files[CAB])
-    for (const path of [CAB_PAGE, CAB_PAGE_2]) {
-      const page = JSON.parse(files[path])
-      for (const entry of page.english) {
-        const row = cab.rows.find((candidate: any) => candidate.id === entry.id)
-        if (!row) continue
-        entry.word = cab.term
-        entry.meaning = row.meaning
-        entry.note = row.note
-        // The page's sentence keeps its id when the row's text is copied over it.
-        if (row.example) {
-          const [first] = entry.exampleSentences
-          entry.exampleSentences = [
-            { id: first?.id ?? 'sssssss1', ...row.example, source: first?.source ?? { by: 'gpt-5.6-luna' } },
-          ]
-        }
-        if (row.register === undefined) delete entry.register
-        else entry.register = row.register
-      }
-      files[path] = JSON.stringify(page, null, 2) + '\n'
-    }
+    const pages = [CAB_PAGE, CAB_PAGE_2].map(path => JSON.parse(files[path]))
+    const rows = pages.map(page => {
+      const entry = page.english[0]
+      return { meaning: entry.meaning, note: entry.note, example: entry.exampleSentences[0] }
+    })
+    edit({ rows })
+    pages.forEach((page, i) => {
+      page.english[0].meaning = rows[i].meaning
+      page.english[0].note = rows[i].note
+      files[[CAB_PAGE, CAB_PAGE_2][i]] = JSON.stringify(page, null, 2) + '\n'
+    })
   }
 }
 
@@ -96,43 +74,23 @@ function editLookup(edit: (lookup: any) => void): (files: Record<string, string>
   }
 }
 
-/**
- * Puts the English row `id` (found in one of the word files in `files`) on a page, as a conversion would, so a
- * test that adds a row stays valid: the entry is added to the page with the row's characters, part of speech and
- * reading, or to a new page (id "q" plus the rest of the row id) when there is none. The lookup maps the row to it.
- */
-function mapRowToPage(files: Record<string, string>, id: string): void {
-  const path = Object.keys(files).find(
-    key => key.startsWith('words/') && JSON.parse(files[key]).rows.some((row: any) => row.id === id),
-  )!
-  const word = JSON.parse(files[path])
-  const row = word.rows.find((candidate: any) => candidate.id === id)
-  const entry: any = { id, word: word.term, meaning: row.meaning, exampleSentences: [] }
-  if (row.register !== undefined) entry.register = row.register
-  entry.note = row.note
-  const traditional = pageForm(row.traditional)
-  const partOfSpeech = pageForm(row.partOfSpeech)
-  const jyutping = pageForm(row.jyutping)
-  const existing = Object.keys(files).find(key => {
-    if (!key.startsWith('cantonese/')) return false
-    const page = JSON.parse(files[key])
-    return page.traditional === traditional && page.partOfSpeech === partOfSpeech && page.jyutping === jyutping
-  })
-  const page = existing
-    ? JSON.parse(files[existing])
-    : {
-        id: `q${id.slice(1)}`,
-        partOfSpeech,
-        traditional,
-        jyutping,
-        english: [],
-      }
-  page.english.push(entry)
-  files[existing ?? pagePath(traditional, partOfSpeech, page.id)] = JSON.stringify(page, null, 2) + '\n'
-  const pageId: string = page.id
+/** Adds a page holding one English entry for `term` (with `row`'s id, meaning, note and reading), mapped in the lookup. */
+function addEntryPage(
+  files: Record<string, string>,
+  term: string,
+  row: { id: string; partOfSpeech: string; meaning: string; traditional: string; jyutping: string; note: string },
+): void {
+  const page = {
+    id: `q${row.id.slice(1)}`,
+    partOfSpeech: row.partOfSpeech,
+    traditional: row.traditional,
+    jyutping: row.jyutping,
+    english: [{ id: row.id, word: term, meaning: row.meaning, note: row.note, exampleSentences: [] }],
+  }
+  files[pagePath(row.traditional, row.partOfSpeech, page.id)] = JSON.stringify(page, null, 2) + '\n'
   editLookup(lookup => {
-    lookup[id] = pageId
-    lookup[pageId] = pageId
+    lookup[row.id] = page.id
+    lookup[page.id] = page.id
   })(files)
 }
 
@@ -166,197 +124,14 @@ test("every fixture file is already in Prettier's canonical layout", async () =>
   }
 })
 
-test('invalid JSON', () => {
-  assert.deepEqual(
-    checkWith(files => {
-      files[CAB] = '{ nope'
-    }),
-    [`${CAB}: invalid JSON`],
-  )
-})
-
-test('unknown field on a row', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        cab.rows[0].color = 'red'
-      }),
-    ),
-    [`${CAB}: /rows/0 must NOT have additional properties "color"`],
-  )
-})
-
-test('unknown field on the word', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        cab.extra = 1
-      }),
-    ),
-    [`${CAB}: (root) must NOT have additional properties "extra"`],
-  )
-})
-
-// A blank term must not reach `wordPath(term)` — chunk 1 guarded this with
-// `if (!isFilled(json.term)) continue`; a version that only checked
-// `typeof json.term === 'string'` would pass `''` through to
-// `term[0].toLowerCase()` and throw instead of reporting the schema error.
-test('blank term ("")', () => {
-  assert.deepEqual(
-    checkWith(
-      editCabRaw(cab => {
-        cab.term = ''
-      }),
-    ),
-    [`${CAB}: /term must match pattern "\\S"`],
-  )
-})
-
-test('blank term (whitespace only)', () => {
-  assert.deepEqual(
-    checkWith(
-      editCabRaw(cab => {
-        cab.term = ' '
-      }),
-    ),
-    [`${CAB}: /term must match pattern "\\S"`],
-  )
-})
-
-test('missing required field', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        delete cab.rows[1].note
-      }),
-    ),
-    [`${CAB}: /rows/1 must have required property 'note'`],
-  )
-})
-
-test('empty required field', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        cab.rows[0].jyutping = ' '
-      }),
-    ),
-    [`${CAB}: /rows/0/jyutping must match pattern "\\S"`],
-  )
-})
-
-test('empty register', () => {
-  assert.deepEqual(
-    checkWith(
-      editCabRaw(cab => {
-        cab.rows[1].register = ''
-      }),
-    ),
-    [`${CAB}: /rows/1/register must match pattern "\\S"`],
-  )
-})
-
-test('example missing a field', () => {
-  assert.deepEqual(
-    checkWith(
-      editCabRaw(cab => {
-        delete cab.rows[0].example.jyutping
-      }),
-    ),
-    [`${CAB}: /rows/0/example must have required property 'jyutping'`],
-  )
-})
-
-test('bad id shape', () => {
-  assert.deepEqual(
-    checkWith(files => {
-      editCab(cab => {
-        cab.rows[0].id = 'ABC'
-      })(files)
-      editFrequency(freq => {
-        freq.rows.ABC = freq.rows.aaaaaaa1
-        delete freq.rows.aaaaaaa1
-      })(files)
-    }),
-    [`${CAB}: /rows/0/id must match pattern "^[a-z0-9]{8}$"`],
-  )
-})
-
-test('duplicate id across files', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        cab.rows[1].id = 'bbbbbbb1'
-      }),
-    ),
-    [
-      `duplicate id "bbbbbbb1" in ${CAB} and ${THURSDAY}`,
-      `${CAB}: meaning "noun · taxi" has rows with different meaningShare (80, 100)`,
-    ],
-  )
-})
-
-test('file name does not match term', () => {
-  assert.deepEqual(
-    checkWith(files => {
-      files['words/c/taxi.json'] = files[CAB]
-      delete files[CAB]
-    }),
-    ['words/c/taxi.json: file name does not match term "cab" (expected words/c/cab.json)'],
-  )
-})
-
-// words/t/thursday.json and words/t/Thursday.json are the same file on macOS's
-// case-insensitive disk, so the clash is staged under a third name. That is also
-// why the rule exists: such a pair would silently overwrite itself on a Mac clone.
-test('terms that differ only by case', () => {
-  const errors = checkWith(files => {
-    files['words/t/thursday-copy.json'] = files[THURSDAY].replace('"Thursday"', '"thursday"').replace(
-      'bbbbbbb1',
-      'bbbbbbb2',
-    )
-    mapRowToPage(files, 'bbbbbbb2')
-    editFrequency(freq => {
-      freq.rows.bbbbbbb2 = { meaningShare: 100, share: 100, order: 0 }
-      freq.words.thursday = 901
-    })(files)
-  })
-  assert.deepEqual(errors, [
-    'words/t/thursday-copy.json: file name does not match term "thursday" (expected words/t/thursday.json)',
-    `words/t/thursday-copy.json: term "thursday" duplicates ${THURSDAY}`,
-  ])
-})
-
-test('empty rows', () => {
-  assert.deepEqual(
-    checkWith(
-      editCab(cab => {
-        cab.rows = []
-      }),
-    ),
-    [`${CAB}: /rows must NOT have fewer than 1 items`],
-  )
-})
-
-test('row id missing from frequency.json', () => {
-  assert.deepEqual(
-    checkWith(
-      editFrequency(freq => {
-        delete freq.rows.aaaaaaa2
-      }),
-    ),
-    [`frequency.json: no entry for id "aaaaaaa2" (${CAB})`],
-  )
-})
-
-test('frequency.json entry for an id in no word file', () => {
+test('frequency.json entry for an id in no page entry', () => {
   assert.deepEqual(
     checkWith(
       editFrequency(freq => {
         freq.rows.zzzzzzz9 = { meaningShare: 1, share: 1, order: 0 }
       }),
     ),
-    ['frequency.json: id "zzzzzzz9" is in no page entry or word file'],
+    ['frequency.json: id "zzzzzzz9" is in no page entry'],
   )
 })
 
@@ -382,25 +157,14 @@ test('bad share value', () => {
   )
 })
 
-test('word missing from frequency.json', () => {
-  assert.deepEqual(
-    checkWith(
-      editFrequency(freq => {
-        delete freq.words.cab
-      }),
-    ),
-    [`frequency.json: no rank for "cab" (${CAB})`],
-  )
-})
-
-test('frequency.json rank for a term with no word file', () => {
+test("frequency.json rank for a term that is no page entry's word", () => {
   assert.deepEqual(
     checkWith(
       editFrequency(freq => {
         freq.words.bus = 5
       }),
     ),
-    [`frequency.json: "bus" is no page entry's word and has no word file`],
+    [`frequency.json: "bus" is no page entry's word`],
   )
 })
 
@@ -412,17 +176,6 @@ test('bad rank', () => {
       }),
     ),
     ['frequency.json: /words/cab must be >= 1'],
-  )
-})
-
-test('rows of one meaning disagree on meaningShare', () => {
-  assert.deepEqual(
-    checkWith(
-      editFrequency(freq => {
-        freq.rows.aaaaaaa2.meaningShare = 50
-      }),
-    ),
-    [`${CAB}: meaning "noun · taxi" has rows with different meaningShare (80, 50)`],
   )
 })
 
@@ -444,14 +197,14 @@ test('missing aliases.json', () => {
   )
 })
 
-test('aliases.json key with no word file', () => {
+test("aliases.json key that is no page entry's word", () => {
   assert.deepEqual(
     checkWith(files => {
       const aliases = JSON.parse(files['aliases.json'])
       aliases.bus = ['taxi-like-thing']
       files['aliases.json'] = JSON.stringify(aliases, null, 2) + '\n'
     }),
-    [`aliases.json: "bus" is no page entry's word and has no word file`],
+    [`aliases.json: "bus" is no page entry's word`],
   )
 })
 
@@ -726,69 +479,6 @@ test('pictures.json page listing one Pexels photo twice', () => {
 
 // "constructor" is an inherited property of every plain object, so `term in
 // frequency.json.words` sees it even with no own entry. Object.hasOwn is what makes this fail.
-test('missing frequency.json rank for a word named after a built-in property', () => {
-  assert.deepEqual(
-    checkWith(files => {
-      files['words/c/constructor.json'] = `{
-  "term": "constructor",
-  "rows": [
-    {
-      "id": "ccccccc1",
-      "partOfSpeech": "noun",
-      "meaning": "the function that builds an object",
-      "traditional": "建構函式",
-      "jyutping": "gin3 kau3 haam4 sik1",
-      "note": "Borrowed technical term used in programming contexts."
-    }
-  ]
-}
-`
-      mapRowToPage(files, 'ccccccc1')
-      editFrequency(freq => {
-        freq.rows.ccccccc1 = { meaningShare: 100, share: 100, order: 0 }
-      })(files)
-    }),
-    ['frequency.json: no rank for "constructor" (words/c/constructor.json)'],
-  )
-})
-
-// "aux" is a reserved device name on Windows (CON, PRN, AUX, NUL, COM1-9,
-// LPT1-9); Git for Windows refuses to check out a path with that base name,
-// so those words are stored with a trailing "_" before the extension.
-function withAuxWord(path: string): (files: Record<string, string>) => void {
-  return files => {
-    files[path] = `{
-  "term": "aux",
-  "rows": [
-    {
-      "id": "ccccccc7",
-      "partOfSpeech": "noun",
-      "meaning": "a helper device or process",
-      "traditional": "輔助",
-      "jyutping": "fu6 zo6",
-      "note": "This is the all-purpose word for something auxiliary or supporting."
-    }
-  ]
-}
-`
-    mapRowToPage(files, 'ccccccc7')
-    editFrequency(freq => {
-      freq.rows.ccccccc7 = { meaningShare: 100, share: 100, order: 0 }
-      freq.words.aux = 999999
-    })(files)
-  }
-}
-
-test('reserved Windows device name stored with a trailing underscore passes', () => {
-  assert.deepEqual(checkWith(withAuxWord('words/a/aux_.json')), [])
-})
-
-test('reserved Windows device name without the trailing underscore fails', () => {
-  assert.deepEqual(checkWith(withAuxWord('words/a/aux.json')), [
-    'words/a/aux.json: file name does not match term "aux" (expected words/a/aux_.json)',
-  ])
-})
-
 test('note that points at a numbered sense', () => {
   for (const [note, pointer] of [
     ['Use this for the formal side of sense 2.', 'sense 2'],
@@ -802,10 +492,7 @@ test('note that points at a numbered sense', () => {
           cab.rows[0].note = note
         }),
       ),
-      [
-        `${CAB}: row "aaaaaaa1" note points at a numbered sense ("${pointer}")`,
-        `${CAB_PAGE}: English entry "cab" note points at a numbered sense ("${pointer}")`,
-      ],
+      [`${CAB_PAGE}: English entry "cab" note points at a numbered sense ("${pointer}")`],
       note,
     )
 })
@@ -817,10 +504,7 @@ test('note that gives a sense number in brackets', () => {
         cab.rows[0].note = 'Use this for a hired car (39) or a taxi ride (40).'
       }),
     ),
-    [
-      `${CAB}: row "aaaaaaa1" note points at a numbered sense ("(39)")`,
-      `${CAB_PAGE}: English entry "cab" note points at a numbered sense ("(39)")`,
-    ],
+    [`${CAB_PAGE}: English entry "cab" note points at a numbered sense ("(39)")`],
   )
 })
 
@@ -855,10 +539,7 @@ test('note that says "slice" on a row not about slices', () => {
         cab.rows[0].note = 'Use this for the colloquial slice of cab.'
       }),
     ),
-    [
-      `${CAB}: row "aaaaaaa1" note says "slice" on a row that is not about slices`,
-      `${CAB_PAGE}: English entry "cab" note says "slice" on a row that is not about slices`,
-    ],
+    [`${CAB_PAGE}: English entry "cab" note says "slice" on a row that is not about slices`],
   )
 })
 
@@ -882,10 +563,7 @@ test('English example with a placeholder letter', () => {
         cab.rows[0].example.english = 'We called a cab for A, not for B.'
       }),
     ),
-    [
-      `${CAB}: row "aaaaaaa1" example.english has a placeholder letter (A, B)`,
-      `${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (A, B)`,
-    ],
+    [`${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (A, B)`],
   )
 })
 
@@ -910,21 +588,14 @@ test('English example letters that are not placeholders', () => {
 test('note may say "slice" when the word itself is about slices', () => {
   assert.deepEqual(
     checkWith(files => {
-      files['words/s/slice.json'] = `{
-  "term": "slice",
-  "rows": [
-    {
-      "id": "ccccccc1",
-      "partOfSpeech": "noun",
-      "meaning": "thin piece",
-      "traditional": "片",
-      "jyutping": "pin3",
-      "note": "This is the all-purpose word for a thin slice of something."
-    }
-  ]
-}
-`
-      mapRowToPage(files, 'ccccccc1')
+      addEntryPage(files, 'slice', {
+        id: 'ccccccc1',
+        partOfSpeech: 'noun',
+        meaning: 'thin piece',
+        traditional: '片',
+        jyutping: 'pin3',
+        note: 'This is the all-purpose word for a thin slice of something.',
+      })
       editFrequency(freq => {
         freq.rows.ccccccc1 = { meaningShare: 100, share: 100, order: 0 }
         freq.words.slice = 3000
@@ -941,10 +612,7 @@ test('note that calls itself part of a meaning', () => {
         cab.rows[0].note = 'Use this for the formal side of the meaning.'
       }),
     ),
-    [
-      `${CAB}: row "aaaaaaa1" note calls itself part of a meaning ("side of the meaning")`,
-      `${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("side of the meaning")`,
-    ],
+    [`${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("side of the meaning")`],
   )
 })
 
@@ -960,10 +628,7 @@ test('note that calls itself part of a meaning, with a describing word in betwee
           cab.rows[0].note = note
         }),
       ),
-      [
-        `${CAB}: row "aaaaaaa1" note calls itself part of a meaning ("${part}")`,
-        `${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("${part}")`,
-      ],
+      [`${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("${part}")`],
       note,
     )
 })
@@ -975,10 +640,7 @@ test('note that points at the generator’s example', () => {
         cab.rows[0].note = 'This is the standard choice for the default example “call a cab”.'
       }),
     ),
-    [
-      `${CAB}: row "aaaaaaa1" note points at the generator's example ("the default example")`,
-      `${CAB_PAGE}: English entry "cab" note points at the generator's example ("the default example")`,
-    ],
+    [`${CAB_PAGE}: English entry "cab" note points at the generator's example ("the default example")`],
   )
 })
 
@@ -998,10 +660,7 @@ test('placeholder letters that look like part of a word', () => {
           cab.rows[0].example.english = english
         }),
       ),
-      [
-        `${CAB}: row "aaaaaaa1" example.english has a placeholder letter (${letter})`,
-        `${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (${letter})`,
-      ],
+      [`${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (${letter})`],
       english,
     )
 })
@@ -1432,27 +1091,6 @@ test('two pages share an id', () => {
   )
 })
 
-test('page id equals an English row id', () => {
-  assert.deepEqual(
-    checkWith(files => {
-      editPage(THURSDAY_PAGE, page => {
-        page.id = 'aaaaaaa1'
-      })(files)
-      editLookup(lookup => {
-        delete lookup.ppppppp3
-        lookup.aaaaaaa1 = 'aaaaaaa1'
-        lookup.bbbbbbb1 = 'aaaaaaa1'
-      })(files)
-    }),
-    [
-      'cantonese/星期四_noun_ppppppp3.json: file name does not match 星期四 noun aaaaaaa1 (expected cantonese/星期四_noun_aaaaaaa1.json)',
-      'cantonese/星期四_noun_ppppppp3.json: page id "aaaaaaa1" is also an English row id (words/c/cab.json)',
-      `${CAB_PAGE}: English entry id "aaaaaaa1" is also a page id`,
-      `pages-by-id.json: English entry "aaaaaaa1" (${CAB_PAGE}) maps to "aaaaaaa1", not to its page "ppppppp1"`,
-    ],
-  )
-})
-
 test('no lookup while pages exist', () => {
   assert.deepEqual(
     checkWith(files => {
@@ -1468,6 +1106,8 @@ test('no pages and no lookup', () => {
       delete files['pages-by-id.json']
       for (const path of [CAB_PAGE, 'cantonese/車頭_noun_ppppppp2.json', THURSDAY_PAGE]) delete files[path]
       files['pictures.json'] = '{}\n'
+      files['frequency.json'] = '{ "rows": {}, "words": {} }\n'
+      files['aliases.json'] = '{}\n'
     }),
     [],
   )
@@ -1481,20 +1121,6 @@ test('lookup that is not an object of 8-character ids', () => {
       }),
     ),
     ['pages-by-id.json: /aaaaaaa2 must match pattern "^[a-z0-9]{8}$"'],
-  )
-})
-
-test('row missing from the lookup', () => {
-  assert.deepEqual(
-    checkWith(
-      editLookup(lookup => {
-        delete lookup.bbbbbbb1
-      }),
-    ),
-    [
-      'pages-by-id.json: row "bbbbbbb1" (words/t/Thursday.json) has no page',
-      `pages-by-id.json: English entry "bbbbbbb1" (${THURSDAY_PAGE}) has no entry`,
-    ],
   )
 })
 
@@ -1577,8 +1203,7 @@ test('placeholder letter in a page example', () => {
   )
 })
 
-// English entries: each English word on a page is an object, and the ones that
-// carry an id are copies of rows in words/ that the check keeps exact.
+// English entries: each English word on a page is an object, and its id (when it has one) is unique.
 test('English entry ids are unique across pages', () => {
   const errors = checkWith(files => {
     editPage(CAB_PAGE, page => {
@@ -1618,10 +1243,7 @@ test('English entry id missing from the lookup', () => {
         delete lookup.aaaaaaa1
       }),
     ),
-    [
-      `pages-by-id.json: row "aaaaaaa1" (${CAB}) has no page`,
-      `pages-by-id.json: English entry "aaaaaaa1" (${CAB_PAGE}) has no entry`,
-    ],
+    [`pages-by-id.json: English entry "aaaaaaa1" (${CAB_PAGE}) has no entry`],
   )
 })
 
@@ -1699,18 +1321,7 @@ test('an English word written as a bare string is refused by the schema', () => 
   )
 })
 
-test('a page may drop one of its entries while the row stays in words/', () => {
-  assert.deepEqual(
-    checkWith(
-      editPage(CAB_PAGE, page => {
-        page.english = [{ word: 'taxi', meaning: 'taxi', exampleSentences: [] }]
-      }),
-    ),
-    [],
-  )
-})
-
-test('a page-only word needs no word file: its entry id, rank and alias are accepted', () => {
+test('a word added on a page: its entry id, rank and alias are accepted', () => {
   assert.deepEqual(
     checkWith(files => {
       const page = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json'])
