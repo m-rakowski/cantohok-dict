@@ -7,7 +7,7 @@
 // - A line lives in the file named by the first two hex digits of sha1(id), so adding or removing
 //   a sentence never moves another; inside a file, lines are sorted by id (Tatoeba numerically).
 // - An id appears once per source.
-// - A generated or written reading (jyutpingBy "picker", "tojyutping" or "writer") has one syllable per Han character
+// - A generated reading (jyutpingBy "picker" or "tojyutping") has one syllable per Han character
 //   in the text, plus one for each lowercase letter-and-tone run the text itself contains (a
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
@@ -103,7 +103,7 @@ export function lineFile(source: CorpusSource, id: string): string {
   return `${source}/${createHash('sha1').update(id, 'utf8').digest('hex').slice(0, 2)}.jsonl`
 }
 
-function compareIds(source: CorpusSource, a: string, b: string): number {
+export function compareIds(source: CorpusSource, a: string, b: string): number {
   if (source === 'tatoeba') return Number(a) - Number(b)
   return a < b ? -1 : a > b ? 1 : 0
 }
@@ -122,6 +122,9 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
       ? null
       : `jyutping is not its words' readings with the sentence's marks ("${expected}")`
   }
+  // A written reading reads Latin aloud as its writer heard it (Uber is jau1 baa4): only its syllables are checked,
+  // against syllables.txt, by the page check.
+  if (line.jyutpingBy === 'writer') return null
   const expected = (line.text.match(HAN) ?? []).length + (line.text.match(TONED) ?? []).length
   const found = (line.jyutping.match(TONED) ?? []).length
   return found === expected

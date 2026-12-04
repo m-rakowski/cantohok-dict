@@ -302,18 +302,16 @@ test('a Hambaanglaang line keeps its gloss and may add one machine translation, 
   )
 })
 
-test('a sentence written for the dictionary is a cantohok line, its reading counted like a generated one', () => {
+test('a written reading may read Latin aloud: its syllables are not counted against the characters', () => {
   assert.deepEqual(
     checkWith(files => {
-      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), jyutping: 'ngo5 bun1 lei4。' })
+      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), text: '我搭Uber。', jyutping: 'ngo5 daap3 jau1 baa4。' })
     }),
-    [
-      'corpus/cantohok/c0.jsonl:1: jyutping has 3 syllables for 11 (one per Han character, plus each toned Latin run in the text)',
-    ],
+    [],
   )
 })
 
-test("a cantohok line names its writer from the page schema's list", () => {
+test('a cantohok line names its writer from the list of writers', () => {
   assert.deepEqual(
     checkWith(files => {
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
@@ -322,12 +320,6 @@ test("a cantohok line names its writer from the page schema's list", () => {
       'corpus/cantohok/c0.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
     ],
   )
-})
-
-test("the cantohok schema's writers are the page schema's writers", async () => {
-  const page = (await import('../schema/page.schema.json', { with: { type: 'json' } })).default
-  const cantohok = (await import('../schema/corpus-cantohok.schema.json', { with: { type: 'json' } })).default
-  assert.deepEqual(cantohok.$defs.writer.enum, page.$defs.writer.enum)
 })
 
 const CUT = [

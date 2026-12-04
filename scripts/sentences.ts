@@ -103,3 +103,104 @@ export function resolvePage(page: PointerPage, index: CorpusIndex): { page: Page
   }))
   return { page: { ...page, english }, missing }
 }
+
+/** A fix to a corpus line that a page's sentence carries: a reading, or an English, that the line lacks. */
+export interface LineChange {
+  corpus: CorpusSource
+  line: string
+  jyutping?: string
+  english?: { by: string; text: string }
+}
+
+type PageInput = Omit<PageFile, 'english'> & {
+  english: (Omit<EnglishEntry, 'exampleSentences'> & { exampleSentences: (Example | Pointer)[] })[]
+}
+
+const isPointer = (sentence: Example | Pointer): sentence is Pointer => 'corpus' in sentence && 'line' in sentence
+
+/** Who wrote a sentence's English, as its line stores it. */
+function englishWriter(sentence: Example, corpus: CorpusSource): string {
+  const source = sentence.source
+  const writer = source && 'by' in source ? (source.englishBy ?? source.by) : (source?.englishBy ?? 'machine')
+  return corpus !== 'cantohok' && writer === MACHINE_ENGLISH_WRITER ? 'machine' : writer
+}
+
+/** The change that brings a line to what the sentence says, or null when they agree. */
+function changeFor(sentence: Example, corpus: CorpusSource, lineId: string, index: CorpusIndex): LineChange | null {
+  const resolved = resolveExample({ id: sentence.id ?? '', corpus, line: lineId }, index)
+  if (!resolved) return null
+  const change: LineChange = { corpus, line: lineId }
+  if (resolved.jyutping !== sentence.jyutping) change.jyutping = sentence.jyutping
+  const line = index.byKey.get(lineKey(corpus, lineId))
+  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by
+  // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.
+  const source = sentence.source
+  const ownEnglish = source !== undefined && 'corpus' in source && source.englishBy === undefined
+  const writer = ownEnglish && lineWriter !== undefined ? lineWriter : englishWriter(sentence, corpus)
+  if (resolved.english !== sentence.english || lineWriter !== writer)
+    change.english = { by: writer, text: sentence.english }
+  return change.jyutping === undefined && change.english === undefined ? null : change
+}
+
+const sameSentence = (sentence: Example, key: string, index: CorpusIndex): boolean => {
+  const [corpus, ...rest] = key.split(':')
+  const resolved = resolveExample({ id: '', corpus: corpus as CorpusSource, line: rest.join(':') }, index)
+  return resolved?.jyutping === sentence.jyutping && resolved?.english === sentence.english
+}
+
+/**
+ * A page whose sentences are written out, as pointers: each sentence that is already a corpus line (by the pointer
+ * the page had for its id, by the line it says it was copied from, or by its text) points there, and any other
+ * becomes a new cantohok line named by its id. A sentence that says something its line does not is a change to that
+ * line, returned for the caller to apply (a line is one sentence everywhere it is shown). `previous` is the page as
+ * stored, for the pointers its sentence ids had. New lines are added to `index`, so a later page can point at them.
+ */
+export function toPointerPage(
+  page: PageInput,
+  index: CorpusIndex,
+  previous?: PointerPage,
+): { page: PointerPage; newLines: (CorpusLine & { jyutpingBy: 'writer' })[]; changes: LineChange[] } {
+  const before = new Map(previous?.english.flatMap(entry => entry.exampleSentences.map(p => [p.id, p] as const)) ?? [])
+  const newLines: (CorpusLine & { jyutpingBy: 'writer' })[] = []
+  const changes: LineChange[] = []
+  const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
+    const change = changeFor(sentence, corpus, line, index)
+    if (change) changes.push(change)
+    return { id: sentence.id as string, corpus, line }
+  }
+  const pointerFor = (sentence: Example | Pointer): Pointer => {
+    if (isPointer(sentence)) return sentence
+    const had = sentence.id === undefined ? undefined : before.get(sentence.id)
+    if (had && index.byKey.get(lineKey(had.corpus, had.line))?.text === sentence.traditional)
+      return point(sentence, had.corpus, had.line)
+    const source = sentence.source
+    if (
+      source &&
+      'corpus' in source &&
+      index.byKey.get(lineKey(source.corpus, source.line))?.text === sentence.traditional
+    )
+      return point(sentence, source.corpus as CorpusSource, source.line)
+    const keys = index.byText.get(sentence.traditional) ?? []
+    const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
+    if (hit) {
+      const [corpus, ...line] = hit.split(':')
+      return { id: sentence.id as string, corpus: corpus as CorpusSource, line: line.join(':') }
+    }
+    const by = source && 'by' in source ? source.by : 'contributor'
+    const line = {
+      by,
+      english: [{ by: englishWriter(sentence, 'cantohok'), text: sentence.english }],
+      id: sentence.id as string,
+      jyutping: sentence.jyutping,
+      jyutpingBy: 'writer' as const,
+      text: sentence.traditional,
+    }
+    newLines.push(line)
+    const key = lineKey('cantohok', line.id)
+    index.byKey.set(key, line)
+    index.byText.set(line.text, [...(index.byText.get(line.text) ?? []), key])
+    return { id: line.id, corpus: 'cantohok', line: line.id }
+  }
+  const english = page.english.map(entry => ({ ...entry, exampleSentences: entry.exampleSentences.map(pointerFor) }))
+  return { page: { ...page, english }, newLines, changes }
+}

@@ -1,6 +1,7 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
-import { readCorpusIndex, resolveExample, resolvePage, type PointerPage } from './sentences.ts'
+import { readCorpusIndex, resolveExample, resolvePage, toPointerPage, type PointerPage } from './sentences.ts'
+import type { PageFile } from './types.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
 const index = () => readCorpusIndex(writeTree(validFixture()))
@@ -75,4 +76,108 @@ test('a pointer to a missing line resolves to nothing, and the page names it', (
 
 test('the index finds a line by its text', () => {
   assert.deepEqual(index().byText.get('我搬嚟香港之前去過日本。'), ['cantohok:dma35t3g'])
+})
+
+const pageWith = (sentences: unknown[]): PageFile =>
+  ({
+    id: 'ppppppp9',
+    traditional: '過',
+    partOfSpeech: 'verb',
+    jyutping: 'gwo3',
+    english: [{ word: 'had', meaning: 'past perfect auxiliary', exampleSentences: sentences }],
+  }) as PageFile
+
+const LUNA_SENTENCE = {
+  id: 'dma35t3g',
+  traditional: '我搬嚟香港之前去過日本。',
+  jyutping: 'ngo5 bun1 lei4 hoeng1 gong2 zi1 cin4 heoi3 gwo3 jat6 bun2。',
+  english: 'Before I moved to Hong Kong, I had been to Japan.',
+  source: { by: 'gpt-5.6-luna' },
+}
+
+test('a written sentence already in the corpus becomes a pointer to its line, with nothing new', () => {
+  assert.deepEqual(toPointerPage(pageWith([LUNA_SENTENCE]), index()), {
+    page: pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]),
+    newLines: [],
+    changes: [],
+  })
+})
+
+test('a new written sentence becomes a cantohok line named by its id', () => {
+  const sentence = {
+    id: 'nnnnnnn1',
+    traditional: '你可能有聽過。',
+    jyutping: 'nei5 ho2 nang4 jau5 ting1 gwo3。',
+    english: 'You might have heard of it.',
+    source: { by: 'contributor' },
+  }
+  assert.deepEqual(toPointerPage(pageWith([sentence]), index()), {
+    page: pageWith([{ id: 'nnnnnnn1', corpus: 'cantohok', line: 'nnnnnnn1' }]),
+    newLines: [
+      {
+        by: 'contributor',
+        english: [{ by: 'contributor', text: 'You might have heard of it.' }],
+        id: 'nnnnnnn1',
+        jyutping: 'nei5 ho2 nang4 jau5 ting1 gwo3。',
+        jyutpingBy: 'writer',
+        text: '你可能有聽過。',
+      },
+    ],
+    changes: [],
+  })
+})
+
+test('a copied sentence points at its line; a reading the line lacks is a change to that line', () => {
+  const copied = {
+    id: 'ccccccc1',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？',
+    english: 'Where are my dragons?',
+    source: { corpus: 'tatoeba', line: '1792543' },
+  }
+  assert.deepEqual(toPointerPage(pageWith([copied]), index()), {
+    page: pageWith([{ id: 'ccccccc1', corpus: 'tatoeba', line: '1792543' }]),
+    newLines: [],
+    changes: [{ corpus: 'tatoeba', line: '1792543', jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？' }],
+  })
+})
+
+test('a written sentence that is a corpus line word for word points at that line', () => {
+  const written = {
+    id: 'wwwwwww1',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3？',
+    english: 'Where are my dragons?',
+    source: { by: 'gpt-5.6-luna' },
+  }
+  assert.deepEqual(
+    toPointerPage(pageWith([written]), index()).page,
+    pageWith([{ id: 'wwwwwww1', corpus: 'tatoeba', line: '1792543' }]),
+  )
+})
+
+test('editing the English of a sentence a page already points at changes its line, wherever it is shown', () => {
+  const previous = pageWith([{ id: 'yyyyyyy1', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
+  const edited = {
+    ...LUNA_SENTENCE,
+    id: 'yyyyyyy1',
+    english: 'I had been to Japan before I moved to Hong Kong.',
+    source: { by: 'gpt-5.6-luna', englishBy: 'contributor' },
+  }
+  assert.deepEqual(toPointerPage(pageWith([edited]), index(), previous), {
+    page: previous,
+    newLines: [],
+    changes: [
+      {
+        corpus: 'cantohok',
+        line: 'dma35t3g',
+        english: { by: 'contributor', text: 'I had been to Japan before I moved to Hong Kong.' },
+      },
+    ],
+  })
+})
+
+test('a pointer already on the page is kept as it is', () => {
+  const pointer = { id: 'aaaaaaa5', corpus: 'tatoeba', line: '1792543' }
+  assert.deepEqual(toPointerPage(pageWith([pointer]), index()).page, pageWith([pointer]))
 })

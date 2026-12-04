@@ -13,6 +13,7 @@ import { join } from 'node:path'
 import { stringify } from 'csv-stringify/sync'
 import { checkRepo } from './check.ts'
 import { listPageFiles } from './repo.ts'
+import { readCorpusIndex, resolvePage, type PointerPage } from './sentences.ts'
 import { BOM, flat, plecoEntry, plecoHeader, plecoSentence } from './pleco-format.ts'
 import type { AliasesFile, Example, FrequencyFile, PageFile, Row, SentenceSource } from './types.ts'
 
@@ -27,8 +28,9 @@ export function loadValidRepo(root: string): Repo {
   const errors = checkRepo(root)
   if (errors.length) throw new Error(`the repo has problems:\n${errors.join('\n')}`)
   const read = (path: string) => JSON.parse(readFileSync(join(root, path), 'utf8'))
+  const index = readCorpusIndex(root)
   return {
-    pages: listPageFiles(root).map(path => read(path) as PageFile),
+    pages: listPageFiles(root).map(path => resolvePage(read(path) as PointerPage, index).page),
     frequency: read('frequency.json') as FrequencyFile,
     aliases: read('aliases.json') as AliasesFile,
   }

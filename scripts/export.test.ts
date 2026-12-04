@@ -4,7 +4,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { loadValidRepo, toAliasesCsv, toCsv, toJsonl, toPleco } from './export.ts'
-import { validFixture, writeTree } from './test-helpers.ts'
+import { readResolvedPage, storeAllPages, storeResolvedPage, validFixture, writeTree } from './test-helpers.ts'
 
 /** Changes the note on Thursday's page entry. */
 function changeThursdayNote(files: Record<string, string>, from: string, to: string): void {
@@ -12,7 +12,7 @@ function changeThursdayNote(files: Record<string, string>, from: string, to: str
   files[path] = files[path].replace(from, to)
 }
 
-const repo = () => loadValidRepo(writeTree(validFixture()))
+const repo = () => loadValidRepo(writeTree(storeAllPages(validFixture())))
 
 test('loadValidRepo refuses an invalid repo', () => {
   const files = validFixture()
@@ -36,14 +36,14 @@ test('toCsv: BOM, header, rank order, quoting', () => {
 test('toCsv quotes commas, quotes and newlines', () => {
   const files = validFixture()
   changeThursdayNote(files, '"This is the all-purpose word for Thursday."', '"Say \\"Thursday\\", then stop."')
-  const csv = toCsv(loadValidRepo(writeTree(files)))
+  const csv = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
   assert.match(csv, /,"Say ""Thursday"", then stop\.",/)
 })
 
 test('toCsv quotes a newline inside a note', () => {
   const files = validFixture()
   changeThursdayNote(files, '"This is the all-purpose word for Thursday."', '"Line one.\\nLine two."')
-  const csv = toCsv(loadValidRepo(writeTree(files)))
+  const csv = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
   assert.match(csv, /,"Line one\.\nLine two\.",/)
 })
 
@@ -126,7 +126,7 @@ test('toPleco flattens a tab inside a note to a space', () => {
     '"This is the all-purpose word for Thursday."',
     '"This is the all-purpose\\tword for Thursday."',
   )
-  const pleco = toPleco(loadValidRepo(writeTree(files)))
+  const pleco = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
   const thursdayLine = pleco.slice(1).split('\n')[0]
   assert.equal(thursdayLine.split('\t').length, 2, "the note's tab must not add a second tab to the line")
   assert.match(thursdayLine, /This is the all-purpose word for Thursday\./)
@@ -200,7 +200,7 @@ function pagesFixture(): Record<string, string> {
   return files
 }
 
-const pagesRepo = () => loadValidRepo(writeTree(pagesFixture()))
+const pagesRepo = () => loadValidRepo(writeTree(storeAllPages(pagesFixture())))
 
 test('toJsonl reads the pages: order, id-less entries, fallbacks and the example rule', () => {
   const lines = toJsonl(pagesRepo())
@@ -332,7 +332,7 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
     ex('After he died, a cab came.', '的死咗之後嚟咗架的士。', 'dik1 si2 zo2 zi1 hau6 lai4 zo2 gaa3 dik1 si2'),
   )
   files[path] = JSON.stringify(page, null, 2) + '\n'
-  const cab = toPleco(loadValidRepo(writeTree(files)))
+  const cab = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith(`cab\t${B('的士')}`))
   assert.equal(
@@ -360,7 +360,7 @@ test('toCsv shows the first sentence of the entry, and none for an entry with no
   page.english[0].exampleSentences = [first, other]
   page.english.push({ word: 'off', meaning: 'taxi', exampleSentences: [] })
   files[path] = JSON.stringify(page, null, 2) + '\n'
-  const rows = toCsv(loadValidRepo(writeTree(files))).split('\n')
+  const rows = toCsv(loadValidRepo(writeTree(storeAllPages(files)))).split('\n')
   const cab = rows.find(line => line.startsWith('aaaaaaa1,'))
   assert.equal(
     cab,
@@ -374,11 +374,9 @@ test("the exports name a copied sentence's corpus line, and who wrote its Englis
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
-  const sentence = page.english[0].exampleSentences[0]
-  sentence.traditional = '但係個，你個唇膏比較淺色，深et1et1少少，我覺得可以。'
-  sentence.source = { corpus: 'hkcancor', line: '5a5bd02187dbff6a', englishBy: 'gpt-5.6-luna' }
+  page.english[0].exampleSentences[0] = { id: 'sssssss1', corpus: 'hkcancor', line: '5a5bd02187dbff6a' }
   files[path] = JSON.stringify(page, null, 2) + '\n'
-  const repo = loadValidRepo(writeTree(files))
+  const repo = loadValidRepo(writeTree(storeAllPages(files)))
   const cab = toCsv(repo)
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
@@ -393,10 +391,10 @@ test("the exports name a copied sentence's corpus line, and who wrote its Englis
 test("the csv names who rewrote a written sentence's English", () => {
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
-  const page = JSON.parse(files[path])
+  const page = readResolvedPage(files, path)
   page.english[0].exampleSentences[0].source = { by: 'gpt-5.6-luna', englishBy: 'claude-opus-5.5' }
-  files[path] = JSON.stringify(page, null, 2) + '\n'
-  const cab = toCsv(loadValidRepo(writeTree(files)))
+  storeResolvedPage(files, path, page)
+  const cab = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
   assert.ok(cab?.endsWith(',gpt-5.6-luna; English by claude-opus-5.5'), cab)
@@ -419,7 +417,7 @@ test('the English exports leave out an entry with no English word', () => {
   const lookup = JSON.parse(files['pages-by-id.json'])
   lookup.ppppppp9 = 'ppppppp9'
   files['pages-by-id.json'] = JSON.stringify(lookup, null, 2) + '\n'
-  const withPage = loadValidRepo(writeTree(files))
+  const withPage = loadValidRepo(writeTree(storeAllPages(files)))
   assert.equal(toCsv(withPage), toCsv(repo()))
   assert.equal(toJsonl(withPage), toJsonl(repo()))
   assert.equal(toPleco(withPage), toPleco(repo()))
@@ -433,7 +431,7 @@ test('toPleco bolds the first run that sounds like the word when characters and 
   // "Uber" is read as two syllables: 4 Chinese characters, 6 syllables, so positions cannot be lined up.
   page.english[0].exampleSentences = [ex('I took an Uber taxi.', '我搭Uber的士。', 'ngo5 daap3 jau1 baa4 dik1 si2')]
   files[path] = JSON.stringify(page, null, 2) + '\n'
-  const cab = toPleco(loadValidRepo(writeTree(files)))
+  const cab = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith(`cab\t${B('的士')}`))
   assert.ok(cab?.includes(`我搭Uber${B('的士')}。\u{EAB1}ngo⁵ daap³ jau¹ baa⁴ ${B('dik¹ si²')}\u{EAB1}`), cab)
