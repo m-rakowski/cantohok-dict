@@ -181,3 +181,22 @@ test('a pointer already on the page is kept as it is', () => {
   const pointer = { id: 'aaaaaaa5', corpus: 'tatoeba', line: '1792543' }
   assert.deepEqual(toPointerPage(pageWith([pointer]), index()).page, pageWith([pointer]))
 })
+
+test("a written sentence that names no source is a contributor's, English included", () => {
+  const sentence = {
+    id: 'nnnnnnn2',
+    traditional: '食咗飯未？',
+    jyutping: 'sik6 zo2 faan6 mei6？',
+    english: 'Have you eaten?',
+  }
+  assert.deepEqual(toPointerPage(pageWith([sentence]), index()).newLines, [
+    {
+      by: 'contributor',
+      english: [{ by: 'contributor', text: 'Have you eaten?' }],
+      id: 'nnnnnnn2',
+      jyutping: 'sik6 zo2 faan6 mei6？',
+      jyutpingBy: 'writer',
+      text: '食咗飯未？',
+    },
+  ])
+})

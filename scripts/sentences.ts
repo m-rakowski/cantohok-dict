@@ -121,7 +121,8 @@ const isPointer = (sentence: Example | Pointer): sentence is Pointer => 'corpus'
 /** Who wrote a sentence's English, as its line stores it. */
 function englishWriter(sentence: Example, corpus: CorpusSource): string {
   const source = sentence.source
-  const writer = source && 'by' in source ? (source.englishBy ?? source.by) : (source?.englishBy ?? 'machine')
+  if (!source) return 'contributor'
+  const writer = 'by' in source ? (source.englishBy ?? source.by) : (source.englishBy ?? 'machine')
   return corpus !== 'cantohok' && writer === MACHINE_ENGLISH_WRITER ? 'machine' : writer
 }
 
