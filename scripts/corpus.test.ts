@@ -6,6 +6,7 @@ import { validFixture, writeTree } from './test-helpers.ts'
 const TATOEBA = 'corpus/tatoeba/08.jsonl'
 const HKCANCOR = 'corpus/hkcancor/49.jsonl'
 const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
+const CANTOHOK = 'corpus/cantohok/c0.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -265,7 +266,7 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
       files[TATOEBA] = line({ ...parse(files, TATOEBA), english: [] })
     }),
     [
-      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice)',
+      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok)',
       'corpus/tatoeba/08.jsonl:1: /english must NOT have fewer than 1 items',
       'corpus/tatoeba/0b.jsonl: not a corpus file (expected <two hex digits>.jsonl)',
     ],
@@ -299,4 +300,28 @@ test('a Hambaanglaang line keeps its gloss and may add one machine translation, 
       ['corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items'],
     ],
   )
+})
+
+test('a sentence written for the dictionary is a cantohok line, its reading counted like a generated one', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), jyutping: 'ngo5 bun1 lei4。' })
+    }),
+    ['corpus/cantohok/c0.jsonl:1: jyutping has 3 syllables for 11 (one per Han character, plus each toned Latin run in the text)'],
+  )
+})
+
+test('a cantohok line names its writer from the page schema\'s list', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
+    }),
+    ['corpus/cantohok/c0.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor'],
+  )
+})
+
+test('the cantohok schema\'s writers are the page schema\'s writers', async () => {
+  const page = (await import('../schema/page.schema.json', { with: { type: 'json' } })).default
+  const cantohok = (await import('../schema/corpus-cantohok.schema.json', { with: { type: 'json' } })).default
+  assert.deepEqual(cantohok.$defs.writer.enum, page.$defs.writer.enum)
 })

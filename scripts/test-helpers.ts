@@ -119,6 +119,9 @@ export function validFixture(): Record<string, string> {
     'corpus/hambaanglaang/LICENSE': 'license text\n',
     'corpus/hambaanglaang/0a.jsonl':
       '{"author":"939","english":[{"by":"word by word","text":"twelve / o\'clock / before / check / out / (particle)"}],"id":"00057#0000","jyutping":"sap6 ji6 dim2 zung1 cin4 cek1 au1 gaa3。","jyutpingBy":"corpus","text":"十二點鐘前checkout㗎。","title":"Lv1《生活謊言》","url":"https://hambaanglaang.hk/all-levels/","words":[{"jyutping":"sap6-ji6","text":"十二"},{"jyutping":"dim2-zung1","text":"點鐘"},{"jyutping":"cin4","text":"前"},{"jyutping":"cek1","text":"check"},{"jyutping":"au1","text":"out"},{"jyutping":"gaa3","text":"㗎"}]}\n',
+    'corpus/cantohok/LICENSE': 'license text\n',
+    'corpus/cantohok/c0.jsonl':
+      '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"Before I moved to Hong Kong, I had been to Japan."}],"id":"dma35t3g","jyutping":"ngo5 bun1 lei4 hoeng1 gong2 zi1 cin4 heoi3 gwo3 jat6 bun2。","jyutpingBy":"writer","text":"我搬嚟香港之前去過日本。"}\n',
     'corpus/commonvoice/LICENSE': 'license text\n',
     'corpus/commonvoice/08.jsonl':
       '{"english":[{"by":"machine","text":"Actually, repeating it a few more times will make them change."}],"id":"common_voice_yue_31865749","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n',

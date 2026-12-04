@@ -7,13 +7,14 @@
 // - A line lives in the file named by the first two hex digits of sha1(id), so adding or removing
 //   a sentence never moves another; inside a file, lines are sorted by id (Tatoeba numerically).
 // - An id appears once per source.
-// - A generated reading (jyutpingBy "picker" or "tojyutping") has one syllable per Han character
+// - A generated or written reading (jyutpingBy "picker", "tojyutping" or "writer") has one syllable per Han character
 //   in the text, plus one for each lowercase letter-and-tone run the text itself contains (a
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
 //   digits and Latin letters aloud too (323 is saam1 ji6 saam1).
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
-//   four source folders.
+//   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
+//   every sentence they show, here or in another source.
 import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
@@ -24,8 +25,9 @@ import tatoebaSchema from '../schema/corpus-tatoeba.schema.json' with { type: 'j
 import hkcancorSchema from '../schema/corpus-hkcancor.schema.json' with { type: 'json' }
 import hambaanglaangSchema from '../schema/corpus-hambaanglaang.schema.json' with { type: 'json' }
 import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { type: 'json' }
+import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
 
-export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice'] as const
+export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
 export type CorpusSource = (typeof CORPUS_SOURCES)[number]
 
 interface Word {
@@ -46,6 +48,7 @@ const validators = {
   hkcancor: ajv.compile(hkcancorSchema),
   hambaanglaang: ajv.compile(hambaanglaangSchema),
   commonvoice: ajv.compile(commonvoiceSchema),
+  cantohok: ajv.compile(cantohokSchema),
 }
 
 function sortKeys(value: unknown): unknown {
