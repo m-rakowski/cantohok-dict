@@ -384,3 +384,14 @@ test('a reading that differs only in the Latin or punctuation laid in place is n
     { corpus: 'tatoeba', line: '1792543', jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？' },
   ])
 })
+
+test("the same English under another writer is no change to another corpus's line: its translator is its own", () => {
+  const written = {
+    id: 'wwwwwww3',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3？',
+    english: 'Where are my dragons?',
+    source: { by: 'gpt-5.6-luna' },
+  }
+  assert.deepEqual(toPointerPage(pageWith([written]), index()).changes, [])
+})
