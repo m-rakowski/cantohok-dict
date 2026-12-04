@@ -1126,6 +1126,8 @@ test('no pages and no lookup', () => {
     checkWith(files => {
       delete files['pages-by-id.json']
       for (const path of [CAB_PAGE, 'cantonese/車頭_noun_ppppppp2.json', THURSDAY_PAGE]) delete files[path]
+      // With no page, no sentence written for the dictionary is shown either.
+      delete files['corpus/cantohok/dc.jsonl']
       files['pictures.json'] = '{}\n'
       files['frequency.json'] = '{ "rows": {}, "words": {} }\n'
       files['aliases.json'] = '{}\n'
@@ -1610,7 +1612,9 @@ test('syllables.txt with a line that is not a toned syllable, and one out of ord
 test('a sentence pointing at a corpus line that does not exist is refused', () => {
   assert.deepEqual(
     checkWith(editCabPageSentences(sentences => sentences.push({ id: 'sssssss2', corpus: 'tatoeba', line: '1' }))),
-    [`${CAB_PAGE}: sentence sssssss2 points at tatoeba:1, which is not in corpus/`],
+    [
+      `${CAB_PAGE}: sentence sssssss2 points at tatoeba:1, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
+    ],
   )
 })
 
@@ -1635,6 +1639,38 @@ test('a cantohok line that is another corpus line word for word is refused', () 
         text: '我啲龍喺邊度呀？',
       } as { id: string }),
     ),
-    ['corpus/cantohok line xxxxxxx1 is corpus/tatoeba line 1792543 word for word: point at that line instead'],
+    [
+      'corpus/cantohok line xxxxxxx1 is corpus/tatoeba line 1792543 word for word: point at that line instead',
+      'corpus/cantohok line xxxxxxx1: no page points at it',
+    ],
+  )
+})
+
+test('a cantohok line no page points at is refused: a sentence written for the dictionary is shown somewhere', () => {
+  assert.deepEqual(
+    checkWith(files =>
+      putLine(files, 'cantohok', {
+        by: 'gpt-5.6-luna',
+        english: [{ by: 'gpt-5.6-luna', text: 'Nobody shows me.' }],
+        id: 'orphan01',
+        jyutping: 'mou5 jan4',
+        jyutpingBy: 'writer',
+        text: '冇人',
+      } as { id: string }),
+    ),
+    ['corpus/cantohok line orphan01: no page points at it'],
+  )
+})
+
+test('a pointer at a line with no reading names what is wrong with it', () => {
+  assert.deepEqual(
+    checkWith(
+      editCabPageSentences(sentences =>
+        sentences.push({ id: 'sssssss2', corpus: 'hambaanglaang', line: '00057#0000' }),
+      ),
+    ),
+    [
+      `${CAB_PAGE}: sentence sssssss2 points at hambaanglaang:00057#0000, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
+    ],
   )
 })

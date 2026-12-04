@@ -173,12 +173,22 @@ export function toPointerPage(
   index: CorpusIndex,
   previous?: PointerPage,
   mintId?: () => string,
-): { page: PointerPage; newLines: (CorpusLine & { jyutpingBy: 'writer' })[]; changes: LineChange[] } {
+  writer?: string,
+): {
+  page: PointerPage
+  newLines: (CorpusLine & { jyutpingBy: 'writer' })[]
+  changes: LineChange[]
+  replaced: string[]
+} {
   const before = new Map(previous?.english.flatMap(entry => entry.exampleSentences.map(p => [p.id, p] as const)) ?? [])
   const newLines: (CorpusLine & { jyutpingBy: 'writer' })[] = []
   const changes: LineChange[] = []
+  const replaced: string[] = []
+  // With a writer (a suggestion's), every new line and every reworded English is theirs, whatever the sentence says.
+  const attributed = (sentence: Example): Example =>
+    writer === undefined ? sentence : { ...sentence, source: { by: writer } }
   const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
-    const change = changeFor(sentence, corpus, line, index)
+    const change = changeFor(attributed(sentence), corpus, line, index)
     if (change) changes.push(change)
     return { id: sentence.id as string, corpus, line }
   }
@@ -192,6 +202,7 @@ export function toPointerPage(
     const had = sentence.id === undefined ? undefined : before.get(sentence.id)
     if (had && index.byKey.get(lineKey(had.corpus, had.line))?.text === sentence.traditional)
       return point(sentence, had.corpus, had.line)
+    if (had) replaced.push(lineKey(had.corpus, had.line))
     const source = sentence.source
     if (
       source &&
@@ -203,9 +214,9 @@ export function toPointerPage(
     const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
     if (hit) {
       const [corpus, ...line] = hit.split(':')
-      return { id: sentence.id as string, corpus: corpus as CorpusSource, line: line.join(':') }
+      return point(sentence, corpus as CorpusSource, line.join(':'))
     }
-    const by = source && 'by' in source ? source.by : 'contributor'
+    const by = writer ?? (source && 'by' in source ? source.by : 'contributor')
     // A sentence keeps its id when its Chinese is rewritten, but it is a new sentence: a new line, so any other page
     // showing the old line keeps showing it.
     let lineId = sentence.id as string
@@ -215,7 +226,7 @@ export function toPointerPage(
     }
     const line = {
       by,
-      english: [{ by: englishWriter(sentence, 'cantohok'), text: sentence.english }],
+      english: [{ by: englishWriter(attributed(sentence), 'cantohok'), text: sentence.english }],
       id: lineId,
       jyutping: sentence.jyutping,
       jyutpingBy: 'writer' as const,
@@ -228,7 +239,42 @@ export function toPointerPage(
     return { id: sentence.id as string, corpus: 'cantohok', line: line.id }
   }
   const english = page.english.map(entry => ({ ...entry, exampleSentences: entry.exampleSentences.map(pointerFor) }))
-  return { page: { ...page, english }, newLines, changes }
+  return { page: { ...page, english }, newLines, changes, replaced }
+}
+
+/**
+ * Whether storing `page` may need a new id (toPointerPage's `mintId`): a written sentence with no id, or one whose id
+ * already names a cantohok line holding another sentence. It may say yes when none turns out to be needed.
+ */
+export function needsMint(page: PageInput, index: CorpusIndex): boolean {
+  return page.english.some(entry =>
+    entry.exampleSentences.some(
+      sentence =>
+        !isPointer(sentence) &&
+        (sentence.id === undefined ||
+          (index.byKey.has(lineKey('cantohok', sentence.id)) &&
+            index.byKey.get(lineKey('cantohok', sentence.id))!.text !== sentence.traditional)),
+    ),
+  )
+}
+
+/** Every line some page file in the checkout at `root` points at, as `<corpus>:<line id>`. */
+export function shownLines(root: string): Set<string> {
+  const shown = new Set<string>()
+  const dir = join(root, 'cantonese')
+  for (const name of existsSync(dir) ? readdirSync(dir) : []) {
+    if (!name.endsWith('.json')) continue
+    let page: PointerPage
+    try {
+      page = JSON.parse(readFileSync(join(dir, name), 'utf8')) as PointerPage
+    } catch {
+      continue
+    }
+    for (const entry of Array.isArray(page?.english) ? page.english : [])
+      for (const pointer of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
+        shown.add(lineKey(pointer.corpus, pointer.line))
+  }
+  return shown
 }
 
 /** A page file in the checkout at `root` (`cantonese/<name>.json`), its pointers resolved. */
@@ -247,6 +293,11 @@ export function storePageFile(root: string, path: string, page: PageInput, mintI
     ? (JSON.parse(readFileSync(join(root, path), 'utf8')) as PointerPage)
     : undefined
   const result = toPointerPage(page, index, previous, mintId)
+  for (const change of result.changes)
+    if (change.corpus !== 'cantohok')
+      throw new Error(
+        `${lineKey(change.corpus, change.line)} would change: store a page that agrees with its corpus lines`,
+      )
   const files = new Set([
     ...result.newLines.map(line => lineFile('cantohok', line.id)),
     ...result.changes.map(change => lineFile(change.corpus, change.line)),
@@ -270,5 +321,15 @@ export function storePageFile(root: string, path: string, page: PageInput, mintI
   }
   mkdirSync(dirname(join(root, path)), { recursive: true })
   writeFileSync(join(root, path), `${JSON.stringify(result.page, null, 2)}\n`)
+  // A written sentence whose Chinese was rewritten leaves its old line: it goes once no page shows it.
+  const shown = shownLines(root)
+  for (const key of result.replaced.filter(replaced => replaced.startsWith('cantohok:') && !shown.has(replaced))) {
+    const id = key.slice('cantohok:'.length)
+    const file = join(root, 'corpus', lineFile('cantohok', id))
+    const kept = readFileSync(file, 'utf8')
+      .split('\n')
+      .filter(json => json && (JSON.parse(json) as CorpusLine).id !== id)
+    writeFileSync(file, kept.map(json => `${json}\n`).join(''))
+  }
   return result.page
 }

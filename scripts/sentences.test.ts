@@ -1,6 +1,7 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
 import {
+  needsMint,
   readCorpusIndex,
   readPageFile,
   resolveExample,
@@ -13,7 +14,13 @@ import { checkCorpus } from './corpus.ts'
 import type { PageFile } from './types.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
-const index = () => readCorpusIndex(writeTree(validFixture()))
+/** The fixture, plus a written sentence no fixture page shows (dma35t3g), for these tests to point at. */
+const withLuna = () => ({
+  ...validFixture(),
+  'corpus/cantohok/c0.jsonl':
+    '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"Before I moved to Hong Kong, I had been to Japan."}],"id":"dma35t3g","jyutping":"ngo5 bun1 lei4 hoeng1 gong2 zi1 cin4 heoi3 gwo3 jat6 bun2。","jyutpingBy":"writer","text":"我搬嚟香港之前去過日本。"}\n',
+})
+const index = () => readCorpusIndex(writeTree(withLuna()))
 
 test('a Tatoeba pointer resolves to the line, its own translation carrying no englishBy', () => {
   assert.deepEqual(resolveExample({ id: 'aaaaaaa1', corpus: 'tatoeba', line: '1792543' }, index()), {
@@ -109,6 +116,7 @@ test('a written sentence already in the corpus becomes a pointer to its line, wi
     page: pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]),
     newLines: [],
     changes: [],
+    replaced: [],
   })
 })
 
@@ -133,6 +141,7 @@ test('a new written sentence becomes a cantohok line named by its id', () => {
       },
     ],
     changes: [],
+    replaced: [],
   })
 })
 
@@ -148,6 +157,7 @@ test('a copied sentence points at its line; a reading the line lacks is a change
     page: pageWith([{ id: 'ccccccc1', corpus: 'tatoeba', line: '1792543' }]),
     newLines: [],
     changes: [{ corpus: 'tatoeba', line: '1792543', jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？' }],
+    replaced: [],
   })
 })
 
@@ -183,6 +193,7 @@ test('editing the English of a sentence a page already points at changes its lin
         english: { by: 'contributor', text: 'I had been to Japan before I moved to Hong Kong.' },
       },
     ],
+    replaced: [],
   })
 })
 
@@ -267,4 +278,78 @@ test('a page stored in a checkout reads back as written, its new sentence a line
     ],
   })
   assert.deepEqual(checkCorpus(root), [])
+})
+
+test('a line with no reading, or with only a word-by-word gloss, is no sentence a page can show', () => {
+  const corpus = index()
+  corpus.byKey.get('tatoeba:1792543')!.jyutping = null
+  assert.equal(resolveExample({ id: 'aaaaaaa6', corpus: 'tatoeba', line: '1792543' }, corpus), null)
+  assert.equal(resolveExample({ id: 'aaaaaaa7', corpus: 'hambaanglaang', line: '00057#0000' }, index()), null)
+})
+
+test('a written sentence that is another corpus line in Chinese but not in English points at that line, and says so', () => {
+  const written = {
+    id: 'wwwwwww2',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3？',
+    english: 'Where did my dragons go?',
+    source: { by: 'gpt-5.6-luna' },
+  }
+  const result = toPointerPage(pageWith([written]), index())
+  assert.deepEqual(result.page, pageWith([{ id: 'wwwwwww2', corpus: 'tatoeba', line: '1792543' }]))
+  assert.deepEqual(result.changes, [
+    { corpus: 'tatoeba', line: '1792543', english: { by: 'machine', text: 'Where did my dragons go?' } },
+  ])
+})
+
+test("given a writer, every new line and reworded English is that writer's, whatever source the sentence carries", () => {
+  const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
+  const reworded = { ...LUNA_SENTENCE, english: 'I had been to Japan.' }
+  const added = {
+    id: 'nnnnnnn4',
+    traditional: '食咗未？',
+    jyutping: 'sik6 zo2 mei6？',
+    english: 'Eaten yet?',
+    source: { by: 'gpt-5.6-luna' },
+  }
+  const result = toPointerPage(pageWith([reworded, added]), index(), previous, undefined, 'contributor')
+  assert.deepEqual(result.changes, [
+    { corpus: 'cantohok', line: 'dma35t3g', english: { by: 'contributor', text: 'I had been to Japan.' } },
+  ])
+  assert.deepEqual(
+    result.newLines.map(line => [line.by, line.english]),
+    [['contributor', [{ by: 'contributor', text: 'Eaten yet?' }]]],
+  )
+})
+
+test('rewriting a sentence names the line it replaced, so a line no page shows can go', () => {
+  const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
+  const rewritten = { ...LUNA_SENTENCE, traditional: '我搬嚟香港之前去過台灣。' }
+  assert.deepEqual(toPointerPage(pageWith([rewritten]), index(), previous, () => 'mmmmmmm3').replaced, [
+    'cantohok:dma35t3g',
+  ])
+})
+
+test('needsMint says when storing a page could need a new id', () => {
+  assert.equal(needsMint(pageWith([LUNA_SENTENCE]), index()), false)
+  assert.equal(needsMint(pageWith([{ ...LUNA_SENTENCE, traditional: '我搬嚟香港之前去過台灣。' }]), index()), true)
+  assert.equal(
+    needsMint(pageWith([{ traditional: '食咗未？', jyutping: 'sik6 zo2 mei6？', english: 'Eaten yet?' }]), index()),
+    true,
+  )
+})
+
+test("storing a page refuses to change another corpus's line: that goes through the app's fixer", () => {
+  const root = writeTree(validFixture())
+  const copied = {
+    id: 'ccccccc2',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？',
+    english: 'Where are my dragons?',
+    source: { corpus: 'tatoeba', line: '1792543' },
+  }
+  assert.throws(
+    () => storePageFile(root, 'cantonese/過_verb_ppppppp9.json', pageWith([copied])),
+    /tatoeba:1792543 would change: store a page that agrees with its corpus lines/,
+  )
 })

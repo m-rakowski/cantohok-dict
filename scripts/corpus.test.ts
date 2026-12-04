@@ -6,7 +6,7 @@ import { validFixture, writeTree } from './test-helpers.ts'
 const TATOEBA = 'corpus/tatoeba/08.jsonl'
 const HKCANCOR = 'corpus/hkcancor/49.jsonl'
 const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
-const CANTOHOK = 'corpus/cantohok/c0.jsonl'
+const CANTOHOK = 'corpus/cantohok/dc.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -317,7 +317,7 @@ test('a cantohok line names its writer from the list of writers', () => {
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
     }),
     [
-      'corpus/cantohok/c0.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
+      'corpus/cantohok/dc.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
     ],
   )
 })

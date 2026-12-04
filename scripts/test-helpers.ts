@@ -114,8 +114,6 @@ export function validFixture(): Record<string, string> {
     'corpus/hambaanglaang/0a.jsonl':
       '{"author":"939","english":[{"by":"word by word","text":"twelve / o\'clock / before / check / out / (particle)"}],"id":"00057#0000","jyutping":"sap6 ji6 dim2 zung1 cin4 cek1 au1 gaa3。","jyutpingBy":"corpus","text":"十二點鐘前checkout㗎。","title":"Lv1《生活謊言》","url":"https://hambaanglaang.hk/all-levels/","words":[{"jyutping":"sap6-ji6","text":"十二"},{"jyutping":"dim2-zung1","text":"點鐘"},{"jyutping":"cin4","text":"前"},{"jyutping":"cek1","text":"check"},{"jyutping":"au1","text":"out"},{"jyutping":"gaa3","text":"㗎"}]}\n',
     'corpus/cantohok/LICENSE': 'license text\n',
-    'corpus/cantohok/c0.jsonl':
-      '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"Before I moved to Hong Kong, I had been to Japan."}],"id":"dma35t3g","jyutping":"ngo5 bun1 lei4 hoeng1 gong2 zi1 cin4 heoi3 gwo3 jat6 bun2。","jyutpingBy":"writer","text":"我搬嚟香港之前去過日本。"}\n',
     'corpus/cantohok/dc.jsonl':
       '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"We called a cab to the airport."}],"id":"sssssss1","jyutping":"ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4","jyutpingBy":"writer","text":"我哋叫咗部的士去機場。"}\n',
     'corpus/commonvoice/LICENSE': 'license text\n',
@@ -171,6 +169,7 @@ export function storeResolvedPage(files: Record<string, string>, path: string, p
     putLine(files, change.corpus, line as unknown as { id: string })
   }
   files[path] = `${JSON.stringify(result.page, null, 2)}\n`
+  dropUnshownLines(files)
 }
 
 /** Stores every page file in `files` whose sentences are written out as pointers (see storeResolvedPage). */
@@ -179,5 +178,32 @@ export function storeAllPages(files: Record<string, string>): Record<string, str
     .filter(name => name.startsWith('cantonese/'))
     .sort())
     storeResolvedPage(files, path, JSON.parse(files[path] as string))
+  dropUnshownLines(files)
   return files
+}
+
+/** Removes every cantohok line in `files` that no page points at, as the dictionary does once a line is replaced. */
+export function dropUnshownLines(files: Record<string, string>): void {
+  const shown = new Set<string>()
+  for (const [path, text] of Object.entries(files)) {
+    if (!path.startsWith('cantonese/')) continue
+    let page: PointerPage
+    try {
+      page = JSON.parse(text) as PointerPage
+    } catch {
+      continue
+    }
+    for (const entry of Array.isArray(page?.english) ? page.english : [])
+      for (const pointer of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
+        shown.add(`${pointer.corpus}:${pointer.line}`)
+  }
+  for (const path of Object.keys(files).filter(
+    name => name.startsWith('corpus/cantohok/') && name.endsWith('.jsonl'),
+  )) {
+    const kept = (files[path] as string)
+      .split('\n')
+      .filter(json => json && shown.has(`cantohok:${JSON.parse(json).id}`))
+    if (kept.length) files[path] = kept.map(json => `${json}\n`).join('')
+    else delete files[path]
+  }
 }
