@@ -168,7 +168,8 @@ function changeFor(
     return change.jyutping === undefined && change.english === undefined ? null : change
   }
   const ownWriter = ownEnglish && lineWriter !== undefined ? lineWriter : englishWriter(sentence, corpus)
-  if (resolved.english !== sentence.english || lineWriter !== ownWriter)
+  // A new writer of the same words is news only on a line of ours; another corpus's translator stays its own.
+  if (resolved.english !== sentence.english || (corpus === 'cantohok' && lineWriter !== ownWriter))
     change.english = { by: ownWriter, text: sentence.english }
   return change.jyutping === undefined && change.english === undefined ? null : change
 }
