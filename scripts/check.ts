@@ -75,13 +75,14 @@
 // and reports whatever they flag, on top of the checks above that only make
 // sense by comparing files to each other.
 import { patternProblem } from './pattern.ts'
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
 import type { ValidateFunction } from 'ajv'
-import { checkCorpus, CORPUS_SOURCES, type CorpusSource } from './corpus.ts'
+import { checkCorpus } from './corpus.ts'
 import { formatSchemaError } from './schema-errors.ts'
 import { listPageFiles } from './repo.ts'
+import { readCorpusIndex, resolvePage, type CorpusIndex, type PointerPage } from './sentences.ts'
 import { noteProblems, placeholderLetters } from './shown-text.ts'
 import {
   ID_PATTERN,
@@ -189,92 +190,32 @@ function checkSentenceIds(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
-// Sentences written for the dictionary that happen to be a corpus line word for word: short, everyday sentences the
-// writer produced before corpus/ existed, not copies. Any other written sentence that equals a corpus line is refused.
-const WRITTEN_LIKE_A_CORPUS_LINE = new Set([
-  'imgcu1of', // 呢本書係我嘅。
-  'ejfzzwh2', // 呢本書係我嘅。
-  '00oxjxpn', // 冇錯！
-  'd89pbhir', // 我踩單車返工。
-  '4ha5l3t8', // 今日好凍。
-  'irmrs626', // 我好掛住你。
-  'p1pxw0vr', // 我會永遠記住你。
-  'id90k37e', // 我永遠都唔會忘記你。
-  '7qtdw74u', // 今日天氣好熱。
-  'l7gnh6pb', // 聽日係我生日。
-  'aswozosk', // 你隻錶而家幾點呀？
-  'cl0f3zok', // 我部電腦壞咗。
-])
-
-interface CorpusLine {
-  corpus: CorpusSource
-  id: string
-  text: string
-  english: { by: string; text: string }[]
-}
-
-/** Every corpus line, by `<corpus>\t<id>` and by its text. */
-function readCorpusLines(root: string): { byId: Map<string, CorpusLine>; byText: Map<string, CorpusLine> } {
-  const byId = new Map<string, CorpusLine>()
-  const byText = new Map<string, CorpusLine>()
-  for (const corpus of CORPUS_SOURCES) {
-    const dir = join(root, 'corpus', corpus)
-    if (!existsSync(dir)) continue
-    for (const name of readdirSync(dir))
-      if (name.endsWith('.jsonl'))
-        for (const json of readFileSync(join(dir, name), 'utf8').split('\n')) {
-          if (!json) continue
-          let value: { id: string; text: string; english?: { by: string; text: string }[] }
-          try {
-            value = JSON.parse(json)
-          } catch {
-            continue // reported by checkCorpus
-          }
-          const line = { corpus, id: value.id, text: value.text, english: value.english ?? [] }
-          byId.set(`${corpus}\t${line.id}`, line)
-          if (!byText.has(line.text)) byText.set(line.text, line)
-        }
-  }
-  return { byId, byText }
-}
-
-/**
- * One message per sentence whose source does not hold. A copied sentence names its corpus line so anyone can find
- * the original and its license, so the line must be there, its text must be the sentence's Chinese, and without
- * englishBy its English must be that line's own English by a person. A written sentence must not be a corpus line
- * word for word: that is an unlabeled copy (WRITTEN_LIKE_A_CORPUS_LINE lists the few that are not). Pages that
- * failed the schema are skipped; a malformed source is reported there.
- */
-function checkSentenceSources(root: string, pages: CheckedPage[], errors: string[]): void {
-  let lines: ReturnType<typeof readCorpusLines> | null = null
+/** A sentence written for the dictionary is shown somewhere: a cantohok line no page points at is refused. */
+function checkCantohokShown(pages: CheckedPage[], root: string, index: CorpusIndex, errors: string[]): void {
+  // A page that fails its schema may hold pointers nobody can read: its own error is the one to fix first.
+  if (pages.some(page => !page.valid)) return
+  const shown = new Set<string>()
   for (const page of pages) {
-    if (!page.file) continue
-    for (const entry of page.file.english)
-      for (const sentence of entry.exampleSentences) {
-        const source = sentence.source
-        if (!source) continue
-        lines ??= readCorpusLines(root)
-        if ('by' in source) {
-          const line = lines.byText.get(sentence.traditional)
-          if (line && !WRITTEN_LIKE_A_CORPUS_LINE.has(sentence.id ?? ''))
-            errors.push(
-              `${page.path}: sentence "${sentence.id}" says it was written by ${source.by}, but it is corpus/${line.corpus} line "${line.id}" word for word: give it that line as its source`,
-            )
-          continue
-        }
-        const said = `sentence "${sentence.id}" says it is corpus/${source.corpus} line "${source.line}"`
-        const line = lines.byId.get(`${source.corpus}\t${source.line}`)
-        if (!line) errors.push(`${page.path}: ${said}, and corpus/${source.corpus} has no such line`)
-        else if (line.text !== sentence.traditional)
-          errors.push(`${page.path}: ${said}, whose text is "${line.text}", not "${sentence.traditional}"`)
-        else if (
-          source.englishBy === undefined &&
-          !line.english.some(english => english.by !== 'machine' && english.text === sentence.english)
-        )
-          errors.push(
-            `${page.path}: sentence "${sentence.id}" says its English is corpus/${source.corpus} line "${source.line}"'s own, and that line has no such English by a person: name who wrote it in englishBy`,
-          )
-      }
+    const raw = JSON.parse(readFileSync(join(root, page.path), 'utf8')) as PointerPage
+    for (const entry of raw.english)
+      for (const pointer of entry.exampleSentences) shown.add(`${pointer.corpus}:${pointer.line}`)
+  }
+  for (const key of index.byKey.keys())
+    if (key.startsWith('cantohok:') && !shown.has(key))
+      errors.push(`corpus/cantohok line ${key.slice('cantohok:'.length)}: no page points at it`)
+}
+
+/** A sentence written for the dictionary is stored once: a cantohok line that is another corpus line word for word is that line. */
+function checkCantohokCopies(index: CorpusIndex, errors: string[]): void {
+  for (const keys of index.byText.values()) {
+    const other = keys.find(key => !key.startsWith('cantohok:'))
+    if (!other) continue
+    for (const ours of keys.filter(key => key.startsWith('cantohok:'))) {
+      const [corpus, ...line] = other.split(':')
+      errors.push(
+        `corpus/${ours.replace(':', ' line ')} is corpus/${corpus} line ${line.join(':')} word for word: point at that line instead`,
+      )
+    }
   }
 }
 
@@ -296,7 +237,7 @@ export function casePathDuplicates(pages: { path: string; nameOk: boolean }[]): 
   return messages
 }
 
-function checkPages(root: string, errors: string[]): CheckedPage[] {
+function checkPages(root: string, index: CorpusIndex, errors: string[]): CheckedPage[] {
   const pages: CheckedPage[] = []
   const names: { path: string; nameOk: boolean }[] = []
   for (const path of listPageFiles(root)) {
@@ -350,10 +291,19 @@ function checkPages(root: string, errors: string[]): CheckedPage[] {
     if (isObject(json) && Array.isArray(json.variants) && json.variants.includes(json.traditional))
       errors.push(`${path}: variant "${json.traditional}" is the page's own word`)
     names.push({ path, nameOk })
+    let file: PageFile | null = null
+    if (valid) {
+      const resolved = resolvePage(json as unknown as PointerPage, index)
+      for (const pointer of resolved.missing)
+        errors.push(
+          `${path}: sentence ${pointer.id} points at ${pointer.corpus}:${pointer.line}, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
+        )
+      file = resolved.page
+    }
     pages.push({
       path,
       id,
-      file: valid ? (json as unknown as PageFile) : null,
+      file,
       valid,
       entryIds: rawEntryIds(json),
       entryWords: rawEntryWords(json),
@@ -586,11 +536,13 @@ function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
 /** Runs every check in this file against the repo at `root` and returns the list of error messages (empty means the repo is clean). */
 export function checkRepo(root: string): string[] {
   const errors: string[] = []
-  const pages = checkPages(root, errors)
+  const index = readCorpusIndex(root)
+  const pages = checkPages(root, index, errors)
   checkPageIds(pages, errors)
   checkPageReadings(pages, errors)
   checkSentenceIds(pages, errors)
-  checkSentenceSources(root, pages, errors)
+  checkCantohokCopies(index, errors)
+  checkCantohokShown(pages, root, index, errors)
   checkPageLookup(root, pages, errors)
   checkFrequency(root, pages, errors)
   checkAliases(root, pages, errors)

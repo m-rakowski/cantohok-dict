@@ -10,23 +10,13 @@
       "exampleSentences": [
         {
           "id": "aig5m3s8",
-          "english": "I think he looks really serious.",
-          "traditional": "我覺得佢個樣好認真啊。",
-          "jyutping": "ngo5 gok3 dak1 keoi5 go3 joeng2 hou2 jing6 zan1 aa3。",
-          "source": {
-            "corpus": "hkcancor",
-            "englishBy": "gpt-5.6-luna",
-            "line": "3beeb6730e95ca85"
-          }
+          "corpus": "hkcancor",
+          "line": "3beeb6730e95ca85"
         },
         {
           "id": "57j95tbx",
-          "english": "His appearance really makes quite an impression.",
-          "traditional": "佢個樣真係幾搶眼。",
-          "jyutping": "keoi5 go3 joeng2 zan1 hai6 gei2 coeng2 ngaan5。",
-          "source": {
-            "by": "gpt-5.6-luna"
-          }
+          "corpus": "cantohok",
+          "line": "57j95tbx"
         }
       ]
     }

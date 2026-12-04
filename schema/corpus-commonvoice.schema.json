@@ -29,6 +29,9 @@
       "minLength": 1,
       "type": "string"
     },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
     "jyutpingBy": {
       "const": "tojyutping"
     },

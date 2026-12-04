@@ -13,8 +13,9 @@ export interface Example {
   source?: SentenceSource
 }
 
-/** Who wrote a sentence (`by`), or the corpus line it was copied from; `englishBy` names who wrote its English when someone else did. */
-export type SentenceSource = { by: string; englishBy?: string } | { corpus: string; line: string; englishBy?: string }
+/** Who wrote a sentence (`by`, and its corpus/cantohok/ `line` once it has one), or the corpus line it was copied from; `englishBy` names who wrote its English when someone else did. */
+export type SentenceSource =
+  { by: string; englishBy?: string; line?: string } | { corpus: string; line: string; englishBy?: string }
 
 export interface Row {
   id: string
@@ -100,6 +101,10 @@ export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 
 /** pictures.json: a page id → that page's photos, in display order. */
 export type PicturesFile = Record<string, PicturePhoto[]>
+
+/** The corpora under corpus/, one folder each: four open sources and the sentences written for this dictionary. */
+export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
+export type CorpusSource = (typeof CORPUS_SOURCES)[number]
 
 export const ID_PATTERN = /^[a-z0-9]{8}$/
 

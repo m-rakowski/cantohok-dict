@@ -1,0 +1,55 @@
+{
+  "$defs": {
+    "writer": {
+      "description": "Who wrote a sentence or its English: a model by its name, \"claude\" for a Claude model whose name was not recorded, \"contributor\" for a person: a reader who suggested it, or the dictionary's maintainer.",
+      "enum": ["gpt-5.6-luna", "cantonesellm-v2.0-30b", "claude-opus-5.5", "claude", "contributor"]
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One sentence written for this dictionary (CC BY-SA 4.0): a page points to it from exampleSentences. by names who wrote the Chinese; each English names who wrote that translation.",
+  "properties": {
+    "id": {
+      "pattern": "^[a-z0-9]{8}$",
+      "type": "string"
+    },
+    "english": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "by": {
+            "$ref": "#/$defs/writer"
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": ["by", "text"],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "jyutping": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "by": {
+      "$ref": "#/$defs/writer"
+    },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
+    "jyutpingBy": {
+      "const": "writer"
+    },
+    "text": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": ["by", "english", "id", "jyutping", "jyutpingBy", "text"],
+  "title": "corpus/cantohok line",
+  "type": "object"
+}

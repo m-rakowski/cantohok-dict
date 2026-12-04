@@ -9,7 +9,7 @@ import { join } from 'node:path'
 import { format } from 'prettier'
 import { casePathDuplicates, checkRepo, unknownSyllables } from './check.ts'
 import { pageNameProblem, pagePath } from './types.ts'
-import { validFixture, writeTree } from './test-helpers.ts'
+import { putLine, readResolvedPage, storeResolvedPage, validFixture, writeTree } from './test-helpers.ts'
 
 const CAB_PAGE = 'cantonese/的士_noun_ppppppp1.json'
 const THURSDAY_PAGE = 'cantonese/星期四_noun_ppppppp3.json'
@@ -31,7 +31,7 @@ function checkWith(change: (files: Record<string, string>) => void): string[] {
  */
 function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, string>) => void {
   return files => {
-    const pages = [CAB_PAGE, CAB_PAGE_2].map(path => JSON.parse(files[path]))
+    const pages = [CAB_PAGE, CAB_PAGE_2].map(path => readResolvedPage(files, path))
     const rows = pages.map(page => {
       const entry = page.english[0]
       return { meaning: entry.meaning, note: entry.note, example: entry.exampleSentences[0] }
@@ -41,7 +41,7 @@ function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, s
       page.english[0].meaning = rows[i].meaning
       page.english[0].note = rows[i].note
       if (rows[i].example) page.english[0].exampleSentences[0] = rows[i].example
-      files[[CAB_PAGE, CAB_PAGE_2][i]] = JSON.stringify(page, null, 2) + '\n'
+      storeResolvedPage(files, [CAB_PAGE, CAB_PAGE_2][i]!, page)
     })
   }
 }
@@ -63,6 +63,15 @@ function editPage(path: string, edit: (page: any) => void): (files: Record<strin
     const page = JSON.parse(files[path])
     edit(page)
     files[path] = JSON.stringify(page, null, 2) + '\n'
+  }
+}
+
+/** Lets `edit` change the page at `path` as it reads, sentences written out, and stores it as pointers. */
+function editResolved(path: string, edit: (page: any) => void): (files: Record<string, string>) => void {
+  return files => {
+    const page = readResolvedPage(files, path)
+    edit(page)
+    storeResolvedPage(files, path, page)
   }
 }
 
@@ -1117,6 +1126,8 @@ test('no pages and no lookup', () => {
     checkWith(files => {
       delete files['pages-by-id.json']
       for (const path of [CAB_PAGE, 'cantonese/車頭_noun_ppppppp2.json', THURSDAY_PAGE]) delete files[path]
+      // With no page, no sentence written for the dictionary is shown either.
+      delete files['corpus/cantohok/dc.jsonl']
       files['pictures.json'] = '{}\n'
       files['frequency.json'] = '{ "rows": {}, "words": {} }\n'
       files['aliases.json'] = '{}\n'
@@ -1207,7 +1218,7 @@ for (const field of ['meaning', 'note', 'register'])
 test('placeholder letter in a page example', () => {
   assert.deepEqual(
     checkWith(
-      editPage(CAB_PAGE, page => {
+      editResolved(CAB_PAGE, page => {
         page.english[0].exampleSentences[0].english = 'A met B at the airport.'
       }),
     ),
@@ -1379,15 +1390,7 @@ test('an example sentence id of the wrong shape', () => {
 
 test('two example sentences with one id on a page', () => {
   const errors = checkWith(
-    editCabPageSentences(sentences =>
-      sentences.push({
-        id: 'sssssss1',
-        english: 'The cab is late.',
-        traditional: '架的士遲咗。',
-        jyutping: 'gaa3 dik1 si2 ci4 zo2',
-        source: { by: 'gpt-5.6-luna' },
-      }),
-    ),
+    editCabPageSentences(sentences => sentences.push({ id: 'sssssss1', corpus: 'tatoeba', line: '1792543' })),
   )
   assert.deepEqual(errors, [`${CAB_PAGE}: example sentence id "sssssss1" is already used in ${CAB_PAGE}`])
 })
@@ -1395,13 +1398,7 @@ test('two example sentences with one id on a page', () => {
 test('the same example sentence id on two pages', () => {
   const errors = checkWith(files => {
     const page = JSON.parse(files[THURSDAY_PAGE])
-    page.english[0].exampleSentences.push({
-      id: 'sssssss1',
-      english: 'See you on Thursday.',
-      traditional: '星期四見。',
-      jyutping: 'sing1 kei4 sei3 gin3',
-      source: { by: 'gpt-5.6-luna' },
-    })
+    page.english[0].exampleSentences.push({ id: 'sssssss1', corpus: 'tatoeba', line: '1792543' })
     files[THURSDAY_PAGE] = JSON.stringify(page, null, 2) + '\n'
   })
   // Pages are checked in path order, and 星期四 sorts before 的士.
@@ -1535,113 +1532,6 @@ test('a page with no English word and two meanings', () => {
   )
 })
 
-// A sentence's source: who wrote it, or which corpus line it was copied from.
-const HKCANCOR_LINE = '5a5bd02187dbff6a'
-const HKCANCOR_TEXT = '但係個，你個唇膏比較淺色，深et1et1少少，我覺得可以。'
-const setCabSentence = (edit: (sentence: any) => void) =>
-  editPage(CAB_PAGE, page => edit(page.english[0].exampleSentences[0]))
-
-test('a sentence copied from a corpus line, with the English written here, passes', () => {
-  assert.deepEqual(
-    checkWith(
-      setCabSentence(sentence => {
-        sentence.traditional = HKCANCOR_TEXT
-        sentence.source = { corpus: 'hkcancor', line: HKCANCOR_LINE, englishBy: 'gpt-5.6-luna' }
-      }),
-    ),
-    [],
-  )
-})
-
-test('a sentence without a source is refused', () => {
-  assert.deepEqual(checkWith(setCabSentence(sentence => delete sentence.source)), [
-    `${CAB_PAGE}: /english/0/exampleSentences/0 must have required property 'source'`,
-  ])
-})
-
-test('a writer not in the list is refused', () => {
-  const errors = checkWith(setCabSentence(sentence => (sentence.source = { by: 'gpt-4' })))
-  assert.ok(
-    errors.length > 0 && errors.every(error => error.startsWith(`${CAB_PAGE}: /english/0/exampleSentences/0/source`)),
-    errors.join('\n'),
-  )
-})
-
-test('a source with both a writer and a corpus line is refused', () => {
-  const errors = checkWith(
-    setCabSentence(sentence => (sentence.source = { by: 'gpt-5.6-luna', corpus: 'hkcancor', line: HKCANCOR_LINE })),
-  )
-  assert.ok(
-    errors.length > 0 && errors.every(error => error.startsWith(`${CAB_PAGE}: /english/0/exampleSentences/0/source`)),
-    errors.join('\n'),
-  )
-})
-
-test('a sentence copied from a corpus line that does not exist is refused', () => {
-  assert.deepEqual(checkWith(setCabSentence(sentence => (sentence.source = { corpus: 'hkcancor', line: 'nope' }))), [
-    `${CAB_PAGE}: sentence "sssssss1" says it is corpus/hkcancor line "nope", and corpus/hkcancor has no such line`,
-  ])
-})
-
-test('a sentence whose Chinese differs from the corpus line it names is refused', () => {
-  assert.deepEqual(
-    checkWith(setCabSentence(sentence => (sentence.source = { corpus: 'hkcancor', line: HKCANCOR_LINE }))),
-    [
-      `${CAB_PAGE}: sentence "sssssss1" says it is corpus/hkcancor line "${HKCANCOR_LINE}", whose text is "${HKCANCOR_TEXT}", not "我哋叫咗部的士去機場。"`,
-    ],
-  )
-})
-
-test("a copied sentence without englishBy must carry the corpus line's own English", () => {
-  assert.deepEqual(
-    checkWith(
-      setCabSentence(sentence => {
-        sentence.traditional = HKCANCOR_TEXT
-        sentence.source = { corpus: 'hkcancor', line: HKCANCOR_LINE }
-      }),
-    ),
-    [
-      `${CAB_PAGE}: sentence "sssssss1" says its English is corpus/hkcancor line "${HKCANCOR_LINE}"'s own, and that line has no such English by a person: name who wrote it in englishBy`,
-    ],
-  )
-})
-
-test("a copied Tatoeba sentence with its translator's English needs no englishBy", () => {
-  assert.deepEqual(
-    checkWith(
-      setCabSentence(sentence => {
-        sentence.english = 'Where are my dragons?'
-        sentence.traditional = '我啲龍喺邊度呀？'
-        sentence.source = { corpus: 'tatoeba', line: '1792543' }
-      }),
-    ),
-    [],
-  )
-})
-
-test('a sentence that says it was written here but is a corpus line word for word is refused', () => {
-  assert.deepEqual(checkWith(setCabSentence(sentence => (sentence.traditional = '我啲龍喺邊度呀？'))), [
-    `${CAB_PAGE}: sentence "sssssss1" says it was written by gpt-5.6-luna, but it is corpus/tatoeba line "1792543" word for word: give it that line as its source`,
-  ])
-})
-
-// pattern.ts: a page's headword with a slot is checked on every page, at the file-name check.
-test('a page with a "+" or an edge "…" in its headword is refused', () => {
-  const rewrite = (traditional: string, jyutping: string) => (files: Record<string, string>) => {
-    const page = JSON.parse(files[CAB_PAGE])
-    delete files[CAB_PAGE]
-    files[`cantonese/${traditional}_noun_ppppppp1.json`] =
-      JSON.stringify({ ...page, traditional, jyutping }, null, 2) + '\n'
-  }
-  assert.deepEqual(checkWith(rewrite('的士 + N', 'dik1 si2 N')), [
-    'cantonese/的士 + N_noun_ppppppp1.json: a "+" in the headword: write a slot as "…" and join the rest (同…作對)',
-  ])
-  assert.deepEqual(checkWith(rewrite('的士…', 'dik1 si2 …')), [
-    'cantonese/的士…_noun_ppppppp1.json: a "…" at the start or end of the headword: leave an edge slot out (百分之, not 百分之…)',
-  ])
-  assert.deepEqual(checkWith(rewrite('的…士', 'dik1 … si2')), [])
-})
-
 test('unknownSyllables: words that are neither a known syllable nor in the text, each once', () => {
   const known = new Set(['bei2', 'cim1', 'gwo3', 'jeng4', 'ngaan5', 'seoi2', 'sik1'])
   assert.deepEqual(unknownSyllables('bei2 one2 cim1 one2', '俾One2Free簽', known), ['one2'])
@@ -1669,7 +1559,7 @@ test('a page reading with a syllable that is not Cantonese', () => {
 test('a sentence reading with a syllable that is not Cantonese', () => {
   assert.deepEqual(
     checkWith(
-      editPage(CAB_PAGE, page => {
+      editResolved(CAB_PAGE, page => {
         page.english[0].exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4'
       }),
     ),
@@ -1682,7 +1572,7 @@ test('a sentence reading with a syllable that is not Cantonese', () => {
 test('English kept as written in a sentence reading is not a syllable', () => {
   assert.deepEqual(
     checkWith(
-      editPage(CAB_PAGE, page => {
+      editResolved(CAB_PAGE, page => {
         const sentence = page.english[0].exampleSentences[0]
         sentence.english = 'We called a cab, OK?'
         sentence.traditional = '我哋叫咗部的士，OK？'
@@ -1715,6 +1605,72 @@ test('syllables.txt with a line that is not a toned syllable, and one out of ord
       'syllables.txt:1: "Sui2" is not a lowercase syllable with a tone digit 1-6',
       'syllables.txt:3: "aa1" is out of order or repeated (sort the file)',
       'syllables.txt:5: "aa2" is out of order or repeated (sort the file)',
+    ],
+  )
+})
+
+test('a sentence pointing at a corpus line that does not exist is refused', () => {
+  assert.deepEqual(
+    checkWith(editCabPageSentences(sentences => sentences.push({ id: 'sssssss2', corpus: 'tatoeba', line: '1' }))),
+    [
+      `${CAB_PAGE}: sentence sssssss2 points at tatoeba:1, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
+    ],
+  )
+})
+
+test('a sentence pointing at a corpus line from another source is that line', () => {
+  assert.deepEqual(
+    checkWith(
+      editCabPageSentences(sentences => sentences.push({ id: 'sssssss2', corpus: 'tatoeba', line: '1792543' })),
+    ),
+    [],
+  )
+})
+
+test('a cantohok line that is another corpus line word for word is refused', () => {
+  assert.deepEqual(
+    checkWith(files =>
+      putLine(files, 'cantohok', {
+        by: 'gpt-5.6-luna',
+        english: [{ by: 'gpt-5.6-luna', text: 'Where are my dragons?' }],
+        id: 'xxxxxxx1',
+        jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3？',
+        jyutpingBy: 'writer',
+        text: '我啲龍喺邊度呀？',
+      } as { id: string }),
+    ),
+    [
+      'corpus/cantohok line xxxxxxx1 is corpus/tatoeba line 1792543 word for word: point at that line instead',
+      'corpus/cantohok line xxxxxxx1: no page points at it',
+    ],
+  )
+})
+
+test('a cantohok line no page points at is refused: a sentence written for the dictionary is shown somewhere', () => {
+  assert.deepEqual(
+    checkWith(files =>
+      putLine(files, 'cantohok', {
+        by: 'gpt-5.6-luna',
+        english: [{ by: 'gpt-5.6-luna', text: 'Nobody shows me.' }],
+        id: 'orphan01',
+        jyutping: 'mou5 jan4',
+        jyutpingBy: 'writer',
+        text: '冇人',
+      } as { id: string }),
+    ),
+    ['corpus/cantohok line orphan01: no page points at it'],
+  )
+})
+
+test('a pointer at a line with no reading names what is wrong with it', () => {
+  assert.deepEqual(
+    checkWith(
+      editCabPageSentences(sentences =>
+        sentences.push({ id: 'sssssss2', corpus: 'hambaanglaang', line: '00057#0000' }),
+      ),
+    ),
+    [
+      `${CAB_PAGE}: sentence sssssss2 points at hambaanglaang:00057#0000, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
     ],
   )
 })

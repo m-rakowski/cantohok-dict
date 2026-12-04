@@ -6,6 +6,7 @@ import { randomInt } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { listPageFiles } from './repo.ts'
+import { readCorpusIndex } from './sentences.ts'
 import type { PageFile, PageLookup } from './types.ts'
 
 const ALPHABET = 'abcdefghijklmnopqrstuvwxyz0123456789'
@@ -55,6 +56,9 @@ export function collectTakenIds(root: string): Set<string> {
         if (typeof sentence?.id === 'string') taken.add(sentence.id)
     }
   }
+  // A sentence written for the dictionary is a cantohok line named by the id its first page gave it.
+  for (const key of readCorpusIndex(root).byKey.keys())
+    if (key.startsWith('cantohok:')) taken.add(key.slice('cantohok:'.length))
   return taken
 }
 

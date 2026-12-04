@@ -1,7 +1,8 @@
 # Example sentences from open corpora
 
-Real Cantonese sentences, each with its Jyutping and English, from four open sources. Each
-source keeps its own license, in the `LICENSE` file of its folder.
+Real Cantonese sentences, each with its Jyutping and English, from four open sources, and the sentences
+written for this dictionary (`cantohok/`). Each source keeps its own license, in the `LICENSE` file of its
+folder. A page shows a sentence by pointing to its line here, so every sentence is stored once.
 
 | Folder           | Source                                                                                 | License of the sentences |
 | ---------------- | -------------------------------------------------------------------------------------- | ------------------------ |
@@ -9,6 +10,7 @@ source keeps its own license, in the `LICENSE` file of its folder.
 | `hkcancor/`      | [Hong Kong Cantonese Corpus](https://github.com/fcbond/hkcancor), Luke and Wong (2015) | CC BY 4.0                |
 | `hambaanglaang/` | [Hambaanglaang graded readers](https://github.com/hblhk/stories)                       | CC BY 4.0                |
 | `commonvoice/`   | [Mozilla Common Voice, Cantonese](https://commonvoice.mozilla.org/yue)                 | CC0 1.0                  |
+| `cantohok/`      | Written for this dictionary; `by` names the writer (a model, or `contributor`)         | CC BY-SA 4.0             |
 
 ## Which license covers which field
 

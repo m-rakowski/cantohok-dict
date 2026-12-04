@@ -7,6 +7,8 @@
 import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
+import { canonicalLine, lineFile, type CorpusSource } from './corpus.ts'
+import { readCorpusIndex, resolvePage, toPointerPage, type PointerPage } from './sentences.ts'
 
 const SYLLABLES = readFileSync(join(import.meta.dirname, '..', 'syllables.txt'), 'utf8')
 
@@ -32,15 +34,7 @@ export function validFixture(): Record<string, string> {
       "word": "cab",
       "meaning": "taxi",
       "note": "This is the all-purpose Cantonese noun for a taxi or cab.",
-      "exampleSentences": [
-        {
-          "id": "sssssss1",
-          "english": "We called a cab to the airport.",
-          "traditional": "我哋叫咗部的士去機場。",
-          "jyutping": "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4",
-          "source": { "by": "gpt-5.6-luna" }
-        }
-      ]
+      "exampleSentences": [{ "id": "sssssss1", "corpus": "cantohok", "line": "sssssss1" }]
     }
   ],
   "traditional": "的士",
@@ -119,8 +113,97 @@ export function validFixture(): Record<string, string> {
     'corpus/hambaanglaang/LICENSE': 'license text\n',
     'corpus/hambaanglaang/0a.jsonl':
       '{"author":"939","english":[{"by":"word by word","text":"twelve / o\'clock / before / check / out / (particle)"}],"id":"00057#0000","jyutping":"sap6 ji6 dim2 zung1 cin4 cek1 au1 gaa3。","jyutpingBy":"corpus","text":"十二點鐘前checkout㗎。","title":"Lv1《生活謊言》","url":"https://hambaanglaang.hk/all-levels/","words":[{"jyutping":"sap6-ji6","text":"十二"},{"jyutping":"dim2-zung1","text":"點鐘"},{"jyutping":"cin4","text":"前"},{"jyutping":"cek1","text":"check"},{"jyutping":"au1","text":"out"},{"jyutping":"gaa3","text":"㗎"}]}\n',
+    'corpus/cantohok/LICENSE': 'license text\n',
+    'corpus/cantohok/dc.jsonl':
+      '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"We called a cab to the airport."}],"id":"sssssss1","jyutping":"ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4","jyutpingBy":"writer","text":"我哋叫咗部的士去機場。"}\n',
     'corpus/commonvoice/LICENSE': 'license text\n',
     'corpus/commonvoice/08.jsonl':
       '{"english":[{"by":"machine","text":"Actually, repeating it a few more times will make them change."}],"id":"common_voice_yue_31865749","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n',
+  }
+}
+
+/** Writes a corpus line into `files`, in its file, in id order, replacing a line with its id. */
+export function putLine(files: Record<string, string>, source: CorpusSource, line: { id: string }): void {
+  const path = `corpus/${lineFile(source, line.id)}`
+  const lines = (files[path] ?? '')
+    .split('\n')
+    .filter(Boolean)
+    .filter(json => JSON.parse(json).id !== line.id)
+  lines.push(canonicalLine(line))
+  lines.sort((a, b) => (JSON.parse(a).id < JSON.parse(b).id ? -1 : 1))
+  files[path] = `${lines.join('\n')}\n`
+}
+
+/** A line in `files`, parsed. */
+export function getLine(files: Record<string, string>, source: CorpusSource, id: string): Record<string, unknown> {
+  const json = (files[`corpus/${lineFile(source, id)}`] ?? '')
+    .split('\n')
+    .find(text => text && JSON.parse(text).id === id)
+  if (!json) throw new Error(`no ${source} line ${id}`)
+  return JSON.parse(json)
+}
+
+/** A page as it reads, with its sentences written out. */
+export function readResolvedPage(files: Record<string, string>, path: string): any {
+  return resolvePage(JSON.parse(files[path] as string) as PointerPage, readCorpusIndex(writeTree(files))).page
+}
+
+/**
+ * Stores a page whose sentences are written out the way the dictionary does: pointers, new cantohok lines, and
+ * changes to the lines its sentences point at. A sentence that is already a pointer is kept as it is.
+ */
+export function storeResolvedPage(files: Record<string, string>, path: string, page: any): void {
+  const stored = files[path] === undefined ? undefined : (JSON.parse(files[path] as string) as PointerPage)
+  let minted = 0
+  const result = toPointerPage(
+    page,
+    readCorpusIndex(writeTree(files)),
+    stored,
+    () => `minted${String(++minted).padStart(2, '0')}`,
+  )
+  for (const line of result.newLines) putLine(files, 'cantohok', line)
+  for (const change of result.changes) {
+    const line = getLine(files, change.corpus, change.line) as { english: { by: string; text: string }[] }
+    if (change.jyutping !== undefined) (line as { jyutping?: string }).jyutping = change.jyutping
+    if (change.english) line.english = [change.english, ...line.english.slice(1)]
+    putLine(files, change.corpus, line as unknown as { id: string })
+  }
+  files[path] = `${JSON.stringify(result.page, null, 2)}\n`
+  dropUnshownLines(files)
+}
+
+/** Stores every page file in `files` whose sentences are written out as pointers (see storeResolvedPage). */
+export function storeAllPages(files: Record<string, string>): Record<string, string> {
+  for (const path of Object.keys(files)
+    .filter(name => name.startsWith('cantonese/'))
+    .sort())
+    storeResolvedPage(files, path, JSON.parse(files[path] as string))
+  dropUnshownLines(files)
+  return files
+}
+
+/** Removes every cantohok line in `files` that no page points at, as the dictionary does once a line is replaced. */
+export function dropUnshownLines(files: Record<string, string>): void {
+  const shown = new Set<string>()
+  for (const [path, text] of Object.entries(files)) {
+    if (!path.startsWith('cantonese/')) continue
+    let page: PointerPage
+    try {
+      page = JSON.parse(text) as PointerPage
+    } catch {
+      continue
+    }
+    for (const entry of Array.isArray(page?.english) ? page.english : [])
+      for (const pointer of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
+        shown.add(`${pointer.corpus}:${pointer.line}`)
+  }
+  for (const path of Object.keys(files).filter(
+    name => name.startsWith('corpus/cantohok/') && name.endsWith('.jsonl'),
+  )) {
+    const kept = (files[path] as string)
+      .split('\n')
+      .filter(json => json && shown.has(`cantohok:${JSON.parse(json).id}`))
+    if (kept.length) files[path] = kept.map(json => `${json}\n`).join('')
+    else delete files[path]
   }
 }

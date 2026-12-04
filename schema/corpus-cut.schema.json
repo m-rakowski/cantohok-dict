@@ -1,0 +1,33 @@
+{
+  "$id": "corpus-cut.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "A corpus line cut into words, in order. Each word names the dictionary page it is in this sentence (null: no page fits), and for a page, how good the sentence is as that page's example for a beginner.",
+  "items": {
+    "additionalProperties": false,
+    "properties": {
+      "asExample": {
+        "enum": ["great", "ok", "poor"]
+      },
+      "page": {
+        "oneOf": [
+          {
+            "pattern": "^[a-z0-9]{8}$",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "w": {
+        "minLength": 1,
+        "type": "string"
+      }
+    },
+    "required": ["page", "w"],
+    "type": "object"
+  },
+  "minItems": 1,
+  "title": "cut",
+  "type": "array"
+}

@@ -58,3 +58,11 @@ test('collectTakenIds skips a page file that is not valid JSON, or has no string
   })
   assert.deepEqual(collectTakenIds(root), new Set(['bbbbbbb1']))
 })
+
+test('collectTakenIds: a sentence written for the dictionary keeps its id in corpus/cantohok/', () => {
+  const root = writeTree({
+    'corpus/cantohok/c0.jsonl':
+      '{"by":"gpt-5.6-luna","english":[{"by":"gpt-5.6-luna","text":"e"}],"id":"dma35t3g","jyutping":"j","jyutpingBy":"writer","text":"t"}\n',
+  })
+  assert.deepEqual(collectTakenIds(root), new Set(['dma35t3g']))
+})

@@ -110,15 +110,7 @@ part of speech, one reading and one sense. Here is
       "word": "wave",
       "meaning": "wave your hand hello/goodbye",
       "note": "This is the all-purpose choice for waving your hand in greeting or goodbye, including a farewell signal.",
-      "exampleSentences": [
-        {
-          "id": "k3m9x2pq",
-          "english": "I wave to him when I leave.",
-          "traditional": "我走嗰陣同佢揮手。",
-          "jyutping": "ngo5 zau2 go2 zan6 tung4 keoi5 fai1 sau2。",
-          "source": { "by": "gpt-5.6-luna" }
-        }
-      ]
+      "exampleSentences": [{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }]
     }
   ],
   "traditional": "揮手",
@@ -189,44 +181,36 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   so the characters and the part of speech cannot hold `\ : * ? " < > |`. For a `/` in the characters, write `／` (U+FF0F, the fullwidth slash).
 - You can add, remove, merge and reorder English entries, and add several
   example sentences to an English entry.
-- Every example sentence has an `id` (8 lowercase letters or digits, from
+- An example sentence is a pointer at the corpus line that holds it:
+  `{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }`. Every
+  sentence is stored once, in `corpus/` (see [corpus/README.md](corpus/README.md)),
+  so a fix to a line shows on every page that points at it. A page written with its sentences out in
+  full (pasted from an editor, or written by hand) is stored this way by `pnpm store-page cantonese/<file>.json`,
+  which points each sentence at its line and makes a `corpus/cantohok/` line for each new one. The order of
+  `exampleSentences` is the order a reader sees them in. A sentence written for
+  the dictionary is a line of `corpus/cantohok/`: `by` names its writer
+  (`gpt-5.6-luna`, the model most were written with, `cantonesellm-v2.0-30b`,
+  `claude-opus-5.5`, `claude` for a Claude model whose name was not recorded,
+  or `contributor`, a person), and each English names its own writer. A new
+  writer is added to `schema/corpus-cantohok.schema.json`'s `writer` list on
+  purpose, in the change that first uses it. The check refuses a pointer at a
+  line that is not in `corpus/`, and a cantohok line that is another corpus
+  line word for word (point at that line instead).
+- Every pointer has an `id` (8 lowercase letters or digits, from
   `pnpm run new-id`), used by no other sentence in the repo. It names that
-  sentence for good, so an app can remember a sentence someone picked even
-  after its text is corrected. A sentence keeps its `id` wherever it goes:
-  when you fix its words, when you move it to another English entry, and when
-  you move it to another page (merging or splitting pages included). Only a
-  brand-new sentence gets a new `id`, and so does a copy: if a sentence is kept
-  in two places, the second one gets its own. Sentence ids are not in
-  `pages-by-id.json`, and the exports leave them out.
-- An example sentence's `jyutping` keeps everything in the sentence that is
-  not a Chinese character, in place: one syllable per character, English
-  words and numbers copied as words between spaces, and punctuation copied
-  with no space around it unless the sentence has one there. So
-  `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
-  and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A sentence copied
-  from `corpus/` follows the same rule, so where its line's reading leaves out
-  an English letter the sentence has (`H股` read `gu2`), the page's reading
-  has it (`H gu2`). This is about sentences only: a page's own `jyutping`, the
-  word's reading, follows the rules above.
-- Every example sentence says where it came from, in `source`. A sentence
-  written for the dictionary names its writer: `{ "by": "gpt-5.6-luna" }` (the
-  model most sentences were written with), or `cantonesellm-v2.0-30b`,
-  `claude-opus-5.5`, `claude` (a Claude model whose name was not recorded), or
-  `contributor` (a person: a reader who suggested it, or the maintainer). A
-  sentence copied from a line of `corpus/` names that line instead, so anyone
-  can find the original and its license: `{ "corpus": "hkcancor", "line":
-"bb6fb93ff6fa85b7", "englishBy": "gpt-5.6-luna" }`. `englishBy` names who
-  wrote the English when that is not the sentence's writer (a written sentence)
-  or not the corpus's own translator (a copied one); a Tatoeba sentence with its
-  translator's English has none. The check refuses a sentence without a source,
-  a writer not in the schema's list, a line that is not in `corpus/`, a line
-  whose text is not the sentence's Chinese, a copied sentence without
-  `englishBy` whose English is not the line's own by a person, and a sentence
-  said to be written here that is a corpus line word for word (it is a copy: give
-  it that line). Rewriting a sentence's Chinese makes you its writer, and
-  rewriting only its English makes you its `englishBy`: change the `source` to
-  say so. A new writer is added to the schema's `writer` list on purpose, in the
-  change that first uses it.
+  sentence on its page for good, so an app can remember a sentence someone
+  picked even after its text is corrected. It keeps its `id` wherever it goes:
+  when you move it to another English entry or another page. Only a new
+  pointer gets a new `id`, so two pages showing one line each have their own.
+  A new cantohok line takes the `id` of the pointer that first shows it.
+  Sentence ids are not in `pages-by-id.json`, and the exports leave them out.
+- A written sentence's `jyutping` (a cantohok line) keeps everything in the
+  sentence that is not a Chinese character, in place: one syllable per
+  character, English words and numbers copied as words between spaces, and
+  punctuation copied with no space around it unless the sentence has one there.
+  So `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
+  and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A line from another
+  corpus keeps that corpus's reading (corpus/README.md says how each is made).
 - An English entry's `note` must read on its own (no "sense 2", no "the side of
   the meaning"), and an English example must name real people and things rather than
   placeholder letters.

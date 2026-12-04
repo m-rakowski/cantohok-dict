@@ -1,11 +1,12 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
-import { checkCorpus, lineFile } from './corpus.ts'
+import { canonicalLine, checkCorpus, lineFile } from './corpus.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
 const TATOEBA = 'corpus/tatoeba/08.jsonl'
 const HKCANCOR = 'corpus/hkcancor/49.jsonl'
 const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
+const CANTOHOK = 'corpus/cantohok/dc.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -265,7 +266,7 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
       files[TATOEBA] = line({ ...parse(files, TATOEBA), english: [] })
     }),
     [
-      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice)',
+      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok)',
       'corpus/tatoeba/08.jsonl:1: /english must NOT have fewer than 1 items',
       'corpus/tatoeba/0b.jsonl: not a corpus file (expected <two hex digits>.jsonl)',
     ],
@@ -298,5 +299,85 @@ test('a Hambaanglaang line keeps its gloss and may add one machine translation, 
       ],
       ['corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items'],
     ],
+  )
+})
+
+test('a written reading may read Latin aloud: its syllables are not counted against the characters', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), text: '我搭Uber。', jyutping: 'ngo5 daap3 jau1 baa4。' })
+    }),
+    [],
+  )
+})
+
+test('a cantohok line names its writer from the list of writers', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
+    }),
+    [
+      'corpus/cantohok/dc.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
+    ],
+  )
+})
+
+const CUT = [
+  { w: '我', page: 'ppppppp1', asExample: 'great' },
+  { w: '啲', page: null },
+  { w: '龍', page: 'ppppppp2', asExample: 'ok' },
+  { w: '喺邊度', page: null },
+  { w: '呀', page: 'ppppppp3', asExample: 'poor' },
+]
+const withCut = (cut: unknown, change: (value: Record<string, unknown>) => void = () => {}) =>
+  checkWith(files => {
+    const value = { ...parse(files, TATOEBA), cut }
+    change(value)
+    files[TATOEBA] = `${canonicalLine(value)}\n`
+  })
+
+test('a cut whose words spell the sentence, each naming a page or none, passes', () => {
+  assert.deepEqual(withCut(CUT), [])
+})
+
+test("a cut whose words don't spell the sentence", () => {
+  assert.deepEqual(withCut(CUT.slice(0, 4)), [
+    'corpus/tatoeba/08.jsonl:1: cut spells "我啲龍喺邊度", not the sentence\'s "我啲龍喺邊度呀"',
+  ])
+})
+
+test('a cut naming a page the dictionary does not have', () => {
+  assert.deepEqual(withCut([{ w: '我啲龍喺邊度呀', page: 'zzzzzzzz', asExample: 'ok' }]), [
+    'corpus/tatoeba/08.jsonl:1: cut word "我啲龍喺邊度呀" names page zzzzzzzz, which pages-by-id.json does not have',
+  ])
+})
+
+test('a page word without asExample, and a none word with one', () => {
+  assert.deepEqual(
+    withCut([
+      { w: '我啲龍', page: 'ppppppp1' },
+      { w: '喺邊度呀', page: null, asExample: 'ok' },
+    ]),
+    [
+      'corpus/tatoeba/08.jsonl:1: cut word "我啲龍" names a page but no asExample',
+      'corpus/tatoeba/08.jsonl:1: cut word "喺邊度呀" names no page but has an asExample',
+    ],
+  )
+})
+
+test('an asExample outside great, ok and poor', () => {
+  assert.deepEqual(withCut([{ w: '我啲龍喺邊度呀', page: 'ppppppp1', asExample: 'fine' }]), [
+    'corpus/tatoeba/08.jsonl:1: /cut/0/asExample must be equal to one of the allowed values: great, ok, poor',
+  ])
+})
+
+test('a line over 30 characters carries no cut', () => {
+  const text = '我'.repeat(31)
+  assert.deepEqual(
+    withCut([{ w: text, page: null }], value => {
+      value.text = text
+      value.jyutping = Array.from({ length: 31 }, () => 'ngo5').join(' ')
+    }),
+    ['corpus/tatoeba/08.jsonl:1: a line over 30 characters carries no cut'],
   )
 })
