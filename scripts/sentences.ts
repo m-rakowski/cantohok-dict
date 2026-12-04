@@ -139,7 +139,13 @@ function englishWriter(sentence: Example, corpus: CorpusSource): string {
 }
 
 /** The change that brings a line to what the sentence says, or null when they agree. */
-function changeFor(sentence: Example, corpus: CorpusSource, lineId: string, index: CorpusIndex): LineChange | null {
+function changeFor(
+  sentence: Example,
+  corpus: CorpusSource,
+  lineId: string,
+  index: CorpusIndex,
+  writer?: string,
+): LineChange | null {
   const resolved = resolveExample({ id: sentence.id ?? '', corpus, line: lineId }, index)
   if (!resolved) return null
   const change: LineChange = { corpus, line: lineId }
@@ -149,9 +155,15 @@ function changeFor(sentence: Example, corpus: CorpusSource, lineId: string, inde
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.
   const source = sentence.source
   const ownEnglish = source !== undefined && 'corpus' in source && source.englishBy === undefined
-  const writer = ownEnglish && lineWriter !== undefined ? lineWriter : englishWriter(sentence, corpus)
-  if (resolved.english !== sentence.english || lineWriter !== writer)
-    change.english = { by: writer, text: sentence.english }
+  // A suggestion's writer labels English it changed; the same words under another writer are no change.
+  if (writer !== undefined) {
+    if (resolved.english !== sentence.english)
+      change.english = { by: englishWriter({ ...sentence, source: { by: writer } }, corpus), text: sentence.english }
+    return change.jyutping === undefined && change.english === undefined ? null : change
+  }
+  const ownWriter = ownEnglish && lineWriter !== undefined ? lineWriter : englishWriter(sentence, corpus)
+  if (resolved.english !== sentence.english || lineWriter !== ownWriter)
+    change.english = { by: ownWriter, text: sentence.english }
   return change.jyutping === undefined && change.english === undefined ? null : change
 }
 
@@ -188,7 +200,7 @@ export function toPointerPage(
   const attributed = (sentence: Example): Example =>
     writer === undefined ? sentence : { ...sentence, source: { by: writer } }
   const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
-    const change = changeFor(attributed(sentence), corpus, line, index)
+    const change = changeFor(sentence, corpus, line, index, writer)
     if (change) changes.push(change)
     return { id: sentence.id as string, corpus, line }
   }

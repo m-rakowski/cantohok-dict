@@ -353,3 +353,8 @@ test("storing a page refuses to change another corpus's line: that goes through 
     /tatoeba:1792543 would change: store a page that agrees with its corpus lines/,
   )
 })
+
+test('given a writer, a sentence that says what its line says is no change', () => {
+  const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
+  assert.deepEqual(toPointerPage(pageWith([LUNA_SENTENCE]), index(), previous, undefined, 'contributor').changes, [])
+})
