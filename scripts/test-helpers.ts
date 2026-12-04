@@ -156,7 +156,13 @@ export function readResolvedPage(files: Record<string, string>, path: string): a
  */
 export function storeResolvedPage(files: Record<string, string>, path: string, page: any): void {
   const stored = files[path] === undefined ? undefined : (JSON.parse(files[path] as string) as PointerPage)
-  const result = toPointerPage(page, readCorpusIndex(writeTree(files)), stored)
+  let minted = 0
+  const result = toPointerPage(
+    page,
+    readCorpusIndex(writeTree(files)),
+    stored,
+    () => `minted${String(++minted).padStart(2, '0')}`,
+  )
   for (const line of result.newLines) putLine(files, 'cantohok', line)
   for (const change of result.changes) {
     const line = getLine(files, change.corpus, change.line) as { english: { by: string; text: string }[] }

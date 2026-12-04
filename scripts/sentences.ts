@@ -160,6 +160,7 @@ export function toPointerPage(
   page: PageInput,
   index: CorpusIndex,
   previous?: PointerPage,
+  mintId?: () => string,
 ): { page: PointerPage; newLines: (CorpusLine & { jyutpingBy: 'writer' })[]; changes: LineChange[] } {
   const before = new Map(previous?.english.flatMap(entry => entry.exampleSentences.map(p => [p.id, p] as const)) ?? [])
   const newLines: (CorpusLine & { jyutpingBy: 'writer' })[] = []
@@ -188,10 +189,17 @@ export function toPointerPage(
       return { id: sentence.id as string, corpus: corpus as CorpusSource, line: line.join(':') }
     }
     const by = source && 'by' in source ? source.by : 'contributor'
+    // A sentence keeps its id when its Chinese is rewritten, but it is a new sentence: a new line, so any other page
+    // showing the old line keeps showing it.
+    let lineId = sentence.id as string
+    if (index.byKey.has(lineKey('cantohok', lineId))) {
+      if (!mintId) throw new Error(`cantohok line ${lineId} already holds another sentence; a new line needs a new id`)
+      lineId = mintId()
+    }
     const line = {
       by,
       english: [{ by: englishWriter(sentence, 'cantohok'), text: sentence.english }],
-      id: sentence.id as string,
+      id: lineId,
       jyutping: sentence.jyutping,
       jyutpingBy: 'writer' as const,
       text: sentence.traditional,
@@ -200,7 +208,7 @@ export function toPointerPage(
     const key = lineKey('cantohok', line.id)
     index.byKey.set(key, line)
     index.byText.set(line.text, [...(index.byText.get(line.text) ?? []), key])
-    return { id: line.id, corpus: 'cantohok', line: line.id }
+    return { id: sentence.id as string, corpus: 'cantohok', line: line.id }
   }
   const english = page.english.map(entry => ({ ...entry, exampleSentences: entry.exampleSentences.map(pointerFor) }))
   return { page: { ...page, english }, newLines, changes }

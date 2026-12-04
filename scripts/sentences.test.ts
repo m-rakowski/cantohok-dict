@@ -200,3 +200,23 @@ test("a written sentence that names no source is a contributor's, English includ
     },
   ])
 })
+
+test('rewriting the Chinese of a written sentence makes a new line, leaving the old one for any page that shows it', () => {
+  const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
+  const rewritten = { ...LUNA_SENTENCE, traditional: '我搬嚟香港之前去過台灣。', source: { by: 'contributor' } }
+  const result = toPointerPage(pageWith([rewritten]), index(), previous, () => 'mmmmmmm1')
+  assert.deepEqual(result.page, pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'mmmmmmm1' }]))
+  assert.deepEqual(
+    result.newLines.map(line => [line.id, line.text]),
+    [['mmmmmmm1', '我搬嚟香港之前去過台灣。']],
+  )
+  assert.deepEqual(result.changes, [])
+})
+
+test('a new line whose id is taken, with no minter, refuses', () => {
+  const rewritten = { ...LUNA_SENTENCE, traditional: '我搬嚟香港之前去過台灣。', source: { by: 'contributor' } }
+  assert.throws(
+    () => toPointerPage(pageWith([rewritten]), index()),
+    /cantohok line dma35t3g already holds another sentence/,
+  )
+})
