@@ -176,7 +176,7 @@ export function storeResolvedPage(files: Record<string, string>, path: string, p
 /** Stores every page file in `files` whose sentences are written out as pointers (see storeResolvedPage). */
 export function storeAllPages(files: Record<string, string>): Record<string, string> {
   for (const path of Object.keys(files)
-    .filter(path => path.startsWith('cantonese/'))
+    .filter(name => name.startsWith('cantonese/'))
     .sort())
     storeResolvedPage(files, path, JSON.parse(files[path] as string))
   return files

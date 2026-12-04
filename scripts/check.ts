@@ -75,11 +75,11 @@
 // and reports whatever they flag, on top of the checks above that only make
 // sense by comparing files to each other.
 import { patternProblem } from './pattern.ts'
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
 import type { ValidateFunction } from 'ajv'
-import { checkCorpus, CORPUS_SOURCES, type CorpusSource } from './corpus.ts'
+import { checkCorpus } from './corpus.ts'
 import { formatSchemaError } from './schema-errors.ts'
 import { listPageFiles } from './repo.ts'
 import { readCorpusIndex, resolvePage, type CorpusIndex, type PointerPage } from './sentences.ts'
@@ -195,10 +195,10 @@ function checkCantohokCopies(index: CorpusIndex, errors: string[]): void {
   for (const keys of index.byText.values()) {
     const other = keys.find(key => !key.startsWith('cantohok:'))
     if (!other) continue
-    for (const key of keys.filter(key => key.startsWith('cantohok:'))) {
+    for (const ours of keys.filter(key => key.startsWith('cantohok:'))) {
       const [corpus, ...line] = other.split(':')
       errors.push(
-        `corpus/${key.replace(':', ' line ')} is corpus/${corpus} line ${line.join(':')} word for word: point at that line instead`,
+        `corpus/${ours.replace(':', ' line ')} is corpus/${corpus} line ${line.join(':')} word for word: point at that line instead`,
       )
     }
   }

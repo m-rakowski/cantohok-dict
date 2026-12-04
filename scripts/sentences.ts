@@ -51,22 +51,26 @@ export function indexCorpusLines(lines: Iterable<[CorpusSource, CorpusLine]>): C
   return { byKey, byText }
 }
 
+/** Each line of one corpus file; a line that is not JSON is left to checkCorpus to report. */
+function* fileLines(path: string): Generator<CorpusLine> {
+  for (const json of readFileSync(path, 'utf8').split('\n')) {
+    if (!json) continue
+    let value: CorpusLine
+    try {
+      value = JSON.parse(json)
+    } catch {
+      continue
+    }
+    yield { ...value, english: value.english ?? [] }
+  }
+}
+
 function* corpusLines(root: string): Generator<[CorpusSource, CorpusLine]> {
   for (const corpus of CORPUS_SOURCES) {
     const dir = join(root, 'corpus', corpus)
     if (!existsSync(dir)) continue
     for (const name of readdirSync(dir).sort())
-      if (name.endsWith('.jsonl'))
-        for (const json of readFileSync(join(dir, name), 'utf8').split('\n')) {
-          if (!json) continue
-          let value: CorpusLine
-          try {
-            value = JSON.parse(json)
-          } catch {
-            continue // reported by checkCorpus
-          }
-          yield [corpus, { ...value, english: value.english ?? [] }]
-        }
+      if (name.endsWith('.jsonl')) for (const line of fileLines(join(dir, name))) yield [corpus, line]
   }
 }
 

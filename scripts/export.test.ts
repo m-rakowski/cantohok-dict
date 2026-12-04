@@ -376,12 +376,12 @@ test("the exports name a copied sentence's corpus line, and who wrote its Englis
   const page = JSON.parse(files[path])
   page.english[0].exampleSentences[0] = { id: 'sssssss1', corpus: 'hkcancor', line: '5a5bd02187dbff6a' }
   files[path] = JSON.stringify(page, null, 2) + '\n'
-  const repo = loadValidRepo(writeTree(storeAllPages(files)))
-  const cab = toCsv(repo)
+  const copied = loadValidRepo(writeTree(storeAllPages(files)))
+  const cab = toCsv(copied)
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
   assert.ok(cab?.endsWith(',hkcancor 5a5bd02187dbff6a; English by gpt-5.6-luna'), cab)
-  const row = toJsonl(repo)
+  const row = toJsonl(copied)
     .split('\n')
     .map(line => (line ? JSON.parse(line) : null))
     .find(line => line?.id === 'aaaaaaa1')

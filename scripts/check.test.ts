@@ -1530,12 +1530,6 @@ test('a page with no English word and two meanings', () => {
   )
 })
 
-// A sentence's source: who wrote it, or which corpus line it was copied from.
-const HKCANCOR_LINE = '5a5bd02187dbff6a'
-const HKCANCOR_TEXT = '但係個，你個唇膏比較淺色，深et1et1少少，我覺得可以。'
-const setCabSentence = (edit: (sentence: any) => void) =>
-  editPage(CAB_PAGE, page => edit(page.english[0].exampleSentences[0]))
-
 test('unknownSyllables: words that are neither a known syllable nor in the text, each once', () => {
   const known = new Set(['bei2', 'cim1', 'gwo3', 'jeng4', 'ngaan5', 'seoi2', 'sik1'])
   assert.deepEqual(unknownSyllables('bei2 one2 cim1 one2', '俾One2Free簽', known), ['one2'])

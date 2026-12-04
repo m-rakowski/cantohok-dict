@@ -376,7 +376,7 @@ test('a line over 30 characters carries no cut', () => {
   assert.deepEqual(
     withCut([{ w: text, page: null }], value => {
       value.text = text
-      value.jyutping = Array(31).fill('ngo5').join(' ')
+      value.jyutping = Array.from({ length: 31 }, () => 'ngo5').join(' ')
     }),
     ['corpus/tatoeba/08.jsonl:1: a line over 30 characters carries no cut'],
   )
