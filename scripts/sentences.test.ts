@@ -225,3 +225,12 @@ test('a page of the wrong shape is returned as it is, for the schema to report',
   const malformed = { id: 'ppppppp9', english: 'not a list' } as unknown as PointerPage
   assert.deepEqual(resolvePage(malformed, index()), { page: malformed, missing: [] })
 })
+
+test('a written sentence with no id takes a minted one, and refuses without a minter', () => {
+  const idless = { traditional: '食咗飯未？', jyutping: 'sik6 zo2 faan6 mei6？', english: 'Have you eaten?' }
+  assert.deepEqual(
+    toPointerPage(pageWith([idless]), index(), undefined, () => 'mmmmmmm2').page,
+    pageWith([{ id: 'mmmmmmm2', corpus: 'cantohok', line: 'mmmmmmm2' }]),
+  )
+  assert.throws(() => toPointerPage(pageWith([idless]), index()), /a sentence with no id needs one minted/)
+})

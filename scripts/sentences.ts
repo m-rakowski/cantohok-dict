@@ -177,8 +177,13 @@ export function toPointerPage(
     if (change) changes.push(change)
     return { id: sentence.id as string, corpus, line }
   }
-  const pointerFor = (sentence: Example | Pointer): Pointer => {
-    if (isPointer(sentence)) return sentence
+  const pointerFor = (written: Example | Pointer): Pointer => {
+    if (isPointer(written)) return written
+    let sentence = written
+    if (sentence.id === undefined) {
+      if (!mintId) throw new Error(`"${sentence.traditional}": a sentence with no id needs one minted`)
+      sentence = { ...sentence, id: mintId() }
+    }
     const had = sentence.id === undefined ? undefined : before.get(sentence.id)
     if (had && index.byKey.get(lineKey(had.corpus, had.line))?.text === sentence.traditional)
       return point(sentence, had.corpus, had.line)
