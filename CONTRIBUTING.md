@@ -184,7 +184,9 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
 - An example sentence is a pointer at the corpus line that holds it:
   `{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }`. Every
   sentence is stored once, in `corpus/` (see [corpus/README.md](corpus/README.md)),
-  so a fix to a line shows on every page that points at it. The order of
+  so a fix to a line shows on every page that points at it. A page written with its sentences out in
+  full (pasted from an editor, or written by hand) is stored this way by `pnpm store-page cantonese/<file>.json`,
+  which points each sentence at its line and makes a `corpus/cantohok/` line for each new one. The order of
   `exampleSentences` is the order a reader sees them in. A sentence written for
   the dictionary is a line of `corpus/cantohok/`: `by` names its writer
   (`gpt-5.6-luna`, the model most were written with, `cantonesellm-v2.0-30b`,

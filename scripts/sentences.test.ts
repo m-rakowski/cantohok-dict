@@ -368,3 +368,19 @@ test('given a writer, a sentence that says what its line says is no change', () 
   const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
   assert.deepEqual(toPointerPage(pageWith([LUNA_SENTENCE]), index(), previous, undefined, 'contributor').changes, [])
 })
+
+test('a reading that differs only in the Latin or punctuation laid in place is no change; another syllable is', () => {
+  const corpus = index()
+  const tatoeba = {
+    id: 'ccccccc3',
+    traditional: '我啲龍喺邊度呀？',
+    english: 'Where are my dragons?',
+    source: { corpus: 'tatoeba', line: '1792543' },
+  }
+  const same = toPointerPage(pageWith([{ ...tatoeba, jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3' }]), corpus)
+  assert.deepEqual(same.changes, [])
+  const other = toPointerPage(pageWith([{ ...tatoeba, jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？' }]), corpus)
+  assert.deepEqual(other.changes, [
+    { corpus: 'tatoeba', line: '1792543', jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa1？' },
+  ])
+})

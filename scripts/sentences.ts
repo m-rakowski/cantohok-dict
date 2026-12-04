@@ -153,7 +153,9 @@ function changeFor(
   const resolved = resolveExample({ id: sentence.id ?? '', corpus, line: lineId }, index)
   if (!resolved) return null
   const change: LineChange = { corpus, line: lineId }
-  if (resolved.jyutping !== sentence.jyutping) change.jyutping = sentence.jyutping
+  // Only the syllables are the reading: Latin and punctuation laid in place are how a page or a corpus writes it.
+  const syllables = (reading: string) => (reading.match(/[a-z]+[1-6]/gu) ?? []).join(' ')
+  if (syllables(resolved.jyutping) !== syllables(sentence.jyutping)) change.jyutping = sentence.jyutping
   const line = index.byKey.get(lineKey(corpus, lineId))
   const lineWriter = line?.english.find(english => english.text === resolved.english)?.by
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.

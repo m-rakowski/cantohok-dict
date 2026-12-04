@@ -12,7 +12,8 @@
     "typecheck": "tsc",
     "lint": "oxlint scripts",
     "export": "node scripts/export.ts",
-    "new-id": "node scripts/new-id.ts"
+    "new-id": "node scripts/new-id.ts",
+    "store-page": "node scripts/store-page.ts"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
