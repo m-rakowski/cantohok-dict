@@ -13,8 +13,9 @@ export interface Example {
   source?: SentenceSource
 }
 
-/** Who wrote a sentence (`by`), or the corpus line it was copied from; `englishBy` names who wrote its English when someone else did. */
-export type SentenceSource = { by: string; englishBy?: string } | { corpus: string; line: string; englishBy?: string }
+/** Who wrote a sentence (`by`, and its corpus/cantohok/ `line` once it has one), or the corpus line it was copied from; `englishBy` names who wrote its English when someone else did. */
+export type SentenceSource =
+  { by: string; englishBy?: string; line?: string } | { corpus: string; line: string; englishBy?: string }
 
 export interface Row {
   id: string

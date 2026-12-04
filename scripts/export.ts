@@ -60,12 +60,20 @@ function eachRow(repo: Repo): ExportRow[] {
       // The exports are English → Cantonese: an entry English has no word for (啊) has no line to be found under.
       // A page holding one has no English type either (check.ts), so neither is null below.
       if (entry.word === null || page.partOfSpeech === null) return
-      // A sentence's id names it inside the repo only; the exports carry its text and where it came from.
+      // A sentence's id, and the cantohok line a written one sits on, name it inside the repo only; the exports carry
+      // its text and who wrote it, or the corpus line it is.
       const examples = entry.exampleSentences.map(({ english, traditional, jyutping, source }) => ({
         english,
         traditional,
         jyutping,
-        ...(source ? { source } : {}),
+        ...(source
+          ? {
+              source:
+                'by' in source
+                  ? { by: source.by, ...(source.englishBy ? { englishBy: source.englishBy } : {}) }
+                  : source,
+            }
+          : {}),
       }))
       const row: ExportRow = {
         id: entry.id ?? `${page.id}:${entry.word}`,

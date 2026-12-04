@@ -88,8 +88,12 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
   if (!english) return null
   const base = { id: pointer.id, traditional: line.text, jyutping: line.jyutping, english: english.text }
   if (pointer.corpus === 'cantohok') {
+    // A written sentence names its writer, and its line: two pages may show one line under their own ids.
     const by = line.by as string
-    return { ...base, source: english.by === by ? { by } : { by, englishBy: english.by } }
+    return {
+      ...base,
+      source: english.by === by ? { by, line: pointer.line } : { by, englishBy: english.by, line: pointer.line },
+    }
   }
   const source = { corpus: pointer.corpus, line: pointer.line }
   return { ...base, source: english.by === 'machine' ? { ...source, englishBy: MACHINE_ENGLISH_WRITER } : source }

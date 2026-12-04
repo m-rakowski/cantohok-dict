@@ -45,14 +45,22 @@ test("a machine translation is the dictionary's model's English", () => {
   )
 })
 
-test('a cantohok pointer resolves to a written sentence, sourced by its writer', () => {
-  assert.deepEqual(resolveExample({ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }, index()), {
-    id: 'dma35t3g',
+test('a cantohok pointer resolves to a written sentence, sourced by its writer and naming its line', () => {
+  assert.deepEqual(resolveExample({ id: 'mzies3lp', corpus: 'cantohok', line: 'dma35t3g' }, index()), {
+    id: 'mzies3lp',
     traditional: '我搬嚟香港之前去過日本。',
     jyutping: 'ngo5 bun1 lei4 hoeng1 gong2 zi1 cin4 heoi3 gwo3 jat6 bun2。',
     english: 'Before I moved to Hong Kong, I had been to Japan.',
-    source: { by: 'gpt-5.6-luna' },
+    source: { by: 'gpt-5.6-luna', line: 'dma35t3g' },
   })
+})
+
+test('a written sentence that names its line points at it, whatever its own id', () => {
+  const pasted = { ...LUNA_SENTENCE, id: 'mzies3lp', source: { by: 'gpt-5.6-luna', line: 'dma35t3g' } }
+  assert.deepEqual(
+    toPointerPage(pageWith([pasted]), index()).page,
+    pageWith([{ id: 'mzies3lp', corpus: 'cantohok', line: 'dma35t3g' }]),
+  )
 })
 
 test('a Hambaanglaang pointer takes a translation, never the word-by-word gloss', () => {
@@ -273,7 +281,9 @@ test('a page stored in a checkout reads back as written, its new sentence a line
     english: [
       {
         ...written.english[0]!,
-        exampleSentences: [{ ...written.english[0]!.exampleSentences[0]!, source: { by: 'contributor' } }],
+        exampleSentences: [
+          { ...written.english[0]!.exampleSentences[0]!, source: { by: 'contributor', line: 'nnnnnnn3' } },
+        ],
       },
     ],
   })
