@@ -220,3 +220,8 @@ test('a new line whose id is taken, with no minter, refuses', () => {
     /cantohok line dma35t3g already holds another sentence/,
   )
 })
+
+test('a page of the wrong shape is returned as it is, for the schema to report', () => {
+  const malformed = { id: 'ppppppp9', english: 'not a list' } as unknown as PointerPage
+  assert.deepEqual(resolvePage(malformed, index()), { page: malformed, missing: [] })
+})

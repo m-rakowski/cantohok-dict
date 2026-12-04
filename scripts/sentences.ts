@@ -90,8 +90,15 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
   return { ...base, source: english.by === 'machine' ? { ...source, englishBy: MACHINE_ENGLISH_WRITER } : source }
 }
 
-/** The page with every pointer resolved, and the pointers that name no line. */
+/** The page with every pointer resolved, and the pointers that name no line. A page of another shape is returned as is. */
 export function resolvePage(page: PointerPage, index: CorpusIndex): { page: PageFile; missing: Pointer[] } {
+  // A page of another shape is left as it is: the schema check, or the app's own parser, says what is wrong with it.
+  const resolvable =
+    page !== null &&
+    typeof page === 'object' &&
+    Array.isArray(page.english) &&
+    page.english.every(entry => Array.isArray(entry?.exampleSentences))
+  if (!resolvable) return { page: page as unknown as PageFile, missing: [] }
   const missing: Pointer[] = []
   const english = page.english.map(entry => ({
     ...entry,
