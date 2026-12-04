@@ -15,7 +15,6 @@
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
 //   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
 //   every sentence they show, here or in another source.
-import { createHash } from 'node:crypto'
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
@@ -29,7 +28,8 @@ import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 import { CORPUS_SOURCES, type CorpusSource } from './types.ts'
-export { CORPUS_SOURCES, type CorpusSource }
+import { canonicalLine, compareIds, lineFile } from './lines.ts'
+export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
 
 interface Word {
   text: string
@@ -81,31 +81,6 @@ const validators = {
   hambaanglaang: ajv.compile(hambaanglaangSchema),
   commonvoice: ajv.compile(commonvoiceSchema),
   cantohok: ajv.compile(cantohokSchema),
-}
-
-function sortKeys(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(item => sortKeys(item))
-  if (value === null || typeof value !== 'object') return value
-  return Object.fromEntries(
-    Object.keys(value)
-      .sort()
-      .map(key => [key, sortKeys((value as Record<string, unknown>)[key])]),
-  )
-}
-
-/** The one accepted form of a line. */
-export function canonicalLine(value: unknown): string {
-  return JSON.stringify(sortKeys(value))
-}
-
-/** `<source>/<hh>.jsonl`: the file a line with this id belongs in. */
-export function lineFile(source: CorpusSource, id: string): string {
-  return `${source}/${createHash('sha1').update(id, 'utf8').digest('hex').slice(0, 2)}.jsonl`
-}
-
-export function compareIds(source: CorpusSource, a: string, b: string): number {
-  if (source === 'tatoeba') return Number(a) - Number(b)
-  return a < b ? -1 : a > b ? 1 : 0
 }
 
 export const HAN = /\p{Script=Han}/gu

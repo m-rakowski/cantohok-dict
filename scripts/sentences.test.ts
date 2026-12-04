@@ -1,6 +1,15 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
-import { readCorpusIndex, resolveExample, resolvePage, toPointerPage, type PointerPage } from './sentences.ts'
+import {
+  readCorpusIndex,
+  readPageFile,
+  resolveExample,
+  resolvePage,
+  storePageFile,
+  toPointerPage,
+  type PointerPage,
+} from './sentences.ts'
+import { checkCorpus } from './corpus.ts'
 import type { PageFile } from './types.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
@@ -233,4 +242,29 @@ test('a written sentence with no id takes a minted one, and refuses without a mi
     pageWith([{ id: 'mmmmmmm2', corpus: 'cantohok', line: 'mmmmmmm2' }]),
   )
   assert.throws(() => toPointerPage(pageWith([idless]), index()), /a sentence with no id needs one minted/)
+})
+
+test('a page stored in a checkout reads back as written, its new sentence a line in its file', () => {
+  const root = writeTree(validFixture())
+  const written = pageWith([
+    {
+      id: 'nnnnnnn3',
+      traditional: '飲咗茶未？',
+      jyutping: 'jam2 zo2 caa4 mei6？',
+      english: 'Had tea yet?',
+      source: { by: 'contributor' },
+    },
+  ])
+  const stored = storePageFile(root, 'cantonese/過_verb_ppppppp9.json', written)
+  assert.deepEqual(stored, pageWith([{ id: 'nnnnnnn3', corpus: 'cantohok', line: 'nnnnnnn3' }]))
+  assert.deepEqual(readPageFile(root, 'cantonese/過_verb_ppppppp9.json'), {
+    ...written,
+    english: [
+      {
+        ...written.english[0]!,
+        exampleSentences: [{ ...written.english[0]!.exampleSentences[0]!, source: { by: 'contributor' } }],
+      },
+    ],
+  })
+  assert.deepEqual(checkCorpus(root), [])
 })

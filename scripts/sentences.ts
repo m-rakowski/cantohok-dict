@@ -2,8 +2,9 @@
 // A page shows a sentence by pointing at its corpus line: { id, corpus, line }. Every sentence is
 // stored once, in corpus/<source>/; this file turns a pointer back into the sentence it names, for
 // the scripts that need its text (check, export) and for anyone reading the dictionary whole.
-import { existsSync, readdirSync, readFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { canonicalLine, compareIds, lineFile } from './lines.ts'
 import { CORPUS_SOURCES, type CorpusSource, type EnglishEntry, type Example, type PageFile } from './types.ts'
 
 /** A page sentence as the page file stores it. `id` names it on the page; the line holds everything else. */
@@ -228,4 +229,46 @@ export function toPointerPage(
   }
   const english = page.english.map(entry => ({ ...entry, exampleSentences: entry.exampleSentences.map(pointerFor) }))
   return { page: { ...page, english }, newLines, changes }
+}
+
+/** A page file in the checkout at `root` (`cantonese/<name>.json`), its pointers resolved. */
+export function readPageFile(root: string, path: string, index: CorpusIndex = readCorpusIndex(root)): PageFile {
+  return resolvePage(JSON.parse(readFileSync(join(root, path), 'utf8')) as PointerPage, index).page
+}
+
+/**
+ * Stores `page`, its sentences written out, in the checkout at `root` as the dictionary stores it: the page file holds
+ * pointers, each new sentence is a corpus/cantohok/ line in its own file, and any line a sentence changes is
+ * rewritten. Returns the page as stored.
+ */
+export function storePageFile(root: string, path: string, page: PageInput, mintId?: () => string): PointerPage {
+  const index = readCorpusIndex(root)
+  const previous = existsSync(join(root, path))
+    ? (JSON.parse(readFileSync(join(root, path), 'utf8')) as PointerPage)
+    : undefined
+  const result = toPointerPage(page, index, previous, mintId)
+  const files = new Set([
+    ...result.newLines.map(line => lineFile('cantohok', line.id)),
+    ...result.changes.map(change => lineFile(change.corpus, change.line)),
+  ])
+  for (const change of result.changes) {
+    const line = index.byKey.get(lineKey(change.corpus, change.line))!
+    if (change.jyutping !== undefined) line.jyutping = change.jyutping
+    if (change.english) {
+      const shown = resolveExample({ id: '', corpus: change.corpus, line: change.line }, index)!
+      line.english[line.english.findIndex(english => english.text === shown.english)] = change.english
+    }
+  }
+  for (const file of files) {
+    const source = file.split('/')[0] as CorpusSource
+    const lines = [...index.byKey.entries()]
+      .filter(([key, line]) => key.startsWith(`${source}:`) && lineFile(source, line.id) === file)
+      .map(([, line]) => line)
+      .sort((a, b) => compareIds(source, a.id, b.id))
+    mkdirSync(join(root, 'corpus', source), { recursive: true })
+    writeFileSync(join(root, 'corpus', file), lines.map(line => `${canonicalLine(line)}\n`).join(''))
+  }
+  mkdirSync(dirname(join(root, path)), { recursive: true })
+  writeFileSync(join(root, path), `${JSON.stringify(result.page, null, 2)}\n`)
+  return result.page
 }
