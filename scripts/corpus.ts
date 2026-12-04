@@ -28,8 +28,8 @@ import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { 
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
-export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
-export type CorpusSource = (typeof CORPUS_SOURCES)[number]
+import { CORPUS_SOURCES, type CorpusSource } from './types.ts'
+export { CORPUS_SOURCES, type CorpusSource }
 
 interface Word {
   text: string

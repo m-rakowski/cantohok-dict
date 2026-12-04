@@ -1,10 +1,10 @@
+// No dependency beyond Node: the app that ships this dictionary imports this file without installing ours.
 // A page shows a sentence by pointing at its corpus line: { id, corpus, line }. Every sentence is
 // stored once, in corpus/<source>/; this file turns a pointer back into the sentence it names, for
 // the scripts that need its text (check, export) and for anyone reading the dictionary whole.
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { CORPUS_SOURCES, type CorpusSource } from './corpus.ts'
-import type { EnglishEntry, Example, PageFile } from './types.ts'
+import { CORPUS_SOURCES, type CorpusSource, type EnglishEntry, type Example, type PageFile } from './types.ts'
 
 /** A page sentence as the page file stores it. `id` names it on the page; the line holds everything else. */
 export interface Pointer {

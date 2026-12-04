@@ -101,6 +101,10 @@ export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 /** pictures.json: a page id → that page's photos, in display order. */
 export type PicturesFile = Record<string, PicturePhoto[]>
 
+/** The corpora under corpus/, one folder each: four open sources and the sentences written for this dictionary. */
+export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
+export type CorpusSource = (typeof CORPUS_SOURCES)[number]
+
 export const ID_PATTERN = /^[a-z0-9]{8}$/
 
 /** Where a Cantonese page's file lives, relative to the repo root. A page with no English type leaves it out (啊_<id>.json). */
