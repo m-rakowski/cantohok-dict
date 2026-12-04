@@ -26,6 +26,7 @@ import hkcancorSchema from '../schema/corpus-hkcancor.schema.json' with { type: 
 import hambaanglaangSchema from '../schema/corpus-hambaanglaang.schema.json' with { type: 'json' }
 import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { type: 'json' }
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
+import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
 export type CorpusSource = (typeof CORPUS_SOURCES)[number]
@@ -34,15 +35,46 @@ interface Word {
   text: string
   jyutping: string
 }
+interface CutWord {
+  w: string
+  page: string | null
+  asExample?: 'great' | 'ok' | 'poor'
+}
 interface Line {
   id: string
   text: string
   jyutping: string | null
   jyutpingBy: string
   words?: Word[]
+  cut?: CutWord[]
 }
 
-const ajv = new Ajv2020({ allErrors: true })
+/** The longest line that gets a cut: a longer one is rarely a beginner's example. */
+export const CUT_MAX_CHARACTERS = 30
+/** What a cut leaves out of the text: spaces and punctuation. */
+const UNCUT = /[\s\p{P}\p{S}]/gu
+
+/** Why a line's cut is wrong, or null. `pageIds` are the pages the dictionary has. */
+export function cutProblems(line: Line, pageIds: ReadonlySet<string>): string[] {
+  if (!line.cut) return []
+  if ([...line.text].length > CUT_MAX_CHARACTERS) return [`a line over ${CUT_MAX_CHARACTERS} characters carries no cut`]
+  const problems: string[] = []
+  const spelled = line.cut.map(word => word.w).join('')
+  const text = line.text.replace(UNCUT, '')
+  if (spelled !== text) problems.push(`cut spells "${spelled}", not the sentence's "${text}"`)
+  for (const word of line.cut) {
+    if (word.page !== null && !pageIds.has(word.page)) {
+      problems.push(`cut word "${word.w}" names page ${word.page}, which pages-by-id.json does not have`)
+    }
+    if (word.page !== null && word.asExample === undefined)
+      problems.push(`cut word "${word.w}" names a page but no asExample`)
+    if (word.page === null && word.asExample !== undefined)
+      problems.push(`cut word "${word.w}" names no page but has an asExample`)
+  }
+  return problems
+}
+
+const ajv = new Ajv2020({ allErrors: true }).addSchema(cutSchema)
 const validators = {
   tatoeba: ajv.compile(tatoebaSchema),
   hkcancor: ajv.compile(hkcancorSchema),
@@ -100,6 +132,10 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
 /** Every problem in corpus/, as `<path>: <message>` (or `<path>:<line>: <message>`). */
 export function checkCorpus(root: string): string[] {
   const errors: string[] = []
+  const lookupPath = join(root, 'pages-by-id.json')
+  const pageIds = new Set<string>(
+    existsSync(lookupPath) ? Object.values(JSON.parse(readFileSync(lookupPath, 'utf8'))) : [],
+  )
   const dir = join(root, 'corpus')
   if (!existsSync(dir)) return ['corpus/: missing']
   for (const name of readdirSync(dir).sort()) {
@@ -155,6 +191,7 @@ export function checkCorpus(root: string): string[] {
           previous = line.id
           const problem = readingProblem(source, line)
           if (problem) errors.push(`${where}: ${problem}`)
+          for (const cutProblem of cutProblems(line, pageIds)) errors.push(`${where}: ${cutProblem}`)
         })
     }
   }

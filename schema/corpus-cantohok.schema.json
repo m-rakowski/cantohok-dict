@@ -38,6 +38,9 @@
     "by": {
       "$ref": "#/$defs/writer"
     },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
     "jyutpingBy": {
       "const": "writer"
     },

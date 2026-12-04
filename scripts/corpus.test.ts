@@ -1,6 +1,6 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
-import { checkCorpus, lineFile } from './corpus.ts'
+import { canonicalLine, checkCorpus, lineFile } from './corpus.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
 const TATOEBA = 'corpus/tatoeba/08.jsonl'
@@ -307,21 +307,85 @@ test('a sentence written for the dictionary is a cantohok line, its reading coun
     checkWith(files => {
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), jyutping: 'ngo5 bun1 lei4。' })
     }),
-    ['corpus/cantohok/c0.jsonl:1: jyutping has 3 syllables for 11 (one per Han character, plus each toned Latin run in the text)'],
+    [
+      'corpus/cantohok/c0.jsonl:1: jyutping has 3 syllables for 11 (one per Han character, plus each toned Latin run in the text)',
+    ],
   )
 })
 
-test('a cantohok line names its writer from the page schema\'s list', () => {
+test("a cantohok line names its writer from the page schema's list", () => {
   assert.deepEqual(
     checkWith(files => {
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
     }),
-    ['corpus/cantohok/c0.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor'],
+    [
+      'corpus/cantohok/c0.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
+    ],
   )
 })
 
-test('the cantohok schema\'s writers are the page schema\'s writers', async () => {
+test("the cantohok schema's writers are the page schema's writers", async () => {
   const page = (await import('../schema/page.schema.json', { with: { type: 'json' } })).default
   const cantohok = (await import('../schema/corpus-cantohok.schema.json', { with: { type: 'json' } })).default
   assert.deepEqual(cantohok.$defs.writer.enum, page.$defs.writer.enum)
+})
+
+const CUT = [
+  { w: '我', page: 'ppppppp1', asExample: 'great' },
+  { w: '啲', page: null },
+  { w: '龍', page: 'ppppppp2', asExample: 'ok' },
+  { w: '喺邊度', page: null },
+  { w: '呀', page: 'ppppppp3', asExample: 'poor' },
+]
+const withCut = (cut: unknown, change: (value: Record<string, unknown>) => void = () => {}) =>
+  checkWith(files => {
+    const value = { ...parse(files, TATOEBA), cut }
+    change(value)
+    files[TATOEBA] = `${canonicalLine(value)}\n`
+  })
+
+test('a cut whose words spell the sentence, each naming a page or none, passes', () => {
+  assert.deepEqual(withCut(CUT), [])
+})
+
+test("a cut whose words don't spell the sentence", () => {
+  assert.deepEqual(withCut(CUT.slice(0, 4)), [
+    'corpus/tatoeba/08.jsonl:1: cut spells "我啲龍喺邊度", not the sentence\'s "我啲龍喺邊度呀"',
+  ])
+})
+
+test('a cut naming a page the dictionary does not have', () => {
+  assert.deepEqual(withCut([{ w: '我啲龍喺邊度呀', page: 'zzzzzzzz', asExample: 'ok' }]), [
+    'corpus/tatoeba/08.jsonl:1: cut word "我啲龍喺邊度呀" names page zzzzzzzz, which pages-by-id.json does not have',
+  ])
+})
+
+test('a page word without asExample, and a none word with one', () => {
+  assert.deepEqual(
+    withCut([
+      { w: '我啲龍', page: 'ppppppp1' },
+      { w: '喺邊度呀', page: null, asExample: 'ok' },
+    ]),
+    [
+      'corpus/tatoeba/08.jsonl:1: cut word "我啲龍" names a page but no asExample',
+      'corpus/tatoeba/08.jsonl:1: cut word "喺邊度呀" names no page but has an asExample',
+    ],
+  )
+})
+
+test('an asExample outside great, ok and poor', () => {
+  assert.deepEqual(withCut([{ w: '我啲龍喺邊度呀', page: 'ppppppp1', asExample: 'fine' }]), [
+    'corpus/tatoeba/08.jsonl:1: /cut/0/asExample must be equal to one of the allowed values: great, ok, poor',
+  ])
+})
+
+test('a line over 30 characters carries no cut', () => {
+  const text = '我'.repeat(31)
+  assert.deepEqual(
+    withCut([{ w: text, page: null }], value => {
+      value.text = text
+      value.jyutping = Array(31).fill('ngo5').join(' ')
+    }),
+    ['corpus/tatoeba/08.jsonl:1: a line over 30 characters carries no cut'],
+  )
 })

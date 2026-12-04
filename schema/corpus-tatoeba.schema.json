@@ -38,6 +38,9 @@
       "minLength": 1,
       "type": ["string", "null"]
     },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
     "jyutpingBy": {
       "enum": ["picker", "tojyutping"]
     },
