@@ -12,7 +12,7 @@
         "additionalProperties": false,
         "properties": {
           "by": {
-            "const": "machine"
+            "enum": ["machine", "contributor"]
           },
           "text": {
             "minLength": 1,
@@ -33,7 +33,7 @@
       "$ref": "corpus-cut.schema.json"
     },
     "jyutpingBy": {
-      "const": "tojyutping"
+      "enum": ["tojyutping", "contributor"]
     },
     "text": {
       "minLength": 1,

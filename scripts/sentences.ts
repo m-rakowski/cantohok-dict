@@ -37,6 +37,8 @@ export type PointerPage = Omit<PageFile, 'english'> & {
 
 /** The writer of English this dictionary added by machine (`"by": "machine"` in a corpus line). */
 const MACHINE_ENGLISH_WRITER = 'gpt-5.6-luna'
+/** Who corrected a line's reading or English (`jyutpingBy`, `english[].by`): a person, not a model. */
+const CONTRIBUTOR = 'contributor'
 
 export const lineKey = (corpus: string, line: string): string => `${corpus}:${line}`
 
@@ -96,7 +98,14 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
     }
   }
   const source = { corpus: pointer.corpus, line: pointer.line }
-  return { ...base, source: english.by === 'machine' ? { ...source, englishBy: MACHINE_ENGLISH_WRITER } : source }
+  // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation names a Tatoeba user, never ours.
+  const englishBy =
+    english.by === 'machine'
+      ? MACHINE_ENGLISH_WRITER
+      : english.by === CONTRIBUTOR && pointer.corpus !== 'tatoeba'
+        ? CONTRIBUTOR
+        : undefined
+  return { ...base, source: englishBy ? { ...source, englishBy } : source }
 }
 
 /** The page with every pointer resolved, and the pointers that name no line. A page of another shape is returned as is. */
@@ -137,7 +146,7 @@ const isPointer = (sentence: Example | Pointer): sentence is Pointer => 'corpus'
 /** Who wrote a sentence's English, as its line stores it. */
 function englishWriter(sentence: Example, corpus: CorpusSource): string {
   const source = sentence.source
-  if (!source) return 'contributor'
+  if (!source) return CONTRIBUTOR
   const writer = 'by' in source ? (source.englishBy ?? source.by) : (source.englishBy ?? 'machine')
   return corpus !== 'cantohok' && writer === MACHINE_ENGLISH_WRITER ? 'machine' : writer
 }
@@ -235,7 +244,7 @@ export function toPointerPage(
       const [corpus, ...line] = hit.split(':')
       return point(sentence, corpus as CorpusSource, line.join(':'))
     }
-    const by = writer ?? (source && 'by' in source ? source.by : 'contributor')
+    const by = writer ?? (source && 'by' in source ? source.by : CONTRIBUTOR)
     // A sentence keeps its id when its Chinese is rewritten, but it is a new sentence: a new line, so any other page
     // showing the old line keeps showing it.
     let lineId = sentence.id as string

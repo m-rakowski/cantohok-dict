@@ -33,7 +33,7 @@
         "additionalProperties": false,
         "properties": {
           "by": {
-            "const": "machine"
+            "enum": ["machine", "contributor"]
           },
           "text": {
             "minLength": 1,

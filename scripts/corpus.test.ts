@@ -7,6 +7,7 @@ const TATOEBA = 'corpus/tatoeba/08.jsonl'
 const HKCANCOR = 'corpus/hkcancor/49.jsonl'
 const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
 const CANTOHOK = 'corpus/cantohok/dc.jsonl'
+const COMMONVOICE = 'corpus/commonvoice/08.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -308,6 +309,58 @@ test('a written reading may read Latin aloud: its syllables are not counted agai
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), text: '我搭Uber。', jyutping: 'ngo5 daap3 jau1 baa4。' })
     }),
     [],
+  )
+})
+
+// A person who corrected a reading or an English is recorded as its writer, `contributor`, so the label stops calling
+// it machine-made. A corrected reading of a copied line is still one syllable per Han character, so it is counted like a
+// generated one; a corrected reading of our own sentence may read Latin aloud, like the writer's.
+test('a reading a contributor corrected is counted against the characters, on a copied line', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[TATOEBA] = line({ ...parse(files, TATOEBA), jyutpingBy: 'contributor' })
+      files[COMMONVOICE] = line({ ...parse(files, COMMONVOICE), jyutpingBy: 'contributor', jyutping: 'kei4 sat6' })
+    }),
+    [
+      'corpus/commonvoice/08.jsonl:1: jyutping has 2 syllables for 14 (one per Han character, plus each toned Latin run in the text)',
+    ],
+  )
+})
+
+test('a reading a contributor corrected on our own sentence may read Latin aloud, as its writer could', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[CANTOHOK] = line({
+        ...parse(files, CANTOHOK),
+        text: '我搭Uber。',
+        jyutping: 'ngo5 daap3 jau1 baa4。',
+        jyutpingBy: 'contributor',
+      })
+    }),
+    [],
+  )
+})
+
+test('an English a contributor corrected is theirs, on an HKCanCor or Common Voice line', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      const hkcancor = parse(files, HKCANCOR)
+      files[HKCANCOR] = line({ ...hkcancor, english: [{ by: 'contributor', text: 'A person wrote this.' }] })
+      files[COMMONVOICE] = line({
+        ...parse(files, COMMONVOICE),
+        english: [{ by: 'contributor', text: 'A person wrote this.' }],
+      })
+    }),
+    [],
+  )
+})
+
+test("a reading that came with the corpus is never a contributor's", () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[HKCANCOR] = line({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+    }),
+    ['corpus/hkcancor/49.jsonl:1: /jyutpingBy must be equal to constant'],
   )
 })
 
