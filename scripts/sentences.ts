@@ -146,7 +146,7 @@ const isPointer = (sentence: Example | Pointer): sentence is Pointer => 'corpus'
 /** Who wrote a sentence's English, as its line stores it. */
 function englishWriter(sentence: Example, corpus: CorpusSource): string {
   const source = sentence.source
-  if (!source) return 'contributor'
+  if (!source) return CONTRIBUTOR
   const writer = 'by' in source ? (source.englishBy ?? source.by) : (source.englishBy ?? 'machine')
   return corpus !== 'cantohok' && writer === MACHINE_ENGLISH_WRITER ? 'machine' : writer
 }
@@ -244,7 +244,7 @@ export function toPointerPage(
       const [corpus, ...line] = hit.split(':')
       return point(sentence, corpus as CorpusSource, line.join(':'))
     }
-    const by = writer ?? (source && 'by' in source ? source.by : 'contributor')
+    const by = writer ?? (source && 'by' in source ? source.by : CONTRIBUTOR)
     // A sentence keeps its id when its Chinese is rewritten, but it is a new sentence: a new line, so any other page
     // showing the old line keeps showing it.
     let lineId = sentence.id as string

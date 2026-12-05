@@ -18,7 +18,7 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
 - `english`: the source's own for Tatoeba (its users' translations) and Hambaanglaang (the
   readers' word-by-word gloss, `"by": "word by word"`); a machine translation added here
   (`"by": "machine"`) for HKCanCor, Common Voice and, next to its gloss, Hambaanglaang. Once a
-  person has corrected that translation, its `by` is `"contributor"`.
+  person has corrected one on HKCanCor or Common Voice, its `by` is `"contributor"`.
 - `jyutping`: the source's own syllables for HKCanCor and Hambaanglaang (`"jyutpingBy": "corpus"`),
   with the sentence's punctuation copied in between them here.
   For Tatoeba and Common Voice it was added here: by ToJyutping (`"tojyutping"`), or chosen
