@@ -9,6 +9,26 @@
       "note": "This is the all-purpose choice for a feast day or ordinary holiday, rather than a named arts event.",
       "exampleSentences": [
         {
+          "id": "pgfrhfng",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_32302184"
+        },
+        {
+          "id": "gmj8533k",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_38887161"
+        },
+        {
+          "id": "m7h2r486",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40847064"
+        },
+        {
+          "id": "zg5i0ba6",
+          "corpus": "cantohok",
+          "line": "zg5i0ba6"
+        },
+        {
           "id": "tw9fybmn",
           "corpus": "cantohok",
           "line": "tw9fybmn"
@@ -20,13 +40,7 @@
       "word": "feast",
       "meaning": "religious holiday/festival",
       "note": "Use this when “feast” means a holiday or festival, especially a religious one, rather than a meal.",
-      "exampleSentences": [
-        {
-          "id": "zg5i0ba6",
-          "corpus": "cantohok",
-          "line": "zg5i0ba6"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "ydk2raug",
@@ -34,6 +48,16 @@
       "meaning": "religious or festival day",
       "note": "Use 節日 for a religious or traditional festival day rather than a period of time off work.",
       "exampleSentences": [
+        {
+          "id": "8de3lca8",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40970903"
+        },
+        {
+          "id": "5di2f93e",
+          "corpus": "tatoeba",
+          "line": "5763176"
+        },
         {
           "id": "xy6phyv4",
           "corpus": "cantohok",
@@ -46,13 +70,7 @@
       "word": "day",
       "meaning": "holiday day",
       "note": "Use 節日 for a holiday or festival observed on a particular day.",
-      "exampleSentences": [
-        {
-          "id": "2ik5kywx",
-          "corpus": "cantohok",
-          "line": "2ik5kywx"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "節日",

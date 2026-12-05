@@ -9,9 +9,29 @@
       "note": "This is the all-purpose spoken construction for considering A to be B.",
       "exampleSentences": [
         {
+          "id": "jj4f9lw0",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39311346"
+        },
+        {
+          "id": "7vy6ba2m",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_31451908"
+        },
+        {
           "id": "ltqms0lk",
           "corpus": "cantohok",
           "line": "ltqms0lk"
+        },
+        {
+          "id": "7m8cob3s",
+          "corpus": "cantohok",
+          "line": "cspkoqrr"
+        },
+        {
+          "id": "i7ab1sxz",
+          "corpus": "tatoeba",
+          "line": "1240180"
         }
       ]
     },
@@ -20,26 +40,14 @@
       "word": "view",
       "meaning": "regard as",
       "note": "Use this construction when regarding A as B, rather than simply looking at A.",
-      "exampleSentences": [
-        {
-          "id": "a5yhhoil",
-          "corpus": "cantohok",
-          "line": "a5yhhoil"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "mrc3optw",
       "word": "deem",
       "meaning": "judge/consider to be",
       "note": "Use this when explicitly regarding or treating A as being B.",
-      "exampleSentences": [
-        {
-          "id": "bdgcadnw",
-          "corpus": "cantohok",
-          "line": "bdgcadnw"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "當…係",

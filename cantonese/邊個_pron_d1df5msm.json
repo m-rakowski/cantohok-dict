@@ -9,9 +9,34 @@
       "note": "This is the all-purpose everyday choice for asking who someone is, in a direct or indirect question.",
       "exampleSentences": [
         {
+          "id": "2mhnr2bv",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39682069"
+        },
+        {
+          "id": "zxqarzm8",
+          "corpus": "tatoeba",
+          "line": "9536289"
+        },
+        {
+          "id": "fty4cqtk",
+          "corpus": "tatoeba",
+          "line": "795411"
+        },
+        {
+          "id": "8pcmf2cd",
+          "corpus": "tatoeba",
+          "line": "6109487"
+        },
+        {
           "id": "mx6awl5p",
           "corpus": "cantohok",
           "line": "mx6awl5p"
+        },
+        {
+          "id": "bfu1z0ij",
+          "corpus": "tatoeba",
+          "line": "4626738"
         }
       ]
     },
@@ -35,9 +60,9 @@
       "note": "Use this as the default bare question for which person or which one.",
       "exampleSentences": [
         {
-          "id": "kcxcdic6",
-          "corpus": "cantohok",
-          "line": "kcxcdic6"
+          "id": "acrjbtmn",
+          "corpus": "tatoeba",
+          "line": "6103554"
         }
       ]
     },
@@ -59,13 +84,7 @@
       "word": "whoever",
       "meaning": "emphatic who",
       "note": "Use this for an emphatic spoken question such as “Who ever thought of that?”",
-      "exampleSentences": [
-        {
-          "id": "66kvnh01",
-          "corpus": "cantohok",
-          "line": "66kvnh01"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "邊個",

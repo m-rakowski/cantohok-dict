@@ -9,31 +9,35 @@
       "note": "Use this as the all-purpose noun for a true, established fact or the facts underlying a case.",
       "exampleSentences": [
         {
-          "id": "iv0gms09",
+          "id": "4hg0q3ne",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_41067550"
+        },
+        {
+          "id": "1bczyhpi",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_37071835"
+        },
+        {
+          "id": "7flzyehq",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40821739"
+        },
+        {
+          "id": "asqqmlsh",
           "corpus": "cantohok",
-          "line": "iv0gms09"
-        }
-      ]
-    },
-    {
-      "id": "4mme6ffd",
-      "word": "truth",
-      "meaning": "facts; reality",
-      "note": "This is the all-purpose choice for factual truth, facts, or a true statement.",
-      "exampleSentences": [
+          "line": "asqqmlsh"
+        },
         {
           "id": "ofreoi24",
           "corpus": "cantohok",
           "line": "ofreoi24"
-        }
-      ]
-    },
-    {
-      "id": "pdqx2zz7",
-      "word": "reality",
-      "meaning": "real fact or thing",
-      "note": "Choose 事實 for a concrete verified fact or real event rather than reality in the broad sense.",
-      "exampleSentences": [
+        },
+        {
+          "id": "pr3dwnbh",
+          "corpus": "hambaanglaang",
+          "line": "00229#0026"
+        },
         {
           "id": "mgoe5h23",
           "corpus": "cantohok",
@@ -42,17 +46,25 @@
       ]
     },
     {
+      "id": "4mme6ffd",
+      "word": "truth",
+      "meaning": "facts; reality",
+      "note": "This is the all-purpose choice for factual truth, facts, or a true statement.",
+      "exampleSentences": []
+    },
+    {
+      "id": "pdqx2zz7",
+      "word": "reality",
+      "meaning": "real fact or thing",
+      "note": "Choose 事實 for a concrete verified fact or real event rather than reality in the broad sense.",
+      "exampleSentences": []
+    },
+    {
       "id": "21g2xf5j",
       "word": "certainty",
       "meaning": "established fact",
       "note": "Use this when the certainty is expressed as an established fact or truth rather than a feeling of confidence.",
-      "exampleSentences": [
-        {
-          "id": "asqqmlsh",
-          "corpus": "cantohok",
-          "line": "asqqmlsh"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "事實",

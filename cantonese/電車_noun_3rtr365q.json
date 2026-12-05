@@ -9,9 +9,29 @@
       "note": "This is the all-purpose everyday word for a tram in Hong Kong.",
       "exampleSentences": [
         {
+          "id": "blixykad",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40955490"
+        },
+        {
           "id": "yj5jbro1",
           "corpus": "cantohok",
           "line": "yj5jbro1"
+        },
+        {
+          "id": "u6tjfoax",
+          "corpus": "hambaanglaang",
+          "line": "00273#0001"
+        },
+        {
+          "id": "ii8oku1a",
+          "corpus": "hambaanglaang",
+          "line": "00026#0008"
+        },
+        {
+          "id": "pn77p01r",
+          "corpus": "hambaanglaang",
+          "line": "00273#0023"
         }
       ]
     },
@@ -20,13 +40,7 @@
       "word": "trolley",
       "meaning": "streetcar / light rail",
       "note": "Pick this for the streetcar or tram reading; Hong Kong speakers use 輕鐵 for specifically light rail.",
-      "exampleSentences": [
-        {
-          "id": "m6803isu",
-          "corpus": "cantohok",
-          "line": "m6803isu"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "電車",
