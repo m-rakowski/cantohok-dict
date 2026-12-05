@@ -37,6 +37,8 @@ export type PointerPage = Omit<PageFile, 'english'> & {
 
 /** The writer of English this dictionary added by machine (`"by": "machine"` in a corpus line). */
 const MACHINE_ENGLISH_WRITER = 'gpt-5.6-luna'
+/** Who corrected a line's reading or English (`jyutpingBy`, `english[].by`): a person, not a model. */
+const CONTRIBUTOR = 'contributor'
 
 export const lineKey = (corpus: string, line: string): string => `${corpus}:${line}`
 
@@ -96,7 +98,14 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
     }
   }
   const source = { corpus: pointer.corpus, line: pointer.line }
-  return { ...base, source: english.by === 'machine' ? { ...source, englishBy: MACHINE_ENGLISH_WRITER } : source }
+  // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation names a Tatoeba user, never ours.
+  const englishBy =
+    english.by === 'machine'
+      ? MACHINE_ENGLISH_WRITER
+      : english.by === CONTRIBUTOR && pointer.corpus !== 'tatoeba'
+        ? CONTRIBUTOR
+        : undefined
+  return { ...base, source: englishBy ? { ...source, englishBy } : source }
 }
 
 /** The page with every pointer resolved, and the pointers that name no line. A page of another shape is returned as is. */

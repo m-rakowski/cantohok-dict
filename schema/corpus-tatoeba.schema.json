@@ -42,7 +42,7 @@
       "$ref": "corpus-cut.schema.json"
     },
     "jyutpingBy": {
-      "enum": ["picker", "tojyutping"]
+      "enum": ["picker", "tojyutping", "contributor"]
     },
     "text": {
       "minLength": 1,

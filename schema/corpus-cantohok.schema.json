@@ -42,7 +42,7 @@
       "$ref": "corpus-cut.schema.json"
     },
     "jyutpingBy": {
-      "const": "writer"
+      "enum": ["writer", "contributor"]
     },
     "text": {
       "minLength": 1,

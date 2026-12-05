@@ -45,6 +45,21 @@ test("a machine translation is the dictionary's model's English", () => {
   )
 })
 
+test("an English a contributor corrected is the contributor's, not the model's", () => {
+  const files: Record<string, string> = withLuna()
+  files['corpus/commonvoice/08.jsonl'] = (files['corpus/commonvoice/08.jsonl'] as string).replace(
+    '"by":"machine"',
+    '"by":"contributor"',
+  )
+  assert.deepEqual(
+    resolveExample(
+      { id: 'aaaaaaa2', corpus: 'commonvoice', line: 'common_voice_yue_31865749' },
+      readCorpusIndex(writeTree(files)),
+    )?.source,
+    { corpus: 'commonvoice', line: 'common_voice_yue_31865749', englishBy: 'contributor' },
+  )
+})
+
 test('a cantohok pointer resolves to a written sentence, sourced by its writer and naming its line', () => {
   assert.deepEqual(resolveExample({ id: 'mzies3lp', corpus: 'cantohok', line: 'dma35t3g' }, index()), {
     id: 'mzies3lp',

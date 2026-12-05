@@ -98,8 +98,9 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
       : `jyutping is not its words' readings with the sentence's marks ("${expected}")`
   }
   // A written reading reads Latin aloud as its writer heard it (Uber is jau1 baa4): only its syllables are checked,
-  // against syllables.txt, by the page check.
-  if (line.jyutpingBy === 'writer') return null
+  // against syllables.txt, by the page check. So may a contributor's correction of one. A contributor's correction of
+  // a copied line's reading is counted like the generated reading it replaced.
+  if (line.jyutpingBy === 'writer' || (source === 'cantohok' && line.jyutpingBy === 'contributor')) return null
   const expected = (line.text.match(HAN) ?? []).length + (line.text.match(TONED) ?? []).length
   const found = (line.jyutping.match(TONED) ?? []).length
   return found === expected
