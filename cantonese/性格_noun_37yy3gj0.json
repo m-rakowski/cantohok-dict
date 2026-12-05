@@ -9,9 +9,29 @@
       "note": "This is the all-purpose choice for a person's characteristic psychological and social traits.",
       "exampleSentences": [
         {
+          "id": "gl68092f",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39172492"
+        },
+        {
+          "id": "fbcg8ma2",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40999705"
+        },
+        {
           "id": "s633hrk5",
           "corpus": "cantohok",
           "line": "s633hrk5"
+        },
+        {
+          "id": "z08lqxbm",
+          "corpus": "tatoeba",
+          "line": "9535808"
+        },
+        {
+          "id": "or6bxg5r",
+          "corpus": "cantohok",
+          "line": "3gxs7gnz"
         }
       ]
     },
@@ -21,6 +41,11 @@
       "meaning": "personality",
       "note": "Use this for the pattern of personality traits that distinguishes a person, group, breed, or type.",
       "exampleSentences": [
+        {
+          "id": "e6nomtkf",
+          "corpus": "cantohok",
+          "line": "8i6u2h0h"
+        },
         {
           "id": "gdnqakav",
           "corpus": "cantohok",
@@ -33,52 +58,28 @@
       "word": "temperament",
       "meaning": "usual disposition",
       "note": "This is the all-purpose choice for a person's usual way of thinking, behaving, and reacting.",
-      "exampleSentences": [
-        {
-          "id": "633q6p5m",
-          "corpus": "cantohok",
-          "line": "633q6p5m"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "52tveqhs",
       "word": "disposition",
       "meaning": "temperament; mood",
       "note": "For a person's general temperament or habitual mood, this is the all-purpose everyday choice.",
-      "exampleSentences": [
-        {
-          "id": "ywd6xb2i",
-          "corpus": "cantohok",
-          "line": "ywd6xb2i"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "aovt712u",
       "word": "being",
       "meaning": "nature; personality",
       "note": "Use this for a person's basic character or personality.",
-      "exampleSentences": [
-        {
-          "id": "gbpn4t12",
-          "corpus": "cantohok",
-          "line": "gbpn4t12"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "pasn8oac",
       "word": "self",
       "meaning": "usual personality / manner",
       "note": "Use this for someone's personality, character, or usual manner rather than for the person as a reflexive self.",
-      "exampleSentences": [
-        {
-          "id": "ht8sgqeb",
-          "corpus": "cantohok",
-          "line": "ht8sgqeb"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "性格",

@@ -9,9 +9,24 @@
       "note": "This is the broad lexical choice for actively stopping an event, plan, or person.",
       "exampleSentences": [
         {
+          "id": "maib8w0p",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39311174"
+        },
+        {
           "id": "5vn74688",
           "corpus": "cantohok",
           "line": "5vn74688"
+        },
+        {
+          "id": "kz4pbqs8",
+          "corpus": "hambaanglaang",
+          "line": "00225p#0042"
+        },
+        {
+          "id": "5q62gw0d",
+          "corpus": "hambaanglaang",
+          "line": "00040p#0030"
         }
       ]
     },
@@ -22,9 +37,9 @@
       "note": "This is the all-purpose verb for preventing an action, plan, or event from happening.",
       "exampleSentences": [
         {
-          "id": "qkfxm3wt",
-          "corpus": "cantohok",
-          "line": "qkfxm3wt"
+          "id": "nzxwo0g0",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_32344214"
         }
       ]
     },
@@ -46,26 +61,14 @@
       "word": "defeat",
       "meaning": "prevent from succeeding",
       "note": "Use this for stopping a plan, action, or intended result from being achieved.",
-      "exampleSentences": [
-        {
-          "id": "cpqxhzir",
-          "corpus": "cantohok",
-          "line": "cpqxhzir"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "hscd5zmg",
       "word": "arrest",
       "meaning": "stop; slow down",
       "note": "This is the all-purpose choice when stopping a process or course from continuing.",
-      "exampleSentences": [
-        {
-          "id": "a31dx6en",
-          "corpus": "cantohok",
-          "line": "a31dx6en"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "阻止",

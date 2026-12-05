@@ -9,6 +9,31 @@
       "note": "This is the all-purpose choice for saying that something is fundamentally, mostly, or generally the case.",
       "exampleSentences": [
         {
+          "id": "0pi9g4l0",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40843191"
+        },
+        {
+          "id": "wv8591gb",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_38888038"
+        },
+        {
+          "id": "3h2piv13",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40835086"
+        },
+        {
+          "id": "z75clxes",
+          "corpus": "hkcancor",
+          "line": "a465a0d8af71677e"
+        },
+        {
+          "id": "i1d3zsxb",
+          "corpus": "hkcancor",
+          "line": "c4cbf76e8a3e7f60"
+        },
+        {
           "id": "l8gsv3p6",
           "corpus": "cantohok",
           "line": "l8gsv3p6"
@@ -22,9 +47,9 @@
       "note": "This is the all-purpose spoken choice for both a broad summary and “in effect.”",
       "exampleSentences": [
         {
-          "id": "oai3lqwn",
-          "corpus": "cantohok",
-          "line": "oai3lqwn"
+          "id": "0f3rp7po",
+          "corpus": "tatoeba",
+          "line": "10645911"
         }
       ]
     },
@@ -34,6 +59,11 @@
       "meaning": "mainly; for the most part",
       "note": "Use this for a broad ‘basically’ or ‘on the whole’ sense that allows some exceptions.",
       "exampleSentences": [
+        {
+          "id": "i4hteg59",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_37047393"
+        },
         {
           "id": "qh1skat6",
           "corpus": "cantohok",
@@ -46,39 +76,21 @@
       "word": "largely",
       "meaning": "mostly; mainly",
       "note": "Use this as the all-purpose spoken choice for saying that something is true for the most part or broadly speaking.",
-      "exampleSentences": [
-        {
-          "id": "3qd6awne",
-          "corpus": "cantohok",
-          "line": "3qd6awne"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "4vmukhkx",
       "word": "practically",
       "meaning": "in practice; effectively",
       "note": "Use this as the everyday default when something is true in effect or for practical purposes, even if not officially so.",
-      "exampleSentences": [
-        {
-          "id": "0ji0r999",
-          "corpus": "cantohok",
-          "line": "0ji0r999"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "298macel",
       "word": "virtually",
       "meaning": "practically; effectively",
       "note": "Use this when something counts as true or functions that way in practice, even if it is not technically or formally true.",
-      "exampleSentences": [
-        {
-          "id": "9diu5667",
-          "corpus": "cantohok",
-          "line": "9diu5667"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "基本上",

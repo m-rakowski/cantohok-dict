@@ -9,9 +9,44 @@
       "note": "For the literal geological event, 地震 is the all-purpose Cantonese word.",
       "exampleSentences": [
         {
+          "id": "7e2415kv",
+          "corpus": "tatoeba",
+          "line": "5355332"
+        },
+        {
+          "id": "oemwonx9",
+          "corpus": "tatoeba",
+          "line": "7996157"
+        },
+        {
+          "id": "81xled86",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_40925391"
+        },
+        {
+          "id": "rt8a43eh",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39312139"
+        },
+        {
+          "id": "76qqj68w",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39115367"
+        },
+        {
           "id": "tsqnjw01",
           "corpus": "cantohok",
           "line": "tsqnjw01"
+        },
+        {
+          "id": "imn6qsdz",
+          "corpus": "cantohok",
+          "line": "p12azqc4"
+        },
+        {
+          "id": "s2gb37c9",
+          "corpus": "cantohok",
+          "line": "vu5x1fut"
         }
       ]
     },
@@ -20,26 +55,14 @@
       "word": "quake",
       "meaning": "earthquake",
       "note": "Use this for an earthquake or ground-shaking event.",
-      "exampleSentences": [
-        {
-          "id": "e6gzgz9l",
-          "corpus": "cantohok",
-          "line": "e6gzgz9l"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "npnbtimq",
       "word": "tremor",
       "meaning": "small earthquake",
       "note": "Use this specifically for a tremor that is an earthquake.",
-      "exampleSentences": [
-        {
-          "id": "o4fi3yuw",
-          "corpus": "cantohok",
-          "line": "o4fi3yuw"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "地震",

@@ -9,9 +9,34 @@
       "note": "Use this as the all-purpose spoken choice for the next event or item, whether temporal or sequential.",
       "exampleSentences": [
         {
+          "id": "4k3otgxj",
+          "corpus": "cantohok",
+          "line": "i8ezaytw"
+        },
+        {
+          "id": "c5152cng",
+          "corpus": "hambaanglaang",
+          "line": "00012#0001"
+        },
+        {
           "id": "kaasnvx4",
           "corpus": "cantohok",
           "line": "kaasnvx4"
+        },
+        {
+          "id": "iw5ri6yg",
+          "corpus": "cantohok",
+          "line": "5l6hin0y"
+        },
+        {
+          "id": "yt0fma18",
+          "corpus": "hambaanglaang",
+          "line": "00167p#0044"
+        },
+        {
+          "id": "htl5lrcj",
+          "corpus": "hambaanglaang",
+          "line": "00143p#0008"
         }
       ]
     },
@@ -22,6 +47,11 @@
       "register": "colloquial",
       "note": "Use this colloquial form when describing the next step in an ongoing sequence.",
       "exampleSentences": [
+        {
+          "id": "3ut2m06z",
+          "corpus": "tatoeba",
+          "line": "387614"
+        },
         {
           "id": "yjwkdcke",
           "corpus": "cantohok",
@@ -36,9 +66,9 @@
       "note": "This is the all-purpose casual choice for what follows next in a sequence or on a subsequent occasion.",
       "exampleSentences": [
         {
-          "id": "7cujy5cv",
-          "corpus": "cantohok",
-          "line": "7cujy5cv"
+          "id": "62h5bbcv",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_41035865"
         }
       ]
     },
@@ -48,13 +78,7 @@
       "meaning": "later; following",
       "register": "colloquial",
       "note": "Use this when the following action happens next or when someone or something follows another.",
-      "exampleSentences": [
-        {
-          "id": "jdi9gmig",
-          "corpus": "cantohok",
-          "line": "jdi9gmig"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "跟住",

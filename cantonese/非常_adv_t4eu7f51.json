@@ -10,123 +10,50 @@
       "note": "Use 非常 as a more formal alternative to 好 for expressing a high degree.",
       "exampleSentences": [
         {
+          "id": "gcbcyxwy",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_31206793"
+        },
+        {
+          "id": "t2eezxuj",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_37564968"
+        },
+        {
+          "id": "s33k1v4s",
+          "corpus": "commonvoice",
+          "line": "common_voice_yue_39485012"
+        },
+        {
+          "id": "1ghremjb",
+          "corpus": "tatoeba",
+          "line": "5374578"
+        },
+        {
+          "id": "n0n2xdxl",
+          "corpus": "cantohok",
+          "line": "16lbsxvm"
+        },
+        {
+          "id": "gcj0248y",
+          "corpus": "cantohok",
+          "line": "vzwnay7t"
+        },
+        {
+          "id": "wog1dlmq",
+          "corpus": "tatoeba",
+          "line": "5734118"
+        },
+        {
           "id": "5ri19fnr",
           "corpus": "cantohok",
           "line": "5ri19fnr"
-        }
-      ]
-    },
-    {
-      "id": "12cmch85",
-      "word": "extremely",
-      "meaning": "to an extreme degree",
-      "note": "Choose this for a stronger and somewhat more formal or deliberate statement than 好.",
-      "exampleSentences": [
-        {
-          "id": "42cn2007",
-          "corpus": "cantohok",
-          "line": "42cn2007"
-        }
-      ]
-    },
-    {
-      "id": "okz5zxt9",
-      "word": "exceptionally",
-      "meaning": "to a very great degree",
-      "note": "This is the all-purpose choice for saying that something is exceptionally or unusually intense.",
-      "exampleSentences": [
-        {
-          "id": "45hc05gm",
-          "corpus": "cantohok",
-          "line": "45hc05gm"
-        }
-      ]
-    },
-    {
-      "id": "317oyuzi",
-      "word": "extraordinarily",
-      "meaning": "in an extraordinary way",
-      "note": "This is the all-purpose choice for saying that something happens or is the case to an extraordinary degree.",
-      "exampleSentences": [
-        {
-          "id": "soxijg9k",
-          "corpus": "cantohok",
-          "line": "soxijg9k"
-        }
-      ]
-    },
-    {
-      "id": "6nfvebns",
-      "word": "immensely",
-      "meaning": "greatly; very much",
-      "note": "Use this for a clear, strong degree equivalent to “very much” or “extremely.”",
-      "exampleSentences": [
-        {
-          "id": "p0ccib8l",
-          "corpus": "cantohok",
-          "line": "p0ccib8l"
-        }
-      ]
-    },
-    {
-      "id": "taupo0pm",
-      "word": "enormously",
-      "meaning": "extremely; greatly",
-      "note": "Use this for a straightforward, slightly more neutral or emphatic equivalent of “extremely” across many contexts.",
-      "exampleSentences": [
-        {
-          "id": "hnxublxt",
-          "corpus": "cantohok",
-          "line": "hnxublxt"
-        }
-      ]
-    },
-    {
-      "id": "npm9qmtk",
-      "word": "tremendously",
-      "meaning": "greatly; enormously",
-      "note": "Use this neutral, slightly more formal-sounding choice when modifying a feeling, evaluation, or amount to mean ‘extremely’.",
-      "exampleSentences": [
-        {
-          "id": "yk4aywpg",
-          "corpus": "cantohok",
-          "line": "yk4aywpg"
-        }
-      ]
-    },
-    {
-      "id": "7z3nt9aa",
-      "word": "most",
-      "meaning": "very; highly",
-      "register": "formal",
-      "note": "Use 非常 for a more emphatic or formal-sounding ‘very’ or ‘highly’.",
-      "exampleSentences": [
+        },
         {
           "id": "uwwonmju",
           "corpus": "cantohok",
           "line": "uwwonmju"
-        }
-      ]
-    },
-    {
-      "id": "7mihkr73",
-      "word": "acutely",
-      "meaning": "in an acute manner",
-      "note": "Use this for a strong degree in a somewhat more emphatic or formal-sounding expression than 好.",
-      "exampleSentences": [
-        {
-          "id": "4ylssl4j",
-          "corpus": "cantohok",
-          "line": "4ylssl4j"
-        }
-      ]
-    },
-    {
-      "id": "j2q7bjc2",
-      "word": "phenomenally",
-      "meaning": "extraordinarily, amazingly",
-      "note": "This is the all-purpose choice for saying that something is extraordinarily or amazingly intense.",
-      "exampleSentences": [
+        },
         {
           "id": "ecjohihm",
           "corpus": "cantohok",
@@ -135,30 +62,82 @@
       ]
     },
     {
+      "id": "12cmch85",
+      "word": "extremely",
+      "meaning": "to an extreme degree",
+      "note": "Choose this for a stronger and somewhat more formal or deliberate statement than 好.",
+      "exampleSentences": []
+    },
+    {
+      "id": "okz5zxt9",
+      "word": "exceptionally",
+      "meaning": "to a very great degree",
+      "note": "This is the all-purpose choice for saying that something is exceptionally or unusually intense.",
+      "exampleSentences": []
+    },
+    {
+      "id": "317oyuzi",
+      "word": "extraordinarily",
+      "meaning": "in an extraordinary way",
+      "note": "This is the all-purpose choice for saying that something happens or is the case to an extraordinary degree.",
+      "exampleSentences": []
+    },
+    {
+      "id": "6nfvebns",
+      "word": "immensely",
+      "meaning": "greatly; very much",
+      "note": "Use this for a clear, strong degree equivalent to “very much” or “extremely.”",
+      "exampleSentences": []
+    },
+    {
+      "id": "taupo0pm",
+      "word": "enormously",
+      "meaning": "extremely; greatly",
+      "note": "Use this for a straightforward, slightly more neutral or emphatic equivalent of “extremely” across many contexts.",
+      "exampleSentences": []
+    },
+    {
+      "id": "npm9qmtk",
+      "word": "tremendously",
+      "meaning": "greatly; enormously",
+      "note": "Use this neutral, slightly more formal-sounding choice when modifying a feeling, evaluation, or amount to mean ‘extremely’.",
+      "exampleSentences": []
+    },
+    {
+      "id": "7z3nt9aa",
+      "word": "most",
+      "meaning": "very; highly",
+      "register": "formal",
+      "note": "Use 非常 for a more emphatic or formal-sounding ‘very’ or ‘highly’.",
+      "exampleSentences": []
+    },
+    {
+      "id": "7mihkr73",
+      "word": "acutely",
+      "meaning": "in an acute manner",
+      "note": "Use this for a strong degree in a somewhat more emphatic or formal-sounding expression than 好.",
+      "exampleSentences": []
+    },
+    {
+      "id": "j2q7bjc2",
+      "word": "phenomenally",
+      "meaning": "extraordinarily, amazingly",
+      "note": "This is the all-purpose choice for saying that something is extraordinarily or amazingly intense.",
+      "exampleSentences": []
+    },
+    {
       "id": "2vcelart",
       "word": "radically",
       "meaning": "fundamentally; very",
       "note": "Use this when “radically” is being used to mean “very” or to mark a high degree.",
-      "exampleSentences": [
-        {
-          "id": "zqh9q2dl",
-          "corpus": "cantohok",
-          "line": "zqh9q2dl"
-        }
-      ]
+      "exampleSentences": []
     },
     {
       "id": "8qa72nuw",
       "word": "violently",
       "meaning": "extremely; strongly",
       "note": "This is the all-purpose choice for expressing an extremely or intensely strong reaction.",
-      "exampleSentences": [
-        {
-          "id": "wftpughe",
-          "corpus": "cantohok",
-          "line": "wftpughe"
-        }
-      ]
+      "exampleSentences": []
     }
   ],
   "traditional": "非常",
