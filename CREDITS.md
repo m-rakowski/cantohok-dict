@@ -12,6 +12,11 @@ The Cantonese words and most of their Jyutping come from these sources:
 - CC-CEDICT Cantonese Readings, copyright (c) 2015 Pleco Software
   Incorporated, via https://cccanto.org/ (CC BY-SA 3.0)
 
+Some words, mostly market foods and goods, take their Jyutping from the
+[words.hk](https://words.hk) word list (`wordslist`, public domain). Many of
+those words come from the Hong Kong Food and Environmental Hygiene Department's
+list of common food and goods items sold in public markets.
+
 A minority of rows had their Jyutping written mechanically instead, by
 [ToJyutping](https://github.com/CanCLID/ToJyutping) (Cantonese Computational
 Linguistics Infrastructure Development Workgroup, BSD-2-Clause).
