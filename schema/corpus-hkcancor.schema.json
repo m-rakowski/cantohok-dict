@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One sentence of the Hong Kong Cantonese Corpus (CC BY 4.0, Luke and Wong 2015), with the corpus's own words, readings and part-of-speech tags, and a machine translation into English.",
+  "description": "One sentence of the Hong Kong Cantonese Corpus (CC BY 4.0, Luke and Wong 2015), with the corpus's own words, readings and part-of-speech tags, and a machine translation into English. A line corrected here keeps the corpus's own text in sourceText, and a reading corrected here is a contributor's.",
   "properties": {
     "words": {
       "items": {

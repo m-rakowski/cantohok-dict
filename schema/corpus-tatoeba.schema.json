@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One Tatoeba sentence (CC BY 2.0 FR): its id on tatoeba.org, its text and contributor, the reading generated for it, and the English translations linked to it on Tatoeba with their own ids and contributors. A null author or translator means Tatoeba records no username.",
+  "description": "One Tatoeba sentence (CC BY 2.0 FR): its id on tatoeba.org, its text and contributor, the reading generated for it, and the English translations linked to it on Tatoeba with their own ids and contributors. A null author or translator means Tatoeba records no username. A line whose text was corrected here keeps Tatoeba's own in sourceText.",
   "properties": {
     "id": {
       "pattern": "^[1-9][0-9]*$",

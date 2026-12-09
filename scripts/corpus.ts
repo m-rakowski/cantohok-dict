@@ -12,6 +12,9 @@
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
 //   digits and Latin letters aloud too (323 is saam1 ji6 saam1).
+//   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` they must
+//   still cover the sentence.
+// - A line's `sourceText` (the text as the source wrote it, kept when `text` was corrected here) is never the text itself.
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
 //   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
 //   every sentence they show, here or in another source.

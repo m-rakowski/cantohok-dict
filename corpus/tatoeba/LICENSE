@@ -6,5 +6,10 @@ Each sentence and each translation is credited to the Tatoeba user who wrote it,
 `author` and `english[].by`. Where Tatoeba records no username, the field is null and the
 credit is "Tatoeba contributors". A sentence's page is https://tatoeba.org/en/sentences/show/<id>.
 
+Changes: a sentence's text may have been corrected in this repository; such a line keeps
+Tatoeba's own text in `sourceText`. An `english` entry with no `id` (`"by": "contributor"`) is
+not part of Tatoeba: it was written here. Each line's git history shows what changed. See
+../README.md, "Changes made here".
+
 The `jyutping` field is not part of Tatoeba. It is covered by this repository's license,
 CC BY-SA 4.0 (see ../README.md).

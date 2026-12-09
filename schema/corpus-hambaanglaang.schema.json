@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One sentence of a Hambaanglaang graded reader (CC BY 4.0): the story it comes from, the reader's own words and readings, and the reader's word-by-word English gloss, with a machine translation of the whole sentence added here.",
+  "description": "One sentence of a Hambaanglaang graded reader (CC BY 4.0): the story it comes from, the reader's own words and readings, and the reader's word-by-word English gloss, with a machine translation of the whole sentence added here. A line whose text was corrected here keeps the readers' own in sourceText and has no gloss.",
   "properties": {
     "words": {
       "items": {
