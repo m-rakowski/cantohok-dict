@@ -27,27 +27,12 @@ import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { 
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
-import { CORPUS_SOURCES, type CorpusSource } from './types.ts'
+import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
+import { normalizeSentenceText } from './sentence-text.ts'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
 export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
 
-interface Word {
-  text: string
-  jyutping: string
-}
-interface CutWord {
-  w: string
-  page: string | null
-  asExample?: 'great' | 'ok' | 'poor'
-}
-interface Line {
-  id: string
-  text: string
-  jyutping: string | null
-  jyutpingBy: string
-  words?: Word[]
-  cut?: CutWord[]
-}
+type Line = CorpusLine
 
 /** The longest line that gets a cut: a longer one is rarely a beginner's example. */
 export const CUT_MAX_CHARACTERS = 30
@@ -106,6 +91,14 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
   return found === expected
     ? null
     : `jyutping has ${found} syllables for ${expected} (one per Han character, plus each toned Latin run in the text)`
+}
+
+/** Why a line's `sourceText` is wrong, or null: it is kept only for a text that was changed here. */
+export function sourceTextProblem(line: Pick<CorpusLine, 'text' | 'sourceText'>): string | null {
+  if (line.sourceText === undefined) return null
+  return normalizeSentenceText(line.sourceText) === normalizeSentenceText(line.text)
+    ? "sourceText is the line's own text; it is kept only when the text was changed here"
+    : null
 }
 
 /** Every problem in corpus/, as `<path>: <message>` (or `<path>:<line>: <message>`). */
@@ -170,6 +163,8 @@ export function checkCorpus(root: string): string[] {
           previous = line.id
           const problem = readingProblem(source, line)
           if (problem) errors.push(`${where}: ${problem}`)
+          const sourceText = sourceTextProblem(line)
+          if (sourceText) errors.push(`${where}: ${sourceText}`)
           for (const cutProblem of cutProblems(line, pageIds)) errors.push(`${where}: ${cutProblem}`)
         })
     }

@@ -5,22 +5,21 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
-import { CORPUS_SOURCES, type CorpusSource, type EnglishEntry, type Example, type PageFile } from './types.ts'
+import {
+  CORPUS_SOURCES,
+  type CorpusLine,
+  type CorpusSource,
+  type EnglishEntry,
+  type Example,
+  type PageFile,
+} from './types.ts'
+export type { CorpusLine }
 
 /** A page sentence as the page file stores it. `id` names it on the page; the line holds everything else. */
 export interface Pointer {
   id: string
   corpus: CorpusSource
   line: string
-}
-
-export interface CorpusLine {
-  id: string
-  text: string
-  jyutping: string | null
-  english: { by: string; text: string }[]
-  /** A cantohok line's writer. */
-  by?: string
 }
 
 export interface CorpusIndex {
@@ -94,7 +93,8 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
     const by = line.by as string
     return {
       ...base,
-      source: english.by === by ? { by, line: pointer.line } : { by, englishBy: english.by, line: pointer.line },
+      source:
+        english.by === by ? { by, line: pointer.line } : { by, englishBy: english.by as string, line: pointer.line },
     }
   }
   const source = { corpus: pointer.corpus, line: pointer.line }
@@ -166,7 +166,7 @@ function changeFor(
   const syllables = (reading: string) => (reading.match(/[a-z]+[1-6]/gu) ?? []).join(' ')
   if (syllables(resolved.jyutping) !== syllables(sentence.jyutping)) change.jyutping = sentence.jyutping
   const line = index.byKey.get(lineKey(corpus, lineId))
-  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by
+  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by ?? undefined
   // A line may hold several translations (Tatoeba's do): showing any one of them is not a rewording.
   const reworded = !line?.english.some(english => english.by !== 'word by word' && english.text === sentence.english)
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.

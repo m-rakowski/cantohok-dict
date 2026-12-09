@@ -434,3 +434,58 @@ test('a line over 30 characters carries no cut', () => {
     ['corpus/tatoeba/08.jsonl:1: a line over 30 characters carries no cut'],
   )
 })
+
+const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
+
+test("a line may keep the source's own text beside a corrected one, on each of the four sources", () => {
+  assert.deepEqual(
+    checkWith(files => {
+      for (const path of [TATOEBA, HKCANCOR, HAMBAANGLAANG, COMMONVOICE]) {
+        files[path] = sorted({ ...parse(files, path), sourceText: 'the text as the source wrote it' })
+      }
+    }),
+    [],
+  )
+})
+
+test('a sourceText that is the text, or differs from it only by spaces around or doubled, is refused', () => {
+  const withSourceText = (sourceText: (text: string) => string) => (files: Record<string, string>) => {
+    const stored = parse(files, COMMONVOICE)
+    files[COMMONVOICE] = sorted({
+      ...stored,
+      text: '其實 講多幾次',
+      jyutping: 'kei4 sat6 gong2 do1 gei2 ci3',
+      sourceText: sourceText('其實 講多幾次'),
+    })
+  }
+  const refused = [
+    "corpus/commonvoice/08.jsonl:1: sourceText is the line's own text; it is kept only when the text was changed here",
+  ]
+  assert.deepEqual(
+    [
+      checkWith(withSourceText(text => text)),
+      checkWith(withSourceText(text => ` ${text} `)),
+      checkWith(withSourceText(text => text.replace(' ', '  '))),
+      // An inner space removed is a change, not the same text.
+      checkWith(withSourceText(text => text.replace(' ', ''))),
+    ],
+    [refused, refused, refused, []],
+  )
+})
+
+test('an empty sourceText is refused, and our own sentences take none', () => {
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '' })
+      }),
+      checkWith(files => {
+        files[CANTOHOK] = sorted({ ...parse(files, CANTOHOK), sourceText: '我哋叫咗部的士。' })
+      }),
+    ],
+    [
+      ['corpus/commonvoice/08.jsonl:1: /sourceText must NOT have fewer than 1 characters'],
+      ['corpus/cantohok/dc.jsonl:1: (root) must NOT have additional properties "sourceText"'],
+    ],
+  )
+})

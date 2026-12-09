@@ -141,3 +141,26 @@ export function pageNameProblem(traditional: string, partOfSpeech: string | null
     (partOfSpeech === null ? null : textProblem('part of speech', partOfSpeech))
   )
 }
+
+/** One word of a line's cut: the dictionary page it is in this sentence (null: none fits). */
+export interface CorpusCutWord {
+  w: string
+  page: string | null
+  asExample?: 'great' | 'ok' | 'poor'
+}
+
+/** One sentence as corpus/<source>/<hh>.jsonl stores it. Which fields a source's lines carry is its schema's to say. */
+export interface CorpusLine {
+  id: string
+  text: string
+  /** The text as the source wrote it, kept only when `text` was changed here. */
+  sourceText?: string
+  jyutping: string | null
+  jyutpingBy?: string
+  /** A Tatoeba translation carries Tatoeba's own `id`; one a contributor wrote here carries none. */
+  english: { by: string | null; text: string; id?: number }[]
+  /** A cantohok line's writer. */
+  by?: string
+  words?: { text: string; jyutping: string; pos?: string }[]
+  cut?: CorpusCutWord[]
+}
