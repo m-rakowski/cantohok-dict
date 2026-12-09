@@ -195,7 +195,8 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   writer is added to `schema/corpus-cantohok.schema.json`'s `writer` list on
   purpose, in the change that first uses it. The check refuses a pointer at a
   line that is not in `corpus/`, and a cantohok line that is another corpus
-  line word for word (point at that line instead).
+  line word for word (point at that line instead). A written line stays in
+  `corpus/cantohok/` when no page points at it: taking a sentence off a page does not delete it.
 - Every pointer has an `id` (8 lowercase letters or digits, from
   `pnpm run new-id`), used by no other sentence in the repo. It names that
   sentence on its page for good, so an app can remember a sentence someone
