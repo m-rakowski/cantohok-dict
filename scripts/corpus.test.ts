@@ -581,9 +581,32 @@ test('a sourceText of nothing but spaces is refused', () => {
 test('a Hambaanglaang line whose text was corrected carries no gloss: the gloss described the words it had', () => {
   assert.deepEqual(
     checkWith(files => {
-      files[HAMBAANGLAANG] = sorted({ ...parse(files, HAMBAANGLAANG), sourceText: '十二點鐘前checkout喎。' })
+      // The gloss second, after our own English: wherever it stands.
+      files[HAMBAANGLAANG] = sorted({
+        ...parse(files, HAMBAANGLAANG),
+        english: [{ by: 'machine', text: "Check out before twelve o'clock." }, ...parse(files, HAMBAANGLAANG).english],
+        sourceText: '十二點鐘前checkout喎。',
+      })
     }),
     ['corpus/hambaanglaang/0a.jsonl:1: a line with a sourceText carries no word-by-word gloss'],
+  )
+})
+
+test('a Private Use character HKCanCor writes for a fused particle is a character its words must cover', () => {
+  const fused = (words: { jyutping: string; text: string }[]) => (files: Record<string, string>) => {
+    files[HKCANCOR] = line({ ...parse(files, HKCANCOR), text: '我\uE000。', jyutping: 'ngo5 me1。', words })
+  }
+  assert.deepEqual(
+    [
+      checkWith(
+        fused([
+          { jyutping: 'ngo5', text: '我' },
+          { jyutping: 'me1', text: '\uE000' },
+        ]),
+      ),
+      checkWith(fused([{ jyutping: 'ngo5 me1', text: '我' }])),
+    ],
+    [[], ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"]],
   )
 })
 

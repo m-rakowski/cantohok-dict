@@ -48,8 +48,8 @@ The shape of each source's lines is in `schema/corpus-<source>.schema.json`. `pn
 also refuses a line in the wrong file, out of order, not in that exact form, or with a reading
 that does not fit:
 
-- a generated reading (`"picker"`, `"tojyutping"`), and a contributor's correction of one
-  (`"contributor"`, except on `cantohok/`), has one lowercase syllable per Han
+- on Tatoeba and Common Voice, a generated reading (`"picker"`, `"tojyutping"`), and a
+  contributor's correction of one (`"contributor"`), has one lowercase syllable per Han
   character, plus one for each lowercase letter-and-tone run the text itself contains (a chess
   square written `c5` stays `c5`). The check counts syllables; it does not know which is right.
 - on HKCanCor and Hambaanglaang, a reading (`"corpus"`, or `"contributor"` once a person corrected
