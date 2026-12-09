@@ -25,8 +25,10 @@ export interface Pointer {
 export interface CorpusIndex {
   /** `<corpus>:<line id>` → the line. */
   byKey: Map<string, CorpusLine>
-  /** A text → every `<corpus>:<line id>` holding it, in source order: as its `text`, or as the `sourceText` it had before it was corrected. */
+  /** A line's text → every `<corpus>:<line id>` holding it, in source order. */
   byText: Map<string, string[]>
+  /** The text a line had before it was corrected here (`sourceText`) → every `<corpus>:<line id>` that had it. */
+  bySourceText: Map<string, string[]>
 }
 
 /** A page file whose sentences are pointers. */
@@ -45,13 +47,15 @@ export const lineKey = (corpus: string, line: string): string => `${corpus}:${li
 export function indexCorpusLines(lines: Iterable<[CorpusSource, CorpusLine]>): CorpusIndex {
   const byKey = new Map<string, CorpusLine>()
   const byText = new Map<string, string[]>()
+  const bySourceText = new Map<string, string[]>()
   for (const [corpus, line] of lines) {
     const key = lineKey(corpus, line.id)
     byKey.set(key, line)
-    for (const text of new Set([line.text, line.sourceText ?? line.text]))
-      byText.set(text, [...(byText.get(text) ?? []), key])
+    byText.set(line.text, [...(byText.get(line.text) ?? []), key])
+    if (line.sourceText !== undefined)
+      bySourceText.set(line.sourceText, [...(bySourceText.get(line.sourceText) ?? []), key])
   }
-  return { byKey, byText }
+  return { byKey, byText, bySourceText }
 }
 
 /** Each line of one corpus file; a line that is not JSON is left to checkCorpus to report. */
@@ -168,7 +172,7 @@ function changeFor(
   const syllables = (reading: string) => (reading.match(/[a-z]+[1-6]/gu) ?? []).join(' ')
   if (syllables(resolved.jyutping) !== syllables(sentence.jyutping)) change.jyutping = sentence.jyutping
   const line = index.byKey.get(lineKey(corpus, lineId))
-  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by ?? undefined
+  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by as string | undefined
   // A line may hold several translations (Tatoeba's do): showing any one of them is not a rewording.
   const reworded = !line?.english.some(english => english.by !== 'word by word' && english.text === sentence.english)
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.
@@ -254,11 +258,12 @@ export function toPointerPage(
       index.byKey.get(lineKey('cantohok', source.line))?.text === sentence.traditional
     )
       return point(sentence, 'cantohok', source.line)
-    const held = index.byText.get(sentence.traditional) ?? []
-    // A line that holds the text today comes before one that held it until it was corrected.
-    const today = held.filter(key => index.byKey.get(key)?.text === sentence.traditional)
-    const keys = today.length > 0 ? today : held
-    const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
+    const keys = index.byText.get(sentence.traditional) ?? []
+    const hit =
+      keys.find(key => sameSentence(sentence, key, index)) ??
+      keys.find(key => !key.startsWith('cantohok:')) ??
+      // No source's line holds the text today: a line that held it until it was corrected here is this sentence.
+      index.bySourceText.get(sentence.traditional)?.[0]
     if (hit) {
       const [corpus, ...line] = hit.split(':')
       return point(sentence, corpus as CorpusSource, line.join(':'))

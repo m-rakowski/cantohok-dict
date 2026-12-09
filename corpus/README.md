@@ -50,9 +50,10 @@ that does not fit:
 
 - a generated reading (`"picker"`, `"tojyutping"`), and a contributor's correction of one
   (`"contributor"`, except on `cantohok/`), has one lowercase syllable per Han
-  character (a Private Use character HKCanCor writes for a fused particle counts as one), plus one for each lowercase letter-and-tone run the text itself contains (a chess
+  character, plus one for each lowercase letter-and-tone run the text itself contains (a chess
   square written `c5` stays `c5`). The check counts syllables; it does not know which is right.
-- a corpus reading (`"corpus"`) is its `words` readings in order (for Hambaanglaang with each
+- on HKCanCor and Hambaanglaang, a reading (`"corpus"`, or `"contributor"` once a person corrected
+  it) is its `words` readings in order (for Hambaanglaang with each
   `-` turned into a space and lowercased), with everything the sentence has between them copied
   in place: a punctuation mark flush against its neighbors (`lok6，keoi5`) unless the sentence
   has a space before it, a run of letters or digits no word reads as a word of its own
@@ -65,20 +66,21 @@ that does not fit:
 - **A Tatoeba or Common Voice reading**: edit `jyutping`, one syllable per character, and set
   `jyutpingBy` to `"contributor"`, so it is no longer shown as made by machine.
 - **An HKCanCor or Hambaanglaang reading**: edit the word's own reading in `words`, then the
-  top-level `jyutping` to match (the check compares the two).
-  A reading that no longer is its words' own (the sentence was said another way) is a
-  contributor's: set `jyutpingBy` to `"contributor"`, one syllable per character, and keep `words`
-  covering the sentence, each word with the syllables it now has.
+  top-level `jyutping` to match (the check compares the two), and set `jyutpingBy` to
+  `"contributor"`.
 - **An English translation we added** (`"by": "machine"`: HKCanCor, Common Voice, Hambaanglaang): edit its `text`,
   and set its `by` to `"contributor"`.
 - **A Tatoeba sentence's English**: leave Tatoeba's own translations as they are, and put yours
   first in `english`, as `{"by":"contributor","text":"…"}` with no `id`. A page then shows yours.
 - **The sentence's text**, when it is not what was said (a recording says another word, a
   character is a typo): copy the old `text` into `sourceText` (once: a line that already has a
-  `sourceText` keeps it), edit `text`, fix the reading to match, and delete the line's `cut`. On
-  HKCanCor and Hambaanglaang, edit `words` to match too, and delete a Hambaanglaang line's
-  word-by-word gloss, which described the words the sentence had. If the text is ever the
-  source's again, delete `sourceText`.
+  `sourceText` keeps it), edit `text`, fix the reading to match and set `jyutpingBy` to
+  `"contributor"`, and delete the line's `cut`. On HKCanCor and Hambaanglaang, edit `words` so
+  they spell the new text, each with its reading, and delete a Hambaanglaang line's word-by-word
+  gloss, which described the words the sentence had (the check refuses a gloss beside a
+  `sourceText`). A space added around the text or doubled inside it is not a change: the check
+  refuses a `sourceText` that differs from `text` only that way. If the text is ever the source's
+  again, delete `sourceText`.
 - Leave `author`, `title`, `url` and Tatoeba's own English as the source wrote them.
 
 ## Changes made here

@@ -410,85 +410,48 @@ test("a word-read line's reading is the corpus's or a contributor's, and a corpu
   )
 })
 
-test('a reading a contributor corrected on an HKCanCor line is counted against the characters, and its words still cover the sentence', () => {
+test("a contributor's reading of an HKCanCor line is its words' readings, like the corpus's own: the words are corrected with it", () => {
   const stored = (files: Record<string, string>) => ({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+  const notItsWords = `corpus/hkcancor/49.jsonl:1: jyutping is not its words' readings with the sentence's marks ("${parse(validFixture(), HKCANCOR).jyutping}")`
   assert.deepEqual(
     [
       checkWith(files => {
         files[HKCANCOR] = line(stored(files))
       }),
-      // A syllable changed: no longer the words' own readings, which a contributor's reading need not be.
+      // The first word said another way, in the word and in the sentence's reading; the new word needs no tag.
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({
+          ...fixed,
+          jyutping: fixed.jyutping.replace('daan6', 'daan2'),
+          words: [{ jyutping: 'daan2 hai6', text: '但係' }, ...fixed.words.slice(1)],
+        })
+      }),
       checkWith(files => {
         const fixed = stored(files)
         files[HKCANCOR] = line({ ...fixed, jyutping: fixed.jyutping.replace('daan6', 'daan2') })
       }),
       checkWith(files => {
         const fixed = stored(files)
-        files[HKCANCOR] = line({ ...fixed, jyutping: fixed.jyutping.replace('daan6 ', '') })
-      }),
-      checkWith(files => {
-        const fixed = stored(files)
         files[HKCANCOR] = line({ ...fixed, words: [{ jyutping: 'maau1', text: '貓' }, ...fixed.words.slice(1)] })
       }),
     ],
-    [
-      [],
-      [],
-      [
-        'corpus/hkcancor/49.jsonl:1: jyutping has 20 syllables for 21 (one per Han character, plus each toned Latin run in the text)',
-      ],
-      ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"],
-    ],
+    [[], [], [notItsWords], ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"]],
   )
 })
 
-test("a contributor's reading on a Hambaanglaang line, and a new word with no part-of-speech tag on an HKCanCor one", () => {
+test("a contributor's reading of a Hambaanglaang line may read Latin aloud, as its words do", () => {
   assert.deepEqual(
     checkWith(files => {
+      const stored = parse(files, HAMBAANGLAANG)
       files[HAMBAANGLAANG] = line({
-        ...parse(files, HAMBAANGLAANG),
-        text: '十二點鐘前㗎。',
-        jyutping: 'sap6 ji6 dim2 zung1 cin4 gaa2。',
+        ...stored,
+        jyutping: stored.jyutping.replace('gaa3', 'gaa2'),
         jyutpingBy: 'contributor',
-        words: [
-          { jyutping: 'sap6-ji6', text: '十二' },
-          { jyutping: 'dim2-zung1', text: '點鐘' },
-          { jyutping: 'cin4', text: '前' },
-          { jyutping: 'gaa2', text: '㗎' },
-        ],
-      })
-      const hkcancor = parse(files, HKCANCOR)
-      files[HKCANCOR] = line({
-        ...hkcancor,
-        jyutpingBy: 'contributor',
-        words: [{ jyutping: 'daan6 hai6', text: '但係' }, ...hkcancor.words.slice(1)],
+        words: [...stored.words.slice(0, -1), { jyutping: 'gaa2', text: '㗎' }],
       })
     }),
     [],
-  )
-})
-
-test("a Private Use character is a syllable in a contributor's reading, as it is in the corpus's", () => {
-  const withFused = (jyutping: string) => (files: Record<string, string>) => {
-    files[HKCANCOR] = line({
-      ...parse(files, HKCANCOR),
-      text: '我\uE000。',
-      jyutping,
-      jyutpingBy: 'contributor',
-      words: [
-        { jyutping: 'ngo5', text: '我' },
-        { jyutping: 'me1', text: '\uE000' },
-      ],
-    })
-  }
-  assert.deepEqual(
-    [checkWith(withFused('ngo5 me1。')), checkWith(withFused('ngo5。'))],
-    [
-      [],
-      [
-        'corpus/hkcancor/49.jsonl:1: jyutping has 1 syllables for 2 (one per Han character, plus each toned Latin run in the text)',
-      ],
-    ],
   )
 })
 
@@ -568,9 +531,14 @@ const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
 test("a line may keep the source's own text beside a corrected one, on each of the four sources", () => {
   assert.deepEqual(
     checkWith(files => {
-      for (const path of [TATOEBA, HKCANCOR, HAMBAANGLAANG, COMMONVOICE]) {
+      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE]) {
         files[path] = sorted({ ...parse(files, path), sourceText: 'the text as the source wrote it' })
       }
+      files[HAMBAANGLAANG] = sorted({
+        ...parse(files, HAMBAANGLAANG),
+        english: [{ by: 'machine', text: "Check out before twelve o'clock." }],
+        sourceText: 'the text as the source wrote it',
+      })
     }),
     [],
   )
@@ -598,6 +566,24 @@ test('a sourceText that is the text, or differs from it only by spaces around or
       checkWith(withSourceText(text => text.replace(' ', ''))),
     ],
     [refused, refused, refused, []],
+  )
+})
+
+test('a sourceText of nothing but spaces is refused', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '   ' })
+    }),
+    ['corpus/commonvoice/08.jsonl:1: sourceText is empty'],
+  )
+})
+
+test('a Hambaanglaang line whose text was corrected carries no gloss: the gloss described the words it had', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[HAMBAANGLAANG] = sorted({ ...parse(files, HAMBAANGLAANG), sourceText: '十二點鐘前checkout喎。' })
+    }),
+    ['corpus/hambaanglaang/0a.jsonl:1: a line with a sourceText carries no word-by-word gloss'],
   )
 })
 

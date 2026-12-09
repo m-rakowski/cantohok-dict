@@ -12,8 +12,8 @@
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
 //   digits and Latin letters aloud too (323 is saam1 ji6 saam1).
-//   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` they must
-//   still cover the sentence.
+//   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` it is, like
+//   the corpus's own, those words' readings.
 // - A line's `sourceText` (the text as the source wrote it, kept when `text` was corrected here) is never the text itself.
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
 //   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
@@ -21,7 +21,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
-import { corpusReading, SYLLABICS } from './corpus-reading.ts'
+import { corpusReading } from './corpus-reading.ts'
 import { formatSchemaError } from './schema-errors.ts'
 import tatoebaSchema from '../schema/corpus-tatoeba.schema.json' with { type: 'json' }
 import hkcancorSchema from '../schema/corpus-hkcancor.schema.json' with { type: 'json' }
@@ -81,7 +81,8 @@ const WORDS_DO_NOT_COVER = "words do not cover the text's Han characters, in ord
 /** Why a line's reading is wrong, or null. */
 export function readingProblem(source: CorpusSource, line: Line): string | null {
   if (line.jyutping === null) return null
-  if (line.jyutpingBy === 'corpus') {
+  // A line that has words is read by them, whoever wrote the reading: a contributor corrects the words with it.
+  if (line.words !== undefined) {
     const expected = corpusReading(source, line)
     if (expected === null) return WORDS_DO_NOT_COVER
     return expected === line.jyutping
@@ -92,9 +93,7 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
   // against syllables.txt, by the page check. So may a contributor's correction of one. A contributor's correction of
   // a copied line's reading is counted like the generated reading it replaced.
   if (line.jyutpingBy === 'writer' || (source === 'cantohok' && line.jyutpingBy === 'contributor')) return null
-  // A contributor's reading of a word-read line is counted like any other, and its words must still be the sentence's.
-  if (line.words !== undefined && corpusReading(source, line) === null) return WORDS_DO_NOT_COVER
-  const expected = (line.text.match(SYLLABICS) ?? []).length + (line.text.match(TONED) ?? []).length
+  const expected = (line.text.match(HAN) ?? []).length + (line.text.match(TONED) ?? []).length
   const found = (line.jyutping.match(TONED) ?? []).length
   return found === expected
     ? null
@@ -102,8 +101,12 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
 }
 
 /** Why a line's `sourceText` is wrong, or null: it is kept only for a text that was changed here. */
-export function sourceTextProblem(line: Pick<CorpusLine, 'text' | 'sourceText'>): string | null {
+export function sourceTextProblem(line: Pick<CorpusLine, 'text' | 'sourceText' | 'english'>): string | null {
   if (line.sourceText === undefined) return null
+  if (normalizeSentenceText(line.sourceText) === '') return 'sourceText is empty'
+  // The gloss is the source's word-by-word English for the words the sentence had.
+  if (line.english.some(english => english.by === 'word by word'))
+    return 'a line with a sourceText carries no word-by-word gloss'
   return normalizeSentenceText(line.sourceText) === normalizeSentenceText(line.text)
     ? "sourceText is the line's own text; it is kept only when the text was changed here"
     : null

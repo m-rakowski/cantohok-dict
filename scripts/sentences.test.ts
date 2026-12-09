@@ -534,17 +534,22 @@ test("a box sentence holding a corrected line's old text is still that line: no 
   )
 })
 
-test('by text alone, a line that holds the text today wins over one that held it before its correction', () => {
+test('a line that holds the text today is found by text before one that held it; a sentence that names the corrected line stays on it', () => {
   const holder =
-    '{"author":null,"english":[{"by":"sadhen","id":7,"text":"Say it again and they change."}],"id":"9000001","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"picker","text":"其實講多幾次，就會令到對方改變"}\n'
-  const both = withFixedLine({ [`corpus/${lineFile('tatoeba', '9000001')}`]: holder })
+    '{"english":[{"by":"machine","text":"Say it again and they change."}],"id":"common_voice_yue_99","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n'
+  // Filed after the corrected line, in the same source: only "holds it today" puts it first.
+  const both = () => withFixedLine({ [`corpus/${lineFile('commonvoice', 'common_voice_yue_99')}`]: holder })
   const previous = pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]) as unknown as PointerPage
   assert.deepEqual(
     [
-      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both).page,
-      // A page that pointed at the corrected line stays on it.
-      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both, previous).page,
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both()).page,
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both(), previous).page,
+      toPointerPage(pageWith([staleCopy({ corpus: 'commonvoice', line: CV })]), both()).page,
     ],
-    [pageWith([{ id: 'ccccccc1', corpus: 'tatoeba', line: '9000001' }]), stillThatLine.page],
+    [
+      pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: 'common_voice_yue_99' }]),
+      stillThatLine.page,
+      stillThatLine.page,
+    ],
   )
 })

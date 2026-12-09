@@ -8,10 +8,7 @@ export interface CorpusReadingLine {
 }
 
 // A Private Use code point counts too: HKCanCor writes a fused particle as one.
-const SYLLABIC_SOURCE = String.raw`[\p{Script=Han}\p{Co}]`
-const SYLLABIC = new RegExp(SYLLABIC_SOURCE, 'u')
-/** Every character a reading gives a syllable to, for counting them. */
-export const SYLLABICS = new RegExp(SYLLABIC_SOURCE, 'gu')
+const SYLLABIC = /[\p{Script=Han}\p{Co}]/u
 // What a reading can speak: a Han character, or a run of letters or digits (An, 15, Er).
 const SPOKEN = /[\p{Script=Han}\p{Co}]|(?:(?![\p{Script=Han}\p{Co}])[\p{L}\p{N}])+/gu
 
