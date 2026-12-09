@@ -167,18 +167,20 @@ function changeFor(
   if (syllables(resolved.jyutping) !== syllables(sentence.jyutping)) change.jyutping = sentence.jyutping
   const line = index.byKey.get(lineKey(corpus, lineId))
   const lineWriter = line?.english.find(english => english.text === resolved.english)?.by
+  // A line may hold several translations (Tatoeba's do): showing any one of them is not a rewording.
+  const reworded = !line?.english.some(english => english.by !== 'word by word' && english.text === sentence.english)
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.
   const source = sentence.source
   const ownEnglish = source !== undefined && 'corpus' in source && source.englishBy === undefined
   // A suggestion's writer labels English it changed; the same words under another writer are no change.
   if (writer !== undefined) {
-    if (resolved.english !== sentence.english)
+    if (reworded)
       change.english = { by: englishWriter({ ...sentence, source: { by: writer } }, corpus), text: sentence.english }
     return change.jyutping === undefined && change.english === undefined ? null : change
   }
   const ownWriter = ownEnglish && lineWriter !== undefined ? lineWriter : englishWriter(sentence, corpus)
   // A new writer of the same words is news only on a line of ours; another corpus's translator stays its own.
-  if (resolved.english !== sentence.english || (corpus === 'cantohok' && lineWriter !== ownWriter))
+  if (reworded || (corpus === 'cantohok' && lineWriter !== ownWriter))
     change.english = { by: ownWriter, text: sentence.english }
   return change.jyutping === undefined && change.english === undefined ? null : change
 }
@@ -238,6 +240,15 @@ export function toPointerPage(
       index.byKey.get(lineKey(source.corpus, source.line))?.text === sentence.traditional
     )
       return point(sentence, source.corpus as CorpusSource, source.line)
+    // A written sentence that names its line is that line while its Chinese is: reworded English is a change to it,
+    // not a second line with the same Chinese (the text search below prefers another corpus's line).
+    if (
+      source &&
+      'by' in source &&
+      source.line !== undefined &&
+      index.byKey.get(lineKey('cantohok', source.line))?.text === sentence.traditional
+    )
+      return point(sentence, 'cantohok', source.line)
     const keys = index.byText.get(sentence.traditional) ?? []
     const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
     if (hit) {

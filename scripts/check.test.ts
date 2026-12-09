@@ -1639,14 +1639,11 @@ test('a cantohok line that is another corpus line word for word is refused', () 
         text: '我啲龍喺邊度呀？',
       } as { id: string }),
     ),
-    [
-      'corpus/cantohok line xxxxxxx1 is corpus/tatoeba line 1792543 word for word: point at that line instead',
-      'corpus/cantohok line xxxxxxx1: no page points at it',
-    ],
+    ['corpus/cantohok line xxxxxxx1 is corpus/tatoeba line 1792543 word for word: point at that line instead'],
   )
 })
 
-test('a cantohok line no page points at is refused: a sentence written for the dictionary is shown somewhere', () => {
+test('a cantohok line no page points at is accepted: a written sentence may sit in no box', () => {
   assert.deepEqual(
     checkWith(files =>
       putLine(files, 'cantohok', {
@@ -1658,7 +1655,7 @@ test('a cantohok line no page points at is refused: a sentence written for the d
         text: '冇人',
       } as { id: string }),
     ),
-    ['corpus/cantohok line orphan01: no page points at it'],
+    [],
   )
 })
 

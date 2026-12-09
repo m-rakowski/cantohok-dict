@@ -134,6 +134,60 @@ const LUNA_SENTENCE = {
   source: { by: 'gpt-5.6-luna' },
 }
 
+test('a written sentence that names its line points at it when its English was reworded: the rewording is a change to that line', () => {
+  const reworded = {
+    ...LUNA_SENTENCE,
+    id: 'mzies3lp',
+    english: 'I had been to Japan before I moved to Hong Kong.',
+    source: { by: 'gpt-5.6-luna', line: 'dma35t3g' },
+  }
+  assert.deepEqual(toPointerPage(pageWith([reworded]), index(), undefined, undefined, 'contributor'), {
+    page: pageWith([{ id: 'mzies3lp', corpus: 'cantohok', line: 'dma35t3g' }]),
+    newLines: [],
+    changes: [
+      {
+        corpus: 'cantohok',
+        line: 'dma35t3g',
+        english: { by: 'contributor', text: 'I had been to Japan before I moved to Hong Kong.' },
+      },
+    ],
+    replaced: [],
+  })
+})
+
+test("a sentence that shows another of its line's own translations is no change to the line; other words are", () => {
+  const files: Record<string, string> = withLuna()
+  files['corpus/tatoeba/08.jsonl'] =
+    '{"author":null,"english":[{"by":"sadhen","id":1787898,"text":"Where are my dragons?"},{"by":"CK","id":1234,"text":"Where did my dragons go?"}],"id":"1792543","jyutping":"ngo5 di1 lung4 hai2 bin1 dou6 aa3？","jyutpingBy":"picker","text":"我啲龍喺邊度呀？"}\n'
+  const corpus = () => readCorpusIndex(writeTree(files))
+  const copied = {
+    id: 'ccccccc5',
+    traditional: '我啲龍喺邊度呀？',
+    jyutping: 'ngo5 di1 lung4 hai2 bin1 dou6 aa3？',
+    source: { corpus: 'tatoeba', line: '1792543' },
+  }
+  const second = toPointerPage(
+    pageWith([{ ...copied, english: 'Where did my dragons go?' }]),
+    corpus(),
+    undefined,
+    undefined,
+    'contributor',
+  )
+  assert.deepEqual(second.changes, [])
+  const unsigned = toPointerPage(pageWith([{ ...copied, english: 'Where did my dragons go?' }]), corpus())
+  assert.deepEqual(unsigned.changes, [])
+  const other = toPointerPage(
+    pageWith([{ ...copied, english: 'Dragons, where?' }]),
+    corpus(),
+    undefined,
+    undefined,
+    'contributor',
+  )
+  assert.deepEqual(other.changes, [
+    { corpus: 'tatoeba', line: '1792543', english: { by: 'contributor', text: 'Dragons, where?' } },
+  ])
+})
+
 test('a written sentence already in the corpus becomes a pointer to its line, with nothing new', () => {
   assert.deepEqual(toPointerPage(pageWith([LUNA_SENTENCE]), index()), {
     page: pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]),

@@ -169,7 +169,7 @@ export function storeResolvedPage(files: Record<string, string>, path: string, p
     putLine(files, change.corpus, line as unknown as { id: string })
   }
   files[path] = `${JSON.stringify(result.page, null, 2)}\n`
-  dropUnshownLines(files)
+  dropReplacedLines(files, result.replaced)
 }
 
 /** Stores every page file in `files` whose sentences are written out as pointers (see storeResolvedPage). */
@@ -178,12 +178,16 @@ export function storeAllPages(files: Record<string, string>): Record<string, str
     .filter(name => name.startsWith('cantonese/'))
     .sort())
     storeResolvedPage(files, path, JSON.parse(files[path] as string))
-  dropUnshownLines(files)
   return files
 }
 
-/** Removes every cantohok line in `files` that no page points at, as the dictionary does once a line is replaced. */
-export function dropUnshownLines(files: Record<string, string>): void {
+/**
+ * Removes the cantohok lines among `replaced` (a rewritten sentence's old lines) that no page in `files` points at, as
+ * the dictionary does when it stores a page. A line that was never replaced stays, shown or not.
+ */
+function dropReplacedLines(files: Record<string, string>, replaced: string[]): void {
+  const gone = new Set(replaced.filter(key => key.startsWith('cantohok:')))
+  if (gone.size === 0) return
   const shown = new Set<string>()
   for (const [path, text] of Object.entries(files)) {
     if (!path.startsWith('cantonese/')) continue
@@ -202,7 +206,9 @@ export function dropUnshownLines(files: Record<string, string>): void {
   )) {
     const kept = (files[path] as string)
       .split('\n')
-      .filter(json => json && shown.has(`cantohok:${JSON.parse(json).id}`))
+      .filter(
+        json => json && (!gone.has(`cantohok:${JSON.parse(json).id}`) || shown.has(`cantohok:${JSON.parse(json).id}`)),
+      )
     if (kept.length) files[path] = kept.map(json => `${json}\n`).join('')
     else delete files[path]
   }

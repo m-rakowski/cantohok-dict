@@ -190,21 +190,6 @@ function checkSentenceIds(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
-/** A sentence written for the dictionary is shown somewhere: a cantohok line no page points at is refused. */
-function checkCantohokShown(pages: CheckedPage[], root: string, index: CorpusIndex, errors: string[]): void {
-  // A page that fails its schema may hold pointers nobody can read: its own error is the one to fix first.
-  if (pages.some(page => !page.valid)) return
-  const shown = new Set<string>()
-  for (const page of pages) {
-    const raw = JSON.parse(readFileSync(join(root, page.path), 'utf8')) as PointerPage
-    for (const entry of raw.english)
-      for (const pointer of entry.exampleSentences) shown.add(`${pointer.corpus}:${pointer.line}`)
-  }
-  for (const key of index.byKey.keys())
-    if (key.startsWith('cantohok:') && !shown.has(key))
-      errors.push(`corpus/cantohok line ${key.slice('cantohok:'.length)}: no page points at it`)
-}
-
 /** A sentence written for the dictionary is stored once: a cantohok line that is another corpus line word for word is that line. */
 function checkCantohokCopies(index: CorpusIndex, errors: string[]): void {
   for (const keys of index.byText.values()) {
@@ -542,7 +527,6 @@ export function checkRepo(root: string): string[] {
   checkPageReadings(pages, errors)
   checkSentenceIds(pages, errors)
   checkCantohokCopies(index, errors)
-  checkCantohokShown(pages, root, index, errors)
   checkPageLookup(root, pages, errors)
   checkFrequency(root, pages, errors)
   checkAliases(root, pages, errors)
