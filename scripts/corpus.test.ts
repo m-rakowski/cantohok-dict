@@ -355,12 +355,103 @@ test('an English a contributor corrected is theirs, on an HKCanCor or Common Voi
   )
 })
 
-test("a reading that came with the corpus is never a contributor's", () => {
+test("a word-read line's reading is the corpus's or a contributor's, and a corpus line keeps its words", () => {
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[HKCANCOR] = line({ ...parse(files, HKCANCOR), jyutpingBy: 'tojyutping' })
+      }),
+      checkWith(files => {
+        const { words: _words, ...rest } = parse(files, HKCANCOR)
+        files[HKCANCOR] = line(rest)
+      }),
+    ],
+    [
+      ['corpus/hkcancor/49.jsonl:1: /jyutpingBy must be equal to one of the allowed values: corpus, contributor'],
+      ["corpus/hkcancor/49.jsonl:1: (root) must have required property 'words'"],
+    ],
+  )
+})
+
+test('a reading a contributor corrected on an HKCanCor line is counted against the characters, and its words still cover the sentence', () => {
+  const stored = (files: Record<string, string>) => ({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[HKCANCOR] = line(stored(files))
+      }),
+      // A syllable changed: no longer the words' own readings, which a contributor's reading need not be.
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({ ...fixed, jyutping: fixed.jyutping.replace('daan6', 'daan2') })
+      }),
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({ ...fixed, jyutping: fixed.jyutping.replace('daan6 ', '') })
+      }),
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({ ...fixed, words: [{ jyutping: 'maau1', text: '貓' }, ...fixed.words.slice(1)] })
+      }),
+    ],
+    [
+      [],
+      [],
+      [
+        'corpus/hkcancor/49.jsonl:1: jyutping has 20 syllables for 21 (one per Han character, plus each toned Latin run in the text)',
+      ],
+      ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"],
+    ],
+  )
+})
+
+test("a contributor's reading on a Hambaanglaang line, and a new word with no part-of-speech tag on an HKCanCor one", () => {
   assert.deepEqual(
     checkWith(files => {
-      files[HKCANCOR] = line({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+      files[HAMBAANGLAANG] = line({
+        ...parse(files, HAMBAANGLAANG),
+        text: '十二點鐘前㗎。',
+        jyutping: 'sap6 ji6 dim2 zung1 cin4 gaa2。',
+        jyutpingBy: 'contributor',
+        words: [
+          { jyutping: 'sap6-ji6', text: '十二' },
+          { jyutping: 'dim2-zung1', text: '點鐘' },
+          { jyutping: 'cin4', text: '前' },
+          { jyutping: 'gaa2', text: '㗎' },
+        ],
+      })
+      const hkcancor = parse(files, HKCANCOR)
+      files[HKCANCOR] = line({
+        ...hkcancor,
+        jyutpingBy: 'contributor',
+        words: [{ jyutping: 'daan6 hai6', text: '但係' }, ...hkcancor.words.slice(1)],
+      })
     }),
-    ['corpus/hkcancor/49.jsonl:1: /jyutpingBy must be equal to constant'],
+    [],
+  )
+})
+
+test("a Private Use character is a syllable in a contributor's reading, as it is in the corpus's", () => {
+  const withFused = (jyutping: string) => (files: Record<string, string>) => {
+    files[HKCANCOR] = line({
+      ...parse(files, HKCANCOR),
+      text: '我\uE000。',
+      jyutping,
+      jyutpingBy: 'contributor',
+      words: [
+        { jyutping: 'ngo5', text: '我' },
+        { jyutping: 'me1', text: '\uE000' },
+      ],
+    })
+  }
+  assert.deepEqual(
+    [checkWith(withFused('ngo5 me1。')), checkWith(withFused('ngo5。'))],
+    [
+      [],
+      [
+        'corpus/hkcancor/49.jsonl:1: jyutping has 1 syllables for 2 (one per Han character, plus each toned Latin run in the text)',
+      ],
+    ],
   )
 })
 

@@ -18,7 +18,7 @@
             "type": "string"
           }
         },
-        "required": ["jyutping", "pos", "text"],
+        "required": ["jyutping", "text"],
         "type": "object"
       },
       "minItems": 1,
@@ -54,7 +54,7 @@
       "$ref": "corpus-cut.schema.json"
     },
     "jyutpingBy": {
-      "const": "corpus"
+      "enum": ["corpus", "contributor"]
     },
     "sourceText": {
       "minLength": 1,

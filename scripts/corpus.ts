@@ -18,7 +18,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import { Ajv2020 } from 'ajv/dist/2020.js'
-import { corpusReading } from './corpus-reading.ts'
+import { corpusReading, SYLLABICS } from './corpus-reading.ts'
 import { formatSchemaError } from './schema-errors.ts'
 import tatoebaSchema from '../schema/corpus-tatoeba.schema.json' with { type: 'json' }
 import hkcancorSchema from '../schema/corpus-hkcancor.schema.json' with { type: 'json' }
@@ -72,12 +72,14 @@ export const HAN = /\p{Script=Han}/gu
 // Lowercase only: a syllable is written in lowercase, and an uppercase run (C5) is Latin left as is.
 export const TONED = /[a-z]+[1-6]/gu
 
+const WORDS_DO_NOT_COVER = "words do not cover the text's Han characters, in order"
+
 /** Why a line's reading is wrong, or null. */
 export function readingProblem(source: CorpusSource, line: Line): string | null {
   if (line.jyutping === null) return null
   if (line.jyutpingBy === 'corpus') {
     const expected = corpusReading(source, line)
-    if (expected === null) return "words do not cover the text's Han characters, in order"
+    if (expected === null) return WORDS_DO_NOT_COVER
     return expected === line.jyutping
       ? null
       : `jyutping is not its words' readings with the sentence's marks ("${expected}")`
@@ -86,7 +88,9 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
   // against syllables.txt, by the page check. So may a contributor's correction of one. A contributor's correction of
   // a copied line's reading is counted like the generated reading it replaced.
   if (line.jyutpingBy === 'writer' || (source === 'cantohok' && line.jyutpingBy === 'contributor')) return null
-  const expected = (line.text.match(HAN) ?? []).length + (line.text.match(TONED) ?? []).length
+  // A contributor's reading of a word-read line is counted like any other, and its words must still be the sentence's.
+  if (line.words !== undefined && corpusReading(source, line) === null) return WORDS_DO_NOT_COVER
+  const expected = (line.text.match(SYLLABICS) ?? []).length + (line.text.match(TONED) ?? []).length
   const found = (line.jyutping.match(TONED) ?? []).length
   return found === expected
     ? null
