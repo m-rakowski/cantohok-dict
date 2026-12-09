@@ -8,6 +8,7 @@
       "type": "string"
     },
     "english": {
+      "description": "The English translations linked to the sentence on Tatoeba, each with its Tatoeba id and contributor. One English a contributor wrote here may come first: it has no Tatoeba id.",
       "items": {
         "additionalProperties": false,
         "properties": {
@@ -28,6 +29,45 @@
         "type": "object"
       },
       "minItems": 1,
+      "prefixItems": [
+        {
+          "oneOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "by": {
+                  "minLength": 1,
+                  "type": ["string", "null"]
+                },
+                "text": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": ["by", "id", "text"],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "by": {
+                  "const": "contributor"
+                },
+                "text": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": ["by", "text"],
+              "type": "object"
+            }
+          ]
+        }
+      ],
       "type": "array"
     },
     "jyutping": {

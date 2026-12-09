@@ -274,31 +274,68 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
   )
 })
 
-test('a Hambaanglaang line keeps its gloss and may add one machine translation, and nothing else', () => {
+test("a Hambaanglaang line holds at most one gloss and at most one English of ours, a machine's or a contributor's", () => {
   const withEnglish = (english: { by: string; text: string }[]) => (files: Record<string, string>) => {
     files[HAMBAANGLAANG] = line({ ...parse(files, HAMBAANGLAANG), english })
   }
   const gloss = { by: 'word by word', text: "twelve / o'clock / before / check / out / (particle)" }
   const machine = { by: 'machine', text: "Check out before twelve o'clock." }
+  const contributor = { by: 'contributor', text: 'Check out by noon.' }
   assert.deepEqual(
     [
       checkWith(withEnglish([gloss, machine])),
-      checkWith(withEnglish([gloss, { by: 'sadhen', text: 'Check out by noon.' }])),
+      checkWith(withEnglish([gloss, contributor])),
+      // A text fix removes the gloss: it described the words the sentence had.
+      checkWith(withEnglish([contributor])),
       checkWith(withEnglish([machine])),
+      checkWith(withEnglish([gloss, { by: 'sadhen', text: 'Check out by noon.' }])),
+      checkWith(withEnglish([machine, contributor])),
+      checkWith(withEnglish([gloss, gloss])),
       checkWith(withEnglish([gloss, machine, machine])),
     ],
     [
       [],
+      [],
+      [],
+      [],
       [
+        'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1 must match exactly one schema in oneOf',
       ],
+      ['corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)'],
+      ['corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)'],
       [
-        'corpus/hambaanglaang/0a.jsonl:1: /english/0/by must be equal to constant',
-        'corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 1 and no more than 1 valid item(s)',
+        'corpus/hambaanglaang/0a.jsonl:1: /english/0/by must be equal to one of the allowed values: machine, contributor',
+        'corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)',
+        'corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items',
       ],
-      ['corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items'],
+    ],
+  )
+})
+
+test('a Tatoeba line may hold one English a contributor wrote: first, and with no Tatoeba id', () => {
+  const withEnglish = (english: unknown[]) => (files: Record<string, string>) => {
+    files[TATOEBA] = line({ ...parse(files, TATOEBA), english })
+  }
+  const tatoeba = { by: 'sadhen', id: 1787898, text: 'Where are my dragons?' }
+  const contributor = { by: 'contributor', text: 'Where have my dragons gone?' }
+  assert.deepEqual(
+    [
+      checkWith(withEnglish([contributor, tatoeba])),
+      checkWith(withEnglish([contributor])),
+      // A Tatoeba user may be called "contributor": Tatoeba's id is what makes the entry Tatoeba's.
+      checkWith(withEnglish([tatoeba, { by: 'contributor', id: 5, text: 'Dragons?' }])),
+      checkWith(withEnglish([tatoeba, contributor])),
+      checkWith(withEnglish([contributor, contributor, tatoeba])),
+    ],
+    [
+      [],
+      [],
+      [],
+      ["corpus/tatoeba/08.jsonl:1: /english/1 must have required property 'id'"],
+      ["corpus/tatoeba/08.jsonl:1: /english/1 must have required property 'id'"],
     ],
   )
 })

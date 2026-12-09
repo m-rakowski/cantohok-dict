@@ -26,6 +26,21 @@
       "type": "string"
     },
     "english": {
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "by": {
+                "enum": ["machine", "contributor"]
+              }
+            },
+            "required": ["by"],
+            "type": "object"
+          },
+          "maxContains": 1,
+          "minContains": 0
+        }
+      ],
       "contains": {
         "additionalProperties": false,
         "properties": {
@@ -40,7 +55,7 @@
         "required": ["by", "text"],
         "type": "object"
       },
-      "description": "The reader's word-by-word gloss, and optionally a machine translation of the whole sentence.",
+      "description": "The reader's word-by-word gloss (gone once the sentence's text was corrected here), and optionally one translation of the whole sentence: a machine's, or a contributor's who corrected it.",
       "items": {
         "oneOf": [
           {
@@ -70,12 +85,26 @@
             },
             "required": ["by", "text"],
             "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "by": {
+                "const": "contributor"
+              },
+              "text": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": ["by", "text"],
+            "type": "object"
           }
         ]
       },
       "maxContains": 1,
       "maxItems": 2,
-      "minContains": 1,
+      "minContains": 0,
       "minItems": 1,
       "type": "array"
     },

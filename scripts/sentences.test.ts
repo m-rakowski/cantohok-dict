@@ -32,6 +32,28 @@ test('a Tatoeba pointer resolves to the line, its own translation carrying no en
   })
 })
 
+test("a Tatoeba line's English a contributor wrote here is shown and credited to a contributor; a Tatoeba user of that name is not", () => {
+  const withEnglish = (english: string) => {
+    const files: Record<string, string> = withLuna()
+    files['corpus/tatoeba/08.jsonl'] = (files['corpus/tatoeba/08.jsonl'] as string).replace(
+      '"english":[',
+      `"english":[${english},`,
+    )
+    return resolveExample({ id: 'aaaaaaa1', corpus: 'tatoeba', line: '1792543' }, readCorpusIndex(writeTree(files)))
+  }
+  const ours = withEnglish('{"by":"contributor","text":"Where have my dragons gone?"}')
+  const theirs = withEnglish('{"by":"contributor","id":5,"text":"Dragons?"}')
+  assert.deepEqual(
+    [ours?.english, ours?.source, theirs?.english, theirs?.source],
+    [
+      'Where have my dragons gone?',
+      { corpus: 'tatoeba', line: '1792543', englishBy: 'contributor' },
+      'Dragons?',
+      { corpus: 'tatoeba', line: '1792543' },
+    ],
+  )
+})
+
 test("a machine translation is the dictionary's model's English", () => {
   assert.deepEqual(
     resolveExample({ id: 'aaaaaaa2', corpus: 'commonvoice', line: 'common_voice_yue_31865749' }, index()),

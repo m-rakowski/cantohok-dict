@@ -59,7 +59,8 @@ export function cutProblems(line: Line, pageIds: ReadonlySet<string>): string[] 
   return problems
 }
 
-const ajv = new Ajv2020({ allErrors: true }).addSchema(cutSchema)
+// strictTuples off: a Tatoeba line's first English is its own case (a contributor's may stand there), in a list of any length.
+const ajv = new Ajv2020({ allErrors: true, strictTuples: false }).addSchema(cutSchema)
 const validators = {
   tatoeba: ajv.compile(tatoebaSchema),
   hkcancor: ajv.compile(hkcancorSchema),
