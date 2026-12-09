@@ -25,7 +25,7 @@ export interface Pointer {
 export interface CorpusIndex {
   /** `<corpus>:<line id>` → the line. */
   byKey: Map<string, CorpusLine>
-  /** A line's text → every `<corpus>:<line id>` holding it, in source order. */
+  /** A text → every `<corpus>:<line id>` holding it, in source order: as its `text`, or as the `sourceText` it had before it was corrected. */
   byText: Map<string, string[]>
 }
 
@@ -48,7 +48,8 @@ export function indexCorpusLines(lines: Iterable<[CorpusSource, CorpusLine]>): C
   for (const [corpus, line] of lines) {
     const key = lineKey(corpus, line.id)
     byKey.set(key, line)
-    byText.set(line.text, [...(byText.get(line.text) ?? []), key])
+    for (const text of new Set([line.text, line.sourceText ?? line.text]))
+      byText.set(text, [...(byText.get(text) ?? []), key])
   }
   return { byKey, byText }
 }
@@ -218,8 +219,15 @@ export function toPointerPage(
   // With a writer (a suggestion's), every new line and every reworded English is theirs, whatever the sentence says.
   const attributed = (sentence: Example): Example =>
     writer === undefined ? sentence : { ...sentence, source: { by: writer } }
+  /** Whether the line at `key` is this text's sentence: it holds the text, or held it before it was corrected here. */
+  const holdsText = (key: string, text: string): boolean => {
+    const line = index.byKey.get(key)
+    return line !== undefined && (line.text === text || line.sourceText === text)
+  }
   const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
-    const change = changeFor(sentence, corpus, line, index, writer)
+    // A sentence with the text its line had before the correction is a copy made before it: nothing it says is news.
+    const stale = index.byKey.get(lineKey(corpus, line))?.text !== sentence.traditional
+    const change = stale ? null : changeFor(sentence, corpus, line, index, writer)
     if (change) changes.push(change)
     return { id: sentence.id as string, corpus, line }
   }
@@ -231,15 +239,11 @@ export function toPointerPage(
       sentence = { ...sentence, id: mintId() }
     }
     const had = sentence.id === undefined ? undefined : before.get(sentence.id)
-    if (had && index.byKey.get(lineKey(had.corpus, had.line))?.text === sentence.traditional)
+    if (had && holdsText(lineKey(had.corpus, had.line), sentence.traditional))
       return point(sentence, had.corpus, had.line)
     if (had) replaced.push(lineKey(had.corpus, had.line))
     const source = sentence.source
-    if (
-      source &&
-      'corpus' in source &&
-      index.byKey.get(lineKey(source.corpus, source.line))?.text === sentence.traditional
-    )
+    if (source && 'corpus' in source && holdsText(lineKey(source.corpus, source.line), sentence.traditional))
       return point(sentence, source.corpus as CorpusSource, source.line)
     // A written sentence that names its line is that line while its Chinese is: reworded English is a change to it,
     // not a second line with the same Chinese (the text search below prefers another corpus's line).
@@ -250,7 +254,10 @@ export function toPointerPage(
       index.byKey.get(lineKey('cantohok', source.line))?.text === sentence.traditional
     )
       return point(sentence, 'cantohok', source.line)
-    const keys = index.byText.get(sentence.traditional) ?? []
+    const held = index.byText.get(sentence.traditional) ?? []
+    // A line that holds the text today comes before one that held it until it was corrected.
+    const today = held.filter(key => index.byKey.get(key)?.text === sentence.traditional)
+    const keys = today.length > 0 ? today : held
     const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
     if (hit) {
       const [corpus, ...line] = hit.split(':')

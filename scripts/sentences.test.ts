@@ -12,7 +12,8 @@ import {
 } from './sentences.ts'
 import { checkCorpus } from './corpus.ts'
 import type { PageFile } from './types.ts'
-import { validFixture, writeTree } from './test-helpers.ts'
+import { putLine, validFixture, writeTree } from './test-helpers.ts'
+import { lineFile } from './lines.ts'
 
 /** The fixture, plus a written sentence no fixture page shows (dma35t3g), for these tests to point at. */
 const withLuna = () => ({
@@ -485,4 +486,65 @@ test("the same English under another writer is no change to another corpus's lin
     source: { by: 'gpt-5.6-luna' },
   }
   assert.deepEqual(toPointerPage(pageWith([written]), index()).changes, [])
+})
+
+// The fixture's Common Voice line with its text corrected here: the line keeps the source's own text beside it.
+const CV = 'common_voice_yue_31865749'
+const OLD_TEXT = '其實講多幾次，就會令到對方改變'
+const OLD_READING = 'kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3'
+const withFixedLine = (extra: Record<string, string> = {}) => {
+  const files: Record<string, string> = { ...withLuna(), ...extra }
+  const stored = JSON.parse(files['corpus/commonvoice/08.jsonl'] as string)
+  putLine(files, 'commonvoice', {
+    ...stored,
+    text: `${OLD_TEXT}囉`,
+    sourceText: OLD_TEXT,
+    jyutping: `${OLD_READING} lo1`,
+    jyutpingBy: 'contributor',
+  })
+  return readCorpusIndex(writeTree(files))
+}
+// A box copy made before the fix: the old text and reading, and English the page reworded since.
+const staleCopy = (source: object) => ({
+  id: 'ccccccc1',
+  traditional: OLD_TEXT,
+  jyutping: OLD_READING,
+  english: 'Say it a few more times and they will change.',
+  source,
+})
+const stillThatLine = {
+  page: pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]),
+  newLines: [],
+  changes: [],
+  replaced: [],
+}
+
+test("a box sentence holding a corrected line's old text is still that line: no new line, and nothing of the stale copy written back", () => {
+  const previous = pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]) as unknown as PointerPage
+  assert.deepEqual(
+    [
+      // By the pointer the page had for its id.
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), withFixedLine(), previous),
+      // By the line it says it was copied from.
+      toPointerPage(pageWith([staleCopy({ corpus: 'commonvoice', line: CV })]), withFixedLine()),
+      // By its text alone.
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), withFixedLine()),
+    ],
+    [stillThatLine, stillThatLine, stillThatLine],
+  )
+})
+
+test('by text alone, a line that holds the text today wins over one that held it before its correction', () => {
+  const holder =
+    '{"author":null,"english":[{"by":"sadhen","id":7,"text":"Say it again and they change."}],"id":"9000001","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"picker","text":"其實講多幾次，就會令到對方改變"}\n'
+  const both = withFixedLine({ [`corpus/${lineFile('tatoeba', '9000001')}`]: holder })
+  const previous = pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]) as unknown as PointerPage
+  assert.deepEqual(
+    [
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both).page,
+      // A page that pointed at the corrected line stays on it.
+      toPointerPage(pageWith([staleCopy({ by: 'gpt-5.6-luna' })]), both, previous).page,
+    ],
+    [pageWith([{ id: 'ccccccc1', corpus: 'tatoeba', line: '9000001' }]), stillThatLine.page],
+  )
 })
