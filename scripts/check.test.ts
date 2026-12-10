@@ -1627,6 +1627,32 @@ test('a sentence pointing at a corpus line from another source is that line', ()
   )
 })
 
+test("a cantohok line that is a corrected line's old text word for word is refused: that sentence is the corrected line", () => {
+  assert.deepEqual(
+    checkWith(files => {
+      const stored = JSON.parse(files['corpus/commonvoice/08.jsonl'] as string)
+      putLine(files, 'commonvoice', {
+        ...stored,
+        text: `${stored.text}囉`,
+        sourceText: stored.text,
+        jyutping: `${stored.jyutping} lo1`,
+        jyutpingBy: 'contributor',
+      })
+      putLine(files, 'cantohok', {
+        by: 'gpt-5.6-luna',
+        english: [{ by: 'gpt-5.6-luna', text: 'Say it a few more times and they will change.' }],
+        id: 'xxxxxxx1',
+        jyutping: stored.jyutping,
+        jyutpingBy: 'writer',
+        text: stored.text,
+      } as { id: string })
+    }),
+    [
+      'corpus/cantohok line xxxxxxx1 is corpus/commonvoice line common_voice_yue_31865749 word for word: point at that line instead',
+    ],
+  )
+})
+
 test('a cantohok line that is another corpus line word for word is refused', () => {
   assert.deepEqual(
     checkWith(files =>

@@ -5,7 +5,15 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
-import { CORPUS_SOURCES, type CorpusSource, type EnglishEntry, type Example, type PageFile } from './types.ts'
+import {
+  CORPUS_SOURCES,
+  type CorpusLine,
+  type CorpusSource,
+  type EnglishEntry,
+  type Example,
+  type PageFile,
+} from './types.ts'
+export type { CorpusLine }
 
 /** A page sentence as the page file stores it. `id` names it on the page; the line holds everything else. */
 export interface Pointer {
@@ -14,20 +22,13 @@ export interface Pointer {
   line: string
 }
 
-export interface CorpusLine {
-  id: string
-  text: string
-  jyutping: string | null
-  english: { by: string; text: string }[]
-  /** A cantohok line's writer. */
-  by?: string
-}
-
 export interface CorpusIndex {
   /** `<corpus>:<line id>` → the line. */
   byKey: Map<string, CorpusLine>
   /** A line's text → every `<corpus>:<line id>` holding it, in source order. */
   byText: Map<string, string[]>
+  /** The text a line had before it was corrected here (`sourceText`) → every `<corpus>:<line id>` that had it. */
+  bySourceText: Map<string, string[]>
 }
 
 /** A page file whose sentences are pointers. */
@@ -46,12 +47,15 @@ export const lineKey = (corpus: string, line: string): string => `${corpus}:${li
 export function indexCorpusLines(lines: Iterable<[CorpusSource, CorpusLine]>): CorpusIndex {
   const byKey = new Map<string, CorpusLine>()
   const byText = new Map<string, string[]>()
+  const bySourceText = new Map<string, string[]>()
   for (const [corpus, line] of lines) {
     const key = lineKey(corpus, line.id)
     byKey.set(key, line)
     byText.set(line.text, [...(byText.get(line.text) ?? []), key])
+    if (line.sourceText !== undefined)
+      bySourceText.set(line.sourceText, [...(bySourceText.get(line.sourceText) ?? []), key])
   }
-  return { byKey, byText }
+  return { byKey, byText, bySourceText }
 }
 
 /** Each line of one corpus file; a line that is not JSON is left to checkCorpus to report. */
@@ -94,15 +98,17 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
     const by = line.by as string
     return {
       ...base,
-      source: english.by === by ? { by, line: pointer.line } : { by, englishBy: english.by, line: pointer.line },
+      source:
+        english.by === by ? { by, line: pointer.line } : { by, englishBy: english.by as string, line: pointer.line },
     }
   }
   const source = { corpus: pointer.corpus, line: pointer.line }
-  // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation names a Tatoeba user, never ours.
+  // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation (it carries Tatoeba's id)
+  // names a Tatoeba user, never ours; one a contributor wrote here carries no id.
   const englishBy =
     english.by === 'machine'
       ? MACHINE_ENGLISH_WRITER
-      : english.by === CONTRIBUTOR && pointer.corpus !== 'tatoeba'
+      : english.by === CONTRIBUTOR && (pointer.corpus !== 'tatoeba' || english.id === undefined)
         ? CONTRIBUTOR
         : undefined
   return { ...base, source: englishBy ? { ...source, englishBy } : source }
@@ -166,7 +172,7 @@ function changeFor(
   const syllables = (reading: string) => (reading.match(/[a-z]+[1-6]/gu) ?? []).join(' ')
   if (syllables(resolved.jyutping) !== syllables(sentence.jyutping)) change.jyutping = sentence.jyutping
   const line = index.byKey.get(lineKey(corpus, lineId))
-  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by
+  const lineWriter = line?.english.find(english => english.text === resolved.english)?.by as string | undefined
   // A line may hold several translations (Tatoeba's do): showing any one of them is not a rewording.
   const reworded = !line?.english.some(english => english.by !== 'word by word' && english.text === sentence.english)
   // A copied sentence that names no englishBy keeps its line's own English, whoever wrote it.
@@ -217,8 +223,15 @@ export function toPointerPage(
   // With a writer (a suggestion's), every new line and every reworded English is theirs, whatever the sentence says.
   const attributed = (sentence: Example): Example =>
     writer === undefined ? sentence : { ...sentence, source: { by: writer } }
+  /** Whether the line at `key` is this text's sentence: it holds the text, or held it before it was corrected here. */
+  const holdsText = (key: string, text: string): boolean => {
+    const line = index.byKey.get(key)
+    return line !== undefined && (line.text === text || line.sourceText === text)
+  }
   const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
-    const change = changeFor(sentence, corpus, line, index, writer)
+    // A sentence with the text its line had before the correction is a copy made before it: nothing it says is news.
+    const stale = index.byKey.get(lineKey(corpus, line))?.text !== sentence.traditional
+    const change = stale ? null : changeFor(sentence, corpus, line, index, writer)
     if (change) changes.push(change)
     return { id: sentence.id as string, corpus, line }
   }
@@ -230,15 +243,11 @@ export function toPointerPage(
       sentence = { ...sentence, id: mintId() }
     }
     const had = sentence.id === undefined ? undefined : before.get(sentence.id)
-    if (had && index.byKey.get(lineKey(had.corpus, had.line))?.text === sentence.traditional)
+    if (had && holdsText(lineKey(had.corpus, had.line), sentence.traditional))
       return point(sentence, had.corpus, had.line)
     if (had) replaced.push(lineKey(had.corpus, had.line))
     const source = sentence.source
-    if (
-      source &&
-      'corpus' in source &&
-      index.byKey.get(lineKey(source.corpus, source.line))?.text === sentence.traditional
-    )
+    if (source && 'corpus' in source && holdsText(lineKey(source.corpus, source.line), sentence.traditional))
       return point(sentence, source.corpus as CorpusSource, source.line)
     // A written sentence that names its line is that line while its Chinese is: reworded English is a change to it,
     // not a second line with the same Chinese (the text search below prefers another corpus's line).
@@ -250,7 +259,11 @@ export function toPointerPage(
     )
       return point(sentence, 'cantohok', source.line)
     const keys = index.byText.get(sentence.traditional) ?? []
-    const hit = keys.find(key => sameSentence(sentence, key, index)) ?? keys.find(key => !key.startsWith('cantohok:'))
+    const hit =
+      keys.find(key => sameSentence(sentence, key, index)) ??
+      keys.find(key => !key.startsWith('cantohok:')) ??
+      // No source's line holds the text today: a line that held it until it was corrected here is this sentence.
+      index.bySourceText.get(sentence.traditional)?.[0]
     if (hit) {
       const [corpus, ...line] = hit.split(':')
       return point(sentence, corpus as CorpusSource, line.join(':'))

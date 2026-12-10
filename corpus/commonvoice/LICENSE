@@ -4,6 +4,10 @@ dedicated to the public domain under CC0 1.0: https://creativecommons.org/public
 Source: https://commonvoice.mozilla.org/yue and https://github.com/common-voice/common-voice.
 Each line is named by its Common Voice clip.
 
+Changes: a sentence's text may have been corrected in this repository to what its clip says;
+such a line keeps Common Voice's own text in `sourceText`, and each line's git history shows
+what changed. See ../README.md, "Changes made here".
+
 The `jyutping` and `english` fields are not part of Common Voice. They were added by this
 repository (the reading by ToJyutping, the English by machine translation) and are covered
 by its license, CC BY-SA 4.0 (see ../README.md).

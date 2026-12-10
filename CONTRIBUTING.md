@@ -78,8 +78,8 @@ files are laid out and the steps to change them.
   translation, edit that line in place and keep it on one line, with the keys
   in the same (sorted) order: `pnpm run check` refuses any other form. For an
   HKCanCor or Hambaanglaang reading, fix the word's reading in `words` and the
-  top-level `jyutping` together. The sentence's own text is the corpus's, so
-  leave `text` as it is. [corpus/README.md](corpus/README.md) has the line
+  top-level `jyutping` together. The sentence's own text is the corpus's: change
+  `text` only when it is not what was said, and keep the source's own in `sourceText`. [corpus/README.md](corpus/README.md) has the line
   format, how to fix each source, and the licenses.
 
 - `schema/` — a set of rules (JSON Schema) that every file above must follow.

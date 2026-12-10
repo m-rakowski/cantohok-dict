@@ -12,6 +12,9 @@
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
 //   digits and Latin letters aloud too (323 is saam1 ji6 saam1).
+//   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` it is, like
+//   the corpus's own, those words' readings.
+// - A line's `sourceText` (the text as the source wrote it, kept when `text` was corrected here) is never the text itself.
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
 //   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
 //   every sentence they show, here or in another source.
@@ -27,27 +30,12 @@ import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { 
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
-import { CORPUS_SOURCES, type CorpusSource } from './types.ts'
+import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
+import { normalizeSentenceText } from './sentence-text.ts'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
 export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
 
-interface Word {
-  text: string
-  jyutping: string
-}
-interface CutWord {
-  w: string
-  page: string | null
-  asExample?: 'great' | 'ok' | 'poor'
-}
-interface Line {
-  id: string
-  text: string
-  jyutping: string | null
-  jyutpingBy: string
-  words?: Word[]
-  cut?: CutWord[]
-}
+type Line = CorpusLine
 
 /** The longest line that gets a cut: a longer one is rarely a beginner's example. */
 export const CUT_MAX_CHARACTERS = 30
@@ -74,7 +62,8 @@ export function cutProblems(line: Line, pageIds: ReadonlySet<string>): string[] 
   return problems
 }
 
-const ajv = new Ajv2020({ allErrors: true }).addSchema(cutSchema)
+// strictTuples off: a Tatoeba line's first English is its own case (a contributor's may stand there), in a list of any length.
+const ajv = new Ajv2020({ allErrors: true, strictTuples: false }).addSchema(cutSchema)
 const validators = {
   tatoeba: ajv.compile(tatoebaSchema),
   hkcancor: ajv.compile(hkcancorSchema),
@@ -87,12 +76,15 @@ export const HAN = /\p{Script=Han}/gu
 // Lowercase only: a syllable is written in lowercase, and an uppercase run (C5) is Latin left as is.
 export const TONED = /[a-z]+[1-6]/gu
 
+const WORDS_DO_NOT_COVER = "words do not cover the text's Han characters, in order"
+
 /** Why a line's reading is wrong, or null. */
 export function readingProblem(source: CorpusSource, line: Line): string | null {
   if (line.jyutping === null) return null
-  if (line.jyutpingBy === 'corpus') {
+  // A line that has words is read by them, whoever wrote the reading: a contributor corrects the words with it.
+  if (line.words !== undefined) {
     const expected = corpusReading(source, line)
-    if (expected === null) return "words do not cover the text's Han characters, in order"
+    if (expected === null) return WORDS_DO_NOT_COVER
     return expected === line.jyutping
       ? null
       : `jyutping is not its words' readings with the sentence's marks ("${expected}")`
@@ -106,6 +98,18 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
   return found === expected
     ? null
     : `jyutping has ${found} syllables for ${expected} (one per Han character, plus each toned Latin run in the text)`
+}
+
+/** Why a line's `sourceText` is wrong, or null: it is kept only for a text that was changed here. */
+export function sourceTextProblem(line: Pick<CorpusLine, 'text' | 'sourceText' | 'english'>): string | null {
+  if (line.sourceText === undefined) return null
+  if (normalizeSentenceText(line.sourceText) === '') return 'sourceText is empty'
+  // The gloss is the source's word-by-word English for the words the sentence had.
+  if (line.english.some(english => english.by === 'word by word'))
+    return 'a line with a sourceText carries no word-by-word gloss'
+  return normalizeSentenceText(line.sourceText) === normalizeSentenceText(line.text)
+    ? "sourceText is the line's own text; it is kept only when the text was changed here"
+    : null
 }
 
 /** Every problem in corpus/, as `<path>: <message>` (or `<path>:<line>: <message>`). */
@@ -170,6 +174,8 @@ export function checkCorpus(root: string): string[] {
           previous = line.id
           const problem = readingProblem(source, line)
           if (problem) errors.push(`${where}: ${problem}`)
+          const sourceText = sourceTextProblem(line)
+          if (sourceText) errors.push(`${where}: ${sourceText}`)
           for (const cutProblem of cutProblems(line, pageIds)) errors.push(`${where}: ${cutProblem}`)
         })
     }

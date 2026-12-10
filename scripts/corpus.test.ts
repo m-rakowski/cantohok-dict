@@ -274,31 +274,68 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
   )
 })
 
-test('a Hambaanglaang line keeps its gloss and may add one machine translation, and nothing else', () => {
+test("a Hambaanglaang line holds at most one gloss and at most one English of ours, a machine's or a contributor's", () => {
   const withEnglish = (english: { by: string; text: string }[]) => (files: Record<string, string>) => {
     files[HAMBAANGLAANG] = line({ ...parse(files, HAMBAANGLAANG), english })
   }
   const gloss = { by: 'word by word', text: "twelve / o'clock / before / check / out / (particle)" }
   const machine = { by: 'machine', text: "Check out before twelve o'clock." }
+  const contributor = { by: 'contributor', text: 'Check out by noon.' }
   assert.deepEqual(
     [
       checkWith(withEnglish([gloss, machine])),
-      checkWith(withEnglish([gloss, { by: 'sadhen', text: 'Check out by noon.' }])),
+      checkWith(withEnglish([gloss, contributor])),
+      // A text fix removes the gloss: it described the words the sentence had.
+      checkWith(withEnglish([contributor])),
       checkWith(withEnglish([machine])),
+      checkWith(withEnglish([gloss, { by: 'sadhen', text: 'Check out by noon.' }])),
+      checkWith(withEnglish([machine, contributor])),
+      checkWith(withEnglish([gloss, gloss])),
       checkWith(withEnglish([gloss, machine, machine])),
     ],
     [
       [],
+      [],
+      [],
+      [],
       [
+        'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1/by must be equal to constant',
         'corpus/hambaanglaang/0a.jsonl:1: /english/1 must match exactly one schema in oneOf',
       ],
+      ['corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)'],
+      ['corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)'],
       [
-        'corpus/hambaanglaang/0a.jsonl:1: /english/0/by must be equal to constant',
-        'corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 1 and no more than 1 valid item(s)',
+        'corpus/hambaanglaang/0a.jsonl:1: /english/0/by must be equal to one of the allowed values: machine, contributor',
+        'corpus/hambaanglaang/0a.jsonl:1: /english must contain at least 0 and no more than 1 valid item(s)',
+        'corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items',
       ],
-      ['corpus/hambaanglaang/0a.jsonl:1: /english must NOT have more than 2 items'],
+    ],
+  )
+})
+
+test('a Tatoeba line may hold one English a contributor wrote: first, and with no Tatoeba id', () => {
+  const withEnglish = (english: unknown[]) => (files: Record<string, string>) => {
+    files[TATOEBA] = line({ ...parse(files, TATOEBA), english })
+  }
+  const tatoeba = { by: 'sadhen', id: 1787898, text: 'Where are my dragons?' }
+  const contributor = { by: 'contributor', text: 'Where have my dragons gone?' }
+  assert.deepEqual(
+    [
+      checkWith(withEnglish([contributor, tatoeba])),
+      checkWith(withEnglish([contributor])),
+      // A Tatoeba user may be called "contributor": Tatoeba's id is what makes the entry Tatoeba's.
+      checkWith(withEnglish([tatoeba, { by: 'contributor', id: 5, text: 'Dragons?' }])),
+      checkWith(withEnglish([tatoeba, contributor])),
+      checkWith(withEnglish([contributor, contributor, tatoeba])),
+    ],
+    [
+      [],
+      [],
+      [],
+      ["corpus/tatoeba/08.jsonl:1: /english/1 must have required property 'id'"],
+      ["corpus/tatoeba/08.jsonl:1: /english/1 must have required property 'id'"],
     ],
   )
 })
@@ -355,12 +392,66 @@ test('an English a contributor corrected is theirs, on an HKCanCor or Common Voi
   )
 })
 
-test("a reading that came with the corpus is never a contributor's", () => {
+test("a word-read line's reading is the corpus's or a contributor's, and a corpus line keeps its words", () => {
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[HKCANCOR] = line({ ...parse(files, HKCANCOR), jyutpingBy: 'tojyutping' })
+      }),
+      checkWith(files => {
+        const { words: _words, ...rest } = parse(files, HKCANCOR)
+        files[HKCANCOR] = line(rest)
+      }),
+    ],
+    [
+      ['corpus/hkcancor/49.jsonl:1: /jyutpingBy must be equal to one of the allowed values: corpus, contributor'],
+      ["corpus/hkcancor/49.jsonl:1: (root) must have required property 'words'"],
+    ],
+  )
+})
+
+test("a contributor's reading of an HKCanCor line is its words' readings, like the corpus's own: the words are corrected with it", () => {
+  const stored = (files: Record<string, string>) => ({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+  const notItsWords = `corpus/hkcancor/49.jsonl:1: jyutping is not its words' readings with the sentence's marks ("${parse(validFixture(), HKCANCOR).jyutping}")`
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[HKCANCOR] = line(stored(files))
+      }),
+      // The first word said another way, in the word and in the sentence's reading; the new word needs no tag.
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({
+          ...fixed,
+          jyutping: fixed.jyutping.replace('daan6', 'daan2'),
+          words: [{ jyutping: 'daan2 hai6', text: '但係' }, ...fixed.words.slice(1)],
+        })
+      }),
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({ ...fixed, jyutping: fixed.jyutping.replace('daan6', 'daan2') })
+      }),
+      checkWith(files => {
+        const fixed = stored(files)
+        files[HKCANCOR] = line({ ...fixed, words: [{ jyutping: 'maau1', text: '貓' }, ...fixed.words.slice(1)] })
+      }),
+    ],
+    [[], [], [notItsWords], ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"]],
+  )
+})
+
+test("a contributor's reading of a Hambaanglaang line may read Latin aloud, as its words do", () => {
   assert.deepEqual(
     checkWith(files => {
-      files[HKCANCOR] = line({ ...parse(files, HKCANCOR), jyutpingBy: 'contributor' })
+      const stored = parse(files, HAMBAANGLAANG)
+      files[HAMBAANGLAANG] = line({
+        ...stored,
+        jyutping: stored.jyutping.replace('gaa3', 'gaa2'),
+        jyutpingBy: 'contributor',
+        words: [...stored.words.slice(0, -1), { jyutping: 'gaa2', text: '㗎' }],
+      })
     }),
-    ['corpus/hkcancor/49.jsonl:1: /jyutpingBy must be equal to constant'],
+    [],
   )
 })
 
@@ -432,5 +523,106 @@ test('a line over 30 characters carries no cut', () => {
       value.jyutping = Array.from({ length: 31 }, () => 'ngo5').join(' ')
     }),
     ['corpus/tatoeba/08.jsonl:1: a line over 30 characters carries no cut'],
+  )
+})
+
+const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
+
+test("a line may keep the source's own text beside a corrected one, on each of the four sources", () => {
+  assert.deepEqual(
+    checkWith(files => {
+      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE]) {
+        files[path] = sorted({ ...parse(files, path), sourceText: 'the text as the source wrote it' })
+      }
+      files[HAMBAANGLAANG] = sorted({
+        ...parse(files, HAMBAANGLAANG),
+        english: [{ by: 'machine', text: "Check out before twelve o'clock." }],
+        sourceText: 'the text as the source wrote it',
+      })
+    }),
+    [],
+  )
+})
+
+test('a sourceText that is the text, or differs from it only by spaces around or doubled, is refused', () => {
+  const withSourceText = (sourceText: (text: string) => string) => (files: Record<string, string>) => {
+    const stored = parse(files, COMMONVOICE)
+    files[COMMONVOICE] = sorted({
+      ...stored,
+      text: '其實 講多幾次',
+      jyutping: 'kei4 sat6 gong2 do1 gei2 ci3',
+      sourceText: sourceText('其實 講多幾次'),
+    })
+  }
+  const refused = [
+    "corpus/commonvoice/08.jsonl:1: sourceText is the line's own text; it is kept only when the text was changed here",
+  ]
+  assert.deepEqual(
+    [
+      checkWith(withSourceText(text => text)),
+      checkWith(withSourceText(text => ` ${text} `)),
+      checkWith(withSourceText(text => text.replace(' ', '  '))),
+      // An inner space removed is a change, not the same text.
+      checkWith(withSourceText(text => text.replace(' ', ''))),
+    ],
+    [refused, refused, refused, []],
+  )
+})
+
+test('a sourceText of nothing but spaces is refused', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '   ' })
+    }),
+    ['corpus/commonvoice/08.jsonl:1: sourceText is empty'],
+  )
+})
+
+test('a Hambaanglaang line whose text was corrected carries no gloss: the gloss described the words it had', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      // The gloss second, after our own English: wherever it stands.
+      files[HAMBAANGLAANG] = sorted({
+        ...parse(files, HAMBAANGLAANG),
+        english: [{ by: 'machine', text: "Check out before twelve o'clock." }, ...parse(files, HAMBAANGLAANG).english],
+        sourceText: '十二點鐘前checkout喎。',
+      })
+    }),
+    ['corpus/hambaanglaang/0a.jsonl:1: a line with a sourceText carries no word-by-word gloss'],
+  )
+})
+
+test('a Private Use character HKCanCor writes for a fused particle is a character its words must cover', () => {
+  const fused = (words: { jyutping: string; text: string }[]) => (files: Record<string, string>) => {
+    files[HKCANCOR] = line({ ...parse(files, HKCANCOR), text: '我\uE000。', jyutping: 'ngo5 me1。', words })
+  }
+  assert.deepEqual(
+    [
+      checkWith(
+        fused([
+          { jyutping: 'ngo5', text: '我' },
+          { jyutping: 'me1', text: '\uE000' },
+        ]),
+      ),
+      checkWith(fused([{ jyutping: 'ngo5 me1', text: '我' }])),
+    ],
+    [[], ["corpus/hkcancor/49.jsonl:1: words do not cover the text's Han characters, in order"]],
+  )
+})
+
+test('an empty sourceText is refused, and our own sentences take none', () => {
+  assert.deepEqual(
+    [
+      checkWith(files => {
+        files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '' })
+      }),
+      checkWith(files => {
+        files[CANTOHOK] = sorted({ ...parse(files, CANTOHOK), sourceText: '我哋叫咗部的士。' })
+      }),
+    ],
+    [
+      ['corpus/commonvoice/08.jsonl:1: /sourceText must NOT have fewer than 1 characters'],
+      ['corpus/cantohok/dc.jsonl:1: (root) must NOT have additional properties "sourceText"'],
+    ],
   )
 })

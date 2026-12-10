@@ -1,13 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One Tatoeba sentence (CC BY 2.0 FR): its id on tatoeba.org, its text and contributor, the reading generated for it, and the English translations linked to it on Tatoeba with their own ids and contributors. A null author or translator means Tatoeba records no username.",
+  "description": "One Tatoeba sentence (CC BY 2.0 FR): its id on tatoeba.org, its text and contributor, the reading generated for it, and the English translations linked to it on Tatoeba with their own ids and contributors. A null author or translator means Tatoeba records no username. A line whose text was corrected here keeps Tatoeba's own in sourceText.",
   "properties": {
     "id": {
       "pattern": "^[1-9][0-9]*$",
       "type": "string"
     },
     "english": {
+      "description": "The English translations linked to the sentence on Tatoeba, each with its Tatoeba id and contributor. One English a contributor wrote here may come first: it has no Tatoeba id.",
       "items": {
         "additionalProperties": false,
         "properties": {
@@ -28,6 +29,45 @@
         "type": "object"
       },
       "minItems": 1,
+      "prefixItems": [
+        {
+          "oneOf": [
+            {
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                "by": {
+                  "minLength": 1,
+                  "type": ["string", "null"]
+                },
+                "text": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": ["by", "id", "text"],
+              "type": "object"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "by": {
+                  "const": "contributor"
+                },
+                "text": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": ["by", "text"],
+              "type": "object"
+            }
+          ]
+        }
+      ],
       "type": "array"
     },
     "jyutping": {
@@ -43,6 +83,10 @@
     },
     "jyutpingBy": {
       "enum": ["picker", "tojyutping", "contributor"]
+    },
+    "sourceText": {
+      "minLength": 1,
+      "type": "string"
     },
     "text": {
       "minLength": 1,

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One sentence of a Hambaanglaang graded reader (CC BY 4.0): the story it comes from, the reader's own words and readings, and the reader's word-by-word English gloss, with a machine translation of the whole sentence added here.",
+  "description": "One sentence of a Hambaanglaang graded reader (CC BY 4.0): the story it comes from, the reader's own words and readings, and the reader's word-by-word English gloss, with a machine translation of the whole sentence added here. A line whose text was corrected here keeps the readers' own in sourceText and has no gloss.",
   "properties": {
     "words": {
       "items": {
@@ -26,6 +26,21 @@
       "type": "string"
     },
     "english": {
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "by": {
+                "enum": ["machine", "contributor"]
+              }
+            },
+            "required": ["by"],
+            "type": "object"
+          },
+          "maxContains": 1,
+          "minContains": 0
+        }
+      ],
       "contains": {
         "additionalProperties": false,
         "properties": {
@@ -40,7 +55,7 @@
         "required": ["by", "text"],
         "type": "object"
       },
-      "description": "The reader's word-by-word gloss, and optionally a machine translation of the whole sentence.",
+      "description": "The reader's word-by-word gloss (gone once the sentence's text was corrected here), and optionally one translation of the whole sentence: a machine's, or a contributor's who corrected it.",
       "items": {
         "oneOf": [
           {
@@ -70,12 +85,26 @@
             },
             "required": ["by", "text"],
             "type": "object"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "by": {
+                "const": "contributor"
+              },
+              "text": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": ["by", "text"],
+            "type": "object"
           }
         ]
       },
       "maxContains": 1,
       "maxItems": 2,
-      "minContains": 1,
+      "minContains": 0,
       "minItems": 1,
       "type": "array"
     },
@@ -91,7 +120,11 @@
       "$ref": "corpus-cut.schema.json"
     },
     "jyutpingBy": {
-      "const": "corpus"
+      "enum": ["corpus", "contributor"]
+    },
+    "sourceText": {
+      "minLength": 1,
+      "type": "string"
     },
     "text": {
       "minLength": 1,

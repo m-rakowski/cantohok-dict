@@ -9,5 +9,6 @@ The `english` field is a machine translation added by this repository, and is co
 its license, CC BY-SA 4.0 (see ../README.md).
 
 Changes: the top-level `jyutping` of each line is the words' own readings with the
-sentence's punctuation copied in between them; readings may have been corrected in this
-repository, and each line's git history shows what changed. See ../README.md, "Changes made here".
+sentence's punctuation copied in between them; texts, words and readings may have been
+corrected in this repository (such a line keeps the corpus's own text in `sourceText`, and a
+corrected reading says `"jyutpingBy": "contributor"`), and each line's git history shows what changed. See ../README.md, "Changes made here".

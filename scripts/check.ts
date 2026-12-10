@@ -192,7 +192,10 @@ function checkSentenceIds(pages: CheckedPage[], errors: string[]): void {
 
 /** A sentence written for the dictionary is stored once: a cantohok line that is another corpus line word for word is that line. */
 function checkCantohokCopies(index: CorpusIndex, errors: string[]): void {
-  for (const keys of index.byText.values()) {
+  // The text a line had before it was corrected here is that line too.
+  const holders = new Map(index.byText)
+  for (const [text, keys] of index.bySourceText) holders.set(text, [...(holders.get(text) ?? []), ...keys])
+  for (const keys of holders.values()) {
     const other = keys.find(key => !key.startsWith('cantohok:'))
     if (!other) continue
     for (const ours of keys.filter(key => key.startsWith('cantohok:'))) {
