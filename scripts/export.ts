@@ -44,7 +44,14 @@ interface ExportRow extends Row {
   sequence: number
   /** Every sentence of the entry, in page order. CSV and JSONL show only the first (`example`); Pleco shows all. */
   examples: Example[]
+  /** The dictionary the page was written from (`basedOn`): every export credits it (CC BY-SA). */
+  basedOn?: BasedOn
 }
+
+type BasedOn = NonNullable<PageFile['basedOn']>
+
+/** The name each export credits a page's `basedOn` by (CREDITS.md, "Pages written from another dictionary"). */
+const BASED_ON_NAMES: Record<BasedOn, string> = { cccanto: 'CC-Canto', cccedict: 'CC-CEDICT', wiktionary: 'Wiktionary' }
 
 /** A word's rank in frequency.json, or undefined when it has none (those words sort after every ranked one). */
 const rankOf = (repo: Repo, term: string): number | undefined =>
@@ -88,6 +95,7 @@ function eachRow(repo: Repo): ExportRow[] {
         examples,
       }
       if (entry.register !== undefined) row.register = entry.register
+      if (page.basedOn !== undefined) row.basedOn = page.basedOn
       if (examples[0]) row.example = examples[0]
       rows.push(row)
     })
@@ -117,6 +125,7 @@ const CSV_COLUMNS = [
   'exampleTraditional',
   'exampleJyutping',
   'exampleSource',
+  'basedOn',
 ]
 
 /** A sentence's source as one CSV cell: its writer or `<corpus> <line>`, then who wrote the English when someone else did. */
@@ -144,6 +153,7 @@ export function toCsv(repo: Repo): string {
     exampleTraditional: row.example?.traditional ?? '',
     exampleJyutping: row.example?.jyutping ?? '',
     exampleSource: sourceText(row.example?.source),
+    basedOn: row.basedOn ?? '',
   }))
   return stringify(records, { bom: true, header: true, columns: CSV_COLUMNS, record_delimiter: '\n' })
 }
@@ -170,6 +180,7 @@ export function toJsonl(repo: Repo): string {
         if (row.register) out.register = row.register
         out.note = row.note
         if (row.example) out.example = row.example
+        if (row.basedOn) out.basedOn = row.basedOn
         return JSON.stringify(out)
       })
       .join('\n') + '\n'
@@ -190,6 +201,7 @@ export function toPleco(repo: Repo): string {
   const entries = eachRow(repo).map(row => {
     const lines = [plecoHeader(row.traditional, row.jyutping, row.partOfSpeech, row.register), flat(row.meaning)]
     if (row.note) lines.push(flat(row.note))
+    if (row.basedOn) lines.push(`Based on ${BASED_ON_NAMES[row.basedOn]}`)
     for (const example of row.examples) lines.push('', ...plecoSentence(example, row.traditional, row.jyutping))
     return plecoEntry(row.term, lines)
   })
