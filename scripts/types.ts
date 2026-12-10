@@ -60,6 +60,8 @@ export interface PageFile {
   cantonesePartOfSpeech?: string
   /** Other spellings of the word, none equal to `traditional`. */
   variants?: string[]
+  /** The open dictionary the page was first written from, credited on the page (schema/page.schema.json). */
+  basedOn?: 'cccanto' | 'cccedict' | 'wiktionary'
 }
 
 /** The link lookup (pages-by-id.json): every English row id and every page id, mapped to a page id. */

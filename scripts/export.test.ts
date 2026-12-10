@@ -24,12 +24,33 @@ test('toCsv: BOM, header, rank order, quoting', () => {
   assert.equal(
     toCsv(repo()),
     [
-      '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource',
-      'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,',
-      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna',
-      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,',
+      '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn',
+      'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,',
+      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,',
+      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,',
       '',
     ].join('\n'),
+  )
+})
+
+// A page written from another dictionary credits it (CC BY-SA) in every download, so no copy loses the credit.
+test('every export credits the dictionary a page was based on', () => {
+  const files = validFixture()
+  const path = 'cantonese/星期四_noun_ppppppp3.json'
+  files[path] = files[path].replace(
+    '"jyutping": "sing1 kei4 sei3"',
+    '"jyutping": "sing1 kei4 sei3",\n  "basedOn": "cccanto"',
+  )
+  const based = loadValidRepo(writeTree(storeAllPages(files)))
+  assert.equal(
+    toCsv(based).split('\n')[1],
+    'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,cccanto',
+  )
+  assert.equal(JSON.parse(toJsonl(based).split('\n')[0]).basedOn, 'cccanto')
+  assert.equal(JSON.parse(toJsonl(repo()).split('\n')[0]).basedOn, undefined)
+  assert.equal(
+    toPleco(based).split('\n')[0],
+    '\u{FEFF}Thursday\t\u{EAB2}星期四\u{EAB3}  sing¹ kei⁴ sei³  \u{EAB4}n.\u{EAB5}\u{EAB1}day of the week\u{EAB1}This is the all-purpose word for Thursday.\u{EAB1}Based on CC-Canto',
   )
 })
 
@@ -364,10 +385,10 @@ test('toCsv shows the first sentence of the entry, and none for an entry with no
   const cab = rows.find(line => line.startsWith('aaaaaaa1,'))
   assert.equal(
     cab,
-    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna',
+    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,',
   )
   const off = rows.find(line => line.startsWith('ppppppp1:off,'))
-  assert.equal(off, 'ppppppp1:off,off,noun,taxi,的士,dik1 si2,,,,,,')
+  assert.equal(off, 'ppppppp1:off,off,noun,taxi,的士,dik1 si2,,,,,,,')
 })
 
 test("the exports name a copied sentence's corpus line, and who wrote its English", () => {
@@ -380,7 +401,7 @@ test("the exports name a copied sentence's corpus line, and who wrote its Englis
   const cab = toCsv(copied)
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
-  assert.ok(cab?.endsWith(',hkcancor 5a5bd02187dbff6a; English by gpt-5.6-luna'), cab)
+  assert.ok(cab?.endsWith(',hkcancor 5a5bd02187dbff6a; English by gpt-5.6-luna,'), cab)
   const row = toJsonl(copied)
     .split('\n')
     .map(line => (line ? JSON.parse(line) : null))
@@ -397,7 +418,7 @@ test("the csv names who rewrote a written sentence's English", () => {
   const cab = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
-  assert.ok(cab?.endsWith(',gpt-5.6-luna; English by claude-opus-5.5'), cab)
+  assert.ok(cab?.endsWith(',gpt-5.6-luna; English by claude-opus-5.5,'), cab)
 })
 
 test('the English exports leave out an entry with no English word', () => {

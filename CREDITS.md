@@ -27,6 +27,19 @@ from the names of the syllable recordings in
 (粵音資料集叢 / jyut.net, CC BY 4.0), leaving out the spellings Jyutping never
 writes.
 
+## Pages written from another dictionary
+
+A page with a `basedOn` field was first written from that dictionary's entry for
+the word: its text was copied and then edited by the contributor, and the page
+keeps the credit however much it changes later. Every download carries it too:
+the `basedOn` column of the CSV, the `basedOn` field of the JSONL, and a
+"Based on …" line in the Pleco file.
+
+- `cccanto`: [CC-Canto](https://cantonese.org) (CC BY-SA 3.0)
+- `cccedict`: [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+  (CC BY-SA 4.0), with the Cantonese readings credited above
+- `wiktionary`: [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0)
+
 ## Where the English word list and ordering come from
 
 The English words themselves, and the rank each one gets in `frequency.json`,

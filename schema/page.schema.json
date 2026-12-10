@@ -92,6 +92,10 @@
     "jyutping": {
       "$ref": "#/$defs/nonEmptyString"
     },
+    "basedOn": {
+      "description": "The open dictionary the page was first written from: its text was copied and then edited, so the page credits it (CC-Canto, CC-CEDICT, Wiktionary; all CC BY-SA, see CREDITS.md). Kept however much the page changes later.",
+      "enum": ["cccanto", "cccedict", "wiktionary"]
+    },
     "cantonesePartOfSpeech": {
       "enum": [
         "noun",
