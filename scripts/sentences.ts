@@ -86,6 +86,9 @@ export function readCorpusIndex(root: string): CorpusIndex {
   return indexCorpusLines(corpusLines(root))
 }
 
+/** Who translated a Wiktionary sentence that came with no English. */
+const WIKTIONARY_ENGLISH_WRITER = 'claude-opus-5.5'
+
 /** The sentence a pointer names, as a page shows it; null when its line is not in the corpus. */
 export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | null {
   const line = index.byKey.get(lineKey(pointer.corpus, pointer.line))
@@ -105,12 +108,15 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
   const source = { corpus: pointer.corpus, line: pointer.line }
   // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation (it carries Tatoeba's id)
   // names a Tatoeba user, never ours; one a contributor wrote here carries no id.
+  // A Wiktionary sentence that came with no English was translated here, by the model its line names.
   const englishBy =
     english.by === 'machine'
       ? MACHINE_ENGLISH_WRITER
       : english.by === CONTRIBUTOR && (pointer.corpus !== 'tatoeba' || english.id === undefined)
         ? CONTRIBUTOR
-        : undefined
+        : pointer.corpus === 'wiktionary' && english.by === WIKTIONARY_ENGLISH_WRITER
+          ? WIKTIONARY_ENGLISH_WRITER
+          : undefined
   return { ...base, source: englishBy ? { ...source, englishBy } : source }
 }
 

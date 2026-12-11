@@ -68,6 +68,24 @@ test("a machine translation is the dictionary's model's English", () => {
   )
 })
 
+test("a Wiktionary sentence's own English names nobody; one translated here names its model", () => {
+  const files: Record<string, string> = withLuna()
+  const resolve = () =>
+    resolveExample({ id: 'aaaaaaa3', corpus: 'wiktionary', line: 'b652307dc074' }, readCorpusIndex(writeTree(files)))
+  const own = resolve()
+  files['corpus/wiktionary/52.jsonl'] = (files['corpus/wiktionary/52.jsonl'] as string).replace(
+    '"by":"wiktionary"',
+    '"by":"claude-opus-5.5"',
+  )
+  assert.deepEqual(
+    [own?.source, resolve()?.source],
+    [
+      { corpus: 'wiktionary', line: 'b652307dc074' },
+      { corpus: 'wiktionary', line: 'b652307dc074', englishBy: 'claude-opus-5.5' },
+    ],
+  )
+})
+
 test("an English a contributor corrected is the contributor's, not the model's", () => {
   const files: Record<string, string> = withLuna()
   files['corpus/commonvoice/08.jsonl'] = (files['corpus/commonvoice/08.jsonl'] as string).replace(
