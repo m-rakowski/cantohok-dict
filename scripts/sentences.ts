@@ -239,8 +239,9 @@ export function namedLine(
  * becomes a new cantohok line named by its id. A sentence that says something its line does not is a change to that
  * line, returned for the caller to apply (a line is one sentence everywhere it is shown). `previous` is the page as
  * stored, for the pointers its sentence ids had. New lines are added to `index`, so a later page can point at them.
- * `alsoHolds` names texts the caller knows a line by besides its own (`lineHolds`): a sentence holding one is that
- * line, and like a copy of a line's text from before a correction, nothing it says is news.
+ * `alsoHolds` names texts the caller knows a line by besides its own (`lineHolds`): a sentence that names that line,
+ * by its previous pointer or its source (`namedLine`), and holds one is that line; like a copy of a line's text from
+ * before a correction, nothing it says is news. The text search does not consult it.
  */
 export function toPointerPage(
   page: PageInput,

@@ -622,3 +622,23 @@ test('namedLine: the previous pointer first, then the source, each only while it
     ],
   )
 })
+
+test('namedLine: the previous pointer wins over the source while both hold the text; a pointer that no longer does falls to the source', () => {
+  const holder =
+    '{"english":[{"by":"machine","text":"Say it again and they change."}],"id":"common_voice_yue_99","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n'
+  const both = withFixedLine({ [`corpus/${lineFile('commonvoice', 'common_voice_yue_99')}`]: holder })
+  const box = (source: object) => staleCopy(source) as Example
+  const pointer = (line: string) => ({ id: 'ccccccc1', corpus: 'commonvoice' as const, line })
+  assert.deepEqual(
+    [
+      namedLine(box({ corpus: 'commonvoice', line: CV }), both, pointer('common_voice_yue_99')),
+      namedLine(box({ corpus: 'commonvoice', line: 'common_voice_yue_99' }), both, pointer(CV)),
+      namedLine(box({ corpus: 'commonvoice', line: CV }), both, pointer('common_voice_yue_404')),
+    ],
+    [
+      { corpus: 'commonvoice', line: 'common_voice_yue_99' },
+      { corpus: 'commonvoice', line: CV },
+      { corpus: 'commonvoice', line: CV },
+    ],
+  )
+})
