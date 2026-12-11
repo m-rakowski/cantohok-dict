@@ -1,6 +1,7 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
 import {
+  namedLine,
   needsMint,
   readCorpusIndex,
   readPageFile,
@@ -11,7 +12,7 @@ import {
   type PointerPage,
 } from './sentences.ts'
 import { checkCorpus } from './corpus.ts'
-import type { PageFile } from './types.ts'
+import type { Example, PageFile } from './types.ts'
 import { putLine, validFixture, writeTree } from './test-helpers.ts'
 import { lineFile } from './lines.ts'
 
@@ -550,6 +551,94 @@ test('a line that holds the text today is found by text before one that held it;
       pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: 'common_voice_yue_99' }]),
       stillThatLine.page,
       stillThatLine.page,
+    ],
+  )
+})
+
+// A text the caller knows the line by and the checkout does not have yet: a correction made elsewhere, say.
+const NEWER_TEXT = `${OLD_TEXT}囉喎`
+const newerCopy = (source: object) => ({ ...staleCopy(source), traditional: NEWER_TEXT })
+const knowsNewer = (key: string, text: string) => key === `commonvoice:${CV}` && text === NEWER_TEXT
+
+test('a box holding a text the caller knows its line by is that line, by its pointer or its source, with nothing written back', () => {
+  const previous = pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]) as unknown as PointerPage
+  assert.deepEqual(
+    [
+      toPointerPage(
+        pageWith([newerCopy({ by: 'gpt-5.6-luna' })]),
+        withFixedLine(),
+        previous,
+        undefined,
+        undefined,
+        knowsNewer,
+      ),
+      toPointerPage(
+        pageWith([newerCopy({ corpus: 'commonvoice', line: CV })]),
+        withFixedLine(),
+        undefined,
+        undefined,
+        undefined,
+        knowsNewer,
+      ),
+    ],
+    [stillThatLine, stillThatLine],
+  )
+})
+
+test('without the callback, the same box is a new line, and the line it named is replaced', () => {
+  const previous = pageWith([{ id: 'ccccccc1', corpus: 'commonvoice', line: CV }]) as unknown as PointerPage
+  const result = toPointerPage(pageWith([newerCopy({ by: 'gpt-5.6-luna' })]), withFixedLine(), previous)
+  assert.deepEqual(
+    { page: result.page, lines: result.newLines.map(line => line.text), replaced: result.replaced },
+    {
+      page: pageWith([{ id: 'ccccccc1', corpus: 'cantohok', line: 'ccccccc1' }]),
+      lines: [NEWER_TEXT],
+      replaced: [`commonvoice:${CV}`],
+    },
+  )
+})
+
+test('namedLine: the previous pointer first, then the source, each only while its line holds the text; never the text search', () => {
+  const fixed = withFixedLine()
+  const had = { id: 'ccccccc1', corpus: 'commonvoice' as const, line: CV }
+  const elsewhere = { corpus: 'tatoeba', line: '1' }
+  const box = (sentence: object) => sentence as Example
+  assert.deepEqual(
+    [
+      namedLine(box(staleCopy({ by: 'gpt-5.6-luna' })), fixed, had),
+      namedLine(box(staleCopy({ corpus: 'commonvoice', line: CV })), fixed),
+      namedLine(box(newerCopy({ corpus: 'commonvoice', line: CV })), fixed),
+      namedLine(box(newerCopy({ corpus: 'commonvoice', line: CV })), fixed, undefined, knowsNewer),
+      namedLine(box(staleCopy(elsewhere)), fixed),
+      namedLine(box(staleCopy({ by: 'gpt-5.6-luna' })), fixed),
+    ],
+    [
+      { corpus: 'commonvoice', line: CV },
+      { corpus: 'commonvoice', line: CV },
+      undefined,
+      { corpus: 'commonvoice', line: CV },
+      undefined,
+      undefined,
+    ],
+  )
+})
+
+test('namedLine: the previous pointer wins over the source while both hold the text; a pointer that no longer does falls to the source', () => {
+  const holder =
+    '{"english":[{"by":"machine","text":"Say it again and they change."}],"id":"common_voice_yue_99","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n'
+  const both = withFixedLine({ [`corpus/${lineFile('commonvoice', 'common_voice_yue_99')}`]: holder })
+  const box = (source: object) => staleCopy(source) as Example
+  const pointer = (line: string) => ({ id: 'ccccccc1', corpus: 'commonvoice' as const, line })
+  assert.deepEqual(
+    [
+      namedLine(box({ corpus: 'commonvoice', line: CV }), both, pointer('common_voice_yue_99')),
+      namedLine(box({ corpus: 'commonvoice', line: 'common_voice_yue_99' }), both, pointer(CV)),
+      namedLine(box({ corpus: 'commonvoice', line: CV }), both, pointer('common_voice_yue_404')),
+    ],
+    [
+      { corpus: 'commonvoice', line: 'common_voice_yue_99' },
+      { corpus: 'commonvoice', line: CV },
+      { corpus: 'commonvoice', line: CV },
     ],
   )
 })

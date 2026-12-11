@@ -198,11 +198,50 @@ const sameSentence = (sentence: Example, key: string, index: CorpusIndex): boole
 }
 
 /**
+ * Whether a line is also known by a text it does not hold: the caller's own record of texts a line has had or will
+ * have (a correction made elsewhere and not yet written here, say). `key` is `lineKey(corpus, line)`.
+ */
+export type AlsoHolds = (key: string, text: string) => boolean
+
+/** Whether the line at `key` is this text's sentence: it holds the text, held it before it was corrected here, or the
+ *  caller knows it by that text (`alsoHolds`). */
+function lineHolds(index: CorpusIndex, key: string, text: string, alsoHolds?: AlsoHolds): boolean {
+  const line = index.byKey.get(key)
+  return line !== undefined && (line.text === text || line.sourceText === text || alsoHolds?.(key, text) === true)
+}
+
+/**
+ * The line a written sentence names and is: the line the page's previous pointer under its id (`had`) named, else the
+ * line its `source` says it was copied from, each only while that line holds its text (`lineHolds`). Undefined when
+ * neither does; `toPointerPage` then looks the text up. The one lookup for "which line is this box".
+ */
+export function namedLine(
+  sentence: Example,
+  index: CorpusIndex,
+  had?: Pointer,
+  alsoHolds?: AlsoHolds,
+): { corpus: CorpusSource; line: string } | undefined {
+  if (had && lineHolds(index, lineKey(had.corpus, had.line), sentence.traditional, alsoHolds))
+    return { corpus: had.corpus, line: had.line }
+  const source = sentence.source
+  if (
+    source &&
+    'corpus' in source &&
+    lineHolds(index, lineKey(source.corpus, source.line), sentence.traditional, alsoHolds)
+  )
+    return { corpus: source.corpus as CorpusSource, line: source.line }
+  return undefined
+}
+
+/**
  * A page whose sentences are written out, as pointers: each sentence that is already a corpus line (by the pointer
  * the page had for its id, by the line it says it was copied from, or by its text) points there, and any other
  * becomes a new cantohok line named by its id. A sentence that says something its line does not is a change to that
  * line, returned for the caller to apply (a line is one sentence everywhere it is shown). `previous` is the page as
  * stored, for the pointers its sentence ids had. New lines are added to `index`, so a later page can point at them.
+ * `alsoHolds` names texts the caller knows a line by besides its own (`lineHolds`): a sentence that names that line,
+ * by its previous pointer or its source (`namedLine`), and holds one is that line; like a copy of a line's text from
+ * before a correction, nothing it says is news. The text search does not consult it.
  */
 export function toPointerPage(
   page: PageInput,
@@ -210,6 +249,7 @@ export function toPointerPage(
   previous?: PointerPage,
   mintId?: () => string,
   writer?: string,
+  alsoHolds?: AlsoHolds,
 ): {
   page: PointerPage
   newLines: (CorpusLine & { jyutpingBy: 'writer' })[]
@@ -223,11 +263,6 @@ export function toPointerPage(
   // With a writer (a suggestion's), every new line and every reworded English is theirs, whatever the sentence says.
   const attributed = (sentence: Example): Example =>
     writer === undefined ? sentence : { ...sentence, source: { by: writer } }
-  /** Whether the line at `key` is this text's sentence: it holds the text, or held it before it was corrected here. */
-  const holdsText = (key: string, text: string): boolean => {
-    const line = index.byKey.get(key)
-    return line !== undefined && (line.text === text || line.sourceText === text)
-  }
   const point = (sentence: Example, corpus: CorpusSource, line: string): Pointer => {
     // A sentence with the text its line had before the correction is a copy made before it: nothing it says is news.
     const stale = index.byKey.get(lineKey(corpus, line))?.text !== sentence.traditional
@@ -243,12 +278,12 @@ export function toPointerPage(
       sentence = { ...sentence, id: mintId() }
     }
     const had = sentence.id === undefined ? undefined : before.get(sentence.id)
-    if (had && holdsText(lineKey(had.corpus, had.line), sentence.traditional))
-      return point(sentence, had.corpus, had.line)
-    if (had) replaced.push(lineKey(had.corpus, had.line))
+    const named = namedLine(sentence, index, had, alsoHolds)
+    // The line the page showed under this id no longer holds its text: the sentence left it.
+    if (had && !lineHolds(index, lineKey(had.corpus, had.line), sentence.traditional, alsoHolds))
+      replaced.push(lineKey(had.corpus, had.line))
+    if (named) return point(sentence, named.corpus, named.line)
     const source = sentence.source
-    if (source && 'corpus' in source && holdsText(lineKey(source.corpus, source.line), sentence.traditional))
-      return point(sentence, source.corpus as CorpusSource, source.line)
     // A written sentence that names its line is that line while its Chinese is: reworded English is a change to it,
     // not a second line with the same Chinese (the text search below prefers another corpus's line).
     if (
