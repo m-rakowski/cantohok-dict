@@ -1,6 +1,6 @@
 # Example sentences from open corpora
 
-Real Cantonese sentences, each with its Jyutping and English, from four open sources, and the sentences
+Real Cantonese sentences, each with its Jyutping and English, from five open sources, and the sentences
 written for this dictionary (`cantohok/`). Each source keeps its own license, in the `LICENSE` file of its
 folder. A page shows a sentence by pointing to its line here, so every sentence is stored once.
 
@@ -10,6 +10,7 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
 | `hkcancor/`      | [Hong Kong Cantonese Corpus](https://github.com/fcbond/hkcancor), Luke and Wong (2015) | CC BY 4.0                |
 | `hambaanglaang/` | [Hambaanglaang graded readers](https://github.com/hblhk/stories)                       | CC BY 4.0                |
 | `commonvoice/`   | [Mozilla Common Voice, Cantonese](https://commonvoice.mozilla.org/yue)                 | CC0 1.0                  |
+| `wiktionary/`    | [Wiktionary](https://en.wiktionary.org): the Cantonese sentences its pages quote       | CC BY-SA 4.0             |
 | `cantohok/`      | Written for this dictionary; `by` names the writer (a model, or `contributor`)         | CC BY-SA 4.0             |
 
 ## Which license covers which field
@@ -22,6 +23,11 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
   (`"by": "machine"`) for HKCanCor, Common Voice and, next to its gloss, Hambaanglaang. Once a
   person has corrected one, its `by` is `"contributor"`. A Tatoeba line may also hold one English
   written here, first in the list and with no Tatoeba `id` (`"by": "contributor"`).
+- Wiktionary (`wiktionary/`): `text`, `pages`, `citation`, the `jyutping` (`"jyutpingBy": "corpus"`) and an English
+  with `"by": "wiktionary"` are Wiktionary's own, under CC BY-SA 4.0, except that a changed tone is written here as it
+  sounds (Wiktionary's `si6-2` is stored as `si2`). Where Wiktionary gives no English, the English was translated here
+  (`"by": "claude-opus-5.5"`). A line is named by the first 12 hex digits of the SHA-1 of its text, since Wiktionary
+  gives a sentence no id, and one text quoted on several pages is one line listing them all.
 - `jyutping`: the source's own syllables for HKCanCor and Hambaanglaang (`"jyutpingBy": "corpus"`),
   with the sentence's punctuation copied in between them here.
   For Tatoeba and Common Voice it was added here: by ToJyutping (`"tojyutping"`), or chosen

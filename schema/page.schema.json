@@ -9,7 +9,7 @@
           "type": "string"
         },
         "corpus": {
-          "enum": ["tatoeba", "hkcancor", "hambaanglaang", "commonvoice", "cantohok"]
+          "enum": ["tatoeba", "hkcancor", "hambaanglaang", "commonvoice", "cantohok", "wiktionary"]
         },
         "line": {
           "$ref": "#/$defs/nonEmptyString"

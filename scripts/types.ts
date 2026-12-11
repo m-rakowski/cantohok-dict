@@ -104,8 +104,8 @@ export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 /** pictures.json: a page id → that page's photos, in display order. */
 export type PicturesFile = Record<string, PicturePhoto[]>
 
-/** The corpora under corpus/, one folder each: four open sources and the sentences written for this dictionary. */
-export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok'] as const
+/** The corpora under corpus/, one folder each: five open sources and the sentences written for this dictionary. */
+export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok', 'wiktionary'] as const
 export type CorpusSource = (typeof CORPUS_SOURCES)[number]
 
 export const ID_PATTERN = /^[a-z0-9]{8}$/
@@ -165,4 +165,7 @@ export interface CorpusLine {
   by?: string
   words?: { text: string; jyutping: string; pos?: string }[]
   cut?: CorpusCutWord[]
+  /** A wiktionary line's Wiktionary pages, and a quotation's citation. */
+  pages?: string[]
+  citation?: string
 }
