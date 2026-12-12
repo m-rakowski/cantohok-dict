@@ -14,7 +14,7 @@ import { stringify } from 'csv-stringify/sync'
 import { checkRepo } from './check.ts'
 import { listPageFiles } from './repo.ts'
 import { readCorpusIndex, resolvePage, type PointerPage } from './sentences.ts'
-import { BOM, flat, plecoEntry, plecoHeader, plecoSentence } from './pleco-format.ts'
+import { AI_WRITTEN_LINE, BOM, flat, plecoEntry, plecoHeader, plecoSentence } from './pleco-format.ts'
 import type { AliasesFile, Example, FrequencyFile, PageFile, Row, SentenceSource } from './types.ts'
 
 export interface Repo {
@@ -95,6 +95,7 @@ function eachRow(repo: Repo): ExportRow[] {
         examples,
       }
       if (entry.register !== undefined) row.register = entry.register
+      if (entry.checked) row.checked = true
       if (page.basedOn !== undefined) row.basedOn = page.basedOn
       if (examples[0]) row.example = examples[0]
       rows.push(row)
@@ -126,6 +127,7 @@ const CSV_COLUMNS = [
   'exampleJyutping',
   'exampleSource',
   'basedOn',
+  'checked',
 ]
 
 /** A sentence's source as one CSV cell: its writer or `<corpus> <line>`, then who wrote the English when someone else did. */
@@ -154,6 +156,7 @@ export function toCsv(repo: Repo): string {
     exampleJyutping: row.example?.jyutping ?? '',
     exampleSource: sourceText(row.example?.source),
     basedOn: row.basedOn ?? '',
+    checked: row.checked ? 'true' : '',
   }))
   return stringify(records, { bom: true, header: true, columns: CSV_COLUMNS, record_delimiter: '\n' })
 }
@@ -181,6 +184,7 @@ export function toJsonl(repo: Repo): string {
         out.note = row.note
         if (row.example) out.example = row.example
         if (row.basedOn) out.basedOn = row.basedOn
+        if (row.checked) out.checked = true
         return JSON.stringify(out)
       })
       .join('\n') + '\n'
@@ -201,6 +205,7 @@ export function toPleco(repo: Repo): string {
   const entries = eachRow(repo).map(row => {
     const lines = [plecoHeader(row.traditional, row.jyutping, row.partOfSpeech, row.register), flat(row.meaning)]
     if (row.note) lines.push(flat(row.note))
+    if (!row.checked) lines.push(AI_WRITTEN_LINE)
     if (row.basedOn) lines.push(`Based on ${BASED_ON_NAMES[row.basedOn]}`)
     for (const example of row.examples) lines.push('', ...plecoSentence(example, row.traditional, row.jyutping))
     return plecoEntry(row.term, lines)

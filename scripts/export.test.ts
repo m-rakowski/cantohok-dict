@@ -4,6 +4,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { loadValidRepo, toAliasesCsv, toCsv, toJsonl, toPleco } from './export.ts'
+import { AI_WRITTEN_LINE } from './pleco-format.ts'
 import { readResolvedPage, storeAllPages, storeResolvedPage, validFixture, writeTree } from './test-helpers.ts'
 
 /** Changes the note on Thursday's page entry. */
@@ -24,10 +25,10 @@ test('toCsv: BOM, header, rank order, quoting', () => {
   assert.equal(
     toCsv(repo()),
     [
-      '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn',
-      'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,',
-      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,',
-      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,',
+      '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn,checked',
+      'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,,',
+      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
+      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,,',
       '',
     ].join('\n'),
   )
@@ -44,13 +45,15 @@ test('every export credits the dictionary a page was based on', () => {
   const based = loadValidRepo(writeTree(storeAllPages(files)))
   assert.equal(
     toCsv(based).split('\n')[1],
-    'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,cccanto',
+    'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,cccanto,',
   )
   assert.equal(JSON.parse(toJsonl(based).split('\n')[0]).basedOn, 'cccanto')
   assert.equal(JSON.parse(toJsonl(repo()).split('\n')[0]).basedOn, undefined)
   assert.equal(
     toPleco(based).split('\n')[0],
-    '\u{FEFF}Thursday\t\u{EAB2}星期四\u{EAB3}  sing¹ kei⁴ sei³  \u{EAB4}n.\u{EAB5}\u{EAB1}day of the week\u{EAB1}This is the all-purpose word for Thursday.\u{EAB1}Based on CC-Canto',
+    '\u{FEFF}Thursday\t\u{EAB2}星期四\u{EAB3}  sing¹ kei⁴ sei³  \u{EAB4}n.\u{EAB5}\u{EAB1}day of the week\u{EAB1}This is the all-purpose word for Thursday.\u{EAB1}' +
+      AI_WRITTEN_LINE +
+      '\u{EAB1}Based on CC-Canto',
   )
 })
 
@@ -124,6 +127,41 @@ test('toAliasesCsv: BOM, header, one pair per line', () => {
   assert.equal(toAliasesCsv(repo()), '\u{FEFF}alias,term\nthursdays,Thursday\n')
 })
 
+// Our entries were written by AI; a word a person has checked says so (`checked`), and Pleco says it of every other word.
+test('every export says which words a person has checked; Pleco marks the rest as written by AI', () => {
+  const files = validFixture()
+  const path = 'cantonese/星期四_noun_ppppppp3.json'
+  const page = JSON.parse(files[path])
+  page.english[0].checked = true
+  files[path] = JSON.stringify(page, null, 2) + '\n'
+  const checked = loadValidRepo(writeTree(storeAllPages(files)))
+  const csv = toCsv(checked).split('\n')
+  assert.equal(
+    csv[0],
+    '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn,checked',
+  )
+  assert.equal(
+    csv[1],
+    'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,,true',
+  )
+  assert.equal(
+    csv[3],
+    'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,,',
+  )
+  const jsonl = toJsonl(checked).split('\n')
+  assert.equal(JSON.parse(jsonl[0]).checked, true)
+  assert.equal(Object.hasOwn(JSON.parse(jsonl[1]), 'checked'), false)
+  const pleco = toPleco(checked).split('\n')
+  assert.equal(
+    pleco[0],
+    '\u{FEFF}Thursday\t\u{EAB2}星期四\u{EAB3}  sing¹ kei⁴ sei³  \u{EAB4}n.\u{EAB5}\u{EAB1}day of the week\u{EAB1}This is the all-purpose word for Thursday.',
+  )
+  assert.equal(
+    pleco[2],
+    `cab\t\u{EAB2}車頭\u{EAB3}  ce¹ tau⁴  \u{EAB4}n., colloquial\u{EAB5}\u{EAB1}taxi\u{EAB1}Use this colloquial term for the cab or front section of a truck.\u{EAB1}${AI_WRITTEN_LINE}`,
+  )
+})
+
 test('toPleco: BOM, one entry per row, Pleco line breaks and formatting', () => {
   const NL = '\u{EAB1}'
   const B = (s: string) => `\u{EAB2}${s}\u{EAB3}`
@@ -132,9 +170,9 @@ test('toPleco: BOM, one entry per row, Pleco line breaks and formatting', () => 
     toPleco(repo()),
     '\u{FEFF}' +
       [
-        `Thursday\t${B('星期四')}  sing¹ kei⁴ sei³  ${I('n.')}${NL}day of the week${NL}This is the all-purpose word for Thursday.`,
-        `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}`,
-        `cab\t${B('車頭')}  ce¹ tau⁴  ${I('n., colloquial')}${NL}taxi${NL}Use this colloquial term for the cab or front section of a truck.`,
+        `Thursday\t${B('星期四')}  sing¹ kei⁴ sei³  ${I('n.')}${NL}day of the week${NL}This is the all-purpose word for Thursday.${NL}${AI_WRITTEN_LINE}`,
+        `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}`,
+        `cab\t${B('車頭')}  ce¹ tau⁴  ${I('n., colloquial')}${NL}taxi${NL}Use this colloquial term for the cab or front section of a truck.${NL}${AI_WRITTEN_LINE}`,
         '',
       ].join('\n'),
   )
@@ -332,7 +370,7 @@ test('toPleco: an id-less entry is a line like any other', () => {
   assert.equal(lines.length, 7)
   assert.match(
     lines[1],
-    /^Thursday\t\u{EAB2}週四\u{EAB3}  zau¹ sei³  \u{EAB4}n\.\u{EAB5}\u{EAB1}fourth weekday\u{EAB1}Used in writing\.$/u,
+    /^Thursday\t\u{EAB2}週四\u{EAB3}  zau¹ sei³  \u{EAB4}n\.\u{EAB5}\u{EAB1}fourth weekday\u{EAB1}Used in writing\.\u{EAB1}Written by AI\. Not checked by a person yet\.$/u,
   )
 })
 
@@ -358,7 +396,7 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
     .find(line => line.startsWith(`cab\t${B('的士')}`))
   assert.equal(
     cab,
-    `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.` +
+    `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}` +
       `${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}` +
       `${NL}${NL}${B('的士')}一架架的士過。${NL}${B('dik¹ si²')} jat¹ gaa³ gaa³ dik¹ si² gwo³${NL}${I('Cab after cab went by.')}` +
       `${NL}${NL}佢啱啱的死咗。${NL}keoi⁵ ngaam¹ ngaam¹ dik¹ si² zo²${NL}${I('He just died.')}` +
@@ -385,10 +423,10 @@ test('toCsv shows the first sentence of the entry, and none for an entry with no
   const cab = rows.find(line => line.startsWith('aaaaaaa1,'))
   assert.equal(
     cab,
-    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,',
+    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
   )
   const off = rows.find(line => line.startsWith('ppppppp1:off,'))
-  assert.equal(off, 'ppppppp1:off,off,noun,taxi,的士,dik1 si2,,,,,,,')
+  assert.equal(off, 'ppppppp1:off,off,noun,taxi,的士,dik1 si2,,,,,,,,')
 })
 
 test("the exports name a copied sentence's corpus line, and who wrote its English", () => {
@@ -401,7 +439,7 @@ test("the exports name a copied sentence's corpus line, and who wrote its Englis
   const cab = toCsv(copied)
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
-  assert.ok(cab?.endsWith(',hkcancor 5a5bd02187dbff6a; English by gpt-5.6-luna,'), cab)
+  assert.ok(cab?.endsWith(',hkcancor 5a5bd02187dbff6a; English by gpt-5.6-luna,,'), cab)
   const row = toJsonl(copied)
     .split('\n')
     .map(line => (line ? JSON.parse(line) : null))
@@ -418,7 +456,7 @@ test("the csv names who rewrote a written sentence's English", () => {
   const cab = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith('aaaaaaa1,'))
-  assert.ok(cab?.endsWith(',gpt-5.6-luna; English by claude-opus-5.5,'), cab)
+  assert.ok(cab?.endsWith(',gpt-5.6-luna; English by claude-opus-5.5,,'), cab)
 })
 
 test('the English exports leave out an entry with no English word', () => {

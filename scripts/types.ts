@@ -26,6 +26,8 @@ export interface Row {
   register?: string
   note: string
   example?: Example
+  /** A person has checked the entry (`EnglishEntry.checked`). */
+  checked?: true
 }
 
 /**
@@ -40,6 +42,8 @@ export interface EnglishEntry {
   meaning: string
   note?: string
   register?: string
+  /** A person has checked this word's meaning and note; absent, it is as the AI wrote it. */
+  checked?: true
   exampleSentences: Example[]
 }
 
