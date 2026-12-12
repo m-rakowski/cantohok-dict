@@ -529,10 +529,10 @@ test('a line over 30 characters carries no cut', () => {
 
 const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
 
-test("a line may keep the source's own text beside a corrected one, on each of the four sources", () => {
+test("a line may keep the source's own text beside a corrected one, on every source, our own sentences included", () => {
   assert.deepEqual(
     checkWith(files => {
-      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE]) {
+      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE, CANTOHOK]) {
         files[path] = sorted({ ...parse(files, path), sourceText: 'the text as the source wrote it' })
       }
       files[HAMBAANGLAANG] = sorted({
@@ -611,19 +611,20 @@ test('a Private Use character HKCanCor writes for a fused particle is a characte
   )
 })
 
-test('an empty sourceText is refused, and our own sentences take none', () => {
+test("an empty sourceText is refused, and so is one that is our own sentence's text", () => {
   assert.deepEqual(
     [
       checkWith(files => {
         files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '' })
       }),
       checkWith(files => {
-        files[CANTOHOK] = sorted({ ...parse(files, CANTOHOK), sourceText: '我哋叫咗部的士。' })
+        const ours = parse(files, CANTOHOK)
+        files[CANTOHOK] = sorted({ ...ours, sourceText: ` ${ours.text} ` })
       }),
     ],
     [
       ['corpus/commonvoice/08.jsonl:1: /sourceText must NOT have fewer than 1 characters'],
-      ['corpus/cantohok/dc.jsonl:1: (root) must NOT have additional properties "sourceText"'],
+      ["corpus/cantohok/dc.jsonl:1: sourceText is the line's own text; it is kept only when the text was changed here"],
     ],
   )
 })

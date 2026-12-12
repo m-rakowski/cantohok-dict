@@ -17,7 +17,8 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
 
 - `text`, `author`, `title`, `url` and `words`: the source's own, under the source's license. Where a
   `text` was corrected here, `sourceText` is the source's own, and the correction is under this
-  repository's license.
+  repository's license. A sentence written for this dictionary (`cantohok/`) keeps its earlier text in `sourceText`
+  the same way once a contributor corrects it, so a page still holding the old text finds its line.
 - `english`: the source's own for Tatoeba (its users' translations) and Hambaanglaang (the
   readers' word-by-word gloss, `"by": "word by word"`); a machine translation added here
   (`"by": "machine"`) for HKCanCor, Common Voice and, next to its gloss, Hambaanglaang. Once a
