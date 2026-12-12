@@ -13,7 +13,8 @@
     "lint": "oxlint scripts",
     "export": "node scripts/export.ts",
     "new-id": "node scripts/new-id.ts",
-    "store-page": "node scripts/store-page.ts"
+    "store-page": "node scripts/store-page.ts",
+    "remove-entries": "node scripts/remove-entries.ts"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",

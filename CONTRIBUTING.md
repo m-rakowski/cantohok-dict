@@ -174,9 +174,12 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   reading and the same English words and meanings already exists for the same
   characters and part of speech, the check refuses the change as a duplicate: move the English
   entries to that page instead, and in `pages-by-id.json` point those entries'
-  ids at it. If you delete a page, keep its line in
-  `pages-by-id.json`, pointing its `id` at the page that took its entries, so
-  old links still work.
+  ids at it. To delete English words or pages, run
+  `pnpm remove-entries [--into <pageId>] <id>...`, then `pnpm format`: it also
+  removes what pointed at them (their `pages-by-id.json` lines, photos,
+  frequency rows and the sentence words that named a deleted page), so the
+  check still passes. When another page took a deleted page's entries, name it
+  with `--into`, so old links, photos and sentence words go to it.
 - The file name is made from the characters, the part of speech and the `id`,
   so the characters and the part of speech cannot hold `\ : * ? " < > |`. For a `/` in the characters, write `／` (U+FF0F, the fullwidth slash).
 - You can add, remove, merge and reorder English entries, and add several
