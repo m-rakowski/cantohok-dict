@@ -38,6 +38,10 @@
         "note": {
           "$ref": "#/$defs/nonEmptyString"
         },
+        "checked": {
+          "const": true,
+          "description": "A person has checked this word's meaning and note (on cantohok.com: Yes on the word, or an approved edit). Absent: written by AI and not checked yet."
+        },
         "exampleSentences": {
           "items": {
             "$ref": "#/$defs/example"

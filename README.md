@@ -10,7 +10,7 @@ For thousands of English words, it gives you:
 - example sentences, in the order each English word shows them (`exampleSentences`), each a pointer at its line in `corpus/`, where every sentence is stored once: the open corpora's, and those written for this dictionary (`corpus/cantohok/`)
 - about 35,000 real Cantonese sentences from open corpora, each with Jyutping and English ([corpus/](corpus/README.md))
 
-It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome.
+It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome. An English word a person has checked carries `"checked": true` in its page file; every other word is as the AI wrote it, and the Pleco file says so under it.
 
 ## Example
 

@@ -843,6 +843,25 @@ test('two pages with the same word, part of speech, reading and English words an
   )
 })
 
+test('an English entry a person has checked says "checked": true, and no other value', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage(CAB_PAGE, page => {
+        page.english[0].checked = true
+      }),
+    ),
+    [],
+  )
+  assert.deepEqual(
+    checkWith(
+      editPage(CAB_PAGE, page => {
+        page.english[0].checked = false
+      }),
+    ),
+    [`${CAB_PAGE}: /english/0/checked must be equal to constant`],
+  )
+})
+
 test('an English entry with no meaning is refused', () => {
   assert.deepEqual(
     checkWith(
