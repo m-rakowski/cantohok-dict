@@ -16,6 +16,8 @@ export const NL = '\u{EAB1}'
 export const BOLD = (text: string) => `\u{EAB2}${text}\u{EAB3}`
 export const ITALIC = (text: string) => `\u{EAB4}${text}\u{EAB5}`
 export const BOM = '\u{FEFF}'
+/** The line under an entry no person has checked yet (`"checked"` absent): every entry was written by AI. */
+export const AI_WRITTEN_LINE = 'Written by AI. Not checked by a person yet.'
 const POS_ABBREVIATION: Record<string, string> = {
   noun: 'n.',
   verb: 'v.',

@@ -7,7 +7,7 @@
   },
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
-  "description": "One sentence written for this dictionary (CC BY-SA 4.0): a page points to it from exampleSentences. by names who wrote the Chinese; each English names who wrote that translation.",
+  "description": "One sentence written for this dictionary (CC BY-SA 4.0): a page points to it from exampleSentences. by names who wrote the Chinese; each English names who wrote that translation. A line whose text a contributor corrected keeps its earlier text in sourceText.",
   "properties": {
     "id": {
       "pattern": "^[a-z0-9]{8}$",
@@ -43,6 +43,10 @@
     },
     "jyutpingBy": {
       "enum": ["writer", "contributor"]
+    },
+    "sourceText": {
+      "minLength": 1,
+      "type": "string"
     },
     "text": {
       "minLength": 1,

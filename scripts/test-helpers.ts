@@ -119,6 +119,9 @@ export function validFixture(): Record<string, string> {
     'corpus/commonvoice/LICENSE': 'license text\n',
     'corpus/commonvoice/08.jsonl':
       '{"english":[{"by":"machine","text":"Actually, repeating it a few more times will make them change."}],"id":"common_voice_yue_31865749","jyutping":"kei4 sat6 gong2 do1 gei2 ci3，zau6 wui5 ling6 dou3 deoi3 fong1 goi2 bin3","jyutpingBy":"tojyutping","text":"其實講多幾次，就會令到對方改變"}\n',
+    'corpus/wiktionary/LICENSE': 'license text\n',
+    'corpus/wiktionary/52.jsonl':
+      '{"english":[{"by":"wiktionary","text":"to take a taxi to the airport"}],"id":"b652307dc074","jyutping":"daap3 dik1 si2 heoi3 gei1 coeng4.","jyutpingBy":"corpus","pages":["的士"],"text":"搭的士去機場。"}\n',
   }
 }
 

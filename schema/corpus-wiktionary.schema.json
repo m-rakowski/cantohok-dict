@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One Cantonese sentence quoted on English Wiktionary (CC BY-SA 4.0), named by the first 12 hex digits of the SHA-1 of its text. pages lists the Wiktionary pages that quote it; the reading is Wiktionary's own, a changed tone written as it sounds; the English is Wiktionary's own, or a translation made here where Wiktionary gives none. A quotation keeps Wiktionary's citation.",
+  "properties": {
+    "id": {
+      "pattern": "^[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "english": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "by": {
+            "description": "\"wiktionary\": Wiktionary's own; \"claude-opus-5.5\": translated here by that model; \"contributor\": corrected by a person.",
+            "enum": ["wiktionary", "claude-opus-5.5", "contributor"]
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": ["by", "text"],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "jyutping": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "citation": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
+    "jyutpingBy": {
+      "enum": ["corpus", "contributor"]
+    },
+    "pages": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "sourceText": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "text": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": ["english", "id", "jyutping", "jyutpingBy", "pages", "text"],
+  "title": "corpus/wiktionary line",
+  "type": "object"
+}

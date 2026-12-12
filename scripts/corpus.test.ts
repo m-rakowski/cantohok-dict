@@ -8,6 +8,7 @@ const HKCANCOR = 'corpus/hkcancor/49.jsonl'
 const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
 const CANTOHOK = 'corpus/cantohok/dc.jsonl'
 const COMMONVOICE = 'corpus/commonvoice/08.jsonl'
+const WIKTIONARY = 'corpus/wiktionary/52.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -267,7 +268,7 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
       files[TATOEBA] = line({ ...parse(files, TATOEBA), english: [] })
     }),
     [
-      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok)',
+      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok, wiktionary)',
       'corpus/tatoeba/08.jsonl:1: /english must NOT have fewer than 1 items',
       'corpus/tatoeba/0b.jsonl: not a corpus file (expected <two hex digits>.jsonl)',
     ],
@@ -528,10 +529,10 @@ test('a line over 30 characters carries no cut', () => {
 
 const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
 
-test("a line may keep the source's own text beside a corrected one, on each of the four sources", () => {
+test("a line may keep the source's own text beside a corrected one, on every source, our own sentences included", () => {
   assert.deepEqual(
     checkWith(files => {
-      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE]) {
+      for (const path of [TATOEBA, HKCANCOR, COMMONVOICE, CANTOHOK]) {
         files[path] = sorted({ ...parse(files, path), sourceText: 'the text as the source wrote it' })
       }
       files[HAMBAANGLAANG] = sorted({
@@ -610,19 +611,57 @@ test('a Private Use character HKCanCor writes for a fused particle is a characte
   )
 })
 
-test('an empty sourceText is refused, and our own sentences take none', () => {
+test("an empty sourceText is refused, and so is one that is our own sentence's text", () => {
   assert.deepEqual(
     [
       checkWith(files => {
         files[COMMONVOICE] = sorted({ ...parse(files, COMMONVOICE), sourceText: '' })
       }),
       checkWith(files => {
-        files[CANTOHOK] = sorted({ ...parse(files, CANTOHOK), sourceText: '我哋叫咗部的士。' })
+        const ours = parse(files, CANTOHOK)
+        files[CANTOHOK] = sorted({ ...ours, sourceText: ` ${ours.text} ` })
       }),
     ],
     [
       ['corpus/commonvoice/08.jsonl:1: /sourceText must NOT have fewer than 1 characters'],
-      ['corpus/cantohok/dc.jsonl:1: (root) must NOT have additional properties "sourceText"'],
+      ["corpus/cantohok/dc.jsonl:1: sourceText is the line's own text; it is kept only when the text was changed here"],
     ],
+  )
+})
+
+// Wiktionary's sentences: one line per text, Wiktionary's own reading and English (or ours, by Opus), the pages
+// that quote it, and a quotation's citation.
+test('a Wiktionary line with an unknown field, a bad id or a reading of the wrong length is refused', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKTIONARY] = line({ ...parse(files, WIKTIONARY), label: 'Cantonese' })
+    }),
+    ['corpus/wiktionary/52.jsonl:1: (root) must NOT have additional properties "label"'],
+  )
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKTIONARY] = line({ ...parse(files, WIKTIONARY), jyutping: 'daap3 dik1 si2' })
+    }),
+    [
+      'corpus/wiktionary/52.jsonl:1: jyutping has 3 syllables for 6 (one per Han character, plus each toned Latin run in the text)',
+    ],
+  )
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKTIONARY] = line({ ...parse(files, WIKTIONARY), english: [{ by: 'gpt-5.6-luna', text: 'x' }] })
+    }),
+    [
+      'corpus/wiktionary/52.jsonl:1: /english/0/by must be equal to one of the allowed values: wiktionary, claude-opus-5.5, contributor',
+    ],
+  )
+})
+
+test('a Wiktionary quotation keeps its citation, and Opus may write its English', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKTIONARY] =
+        `${canonicalLine({ ...parse(files, WIKTIONARY), citation: 'From: 2023, a song', english: [{ by: 'claude-opus-5.5', text: 'Take a cab to the airport.' }] })}\n`
+    }),
+    [],
   )
 })

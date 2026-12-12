@@ -10,7 +10,7 @@ For thousands of English words, it gives you:
 - example sentences, in the order each English word shows them (`exampleSentences`), each a pointer at its line in `corpus/`, where every sentence is stored once: the open corpora's, and those written for this dictionary (`corpus/cantohok/`)
 - about 35,000 real Cantonese sentences from open corpora, each with Jyutping and English ([corpus/](corpus/README.md))
 
-It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome.
+It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome. An English word a person has checked carries `"checked": true` in its page file; every other word is as the AI wrote it, and the Pleco file says so under it.
 
 ## Example
 
@@ -45,4 +45,4 @@ This dictionary powers [CantoHok](https://cantohok.com), an app for learning Can
 
 ## License
 
-The dictionary is free to use and share under [CC BY-SA 4.0](LICENSE). It builds on Wiktionary, CC-Canto and other open sources, all listed in [CREDITS.md](CREDITS.md). The sentences in `corpus/` keep their sources' licenses (CC BY 2.0 FR, CC BY 4.0, CC0 1.0), one `LICENSE` per folder; [corpus/README.md](corpus/README.md) says which license covers which field. The photos named in `pictures.json` keep their own authors and licenses: each Wikimedia Commons photo's license is listed beside it, and every Pexels photo is under the [Pexels License](https://www.pexels.com/license/). A `generated` entry is an AI-generated picture made for CantoHok; no license is granted for it here. The scripts are MIT ([LICENSE-CODE](LICENSE-CODE)).
+The dictionary is free to use and share under [CC BY-SA 4.0](LICENSE). It builds on Wiktionary, CC-Canto and other open sources, all listed in [CREDITS.md](CREDITS.md). The sentences in `corpus/` keep their sources' licenses (CC BY 2.0 FR, CC BY 4.0, CC0 1.0, CC BY-SA 4.0), one `LICENSE` per folder; [corpus/README.md](corpus/README.md) says which license covers which field. The photos named in `pictures.json` keep their own authors and licenses: each Wikimedia Commons photo's license is listed beside it, and every Pexels photo is under the [Pexels License](https://www.pexels.com/license/). A `generated` entry is an AI-generated picture made for CantoHok; no license is granted for it here. The scripts are MIT ([LICENSE-CODE](LICENSE-CODE)).

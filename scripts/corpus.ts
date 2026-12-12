@@ -28,6 +28,7 @@ import hkcancorSchema from '../schema/corpus-hkcancor.schema.json' with { type: 
 import hambaanglaangSchema from '../schema/corpus-hambaanglaang.schema.json' with { type: 'json' }
 import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { type: 'json' }
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
+import wiktionarySchema from '../schema/corpus-wiktionary.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
@@ -70,6 +71,7 @@ const validators = {
   hambaanglaang: ajv.compile(hambaanglaangSchema),
   commonvoice: ajv.compile(commonvoiceSchema),
   cantohok: ajv.compile(cantohokSchema),
+  wiktionary: ajv.compile(wiktionarySchema),
 }
 
 export const HAN = /\p{Script=Han}/gu
