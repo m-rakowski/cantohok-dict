@@ -6,13 +6,24 @@
 //   node scripts/remove-entries.ts [--into <pageId>] <id>...
 //
 // An <id> is an English word's id or a page's id (the whole page). --into names the page that replaces every page
-// this removes, for a merge: its old links, photos and sentence words go there instead of being dropped. Nothing is
-// written unless every id exists. Run `pnpm format` after it, then `pnpm check`.
+// this removes, for a merge: their old links and sentence words go there instead of being dropped, and so do their
+// photos when it has none (only the first removed page's, by id). One --into applies to every id in the call, words
+// included: their old links go to it too, so run unrelated deletions separately. Nothing is written unless every id
+// exists. Run `pnpm format` after it, then `pnpm check`.
 import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { canonicalLine, CORPUS_SOURCES } from './corpus.ts'
+import { parseArgs } from 'node:util'
+import { canonicalLine } from './lines.ts'
 import { listPageFiles } from './repo.ts'
-import type { AliasesFile, CorpusLine, FrequencyFile, PageFile, PageLookup, PicturesFile } from './types.ts'
+import {
+  CORPUS_SOURCES,
+  type AliasesFile,
+  type CorpusLine,
+  type FrequencyFile,
+  type PageFile,
+  type PageLookup,
+  type PicturesFile,
+} from './types.ts'
 
 export interface PruneInput {
   /** The pages as they were before this change: every page removed, and every page a word left. */
@@ -232,15 +243,12 @@ export function removeEntries(
 }
 
 if (import.meta.main) {
-  const args = process.argv.slice(2)
-  const at = args.indexOf('--into')
-  const into = at === -1 ? undefined : args[at + 1]
-  const ids = args.filter((_, index) => at === -1 || (index !== at && index !== at + 1))
-  if (ids.length === 0 || (at !== -1 && !into)) {
+  const { values, positionals: ids } = parseArgs({ allowPositionals: true, options: { into: { type: 'string' } } })
+  if (ids.length === 0) {
     console.error('usage: node scripts/remove-entries.ts [--into <pageId>] <id>...')
     process.exit(2)
   }
-  const { report } = removeEntries(process.cwd(), ids, into ? { into } : {})
+  const { report } = removeEntries(process.cwd(), ids, values.into ? { into: values.into } : {})
   for (const line of report) console.log(line)
   console.log('Now run `pnpm format`, then `pnpm check`.')
 }

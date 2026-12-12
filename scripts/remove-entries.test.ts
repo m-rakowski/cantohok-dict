@@ -4,7 +4,7 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { checkRepo } from './check.ts'
 import { removeEntries } from './remove-entries.ts'
-import { getLine, putLine, validFixture, writeTree } from './test-helpers.ts'
+import { putLine, validFixture, writeTree } from './test-helpers.ts'
 
 const CAB_LINE = {
   by: 'gpt-5.6-luna',
@@ -164,7 +164,6 @@ test('refuses, and writes nothing, for an id no page has or a replacing page tha
     const files = dictionary()
     const root = writeTree(files)
     assert.throws(() => removeEntries(root, [...ids], options), message)
-    assert.deepStrictEqual(getLine(files, 'cantohok', 'sssssss1'), { ...CAB_LINE, cut: cut('ppppppp1') })
     assert.deepStrictEqual(cabLine(root), { ...CAB_LINE, cut: cut('ppppppp1') })
     assert.equal(existsSync(join(root, 'cantonese/的士_noun_ppppppp1.json')), true)
   }
@@ -189,4 +188,18 @@ test('a refusal sees every id that would stop existing, and nothing is written',
   assert.equal(existsSync(join(root, 'cantonese/的士_noun_ppppppp1.json')), true)
   assert.equal(existsSync(join(root, 'cantonese/車頭_noun_ppppppp2.json')), true)
   assert.deepStrictEqual(cabLine(root), { ...CAB_LINE, cut: cut('ppppppp1') })
+})
+
+test('with a replacing page, a meaning that leaves a page that stays sends its old link to the replacing page', () => {
+  const files = dictionary()
+  const page = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json']!)
+  page.english.push({ id: 'bbbbbbb2', word: 'Thurs', meaning: 'day of the week, short', exampleSentences: [] })
+  files['cantonese/星期四_noun_ppppppp3.json'] = `${JSON.stringify(page, null, 2)}\n`
+  files['pages-by-id.json'] = JSON.stringify({ ...JSON.parse(files['pages-by-id.json']!), bbbbbbb2: 'ppppppp3' })
+  const root = writeTree(files)
+
+  removeEntries(root, ['bbbbbbb2'], { into: 'ppppppp2' })
+
+  assert.equal(json(root, 'pages-by-id.json').bbbbbbb2, 'ppppppp2')
+  assert.deepStrictEqual(checkRepo(root), [])
 })
