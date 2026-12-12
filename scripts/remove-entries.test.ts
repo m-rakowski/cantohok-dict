@@ -169,3 +169,24 @@ test('refuses, and writes nothing, for an id no page has or a replacing page tha
     assert.equal(existsSync(join(root, 'cantonese/的士_noun_ppppppp1.json')), true)
   }
 })
+
+test('a refusal sees every id that would stop existing, and nothing is written', () => {
+  const files = dictionary()
+  const root = writeTree(files)
+  let seen: string[] = []
+  assert.throws(
+    () =>
+      removeEntries(root, ['aaaaaaa2', 'ppppppp1'], {
+        refuse: ids => {
+          seen = ids
+          return 'aaaaaaa1 is on a list'
+        },
+      }),
+    /aaaaaaa1 is on a list/,
+  )
+  // 車頭 (ppppppp2) loses its only word, so the page goes too.
+  assert.deepStrictEqual(seen, ['aaaaaaa1', 'aaaaaaa2', 'ppppppp1', 'ppppppp2'])
+  assert.equal(existsSync(join(root, 'cantonese/的士_noun_ppppppp1.json')), true)
+  assert.equal(existsSync(join(root, 'cantonese/車頭_noun_ppppppp2.json')), true)
+  assert.deepStrictEqual(cabLine(root), { ...CAB_LINE, cut: cut('ppppppp1') })
+})

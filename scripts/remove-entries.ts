@@ -169,7 +169,16 @@ function pruneCorpus(
 export function removeEntries(
   root: string,
   ids: string[],
-  { into, beforeWrite = () => {} }: { into?: string; beforeWrite?: (path: string) => void } = {},
+  {
+    into,
+    beforeWrite = () => {},
+    refuse = () => null,
+  }: {
+    into?: string
+    beforeWrite?: (path: string) => void
+    /** Called before anything is written, with every page and word id that will stop existing; a reason refuses. */
+    refuse?: (goneIds: string[]) => string | null
+  } = {},
 ): { report: string[] } {
   const pages = readPages(root)
   const pageOf = new Map<string, { path: string; page: PageFile }>()
@@ -202,6 +211,12 @@ export function removeEntries(
   }
   if (into !== undefined && removedPageIds.has(into))
     throw new Error(`page ${into} replaces a removed page but is removed itself`)
+  const goneIds = oldPages.flatMap(page => [
+    ...(removedPageIds.has(page.id) ? [page.id] : []),
+    ...entryIds(page).filter(id => !edits.some(edit => edit.page.id === page.id && entryIds(edit.page).includes(id))),
+  ])
+  const reason = refuse(goneIds.sort())
+  if (reason !== null) throw new Error(reason)
 
   for (const { path, page } of edits) {
     beforeWrite(path)
