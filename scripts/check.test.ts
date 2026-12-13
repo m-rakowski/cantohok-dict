@@ -1728,9 +1728,22 @@ test('a pointer at a line with no reading names what is wrong with it', () => {
 
 test('a corpus line a person has checked says "checked": true, and no other value', () => {
   const checked = (source: 'tatoeba' | 'cantohok', id: string, value: unknown) =>
-    checkWith(files => putLine(files, source, { ...getLine(files, source, id), checked: value } as { id: string }))
+    checkWith(files => {
+      const line = { ...getLine(files, source, id), id, checked: value }
+      putLine(files, source, line)
+    })
   assert.deepEqual(
-    [checked('tatoeba', '1792543', true), checked('cantohok', 'sssssss1', true), checked('tatoeba', '1792543', false), checked('cantohok', 'sssssss1', 'yes')],
-    [[], [], ['corpus/tatoeba/08.jsonl:1: /checked must be equal to constant'], ['corpus/cantohok/dc.jsonl:1: /checked must be equal to constant']],
+    [
+      checked('tatoeba', '1792543', true),
+      checked('cantohok', 'sssssss1', true),
+      checked('tatoeba', '1792543', false),
+      checked('cantohok', 'sssssss1', 'yes'),
+    ],
+    [
+      [],
+      [],
+      ['corpus/tatoeba/08.jsonl:1: /checked must be equal to constant'],
+      ['corpus/cantohok/dc.jsonl:1: /checked must be equal to constant'],
+    ],
   )
 })
