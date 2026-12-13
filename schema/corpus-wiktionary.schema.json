@@ -30,6 +30,10 @@
       "minLength": 1,
       "type": "string"
     },
+    "checked": {
+      "const": true,
+      "description": "A person has read this line's machine-made parts (its reading, its English, or both) and confirmed them. Absent until then; false is never written."
+    },
     "citation": {
       "minLength": 1,
       "type": "string"
