@@ -70,6 +70,9 @@ that does not fit:
 
 ## Fixing a sentence
 
+- **A line a person has checked**: `"checked": true` says someone read its machine-made parts (its reading, its
+  English, or both) and confirmed them as they stand. It is absent until then and never `false`. When you fix a
+  checked line's reading or English, remove `"checked"` too: nobody has checked the new text yet.
 - **A Tatoeba or Common Voice reading**: edit `jyutping`, one syllable per character, and set
   `jyutpingBy` to `"contributor"`, so it is no longer shown as made by machine.
 - **An HKCanCor or Hambaanglaang reading**: edit the word's own reading in `words`, then the

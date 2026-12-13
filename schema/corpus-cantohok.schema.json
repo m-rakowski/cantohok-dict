@@ -38,6 +38,10 @@
     "by": {
       "$ref": "#/$defs/writer"
     },
+    "checked": {
+      "const": true,
+      "description": "A person has read this line's machine-made parts (its reading, its English, or both) and confirmed them. Absent until then; false is never written."
+    },
     "cut": {
       "$ref": "corpus-cut.schema.json"
     },

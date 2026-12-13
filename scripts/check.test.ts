@@ -9,7 +9,7 @@ import { join } from 'node:path'
 import { format } from 'prettier'
 import { casePathDuplicates, checkRepo, unknownSyllables } from './check.ts'
 import { pageNameProblem, pagePath } from './types.ts'
-import { putLine, readResolvedPage, storeResolvedPage, validFixture, writeTree } from './test-helpers.ts'
+import { getLine, putLine, readResolvedPage, storeResolvedPage, validFixture, writeTree } from './test-helpers.ts'
 
 const CAB_PAGE = 'cantonese/的士_noun_ppppppp1.json'
 const THURSDAY_PAGE = 'cantonese/星期四_noun_ppppppp3.json'
@@ -1723,5 +1723,14 @@ test('a pointer at a line with no reading names what is wrong with it', () => {
     [
       `${CAB_PAGE}: sentence sssssss2 points at hambaanglaang:00057#0000, which is no sentence a page can show (no such line in corpus/, or one with no reading or no translation)`,
     ],
+  )
+})
+
+test('a corpus line a person has checked says "checked": true, and no other value', () => {
+  const checked = (source: 'tatoeba' | 'cantohok', id: string, value: unknown) =>
+    checkWith(files => putLine(files, source, { ...getLine(files, source, id), checked: value } as { id: string }))
+  assert.deepEqual(
+    [checked('tatoeba', '1792543', true), checked('cantohok', 'sssssss1', true), checked('tatoeba', '1792543', false), checked('cantohok', 'sssssss1', 'yes')],
+    [[], [], ['corpus/tatoeba/08.jsonl:1: /checked must be equal to constant'], ['corpus/cantohok/dc.jsonl:1: /checked must be equal to constant']],
   )
 })
