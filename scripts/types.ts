@@ -172,4 +172,6 @@ export interface CorpusLine {
   /** A wiktionary line's Wiktionary pages, and a quotation's citation. */
   pages?: string[]
   citation?: string
+  /** A person confirmed the line's machine-made parts as they read. Absent means not checked. */
+  checked?: true
 }
