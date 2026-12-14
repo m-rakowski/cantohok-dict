@@ -401,6 +401,29 @@ test('a page stored in a checkout reads back as written, its new sentence a line
   assert.deepEqual(checkCorpus(root), [])
 })
 
+test('storing a page that rewords a checked line drops its "checked": a person confirmed what it said before', () => {
+  const files: Record<string, string> = withLuna()
+  const path = 'corpus/cantohok/c0.jsonl'
+  files[path] = `${JSON.stringify({ ...JSON.parse(files[path]!), checked: true })}\n`
+  files['cantonese/過_verb_ppppppp9.json'] = JSON.stringify(
+    pageWith([{ id: 'yyyyyyy1', corpus: 'cantohok', line: 'dma35t3g' }]),
+  )
+  const root = writeTree(files)
+  const reworded = {
+    ...LUNA_SENTENCE,
+    id: 'yyyyyyy1',
+    english: 'I had been to Japan before I moved to Hong Kong.',
+    source: { by: 'gpt-5.6-luna', englishBy: 'contributor' },
+  }
+  storePageFile(root, 'cantonese/過_verb_ppppppp9.json', pageWith([reworded]))
+  const line = readCorpusIndex(root).byKey.get('cantohok:dma35t3g')!
+  assert.deepEqual(
+    { checked: line.checked, english: line.english },
+    { checked: undefined, english: [{ by: 'contributor', text: 'I had been to Japan before I moved to Hong Kong.' }] },
+  )
+  assert.deepEqual(checkCorpus(root), [])
+})
+
 test('a line with no reading, or with only a word-by-word gloss, is no sentence a page can show', () => {
   const corpus = index()
   corpus.byKey.get('tatoeba:1792543')!.jyutping = null

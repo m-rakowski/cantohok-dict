@@ -397,6 +397,8 @@ export function storePageFile(root: string, path: string, page: PageInput, mintI
   ])
   for (const change of result.changes) {
     const line = index.byKey.get(lineKey(change.corpus, change.line))!
+    // A person confirmed what the line said before, not this: it asks again.
+    delete line.checked
     if (change.jyutping !== undefined) line.jyutping = change.jyutping
     if (change.english) {
       const shown = resolveExample({ id: '', corpus: change.corpus, line: change.line }, index)!
