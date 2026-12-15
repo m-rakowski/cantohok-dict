@@ -75,6 +75,10 @@ that does not fit:
   checked line's reading or English, remove `"checked"` too: nobody has checked the new text yet.
 - **A Tatoeba or Common Voice reading**: edit `jyutping`, one syllable per character, and set
   `jyutpingBy` to `"contributor"`, so it is no longer shown as made by machine.
+- **One word's reading changed across many lines** (a rule such as "魚 on its own is `jyu2`", applied by
+  script): edit only that word's syllables, and leave each line's `jyutpingBy` as it was. `"contributor"`
+  says a person stands behind the line's whole reading, and nobody read the rest of these lines; the
+  other syllables are still made by machine. Remove `"checked"` from a line you change, as above.
 - **An HKCanCor or Hambaanglaang reading**: edit the word's own reading in `words`, then the
   top-level `jyutping` to match (the check compares the two), and set `jyutpingBy` to
   `"contributor"`.
