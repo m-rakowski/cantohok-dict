@@ -12,7 +12,7 @@ files are laid out and the steps to change them.
   words that mean the same thing, each with its own short meaning, examples
   and optional `note`. The page itself has no meaning or note: they belong to
   the English words.
-  Add a note only to warn about something the examples cannot show. The
+  A note gives context the examples cannot show (see below). The
   page's `id` never changes: if you rename the file (say, to fix the
   characters), keep the `id` as it is. Every file must be named after the
   `traditional`, `partOfSpeech` and `id` inside it (just `traditional` and `id`
@@ -109,7 +109,7 @@ part of speech, one reading and one sense. Here is
       "id": "i0dcd0tv",
       "word": "wave",
       "meaning": "wave your hand hello/goodbye",
-      "note": "This is the all-purpose choice for waving your hand in greeting or goodbye, including a farewell signal.",
+      "note": "eg. waving to a friend across the street, or from a train window. to say the word bye see: 拜拜 baai1 baai3",
       "exampleSentences": [{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }]
     }
   ],
@@ -157,9 +157,7 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   and `register` are optional. Every entry carries an `id` from `pnpm run new-id`
   and a `pages-by-id.json` line pointing it at its page; `id` stays optional in
   the schema only so an older reviewed suggestion still passes `check`. The page files are what the site shows
-  and can be edited freely. An entry's `note` is a plain-English sentence on when to
-  reach for this word rather than another one with the same meaning, and must read
-  on its own. Only add `register` (`colloquial`, `written`, `formal`, …) when
+  and can be edited freely. An entry's `note` gives context in short, plain words, lowercase with no full stop: when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` (`colloquial`, `written`, `formal`, …) when
   leaving it out would let someone use the word in the wrong situation. Entry ids are unique across all pages, are never a
   page's `id`, and each maps to its page in `pages-by-id.json`.
 - Different parts of speech are different pages: 建議 as a verb and 建議 as
