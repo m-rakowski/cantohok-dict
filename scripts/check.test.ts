@@ -1234,6 +1234,19 @@ for (const field of ['meaning', 'note', 'register'])
     )
   })
 
+test('a register other than written, vulgar or slang is refused', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage('cantonese/車頭_noun_ppppppp2.json', page => {
+        page.english[0].register = 'colloquial'
+      }),
+    ),
+    [
+      'cantonese/車頭_noun_ppppppp2.json: /english/0/register must be equal to one of the allowed values: written, vulgar, slang',
+    ],
+  )
+})
+
 test('placeholder letter in a page example', () => {
   assert.deepEqual(
     checkWith(

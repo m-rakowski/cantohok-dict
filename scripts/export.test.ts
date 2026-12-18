@@ -28,7 +28,7 @@ test('toCsv: BOM, header, rank order, quoting', () => {
       '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn,checked',
       'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,,',
       'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
-      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,,',
+      'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,slang,Use this colloquial term for the cab or front section of a truck.,,,,,,',
       '',
     ].join('\n'),
   )
@@ -117,7 +117,7 @@ test('toJsonl: one object per row with term, rank and shares', () => {
       traditional: '車頭',
       jyutping: 'ce1 tau4',
       share: 30,
-      register: 'colloquial',
+      register: 'slang',
       note: 'Use this colloquial term for the cab or front section of a truck.',
     },
   ])
@@ -146,7 +146,7 @@ test('every export says which words a person has checked; Pleco marks the rest a
   )
   assert.equal(
     csv[3],
-    'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,colloquial,Use this colloquial term for the cab or front section of a truck.,,,,,,',
+    'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,slang,Use this colloquial term for the cab or front section of a truck.,,,,,,',
   )
   const jsonl = toJsonl(checked).split('\n')
   assert.equal(JSON.parse(jsonl[0]).checked, true)
@@ -158,7 +158,7 @@ test('every export says which words a person has checked; Pleco marks the rest a
   )
   assert.equal(
     pleco[2],
-    `cab\t\u{EAB2}車頭\u{EAB3}  ce¹ tau⁴  \u{EAB4}n., colloquial\u{EAB5}\u{EAB1}taxi\u{EAB1}Use this colloquial term for the cab or front section of a truck.\u{EAB1}${AI_WRITTEN_LINE}`,
+    `cab\t\u{EAB2}車頭\u{EAB3}  ce¹ tau⁴  \u{EAB4}n., slang\u{EAB5}\u{EAB1}taxi\u{EAB1}Use this colloquial term for the cab or front section of a truck.\u{EAB1}${AI_WRITTEN_LINE}`,
   )
 })
 
@@ -172,7 +172,7 @@ test('toPleco: BOM, one entry per row, Pleco line breaks and formatting', () => 
       [
         `Thursday\t${B('星期四')}  sing¹ kei⁴ sei³  ${I('n.')}${NL}day of the week${NL}This is the all-purpose word for Thursday.${NL}${AI_WRITTEN_LINE}`,
         `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}`,
-        `cab\t${B('車頭')}  ce¹ tau⁴  ${I('n., colloquial')}${NL}taxi${NL}Use this colloquial term for the cab or front section of a truck.${NL}${AI_WRITTEN_LINE}`,
+        `cab\t${B('車頭')}  ce¹ tau⁴  ${I('n., slang')}${NL}taxi${NL}Use this colloquial term for the cab or front section of a truck.${NL}${AI_WRITTEN_LINE}`,
         '',
       ].join('\n'),
   )
@@ -228,7 +228,7 @@ function pagesFixture(): Record<string, string> {
       {
         word: 'Thurs',
         meaning: 'weekday name',
-        register: 'abbreviation',
+        register: 'written',
         note: 'Short for Thursday.',
         exampleSentences: [
           ex('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
@@ -313,7 +313,7 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the example
       traditional: '車頭',
       jyutping: 'ce1 tau4',
       share: 30,
-      register: 'colloquial',
+      register: 'slang',
       note: 'Use this colloquial term for the cab or front section of a truck.',
     },
     {
@@ -343,7 +343,7 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the example
       traditional: '星期四',
       jyutping: 'sing1 kei4 sei3',
       share: 0,
-      register: 'abbreviation',
+      register: 'written',
       note: 'Short for Thursday.',
       example: shown('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
     },

@@ -33,7 +33,8 @@
           "$ref": "#/$defs/nonEmptyString"
         },
         "register": {
-          "$ref": "#/$defs/nonEmptyString"
+          "description": "Only when the word needs a warning: written (read, not said: people say another word), vulgar (swearing, crude, slurs), slang (casual street talk). An ordinary word has none.",
+          "enum": ["written", "vulgar", "slang"]
         },
         "note": {
           "$ref": "#/$defs/nonEmptyString"

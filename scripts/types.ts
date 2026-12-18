@@ -17,13 +17,16 @@ export interface Example {
 export type SentenceSource =
   { by: string; englishBy?: string; line?: string } | { corpus: string; line: string; englishBy?: string }
 
+/** A word that needs a warning (`schema/page.schema.json`): read but not said, swearing, or street talk. An ordinary word has none. */
+export type Register = 'written' | 'vulgar' | 'slang'
+
 export interface Row {
   id: string
   partOfSpeech: string
   meaning: string
   traditional: string
   jyutping: string
-  register?: string
+  register?: Register
   note: string
   example?: Example
   /** A person has checked the entry (`EnglishEntry.checked`). */
@@ -41,7 +44,7 @@ export interface EnglishEntry {
   id?: string
   meaning: string
   note?: string
-  register?: string
+  register?: Register
   /** A person has checked this word's meaning and note; absent, it is as the AI wrote it. */
   checked?: true
   exampleSentences: Example[]

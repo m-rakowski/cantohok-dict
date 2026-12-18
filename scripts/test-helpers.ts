@@ -49,7 +49,7 @@ export function validFixture(): Record<string, string> {
       "id": "aaaaaaa2",
       "word": "cab",
       "meaning": "taxi",
-      "register": "colloquial",
+      "register": "slang",
       "note": "Use this colloquial term for the cab or front section of a truck.",
       "exampleSentences": []
     }
