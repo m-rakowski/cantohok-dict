@@ -1760,3 +1760,48 @@ test('a corpus line a person has checked says "checked": true, and no other valu
     ],
   )
 })
+
+// A note may link to another page: `[label](pageId)`, the label the words a reader sees (the characters, and the
+// jyutping as written). A reader of the note that draws no links shows the label alone (`notePlainText`).
+const withCabNote = (note: string) =>
+  checkWith(
+    editCab(cab => {
+      cab.rows[0].note = note
+    }),
+  )
+
+test('a note may link to another page', () => {
+  assert.deepEqual(withCabNote('For the front of a truck, see [車頭 ce1 tau4](ppppppp2).'), [])
+  assert.deepEqual(withCabNote('A lone [ or ] is text, as in 方括號 [ ].'), [])
+})
+
+test('a note link must open another page that exists, and its words start with that page’s characters', () => {
+  assert.deepEqual(withCabNote('See [車頭](zzzzzzzz).'), [
+    `${CAB_PAGE}: English entry "cab" note links a page that does not exist: zzzzzzzz`,
+  ])
+  assert.deepEqual(withCabNote('See [的士](ppppppp1).'), [`${CAB_PAGE}: English entry "cab" note links its own page`])
+  assert.deepEqual(withCabNote('See [星期四](ppppppp2).'), [
+    `${CAB_PAGE}: English entry "cab" note link "星期四" does not start with its page's characters (車頭)`,
+  ])
+})
+
+test('a note with link code that is not a link', () => {
+  for (const code of ['[車頭](ppppppp2', '[車頭](short)', 'a stray ](']) {
+    const [problem] = withCabNote(`See ${code} here.`)
+    assert.match(
+      problem ?? '',
+      /^cantonese\/的士_noun_ppppppp1\.json: English entry "cab" note has broken link code near /u,
+      code,
+    )
+  }
+})
+
+test('the note rules read a note’s words, not its link code', () => {
+  assert.deepEqual(withCabNote('Use [車頭 ce1 tau4](ppppppp2) for sense 2.'), [
+    `${CAB_PAGE}: English entry "cab" note points at a numbered sense ("sense 2")`,
+  ])
+  // An id of digits alone would read as a bracketed sense number ("(12345678)") if the code were read.
+  assert.deepEqual(withCabNote('See [車頭](12345678).'), [
+    `${CAB_PAGE}: English entry "cab" note links a page that does not exist: 12345678`,
+  ])
+})

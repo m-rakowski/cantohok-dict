@@ -37,7 +37,8 @@
           "enum": ["written", "vulgar", "slang"]
         },
         "note": {
-          "$ref": "#/$defs/nonEmptyString"
+          "$ref": "#/$defs/nonEmptyString",
+          "description": "Short context in plain words. A word it names may be a link to its page: [字 jyutping](pageId), the words starting with that page's traditional (CONTRIBUTING.md)."
         },
         "checked": {
           "const": true,

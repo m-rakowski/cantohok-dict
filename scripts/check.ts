@@ -84,6 +84,7 @@ import { formatSchemaError } from './schema-errors.ts'
 import { listPageFiles } from './repo.ts'
 import { readCorpusIndex, resolvePage, type CorpusIndex, type PointerPage } from './sentences.ts'
 import { noteProblems, placeholderLetters } from './shown-text.ts'
+import { brokenNoteLinkCode, noteLinks, notePlainText } from './note-links.ts'
 import {
   ID_PATTERN,
   pageNameProblem,
@@ -508,7 +509,7 @@ function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
     if (!valid || !file) continue
     for (const entry of file.english) {
       if (entry.note !== undefined)
-        for (const problem of noteProblems(entry.note, entry.word ?? '', entry.meaning))
+        for (const problem of noteProblems(notePlainText(entry.note), entry.word ?? '', entry.meaning))
           errors.push(`${path}: English entry "${entry.word ?? entry.meaning}" ${problem}`)
       entry.exampleSentences.forEach((example, exampleIndex) => {
         const letters = placeholderLetters(example.english)
@@ -521,6 +522,29 @@ function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
+/**
+ * Each link in a note (`[label](pageId)`, CONTRIBUTING.md, "What one page looks like") opens another page that exists, and its
+ * words start with that page's characters; link code that is not a link is an error.
+ */
+function checkNoteLinks(pages: CheckedPage[], errors: string[]): void {
+  const byId = new Map(pages.flatMap(({ file }) => (file ? [[file.id, file] as const] : [])))
+  for (const { path, valid, file } of pages) {
+    if (!valid || !file) continue
+    for (const entry of file.english) {
+      if (entry.note === undefined) continue
+      const where = `${path}: English entry "${entry.word ?? entry.meaning}" note`
+      for (const { code } of brokenNoteLinkCode(entry.note)) errors.push(`${where} has broken link code near "${code}"`)
+      for (const link of noteLinks(entry.note)) {
+        const target = byId.get(link.pageId)
+        if (link.pageId === file.id) errors.push(`${where} links its own page`)
+        else if (!target) errors.push(`${where} links a page that does not exist: ${link.pageId}`)
+        else if (!link.label.startsWith(target.traditional))
+          errors.push(`${where} link "${link.label}" does not start with its page's characters (${target.traditional})`)
+      }
+    }
+  }
+}
+
 /** Runs every check in this file against the repo at `root` and returns the list of error messages (empty means the repo is clean). */
 export function checkRepo(root: string): string[] {
   const errors: string[] = []
@@ -528,6 +552,7 @@ export function checkRepo(root: string): string[] {
   const pages = checkPages(root, index, errors)
   checkPageIds(pages, errors)
   checkPageReadings(pages, errors)
+  checkNoteLinks(pages, errors)
   checkSentenceIds(pages, errors)
   checkCantohokCopies(index, errors)
   checkPageLookup(root, pages, errors)
