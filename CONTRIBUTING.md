@@ -157,8 +157,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   and `register` are optional. Every entry carries an `id` from `pnpm run new-id`
   and a `pages-by-id.json` line pointing it at its page; `id` stays optional in
   the schema only so an older reviewed suggestion still passes `check`. The page files are what the site shows
-  and can be edited freely. An entry's `note` gives context in short, plain words, lowercase with no full stop: when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` (`colloquial`, `written`, `formal`, …) when
-  leaving it out would let someone use the word in the wrong situation. Entry ids are unique across all pages, are never a
+  and can be edited freely. An entry's `note` gives context in short, plain words, lowercase with no full stop: when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` when
+  leaving it out would let someone use the word in the wrong situation, and only one of three values:
+  `written` (people read it but do not say it; they say another word, as 唔 for 不), `vulgar` (swearing,
+  crude words, slurs) or `slang` (casual street talk, fine with friends). An ordinary word has none. Entry ids are unique across all pages, are never a
   page's `id`, and each maps to its page in `pages-by-id.json`.
 - Different parts of speech are different pages: 建議 as a verb and 建議 as
   a noun are two files. So are different readings: 片 read `pin3` and 片 read

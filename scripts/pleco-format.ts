@@ -83,10 +83,10 @@ function boldReading(example: PlecoSentence, at: number, word: string, reading: 
 }
 
 /** The first line of an entry: the word in bold, its reading with tone marks, and its part of speech (and register) in italics.
- *  "neutral" is the ordinary register, so it is left out: it tells the reader nothing. */
+ *  A register is only on a word that needs a warning (written, vulgar, slang). */
 export function plecoHeader(traditional: string, jyutping: string, partOfSpeech: string, register?: string): string {
   const pos = POS_ABBREVIATION[partOfSpeech] ?? partOfSpeech
-  const label = register && register !== 'neutral' ? `${pos}, ${register}` : pos
+  const label = register ? `${pos}, ${register}` : pos
   return `${BOLD(flat(traditional))}  ${toneMarks(flat(jyutping))}  ${ITALIC(label)}`
 }
 

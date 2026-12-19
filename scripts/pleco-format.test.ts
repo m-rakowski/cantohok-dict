@@ -6,16 +6,16 @@ import { plecoHeader } from './pleco-format.ts'
 const B = (text: string) => `\u{EAB2}${text}\u{EAB3}`
 const I = (text: string) => `\u{EAB4}${text}\u{EAB5}`
 
-test('plecoHeader names a register, except "neutral", which says nothing', () => {
+test('plecoHeader names a register after the part of speech, and nothing for a word without one', () => {
   assert.deepEqual(
     [
-      plecoHeader('好', 'hou2', 'adv', 'neutral'),
-      plecoHeader('車頭', 'ce1 tau4', 'noun', 'colloquial'),
+      plecoHeader('不', 'bat1', 'adv', 'written'),
+      plecoHeader('A貨', 'A fo3', 'noun', 'slang'),
       plecoHeader('的士', 'dik1 si2', 'noun'),
     ],
     [
-      `${B('好')}  hou²  ${I('adv.')}`,
-      `${B('車頭')}  ce¹ tau⁴  ${I('n., colloquial')}`,
+      `${B('不')}  bat¹  ${I('adv., written')}`,
+      `${B('A貨')}  A fo³  ${I('n., slang')}`,
       `${B('的士')}  dik¹ si²  ${I('n.')}`,
     ],
   )
