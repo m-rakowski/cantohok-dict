@@ -16,6 +16,7 @@ import { listPageFiles } from './repo.ts'
 import { readCorpusIndex, resolvePage, type PointerPage } from './sentences.ts'
 import { AI_WRITTEN_LINE, BOM, flat, plecoEntry, plecoHeader, plecoSentence } from './pleco-format.ts'
 import type { AliasesFile, Example, FrequencyFile, PageFile, Row, SentenceSource } from './types.ts'
+import { notePlainText } from './note-links.ts'
 
 export interface Repo {
   pages: PageFile[]
@@ -91,7 +92,8 @@ function eachRow(repo: Repo): ExportRow[] {
         meaning: entry.meaning,
         traditional: page.traditional,
         jyutping: page.jyutping,
-        note: entry.note ?? '',
+        // A link's words, not its code: no reader of an export draws links.
+        note: notePlainText(entry.note ?? ''),
         examples,
       }
       if (entry.register !== undefined) row.register = entry.register

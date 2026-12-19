@@ -7,7 +7,8 @@
 //
 // An <id> is an English word's id or a page's id (the whole page). --into names the page that replaces every page
 // this removes, for a merge: their old links and sentence words go there instead of being dropped, and so do their
-// photos when it has none (only the first removed page's, by id). One --into applies to every id in the call, words
+// photos when it has none (only the first removed page's, by id); a note's link to a removed page opens it too when
+// its words start with its characters, and is otherwise left as its words. One --into applies to every id in the call, words
 // included: their old links go to it too, so run unrelated deletions separately. Nothing is written unless every id
 // exists. Run `pnpm format` after it, then `pnpm check`.
 import { existsSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs'
@@ -15,6 +16,7 @@ import { join } from 'node:path'
 import { parseArgs } from 'node:util'
 import { canonicalLine } from './lines.ts'
 import { listPageFiles } from './repo.ts'
+import { rewriteNoteLinks } from './note-links.ts'
 import {
   CORPUS_SOURCES,
   type AliasesFile,
@@ -121,7 +123,48 @@ export function pruneAfter(
     return changed
   })
   if (removedPageIds.size > 0) report.push(...pruneCorpus(root, removedPageIds, into, named, beforeWrite))
+  if (removedPageIds.size > 0) report.push(...pruneNoteLinks(root, removedPageIds, into, named, beforeWrite))
   return report
+}
+
+/**
+ * A note's link to a removed page (`[label](pageId)`, CONTRIBUTING.md, "What one page looks like") opens `into` when its words
+ * start with that page's characters, the check's rule; otherwise its words stay, unlinked. Only the note's text in the
+ * file changes, so the file keeps its layout.
+ */
+function pruneNoteLinks(
+  root: string,
+  removedPageIds: ReadonlySet<string>,
+  into: string | undefined,
+  named: (pageId: string) => string,
+  beforeWrite: (path: string) => void,
+): string[] {
+  const pages = readPages(root)
+  const intoPage = pages.find(({ page }) => page.id === into)?.page
+  const counts = new Map<string, number>()
+  for (const { path, page } of pages) {
+    let text = readFileSync(join(root, path), 'utf8')
+    for (const entry of page.english) {
+      if (entry.note === undefined) continue
+      const note = rewriteNoteLinks(entry.note, link => {
+        if (!removedPageIds.has(link.pageId)) return link.pageId
+        const opens = intoPage && link.label.startsWith(intoPage.traditional) ? intoPage.id : null
+        const key = `${link.pageId}\n${opens ?? ''}`
+        counts.set(key, (counts.get(key) ?? 0) + 1)
+        return opens
+      })
+      if (note !== entry.note) text = text.replace(JSON.stringify(entry.note), JSON.stringify(note))
+    }
+    if (text === readFileSync(join(root, path), 'utf8')) continue
+    beforeWrite(path)
+    writeFileSync(join(root, path), text)
+  }
+  return [...counts]
+    .sort(([a], [b]) => (a < b ? -1 : 1))
+    .map(([key, count]) => {
+      const [pageId, opens] = key.split('\n') as [string, string]
+      return `${plural(count, 'note link')} to ${named(pageId)}: ${opens ? `${count === 1 ? 'it opens' : 'they open'} page ${opens} now` : `${count === 1 ? 'its words stay' : 'their words stay'}, unlinked`}.`
+    })
 }
 
 /** Sentence words that named a removed page name `into`, or none (and are then no longer rated as an example). */

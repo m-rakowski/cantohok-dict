@@ -203,3 +203,47 @@ test('with a replacing page, a meaning that leaves a page that stays sends its o
   assert.equal(json(root, 'pages-by-id.json').bbbbbbb2, 'ppppppp2')
   assert.deepStrictEqual(checkRepo(root), [])
 })
+
+// A note's link to a removed page (`[label](pageId)`, CONTRIBUTING.md, "What one page looks like"): with a replacing page of the
+// same characters it opens that page; otherwise its words stay, unlinked. Either way the check passes.
+const THURSDAY = 'cantonese/星期四_noun_ppppppp3.json'
+function linkedDictionary() {
+  const files = dictionary()
+  files[THURSDAY] = files[THURSDAY].replace(
+    '"This is the all-purpose word for Thursday."',
+    '"Not [的士 dik1 si2](ppppppp1), a cab."',
+  )
+  // A second 的士 page, so one can replace the other.
+  files['cantonese/的士_verb_ppppppp4.json'] = `{
+  "id": "ppppppp4",
+  "partOfSpeech": "verb",
+  "english": [{ "id": "ccccccc1", "word": "taxi", "meaning": "go by cab", "exampleSentences": [] }],
+  "traditional": "的士",
+  "jyutping": "dik1 si2"
+}
+`
+  const byId = JSON.parse(files['pages-by-id.json']) as Record<string, string>
+  files['pages-by-id.json'] = `${JSON.stringify({ ...byId, ccccccc1: 'ppppppp4', ppppppp4: 'ppppppp4' }, null, 2)}\n`
+  return files
+}
+const thursdayNote = (root: string) => json(root, THURSDAY).english[0].note
+
+test('a note link to a removed page keeps its words, unlinked; with a page of the same characters it opens that', () => {
+  for (const [into, note] of [
+    [undefined, 'Not 的士 dik1 si2, a cab.'],
+    ['ppppppp2', 'Not 的士 dik1 si2, a cab.'],
+    ['ppppppp4', 'Not [的士 dik1 si2](ppppppp4), a cab.'],
+  ] as const) {
+    const root = writeTree(linkedDictionary())
+    assert.deepStrictEqual(checkRepo(root), [], 'before')
+    const { report } = removeEntries(root, ['ppppppp1'], into ? { into } : {})
+    assert.equal(thursdayNote(root), note, into)
+    assert.ok(
+      report.includes(
+        `1 note link to 的士 (page ppppppp1): ${into === 'ppppppp4' ? 'it opens page ppppppp4 now' : 'its words stay, unlinked'}.`,
+      ),
+      report.join('\n'),
+    )
+    assert.deepStrictEqual(checkRepo(root), [], into)
+  }
+})

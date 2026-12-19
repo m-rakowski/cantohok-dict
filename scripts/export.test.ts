@@ -71,6 +71,20 @@ test('toCsv quotes a newline inside a note', () => {
   assert.match(csv, /,"Line one\.\nLine two\.",/)
 })
 
+test('every export writes a note link as its words, not its code', () => {
+  const files = validFixture()
+  changeThursdayNote(
+    files,
+    '"This is the all-purpose word for Thursday."',
+    '"The day after [的士 dik1 si2](ppppppp1) day."',
+  )
+  const loaded = loadValidRepo(writeTree(storeAllPages(files)))
+  for (const text of [toCsv(loaded), toJsonl(loaded), toPleco(loaded)]) {
+    assert.doesNotMatch(text, /ppppppp1\)/)
+    assert.match(text, /The day after 的士 dik1 si2 day\./)
+  }
+})
+
 test('toJsonl: one object per row with term, rank and shares', () => {
   const lines = toJsonl(repo())
     .trimEnd()
