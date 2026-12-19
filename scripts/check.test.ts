@@ -1800,4 +1800,8 @@ test('the note rules read a note’s words, not its link code', () => {
   assert.deepEqual(withCabNote('Use [車頭 ce1 tau4](ppppppp2) for sense 2.'), [
     `${CAB_PAGE}: English entry "cab" note points at a numbered sense ("sense 2")`,
   ])
+  // An id of digits alone would read as a bracketed sense number ("(12345678)") if the code were read.
+  assert.deepEqual(withCabNote('See [車頭](12345678).'), [
+    `${CAB_PAGE}: English entry "cab" note links a page that does not exist: 12345678`,
+  ])
 })

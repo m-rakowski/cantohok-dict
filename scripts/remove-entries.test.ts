@@ -228,6 +228,18 @@ function linkedDictionary() {
 }
 const thursdayNote = (root: string) => json(root, THURSDAY).english[0].note
 
+test('a merge never leaves the replacing page linking to itself: its link becomes its words', () => {
+  const files = linkedDictionary()
+  const OTHER = 'cantonese/的士_verb_ppppppp4.json'
+  files[OTHER] = files[OTHER].replace('"word": "taxi",', '"word": "taxi", "note": "Also [的士 dik1 si2](ppppppp1).",')
+  const root = writeTree(files)
+  assert.deepStrictEqual(checkRepo(root), [], 'before')
+  removeEntries(root, ['ppppppp1'], { into: 'ppppppp4' })
+  assert.equal(json(root, OTHER).english[0].note, 'Also 的士 dik1 si2.')
+  assert.equal(thursdayNote(root), 'Not [的士 dik1 si2](ppppppp4), a cab.')
+  assert.deepStrictEqual(checkRepo(root), [])
+})
+
 test('a note link to a removed page keeps its words, unlinked; with a page of the same characters it opens that', () => {
   for (const [into, note] of [
     [undefined, 'Not 的士 dik1 si2, a cab.'],

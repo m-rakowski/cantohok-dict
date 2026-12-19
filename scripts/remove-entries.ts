@@ -148,7 +148,9 @@ function pruneNoteLinks(
       if (entry.note === undefined) continue
       const note = rewriteNoteLinks(entry.note, link => {
         if (!removedPageIds.has(link.pageId)) return link.pageId
-        const opens = intoPage && link.label.startsWith(intoPage.traditional) ? intoPage.id : null
+        // Never onto the note's own page: a merge's replacing page may be the one that linked the removed one.
+        const opens =
+          intoPage && intoPage.id !== page.id && link.label.startsWith(intoPage.traditional) ? intoPage.id : null
         const key = `${link.pageId}\n${opens ?? ''}`
         counts.set(key, (counts.get(key) ?? 0) + 1)
         return opens
