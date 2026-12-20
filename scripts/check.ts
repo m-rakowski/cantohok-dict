@@ -181,13 +181,12 @@ function checkSentenceIds(pages: CheckedPage[], errors: string[]): void {
   const firstSeen = new Map<string, string>()
   for (const page of pages) {
     if (!page.file) continue
-    for (const entry of page.file.english)
-      for (const sentence of entry.exampleSentences) {
-        if (sentence.id === undefined) continue
-        const earlier = firstSeen.get(sentence.id)
-        if (earlier === undefined) firstSeen.set(sentence.id, page.path)
-        else errors.push(`${page.path}: example sentence id "${sentence.id}" is already used in ${earlier}`)
-      }
+    for (const sentence of page.file.exampleSentences) {
+      if (sentence.id === undefined) continue
+      const earlier = firstSeen.get(sentence.id)
+      if (earlier === undefined) firstSeen.set(sentence.id, page.path)
+      else errors.push(`${page.path}: example sentence id "${sentence.id}" is already used in ${earlier}`)
+    }
   }
 }
 
@@ -310,14 +309,13 @@ function checkPageReadings(pages: CheckedPage[], errors: string[]): void {
   const firstPath = new Map<string, string>()
   for (const { path, file } of pages) {
     if (!file) continue
-    const senses = file.english
-      .map(entry => (entry.word === null ? entry.meaning : `${entry.word}: ${entry.meaning}`))
-      .sort()
-    const key = JSON.stringify([file.traditional, file.partOfSpeech, file.jyutping, senses])
+    const words = file.english.flatMap(entry => (entry.word === null ? [] : [entry.word])).sort()
+    const senses = [`${words.join(', ')}${words.length ? ': ' : ''}${file.meaning}`]
+    const key = JSON.stringify([file.traditional, file.partOfSpeech, file.jyutping, words, file.meaning])
     const earlier = firstPath.get(key)
     if (earlier)
       errors.push(
-        `${path}: same word, part of speech, reading, English words and meanings (${[file.traditional, file.partOfSpeech, file.jyutping].filter(part => part !== null).join(' ')} ${senses.join(' · ')}) as ${earlier}`,
+        `${path}: same word, part of speech, reading, English words and meaning (${[file.traditional, file.partOfSpeech, file.jyutping].filter(part => part !== null).join(' ')} ${senses.join(' · ')}) as ${earlier}`,
       )
     else firstPath.set(key, path)
   }
@@ -410,7 +408,7 @@ function checkMeaningShare(pages: CheckedPage[], frequency: FrequencyFile, error
     for (const entry of file.english) {
       const row = entry.id === undefined ? undefined : frequency.rows[entry.id]
       if (row === undefined || entry.word === null) continue
-      const key = `"${entry.word}" (${file.partOfSpeech} · ${entry.meaning})`
+      const key = `"${entry.word}" (${file.partOfSpeech} · ${file.meaning})`
       byMeaning.set(key, [...(byMeaning.get(key) ?? []), { meaningShare: row.meaningShare, path }])
     }
   }
@@ -498,27 +496,24 @@ function checkSyllables(root: string, pages: CheckedPage[], errors: string[]): v
   for (const { path, file } of pages) {
     if (!file) continue
     report(path, 'reading', file.jyutping, file.traditional)
-    for (const entry of file.english)
-      for (const sentence of entry.exampleSentences)
-        report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
+    for (const sentence of file.exampleSentences)
+      report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
   }
 }
 
 function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
-    for (const entry of file.english) {
-      if (entry.note !== undefined)
-        for (const problem of noteProblems(notePlainText(entry.note), entry.word ?? '', entry.meaning))
-          errors.push(`${path}: English entry "${entry.word ?? entry.meaning}" ${problem}`)
-      entry.exampleSentences.forEach((example, exampleIndex) => {
-        const letters = placeholderLetters(example.english)
-        if (letters.length)
-          errors.push(
-            `${path}: English entry "${entry.word ?? entry.meaning}" sentence ${exampleIndex + 1} english has a placeholder letter (${letters.join(', ')})`,
-          )
-      })
-    }
+    // The page's words together are the note's term: "slice" is fine where any of them, or the meaning, is about slices.
+    const words = file.english.flatMap(entry => (entry.word === null ? [] : [entry.word])).join(' ')
+    if (file.note !== undefined)
+      for (const problem of noteProblems(notePlainText(file.note), words, file.meaning))
+        errors.push(`${path}: ${problem}`)
+    file.exampleSentences.forEach((example, exampleIndex) => {
+      const letters = placeholderLetters(example.english)
+      if (letters.length)
+        errors.push(`${path}: sentence ${exampleIndex + 1} english has a placeholder letter (${letters.join(', ')})`)
+    })
   }
 }
 
@@ -530,17 +525,15 @@ function checkNoteLinks(pages: CheckedPage[], errors: string[]): void {
   const byId = new Map(pages.flatMap(({ file }) => (file ? [[file.id, file] as const] : [])))
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
-    for (const entry of file.english) {
-      if (entry.note === undefined) continue
-      const where = `${path}: English entry "${entry.word ?? entry.meaning}" note`
-      for (const { code } of brokenNoteLinkCode(entry.note)) errors.push(`${where} has broken link code near "${code}"`)
-      for (const link of noteLinks(entry.note)) {
-        const target = byId.get(link.pageId)
-        if (link.pageId === file.id) errors.push(`${where} links its own page`)
-        else if (!target) errors.push(`${where} links a page that does not exist: ${link.pageId}`)
-        else if (!link.label.startsWith(target.traditional))
-          errors.push(`${where} link "${link.label}" does not start with its page's characters (${target.traditional})`)
-      }
+    if (file.note === undefined) continue
+    const where = `${path}: note`
+    for (const { code } of brokenNoteLinkCode(file.note)) errors.push(`${where} has broken link code near "${code}"`)
+    for (const link of noteLinks(file.note)) {
+      const target = byId.get(link.pageId)
+      if (link.pageId === file.id) errors.push(`${where} links its own page`)
+      else if (!target) errors.push(`${where} links a page that does not exist: ${link.pageId}`)
+      else if (!link.label.startsWith(target.traditional))
+        errors.push(`${where} link "${link.label}" does not start with its page's characters (${target.traditional})`)
     }
   }
 }

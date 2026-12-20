@@ -26,21 +26,18 @@ function checkWith(change: (files: Record<string, string>) => void): string[] {
 }
 
 /**
- * Lets `edit` change the two cab pages' English entries as `{ rows }` (row 0 on the 的士 page, row 1 on the 車頭
- * page; `example` is the entry's first sentence), then writes their meaning and note back.
+ * Lets `edit` change the two cab pages as `{ rows }` (row 0 is the 的士 page, row 1 the 車頭 page; `example` is the
+ * page's first sentence), then writes their meaning and note back.
  */
 function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, string>) => void {
   return files => {
     const pages = [CAB_PAGE, CAB_PAGE_2].map(path => readResolvedPage(files, path))
-    const rows = pages.map(page => {
-      const entry = page.english[0]
-      return { meaning: entry.meaning, note: entry.note, example: entry.exampleSentences[0] }
-    })
+    const rows = pages.map(page => ({ meaning: page.meaning, note: page.note, example: page.exampleSentences[0] }))
     edit({ rows })
     pages.forEach((page, i) => {
-      page.english[0].meaning = rows[i].meaning
-      page.english[0].note = rows[i].note
-      if (rows[i].example) page.english[0].exampleSentences[0] = rows[i].example
+      page.meaning = rows[i].meaning
+      page.note = rows[i].note
+      if (rows[i].example) page.exampleSentences[0] = rows[i].example
       storeResolvedPage(files, [CAB_PAGE, CAB_PAGE_2][i]!, page)
     })
   }
@@ -49,11 +46,9 @@ function editCab(edit: (cab: { rows: any[] }) => void): (files: Record<string, s
 /** The text of the first cab page with its English entries' ids removed, for tests that make a second page like it. */
 function cabPageCopy(files: Record<string, string>): string {
   const page = JSON.parse(files[CAB_PAGE])
-  for (const entry of page.english) {
-    delete entry.id
-    // A copy is a new sentence: it gets its own id (sentence ids are unique across the repo).
-    for (const sentence of entry.exampleSentences) sentence.id = 'copy' + sentence.id.slice(4)
-  }
+  for (const entry of page.english) delete entry.id
+  // A copy is a new sentence: it gets its own id (sentence ids are unique across the repo).
+  for (const sentence of page.exampleSentences) sentence.id = 'copy' + sentence.id.slice(4)
   return JSON.stringify(page, null, 2) + '\n'
 }
 
@@ -84,7 +79,7 @@ function editLookup(edit: (lookup: any) => void): (files: Record<string, string>
   }
 }
 
-/** Adds a page holding one English entry for `term` (with `row`'s id, meaning, note and reading), mapped in the lookup. */
+/** Adds a page holding one English entry for `term` (with `row`'s id, and the page's meaning, note and reading), mapped in the lookup. */
 function addEntryPage(
   files: Record<string, string>,
   term: string,
@@ -95,7 +90,10 @@ function addEntryPage(
     partOfSpeech: row.partOfSpeech,
     traditional: row.traditional,
     jyutping: row.jyutping,
-    english: [{ id: row.id, word: term, meaning: row.meaning, note: row.note, exampleSentences: [] }],
+    meaning: row.meaning,
+    note: row.note,
+    english: [{ id: row.id, word: term }],
+    exampleSentences: [],
   }
   files[pagePath(row.traditional, row.partOfSpeech, page.id)] = JSON.stringify(page, null, 2) + '\n'
   editLookup(lookup => {
@@ -513,7 +511,7 @@ test('note that points at a numbered sense', () => {
           cab.rows[0].note = note
         }),
       ),
-      [`${CAB_PAGE}: English entry "cab" note points at a numbered sense ("${pointer}")`],
+      [`${CAB_PAGE}: note points at a numbered sense ("${pointer}")`],
       note,
     )
 })
@@ -525,7 +523,7 @@ test('note that gives a sense number in brackets', () => {
         cab.rows[0].note = 'Use this for a hired car (39) or a taxi ride (40).'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" note points at a numbered sense ("(39)")`],
+    [`${CAB_PAGE}: note points at a numbered sense ("(39)")`],
   )
 })
 
@@ -560,7 +558,7 @@ test('note that says "slice" on a row not about slices', () => {
         cab.rows[0].note = 'Use this for the colloquial slice of cab.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" note says "slice" on a row that is not about slices`],
+    [`${CAB_PAGE}: note says "slice" on a row that is not about slices`],
   )
 })
 
@@ -584,7 +582,7 @@ test('English example with a placeholder letter', () => {
         cab.rows[0].example.english = 'We called a cab for A, not for B.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (A, B)`],
+    [`${CAB_PAGE}: sentence 1 english has a placeholder letter (A, B)`],
   )
 })
 
@@ -633,7 +631,7 @@ test('note that calls itself part of a meaning', () => {
         cab.rows[0].note = 'Use this for the formal side of the meaning.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("side of the meaning")`],
+    [`${CAB_PAGE}: note calls itself part of a meaning ("side of the meaning")`],
   )
 })
 
@@ -649,7 +647,7 @@ test('note that calls itself part of a meaning, with a describing word in betwee
           cab.rows[0].note = note
         }),
       ),
-      [`${CAB_PAGE}: English entry "cab" note calls itself part of a meaning ("${part}")`],
+      [`${CAB_PAGE}: note calls itself part of a meaning ("${part}")`],
       note,
     )
 })
@@ -661,7 +659,7 @@ test('note that points at the generator’s example', () => {
         cab.rows[0].note = 'This is the standard choice for the default example “call a cab”.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" note points at the generator's example ("the default example")`],
+    [`${CAB_PAGE}: note points at the generator's example ("the default example")`],
   )
 })
 
@@ -681,7 +679,7 @@ test('placeholder letters that look like part of a word', () => {
           cab.rows[0].example.english = english
         }),
       ),
-      [`${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (${letter})`],
+      [`${CAB_PAGE}: sentence 1 english has a placeholder letter (${letter})`],
       english,
     )
 })
@@ -823,12 +821,12 @@ test('a second sense that uses the same English word with another meaning passes
   )
 })
 
-test('two pages with the same word, part of speech, reading and English words and meanings, in any order', () => {
+test('two pages with the same word, part of speech, reading, English words (in any order) and meaning', () => {
   const copy = 'cantonese/的士_noun_wxyz5678.json'
   assert.deepEqual(
     checkWith(files => {
       editPage(CAB_PAGE, page => {
-        page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [] })
+        page.english.push({ word: 'taxi' })
       })(files)
       const copied = JSON.parse(cabPageCopy(files).replace('ppppppp1', 'wxyz5678'))
       copied.english.reverse()
@@ -838,16 +836,16 @@ test('two pages with the same word, part of speech, reading and English words an
       })(files)
     }),
     [
-      `${copy}: same word, part of speech, reading, English words and meanings (的士 noun dik1 si2 cab: taxi · taxi: taxi) as ${CAB_PAGE}`,
+      `${copy}: same word, part of speech, reading, English words and meaning (的士 noun dik1 si2 cab, taxi: taxi) as ${CAB_PAGE}`,
     ],
   )
 })
 
-test('an English entry a person has checked says "checked": true, and no other value', () => {
+test('a page a person has checked says "checked": true, and no other value', () => {
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        page.english[0].checked = true
+        page.checked = true
       }),
     ),
     [],
@@ -855,23 +853,46 @@ test('an English entry a person has checked says "checked": true, and no other v
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        page.english[0].checked = false
+        page.checked = false
       }),
     ),
-    [`${CAB_PAGE}: /english/0/checked must be equal to constant`],
+    [`${CAB_PAGE}: /checked must be equal to constant`],
   )
 })
 
-test('an English entry with no meaning is refused', () => {
+test('a page with no meaning is refused', () => {
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        delete page.english[0].meaning
+        delete page.meaning
       }),
     ),
-    [`${CAB_PAGE}: /english/0 must have required property 'meaning'`],
+    [`${CAB_PAGE}: (root) must have required property 'meaning'`],
   )
 })
+
+test('a page with no sentence list is refused', () => {
+  assert.deepEqual(
+    checkWith(
+      editPage(CAB_PAGE_2, page => {
+        delete page.exampleSentences
+      }),
+    ),
+    [`${CAB_PAGE_2}: (root) must have required property 'exampleSentences'`],
+  )
+})
+
+for (const field of ['meaning', 'note', 'register', 'checked', 'exampleSentences'])
+  test(`an English entry with a ${field} of its own is refused (the page carries it)`, () => {
+    assert.deepEqual(
+      checkWith(
+        editPage(CAB_PAGE_2, page => {
+          page.english[0][field] = field === 'exampleSentences' ? [] : field === 'checked' ? true : 'slang'
+        }),
+      ),
+      [`${CAB_PAGE_2}: /english/0 must NOT have additional properties "${field}"`],
+    )
+  })
 
 test('readings that differ only by a trailing space are not duplicates', () => {
   assert.deepEqual(
@@ -1222,28 +1243,14 @@ test('a page file that fails its schema reports once', () => {
   )
 })
 
-for (const field of ['meaning', 'note', 'register'])
-  test(`a page with a ${field} of its own is refused (each English entry carries its own)`, () => {
-    assert.deepEqual(
-      checkWith(
-        editPage(THURSDAY_PAGE, page => {
-          page[field] = 'day of the week'
-        }),
-      ),
-      [`${THURSDAY_PAGE}: (root) must NOT have additional properties "${field}"`],
-    )
-  })
-
 test('a register other than written, vulgar or slang is refused', () => {
   assert.deepEqual(
     checkWith(
       editPage('cantonese/車頭_noun_ppppppp2.json', page => {
-        page.english[0].register = 'colloquial'
+        page.register = 'colloquial'
       }),
     ),
-    [
-      'cantonese/車頭_noun_ppppppp2.json: /english/0/register must be equal to one of the allowed values: written, vulgar, slang',
-    ],
+    ['cantonese/車頭_noun_ppppppp2.json: /register must be equal to one of the allowed values: written, vulgar, slang'],
   )
 })
 
@@ -1251,10 +1258,10 @@ test('placeholder letter in a page example', () => {
   assert.deepEqual(
     checkWith(
       editResolved(CAB_PAGE, page => {
-        page.english[0].exampleSentences[0].english = 'A met B at the airport.'
+        page.exampleSentences[0].english = 'A met B at the airport.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "cab" sentence 1 english has a placeholder letter (B)`],
+    [`${CAB_PAGE}: sentence 1 english has a placeholder letter (B)`],
   )
 })
 
@@ -1262,10 +1269,10 @@ test('placeholder letter in a page example', () => {
 test('English entry ids are unique across pages', () => {
   const errors = checkWith(files => {
     editPage(CAB_PAGE, page => {
-      page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [], id: 'ddddddd1' })
+      page.english.push({ word: 'taxi', id: 'ddddddd1' })
     })(files)
     editPage(THURSDAY_PAGE, page => {
-      page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [], id: 'ddddddd1' })
+      page.english.push({ word: 'taxi', id: 'ddddddd1' })
     })(files)
     editLookup(lookup => {
       lookup.ddddddd1 = 'ppppppp1'
@@ -1281,7 +1288,7 @@ test('English entry id equal to a page id', () => {
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [], id: 'ppppppp2' })
+        page.english.push({ word: 'taxi', id: 'ppppppp2' })
       }),
     ),
     [
@@ -1313,11 +1320,11 @@ test('English entry id mapped to another page', () => {
   )
 })
 
-test('an entry with only a word sits beside a full entry', () => {
+test('a second English word is one more entry holding its word', () => {
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [] })
+        page.english.push({ word: 'taxi' })
       }),
     ),
     [],
@@ -1343,14 +1350,14 @@ test('frequency.json row without an order, or with a negative one', () => {
   )
 })
 
-test('an English entry note is held to the note rules', () => {
+test('a page note is held to the note rules', () => {
   assert.deepEqual(
     checkWith(
       editPage(CAB_PAGE, page => {
-        page.english.push({ word: 'taxi', meaning: 'taxi', exampleSentences: [], note: 'See sense 2.' })
+        page.note = 'See sense 2.'
       }),
     ),
-    [`${CAB_PAGE}: English entry "taxi" note points at a numbered sense ("sense 2")`],
+    [`${CAB_PAGE}: note points at a numbered sense ("sense 2")`],
   )
 })
 
@@ -1358,7 +1365,7 @@ test('an English entry with an unknown field is refused by the schema', () => {
   assert.deepEqual(
     checkWith(
       editPage(THURSDAY_PAGE, page => {
-        page.english.push({ word: 'Thu', meaning: 'day of the week', color: 'red', exampleSentences: [] })
+        page.english.push({ word: 'Thu', color: 'red' })
       }),
     ),
     [`${THURSDAY_PAGE}: /english/1 must NOT have additional properties "color"`],
@@ -1380,13 +1387,7 @@ test('a word added on a page: its entry id, rank and alias are accepted', () => 
   assert.deepEqual(
     checkWith(files => {
       const page = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json'])
-      page.english.push({
-        id: 'ddddddd1',
-        word: 'Friday',
-        meaning: 'day of the week',
-        note: 'This is the all-purpose word for Friday.',
-        exampleSentences: [],
-      })
+      page.english.push({ id: 'ddddddd1', word: 'Friday' })
       files['cantonese/星期四_noun_ppppppp3.json'] = JSON.stringify(page, null, 2) + '\n'
       const lookup = JSON.parse(files['pages-by-id.json'])
       lookup.ddddddd1 = 'ppppppp3'
@@ -1401,23 +1402,23 @@ test('a word added on a page: its entry id, rank and alias are accepted', () => 
   )
 })
 
-/** Parses the cab page, lets `edit` change its first English entry's sentences, writes it back. */
+/** Parses the cab page, lets `edit` change its sentences, writes it back. */
 function editCabPageSentences(edit: (sentences: any[]) => void): (files: Record<string, string>) => void {
   return files => {
     const page = JSON.parse(files[CAB_PAGE])
-    edit(page.english[0].exampleSentences)
+    edit(page.exampleSentences)
     files[CAB_PAGE] = JSON.stringify(page, null, 2) + '\n'
   }
 }
 
 test('an example sentence with no id', () => {
   const errors = checkWith(editCabPageSentences(sentences => delete sentences[0].id))
-  assert.deepEqual(errors, [`${CAB_PAGE}: /english/0/exampleSentences/0 must have required property 'id'`])
+  assert.deepEqual(errors, [`${CAB_PAGE}: /exampleSentences/0 must have required property 'id'`])
 })
 
 test('an example sentence id of the wrong shape', () => {
   const errors = checkWith(editCabPageSentences(sentences => (sentences[0].id = 'BAD')))
-  assert.deepEqual(errors, [`${CAB_PAGE}: /english/0/exampleSentences/0/id must match pattern "^[a-z0-9]{8}$"`])
+  assert.deepEqual(errors, [`${CAB_PAGE}: /exampleSentences/0/id must match pattern "^[a-z0-9]{8}$"`])
 })
 
 test('two example sentences with one id on a page', () => {
@@ -1430,7 +1431,7 @@ test('two example sentences with one id on a page', () => {
 test('the same example sentence id on two pages', () => {
   const errors = checkWith(files => {
     const page = JSON.parse(files[THURSDAY_PAGE])
-    page.english[0].exampleSentences.push({ id: 'sssssss1', corpus: 'tatoeba', line: '1792543' })
+    page.exampleSentences.push({ id: 'sssssss1', corpus: 'tatoeba', line: '1792543' })
     files[THURSDAY_PAGE] = JSON.stringify(page, null, 2) + '\n'
   })
   // Pages are checked in path order, and 星期四 sorts before 的士.
@@ -1506,7 +1507,9 @@ function withNoEnglishPage(
       partOfSpeech: null,
       jyutping: 'aa3',
       cantonesePartOfSpeech: 'sentence-final particle',
-      english: [{ word: null, meaning: 'softens a question', exampleSentences: [] }],
+      meaning: 'softens a question',
+      english: [{ word: null }],
+      exampleSentences: [],
     }
     edit(page)
     files[path] = JSON.stringify(page, null, 2) + '\n'
@@ -1538,7 +1541,7 @@ test('a page with an English word but no English part of speech', () => {
 test('a page mixing an English word and an entry with none', () => {
   const mixed = withNoEnglishPage(page => {
     page.partOfSpeech = 'intj'
-    page.english.push({ word: 'ah', meaning: 'an exclamation', exampleSentences: [] })
+    page.english.push({ word: 'ah' })
   }, 'cantonese/啊_intj_ppppppp9.json')
   assert.deepEqual(checkWith(mixed), [
     `cantonese/啊_intj_ppppppp9.json: partOfSpeech is the English word's, so it must be null exactly when no English entry has a word`,
@@ -1556,12 +1559,9 @@ test('pagePath leaves the part of speech out of a page that has none', () => {
 })
 
 test('a page with no English word and two meanings', () => {
-  assert.deepEqual(
-    checkWith(
-      withNoEnglishPage(page => page.english.push({ word: null, meaning: 'friendly tone', exampleSentences: [] })),
-    ),
-    [`${AA_PAGE}: a page with no English word has one entry; give each other meaning a page of its own`],
-  )
+  assert.deepEqual(checkWith(withNoEnglishPage(page => page.english.push({ word: null }))), [
+    `${AA_PAGE}: a page with no English word has one entry; give each other meaning a page of its own`,
+  ])
 })
 
 test('unknownSyllables: words that are neither a known syllable nor in the text, each once', () => {
@@ -1592,7 +1592,7 @@ test('a sentence reading with a syllable that is not Cantonese', () => {
   assert.deepEqual(
     checkWith(
       editResolved(CAB_PAGE, page => {
-        page.english[0].exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4'
+        page.exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4'
       }),
     ),
     [
@@ -1605,7 +1605,7 @@ test('English kept as written in a sentence reading is not a syllable', () => {
   assert.deepEqual(
     checkWith(
       editResolved(CAB_PAGE, page => {
-        const sentence = page.english[0].exampleSentences[0]
+        const sentence = page.exampleSentences[0]
         sentence.english = 'We called a cab, OK?'
         sentence.traditional = '我哋叫咗部的士，OK？'
         sentence.jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2，OK？'
@@ -1777,31 +1777,27 @@ test('a note may link to another page', () => {
 
 test('a note link must open another page that exists, and its words start with that page’s characters', () => {
   assert.deepEqual(withCabNote('See [車頭](zzzzzzzz).'), [
-    `${CAB_PAGE}: English entry "cab" note links a page that does not exist: zzzzzzzz`,
+    `${CAB_PAGE}: note links a page that does not exist: zzzzzzzz`,
   ])
-  assert.deepEqual(withCabNote('See [的士](ppppppp1).'), [`${CAB_PAGE}: English entry "cab" note links its own page`])
+  assert.deepEqual(withCabNote('See [的士](ppppppp1).'), [`${CAB_PAGE}: note links its own page`])
   assert.deepEqual(withCabNote('See [星期四](ppppppp2).'), [
-    `${CAB_PAGE}: English entry "cab" note link "星期四" does not start with its page's characters (車頭)`,
+    `${CAB_PAGE}: note link "星期四" does not start with its page's characters (車頭)`,
   ])
 })
 
 test('a note with link code that is not a link', () => {
   for (const code of ['[車頭](ppppppp2', '[車頭](short)', 'a stray ](']) {
     const [problem] = withCabNote(`See ${code} here.`)
-    assert.match(
-      problem ?? '',
-      /^cantonese\/的士_noun_ppppppp1\.json: English entry "cab" note has broken link code near /u,
-      code,
-    )
+    assert.match(problem ?? '', /^cantonese\/的士_noun_ppppppp1\.json: note has broken link code near /u, code)
   }
 })
 
 test('the note rules read a note’s words, not its link code', () => {
   assert.deepEqual(withCabNote('Use [車頭 ce1 tau4](ppppppp2) for sense 2.'), [
-    `${CAB_PAGE}: English entry "cab" note points at a numbered sense ("sense 2")`,
+    `${CAB_PAGE}: note points at a numbered sense ("sense 2")`,
   ])
   // An id of digits alone would read as a bracketed sense number ("(12345678)") if the code were read.
   assert.deepEqual(withCabNote('See [車頭](12345678).'), [
-    `${CAB_PAGE}: English entry "cab" note links a page that does not exist: 12345678`,
+    `${CAB_PAGE}: note links a page that does not exist: 12345678`,
   ])
 })
