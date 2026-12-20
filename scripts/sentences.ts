@@ -5,14 +5,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
-import {
-  CORPUS_SOURCES,
-  type CorpusLine,
-  type CorpusSource,
-  type EnglishEntry,
-  type Example,
-  type PageFile,
-} from './types.ts'
+import { CORPUS_SOURCES, type CorpusLine, type CorpusSource, type Example, type PageFile } from './types.ts'
 export type { CorpusLine }
 
 /** A page sentence as the page file stores it. `id` names it on the page; the line holds everything else. */
@@ -32,9 +25,7 @@ export interface CorpusIndex {
 }
 
 /** A page file whose sentences are pointers. */
-export type PointerPage = Omit<PageFile, 'english'> & {
-  english: (Omit<EnglishEntry, 'exampleSentences'> & { exampleSentences: Pointer[] })[]
-}
+export type PointerPage = Omit<PageFile, 'exampleSentences'> & { exampleSentences: Pointer[] }
 
 /** The writer of English this dictionary added by machine (`"by": "machine"` in a corpus line). */
 const MACHINE_ENGLISH_WRITER = 'gpt-5.6-luna'
@@ -123,22 +114,15 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
 /** The page with every pointer resolved, and the pointers that name no line. A page of another shape is returned as is. */
 export function resolvePage(page: PointerPage, index: CorpusIndex): { page: PageFile; missing: Pointer[] } {
   // A page of another shape is left as it is: the schema check, or the app's own parser, says what is wrong with it.
-  const resolvable =
-    page !== null &&
-    typeof page === 'object' &&
-    Array.isArray(page.english) &&
-    page.english.every(entry => Array.isArray(entry?.exampleSentences))
+  const resolvable = page !== null && typeof page === 'object' && Array.isArray(page.exampleSentences)
   if (!resolvable) return { page: page as unknown as PageFile, missing: [] }
   const missing: Pointer[] = []
-  const english = page.english.map(entry => ({
-    ...entry,
-    exampleSentences: entry.exampleSentences.flatMap(pointer => {
-      const example = resolveExample(pointer, index)
-      if (!example) missing.push(pointer)
-      return example ? [example] : []
-    }),
-  }))
-  return { page: { ...page, english }, missing }
+  const exampleSentences = page.exampleSentences.flatMap(pointer => {
+    const example = resolveExample(pointer, index)
+    if (!example) missing.push(pointer)
+    return example ? [example] : []
+  })
+  return { page: { ...page, exampleSentences }, missing }
 }
 
 /** A fix to a corpus line that a page's sentence carries: a reading, or an English, that the line lacks. */
@@ -149,9 +133,7 @@ export interface LineChange {
   english?: { by: string; text: string }
 }
 
-type PageInput = Omit<PageFile, 'english'> & {
-  english: (Omit<EnglishEntry, 'exampleSentences'> & { exampleSentences: (Example | Pointer)[] })[]
-}
+type PageInput = Omit<PageFile, 'exampleSentences'> & { exampleSentences: (Example | Pointer)[] }
 
 const isPointer = (sentence: Example | Pointer): sentence is Pointer => 'corpus' in sentence && 'line' in sentence
 
@@ -262,7 +244,7 @@ export function toPointerPage(
   changes: LineChange[]
   replaced: string[]
 } {
-  const before = new Map(previous?.english.flatMap(entry => entry.exampleSentences.map(p => [p.id, p] as const)) ?? [])
+  const before = new Map(previous?.exampleSentences.map(p => [p.id, p] as const) ?? [])
   const newLines: (CorpusLine & { jyutpingBy: 'writer' })[] = []
   const changes: LineChange[] = []
   const replaced: string[] = []
@@ -331,8 +313,7 @@ export function toPointerPage(
     index.byText.set(line.text, [...(index.byText.get(line.text) ?? []), key])
     return { id: sentence.id as string, corpus: 'cantohok', line: line.id }
   }
-  const english = page.english.map(entry => ({ ...entry, exampleSentences: entry.exampleSentences.map(pointerFor) }))
-  return { page: { ...page, english }, newLines, changes, replaced }
+  return { page: { ...page, exampleSentences: page.exampleSentences.map(pointerFor) }, newLines, changes, replaced }
 }
 
 /**
@@ -340,14 +321,12 @@ export function toPointerPage(
  * already names a cantohok line holding another sentence. It may say yes when none turns out to be needed.
  */
 export function needsMint(page: PageInput, index: CorpusIndex): boolean {
-  return page.english.some(entry =>
-    entry.exampleSentences.some(
-      sentence =>
-        !isPointer(sentence) &&
-        (sentence.id === undefined ||
-          (index.byKey.has(lineKey('cantohok', sentence.id)) &&
-            index.byKey.get(lineKey('cantohok', sentence.id))!.text !== sentence.traditional)),
-    ),
+  return page.exampleSentences.some(
+    sentence =>
+      !isPointer(sentence) &&
+      (sentence.id === undefined ||
+        (index.byKey.has(lineKey('cantohok', sentence.id)) &&
+          index.byKey.get(lineKey('cantohok', sentence.id))!.text !== sentence.traditional)),
   )
 }
 
@@ -363,9 +342,8 @@ export function shownLines(root: string): Set<string> {
     } catch {
       continue
     }
-    for (const entry of Array.isArray(page?.english) ? page.english : [])
-      for (const pointer of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
-        shown.add(lineKey(pointer.corpus, pointer.line))
+    for (const pointer of Array.isArray(page?.exampleSentences) ? page.exampleSentences : [])
+      shown.add(lineKey(pointer.corpus, pointer.line))
   }
   return shown
 }

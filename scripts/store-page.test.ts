@@ -12,7 +12,7 @@ const CAB_PAGE = 'cantonese/的士_noun_ppppppp1.json'
 test('a page pasted with its sentences written out is stored back as pointers, its new sentence a line', () => {
   const root = writeTree(validFixture())
   const page = readPageFile(root, CAB_PAGE)
-  page.english[0]!.exampleSentences.push({
+  page.exampleSentences.push({
     english: 'The cab is late.',
     traditional: '架的士遲咗。',
     jyutping: 'gaa3 dik1 si2 ci4 zo2',
@@ -20,10 +20,10 @@ test('a page pasted with its sentences written out is stored back as pointers, i
   writeFileSync(join(root, CAB_PAGE), JSON.stringify(page, null, 2))
   storePages(root, [CAB_PAGE])
   const stored = JSON.parse(readFileSync(join(root, CAB_PAGE), 'utf8'))
-  const [kept, added] = stored.english[0].exampleSentences
+  const [kept, added] = stored.exampleSentences
   assert.deepEqual(kept, { id: 'sssssss1', corpus: 'cantohok', line: 'sssssss1' })
   assert.deepEqual(added, { id: added.id, corpus: 'cantohok', line: added.id })
-  assert.equal(readPageFile(root, CAB_PAGE).english[0]!.exampleSentences[1]!.traditional, '架的士遲咗。')
+  assert.equal(readPageFile(root, CAB_PAGE).exampleSentences[1]!.traditional, '架的士遲咗。')
   assert.deepEqual(checkRepo(root), [])
 })
 

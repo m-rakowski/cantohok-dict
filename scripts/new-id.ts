@@ -50,11 +50,10 @@ export function collectTakenIds(root: string): Set<string> {
     }
     if (typeof page !== 'object' || page === null) continue
     if (typeof page.id === 'string') taken.add(page.id)
-    for (const entry of Array.isArray(page.english) ? page.english : []) {
+    for (const entry of Array.isArray(page.english) ? page.english : [])
       if (typeof entry?.id === 'string') taken.add(entry.id)
-      for (const sentence of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
-        if (typeof sentence?.id === 'string') taken.add(sentence.id)
-    }
+    for (const sentence of Array.isArray(page.exampleSentences) ? page.exampleSentences : [])
+      if (typeof sentence?.id === 'string') taken.add(sentence.id)
   }
   // A sentence written for the dictionary is a cantohok line named by the id its first page gave it.
   for (const key of readCorpusIndex(root).byKey.keys())
