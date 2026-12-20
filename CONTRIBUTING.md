@@ -9,12 +9,10 @@ files are laid out and the steps to change them.
   word page, such as `cantonese/揮手_verb_vonj8c12.json`. A page has one
   reading, in `jyutping` beside `traditional`, and one sense. It holds
   exactly what the site shows for that word and sense: one or more English
-  words that mean the same thing, each with its own short meaning, examples
-  and optional `note`. The page itself has no meaning or note: they belong to
-  the English words. Since 2026-12-20 the English words of a page share one
-  meaning and one note (the page is one sense, so one text says it): each
-  entry still stores them, and a page's entries hold the same text. When you
-  edit one, edit them all.
+  words that mean the same thing, one short `meaning`, an optional `note`,
+  and example sentences. The meaning, the note and the sentences are the
+  page's: whichever of its English words a reader came by, they see the same
+  ones.
   A note gives context the examples cannot show (see below). The
   page's `id` never changes: if you rename the file (say, to fix the
   characters), keep the `id` as it is. Every file must be named after the
@@ -107,25 +105,22 @@ part of speech, one reading and one sense. Here is
 {
   "id": "vonj8c12",
   "partOfSpeech": "verb",
-  "english": [
-    {
-      "id": "i0dcd0tv",
-      "word": "wave",
-      "meaning": "wave your hand hello/goodbye",
-      "note": "eg. waving to a friend across the street, or from a train window. to say the word bye see: 拜拜 baai1 baai3",
-      "exampleSentences": [{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }]
-    }
-  ],
+  "meaning": "wave your hand hello/goodbye",
+  "english": [{ "id": "i0dcd0tv", "word": "wave" }],
   "traditional": "揮手",
-  "jyutping": "fai1 sau2"
+  "jyutping": "fai1 sau2",
+  "note": "eg. waving to a friend across the street, or from a train window. to say the word bye see: 拜拜 baai1 baai3",
+  "exampleSentences": [{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }]
 }
 ```
 
 - A page has an `id` (8 lowercase letters or digits), the `traditional`
-  characters, a `partOfSpeech`, the reading in `jyutping`, and a list of
-  `english` entries (at least one). A page has no `meaning`, `note` or
-  `register` of its own (each English entry carries its own), and no `boxes`
-  list: a page with any of these is refused. `partOfSpeech`
+  characters, a `partOfSpeech`, the reading in `jyutping`, a `meaning`, a list
+  of `english` entries (at least one) and a list of `exampleSentences` (it may
+  be empty). `note`, `register` and `checked` are optional. An English entry
+  holds its `word` and its `id` and nothing else: an entry with a `meaning`,
+  `note`, `register`, `checked` or `exampleSentences` of its own is refused,
+  and so is a page with a `boxes` list. `partOfSpeech`
   is one of: `noun`, `verb`, `adj` (adjective), `adv` (adverb), `prep`
   (preposition), `pron` (pronoun), `det` (determiner), `conj` (conjunction),
   `num` (number), `name` (a proper noun), `intj` (interjection), `phrase`,
@@ -138,9 +133,9 @@ part of speech, one reading and one sense. Here is
   page's English, meaning and sentence, checked against the corpus's own tags,
   so a wrong one is a welcome fix.
 - Some Cantonese words have no English word: sentence-final particles like
-  啊, most measure words, fillers. Their entries have `"word": null` and a
-  `meaning` that says what the word does ("softens a question"), and the
-  page's `partOfSpeech` is `null`. A page is either all English words or none:
+  啊, most measure words, fillers. Such a page has one entry, `{ "word": null }`,
+  its `meaning` says what the word does ("softens a question"), and its
+  `partOfSpeech` is `null`. A page is either all English words or none:
   `partOfSpeech` is null exactly when no entry has a word. Such a page has one
   entry; another meaning of the word is a page of its own. The English exports
   (`pnpm run export`) leave these entries out, since they have no English
@@ -155,12 +150,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.
-- An English entry is an object. `word`, its `meaning` and `exampleSentences`
-  (the sentences shown with that word; it may be empty) are required; `note`
-  and `register` are optional. Every entry carries an `id` from `pnpm run new-id`
+- An English entry is an object holding its `word`. Every entry carries an `id` from `pnpm run new-id`
   and a `pages-by-id.json` line pointing it at its page; `id` stays optional in
   the schema only so an older reviewed suggestion still passes `check`. The page files are what the site shows
-  and can be edited freely. An entry's `note` gives context in short, plain words. It may start with a lowercase word, and a sentence after a full stop starts with a capital. It says when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. A word the note names can be a link to its page, written `[字 jyutping](pageId)`: the words a reader sees in the brackets (they must start with that page's `traditional`), the page's 8-character `id` after them. Link only a page other than this one that exists. CantoHok draws a link; the exports and every other reader show the words alone. A lone `[` or `]` is text. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` when
+  and can be edited freely. A page's `note` gives context in short, plain words. It may start with a lowercase word, and a sentence after a full stop starts with a capital. It says when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. A word the note names can be a link to its page, written `[字 jyutping](pageId)`: the words a reader sees in the brackets (they must start with that page's `traditional`), the page's 8-character `id` after them. Link only a page other than this one that exists. CantoHok draws a link; the exports and every other reader show the words alone. A lone `[` or `]` is text. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` when
   leaving it out would let someone use the word in the wrong situation, and only one of three values:
   `written` (people read it but do not say it; they say another word, as 唔 for 不), `vulgar` (swearing,
   crude words, slurs) or `slang` (casual street talk, fine with friends). An ordinary word has none. Entry ids are unique across all pages, are never a
@@ -171,10 +164,9 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   second sense of the same word, part of speech and reading is a second page
   file with its own `id` (from `pnpm run new-id`) and a line mapping that `id`
   to itself in `pages-by-id.json`. Two pages may not have the same characters,
-  part of speech, reading, and English words with the same meanings (in any
-  order).
+  part of speech, reading, English words (in any order) and meaning.
 - To correct a reading, change the page's `jyutping`. If a page with the right
-  reading and the same English words and meanings already exists for the same
+  reading and the same English words and meaning already exists for the same
   characters and part of speech, the check refuses the change as a duplicate: move the English
   entries to that page instead, and in `pages-by-id.json` point those entries'
   ids at it. To delete English words or pages, run
@@ -188,8 +180,8 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   in the call, so run unrelated deletions separately.
 - The file name is made from the characters, the part of speech and the `id`,
   so the characters and the part of speech cannot hold `\ : * ? " < > |`. For a `/` in the characters, write `／` (U+FF0F, the fullwidth slash).
-- You can add, remove, merge and reorder English entries, and add several
-  example sentences to an English entry.
+- You can add, remove and reorder English entries, and add several
+  example sentences to a page.
 - An example sentence is a pointer at the corpus line that holds it:
   `{ "id": "k3m9x2pq", "corpus": "cantohok", "line": "k3m9x2pq" }`. Every
   sentence is stored once, in `corpus/` (see [corpus/README.md](corpus/README.md)),
@@ -210,7 +202,7 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   `pnpm run new-id`), used by no other sentence in the repo. It names that
   sentence on its page for good, so an app can remember a sentence someone
   picked even after its text is corrected. It keeps its `id` wherever it goes:
-  when you move it to another English entry or another page. Only a new
+  when you move it up or down the list or to another page. Only a new
   pointer gets a new `id`, so two pages showing one line each have their own.
   A new cantohok line takes the `id` of the pointer that first shows it.
   Sentence ids are not in `pages-by-id.json`, and the exports leave them out.
@@ -221,7 +213,7 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   So `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
   and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. A line from another
   corpus keeps that corpus's reading (corpus/README.md says how each is made).
-- An English entry's `note` must read on its own (no "sense 2", no "the side of
+- A page's `note` must read on its own (no "sense 2", no "the side of
   the meaning"), and an English example must name real people and things rather than
   placeholder letters.
 
@@ -235,7 +227,7 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   the `id` of the page that holds it. A new page's own `id` maps to itself.
   `pnpm run check` catches a missing line.
 - **If your new entry is another way to say a meaning that already has entries**
-  (same English word, `partOfSpeech` and `meaning`), give it a `frequency.json`
+  (same English word and `partOfSpeech`, on a page with the same `meaning`), give it a `frequency.json`
   line under `rows` and copy that meaning's `meaningShare` number into it. Don't
   invent a new one.
 - **If you're adding a brand-new English word**, give it a rank in
