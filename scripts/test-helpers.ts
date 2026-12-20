@@ -28,50 +28,35 @@ export function validFixture(): Record<string, string> {
     'cantonese/的士_noun_ppppppp1.json': `{
   "id": "ppppppp1",
   "partOfSpeech": "noun",
-  "english": [
-    {
-      "id": "aaaaaaa1",
-      "word": "cab",
-      "meaning": "taxi",
-      "note": "This is the all-purpose Cantonese noun for a taxi or cab.",
-      "exampleSentences": [{ "id": "sssssss1", "corpus": "cantohok", "line": "sssssss1" }]
-    }
-  ],
+  "meaning": "taxi",
+  "english": [{ "id": "aaaaaaa1", "word": "cab" }],
   "traditional": "的士",
-  "jyutping": "dik1 si2"
+  "jyutping": "dik1 si2",
+  "note": "This is the all-purpose Cantonese noun for a taxi or cab.",
+  "exampleSentences": [{ "id": "sssssss1", "corpus": "cantohok", "line": "sssssss1" }]
 }
 `,
     'cantonese/車頭_noun_ppppppp2.json': `{
   "id": "ppppppp2",
   "partOfSpeech": "noun",
-  "english": [
-    {
-      "id": "aaaaaaa2",
-      "word": "cab",
-      "meaning": "taxi",
-      "register": "slang",
-      "note": "Use this colloquial term for the cab or front section of a truck.",
-      "exampleSentences": []
-    }
-  ],
+  "meaning": "taxi",
+  "english": [{ "id": "aaaaaaa2", "word": "cab" }],
   "traditional": "車頭",
-  "jyutping": "ce1 tau4"
+  "jyutping": "ce1 tau4",
+  "register": "slang",
+  "note": "Use this colloquial term for the cab or front section of a truck.",
+  "exampleSentences": []
 }
 `,
     'cantonese/星期四_noun_ppppppp3.json': `{
   "id": "ppppppp3",
   "partOfSpeech": "noun",
-  "english": [
-    {
-      "id": "bbbbbbb1",
-      "word": "Thursday",
-      "meaning": "day of the week",
-      "note": "This is the all-purpose word for Thursday.",
-      "exampleSentences": []
-    }
-  ],
+  "meaning": "day of the week",
+  "english": [{ "id": "bbbbbbb1", "word": "Thursday" }],
   "traditional": "星期四",
-  "jyutping": "sing1 kei4 sei3"
+  "jyutping": "sing1 kei4 sei3",
+  "note": "This is the all-purpose word for Thursday.",
+  "exampleSentences": []
 }
 `,
     'pages-by-id.json': `{
@@ -200,9 +185,8 @@ function dropReplacedLines(files: Record<string, string>, replaced: string[]): v
     } catch {
       continue
     }
-    for (const entry of Array.isArray(page?.english) ? page.english : [])
-      for (const pointer of Array.isArray(entry?.exampleSentences) ? entry.exampleSentences : [])
-        shown.add(`${pointer.corpus}:${pointer.line}`)
+    for (const pointer of Array.isArray(page?.exampleSentences) ? page.exampleSentences : [])
+      shown.add(`${pointer.corpus}:${pointer.line}`)
   }
   for (const path of Object.keys(files).filter(
     name => name.startsWith('corpus/cantohok/') && name.endsWith('.jsonl'),
