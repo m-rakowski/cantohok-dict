@@ -1,33 +1,33 @@
 {
   "id": "fawolz4r",
   "partOfSpeech": "noun",
+  "meaning": "a try, one go at something",
   "english": [
     {
       "id": "kn110tfg",
-      "word": "attempt",
-      "meaning": "a try, one go at something",
-      "register": "written",
-      "note": "mostly in set phrases: 值得一試 zik6 dak1 jat1 si3 \"worth a try\". In speech, \"have a try\" is usually [試吓 si3 haa5](auo576ig)",
-      "exampleSentences": [
-        {
-          "id": "scavdu4g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889334"
-        },
-        {
-          "id": "v6gej14a",
-          "corpus": "cantohok",
-          "line": "v6gej14a"
-        },
-        {
-          "id": "4ubbrcyj",
-          "corpus": "hambaanglaang",
-          "line": "00141p#0009"
-        }
-      ]
+      "word": "attempt"
     }
   ],
   "traditional": "一試",
   "jyutping": "jat1 si3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "mostly in set phrases: 值得一試 zik6 dak1 jat1 si3 \"worth a try\". In speech, \"have a try\" is usually [試吓 si3 haa5](auo576ig)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "scavdu4g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889334"
+    },
+    {
+      "id": "v6gej14a",
+      "corpus": "cantohok",
+      "line": "v6gej14a"
+    },
+    {
+      "id": "4ubbrcyj",
+      "corpus": "hambaanglaang",
+      "line": "00141p#0009"
+    }
+  ]
 }

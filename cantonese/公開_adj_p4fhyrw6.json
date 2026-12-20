@@ -1,55 +1,51 @@
 {
   "id": "p4fhyrw6",
   "partOfSpeech": "adj",
+  "meaning": "open to all, not secret",
   "english": [
     {
       "id": "0our0spq",
-      "word": "public",
-      "meaning": "open to all, not secret",
-      "note": "eg. [公開場合 gung1 hoi1 coeng4 hap6](mg9o71db) \"public setting\". Careful: \"public\" as in shared services and facilities is [公共 gung1 gung6](sj48wbwb)",
-      "exampleSentences": [
-        {
-          "id": "htbuga86",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32441062"
-        },
-        {
-          "id": "qux07rbx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011651"
-        },
-        {
-          "id": "2qvpv2e9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834833"
-        },
-        {
-          "id": "tcunh3ua",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40798473"
-        },
-        {
-          "id": "zxozy9fx",
-          "corpus": "cantohok",
-          "line": "zxozy9fx"
-        }
-      ]
+      "word": "public"
     },
     {
       "id": "i5q7ccmr",
-      "word": "open",
-      "meaning": "open to all, not secret",
-      "note": "eg. [公開場合 gung1 hoi1 coeng4 hap6](mg9o71db) \"public setting\". Careful: \"public\" as in shared services and facilities is [公共 gung1 gung6](sj48wbwb)",
-      "exampleSentences": [
-        {
-          "id": "zutq85ef",
-          "corpus": "cantohok",
-          "line": "zutq85ef"
-        }
-      ]
+      "word": "open"
     }
   ],
   "traditional": "公開",
   "jyutping": "gung1 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. [公開場合 gung1 hoi1 coeng4 hap6](mg9o71db) \"public setting\". Careful: \"public\" as in shared services and facilities is [公共 gung1 gung6](sj48wbwb)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "htbuga86",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32441062"
+    },
+    {
+      "id": "qux07rbx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011651"
+    },
+    {
+      "id": "2qvpv2e9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834833"
+    },
+    {
+      "id": "tcunh3ua",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40798473"
+    },
+    {
+      "id": "zxozy9fx",
+      "corpus": "cantohok",
+      "line": "zxozy9fx"
+    },
+    {
+      "id": "zutq85ef",
+      "corpus": "cantohok",
+      "line": "zutq85ef"
+    }
+  ]
 }

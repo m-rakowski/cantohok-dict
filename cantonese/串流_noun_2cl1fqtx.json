@@ -1,36 +1,36 @@
 {
   "id": "2cl1fqtx",
   "partOfSpeech": "noun",
+  "meaning": "online media streaming",
   "english": [
     {
       "id": "oxtxepeo",
-      "word": "stream",
-      "meaning": "online media streaming",
-      "exampleSentences": [
-        {
-          "id": "yy6iy2u9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40830114"
-        },
-        {
-          "id": "dj3gc7p9",
-          "corpus": "cantohok",
-          "line": "dj3gc7p9"
-        },
-        {
-          "id": "i5t8e0pq",
-          "corpus": "cantohok",
-          "line": "qyb4ko56"
-        },
-        {
-          "id": "6wzw28jj",
-          "corpus": "cantohok",
-          "line": "gsbscb0f"
-        }
-      ]
+      "word": "stream"
     }
   ],
   "traditional": "串流",
   "jyutping": "cyun3 lau4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "yy6iy2u9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40830114"
+    },
+    {
+      "id": "dj3gc7p9",
+      "corpus": "cantohok",
+      "line": "dj3gc7p9"
+    },
+    {
+      "id": "i5t8e0pq",
+      "corpus": "cantohok",
+      "line": "qyb4ko56"
+    },
+    {
+      "id": "6wzw28jj",
+      "corpus": "cantohok",
+      "line": "gsbscb0f"
+    }
+  ]
 }

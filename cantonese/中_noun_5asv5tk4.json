@@ -1,32 +1,32 @@
 {
   "id": "5asv5tk4",
   "partOfSpeech": "noun",
+  "meaning": "the middle of a month",
   "english": [
     {
       "id": "ftf35tpu",
-      "word": "mid-month",
-      "meaning": "the middle of a month",
-      "note": "goes right after the month",
-      "exampleSentences": [
-        {
-          "id": "8j54dopw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39191596"
-        },
-        {
-          "id": "sju263nd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018187"
-        },
-        {
-          "id": "6i43v2w1",
-          "corpus": "hkcancor",
-          "line": "930ebbe56c67a75b"
-        }
-      ]
+      "word": "mid-month"
     }
   ],
   "traditional": "中",
   "jyutping": "zung1",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes right after the month",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "8j54dopw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39191596"
+    },
+    {
+      "id": "sju263nd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018187"
+    },
+    {
+      "id": "6i43v2w1",
+      "corpus": "hkcancor",
+      "line": "930ebbe56c67a75b"
+    }
+  ]
 }

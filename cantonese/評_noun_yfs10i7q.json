@@ -1,37 +1,37 @@
 {
   "id": "yfs10i7q",
   "partOfSpeech": "noun",
+  "meaning": "critical review or commentary",
   "english": [
     {
       "id": "y4lhmbdc",
-      "word": "review",
-      "meaning": "critical review or commentary",
-      "note": "mostly seen as part of longer words. On its own, a review is usually 評論 ping4 leon6",
-      "exampleSentences": [
-        {
-          "id": "6ys0c7o8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834844"
-        },
-        {
-          "id": "jxbkxcou",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011647"
-        },
-        {
-          "id": "0zxmycyn",
-          "corpus": "hkcancor",
-          "line": "511593bb4ed637a5"
-        },
-        {
-          "id": "o2ensbiy",
-          "corpus": "cantohok",
-          "line": "nnwpnles"
-        }
-      ]
+      "word": "review"
     }
   ],
   "traditional": "評",
   "jyutping": "ping4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "mostly seen as part of longer words. On its own, a review is usually 評論 ping4 leon6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6ys0c7o8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834844"
+    },
+    {
+      "id": "jxbkxcou",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011647"
+    },
+    {
+      "id": "0zxmycyn",
+      "corpus": "hkcancor",
+      "line": "511593bb4ed637a5"
+    },
+    {
+      "id": "o2ensbiy",
+      "corpus": "cantohok",
+      "line": "nnwpnles"
+    }
+  ]
 }

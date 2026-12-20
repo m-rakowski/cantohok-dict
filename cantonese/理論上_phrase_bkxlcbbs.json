@@ -1,26 +1,26 @@
 {
   "id": "bkxlcbbs",
   "partOfSpeech": "phrase",
+  "meaning": "according to theory, if not always in practice",
   "english": [
     {
       "id": "70wwpwhl",
-      "word": "in theory",
-      "meaning": "according to theory, if not always in practice",
-      "exampleSentences": [
-        {
-          "id": "076vw3jt",
-          "corpus": "hkcancor",
-          "line": "230432f87452baa8"
-        },
-        {
-          "id": "whhtado5",
-          "corpus": "hkcancor",
-          "line": "de63027a1f27f60c"
-        }
-      ]
+      "word": "in theory"
     }
   ],
   "traditional": "理論上",
   "jyutping": "lei5 leon6 soeng6",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "076vw3jt",
+      "corpus": "hkcancor",
+      "line": "230432f87452baa8"
+    },
+    {
+      "id": "whhtado5",
+      "corpus": "hkcancor",
+      "line": "de63027a1f27f60c"
+    }
+  ]
 }

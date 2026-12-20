@@ -1,31 +1,31 @@
 {
   "id": "b46b6c8v",
   "partOfSpeech": "verb",
+  "meaning": "to communicate in sign language",
   "english": [
     {
       "id": "d003060d",
-      "word": "sign",
-      "meaning": "to communicate in sign language",
-      "exampleSentences": [
-        {
-          "id": "1mwshl91",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010052"
-        },
-        {
-          "id": "0xrr6we0",
-          "corpus": "cantohok",
-          "line": "0xrr6we0"
-        },
-        {
-          "id": "8vh0ddtb",
-          "corpus": "cantohok",
-          "line": "4gu2w6hv"
-        }
-      ]
+      "word": "sign"
     }
   ],
   "traditional": "用手語",
   "jyutping": "jung6 sau2 jyu5",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1mwshl91",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010052"
+    },
+    {
+      "id": "0xrr6we0",
+      "corpus": "cantohok",
+      "line": "0xrr6we0"
+    },
+    {
+      "id": "8vh0ddtb",
+      "corpus": "cantohok",
+      "line": "4gu2w6hv"
+    }
+  ]
 }

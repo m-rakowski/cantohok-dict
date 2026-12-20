@@ -1,50 +1,46 @@
 {
   "id": "31ou10ye",
   "partOfSpeech": "adj",
+  "meaning": "many, a large amount of",
   "english": [
     {
       "id": "u2pviy4z",
-      "word": "numerous",
-      "meaning": "many, a large amount of",
-      "note": "goes straight before the noun, for things you can count and things you can't: 好多人 hou2 do1 jan4 \"lots of people\", 好多錢 hou2 do1 cin2 \"a lot of money\"",
-      "exampleSentences": [
-        {
-          "id": "r8e9dy4g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39284386"
-        },
-        {
-          "id": "58t89xfo",
-          "corpus": "tatoeba",
-          "line": "5794941"
-        },
-        {
-          "id": "yi7za154",
-          "corpus": "cantohok",
-          "line": "yi7za154"
-        }
-      ]
+      "word": "numerous"
     },
     {
       "id": "fj2hapll",
-      "word": "a lot",
-      "meaning": "many, a large amount of",
-      "note": "goes straight before the noun, for things you can count and things you can't: 好多人 hou2 do1 jan4 \"lots of people\", 好多錢 hou2 do1 cin2 \"a lot of money\"",
-      "exampleSentences": [
-        {
-          "id": "63ztjmmc",
-          "corpus": "tatoeba",
-          "line": "5355355"
-        },
-        {
-          "id": "xwh9ubz1",
-          "corpus": "tatoeba",
-          "line": "4646192"
-        }
-      ]
+      "word": "a lot"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "goes straight before the noun, for things you can count and things you can't: 好多人 hou2 do1 jan4 \"lots of people\", 好多錢 hou2 do1 cin2 \"a lot of money\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "r8e9dy4g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39284386"
+    },
+    {
+      "id": "58t89xfo",
+      "corpus": "tatoeba",
+      "line": "5794941"
+    },
+    {
+      "id": "yi7za154",
+      "corpus": "cantohok",
+      "line": "yi7za154"
+    },
+    {
+      "id": "63ztjmmc",
+      "corpus": "tatoeba",
+      "line": "5355355"
+    },
+    {
+      "id": "xwh9ubz1",
+      "corpus": "tatoeba",
+      "line": "4646192"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "2y62oi5q",
   "partOfSpeech": "verb",
+  "meaning": "to steal things",
   "english": [
     {
       "id": "7tn5qo4a",
-      "word": "steal",
-      "meaning": "to steal things",
-      "note": "Careful: 嘢 je5 \"things\" is already the object. To name what is stolen, use [偷 tau1](ms76gjko) followed by the thing",
-      "exampleSentences": [
-        {
-          "id": "4sdkkhp5",
-          "corpus": "cantohok",
-          "line": "4sdkkhp5"
-        },
-        {
-          "id": "pti1lj8a",
-          "corpus": "cantohok",
-          "line": "xv5yqdvz"
-        },
-        {
-          "id": "01w5figf",
-          "corpus": "cantohok",
-          "line": "glfhrlt8"
-        }
-      ]
+      "word": "steal"
     }
   ],
   "traditional": "偷嘢",
   "jyutping": "tau1 je5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: 嘢 je5 \"things\" is already the object. To name what is stolen, use [偷 tau1](ms76gjko) followed by the thing",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4sdkkhp5",
+      "corpus": "cantohok",
+      "line": "4sdkkhp5"
+    },
+    {
+      "id": "pti1lj8a",
+      "corpus": "cantohok",
+      "line": "xv5yqdvz"
+    },
+    {
+      "id": "01w5figf",
+      "corpus": "cantohok",
+      "line": "glfhrlt8"
+    }
+  ]
 }

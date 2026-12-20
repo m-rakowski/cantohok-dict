@@ -1,37 +1,37 @@
 {
   "id": "af4xn792",
   "partOfSpeech": "noun",
+  "meaning": "examination question paper",
   "english": [
     {
       "id": "teuqarhm",
-      "word": "exam paper",
-      "meaning": "examination question paper",
-      "note": "份 fan6 is the classifier here and 卷 gyun2 is the paper, so it is like saying \"the paper\"",
-      "exampleSentences": [
-        {
-          "id": "psb3t9v0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537584"
-        },
-        {
-          "id": "sw70mg0r",
-          "corpus": "cantohok",
-          "line": "sw70mg0r"
-        },
-        {
-          "id": "siozgbc2",
-          "corpus": "cantohok",
-          "line": "m3g8v3qs"
-        },
-        {
-          "id": "q2mu3c2b",
-          "corpus": "cantohok",
-          "line": "aw6wyril"
-        }
-      ]
+      "word": "exam paper"
     }
   ],
   "traditional": "份卷",
   "jyutping": "fan6 gyun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "份 fan6 is the classifier here and 卷 gyun2 is the paper, so it is like saying \"the paper\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "psb3t9v0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537584"
+    },
+    {
+      "id": "sw70mg0r",
+      "corpus": "cantohok",
+      "line": "sw70mg0r"
+    },
+    {
+      "id": "siozgbc2",
+      "corpus": "cantohok",
+      "line": "m3g8v3qs"
+    },
+    {
+      "id": "q2mu3c2b",
+      "corpus": "cantohok",
+      "line": "aw6wyril"
+    }
+  ]
 }

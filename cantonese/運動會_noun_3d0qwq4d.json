@@ -1,31 +1,31 @@
 {
   "id": "3d0qwq4d",
   "partOfSpeech": "noun",
+  "meaning": "sports day, athletic competition",
   "english": [
     {
       "id": "fcv6l9e5",
-      "word": "sports meet",
-      "meaning": "sports day, athletic competition",
-      "exampleSentences": [
-        {
-          "id": "yabrhcj0",
-          "corpus": "hkcancor",
-          "line": "ef002cd2f11a12ab"
-        },
-        {
-          "id": "mpsyzm90",
-          "corpus": "cantohok",
-          "line": "qpv3v2ue"
-        },
-        {
-          "id": "mr7ez7a1",
-          "corpus": "cantohok",
-          "line": "ii9qijc9"
-        }
-      ]
+      "word": "sports meet"
     }
   ],
   "traditional": "運動會",
   "jyutping": "wan6 dung6 wui2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yabrhcj0",
+      "corpus": "hkcancor",
+      "line": "ef002cd2f11a12ab"
+    },
+    {
+      "id": "mpsyzm90",
+      "corpus": "cantohok",
+      "line": "qpv3v2ue"
+    },
+    {
+      "id": "mr7ez7a1",
+      "corpus": "cantohok",
+      "line": "ii9qijc9"
+    }
+  ]
 }

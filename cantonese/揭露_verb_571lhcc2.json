@@ -1,26 +1,26 @@
 {
   "id": "571lhcc2",
   "partOfSpeech": "verb",
+  "meaning": "expose something hidden, eg. a secret or wrongdoing",
   "english": [
     {
       "id": "l609bekz",
-      "word": "uncover",
-      "meaning": "expose something hidden, eg. a secret or wrongdoing",
-      "exampleSentences": [
-        {
-          "id": "ttwzhvzc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010870"
-        },
-        {
-          "id": "qlb6vy3l",
-          "corpus": "cantohok",
-          "line": "qlb6vy3l"
-        }
-      ]
+      "word": "uncover"
     }
   ],
   "traditional": "揭露",
   "jyutping": "kit3 lou6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ttwzhvzc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010870"
+    },
+    {
+      "id": "qlb6vy3l",
+      "corpus": "cantohok",
+      "line": "qlb6vy3l"
+    }
+  ]
 }

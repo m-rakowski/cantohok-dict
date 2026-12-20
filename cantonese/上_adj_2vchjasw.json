@@ -1,57 +1,57 @@
 {
   "id": "2vchjasw",
   "partOfSpeech": "adj",
+  "meaning": "previous (week, month etc.)",
   "english": [
     {
       "id": "z7e1uv29",
-      "word": "last",
-      "meaning": "previous (week, month etc.)",
-      "note": "goes before the time word: 上個禮拜 soeng6 go3 lai5 baai3 \"last week\", 上個月 soeng6 go3 jyut6 \"last month\". For \"last year\" say [上年 soeng6 nin2](8cvv72tl)",
-      "exampleSentences": [
-        {
-          "id": "639m984p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263275"
-        },
-        {
-          "id": "83gy0c4h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923616"
-        },
-        {
-          "id": "vhho92io",
-          "corpus": "cantohok",
-          "line": "s1ac820m"
-        },
-        {
-          "id": "bgsi6of3",
-          "corpus": "cantohok",
-          "line": "n4chz3wj"
-        },
-        {
-          "id": "mv3268it",
-          "corpus": "tatoeba",
-          "line": "12097650"
-        },
-        {
-          "id": "s27fjfe5",
-          "corpus": "cantohok",
-          "line": "5srkjres"
-        },
-        {
-          "id": "qbs2mogb",
-          "corpus": "hambaanglaang",
-          "line": "00279p#0030"
-        },
-        {
-          "id": "2ebqgxpp",
-          "corpus": "tatoeba",
-          "line": "664509"
-        }
-      ]
+      "word": "last"
     }
   ],
   "traditional": "上",
   "jyutping": "soeng6",
-  "cantonesePartOfSpeech": "prefix"
+  "note": "goes before the time word: 上個禮拜 soeng6 go3 lai5 baai3 \"last week\", 上個月 soeng6 go3 jyut6 \"last month\". For \"last year\" say [上年 soeng6 nin2](8cvv72tl)",
+  "cantonesePartOfSpeech": "prefix",
+  "exampleSentences": [
+    {
+      "id": "639m984p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263275"
+    },
+    {
+      "id": "83gy0c4h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923616"
+    },
+    {
+      "id": "vhho92io",
+      "corpus": "cantohok",
+      "line": "s1ac820m"
+    },
+    {
+      "id": "bgsi6of3",
+      "corpus": "cantohok",
+      "line": "n4chz3wj"
+    },
+    {
+      "id": "mv3268it",
+      "corpus": "tatoeba",
+      "line": "12097650"
+    },
+    {
+      "id": "s27fjfe5",
+      "corpus": "cantohok",
+      "line": "5srkjres"
+    },
+    {
+      "id": "qbs2mogb",
+      "corpus": "hambaanglaang",
+      "line": "00279p#0030"
+    },
+    {
+      "id": "2ebqgxpp",
+      "corpus": "tatoeba",
+      "line": "664509"
+    }
+  ]
 }

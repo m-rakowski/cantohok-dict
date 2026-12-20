@@ -1,31 +1,31 @@
 {
   "id": "1qy3zs11",
   "partOfSpeech": "noun",
+  "meaning": "all of humanity",
   "english": [
     {
       "id": "buasc6m0",
-      "word": "mankind",
-      "meaning": "all of humanity",
-      "exampleSentences": [
-        {
-          "id": "onas3q3a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957188"
-        },
-        {
-          "id": "9zmg205k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951909"
-        },
-        {
-          "id": "uriwfunt",
-          "corpus": "cantohok",
-          "line": "uriwfunt"
-        }
-      ]
+      "word": "mankind"
     }
   ],
   "traditional": "全人類",
   "jyutping": "cyun4 jan4 leoi6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "onas3q3a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957188"
+    },
+    {
+      "id": "9zmg205k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951909"
+    },
+    {
+      "id": "uriwfunt",
+      "corpus": "cantohok",
+      "line": "uriwfunt"
+    }
+  ]
 }

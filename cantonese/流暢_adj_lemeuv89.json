@@ -1,44 +1,41 @@
 {
   "id": "lemeuv89",
   "partOfSpeech": "adj",
+  "meaning": "smooth and unbroken, not halting",
   "english": [
     {
       "id": "743l6vwa",
-      "word": "fluid",
-      "meaning": "smooth and unbroken, not halting",
-      "exampleSentences": [
-        {
-          "id": "b5wwryvo",
-          "corpus": "cantohok",
-          "line": "b5wwryvo"
-        },
-        {
-          "id": "wvolj1f7",
-          "corpus": "cantohok",
-          "line": "obeqporo"
-        }
-      ]
+      "word": "fluid"
     },
     {
       "id": "panm3ayc",
-      "word": "flowing",
-      "meaning": "smooth and unbroken, not halting",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "c50j4673",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925123"
-        },
-        {
-          "id": "aava0okj",
-          "corpus": "cantohok",
-          "line": "aava0okj"
-        }
-      ]
+      "word": "flowing"
     }
   ],
   "traditional": "流暢",
   "jyutping": "lau4 coeng3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "b5wwryvo",
+      "corpus": "cantohok",
+      "line": "b5wwryvo"
+    },
+    {
+      "id": "wvolj1f7",
+      "corpus": "cantohok",
+      "line": "obeqporo"
+    },
+    {
+      "id": "c50j4673",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925123"
+    },
+    {
+      "id": "aava0okj",
+      "corpus": "cantohok",
+      "line": "aava0okj"
+    }
+  ]
 }

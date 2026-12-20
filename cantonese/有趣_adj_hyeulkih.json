@@ -1,75 +1,71 @@
 {
   "id": "hyeulkih",
   "partOfSpeech": "adj",
+  "meaning": "holding your interest, entertaining",
   "english": [
     {
       "id": "qwnti38m",
-      "word": "interesting",
-      "meaning": "holding your interest, entertaining",
-      "note": "eg. 呢本書好有趣 ni1 bun2 syu1 hou2 jau5 ceoi3 \"this book is very interesting\". For \"funny, makes you laugh\", see: 好笑 hou2 siu3",
-      "exampleSentences": [
-        {
-          "id": "9wcm20pd",
-          "corpus": "tatoeba",
-          "line": "5387019"
-        },
-        {
-          "id": "ycb52pds",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924800"
-        },
-        {
-          "id": "lvnot0ah",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957500"
-        },
-        {
-          "id": "6pif0uxp",
-          "corpus": "cantohok",
-          "line": "6pif0uxp"
-        },
-        {
-          "id": "0zapc2td",
-          "corpus": "cantohok",
-          "line": "5g4vpz0m"
-        },
-        {
-          "id": "tbwek0xp",
-          "corpus": "cantohok",
-          "line": "zkou2c3t"
-        },
-        {
-          "id": "54mnmu32",
-          "corpus": "cantohok",
-          "line": "c2eqeeyh"
-        },
-        {
-          "id": "cdylj0cb",
-          "corpus": "cantohok",
-          "line": "y6w6pdzs"
-        }
-      ]
+      "word": "interesting"
     },
     {
       "id": "q5guorfn",
-      "word": "amusing",
-      "meaning": "holding your interest, entertaining",
-      "note": "eg. 呢本書好有趣 ni1 bun2 syu1 hou2 jau5 ceoi3 \"this book is very interesting\". For \"funny, makes you laugh\", see: 好笑 hou2 siu3",
-      "exampleSentences": [
-        {
-          "id": "yexddt92",
-          "corpus": "cantohok",
-          "line": "s9dlq9hb"
-        },
-        {
-          "id": "2z6gzptw",
-          "corpus": "cantohok",
-          "line": "w90ofc5v"
-        }
-      ]
+      "word": "amusing"
     }
   ],
   "traditional": "有趣",
   "jyutping": "jau5 ceoi3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 呢本書好有趣 ni1 bun2 syu1 hou2 jau5 ceoi3 \"this book is very interesting\". For \"funny, makes you laugh\", see: 好笑 hou2 siu3",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9wcm20pd",
+      "corpus": "tatoeba",
+      "line": "5387019"
+    },
+    {
+      "id": "ycb52pds",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924800"
+    },
+    {
+      "id": "lvnot0ah",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957500"
+    },
+    {
+      "id": "6pif0uxp",
+      "corpus": "cantohok",
+      "line": "6pif0uxp"
+    },
+    {
+      "id": "0zapc2td",
+      "corpus": "cantohok",
+      "line": "5g4vpz0m"
+    },
+    {
+      "id": "tbwek0xp",
+      "corpus": "cantohok",
+      "line": "zkou2c3t"
+    },
+    {
+      "id": "54mnmu32",
+      "corpus": "cantohok",
+      "line": "c2eqeeyh"
+    },
+    {
+      "id": "cdylj0cb",
+      "corpus": "cantohok",
+      "line": "y6w6pdzs"
+    },
+    {
+      "id": "yexddt92",
+      "corpus": "cantohok",
+      "line": "s9dlq9hb"
+    },
+    {
+      "id": "2z6gzptw",
+      "corpus": "cantohok",
+      "line": "w90ofc5v"
+    }
+  ]
 }

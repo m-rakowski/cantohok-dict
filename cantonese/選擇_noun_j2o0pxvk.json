@@ -1,87 +1,73 @@
 {
   "id": "j2o0pxvk",
   "partOfSpeech": "noun",
+  "meaning": "a choice or option, something you can pick",
   "english": [
     {
       "id": "j1lr8wg6",
-      "word": "pick",
-      "meaning": "a choice or option, something you can pick",
-      "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
-      "exampleSentences": []
+      "word": "pick"
     },
     {
       "id": "ilcm9ajv",
-      "word": "choice",
-      "meaning": "a choice or option, something you can pick",
-      "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
-      "exampleSentences": [
-        {
-          "id": "ntihk29p",
-          "corpus": "tatoeba",
-          "line": "5374502"
-        },
-        {
-          "id": "ahildsye",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067274"
-        },
-        {
-          "id": "qei5i8kw",
-          "corpus": "cantohok",
-          "line": "qei5i8kw"
-        },
-        {
-          "id": "kkntgf05",
-          "corpus": "cantohok",
-          "line": "83n5lkdk"
-        },
-        {
-          "id": "r84m5d2q",
-          "corpus": "cantohok",
-          "line": "eduiyj66"
-        }
-      ]
+      "word": "choice"
     },
     {
       "id": "8vm7w4jp",
-      "word": "option",
-      "meaning": "a choice or option, something you can pick",
-      "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
-      "exampleSentences": [
-        {
-          "id": "4fa5ra2k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907394"
-        },
-        {
-          "id": "9keg5fob",
-          "corpus": "cantohok",
-          "line": "ie9xa8us"
-        }
-      ]
+      "word": "option"
     },
     {
       "id": "hobr1emi",
-      "word": "alternative",
-      "meaning": "a choice or option, something you can pick",
-      "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
-      "exampleSentences": [
-        {
-          "id": "4jys3w2e",
-          "corpus": "cantohok",
-          "line": "4jys3w2e"
-        }
-      ]
+      "word": "alternative"
     },
     {
       "id": "vtk7vne8",
-      "word": "selection",
-      "meaning": "a choice or option, something you can pick",
-      "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
-      "exampleSentences": []
+      "word": "selection"
     }
   ],
   "traditional": "選擇",
   "jyutping": "syun2 zaak6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 冇其他選擇 mou5 kei4 taa1 syun2 zaak6 \"no other choice\". For the action of picking something, in speech usually [揀 gaan2](24usmges).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ntihk29p",
+      "corpus": "tatoeba",
+      "line": "5374502"
+    },
+    {
+      "id": "ahildsye",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067274"
+    },
+    {
+      "id": "qei5i8kw",
+      "corpus": "cantohok",
+      "line": "qei5i8kw"
+    },
+    {
+      "id": "kkntgf05",
+      "corpus": "cantohok",
+      "line": "83n5lkdk"
+    },
+    {
+      "id": "r84m5d2q",
+      "corpus": "cantohok",
+      "line": "eduiyj66"
+    },
+    {
+      "id": "4fa5ra2k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907394"
+    },
+    {
+      "id": "9keg5fob",
+      "corpus": "cantohok",
+      "line": "ie9xa8us"
+    },
+    {
+      "id": "4jys3w2e",
+      "corpus": "cantohok",
+      "line": "4jys3w2e"
+    }
+  ]
 }

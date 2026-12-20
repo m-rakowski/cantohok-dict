@@ -1,32 +1,32 @@
 {
   "id": "q91xfph8",
   "partOfSpeech": "verb",
+  "meaning": "to make someone unhappy",
   "english": [
     {
       "id": "onkrkp00",
-      "word": "upset",
-      "meaning": "to make someone unhappy",
-      "note": "the person who gets upset goes in the gap, between 令 ling6 and 唔開心 m4 hoi1 sam1",
-      "exampleSentences": [
-        {
-          "id": "9uz7rqx1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31885574"
-        },
-        {
-          "id": "k1iq5kwj",
-          "corpus": "cantohok",
-          "line": "k1iq5kwj"
-        },
-        {
-          "id": "sc7samiv",
-          "corpus": "cantohok",
-          "line": "2eza8oqk"
-        }
-      ]
+      "word": "upset"
     }
   ],
   "traditional": "令…唔開心",
   "jyutping": "ling6 … m4 hoi1 sam1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person who gets upset goes in the gap, between 令 ling6 and 唔開心 m4 hoi1 sam1",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "9uz7rqx1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31885574"
+    },
+    {
+      "id": "k1iq5kwj",
+      "corpus": "cantohok",
+      "line": "k1iq5kwj"
+    },
+    {
+      "id": "sc7samiv",
+      "corpus": "cantohok",
+      "line": "2eza8oqk"
+    }
+  ]
 }

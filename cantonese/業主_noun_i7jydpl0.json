@@ -1,55 +1,51 @@
 {
   "id": "i7jydpl0",
   "partOfSpeech": "noun",
+  "meaning": "owner of a property, often one renting it out",
   "english": [
     {
       "id": "tt7mkf95",
-      "word": "landlord",
-      "meaning": "owner of a property, often one renting it out",
-      "note": "for a flat or shop, eg. a tenant talking about the landlord. For the boss who runs a shop or business, say [老闆 lou5 baan2](vt32l8w2)",
-      "exampleSentences": [
-        {
-          "id": "oybepwhs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955289"
-        },
-        {
-          "id": "82xb0p4k",
-          "corpus": "cantohok",
-          "line": "82xb0p4k"
-        },
-        {
-          "id": "3z5od3ps",
-          "corpus": "cantohok",
-          "line": "2t4gd89m"
-        },
-        {
-          "id": "chvwkkwx",
-          "corpus": "cantohok",
-          "line": "rzbna6up"
-        },
-        {
-          "id": "nl669ybo",
-          "corpus": "cantohok",
-          "line": "ce31uplx"
-        }
-      ]
+      "word": "landlord"
     },
     {
       "id": "mkms2x4e",
-      "word": "owner",
-      "meaning": "owner of a property, often one renting it out",
-      "note": "for a flat or shop, eg. a tenant talking about the landlord. For the boss who runs a shop or business, say [老闆 lou5 baan2](vt32l8w2)",
-      "exampleSentences": [
-        {
-          "id": "jsjxsvjy",
-          "corpus": "cantohok",
-          "line": "jsjxsvjy"
-        }
-      ]
+      "word": "owner"
     }
   ],
   "traditional": "業主",
   "jyutping": "jip6 zyu2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a flat or shop, eg. a tenant talking about the landlord. For the boss who runs a shop or business, say [老闆 lou5 baan2](vt32l8w2)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "oybepwhs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955289"
+    },
+    {
+      "id": "82xb0p4k",
+      "corpus": "cantohok",
+      "line": "82xb0p4k"
+    },
+    {
+      "id": "3z5od3ps",
+      "corpus": "cantohok",
+      "line": "2t4gd89m"
+    },
+    {
+      "id": "chvwkkwx",
+      "corpus": "cantohok",
+      "line": "rzbna6up"
+    },
+    {
+      "id": "nl669ybo",
+      "corpus": "cantohok",
+      "line": "ce31uplx"
+    },
+    {
+      "id": "jsjxsvjy",
+      "corpus": "cantohok",
+      "line": "jsjxsvjy"
+    }
+  ]
 }

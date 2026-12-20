@@ -1,57 +1,57 @@
 {
   "id": "syp1i2u7",
   "partOfSpeech": "det",
+  "meaning": "ordinal marker, as in fourth or tenth",
   "english": [
     {
       "id": "72ojf8xf",
-      "word": "-th",
-      "meaning": "ordinal marker, as in fourth or tenth",
-      "note": "goes before the number, often followed by a classifier: 第三個 dai6 saam1 go3 \"the third one\"",
-      "exampleSentences": [
-        {
-          "id": "0d291pa7",
-          "corpus": "tatoeba",
-          "line": "410567"
-        },
-        {
-          "id": "urjv7c1k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31265639"
-        },
-        {
-          "id": "sxmnpbra",
-          "corpus": "cantohok",
-          "line": "sxmnpbra"
-        },
-        {
-          "id": "mrarfjvv",
-          "corpus": "cantohok",
-          "line": "bgtl6yyd"
-        },
-        {
-          "id": "f4k6yjvh",
-          "corpus": "cantohok",
-          "line": "ika2x88w"
-        },
-        {
-          "id": "ydxnw2vt",
-          "corpus": "cantohok",
-          "line": "tjsvh6ic"
-        },
-        {
-          "id": "glrdki1j",
-          "corpus": "cantohok",
-          "line": "ih65yam8"
-        },
-        {
-          "id": "k4mobmh1",
-          "corpus": "cantohok",
-          "line": "iq36uiyw"
-        }
-      ]
+      "word": "-th"
     }
   ],
   "traditional": "第",
   "jyutping": "dai6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the number, often followed by a classifier: 第三個 dai6 saam1 go3 \"the third one\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "0d291pa7",
+      "corpus": "tatoeba",
+      "line": "410567"
+    },
+    {
+      "id": "urjv7c1k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31265639"
+    },
+    {
+      "id": "sxmnpbra",
+      "corpus": "cantohok",
+      "line": "sxmnpbra"
+    },
+    {
+      "id": "mrarfjvv",
+      "corpus": "cantohok",
+      "line": "bgtl6yyd"
+    },
+    {
+      "id": "f4k6yjvh",
+      "corpus": "cantohok",
+      "line": "ika2x88w"
+    },
+    {
+      "id": "ydxnw2vt",
+      "corpus": "cantohok",
+      "line": "tjsvh6ic"
+    },
+    {
+      "id": "glrdki1j",
+      "corpus": "cantohok",
+      "line": "ih65yam8"
+    },
+    {
+      "id": "k4mobmh1",
+      "corpus": "cantohok",
+      "line": "iq36uiyw"
+    }
+  ]
 }

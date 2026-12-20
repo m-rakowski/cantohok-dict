@@ -1,32 +1,30 @@
 {
   "id": "yg54x8eh",
   "partOfSpeech": "adj",
+  "meaning": "ironic, sarcastic",
   "english": [
     {
       "id": "5koexivg",
-      "word": "wry",
-      "meaning": "ironic, sarcastic",
-      "exampleSentences": []
+      "word": "wry"
     },
     {
       "id": "sxl0jpbw",
-      "word": "ironic",
-      "meaning": "ironic, sarcastic",
-      "exampleSentences": [
-        {
-          "id": "45bf3w3p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38957450"
-        },
-        {
-          "id": "6kpazp9w",
-          "corpus": "cantohok",
-          "line": "6kpazp9w"
-        }
-      ]
+      "word": "ironic"
     }
   ],
   "traditional": "諷刺",
   "jyutping": "fung3 ci3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "45bf3w3p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38957450"
+    },
+    {
+      "id": "6kpazp9w",
+      "corpus": "cantohok",
+      "line": "6kpazp9w"
+    }
+  ]
 }

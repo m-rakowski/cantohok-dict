@@ -1,26 +1,26 @@
 {
   "id": "40lwtx4m",
   "partOfSpeech": "adj",
+  "meaning": "in general use, widely accepted",
   "english": [
     {
       "id": "il3vrkmo",
-      "word": "current",
-      "meaning": "in general use, widely accepted",
-      "exampleSentences": [
-        {
-          "id": "fimsblsa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396436"
-        },
-        {
-          "id": "zhz6vz7g",
-          "corpus": "cantohok",
-          "line": "zhz6vz7g"
-        }
-      ]
+      "word": "current"
     }
   ],
   "traditional": "通行",
   "jyutping": "tung1 hang4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "fimsblsa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396436"
+    },
+    {
+      "id": "zhz6vz7g",
+      "corpus": "cantohok",
+      "line": "zhz6vz7g"
+    }
+  ]
 }

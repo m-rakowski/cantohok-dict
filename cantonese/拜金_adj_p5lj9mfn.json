@@ -1,31 +1,31 @@
 {
   "id": "p5lj9mfn",
   "partOfSpeech": "adj",
+  "meaning": "money-worshipping",
   "english": [
     {
       "id": "olh9dh9b",
-      "word": "materialistic",
-      "meaning": "money-worshipping",
-      "exampleSentences": [
-        {
-          "id": "vyrvyoim",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851822"
-        },
-        {
-          "id": "lr47nhyz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144623"
-        },
-        {
-          "id": "o5q4jklk",
-          "corpus": "cantohok",
-          "line": "o5q4jklk"
-        }
-      ]
+      "word": "materialistic"
     }
   ],
   "traditional": "拜金",
   "jyutping": "baai3 gam1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vyrvyoim",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851822"
+    },
+    {
+      "id": "lr47nhyz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144623"
+    },
+    {
+      "id": "o5q4jklk",
+      "corpus": "cantohok",
+      "line": "o5q4jklk"
+    }
+  ]
 }

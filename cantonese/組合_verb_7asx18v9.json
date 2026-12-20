@@ -1,32 +1,32 @@
 {
   "id": "7asx18v9",
   "partOfSpeech": "verb",
+  "meaning": "to combine parts into a whole",
   "english": [
     {
       "id": "k5392dt3",
-      "word": "compose",
-      "meaning": "to combine parts into a whole",
-      "note": "can be followed by 埋一齊 maai4 jat1 cai4 \"together\": 組合埋一齊 zou2 hap6 maai4 jat1 cai4 \"put together\"",
-      "exampleSentences": [
-        {
-          "id": "88oqkq3r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33505782"
-        },
-        {
-          "id": "rdqikgvi",
-          "corpus": "cantohok",
-          "line": "rdqikgvi"
-        },
-        {
-          "id": "l1hfluiu",
-          "corpus": "hambaanglaang",
-          "line": "00241p#0030"
-        }
-      ]
+      "word": "compose"
     }
   ],
   "traditional": "組合",
   "jyutping": "zou2 hap6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "can be followed by 埋一齊 maai4 jat1 cai4 \"together\": 組合埋一齊 zou2 hap6 maai4 jat1 cai4 \"put together\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "88oqkq3r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33505782"
+    },
+    {
+      "id": "rdqikgvi",
+      "corpus": "cantohok",
+      "line": "rdqikgvi"
+    },
+    {
+      "id": "l1hfluiu",
+      "corpus": "hambaanglaang",
+      "line": "00241p#0030"
+    }
+  ]
 }

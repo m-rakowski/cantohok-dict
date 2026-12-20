@@ -1,31 +1,31 @@
 {
   "id": "see31tjx",
   "partOfSpeech": "noun",
+  "meaning": "master who teaches an apprentice a skill",
   "english": [
     {
       "id": "hjf5jft4",
-      "word": "mentor",
-      "meaning": "master who teaches an apprentice a skill",
-      "exampleSentences": [
-        {
-          "id": "0a2yz3e6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890743"
-        },
-        {
-          "id": "1isbwehv",
-          "corpus": "cantohok",
-          "line": "1isbwehv"
-        },
-        {
-          "id": "6m4x4yid",
-          "corpus": "cantohok",
-          "line": "eik6cmxf"
-        }
-      ]
+      "word": "mentor"
     }
   ],
   "traditional": "師父",
   "jyutping": "si1 fu2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0a2yz3e6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890743"
+    },
+    {
+      "id": "1isbwehv",
+      "corpus": "cantohok",
+      "line": "1isbwehv"
+    },
+    {
+      "id": "6m4x4yid",
+      "corpus": "cantohok",
+      "line": "eik6cmxf"
+    }
+  ]
 }

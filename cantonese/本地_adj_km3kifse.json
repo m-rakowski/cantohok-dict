@@ -1,42 +1,42 @@
 {
   "id": "km3kifse",
   "partOfSpeech": "adj",
+  "meaning": "from this place, not from elsewhere",
   "english": [
     {
       "id": "kqus8jrw",
-      "word": "local",
-      "meaning": "from this place, not from elsewhere",
-      "note": "goes before the noun, eg. for people or products from here",
-      "exampleSentences": [
-        {
-          "id": "6f3ya0xt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925029"
-        },
-        {
-          "id": "d30fv3c0",
-          "corpus": "cantohok",
-          "line": "d30fv3c0"
-        },
-        {
-          "id": "e8rqo2jb",
-          "corpus": "cantohok",
-          "line": "v3aryus9"
-        },
-        {
-          "id": "yff0s2lu",
-          "corpus": "cantohok",
-          "line": "dn9gkkbx"
-        },
-        {
-          "id": "qoxvekwj",
-          "corpus": "cantohok",
-          "line": "fgzimh3k"
-        }
-      ]
+      "word": "local"
     }
   ],
   "traditional": "本地",
   "jyutping": "bun2 dei6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun, eg. for people or products from here",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "6f3ya0xt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925029"
+    },
+    {
+      "id": "d30fv3c0",
+      "corpus": "cantohok",
+      "line": "d30fv3c0"
+    },
+    {
+      "id": "e8rqo2jb",
+      "corpus": "cantohok",
+      "line": "v3aryus9"
+    },
+    {
+      "id": "yff0s2lu",
+      "corpus": "cantohok",
+      "line": "dn9gkkbx"
+    },
+    {
+      "id": "qoxvekwj",
+      "corpus": "cantohok",
+      "line": "fgzimh3k"
+    }
+  ]
 }

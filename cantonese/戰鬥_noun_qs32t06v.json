@@ -1,36 +1,32 @@
 {
   "id": "qs32t06v",
   "partOfSpeech": "noun",
+  "meaning": "battle, combat",
   "english": [
     {
       "id": "293bqn9a",
-      "word": "battle",
-      "meaning": "battle, combat",
-      "note": "a written, formal word. For an everyday physical fight see: [打架 daa2 gaa3](vw473vn7)",
-      "exampleSentences": [
-        {
-          "id": "wo0vxnuw",
-          "corpus": "cantohok",
-          "line": "wo0vxnuw"
-        }
-      ]
+      "word": "battle"
     },
     {
       "id": "e8r85jr8",
-      "word": "fighting",
-      "meaning": "battle, combat",
-      "register": "written",
-      "note": "a written, formal word. For an everyday physical fight see: [打架 daa2 gaa3](vw473vn7)",
-      "exampleSentences": [
-        {
-          "id": "c4lbfdl2",
-          "corpus": "cantohok",
-          "line": "c4lbfdl2"
-        }
-      ]
+      "word": "fighting"
     }
   ],
   "traditional": "戰鬥",
   "jyutping": "zin3 dau3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a written, formal word. For an everyday physical fight see: [打架 daa2 gaa3](vw473vn7)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wo0vxnuw",
+      "corpus": "cantohok",
+      "line": "wo0vxnuw"
+    },
+    {
+      "id": "c4lbfdl2",
+      "corpus": "cantohok",
+      "line": "c4lbfdl2"
+    }
+  ]
 }

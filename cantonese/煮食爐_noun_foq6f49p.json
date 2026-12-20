@@ -1,33 +1,30 @@
 {
   "id": "foq6f49p",
   "partOfSpeech": "noun",
+  "meaning": "stove for cooking food",
   "english": [
     {
       "id": "cbjqhbw5",
-      "word": "cooker",
-      "meaning": "stove for cooking food",
-      "exampleSentences": [
-        {
-          "id": "osbtacwg",
-          "corpus": "cantohok",
-          "line": "osbtacwg"
-        }
-      ]
+      "word": "cooker"
     },
     {
       "id": "dfq8t7js",
-      "word": "stove",
-      "meaning": "stove for cooking food",
-      "exampleSentences": [
-        {
-          "id": "q7f6nr47",
-          "corpus": "cantohok",
-          "line": "q7f6nr47"
-        }
-      ]
+      "word": "stove"
     }
   ],
   "traditional": "煮食爐",
   "jyutping": "zyu2 sik6 lou4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "osbtacwg",
+      "corpus": "cantohok",
+      "line": "osbtacwg"
+    },
+    {
+      "id": "q7f6nr47",
+      "corpus": "cantohok",
+      "line": "q7f6nr47"
+    }
+  ]
 }

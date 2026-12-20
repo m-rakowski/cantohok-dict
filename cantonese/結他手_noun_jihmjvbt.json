@@ -1,26 +1,26 @@
 {
   "id": "jihmjvbt",
   "partOfSpeech": "noun",
+  "meaning": "guitarist",
   "english": [
     {
       "id": "e5mz5lm5",
-      "word": "guitarist",
-      "meaning": "guitarist",
-      "exampleSentences": [
-        {
-          "id": "dbqtf4d0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800765"
-        },
-        {
-          "id": "r3k07sao",
-          "corpus": "cantohok",
-          "line": "r3k07sao"
-        }
-      ]
+      "word": "guitarist"
     }
   ],
   "traditional": "結他手",
   "jyutping": "git3 taa1 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dbqtf4d0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800765"
+    },
+    {
+      "id": "r3k07sao",
+      "corpus": "cantohok",
+      "line": "r3k07sao"
+    }
+  ]
 }

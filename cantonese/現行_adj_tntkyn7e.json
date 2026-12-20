@@ -1,37 +1,32 @@
 {
   "id": "tntkyn7e",
   "partOfSpeech": "adj",
+  "meaning": "currently in force (law, rule, system)",
   "english": [
     {
       "id": "mkf4jcuh",
-      "word": "in force",
-      "meaning": "currently in force (law, rule, system)",
-      "register": "written",
-      "note": "written and formal, used of laws, rules and systems",
-      "exampleSentences": [
-        {
-          "id": "q6ka08ae",
-          "corpus": "cantohok",
-          "line": "q6ka08ae"
-        }
-      ]
+      "word": "in force"
     },
     {
       "id": "0g0m1tnw",
-      "word": "current",
-      "meaning": "currently in force (law, rule, system)",
-      "register": "written",
-      "note": "written and formal, used of laws, rules and systems",
-      "exampleSentences": [
-        {
-          "id": "ib58ueh1",
-          "corpus": "cantohok",
-          "line": "ib58ueh1"
-        }
-      ]
+      "word": "current"
     }
   ],
   "traditional": "現行",
   "jyutping": "jin6 hang4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "written and formal, used of laws, rules and systems",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "q6ka08ae",
+      "corpus": "cantohok",
+      "line": "q6ka08ae"
+    },
+    {
+      "id": "ib58ueh1",
+      "corpus": "cantohok",
+      "line": "ib58ueh1"
+    }
+  ]
 }

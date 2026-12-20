@@ -1,32 +1,32 @@
 {
   "id": "ho221e5z",
   "partOfSpeech": "pron",
+  "meaning": "not much, a small amount",
   "english": [
     {
       "id": "4vsta3f7",
-      "word": "little",
-      "meaning": "not much, a small amount",
-      "note": "stresses that there isn't much. For \"a little, some\" see: 少少 siu2 siu2",
-      "exampleSentences": [
-        {
-          "id": "2pqpcspj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010965"
-        },
-        {
-          "id": "9tr650aa",
-          "corpus": "cantohok",
-          "line": "9tr650aa"
-        },
-        {
-          "id": "zljikrzo",
-          "corpus": "cantohok",
-          "line": "d3wtzlus"
-        }
-      ]
+      "word": "little"
     }
   ],
   "traditional": "唔多",
   "jyutping": "m4 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "stresses that there isn't much. For \"a little, some\" see: 少少 siu2 siu2",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2pqpcspj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010965"
+    },
+    {
+      "id": "9tr650aa",
+      "corpus": "cantohok",
+      "line": "9tr650aa"
+    },
+    {
+      "id": "zljikrzo",
+      "corpus": "cantohok",
+      "line": "d3wtzlus"
+    }
+  ]
 }

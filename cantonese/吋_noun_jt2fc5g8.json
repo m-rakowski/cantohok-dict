@@ -1,31 +1,31 @@
 {
   "id": "jt2fc5g8",
   "partOfSpeech": "noun",
+  "meaning": "inch, unit of length",
   "english": [
     {
       "id": "nzhz3u8l",
-      "word": "inch",
-      "meaning": "inch, unit of length",
-      "exampleSentences": [
-        {
-          "id": "e8cgxb94",
-          "corpus": "hkcancor",
-          "line": "a7002ee0f6f3eac9"
-        },
-        {
-          "id": "r5zgf6yh",
-          "corpus": "cantohok",
-          "line": "r5zgf6yh"
-        },
-        {
-          "id": "otjz84oa",
-          "corpus": "cantohok",
-          "line": "kbu7f55f"
-        }
-      ]
+      "word": "inch"
     }
   ],
   "traditional": "吋",
   "jyutping": "cyun3",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "e8cgxb94",
+      "corpus": "hkcancor",
+      "line": "a7002ee0f6f3eac9"
+    },
+    {
+      "id": "r5zgf6yh",
+      "corpus": "cantohok",
+      "line": "r5zgf6yh"
+    },
+    {
+      "id": "otjz84oa",
+      "corpus": "cantohok",
+      "line": "kbu7f55f"
+    }
+  ]
 }

@@ -1,93 +1,85 @@
 {
   "id": "bpgd1no2",
   "partOfSpeech": "adj",
+  "meaning": "correct, not wrong",
   "english": [
     {
       "id": "f6wnx2vt",
-      "word": "right",
-      "meaning": "correct, not wrong",
-      "note": "eg. agreeing with someone or checking an answer: 你啱 nei5 ngaam1 \"you're right\", 啱唔啱呀 ngaam1 m4 ngaam1 aa3 \"is that right?\". Opposite: 唔啱 m4 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "cghhglk0",
-          "corpus": "tatoeba",
-          "line": "5794921"
-        },
-        {
-          "id": "gh90do75",
-          "corpus": "tatoeba",
-          "line": "1345610"
-        },
-        {
-          "id": "9mhkrdzf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37109943"
-        },
-        {
-          "id": "71ofqpbc",
-          "corpus": "tatoeba",
-          "line": "387115"
-        },
-        {
-          "id": "wq5v2mwo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223604"
-        },
-        {
-          "id": "5ekawg8p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800597"
-        },
-        {
-          "id": "rydinq3s",
-          "corpus": "tatoeba",
-          "line": "1530726"
-        }
-      ]
+      "word": "right"
     },
     {
       "id": "kvn5751n",
-      "word": "correct",
-      "meaning": "correct, not wrong",
-      "note": "eg. agreeing with someone or checking an answer: 你啱 nei5 ngaam1 \"you're right\", 啱唔啱呀 ngaam1 m4 ngaam1 aa3 \"is that right?\". Opposite: 唔啱 m4 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "xu84epam",
-          "corpus": "tatoeba",
-          "line": "5375399"
-        },
-        {
-          "id": "6ic7oloc",
-          "corpus": "tatoeba",
-          "line": "550774"
-        },
-        {
-          "id": "oy3jk6xs",
-          "corpus": "wiktionary",
-          "line": "b69bbe3e622b"
-        },
-        {
-          "id": "se4cic14",
-          "corpus": "wiktionary",
-          "line": "c65d6f766cbb"
-        }
-      ]
+      "word": "correct"
     },
     {
       "id": "jq0dttxa",
-      "word": "true",
-      "meaning": "correct, not wrong",
-      "note": "eg. agreeing with someone or checking an answer: 你啱 nei5 ngaam1 \"you're right\", 啱唔啱呀 ngaam1 m4 ngaam1 aa3 \"is that right?\". Opposite: 唔啱 m4 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "bjbrnunf",
-          "corpus": "tatoeba",
-          "line": "6961875"
-        }
-      ]
+      "word": "true"
     }
   ],
   "traditional": "啱",
   "jyutping": "ngaam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. agreeing with someone or checking an answer: 你啱 nei5 ngaam1 \"you're right\", 啱唔啱呀 ngaam1 m4 ngaam1 aa3 \"is that right?\". Opposite: 唔啱 m4 ngaam1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "cghhglk0",
+      "corpus": "tatoeba",
+      "line": "5794921"
+    },
+    {
+      "id": "gh90do75",
+      "corpus": "tatoeba",
+      "line": "1345610"
+    },
+    {
+      "id": "9mhkrdzf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37109943"
+    },
+    {
+      "id": "71ofqpbc",
+      "corpus": "tatoeba",
+      "line": "387115"
+    },
+    {
+      "id": "wq5v2mwo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223604"
+    },
+    {
+      "id": "5ekawg8p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800597"
+    },
+    {
+      "id": "rydinq3s",
+      "corpus": "tatoeba",
+      "line": "1530726"
+    },
+    {
+      "id": "xu84epam",
+      "corpus": "tatoeba",
+      "line": "5375399"
+    },
+    {
+      "id": "6ic7oloc",
+      "corpus": "tatoeba",
+      "line": "550774"
+    },
+    {
+      "id": "oy3jk6xs",
+      "corpus": "wiktionary",
+      "line": "b69bbe3e622b"
+    },
+    {
+      "id": "se4cic14",
+      "corpus": "wiktionary",
+      "line": "c65d6f766cbb"
+    },
+    {
+      "id": "bjbrnunf",
+      "corpus": "tatoeba",
+      "line": "6961875"
+    }
+  ]
 }

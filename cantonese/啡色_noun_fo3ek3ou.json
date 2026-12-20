@@ -1,31 +1,31 @@
 {
   "id": "fo3ek3ou",
   "partOfSpeech": "noun",
+  "meaning": "the color brown",
   "english": [
     {
       "id": "jj95wh5x",
-      "word": "brown",
-      "meaning": "the color brown",
-      "exampleSentences": [
-        {
-          "id": "shgqik1b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33421569"
-        },
-        {
-          "id": "islctcfc",
-          "corpus": "hkcancor",
-          "line": "f1fdab613a814a13"
-        },
-        {
-          "id": "hg3hc0ej",
-          "corpus": "cantohok",
-          "line": "hg3hc0ej"
-        }
-      ]
+      "word": "brown"
     }
   ],
   "traditional": "啡色",
   "jyutping": "fe1 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "shgqik1b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33421569"
+    },
+    {
+      "id": "islctcfc",
+      "corpus": "hkcancor",
+      "line": "f1fdab613a814a13"
+    },
+    {
+      "id": "hg3hc0ej",
+      "corpus": "cantohok",
+      "line": "hg3hc0ej"
+    }
+  ]
 }

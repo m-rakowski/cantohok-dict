@@ -1,54 +1,46 @@
 {
   "id": "75z9oy4f",
   "partOfSpeech": "verb",
+  "meaning": "to claim or allege, without proof",
   "english": [
     {
       "id": "abxq1ngf",
-      "word": "allege",
-      "meaning": "to claim or allege, without proof",
-      "note": "formal, as in news reports about what someone says is true",
-      "exampleSentences": [
-        {
-          "id": "5ebdb267",
-          "corpus": "cantohok",
-          "line": "5ebdb267"
-        }
-      ]
+      "word": "allege"
     },
     {
       "id": "207oaivi",
-      "word": "claim",
-      "meaning": "to claim or allege, without proof",
-      "note": "formal, as in news reports about what someone says is true",
-      "exampleSentences": [
-        {
-          "id": "idp4mife",
-          "corpus": "hkcancor",
-          "line": "1dcda3ed9f3205bd"
-        },
-        {
-          "id": "newox109",
-          "corpus": "cantohok",
-          "line": "newox109"
-        }
-      ]
+      "word": "claim"
     },
     {
       "id": "ak7zvkm0",
-      "word": "assert",
-      "meaning": "to claim or allege, without proof",
-      "register": "written",
-      "note": "formal, as in news reports about what someone says is true",
-      "exampleSentences": [
-        {
-          "id": "8iqociic",
-          "corpus": "cantohok",
-          "line": "8iqociic"
-        }
-      ]
+      "word": "assert"
     }
   ],
   "traditional": "聲稱",
   "jyutping": "sing1 cing1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "formal, as in news reports about what someone says is true",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5ebdb267",
+      "corpus": "cantohok",
+      "line": "5ebdb267"
+    },
+    {
+      "id": "idp4mife",
+      "corpus": "hkcancor",
+      "line": "1dcda3ed9f3205bd"
+    },
+    {
+      "id": "newox109",
+      "corpus": "cantohok",
+      "line": "newox109"
+    },
+    {
+      "id": "8iqociic",
+      "corpus": "cantohok",
+      "line": "8iqociic"
+    }
+  ]
 }

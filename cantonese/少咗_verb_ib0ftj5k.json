@@ -1,65 +1,61 @@
 {
   "id": "ib0ftj5k",
   "partOfSpeech": "verb",
+  "meaning": "to have become less",
   "english": [
     {
       "id": "cefnyd69",
-      "word": "decrease",
-      "meaning": "to have become less",
-      "note": "the 咗 zo2 marks a change that has already happened. For actively cutting something down, use 減少 gaam2 siu2",
-      "exampleSentences": [
-        {
-          "id": "1iwq16vy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41065662"
-        },
-        {
-          "id": "i9ed6dt5",
-          "corpus": "cantohok",
-          "line": "i9ed6dt5"
-        },
-        {
-          "id": "lvsmo6tl",
-          "corpus": "cantohok",
-          "line": "gh0hc39h"
-        },
-        {
-          "id": "puig8y4q",
-          "corpus": "cantohok",
-          "line": "zqnf5324"
-        }
-      ]
+      "word": "decrease"
     },
     {
       "id": "pes27iez",
-      "word": "lessen",
-      "meaning": "to have become less",
-      "note": "the 咗 zo2 marks a change that has already happened. For actively cutting something down, use 減少 gaam2 siu2",
-      "exampleSentences": [
-        {
-          "id": "oeildxxs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31885492"
-        },
-        {
-          "id": "nwgbrryi",
-          "corpus": "cantohok",
-          "line": "nwgbrryi"
-        },
-        {
-          "id": "w4hvddvh",
-          "corpus": "cantohok",
-          "line": "ffwz8hgg"
-        },
-        {
-          "id": "f5oa7spv",
-          "corpus": "cantohok",
-          "line": "elnzwssl"
-        }
-      ]
+      "word": "lessen"
     }
   ],
   "traditional": "少咗",
   "jyutping": "siu2 zo2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the 咗 zo2 marks a change that has already happened. For actively cutting something down, use 減少 gaam2 siu2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1iwq16vy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41065662"
+    },
+    {
+      "id": "i9ed6dt5",
+      "corpus": "cantohok",
+      "line": "i9ed6dt5"
+    },
+    {
+      "id": "lvsmo6tl",
+      "corpus": "cantohok",
+      "line": "gh0hc39h"
+    },
+    {
+      "id": "puig8y4q",
+      "corpus": "cantohok",
+      "line": "zqnf5324"
+    },
+    {
+      "id": "oeildxxs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31885492"
+    },
+    {
+      "id": "nwgbrryi",
+      "corpus": "cantohok",
+      "line": "nwgbrryi"
+    },
+    {
+      "id": "w4hvddvh",
+      "corpus": "cantohok",
+      "line": "ffwz8hgg"
+    },
+    {
+      "id": "f5oa7spv",
+      "corpus": "cantohok",
+      "line": "elnzwssl"
+    }
+  ]
 }

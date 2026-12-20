@@ -1,46 +1,42 @@
 {
   "id": "pc4dnkc8",
   "partOfSpeech": "adj",
+  "meaning": "amateur, not done as a job",
   "english": [
     {
       "id": "unicpyr1",
-      "word": "nonprofessional",
-      "meaning": "amateur, not done as a job",
-      "note": "rather written. An amateur, as a person, is [業餘人士 jip6 jyu4 jan4 si6](r6zsi0j9)",
-      "exampleSentences": [
-        {
-          "id": "dj5rbqq6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37550739"
-        },
-        {
-          "id": "m8rubyvs",
-          "corpus": "cantohok",
-          "line": "m8rubyvs"
-        }
-      ]
+      "word": "nonprofessional"
     },
     {
       "id": "10exxmmd",
-      "word": "amateur",
-      "meaning": "amateur, not done as a job",
-      "register": "written",
-      "note": "rather written. An amateur, as a person, is [業餘人士 jip6 jyu4 jan4 si6](r6zsi0j9)",
-      "exampleSentences": [
-        {
-          "id": "angr36xi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529649"
-        },
-        {
-          "id": "nqd1329n",
-          "corpus": "cantohok",
-          "line": "nqd1329n"
-        }
-      ]
+      "word": "amateur"
     }
   ],
   "traditional": "業餘",
   "jyutping": "jip6 jyu4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "rather written. An amateur, as a person, is [業餘人士 jip6 jyu4 jan4 si6](r6zsi0j9)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "dj5rbqq6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37550739"
+    },
+    {
+      "id": "m8rubyvs",
+      "corpus": "cantohok",
+      "line": "m8rubyvs"
+    },
+    {
+      "id": "angr36xi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529649"
+    },
+    {
+      "id": "nqd1329n",
+      "corpus": "cantohok",
+      "line": "nqd1329n"
+    }
+  ]
 }

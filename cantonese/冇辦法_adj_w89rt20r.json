@@ -1,75 +1,71 @@
 {
   "id": "w89rt20r",
   "partOfSpeech": "adj",
+  "meaning": "helpless, having no way to do something",
   "english": [
     {
       "id": "5k5dnyoo",
-      "word": "helpless",
-      "meaning": "helpless, having no way to do something",
-      "note": "also said for \"there's no way\", when nothing can be done about a problem",
-      "exampleSentences": [
-        {
-          "id": "czueydkc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39231943"
-        },
-        {
-          "id": "po8uoip1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945594"
-        },
-        {
-          "id": "1kzngn6r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948665"
-        },
-        {
-          "id": "udf4w9z4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747277"
-        },
-        {
-          "id": "c7lhiss5",
-          "corpus": "cantohok",
-          "line": "5yxmj55h"
-        }
-      ]
+      "word": "helpless"
     },
     {
       "id": "r9kt1js5",
-      "word": "unable",
-      "meaning": "helpless, having no way to do something",
-      "note": "also said for \"there's no way\", when nothing can be done about a problem",
-      "exampleSentences": [
-        {
-          "id": "08makp9e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31196813"
-        },
-        {
-          "id": "vz8vek57",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925087"
-        },
-        {
-          "id": "ze7xrorq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39503273"
-        },
-        {
-          "id": "aytoq1xr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39481009"
-        },
-        {
-          "id": "p8945ilh",
-          "corpus": "cantohok",
-          "line": "p8945ilh"
-        }
-      ]
+      "word": "unable"
     }
   ],
   "traditional": "冇辦法",
   "jyutping": "mou5 baan6 faat3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also said for \"there's no way\", when nothing can be done about a problem",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "czueydkc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39231943"
+    },
+    {
+      "id": "po8uoip1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945594"
+    },
+    {
+      "id": "1kzngn6r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948665"
+    },
+    {
+      "id": "udf4w9z4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747277"
+    },
+    {
+      "id": "c7lhiss5",
+      "corpus": "cantohok",
+      "line": "5yxmj55h"
+    },
+    {
+      "id": "08makp9e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31196813"
+    },
+    {
+      "id": "vz8vek57",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925087"
+    },
+    {
+      "id": "ze7xrorq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39503273"
+    },
+    {
+      "id": "aytoq1xr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39481009"
+    },
+    {
+      "id": "p8945ilh",
+      "corpus": "cantohok",
+      "line": "p8945ilh"
+    }
+  ]
 }

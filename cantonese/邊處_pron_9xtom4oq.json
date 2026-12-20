@@ -1,27 +1,27 @@
 {
   "id": "9xtom4oq",
   "partOfSpeech": "pron",
+  "meaning": "what place",
   "english": [
     {
       "id": "18tzomm6",
-      "word": "where",
-      "meaning": "what place",
-      "note": "same meaning as [邊度 bin1 dou6](t9zv8vj5), which is the one to learn first. 喺 goes before it for \"at where\": 你喺邊處 nei5 hai2 bin1 syu2 \"where are you?\"",
-      "exampleSentences": [
-        {
-          "id": "qbuuhxit",
-          "corpus": "hkcancor",
-          "line": "a522311c3236995b"
-        },
-        {
-          "id": "3239hfsz",
-          "corpus": "tatoeba",
-          "line": "12059879"
-        }
-      ]
+      "word": "where"
     }
   ],
   "traditional": "邊處",
   "jyutping": "bin1 syu2",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "same meaning as [邊度 bin1 dou6](t9zv8vj5), which is the one to learn first. 喺 goes before it for \"at where\": 你喺邊處 nei5 hai2 bin1 syu2 \"where are you?\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "qbuuhxit",
+      "corpus": "hkcancor",
+      "line": "a522311c3236995b"
+    },
+    {
+      "id": "3239hfsz",
+      "corpus": "tatoeba",
+      "line": "12059879"
+    }
+  ]
 }

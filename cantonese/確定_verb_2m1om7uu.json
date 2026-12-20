@@ -1,55 +1,51 @@
 {
   "id": "2m1om7uu",
   "partOfSpeech": "verb",
+  "meaning": "make sure; establish for certain",
   "english": [
     {
       "id": "4vly8hff",
-      "word": "ensure",
-      "meaning": "make sure; establish for certain",
-      "note": "for making sure something happens, there is also [確保 kok3 bou2](shpnro20). \"determine\" meaning \"decide\" is 決定 kyut3 ding6",
-      "exampleSentences": [
-        {
-          "id": "i91t0v7d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31407724"
-        },
-        {
-          "id": "rluhv9sl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912946"
-        },
-        {
-          "id": "6jss9bug",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156442"
-        },
-        {
-          "id": "cok5yuf1",
-          "corpus": "cantohok",
-          "line": "cok5yuf1"
-        }
-      ]
+      "word": "ensure"
     },
     {
       "id": "mcqt6t21",
-      "word": "determine",
-      "meaning": "make sure; establish for certain",
-      "note": "for making sure something happens, there is also [確保 kok3 bou2](shpnro20). \"determine\" meaning \"decide\" is 決定 kyut3 ding6",
-      "exampleSentences": [
-        {
-          "id": "549nnzup",
-          "corpus": "cantohok",
-          "line": "549nnzup"
-        },
-        {
-          "id": "j31pae3n",
-          "corpus": "cantohok",
-          "line": "vchh8ukl"
-        }
-      ]
+      "word": "determine"
     }
   ],
   "traditional": "確定",
   "jyutping": "kok3 ding6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for making sure something happens, there is also [確保 kok3 bou2](shpnro20). \"determine\" meaning \"decide\" is 決定 kyut3 ding6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "i91t0v7d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31407724"
+    },
+    {
+      "id": "rluhv9sl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912946"
+    },
+    {
+      "id": "6jss9bug",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156442"
+    },
+    {
+      "id": "cok5yuf1",
+      "corpus": "cantohok",
+      "line": "cok5yuf1"
+    },
+    {
+      "id": "549nnzup",
+      "corpus": "cantohok",
+      "line": "549nnzup"
+    },
+    {
+      "id": "j31pae3n",
+      "corpus": "cantohok",
+      "line": "vchh8ukl"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "49jbptqx",
   "partOfSpeech": "noun",
+  "meaning": "tune of a piece of music",
   "english": [
     {
       "id": "lkr4r3w6",
-      "word": "melody",
-      "meaning": "tune of a piece of music",
-      "exampleSentences": [
-        {
-          "id": "n3fbpm10",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058264"
-        },
-        {
-          "id": "ig8kkj0o",
-          "corpus": "cantohok",
-          "line": "ig8kkj0o"
-        },
-        {
-          "id": "k1qynvhb",
-          "corpus": "cantohok",
-          "line": "j2uydk3b"
-        }
-      ]
+      "word": "melody"
     }
   ],
   "traditional": "旋律",
   "jyutping": "syun4 leot2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n3fbpm10",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058264"
+    },
+    {
+      "id": "ig8kkj0o",
+      "corpus": "cantohok",
+      "line": "ig8kkj0o"
+    },
+    {
+      "id": "k1qynvhb",
+      "corpus": "cantohok",
+      "line": "j2uydk3b"
+    }
+  ]
 }

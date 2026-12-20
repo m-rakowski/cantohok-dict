@@ -1,26 +1,26 @@
 {
   "id": "b2hjhu22",
   "partOfSpeech": "noun",
+  "meaning": "Caucasian person",
   "english": [
     {
       "id": "h3j62f0v",
-      "word": "white person",
-      "meaning": "Caucasian person",
-      "exampleSentences": [
-        {
-          "id": "rx3rgkcb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40939607"
-        },
-        {
-          "id": "50fa6e5a",
-          "corpus": "cantohok",
-          "line": "50fa6e5a"
-        }
-      ]
+      "word": "white person"
     }
   ],
   "traditional": "白人",
   "jyutping": "baak6 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rx3rgkcb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40939607"
+    },
+    {
+      "id": "50fa6e5a",
+      "corpus": "cantohok",
+      "line": "50fa6e5a"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "2ix5hya5",
   "partOfSpeech": "noun",
+  "meaning": "sample or specimen",
   "english": [
     {
       "id": "170dn0ud",
-      "word": "sample",
-      "meaning": "sample or specimen",
-      "exampleSentences": [
-        {
-          "id": "6zylndiw",
-          "corpus": "cantohok",
-          "line": "6zylndiw"
-        },
-        {
-          "id": "v430215a",
-          "corpus": "cantohok",
-          "line": "65v5yds7"
-        }
-      ]
+      "word": "sample"
     },
     {
       "id": "q0b9icqd",
-      "word": "specimen",
-      "meaning": "sample or specimen",
-      "exampleSentences": [
-        {
-          "id": "hx3cixkg",
-          "corpus": "cantohok",
-          "line": "hx3cixkg"
-        }
-      ]
+      "word": "specimen"
     }
   ],
   "traditional": "樣本",
   "jyutping": "joeng6 bun2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6zylndiw",
+      "corpus": "cantohok",
+      "line": "6zylndiw"
+    },
+    {
+      "id": "v430215a",
+      "corpus": "cantohok",
+      "line": "65v5yds7"
+    },
+    {
+      "id": "hx3cixkg",
+      "corpus": "cantohok",
+      "line": "hx3cixkg"
+    }
+  ]
 }

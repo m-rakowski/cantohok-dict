@@ -1,45 +1,41 @@
 {
   "id": "qpowx2i2",
   "partOfSpeech": "noun",
+  "meaning": "what you lose or suffer to get or do something",
   "english": [
     {
       "id": "l2go1thy",
-      "word": "price",
-      "meaning": "what you lose or suffer to get or do something",
-      "note": "eg. [付出代價 fu6 ceot1 doi6 gaa3](7zl9o1e8) \"pay the price\". For a price in money, see: [價錢 gaa3 cin4](f7fgf0iy)",
-      "exampleSentences": [
-        {
-          "id": "rj5dtnck",
-          "corpus": "cantohok",
-          "line": "rj5dtnck"
-        },
-        {
-          "id": "2ppz2f6k",
-          "corpus": "cantohok",
-          "line": "2ppz2f6k"
-        }
-      ]
+      "word": "price"
     },
     {
       "id": "ezcbn9ee",
-      "word": "cost",
-      "meaning": "what you lose or suffer to get or do something",
-      "note": "eg. [付出代價 fu6 ceot1 doi6 gaa3](7zl9o1e8) \"pay the price\". For a price in money, see: [價錢 gaa3 cin4](f7fgf0iy)",
-      "exampleSentences": [
-        {
-          "id": "32ngr5vn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38919743"
-        },
-        {
-          "id": "9l1kuxmy",
-          "corpus": "cantohok",
-          "line": "9l1kuxmy"
-        }
-      ]
+      "word": "cost"
     }
   ],
   "traditional": "代價",
   "jyutping": "doi6 gaa3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. [付出代價 fu6 ceot1 doi6 gaa3](7zl9o1e8) \"pay the price\". For a price in money, see: [價錢 gaa3 cin4](f7fgf0iy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rj5dtnck",
+      "corpus": "cantohok",
+      "line": "rj5dtnck"
+    },
+    {
+      "id": "2ppz2f6k",
+      "corpus": "cantohok",
+      "line": "2ppz2f6k"
+    },
+    {
+      "id": "32ngr5vn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38919743"
+    },
+    {
+      "id": "9l1kuxmy",
+      "corpus": "cantohok",
+      "line": "9l1kuxmy"
+    }
+  ]
 }

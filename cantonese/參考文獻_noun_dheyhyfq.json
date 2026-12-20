@@ -1,37 +1,32 @@
 {
   "id": "dheyhyfq",
   "partOfSpeech": "noun",
+  "meaning": "source cited in academic work",
   "english": [
     {
       "id": "yyvbraij",
-      "word": "reference",
-      "meaning": "source cited in academic work",
-      "register": "written",
-      "note": "written and academic, eg. the list of sources at the end of a paper",
-      "exampleSentences": [
-        {
-          "id": "xvxpo9me",
-          "corpus": "cantohok",
-          "line": "xvxpo9me"
-        }
-      ]
+      "word": "reference"
     },
     {
       "id": "a0e8wmc4",
-      "word": "citation",
-      "meaning": "source cited in academic work",
-      "register": "written",
-      "note": "written and academic, eg. the list of sources at the end of a paper",
-      "exampleSentences": [
-        {
-          "id": "fw96si0j",
-          "corpus": "cantohok",
-          "line": "fw96si0j"
-        }
-      ]
+      "word": "citation"
     }
   ],
   "traditional": "參考文獻",
   "jyutping": "caam1 haau2 man4 hin3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and academic, eg. the list of sources at the end of a paper",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xvxpo9me",
+      "corpus": "cantohok",
+      "line": "xvxpo9me"
+    },
+    {
+      "id": "fw96si0j",
+      "corpus": "cantohok",
+      "line": "fw96si0j"
+    }
+  ]
 }

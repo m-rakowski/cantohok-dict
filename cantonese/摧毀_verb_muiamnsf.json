@@ -1,37 +1,35 @@
 {
   "id": "muiamnsf",
   "partOfSpeech": "verb",
+  "meaning": "to destroy completely, wreck",
   "english": [
     {
       "id": "9b9l9z1b",
-      "word": "devastate",
-      "meaning": "to destroy completely, wreck",
-      "exampleSentences": [
-        {
-          "id": "63jbmkn3",
-          "corpus": "cantohok",
-          "line": "ccigxiic"
-        },
-        {
-          "id": "pxo0y9yu",
-          "corpus": "cantohok",
-          "line": "pxo0y9yu"
-        },
-        {
-          "id": "4tk6pkpg",
-          "corpus": "hambaanglaang",
-          "line": "00228p#0052"
-        }
-      ]
+      "word": "devastate"
     },
     {
       "id": "t5eyb3pk",
-      "word": "destroy",
-      "meaning": "to destroy completely, wreck",
-      "exampleSentences": []
+      "word": "destroy"
     }
   ],
   "traditional": "摧毀",
   "jyutping": "ceoi1 wai2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "63jbmkn3",
+      "corpus": "cantohok",
+      "line": "ccigxiic"
+    },
+    {
+      "id": "pxo0y9yu",
+      "corpus": "cantohok",
+      "line": "pxo0y9yu"
+    },
+    {
+      "id": "4tk6pkpg",
+      "corpus": "hambaanglaang",
+      "line": "00228p#0052"
+    }
+  ]
 }

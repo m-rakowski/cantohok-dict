@@ -1,27 +1,27 @@
 {
   "id": "9r6sfm8p",
   "partOfSpeech": "verb",
+  "meaning": "go past the valid or use-by date",
   "english": [
     {
       "id": "j9pq3hql",
-      "word": "expire",
-      "meaning": "go past the valid or use-by date",
-      "note": "also \"expired, out of date\", eg. checking the milk in the fridge, a passport, a coupon",
-      "exampleSentences": [
-        {
-          "id": "b73vnn0i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197826"
-        },
-        {
-          "id": "v1mold6m",
-          "corpus": "cantohok",
-          "line": "v1mold6m"
-        }
-      ]
+      "word": "expire"
     }
   ],
   "traditional": "過期",
   "jyutping": "gwo3 kei4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also \"expired, out of date\", eg. checking the milk in the fridge, a passport, a coupon",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "b73vnn0i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197826"
+    },
+    {
+      "id": "v1mold6m",
+      "corpus": "cantohok",
+      "line": "v1mold6m"
+    }
+  ]
 }

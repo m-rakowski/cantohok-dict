@@ -1,31 +1,31 @@
 {
   "id": "aukq0ug6",
   "partOfSpeech": "phrase",
+  "meaning": "now and then",
   "english": [
     {
       "id": "a6nt2ime",
-      "word": "from time to time",
-      "meaning": "now and then",
-      "exampleSentences": [
-        {
-          "id": "36d3p946",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807687"
-        },
-        {
-          "id": "mgg6dw24",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41062068"
-        },
-        {
-          "id": "aw4bxnk4",
-          "corpus": "cantohok",
-          "line": "b1og1z84"
-        }
-      ]
+      "word": "from time to time"
     }
   ],
   "traditional": "不時",
   "jyutping": "bat1 si4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "36d3p946",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807687"
+    },
+    {
+      "id": "mgg6dw24",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41062068"
+    },
+    {
+      "id": "aw4bxnk4",
+      "corpus": "cantohok",
+      "line": "b1og1z84"
+    }
+  ]
 }

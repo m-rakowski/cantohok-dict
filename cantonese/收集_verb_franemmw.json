@@ -1,55 +1,51 @@
 {
   "id": "franemmw",
   "partOfSpeech": "verb",
+  "meaning": "bring things together, or keep a collection",
   "english": [
     {
       "id": "gyjq452w",
-      "word": "collect",
-      "meaning": "bring things together, or keep a collection",
-      "note": "also for hobbies: 收集郵票 sau1 zaap6 jau4 piu3 \"collect stamps\". In casual speech you can also use [儲 cou5](huzdc454) for collecting things",
-      "exampleSentences": [
-        {
-          "id": "4rz3vch9",
-          "corpus": "tatoeba",
-          "line": "1463867"
-        },
-        {
-          "id": "fv5pn092",
-          "corpus": "cantohok",
-          "line": "fv5pn092"
-        },
-        {
-          "id": "easjvhuo",
-          "corpus": "cantohok",
-          "line": "zz4m8vet"
-        }
-      ]
+      "word": "collect"
     },
     {
       "id": "apn9fz2o",
-      "word": "gather",
-      "meaning": "bring things together, or keep a collection",
-      "note": "also for hobbies: 收集郵票 sau1 zaap6 jau4 piu3 \"collect stamps\". In casual speech you can also use [儲 cou5](huzdc454) for collecting things",
-      "exampleSentences": [
-        {
-          "id": "8r6b6xhl",
-          "corpus": "cantohok",
-          "line": "8r6b6xhl"
-        },
-        {
-          "id": "5mo0bufm",
-          "corpus": "cantohok",
-          "line": "yuhaag4t"
-        },
-        {
-          "id": "kggdvgqu",
-          "corpus": "cantohok",
-          "line": "3lxvfelo"
-        }
-      ]
+      "word": "gather"
     }
   ],
   "traditional": "收集",
   "jyutping": "sau1 zaap6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also for hobbies: 收集郵票 sau1 zaap6 jau4 piu3 \"collect stamps\". In casual speech you can also use [儲 cou5](huzdc454) for collecting things",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4rz3vch9",
+      "corpus": "tatoeba",
+      "line": "1463867"
+    },
+    {
+      "id": "fv5pn092",
+      "corpus": "cantohok",
+      "line": "fv5pn092"
+    },
+    {
+      "id": "easjvhuo",
+      "corpus": "cantohok",
+      "line": "zz4m8vet"
+    },
+    {
+      "id": "8r6b6xhl",
+      "corpus": "cantohok",
+      "line": "8r6b6xhl"
+    },
+    {
+      "id": "5mo0bufm",
+      "corpus": "cantohok",
+      "line": "yuhaag4t"
+    },
+    {
+      "id": "kggdvgqu",
+      "corpus": "cantohok",
+      "line": "3lxvfelo"
+    }
+  ]
 }

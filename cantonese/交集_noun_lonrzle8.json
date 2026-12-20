@@ -1,35 +1,31 @@
 {
   "id": "lonrzle8",
   "partOfSpeech": "noun",
+  "meaning": "the part shared by two sets or groups",
   "english": [
     {
       "id": "tjl7u3qp",
-      "word": "overlap",
-      "meaning": "the part shared by two sets or groups",
-      "note": "Careful: not a road intersection, which is [路口 lou6 hau2](e68gnp16)",
-      "exampleSentences": [
-        {
-          "id": "wsr3docq",
-          "corpus": "cantohok",
-          "line": "wsr3docq"
-        }
-      ]
+      "word": "overlap"
     },
     {
       "id": "is4hgg63",
-      "word": "intersection",
-      "meaning": "the part shared by two sets or groups",
-      "note": "Careful: not a road intersection, which is [路口 lou6 hau2](e68gnp16)",
-      "exampleSentences": [
-        {
-          "id": "rsget6gi",
-          "corpus": "cantohok",
-          "line": "rsget6gi"
-        }
-      ]
+      "word": "intersection"
     }
   ],
   "traditional": "交集",
   "jyutping": "gaau1 zaap6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: not a road intersection, which is [路口 lou6 hau2](e68gnp16)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wsr3docq",
+      "corpus": "cantohok",
+      "line": "wsr3docq"
+    },
+    {
+      "id": "rsget6gi",
+      "corpus": "cantohok",
+      "line": "rsget6gi"
+    }
+  ]
 }

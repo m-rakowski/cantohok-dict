@@ -1,45 +1,41 @@
 {
   "id": "3zzqddtu",
   "partOfSpeech": "noun",
+  "meaning": "romantic love; dating",
   "english": [
     {
       "id": "2zl16i9n",
-      "word": "romance",
-      "meaning": "romantic love; dating",
-      "note": "for \"to date, to be going out with someone\", the everyday spoken word is [拍拖 paak3 to1](zqqt9vbb)",
-      "exampleSentences": [
-        {
-          "id": "0whoc9m2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38871403"
-        },
-        {
-          "id": "nrlv2q0y",
-          "corpus": "cantohok",
-          "line": "nrlv2q0y"
-        }
-      ]
+      "word": "romance"
     },
     {
       "id": "lis8iwmh",
-      "word": "dating",
-      "meaning": "romantic love; dating",
-      "note": "for \"to date, to be going out with someone\", the everyday spoken word is [拍拖 paak3 to1](zqqt9vbb)",
-      "exampleSentences": [
-        {
-          "id": "cybhob8e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067310"
-        },
-        {
-          "id": "fgev3lkd",
-          "corpus": "cantohok",
-          "line": "fgev3lkd"
-        }
-      ]
+      "word": "dating"
     }
   ],
   "traditional": "戀愛",
   "jyutping": "lyun2 oi3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for \"to date, to be going out with someone\", the everyday spoken word is [拍拖 paak3 to1](zqqt9vbb)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0whoc9m2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38871403"
+    },
+    {
+      "id": "nrlv2q0y",
+      "corpus": "cantohok",
+      "line": "nrlv2q0y"
+    },
+    {
+      "id": "cybhob8e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067310"
+    },
+    {
+      "id": "fgev3lkd",
+      "corpus": "cantohok",
+      "line": "fgev3lkd"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "4akebnv7",
   "partOfSpeech": "noun",
+  "meaning": "bacon",
   "english": [
     {
       "id": "8rl2f38x",
-      "word": "bacon",
-      "meaning": "bacon",
-      "exampleSentences": [
-        {
-          "id": "kqb6f002",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961787"
-        },
-        {
-          "id": "q5hr2ops",
-          "corpus": "cantohok",
-          "line": "q5hr2ops"
-        }
-      ]
+      "word": "bacon"
     }
   ],
   "traditional": "煙肉",
   "jyutping": "jin1 juk6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kqb6f002",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961787"
+    },
+    {
+      "id": "q5hr2ops",
+      "corpus": "cantohok",
+      "line": "q5hr2ops"
+    }
+  ]
 }

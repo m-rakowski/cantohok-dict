@@ -1,73 +1,65 @@
 {
   "id": "cfzr4bvc",
   "partOfSpeech": "verb",
+  "meaning": "turn down, say no to (an offer or request)",
   "english": [
     {
       "id": "rp4jwhqf",
-      "word": "decline",
-      "meaning": "turn down, say no to (an offer or request)",
-      "note": "eg. 我拒絕咗佢 ngo5 keoi5 zyut6 zo2 keoi5 \"I turned him down\". For \"won't do something\", see: 唔肯 m4 hang2",
-      "exampleSentences": [
-        {
-          "id": "rmsce1c5",
-          "corpus": "cantohok",
-          "line": "rmsce1c5"
-        },
-        {
-          "id": "shaumsc4",
-          "corpus": "cantohok",
-          "line": "em0m82d9"
-        }
-      ]
+      "word": "decline"
     },
     {
       "id": "29t19aef",
-      "word": "reject",
-      "meaning": "turn down, say no to (an offer or request)",
-      "note": "eg. 我拒絕咗佢 ngo5 keoi5 zyut6 zo2 keoi5 \"I turned him down\". For \"won't do something\", see: 唔肯 m4 hang2",
-      "exampleSentences": [
-        {
-          "id": "9exa17sm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39129613"
-        },
-        {
-          "id": "yx0ovtwk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38917967"
-        },
-        {
-          "id": "uingpd36",
-          "corpus": "tatoeba",
-          "line": "10851721"
-        },
-        {
-          "id": "5g994dt1",
-          "corpus": "cantohok",
-          "line": "5g994dt1"
-        }
-      ]
+      "word": "reject"
     },
     {
       "id": "mtcywyhx",
-      "word": "refuse",
-      "meaning": "turn down, say no to (an offer or request)",
-      "note": "eg. 我拒絕咗佢 ngo5 keoi5 zyut6 zo2 keoi5 \"I turned him down\". For \"won't do something\", see: 唔肯 m4 hang2",
-      "exampleSentences": [
-        {
-          "id": "006jdhw7",
-          "corpus": "cantohok",
-          "line": "xr9yu347"
-        },
-        {
-          "id": "mzo2f1fq",
-          "corpus": "cantohok",
-          "line": "mzo2f1fq"
-        }
-      ]
+      "word": "refuse"
     }
   ],
   "traditional": "拒絕",
   "jyutping": "keoi5 zyut6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 我拒絕咗佢 ngo5 keoi5 zyut6 zo2 keoi5 \"I turned him down\". For \"won't do something\", see: 唔肯 m4 hang2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rmsce1c5",
+      "corpus": "cantohok",
+      "line": "rmsce1c5"
+    },
+    {
+      "id": "shaumsc4",
+      "corpus": "cantohok",
+      "line": "em0m82d9"
+    },
+    {
+      "id": "9exa17sm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39129613"
+    },
+    {
+      "id": "yx0ovtwk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38917967"
+    },
+    {
+      "id": "uingpd36",
+      "corpus": "tatoeba",
+      "line": "10851721"
+    },
+    {
+      "id": "5g994dt1",
+      "corpus": "cantohok",
+      "line": "5g994dt1"
+    },
+    {
+      "id": "006jdhw7",
+      "corpus": "cantohok",
+      "line": "xr9yu347"
+    },
+    {
+      "id": "mzo2f1fq",
+      "corpus": "cantohok",
+      "line": "mzo2f1fq"
+    }
+  ]
 }

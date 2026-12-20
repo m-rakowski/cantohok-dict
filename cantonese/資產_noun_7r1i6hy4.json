@@ -1,36 +1,36 @@
 {
   "id": "7r1i6hy4",
   "partOfSpeech": "noun",
+  "meaning": "property of value owned by a person or company",
   "english": [
     {
       "id": "iroron5k",
-      "word": "assets",
-      "meaning": "property of value owned by a person or company",
-      "exampleSentences": [
-        {
-          "id": "4glpatrx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924948"
-        },
-        {
-          "id": "v5svhnpf",
-          "corpus": "hkcancor",
-          "line": "fba0139ce564e381"
-        },
-        {
-          "id": "e8o7anzv",
-          "corpus": "cantohok",
-          "line": "05ngtmj2"
-        },
-        {
-          "id": "u3cmwbi7",
-          "corpus": "cantohok",
-          "line": "fpomsfka"
-        }
-      ]
+      "word": "assets"
     }
   ],
   "traditional": "資產",
   "jyutping": "zi1 caan2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4glpatrx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924948"
+    },
+    {
+      "id": "v5svhnpf",
+      "corpus": "hkcancor",
+      "line": "fba0139ce564e381"
+    },
+    {
+      "id": "e8o7anzv",
+      "corpus": "cantohok",
+      "line": "05ngtmj2"
+    },
+    {
+      "id": "u3cmwbi7",
+      "corpus": "cantohok",
+      "line": "fpomsfka"
+    }
+  ]
 }

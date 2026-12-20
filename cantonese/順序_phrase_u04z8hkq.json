@@ -1,31 +1,31 @@
 {
   "id": "u04z8hkq",
   "partOfSpeech": "phrase",
+  "meaning": "in the proper sequence",
   "english": [
     {
       "id": "o4euww2e",
-      "word": "in order",
-      "meaning": "in the proper sequence",
-      "exampleSentences": [
-        {
-          "id": "qth7tfl5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37550723"
-        },
-        {
-          "id": "eawc44a9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32315859"
-        },
-        {
-          "id": "hrhcpv41",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120694"
-        }
-      ]
+      "word": "in order"
     }
   ],
   "traditional": "順序",
   "jyutping": "seon6 zeoi6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "qth7tfl5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37550723"
+    },
+    {
+      "id": "eawc44a9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32315859"
+    },
+    {
+      "id": "hrhcpv41",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120694"
+    }
+  ]
 }

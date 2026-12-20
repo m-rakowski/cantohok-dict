@@ -1,31 +1,31 @@
 {
   "id": "eor4nzbf",
   "partOfSpeech": "noun",
+  "meaning": "a person you don't know",
   "english": [
     {
       "id": "qethenoo",
-      "word": "stranger",
-      "meaning": "a person you don't know",
-      "exampleSentences": [
-        {
-          "id": "gpw7z6pi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223603"
-        },
-        {
-          "id": "emlre05b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925007"
-        },
-        {
-          "id": "pkjzizj5",
-          "corpus": "cantohok",
-          "line": "pkjzizj5"
-        }
-      ]
+      "word": "stranger"
     }
   ],
   "traditional": "唔識嘅人",
   "jyutping": "m4 sik1 ge3 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gpw7z6pi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223603"
+    },
+    {
+      "id": "emlre05b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925007"
+    },
+    {
+      "id": "pkjzizj5",
+      "corpus": "cantohok",
+      "line": "pkjzizj5"
+    }
+  ]
 }

@@ -1,76 +1,64 @@
 {
   "id": "o257pw26",
   "partOfSpeech": "verb",
+  "meaning": "expect or predict that something will happen",
   "english": [
     {
       "id": "aabwsg2j",
-      "word": "expect",
-      "meaning": "expect or predict that something will happen",
-      "note": "goes before what you expect, often with 會 wui5 \"will\": 預計會落雨 jyu6 gai3 wui5 lok6 jyu5 \"expect it to rain\"",
-      "exampleSentences": [
-        {
-          "id": "gkuvskgq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966977"
-        },
-        {
-          "id": "ys1adoos",
-          "corpus": "cantohok",
-          "line": "ys1adoos"
-        },
-        {
-          "id": "40h3bnkk",
-          "corpus": "tatoeba",
-          "line": "5734794"
-        },
-        {
-          "id": "waawj2so",
-          "corpus": "cantohok",
-          "line": "6498w5zn"
-        }
-      ]
+      "word": "expect"
     },
     {
       "id": "3amwnl5k",
-      "word": "anticipate",
-      "meaning": "expect or predict that something will happen",
-      "note": "goes before what you expect, often with 會 wui5 \"will\": 預計會落雨 jyu6 gai3 wui5 lok6 jyu5 \"expect it to rain\"",
-      "exampleSentences": [
-        {
-          "id": "57ok4gtt",
-          "corpus": "cantohok",
-          "line": "57ok4gtt"
-        }
-      ]
+      "word": "anticipate"
     },
     {
       "id": "5kc2kv09",
-      "word": "foresee",
-      "meaning": "expect or predict that something will happen",
-      "note": "goes before what you expect, often with 會 wui5 \"will\": 預計會落雨 jyu6 gai3 wui5 lok6 jyu5 \"expect it to rain\"",
-      "exampleSentences": [
-        {
-          "id": "opkwidlj",
-          "corpus": "tatoeba",
-          "line": "4646292"
-        }
-      ]
+      "word": "foresee"
     },
     {
       "id": "gkrdt261",
-      "word": "predict",
-      "meaning": "expect or predict that something will happen",
-      "note": "goes before what you expect, often with 會 wui5 \"will\": 預計會落雨 jyu6 gai3 wui5 lok6 jyu5 \"expect it to rain\"",
-      "exampleSentences": [
-        {
-          "id": "go3okt14",
-          "corpus": "cantohok",
-          "line": "go3okt14"
-        }
-      ]
+      "word": "predict"
     }
   ],
   "traditional": "預計",
   "jyutping": "jyu6 gai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before what you expect, often with 會 wui5 \"will\": 預計會落雨 jyu6 gai3 wui5 lok6 jyu5 \"expect it to rain\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gkuvskgq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966977"
+    },
+    {
+      "id": "ys1adoos",
+      "corpus": "cantohok",
+      "line": "ys1adoos"
+    },
+    {
+      "id": "40h3bnkk",
+      "corpus": "tatoeba",
+      "line": "5734794"
+    },
+    {
+      "id": "waawj2so",
+      "corpus": "cantohok",
+      "line": "6498w5zn"
+    },
+    {
+      "id": "57ok4gtt",
+      "corpus": "cantohok",
+      "line": "57ok4gtt"
+    },
+    {
+      "id": "opkwidlj",
+      "corpus": "tatoeba",
+      "line": "4646292"
+    },
+    {
+      "id": "go3okt14",
+      "corpus": "cantohok",
+      "line": "go3okt14"
+    }
+  ]
 }

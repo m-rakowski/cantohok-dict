@@ -1,34 +1,31 @@
 {
   "id": "a5awtbvl",
   "partOfSpeech": "noun",
+  "meaning": "a human life, as something lost or saved",
   "english": [
     {
       "id": "hvh1ngej",
-      "word": "life",
-      "meaning": "a human life, as something lost or saved",
-      "note": "for talk of danger, deaths and rescues. Careful: \"life\" as in daily living is [生活 sang1 wut6](sx75z9mm)",
-      "exampleSentences": [
-        {
-          "id": "out4e7p9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822087"
-        },
-        {
-          "id": "4dw1d6al",
-          "corpus": "cantohok",
-          "line": "4dw1d6al"
-        }
-      ]
+      "word": "life"
     },
     {
       "id": "9ha9w3vt",
-      "word": "human life",
-      "meaning": "a human life, as something lost or saved",
-      "note": "for talk of danger, deaths and rescues. Careful: \"life\" as in daily living is [生活 sang1 wut6](sx75z9mm)",
-      "exampleSentences": []
+      "word": "human life"
     }
   ],
   "traditional": "人命",
   "jyutping": "jan4 meng6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for talk of danger, deaths and rescues. Careful: \"life\" as in daily living is [生活 sang1 wut6](sx75z9mm)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "out4e7p9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822087"
+    },
+    {
+      "id": "4dw1d6al",
+      "corpus": "cantohok",
+      "line": "4dw1d6al"
+    }
+  ]
 }

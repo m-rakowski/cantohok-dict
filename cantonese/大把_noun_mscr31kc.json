@@ -1,71 +1,65 @@
 {
   "id": "mscr31kc",
   "partOfSpeech": "noun",
+  "meaning": "a large amount, more than enough",
   "english": [
     {
       "id": "vi0g639k",
-      "word": "plenty",
-      "meaning": "a large amount, more than enough",
-      "note": "colloquial. Goes before the thing there is plenty of, eg. time, money, chances. Similar: [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": [
-        {
-          "id": "ce4zytq8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896398"
-        },
-        {
-          "id": "d3ropemi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018188"
-        },
-        {
-          "id": "xungr1x9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31209326"
-        },
-        {
-          "id": "f2rg8c97",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902115"
-        },
-        {
-          "id": "my2f1wrf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40715407"
-        },
-        {
-          "id": "fl5ic425",
-          "corpus": "hkcancor",
-          "line": "6ee9b9f2a61c36c0"
-        },
-        {
-          "id": "x542c0d9",
-          "corpus": "cantohok",
-          "line": "x542c0d9"
-        },
-        {
-          "id": "o2nuqox5",
-          "corpus": "cantohok",
-          "line": "qyh3rojc"
-        }
-      ]
+      "word": "plenty"
     },
     {
       "id": "jqmw7qpn",
-      "word": "loads",
-      "meaning": "a large amount, more than enough",
-      "note": "colloquial. Goes before the thing there is plenty of, eg. time, money, chances. Similar: [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": []
+      "word": "loads"
     },
     {
       "id": "6ai7rhte",
-      "word": "lots",
-      "meaning": "a large amount, more than enough",
-      "note": "colloquial. Goes before the thing there is plenty of, eg. time, money, chances. Similar: [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": []
+      "word": "lots"
     }
   ],
   "traditional": "大把",
   "jyutping": "daai6 baa2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "colloquial. Goes before the thing there is plenty of, eg. time, money, chances. Similar: [好多 hou2 do1](98k3nqn6)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ce4zytq8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896398"
+    },
+    {
+      "id": "d3ropemi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018188"
+    },
+    {
+      "id": "xungr1x9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31209326"
+    },
+    {
+      "id": "f2rg8c97",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902115"
+    },
+    {
+      "id": "my2f1wrf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40715407"
+    },
+    {
+      "id": "fl5ic425",
+      "corpus": "hkcancor",
+      "line": "6ee9b9f2a61c36c0"
+    },
+    {
+      "id": "x542c0d9",
+      "corpus": "cantohok",
+      "line": "x542c0d9"
+    },
+    {
+      "id": "o2nuqox5",
+      "corpus": "cantohok",
+      "line": "qyh3rojc"
+    }
+  ]
 }

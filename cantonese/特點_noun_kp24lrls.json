@@ -1,49 +1,44 @@
 {
   "id": "kp24lrls",
   "partOfSpeech": "noun",
+  "meaning": "distinctive feature or characteristic",
   "english": [
     {
       "id": "7d79339f",
-      "word": "attribute",
-      "meaning": "distinctive feature or characteristic",
-      "exampleSentences": [
-        {
-          "id": "vtnumx7m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886304"
-        },
-        {
-          "id": "rzjvr64h",
-          "corpus": "cantohok",
-          "line": "rzjvr64h"
-        }
-      ]
+      "word": "attribute"
     },
     {
       "id": "g0utkcth",
-      "word": "distinctive trait",
-      "meaning": "distinctive feature or characteristic",
-      "exampleSentences": []
+      "word": "distinctive trait"
     },
     {
       "id": "jqp1yoly",
-      "word": "characteristic",
-      "meaning": "distinctive feature or characteristic",
-      "exampleSentences": [
-        {
-          "id": "wlpkyl3s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37605178"
-        },
-        {
-          "id": "l5it87gy",
-          "corpus": "cantohok",
-          "line": "l5it87gy"
-        }
-      ]
+      "word": "characteristic"
     }
   ],
   "traditional": "特點",
   "jyutping": "dak6 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vtnumx7m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886304"
+    },
+    {
+      "id": "rzjvr64h",
+      "corpus": "cantohok",
+      "line": "rzjvr64h"
+    },
+    {
+      "id": "wlpkyl3s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37605178"
+    },
+    {
+      "id": "l5it87gy",
+      "corpus": "cantohok",
+      "line": "l5it87gy"
+    }
+  ]
 }

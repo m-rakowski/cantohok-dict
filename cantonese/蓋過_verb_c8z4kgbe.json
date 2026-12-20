@@ -1,32 +1,30 @@
 {
   "id": "c8z4kgbe",
   "partOfSpeech": "verb",
+  "meaning": "outshine, overshadow",
   "english": [
     {
       "id": "lerij92v",
-      "word": "outshine",
-      "meaning": "outshine, overshadow",
-      "exampleSentences": []
+      "word": "outshine"
     },
     {
       "id": "4oniv8dr",
-      "word": "overshadow",
-      "meaning": "outshine, overshadow",
-      "exampleSentences": [
-        {
-          "id": "0u3lidsp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018205"
-        },
-        {
-          "id": "tcgfxij5",
-          "corpus": "cantohok",
-          "line": "tcgfxij5"
-        }
-      ]
+      "word": "overshadow"
     }
   ],
   "traditional": "蓋過",
   "jyutping": "goi3 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0u3lidsp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018205"
+    },
+    {
+      "id": "tcgfxij5",
+      "corpus": "cantohok",
+      "line": "tcgfxij5"
+    }
+  ]
 }

@@ -1,75 +1,71 @@
 {
   "id": "1etp0c1a",
   "partOfSpeech": "adj",
+  "meaning": "busy, not free",
   "english": [
     {
       "id": "7i2e5sat",
-      "word": "unavailable",
-      "meaning": "busy, not free",
-      "note": "eg. on the phone or turning down an invite: 我而家好唔得閒 ngo5 ji4 gaa1 hou2 m4 dak1 haan4 \"I'm busy now\". To ask if someone is free: 你得唔得閒 nei5 dak1 m4 dak1 haan4. Opposite: [得閒 dak1 haan4](c9zo134s)",
-      "exampleSentences": [
-        {
-          "id": "puym12oj",
-          "corpus": "tatoeba",
-          "line": "616213"
-        },
-        {
-          "id": "ij1znn2y",
-          "corpus": "tatoeba",
-          "line": "1383449"
-        },
-        {
-          "id": "igejqwxm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300643"
-        },
-        {
-          "id": "uuw36lso",
-          "corpus": "cantohok",
-          "line": "uuw36lso"
-        }
-      ]
+      "word": "unavailable"
     },
     {
       "id": "v6muabi4",
-      "word": "busy",
-      "meaning": "busy, not free",
-      "note": "eg. on the phone or turning down an invite: 我而家好唔得閒 ngo5 ji4 gaa1 hou2 m4 dak1 haan4 \"I'm busy now\". To ask if someone is free: 你得唔得閒 nei5 dak1 m4 dak1 haan4. Opposite: [得閒 dak1 haan4](c9zo134s)",
-      "exampleSentences": [
-        {
-          "id": "81smqcwp",
-          "corpus": "tatoeba",
-          "line": "459760"
-        },
-        {
-          "id": "jv0myyws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38919100"
-        },
-        {
-          "id": "w1noip62",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883763"
-        },
-        {
-          "id": "t4oerwjf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957293"
-        },
-        {
-          "id": "0qwy36av",
-          "corpus": "cantohok",
-          "line": "0qwy36av"
-        },
-        {
-          "id": "0cuddlfb",
-          "corpus": "cantohok",
-          "line": "0qfgntbu"
-        }
-      ]
+      "word": "busy"
     }
   ],
   "traditional": "唔得閒",
   "jyutping": "m4 dak1 haan4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. on the phone or turning down an invite: 我而家好唔得閒 ngo5 ji4 gaa1 hou2 m4 dak1 haan4 \"I'm busy now\". To ask if someone is free: 你得唔得閒 nei5 dak1 m4 dak1 haan4. Opposite: [得閒 dak1 haan4](c9zo134s)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "puym12oj",
+      "corpus": "tatoeba",
+      "line": "616213"
+    },
+    {
+      "id": "ij1znn2y",
+      "corpus": "tatoeba",
+      "line": "1383449"
+    },
+    {
+      "id": "igejqwxm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300643"
+    },
+    {
+      "id": "uuw36lso",
+      "corpus": "cantohok",
+      "line": "uuw36lso"
+    },
+    {
+      "id": "81smqcwp",
+      "corpus": "tatoeba",
+      "line": "459760"
+    },
+    {
+      "id": "jv0myyws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38919100"
+    },
+    {
+      "id": "w1noip62",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883763"
+    },
+    {
+      "id": "t4oerwjf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957293"
+    },
+    {
+      "id": "0qwy36av",
+      "corpus": "cantohok",
+      "line": "0qwy36av"
+    },
+    {
+      "id": "0cuddlfb",
+      "corpus": "cantohok",
+      "line": "0qfgntbu"
+    }
+  ]
 }

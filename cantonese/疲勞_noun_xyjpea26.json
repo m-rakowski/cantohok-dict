@@ -1,43 +1,36 @@
 {
   "id": "xyjpea26",
   "partOfSpeech": "noun",
+  "meaning": "fatigue, physical or mental tiredness",
   "english": [
     {
       "id": "h2ptuurz",
-      "word": "exhaustion",
-      "meaning": "fatigue, physical or mental tiredness",
-      "note": "rather formal. To say \"I'm tired\" in speech, use 攰 gui6",
-      "exampleSentences": []
+      "word": "exhaustion"
     },
     {
       "id": "2opdkxbj",
-      "word": "tiredness",
-      "meaning": "fatigue, physical or mental tiredness",
-      "register": "written",
-      "note": "rather formal. To say \"I'm tired\" in speech, use 攰 gui6",
-      "exampleSentences": [
-        {
-          "id": "gdin5llq",
-          "corpus": "cantohok",
-          "line": "gdin5llq"
-        }
-      ]
+      "word": "tiredness"
     },
     {
       "id": "heluhwdb",
-      "word": "fatigue",
-      "meaning": "fatigue, physical or mental tiredness",
-      "note": "rather formal. To say \"I'm tired\" in speech, use 攰 gui6",
-      "exampleSentences": [
-        {
-          "id": "1f6x86nd",
-          "corpus": "cantohok",
-          "line": "9e8lumtl"
-        }
-      ]
+      "word": "fatigue"
     }
   ],
   "traditional": "疲勞",
   "jyutping": "pei4 lou4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "rather formal. To say \"I'm tired\" in speech, use 攰 gui6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gdin5llq",
+      "corpus": "cantohok",
+      "line": "gdin5llq"
+    },
+    {
+      "id": "1f6x86nd",
+      "corpus": "cantohok",
+      "line": "9e8lumtl"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "1kh9eici",
   "partOfSpeech": "adj",
+  "meaning": "privately owned, not public",
   "english": [
     {
       "id": "z3f835zo",
-      "word": "private",
-      "meaning": "privately owned, not public",
-      "note": "goes before the noun: 私家車 si1 gaa1 ce1 \"private car\"",
-      "exampleSentences": [
-        {
-          "id": "pumy0p98",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896259"
-        },
-        {
-          "id": "ksui1q2i",
-          "corpus": "hkcancor",
-          "line": "0ba8fc6e43af3c32"
-        },
-        {
-          "id": "h2d7u1ik",
-          "corpus": "hambaanglaang",
-          "line": "00119p#0002"
-        }
-      ]
+      "word": "private"
     }
   ],
   "traditional": "私家",
   "jyutping": "si1 gaa1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun: 私家車 si1 gaa1 ce1 \"private car\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "pumy0p98",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896259"
+    },
+    {
+      "id": "ksui1q2i",
+      "corpus": "hkcancor",
+      "line": "0ba8fc6e43af3c32"
+    },
+    {
+      "id": "h2d7u1ik",
+      "corpus": "hambaanglaang",
+      "line": "00119p#0002"
+    }
+  ]
 }

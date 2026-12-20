@@ -1,35 +1,31 @@
 {
   "id": "rzjcy0kf",
   "partOfSpeech": "noun",
+  "meaning": "haircut or trim",
   "english": [
     {
       "id": "lqhgaoik",
-      "word": "haircut",
-      "meaning": "haircut or trim",
-      "note": "also used as a verb, \"to have a haircut\"",
-      "exampleSentences": [
-        {
-          "id": "f2tm24z7",
-          "corpus": "cantohok",
-          "line": "f2tm24z7"
-        }
-      ]
+      "word": "haircut"
     },
     {
       "id": "yzyow2u6",
-      "word": "trim",
-      "meaning": "haircut or trim",
-      "note": "also used as a verb, \"to have a haircut\"",
-      "exampleSentences": [
-        {
-          "id": "1ie2v5g8",
-          "corpus": "cantohok",
-          "line": "1ie2v5g8"
-        }
-      ]
+      "word": "trim"
     }
   ],
   "traditional": "剪髮",
   "jyutping": "zin2 faat3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also used as a verb, \"to have a haircut\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "f2tm24z7",
+      "corpus": "cantohok",
+      "line": "f2tm24z7"
+    },
+    {
+      "id": "1ie2v5g8",
+      "corpus": "cantohok",
+      "line": "1ie2v5g8"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "i8n2gtpp",
   "partOfSpeech": "verb",
+  "meaning": "to turn or switch to",
   "english": [
     {
       "id": "us610avx",
-      "word": "turn to",
-      "meaning": "to turn or switch to",
-      "exampleSentences": [
-        {
-          "id": "muhbp1ti",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40926897"
-        },
-        {
-          "id": "kayymole",
-          "corpus": "cantohok",
-          "line": "kayymole"
-        },
-        {
-          "id": "g12k9d0f",
-          "corpus": "cantohok",
-          "line": "xnihh5i2"
-        }
-      ]
+      "word": "turn to"
     }
   ],
   "traditional": "轉去",
   "jyutping": "zyun2 heoi3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "muhbp1ti",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40926897"
+    },
+    {
+      "id": "kayymole",
+      "corpus": "cantohok",
+      "line": "kayymole"
+    },
+    {
+      "id": "g12k9d0f",
+      "corpus": "cantohok",
+      "line": "xnihh5i2"
+    }
+  ]
 }

@@ -1,37 +1,35 @@
 {
   "id": "m285w25u",
   "partOfSpeech": "verb",
+  "meaning": "to say or do again; echo someone's words",
   "english": [
     {
       "id": "xh3yd67f",
-      "word": "echo",
-      "meaning": "to say or do again; echo someone's words",
-      "exampleSentences": []
+      "word": "echo"
     },
     {
       "id": "oqktw5pj",
-      "word": "repeat",
-      "meaning": "to say or do again; echo someone's words",
-      "exampleSentences": [
-        {
-          "id": "3srcc6kz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35521752"
-        },
-        {
-          "id": "6yp5wqw4",
-          "corpus": "cantohok",
-          "line": "6yp5wqw4"
-        },
-        {
-          "id": "6fs6tkfv",
-          "corpus": "cantohok",
-          "line": "4d1yg2l0"
-        }
-      ]
+      "word": "repeat"
     }
   ],
   "traditional": "重複",
   "jyutping": "cung4 fuk1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3srcc6kz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35521752"
+    },
+    {
+      "id": "6yp5wqw4",
+      "corpus": "cantohok",
+      "line": "6yp5wqw4"
+    },
+    {
+      "id": "6fs6tkfv",
+      "corpus": "cantohok",
+      "line": "4d1yg2l0"
+    }
+  ]
 }

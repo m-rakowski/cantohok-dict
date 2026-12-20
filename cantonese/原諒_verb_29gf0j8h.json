@@ -1,72 +1,65 @@
 {
   "id": "29gf0j8h",
   "partOfSpeech": "verb",
+  "meaning": "to forgive someone",
   "english": [
     {
       "id": "b4aup4i8",
-      "word": "excuse",
-      "meaning": "to forgive someone",
-      "note": "Careful: not for \"excuse me\" or a small \"pardon me\", which is [唔好意思 m4 hou2 ji3 si1](i9343ezi). The person forgiven goes right after it: 我唔會原諒你 ngo5 m4 wui5 jyun4 loeng6 nei5 \"I won't forgive you\".",
-      "exampleSentences": [
-        {
-          "id": "x90y9lin",
-          "corpus": "cantohok",
-          "line": "x90y9lin"
-        }
-      ]
+      "word": "excuse"
     },
     {
       "id": "cze4dmc3",
-      "word": "pardon",
-      "meaning": "to forgive someone",
-      "note": "Careful: not for \"excuse me\" or a small \"pardon me\", which is [唔好意思 m4 hou2 ji3 si1](i9343ezi). The person forgiven goes right after it: 我唔會原諒你 ngo5 m4 wui5 jyun4 loeng6 nei5 \"I won't forgive you\".",
-      "exampleSentences": []
+      "word": "pardon"
     },
     {
       "id": "mggj0s63",
-      "word": "forgive",
-      "meaning": "to forgive someone",
-      "note": "Careful: not for \"excuse me\" or a small \"pardon me\", which is [唔好意思 m4 hou2 ji3 si1](i9343ezi). The person forgiven goes right after it: 我唔會原諒你 ngo5 m4 wui5 jyun4 loeng6 nei5 \"I won't forgive you\".",
-      "exampleSentences": [
-        {
-          "id": "eo56a74z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40136675"
-        },
-        {
-          "id": "kilmw400",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40934868"
-        },
-        {
-          "id": "g1pq6mzi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945610"
-        },
-        {
-          "id": "qdx3c4r3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32327298"
-        },
-        {
-          "id": "mkrh1dio",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956289"
-        },
-        {
-          "id": "9aifpwai",
-          "corpus": "tatoeba",
-          "line": "7999725"
-        },
-        {
-          "id": "30wkindp",
-          "corpus": "cantohok",
-          "line": "30wkindp"
-        }
-      ]
+      "word": "forgive"
     }
   ],
   "traditional": "原諒",
   "jyutping": "jyun4 loeng6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: not for \"excuse me\" or a small \"pardon me\", which is [唔好意思 m4 hou2 ji3 si1](i9343ezi). The person forgiven goes right after it: 我唔會原諒你 ngo5 m4 wui5 jyun4 loeng6 nei5 \"I won't forgive you\".",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "x90y9lin",
+      "corpus": "cantohok",
+      "line": "x90y9lin"
+    },
+    {
+      "id": "eo56a74z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40136675"
+    },
+    {
+      "id": "kilmw400",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40934868"
+    },
+    {
+      "id": "g1pq6mzi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945610"
+    },
+    {
+      "id": "qdx3c4r3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32327298"
+    },
+    {
+      "id": "mkrh1dio",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956289"
+    },
+    {
+      "id": "9aifpwai",
+      "corpus": "tatoeba",
+      "line": "7999725"
+    },
+    {
+      "id": "30wkindp",
+      "corpus": "cantohok",
+      "line": "30wkindp"
+    }
+  ]
 }

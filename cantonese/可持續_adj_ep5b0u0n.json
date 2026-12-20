@@ -1,33 +1,33 @@
 {
   "id": "ep5b0u0n",
   "partOfSpeech": "adj",
+  "meaning": "sustainable, able to continue long-term",
   "english": [
     {
       "id": "h8xh9737",
-      "word": "sustainable",
-      "meaning": "sustainable, able to continue long-term",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "bmy4uyud",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31265504"
-        },
-        {
-          "id": "w231yzjg",
-          "corpus": "cantohok",
-          "line": "w231yzjg"
-        },
-        {
-          "id": "tr1j0f5x",
-          "corpus": "cantohok",
-          "line": "0xv4nk1x"
-        }
-      ]
+      "word": "sustainable"
     }
   ],
   "traditional": "可持續",
   "jyutping": "ho2 ci4 zuk6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bmy4uyud",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31265504"
+    },
+    {
+      "id": "w231yzjg",
+      "corpus": "cantohok",
+      "line": "w231yzjg"
+    },
+    {
+      "id": "tr1j0f5x",
+      "corpus": "cantohok",
+      "line": "0xv4nk1x"
+    }
+  ]
 }

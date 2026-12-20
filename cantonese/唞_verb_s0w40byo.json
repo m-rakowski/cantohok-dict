@@ -1,27 +1,27 @@
 {
   "id": "s0w40byo",
   "partOfSpeech": "verb",
+  "meaning": "take a break",
   "english": [
     {
       "id": "uevmuro6",
-      "word": "rest",
-      "meaning": "take a break",
-      "note": "colloquial: 我哋唞咗一陣 ngo5 dei6 tau2 zo2 jat1 zan6 \"we rested for a while\". [早唞 zou2 tau2](5j8z17n6) is a casual \"good night\"",
-      "exampleSentences": [
-        {
-          "id": "lcveilta",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40797965"
-        },
-        {
-          "id": "sxwipjt2",
-          "corpus": "tatoeba",
-          "line": "903171"
-        }
-      ]
+      "word": "rest"
     }
   ],
   "traditional": "唞",
   "jyutping": "tau2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "colloquial: 我哋唞咗一陣 ngo5 dei6 tau2 zo2 jat1 zan6 \"we rested for a while\". [早唞 zou2 tau2](5j8z17n6) is a casual \"good night\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "lcveilta",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40797965"
+    },
+    {
+      "id": "sxwipjt2",
+      "corpus": "tatoeba",
+      "line": "903171"
+    }
+  ]
 }

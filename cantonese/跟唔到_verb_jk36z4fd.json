@@ -1,32 +1,32 @@
 {
   "id": "jk36z4fd",
   "partOfSpeech": "verb",
+  "meaning": "unable to keep following",
   "english": [
     {
       "id": "goc06jxw",
-      "word": "lose track of",
-      "meaning": "unable to keep following",
-      "note": "built on [跟 gan1](ntici07n) \"follow\". The 唔 in the middle means \"can't\"",
-      "exampleSentences": [
-        {
-          "id": "dug7ejfi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925461"
-        },
-        {
-          "id": "wvvkidfc",
-          "corpus": "cantohok",
-          "line": "wvvkidfc"
-        },
-        {
-          "id": "ky7xlo2c",
-          "corpus": "cantohok",
-          "line": "nmvb4iid"
-        }
-      ]
+      "word": "lose track of"
     }
   ],
   "traditional": "跟唔到",
   "jyutping": "gan1 m4 dou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "built on [跟 gan1](ntici07n) \"follow\". The 唔 in the middle means \"can't\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "dug7ejfi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925461"
+    },
+    {
+      "id": "wvvkidfc",
+      "corpus": "cantohok",
+      "line": "wvvkidfc"
+    },
+    {
+      "id": "ky7xlo2c",
+      "corpus": "cantohok",
+      "line": "nmvb4iid"
+    }
+  ]
 }

@@ -1,90 +1,79 @@
 {
   "id": "ppajw12y",
   "partOfSpeech": "verb",
+  "meaning": "to manage to do, to succeed in doing",
   "english": [
     {
       "id": "8xlxs0so",
-      "word": "achieve",
-      "meaning": "to manage to do, to succeed in doing",
-      "note": "[做 zou6](fxy4bb1s) \"do\" + 到 dou3 for getting there. Put 唔 in the middle for \"can't\": 做唔到 zou6 m4 dou3 \"can't do it\"",
-      "exampleSentences": [
-        {
-          "id": "03fkqab9",
-          "corpus": "tatoeba",
-          "line": "4778628"
-        },
-        {
-          "id": "4hth28h6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888562"
-        },
-        {
-          "id": "vqyqhfxc",
-          "corpus": "tatoeba",
-          "line": "6318074"
-        },
-        {
-          "id": "iqbb5pjh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759919"
-        },
-        {
-          "id": "clljzmyq",
-          "corpus": "tatoeba",
-          "line": "6082080"
-        },
-        {
-          "id": "xyvgufom",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39643143"
-        },
-        {
-          "id": "ud70zkva",
-          "corpus": "cantohok",
-          "line": "ud70zkva"
-        }
-      ]
+      "word": "achieve"
     },
     {
       "id": "ua16jth1",
-      "word": "succeed",
-      "meaning": "to manage to do, to succeed in doing",
-      "note": "[做 zou6](fxy4bb1s) \"do\" + 到 dou3 for getting there. Put 唔 in the middle for \"can't\": 做唔到 zou6 m4 dou3 \"can't do it\"",
-      "exampleSentences": [
-        {
-          "id": "mph5s8kv",
-          "corpus": "cantohok",
-          "line": "mph5s8kv"
-        }
-      ]
+      "word": "succeed"
     },
     {
       "id": "rivfz0k0",
-      "word": "attain",
-      "meaning": "to manage to do, to succeed in doing",
-      "note": "[做 zou6](fxy4bb1s) \"do\" + 到 dou3 for getting there. Put 唔 in the middle for \"can't\": 做唔到 zou6 m4 dou3 \"can't do it\"",
-      "exampleSentences": []
+      "word": "attain"
     },
     {
       "id": "ewbni0u4",
-      "word": "accomplish",
-      "meaning": "to manage to do, to succeed in doing",
-      "note": "[做 zou6](fxy4bb1s) \"do\" + 到 dou3 for getting there. Put 唔 in the middle for \"can't\": 做唔到 zou6 m4 dou3 \"can't do it\"",
-      "exampleSentences": [
-        {
-          "id": "mb8igwih",
-          "corpus": "cantohok",
-          "line": "mb8igwih"
-        },
-        {
-          "id": "t85jcdja",
-          "corpus": "cantohok",
-          "line": "04gmjxto"
-        }
-      ]
+      "word": "accomplish"
     }
   ],
   "traditional": "做到",
   "jyutping": "zou6 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[做 zou6](fxy4bb1s) \"do\" + 到 dou3 for getting there. Put 唔 in the middle for \"can't\": 做唔到 zou6 m4 dou3 \"can't do it\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "03fkqab9",
+      "corpus": "tatoeba",
+      "line": "4778628"
+    },
+    {
+      "id": "4hth28h6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888562"
+    },
+    {
+      "id": "vqyqhfxc",
+      "corpus": "tatoeba",
+      "line": "6318074"
+    },
+    {
+      "id": "iqbb5pjh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759919"
+    },
+    {
+      "id": "clljzmyq",
+      "corpus": "tatoeba",
+      "line": "6082080"
+    },
+    {
+      "id": "xyvgufom",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39643143"
+    },
+    {
+      "id": "ud70zkva",
+      "corpus": "cantohok",
+      "line": "ud70zkva"
+    },
+    {
+      "id": "mph5s8kv",
+      "corpus": "cantohok",
+      "line": "mph5s8kv"
+    },
+    {
+      "id": "mb8igwih",
+      "corpus": "cantohok",
+      "line": "mb8igwih"
+    },
+    {
+      "id": "t85jcdja",
+      "corpus": "cantohok",
+      "line": "04gmjxto"
+    }
+  ]
 }

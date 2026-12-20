@@ -1,48 +1,45 @@
 {
   "id": "ltcyydzh",
   "partOfSpeech": "verb",
+  "meaning": "make air, water or a place dirty or harmful",
   "english": [
     {
       "id": "s2ukybaf",
-      "word": "pollute",
-      "meaning": "make air, water or a place dirty or harmful",
-      "exampleSentences": [
-        {
-          "id": "6xrfsa22",
-          "corpus": "tatoeba",
-          "line": "1692104"
-        },
-        {
-          "id": "5byy77p4",
-          "corpus": "hambaanglaang",
-          "line": "00253p#0034"
-        },
-        {
-          "id": "sg6ock4r",
-          "corpus": "cantohok",
-          "line": "5xcnizsx"
-        },
-        {
-          "id": "xwex3m2p",
-          "corpus": "cantohok",
-          "line": "xwex3m2p"
-        }
-      ]
+      "word": "pollute"
     },
     {
       "id": "wbiyyzlo",
-      "word": "contaminate",
-      "meaning": "make air, water or a place dirty or harmful",
-      "exampleSentences": [
-        {
-          "id": "7kgpizvu",
-          "corpus": "cantohok",
-          "line": "7kgpizvu"
-        }
-      ]
+      "word": "contaminate"
     }
   ],
   "traditional": "污染",
   "jyutping": "wu1 jim5",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6xrfsa22",
+      "corpus": "tatoeba",
+      "line": "1692104"
+    },
+    {
+      "id": "5byy77p4",
+      "corpus": "hambaanglaang",
+      "line": "00253p#0034"
+    },
+    {
+      "id": "sg6ock4r",
+      "corpus": "cantohok",
+      "line": "5xcnizsx"
+    },
+    {
+      "id": "xwex3m2p",
+      "corpus": "cantohok",
+      "line": "xwex3m2p"
+    },
+    {
+      "id": "7kgpizvu",
+      "corpus": "cantohok",
+      "line": "7kgpizvu"
+    }
+  ]
 }

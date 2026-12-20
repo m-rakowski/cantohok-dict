@@ -1,26 +1,26 @@
 {
   "id": "8s7ezra9",
   "partOfSpeech": "adj",
+  "meaning": "learned, knowledgeable",
   "english": [
     {
       "id": "9mw8f03p",
-      "word": "scholarly",
-      "meaning": "learned, knowledgeable",
-      "exampleSentences": [
-        {
-          "id": "tp93smus",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883405"
-        },
-        {
-          "id": "tetsgrzs",
-          "corpus": "cantohok",
-          "line": "tetsgrzs"
-        }
-      ]
+      "word": "scholarly"
     }
   ],
   "traditional": "有學問",
   "jyutping": "jau5 hok6 man6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "tp93smus",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883405"
+    },
+    {
+      "id": "tetsgrzs",
+      "corpus": "cantohok",
+      "line": "tetsgrzs"
+    }
+  ]
 }

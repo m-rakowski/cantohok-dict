@@ -1,57 +1,50 @@
 {
   "id": "i1q4iyx5",
   "partOfSpeech": "noun",
+  "meaning": "keeping someone or something safe from harm",
   "english": [
     {
       "id": "oj57cpgy",
-      "word": "protection",
-      "meaning": "keeping someone or something safe from harm",
-      "note": "also the verb \"protect\": 保護環境 bou2 wu6 waan4 ging2 \"protect the environment\"",
-      "exampleSentences": [
-        {
-          "id": "53xo84fc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300866"
-        },
-        {
-          "id": "jedasatd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41056722"
-        },
-        {
-          "id": "2cecc2a9",
-          "corpus": "tatoeba",
-          "line": "461597"
-        },
-        {
-          "id": "urze6c1f",
-          "corpus": "cantohok",
-          "line": "urze6c1f"
-        }
-      ]
+      "word": "protection"
     },
     {
       "id": "hein4i1m",
-      "word": "preservation",
-      "meaning": "keeping someone or something safe from harm",
-      "note": "also the verb \"protect\": 保護環境 bou2 wu6 waan4 ging2 \"protect the environment\"",
-      "exampleSentences": []
+      "word": "preservation"
     },
     {
       "id": "q7ejbs4x",
-      "word": "safeguard",
-      "meaning": "keeping someone or something safe from harm",
-      "note": "also the verb \"protect\": 保護環境 bou2 wu6 waan4 ging2 \"protect the environment\"",
-      "exampleSentences": [
-        {
-          "id": "fq4jcmla",
-          "corpus": "cantohok",
-          "line": "fq4jcmla"
-        }
-      ]
+      "word": "safeguard"
     }
   ],
   "traditional": "保護",
   "jyutping": "bou2 wu6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also the verb \"protect\": 保護環境 bou2 wu6 waan4 ging2 \"protect the environment\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "53xo84fc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300866"
+    },
+    {
+      "id": "jedasatd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41056722"
+    },
+    {
+      "id": "2cecc2a9",
+      "corpus": "tatoeba",
+      "line": "461597"
+    },
+    {
+      "id": "urze6c1f",
+      "corpus": "cantohok",
+      "line": "urze6c1f"
+    },
+    {
+      "id": "fq4jcmla",
+      "corpus": "cantohok",
+      "line": "fq4jcmla"
+    }
+  ]
 }

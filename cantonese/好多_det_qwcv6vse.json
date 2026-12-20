@@ -1,67 +1,60 @@
 {
   "id": "qwcv6vse",
   "partOfSpeech": "det",
+  "meaning": "a large amount or number of",
   "english": [
     {
       "id": "vp17rn1k",
-      "word": "much",
-      "meaning": "a large amount or number of",
-      "note": "goes right before the noun, countable or not: 好多錢 hou2 do1 cin2 \"a lot of money\", 好多時間 hou2 do1 si4 gaan3 \"a lot of time\". Opposite: [好少 hou2 siu2](59g0velp) \"very little, very few\"",
-      "exampleSentences": [
-        {
-          "id": "8nqqptin",
-          "corpus": "tatoeba",
-          "line": "1080805"
-        },
-        {
-          "id": "gjh9tjh3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966366"
-        },
-        {
-          "id": "xja69nvr",
-          "corpus": "tatoeba",
-          "line": "1884247"
-        },
-        {
-          "id": "356egsb9",
-          "corpus": "tatoeba",
-          "line": "1530741"
-        }
-      ]
+      "word": "much"
     },
     {
       "id": "lmci6ywp",
-      "word": "many",
-      "meaning": "a large amount or number of",
-      "note": "goes right before the noun, countable or not: 好多錢 hou2 do1 cin2 \"a lot of money\", 好多時間 hou2 do1 si4 gaan3 \"a lot of time\". Opposite: [好少 hou2 siu2](59g0velp) \"very little, very few\"",
-      "exampleSentences": [
-        {
-          "id": "4crisoj1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888387"
-        },
-        {
-          "id": "3s34l4w1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765810"
-        },
-        {
-          "id": "zpsvl3wg",
-          "corpus": "cantohok",
-          "line": "zpsvl3wg"
-        }
-      ]
+      "word": "many"
     },
     {
       "id": "vrrfh2pw",
-      "word": "quite a lot of",
-      "meaning": "a large amount or number of",
-      "note": "goes right before the noun, countable or not: 好多錢 hou2 do1 cin2 \"a lot of money\", 好多時間 hou2 do1 si4 gaan3 \"a lot of time\". Opposite: [好少 hou2 siu2](59g0velp) \"very little, very few\"",
-      "exampleSentences": []
+      "word": "quite a lot of"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes right before the noun, countable or not: 好多錢 hou2 do1 cin2 \"a lot of money\", 好多時間 hou2 do1 si4 gaan3 \"a lot of time\". Opposite: [好少 hou2 siu2](59g0velp) \"very little, very few\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "8nqqptin",
+      "corpus": "tatoeba",
+      "line": "1080805"
+    },
+    {
+      "id": "gjh9tjh3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966366"
+    },
+    {
+      "id": "xja69nvr",
+      "corpus": "tatoeba",
+      "line": "1884247"
+    },
+    {
+      "id": "356egsb9",
+      "corpus": "tatoeba",
+      "line": "1530741"
+    },
+    {
+      "id": "4crisoj1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888387"
+    },
+    {
+      "id": "3s34l4w1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765810"
+    },
+    {
+      "id": "zpsvl3wg",
+      "corpus": "cantohok",
+      "line": "zpsvl3wg"
+    }
+  ]
 }

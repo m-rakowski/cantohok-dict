@@ -1,37 +1,37 @@
 {
   "id": "m15o8kq8",
   "partOfSpeech": "adj",
+  "meaning": "lacking, having none of something",
   "english": [
     {
       "id": "fs29w6h1",
-      "word": "bereft",
-      "meaning": "lacking, having none of something",
-      "note": "the everyday word for \"not have\", opposite of 有 jau5: 我冇錢 ngo5 mou5 cin2 \"I have no money\". Careful: never say 唔有",
-      "exampleSentences": [
-        {
-          "id": "mvrrum94",
-          "corpus": "tatoeba",
-          "line": "1082820"
-        },
-        {
-          "id": "mhu7vlou",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283345"
-        },
-        {
-          "id": "sign746g",
-          "corpus": "cantohok",
-          "line": "sign746g"
-        },
-        {
-          "id": "u6q9migf",
-          "corpus": "tatoeba",
-          "line": "759738"
-        }
-      ]
+      "word": "bereft"
     }
   ],
   "traditional": "冇",
   "jyutping": "mou5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the everyday word for \"not have\", opposite of 有 jau5: 我冇錢 ngo5 mou5 cin2 \"I have no money\". Careful: never say 唔有",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "mvrrum94",
+      "corpus": "tatoeba",
+      "line": "1082820"
+    },
+    {
+      "id": "mhu7vlou",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283345"
+    },
+    {
+      "id": "sign746g",
+      "corpus": "cantohok",
+      "line": "sign746g"
+    },
+    {
+      "id": "u6q9migf",
+      "corpus": "tatoeba",
+      "line": "759738"
+    }
+  ]
 }

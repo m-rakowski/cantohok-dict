@@ -1,22 +1,22 @@
 {
   "id": "0eby6gka",
   "partOfSpeech": "phrase",
+  "meaning": "all at once, in one lump sum",
   "english": [
     {
       "id": "nclkruwu",
-      "word": "in one go",
-      "meaning": "all at once, in one lump sum",
-      "note": "mostly about money: paying or getting the whole amount at once instead of in parts, eg. a bill, a bonus",
-      "exampleSentences": [
-        {
-          "id": "uy9atodi",
-          "corpus": "hkcancor",
-          "line": "54993a1cae1db02b"
-        }
-      ]
+      "word": "in one go"
     }
   ],
   "traditional": "一筆過",
   "jyutping": "jat1 bat1 gwo3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "mostly about money: paying or getting the whole amount at once instead of in parts, eg. a bill, a bonus",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "uy9atodi",
+      "corpus": "hkcancor",
+      "line": "54993a1cae1db02b"
+    }
+  ]
 }

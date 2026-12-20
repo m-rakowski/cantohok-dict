@@ -1,32 +1,30 @@
 {
   "id": "j0coswsv",
   "partOfSpeech": "verb",
+  "meaning": "check that something is true",
   "english": [
     {
       "id": "g6pgrvsd",
-      "word": "confirm",
-      "meaning": "check that something is true",
-      "exampleSentences": [
-        {
-          "id": "80buuvrx",
-          "corpus": "cantohok",
-          "line": "80buuvrx"
-        },
-        {
-          "id": "ze7g72oo",
-          "corpus": "cantohok",
-          "line": "wzhnc3s9"
-        }
-      ]
+      "word": "confirm"
     },
     {
       "id": "mf96p27a",
-      "word": "verify",
-      "meaning": "check that something is true",
-      "exampleSentences": []
+      "word": "verify"
     }
   ],
   "traditional": "核實",
   "jyutping": "hat6 sat6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "80buuvrx",
+      "corpus": "cantohok",
+      "line": "80buuvrx"
+    },
+    {
+      "id": "ze7g72oo",
+      "corpus": "cantohok",
+      "line": "wzhnc3s9"
+    }
+  ]
 }

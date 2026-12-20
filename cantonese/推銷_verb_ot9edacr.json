@@ -1,45 +1,41 @@
 {
   "id": "ot9edacr",
   "partOfSpeech": "verb",
+  "meaning": "promote something to get people to buy it",
   "english": [
     {
       "id": "zl9isddd",
-      "word": "pitch",
-      "meaning": "promote something to get people to buy it",
-      "note": "about pushing a product on people, eg. a salesperson. Plain \"sell\" is [賣 maai6](upz5sx63).",
-      "exampleSentences": [
-        {
-          "id": "fyfgn35o",
-          "corpus": "cantohok",
-          "line": "fyfgn35o"
-        }
-      ]
+      "word": "pitch"
     },
     {
       "id": "654p3lnw",
-      "word": "sell",
-      "meaning": "promote something to get people to buy it",
-      "note": "about pushing a product on people, eg. a salesperson. Plain \"sell\" is [賣 maai6](upz5sx63).",
-      "exampleSentences": [
-        {
-          "id": "4422cxdn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011660"
-        },
-        {
-          "id": "9vdimc02",
-          "corpus": "cantohok",
-          "line": "9vdimc02"
-        },
-        {
-          "id": "g0dm4wu1",
-          "corpus": "cantohok",
-          "line": "k3stll9u"
-        }
-      ]
+      "word": "sell"
     }
   ],
   "traditional": "推銷",
   "jyutping": "teoi1 siu1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "about pushing a product on people, eg. a salesperson. Plain \"sell\" is [賣 maai6](upz5sx63).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fyfgn35o",
+      "corpus": "cantohok",
+      "line": "fyfgn35o"
+    },
+    {
+      "id": "4422cxdn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011660"
+    },
+    {
+      "id": "9vdimc02",
+      "corpus": "cantohok",
+      "line": "9vdimc02"
+    },
+    {
+      "id": "g0dm4wu1",
+      "corpus": "cantohok",
+      "line": "k3stll9u"
+    }
+  ]
 }

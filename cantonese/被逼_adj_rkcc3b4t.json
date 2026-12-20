@@ -1,32 +1,32 @@
 {
   "id": "rkcc3b4t",
   "partOfSpeech": "adj",
+  "meaning": "forced, having no choice",
   "english": [
     {
       "id": "gwf99z3n",
-      "word": "constrained",
-      "meaning": "forced, having no choice",
-      "exampleSentences": [
-        {
-          "id": "ve7fttbo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919273"
-        },
-        {
-          "id": "2dc6e4l5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537193"
-        },
-        {
-          "id": "ra0dqc9x",
-          "corpus": "cantohok",
-          "line": "ra0dqc9x"
-        }
-      ]
+      "word": "constrained"
     }
   ],
   "traditional": "被逼",
   "jyutping": "bei6 bik1",
   "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ve7fttbo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919273"
+    },
+    {
+      "id": "2dc6e4l5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537193"
+    },
+    {
+      "id": "ra0dqc9x",
+      "corpus": "cantohok",
+      "line": "ra0dqc9x"
+    }
+  ],
   "variants": ["被迫"]
 }

@@ -1,51 +1,47 @@
 {
   "id": "93ya3w5h",
   "partOfSpeech": "noun",
+  "meaning": "body shape, build",
   "english": [
     {
       "id": "3laywu1z",
-      "word": "physique",
-      "meaning": "body shape, build",
-      "note": "close to [身材 san1 coi4](dr6fmij0)",
-      "exampleSentences": [
-        {
-          "id": "2k12hbxa",
-          "corpus": "cantohok",
-          "line": "2k12hbxa"
-        },
-        {
-          "id": "49f8i1d9",
-          "corpus": "cantohok",
-          "line": "teyoq9x1"
-        },
-        {
-          "id": "w6p614wj",
-          "corpus": "cantohok",
-          "line": "zk49rxmb"
-        }
-      ]
+      "word": "physique"
     },
     {
       "id": "mki922d7",
-      "word": "figure",
-      "meaning": "body shape, build",
-      "note": "close to [身材 san1 coi4](dr6fmij0)",
-      "exampleSentences": [
-        {
-          "id": "1omagiga",
-          "corpus": "cantohok",
-          "line": "1omagiga"
-        },
-        {
-          "id": "xpx8myhf",
-          "corpus": "tatoeba",
-          "line": "9536280"
-        }
-      ]
+      "word": "figure"
     }
   ],
   "traditional": "身形",
   "jyutping": "san1 jing4",
+  "note": "close to [身材 san1 coi4](dr6fmij0)",
   "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2k12hbxa",
+      "corpus": "cantohok",
+      "line": "2k12hbxa"
+    },
+    {
+      "id": "49f8i1d9",
+      "corpus": "cantohok",
+      "line": "teyoq9x1"
+    },
+    {
+      "id": "w6p614wj",
+      "corpus": "cantohok",
+      "line": "zk49rxmb"
+    },
+    {
+      "id": "1omagiga",
+      "corpus": "cantohok",
+      "line": "1omagiga"
+    },
+    {
+      "id": "xpx8myhf",
+      "corpus": "tatoeba",
+      "line": "9536280"
+    }
+  ],
   "variants": ["身型"]
 }

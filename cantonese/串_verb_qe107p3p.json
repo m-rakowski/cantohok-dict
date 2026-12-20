@@ -1,33 +1,33 @@
 {
   "id": "qe107p3p",
   "partOfSpeech": "verb",
+  "meaning": "to mock, make cutting fun of someone",
   "english": [
     {
       "id": "5fw8dmsn",
-      "word": "roast",
-      "meaning": "to mock, make cutting fun of someone",
-      "register": "slang",
-      "note": "slang",
-      "exampleSentences": [
-        {
-          "id": "hhff0cte",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32301976"
-        },
-        {
-          "id": "qh7kqshu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759712"
-        },
-        {
-          "id": "enxdumyg",
-          "corpus": "cantohok",
-          "line": "enxdumyg"
-        }
-      ]
+      "word": "roast"
     }
   ],
   "traditional": "串",
   "jyutping": "cyun3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hhff0cte",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32301976"
+    },
+    {
+      "id": "qh7kqshu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759712"
+    },
+    {
+      "id": "enxdumyg",
+      "corpus": "cantohok",
+      "line": "enxdumyg"
+    }
+  ]
 }

@@ -1,53 +1,45 @@
 {
   "id": "l358ak3r",
   "partOfSpeech": "adj",
+  "meaning": "containing poison or venom",
   "english": [
     {
       "id": "vsf1223r",
-      "word": "poisonous",
-      "meaning": "containing poison or venom",
-      "note": "for things that are harmful to eat or touch, and for animals with venom. Opposite: 冇毒 mou5 duk6 \"not poisonous\"",
-      "exampleSentences": [
-        {
-          "id": "c0zkhgs2",
-          "corpus": "tatoeba",
-          "line": "12097643"
-        },
-        {
-          "id": "tr0t4bbm",
-          "corpus": "cantohok",
-          "line": "tr0t4bbm"
-        }
-      ]
+      "word": "poisonous"
     },
     {
       "id": "ufpquwvv",
-      "word": "toxic",
-      "meaning": "containing poison or venom",
-      "note": "for things that are harmful to eat or touch, and for animals with venom. Opposite: 冇毒 mou5 duk6 \"not poisonous\"",
-      "exampleSentences": [
-        {
-          "id": "i0zd63u8",
-          "corpus": "cantohok",
-          "line": "i0zd63u8"
-        }
-      ]
+      "word": "toxic"
     },
     {
       "id": "ee6oeu3d",
-      "word": "venomous",
-      "meaning": "containing poison or venom",
-      "note": "for things that are harmful to eat or touch, and for animals with venom. Opposite: 冇毒 mou5 duk6 \"not poisonous\"",
-      "exampleSentences": [
-        {
-          "id": "8tslzuus",
-          "corpus": "cantohok",
-          "line": "8tslzuus"
-        }
-      ]
+      "word": "venomous"
     }
   ],
   "traditional": "有毒",
   "jyutping": "jau5 duk6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for things that are harmful to eat or touch, and for animals with venom. Opposite: 冇毒 mou5 duk6 \"not poisonous\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "c0zkhgs2",
+      "corpus": "tatoeba",
+      "line": "12097643"
+    },
+    {
+      "id": "tr0t4bbm",
+      "corpus": "cantohok",
+      "line": "tr0t4bbm"
+    },
+    {
+      "id": "i0zd63u8",
+      "corpus": "cantohok",
+      "line": "i0zd63u8"
+    },
+    {
+      "id": "8tslzuus",
+      "corpus": "cantohok",
+      "line": "8tslzuus"
+    }
+  ]
 }

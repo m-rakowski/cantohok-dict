@@ -1,43 +1,43 @@
 {
   "id": "rckafxji",
   "partOfSpeech": "noun",
+  "meaning": "disease, as a medical condition",
   "english": [
     {
       "id": "bn04zzzh",
-      "word": "disease",
-      "meaning": "disease, as a medical condition",
-      "register": "written",
-      "note": "formal; in everyday speech, usually [病 beng6](x9kbbmqk)",
-      "exampleSentences": [
-        {
-          "id": "dijl9t4r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396513"
-        },
-        {
-          "id": "1yic0f9z",
-          "corpus": "cantohok",
-          "line": "1yic0f9z"
-        },
-        {
-          "id": "mnivg9xi",
-          "corpus": "tatoeba",
-          "line": "400382"
-        },
-        {
-          "id": "rk0q1cc1",
-          "corpus": "cantohok",
-          "line": "8puuator"
-        },
-        {
-          "id": "wl1veri2",
-          "corpus": "cantohok",
-          "line": "g3x9ky6q"
-        }
-      ]
+      "word": "disease"
     }
   ],
   "traditional": "疾病",
   "jyutping": "zat6 beng6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal; in everyday speech, usually [病 beng6](x9kbbmqk)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dijl9t4r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396513"
+    },
+    {
+      "id": "1yic0f9z",
+      "corpus": "cantohok",
+      "line": "1yic0f9z"
+    },
+    {
+      "id": "mnivg9xi",
+      "corpus": "tatoeba",
+      "line": "400382"
+    },
+    {
+      "id": "rk0q1cc1",
+      "corpus": "cantohok",
+      "line": "8puuator"
+    },
+    {
+      "id": "wl1veri2",
+      "corpus": "cantohok",
+      "line": "g3x9ky6q"
+    }
+  ]
 }

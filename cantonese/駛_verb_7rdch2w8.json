@@ -1,27 +1,27 @@
 {
   "id": "7rdch2w8",
   "partOfSpeech": "verb",
+  "meaning": "need to, mostly in negatives and questions",
   "english": [
     {
       "id": "ly9lbgql",
-      "word": "need to",
-      "meaning": "need to, mostly in negatives and questions",
-      "note": "goes before the verb, very often after 唔: [唔使 m4 sai2](rkpajgfy) \"no need to\". More often written 使 sai2",
-      "exampleSentences": [
-        {
-          "id": "sh17iblk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40798469"
-        },
-        {
-          "id": "8a2pf8yd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886063"
-        }
-      ]
+      "word": "need to"
     }
   ],
   "traditional": "駛",
   "jyutping": "sai2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the verb, very often after 唔: [唔使 m4 sai2](rkpajgfy) \"no need to\". More often written 使 sai2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "sh17iblk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40798469"
+    },
+    {
+      "id": "8a2pf8yd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886063"
+    }
+  ]
 }

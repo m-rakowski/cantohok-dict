@@ -1,31 +1,31 @@
 {
   "id": "z36cmhqa",
   "partOfSpeech": "adj",
+  "meaning": "happening by chance",
   "english": [
     {
       "id": "27wbktsb",
-      "word": "accidental",
-      "meaning": "happening by chance",
-      "exampleSentences": [
-        {
-          "id": "sn2vsnev",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537482"
-        },
-        {
-          "id": "m2xjncog",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34892876"
-        },
-        {
-          "id": "b1wryg06",
-          "corpus": "cantohok",
-          "line": "b1wryg06"
-        }
-      ]
+      "word": "accidental"
     }
   ],
   "traditional": "偶然",
   "jyutping": "ngau5 jin4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "sn2vsnev",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537482"
+    },
+    {
+      "id": "m2xjncog",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34892876"
+    },
+    {
+      "id": "b1wryg06",
+      "corpus": "cantohok",
+      "line": "b1wryg06"
+    }
+  ]
 }

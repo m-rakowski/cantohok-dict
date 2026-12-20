@@ -1,26 +1,26 @@
 {
   "id": "gs16nfg4",
   "partOfSpeech": "noun",
+  "meaning": "blockade, a sealing off",
   "english": [
     {
       "id": "7e4pdpab",
-      "word": "block",
-      "meaning": "blockade, a sealing off",
-      "exampleSentences": [
-        {
-          "id": "hokmxnsn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852622"
-        },
-        {
-          "id": "3q6khzd5",
-          "corpus": "cantohok",
-          "line": "3q6khzd5"
-        }
-      ]
+      "word": "block"
     }
   ],
   "traditional": "封鎖",
   "jyutping": "fung1 so2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hokmxnsn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852622"
+    },
+    {
+      "id": "3q6khzd5",
+      "corpus": "cantohok",
+      "line": "3q6khzd5"
+    }
+  ]
 }

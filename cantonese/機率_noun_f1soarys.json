@@ -1,36 +1,36 @@
 {
   "id": "f1soarys",
   "partOfSpeech": "noun",
+  "meaning": "probability, how likely something is",
   "english": [
     {
       "id": "5v1ghqrn",
-      "word": "likelihood",
-      "meaning": "probability, how likely something is",
-      "exampleSentences": [
-        {
-          "id": "730t4jlj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945296"
-        },
-        {
-          "id": "7lwhvonr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887825"
-        },
-        {
-          "id": "3rwjdejw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206886"
-        },
-        {
-          "id": "rimdojx1",
-          "corpus": "cantohok",
-          "line": "rimdojx1"
-        }
-      ]
+      "word": "likelihood"
     }
   ],
   "traditional": "機率",
   "jyutping": "gei1 leot2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "730t4jlj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945296"
+    },
+    {
+      "id": "7lwhvonr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887825"
+    },
+    {
+      "id": "3rwjdejw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206886"
+    },
+    {
+      "id": "rimdojx1",
+      "corpus": "cantohok",
+      "line": "rimdojx1"
+    }
+  ]
 }

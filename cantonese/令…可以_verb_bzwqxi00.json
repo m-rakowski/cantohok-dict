@@ -1,27 +1,27 @@
 {
   "id": "bzwqxi00",
   "partOfSpeech": "verb",
+  "meaning": "to make it possible for someone to do something",
   "english": [
     {
       "id": "svaac0js",
-      "word": "enable",
-      "meaning": "to make it possible for someone to do something",
-      "note": "split pattern: the person or thing enabled goes between [令 ling6](07iyedl8) and 可以 ho2 ji5, and the action comes after 可以.",
-      "exampleSentences": [
-        {
-          "id": "tg5yd8uv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155110"
-        },
-        {
-          "id": "jxs5o4fs",
-          "corpus": "cantohok",
-          "line": "jxs5o4fs"
-        }
-      ]
+      "word": "enable"
     }
   ],
   "traditional": "令…可以",
   "jyutping": "ling6 … ho2 ji5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "split pattern: the person or thing enabled goes between [令 ling6](07iyedl8) and 可以 ho2 ji5, and the action comes after 可以.",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "tg5yd8uv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155110"
+    },
+    {
+      "id": "jxs5o4fs",
+      "corpus": "cantohok",
+      "line": "jxs5o4fs"
+    }
+  ]
 }

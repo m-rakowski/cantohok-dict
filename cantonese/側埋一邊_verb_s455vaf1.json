@@ -1,26 +1,26 @@
 {
   "id": "s455vaf1",
   "partOfSpeech": "verb",
+  "meaning": "to tilt over to one side",
   "english": [
     {
       "id": "49bvws75",
-      "word": "tip",
-      "meaning": "to tilt over to one side",
-      "exampleSentences": [
-        {
-          "id": "a9rem061",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34041227"
-        },
-        {
-          "id": "meavryl9",
-          "corpus": "cantohok",
-          "line": "meavryl9"
-        }
-      ]
+      "word": "tip"
     }
   ],
   "traditional": "側埋一邊",
   "jyutping": "zak1 maai4 jat1 bin1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "a9rem061",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34041227"
+    },
+    {
+      "id": "meavryl9",
+      "corpus": "cantohok",
+      "line": "meavryl9"
+    }
+  ]
 }

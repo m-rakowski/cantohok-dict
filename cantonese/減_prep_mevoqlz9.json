@@ -1,37 +1,37 @@
 {
   "id": "mevoqlz9",
   "partOfSpeech": "prep",
+  "meaning": "minus, in subtraction",
   "english": [
     {
       "id": "53bt1gae",
-      "word": "minus",
-      "meaning": "minus, in subtraction",
-      "note": "goes between the two numbers: 十減二 sap6 gaam2 ji6 \"ten minus two\". The opposite, \"plus\", is [加 gaa1](xzyap5h6)",
-      "exampleSentences": [
-        {
-          "id": "4wa7i4ye",
-          "corpus": "cantohok",
-          "line": "4wa7i4ye"
-        },
-        {
-          "id": "ew03sjzk",
-          "corpus": "cantohok",
-          "line": "ft28fn9d"
-        },
-        {
-          "id": "7l0c956x",
-          "corpus": "tatoeba",
-          "line": "3475946"
-        },
-        {
-          "id": "5wsbeqgg",
-          "corpus": "cantohok",
-          "line": "rc6zgwt9"
-        }
-      ]
+      "word": "minus"
     }
   ],
   "traditional": "減",
   "jyutping": "gaam2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes between the two numbers: 十減二 sap6 gaam2 ji6 \"ten minus two\". The opposite, \"plus\", is [加 gaa1](xzyap5h6)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4wa7i4ye",
+      "corpus": "cantohok",
+      "line": "4wa7i4ye"
+    },
+    {
+      "id": "ew03sjzk",
+      "corpus": "cantohok",
+      "line": "ft28fn9d"
+    },
+    {
+      "id": "7l0c956x",
+      "corpus": "tatoeba",
+      "line": "3475946"
+    },
+    {
+      "id": "5wsbeqgg",
+      "corpus": "cantohok",
+      "line": "rc6zgwt9"
+    }
+  ]
 }

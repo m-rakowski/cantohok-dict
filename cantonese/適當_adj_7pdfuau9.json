@@ -1,31 +1,31 @@
 {
   "id": "7pdfuau9",
   "partOfSpeech": "adj",
+  "meaning": "suitable, proper for the situation",
   "english": [
     {
       "id": "81rc4rdq",
-      "word": "appropriate",
-      "meaning": "suitable, proper for the situation",
-      "exampleSentences": [
-        {
-          "id": "qt7wxkqx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39136079"
-        },
-        {
-          "id": "5fmqk7vj",
-          "corpus": "cantohok",
-          "line": "5fmqk7vj"
-        },
-        {
-          "id": "w1y8jg6y",
-          "corpus": "cantohok",
-          "line": "u95d2ui3"
-        }
-      ]
+      "word": "appropriate"
     }
   ],
   "traditional": "適當",
   "jyutping": "sik1 dong3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "qt7wxkqx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39136079"
+    },
+    {
+      "id": "5fmqk7vj",
+      "corpus": "cantohok",
+      "line": "5fmqk7vj"
+    },
+    {
+      "id": "w1y8jg6y",
+      "corpus": "cantohok",
+      "line": "u95d2ui3"
+    }
+  ]
 }

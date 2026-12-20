@@ -1,38 +1,35 @@
 {
   "id": "dmv79sxd",
   "partOfSpeech": "noun",
+  "meaning": "foundation makeup",
   "english": [
     {
       "id": "omdo7b9g",
-      "word": "base",
-      "meaning": "foundation makeup",
-      "exampleSentences": [
-        {
-          "id": "12auqmk6",
-          "corpus": "cantohok",
-          "line": "12auqmk6"
-        }
-      ]
+      "word": "base"
     },
     {
       "id": "ulnbtbbr",
-      "word": "foundation",
-      "meaning": "foundation makeup",
-      "exampleSentences": [
-        {
-          "id": "rt3ciahn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40930776"
-        },
-        {
-          "id": "yrpdhsq7",
-          "corpus": "cantohok",
-          "line": "yrpdhsq7"
-        }
-      ]
+      "word": "foundation"
     }
   ],
   "traditional": "粉底",
   "jyutping": "fan2 dai2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "12auqmk6",
+      "corpus": "cantohok",
+      "line": "12auqmk6"
+    },
+    {
+      "id": "rt3ciahn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40930776"
+    },
+    {
+      "id": "yrpdhsq7",
+      "corpus": "cantohok",
+      "line": "yrpdhsq7"
+    }
+  ]
 }

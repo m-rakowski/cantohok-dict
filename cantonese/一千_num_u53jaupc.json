@@ -1,47 +1,47 @@
 {
   "id": "u53jaupc",
   "partOfSpeech": "num",
+  "meaning": "the number 1,000",
   "english": [
     {
       "id": "yg1ig50m",
-      "word": "thousand",
-      "meaning": "the number 1,000",
-      "note": "eg. 一千蚊 jat1 cin1 man1 \"a thousand dollars\". Careful: 一千一 jat1 cin1 jat1 means 1,100, not 1,001",
-      "exampleSentences": [
-        {
-          "id": "fzq7qa3r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085838"
-        },
-        {
-          "id": "y8x09unm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39232726"
-        },
-        {
-          "id": "410rnl2k",
-          "corpus": "cantohok",
-          "line": "410rnl2k"
-        },
-        {
-          "id": "mgkfx3j4",
-          "corpus": "cantohok",
-          "line": "5oj31usu"
-        },
-        {
-          "id": "0g70a234",
-          "corpus": "tatoeba",
-          "line": "426962"
-        },
-        {
-          "id": "o4389xvi",
-          "corpus": "cantohok",
-          "line": "h6frxcf2"
-        }
-      ]
+      "word": "thousand"
     }
   ],
   "traditional": "一千",
   "jyutping": "jat1 cin1",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "eg. 一千蚊 jat1 cin1 man1 \"a thousand dollars\". Careful: 一千一 jat1 cin1 jat1 means 1,100, not 1,001",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "fzq7qa3r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085838"
+    },
+    {
+      "id": "y8x09unm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39232726"
+    },
+    {
+      "id": "410rnl2k",
+      "corpus": "cantohok",
+      "line": "410rnl2k"
+    },
+    {
+      "id": "mgkfx3j4",
+      "corpus": "cantohok",
+      "line": "5oj31usu"
+    },
+    {
+      "id": "0g70a234",
+      "corpus": "tatoeba",
+      "line": "426962"
+    },
+    {
+      "id": "o4389xvi",
+      "corpus": "cantohok",
+      "line": "h6frxcf2"
+    }
+  ]
 }

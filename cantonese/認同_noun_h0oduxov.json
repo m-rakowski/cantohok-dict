@@ -1,40 +1,36 @@
 {
   "id": "h0oduxov",
   "partOfSpeech": "noun",
+  "meaning": "approval or acceptance, agreeing that something is right",
   "english": [
     {
       "id": "001hr04o",
-      "word": "approval",
-      "meaning": "approval or acceptance, agreeing that something is right",
-      "note": "not permission to do something; for that see: 批准 pai1 zeon2",
-      "exampleSentences": [
-        {
-          "id": "ovs3osck",
-          "corpus": "cantohok",
-          "line": "ovs3osck"
-        }
-      ]
+      "word": "approval"
     },
     {
       "id": "tr787lpz",
-      "word": "acceptance",
-      "meaning": "approval or acceptance, agreeing that something is right",
-      "note": "not permission to do something; for that see: 批准 pai1 zeon2",
-      "exampleSentences": [
-        {
-          "id": "nzm2pbxj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37586065"
-        },
-        {
-          "id": "on0fim6t",
-          "corpus": "cantohok",
-          "line": "on0fim6t"
-        }
-      ]
+      "word": "acceptance"
     }
   ],
   "traditional": "認同",
   "jyutping": "jing6 tung4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "not permission to do something; for that see: 批准 pai1 zeon2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ovs3osck",
+      "corpus": "cantohok",
+      "line": "ovs3osck"
+    },
+    {
+      "id": "nzm2pbxj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37586065"
+    },
+    {
+      "id": "on0fim6t",
+      "corpus": "cantohok",
+      "line": "on0fim6t"
+    }
+  ]
 }

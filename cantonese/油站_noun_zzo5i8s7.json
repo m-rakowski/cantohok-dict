@@ -1,38 +1,35 @@
 {
   "id": "zzo5i8s7",
   "partOfSpeech": "noun",
+  "meaning": "fuel station for vehicles",
   "english": [
     {
       "id": "yhfxqtiq",
-      "word": "petrol station",
-      "meaning": "fuel station for vehicles",
-      "exampleSentences": [
-        {
-          "id": "w2csrb37",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38935699"
-        },
-        {
-          "id": "frg5cf28",
-          "corpus": "cantohok",
-          "line": "frg5cf28"
-        }
-      ]
+      "word": "petrol station"
     },
     {
       "id": "d751k71w",
-      "word": "gas station",
-      "meaning": "fuel station for vehicles",
-      "exampleSentences": [
-        {
-          "id": "2mqmy70m",
-          "corpus": "cantohok",
-          "line": "2mqmy70m"
-        }
-      ]
+      "word": "gas station"
     }
   ],
   "traditional": "油站",
   "jyutping": "jau4 zaam6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "w2csrb37",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38935699"
+    },
+    {
+      "id": "frg5cf28",
+      "corpus": "cantohok",
+      "line": "frg5cf28"
+    },
+    {
+      "id": "2mqmy70m",
+      "corpus": "cantohok",
+      "line": "2mqmy70m"
+    }
+  ]
 }

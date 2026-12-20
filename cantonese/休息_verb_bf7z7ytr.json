@@ -1,60 +1,56 @@
 {
   "id": "bf7z7ytr",
   "partOfSpeech": "verb",
+  "meaning": "to take a break from work or activity",
   "english": [
     {
       "id": "kvtiko2s",
-      "word": "repose",
-      "meaning": "to take a break from work or activity",
-      "note": "eg. 休息下 jau1 sik1 haa5 \"rest a bit\". Also seen on a sign on a shop door: 今日休息 gam1 jat6 jau1 sik1 \"closed today\"",
-      "exampleSentences": [
-        {
-          "id": "89lsmsrv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31784868"
-        },
-        {
-          "id": "0mz3zwa9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223863"
-        },
-        {
-          "id": "7anvgo5v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120206"
-        },
-        {
-          "id": "vwb2z54k",
-          "corpus": "cantohok",
-          "line": "qkx4zp2g"
-        },
-        {
-          "id": "jg49s6bs",
-          "corpus": "cantohok",
-          "line": "113e3jis"
-        },
-        {
-          "id": "ilo2820r",
-          "corpus": "tatoeba",
-          "line": "12095738"
-        }
-      ]
+      "word": "repose"
     },
     {
       "id": "c0q2u26f",
-      "word": "rest",
-      "meaning": "to take a break from work or activity",
-      "note": "eg. 休息下 jau1 sik1 haa5 \"rest a bit\". Also seen on a sign on a shop door: 今日休息 gam1 jat6 jau1 sik1 \"closed today\"",
-      "exampleSentences": [
-        {
-          "id": "chtej1e8",
-          "corpus": "cantohok",
-          "line": "vx9knlm7"
-        }
-      ]
+      "word": "rest"
     }
   ],
   "traditional": "休息",
   "jyutping": "jau1 sik1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 休息下 jau1 sik1 haa5 \"rest a bit\". Also seen on a sign on a shop door: 今日休息 gam1 jat6 jau1 sik1 \"closed today\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "89lsmsrv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31784868"
+    },
+    {
+      "id": "0mz3zwa9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223863"
+    },
+    {
+      "id": "7anvgo5v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120206"
+    },
+    {
+      "id": "vwb2z54k",
+      "corpus": "cantohok",
+      "line": "qkx4zp2g"
+    },
+    {
+      "id": "jg49s6bs",
+      "corpus": "cantohok",
+      "line": "113e3jis"
+    },
+    {
+      "id": "ilo2820r",
+      "corpus": "tatoeba",
+      "line": "12095738"
+    },
+    {
+      "id": "chtej1e8",
+      "corpus": "cantohok",
+      "line": "vx9knlm7"
+    }
+  ]
 }

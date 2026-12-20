@@ -1,55 +1,51 @@
 {
   "id": "57kky7s2",
   "partOfSpeech": "verb",
+  "meaning": "to come or bring to an end",
   "english": [
     {
       "id": "xrni8ecx",
-      "word": "conclude",
-      "meaning": "to come or bring to an end",
-      "note": "for things like a war, a meeting or an event. For finishing an everyday action, put 完 jyun4 after the verb: 食完 sik6 jyun4 \"finish eating\"",
-      "exampleSentences": [
-        {
-          "id": "pg1gwcd0",
-          "corpus": "cantohok",
-          "line": "pg1gwcd0"
-        }
-      ]
+      "word": "conclude"
     },
     {
       "id": "3wuivhb1",
-      "word": "end",
-      "meaning": "to come or bring to an end",
-      "note": "for things like a war, a meeting or an event. For finishing an everyday action, put 完 jyun4 after the verb: 食完 sik6 jyun4 \"finish eating\"",
-      "exampleSentences": [
-        {
-          "id": "wipguke6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32447524"
-        },
-        {
-          "id": "yncmarb9",
-          "corpus": "tatoeba",
-          "line": "1069212"
-        },
-        {
-          "id": "bi87l9a8",
-          "corpus": "cantohok",
-          "line": "bi87l9a8"
-        },
-        {
-          "id": "42sl41au",
-          "corpus": "cantohok",
-          "line": "s85kfkkx"
-        },
-        {
-          "id": "eqaw7scg",
-          "corpus": "cantohok",
-          "line": "gzn6xqul"
-        }
-      ]
+      "word": "end"
     }
   ],
   "traditional": "結束",
   "jyutping": "git3 cuk1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for things like a war, a meeting or an event. For finishing an everyday action, put 完 jyun4 after the verb: 食完 sik6 jyun4 \"finish eating\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pg1gwcd0",
+      "corpus": "cantohok",
+      "line": "pg1gwcd0"
+    },
+    {
+      "id": "wipguke6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32447524"
+    },
+    {
+      "id": "yncmarb9",
+      "corpus": "tatoeba",
+      "line": "1069212"
+    },
+    {
+      "id": "bi87l9a8",
+      "corpus": "cantohok",
+      "line": "bi87l9a8"
+    },
+    {
+      "id": "42sl41au",
+      "corpus": "cantohok",
+      "line": "s85kfkkx"
+    },
+    {
+      "id": "eqaw7scg",
+      "corpus": "cantohok",
+      "line": "gzn6xqul"
+    }
+  ]
 }

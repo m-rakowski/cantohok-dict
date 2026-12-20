@@ -1,37 +1,32 @@
 {
   "id": "3zufhdxl",
   "partOfSpeech": "verb",
+  "meaning": "to kill someone, to bump off",
   "english": [
     {
       "id": "8domx9wb",
-      "word": "bump off",
-      "meaning": "to kill someone, to bump off",
-      "register": "slang",
-      "note": "slang, as in crime talk. The neutral word for \"kill\" is [殺 saat3](swdpldgi)",
-      "exampleSentences": [
-        {
-          "id": "2zlvegjh",
-          "corpus": "cantohok",
-          "line": "2zlvegjh"
-        }
-      ]
+      "word": "bump off"
     },
     {
       "id": "ykcz6xmc",
-      "word": "kill",
-      "meaning": "to kill someone, to bump off",
-      "register": "slang",
-      "note": "slang, as in crime talk. The neutral word for \"kill\" is [殺 saat3](swdpldgi)",
-      "exampleSentences": [
-        {
-          "id": "29znj22z",
-          "corpus": "cantohok",
-          "line": "29znj22z"
-        }
-      ]
+      "word": "kill"
     }
   ],
   "traditional": "做低",
   "jyutping": "zou6 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang, as in crime talk. The neutral word for \"kill\" is [殺 saat3](swdpldgi)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2zlvegjh",
+      "corpus": "cantohok",
+      "line": "2zlvegjh"
+    },
+    {
+      "id": "29znj22z",
+      "corpus": "cantohok",
+      "line": "29znj22z"
+    }
+  ]
 }

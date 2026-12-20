@@ -1,35 +1,31 @@
 {
   "id": "f8sbetsv",
   "partOfSpeech": "verb",
+  "meaning": "to illuminate, make a place bright",
   "english": [
     {
       "id": "vb6tw8ue",
-      "word": "light",
-      "meaning": "to illuminate, make a place bright",
-      "note": "Careful: for switching on a lamp, say 開燈 hoi1 dang1",
-      "exampleSentences": [
-        {
-          "id": "90io6sbf",
-          "corpus": "cantohok",
-          "line": "90io6sbf"
-        }
-      ]
+      "word": "light"
     },
     {
       "id": "1kzwr30b",
-      "word": "light up",
-      "meaning": "to illuminate, make a place bright",
-      "note": "Careful: for switching on a lamp, say 開燈 hoi1 dang1",
-      "exampleSentences": [
-        {
-          "id": "ikc2ldlt",
-          "corpus": "cantohok",
-          "line": "ikc2ldlt"
-        }
-      ]
+      "word": "light up"
     }
   ],
   "traditional": "照亮",
   "jyutping": "ziu3 loeng6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for switching on a lamp, say 開燈 hoi1 dang1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "90io6sbf",
+      "corpus": "cantohok",
+      "line": "90io6sbf"
+    },
+    {
+      "id": "ikc2ldlt",
+      "corpus": "cantohok",
+      "line": "ikc2ldlt"
+    }
+  ]
 }

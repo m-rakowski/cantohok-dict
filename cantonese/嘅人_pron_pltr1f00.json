@@ -1,47 +1,47 @@
 {
   "id": "pltr1f00",
   "partOfSpeech": "pron",
+  "meaning": "the one who, whoever does something",
   "english": [
     {
       "id": "7rx7x95d",
-      "word": "whoever",
-      "meaning": "the one who, whoever does something",
-      "note": "Careful: the order is the reverse of English. The action comes first, then 嘅人 ge3 jan4. For \"no matter who\" see: [無論邊個 mou4 leon6 bin1 go3](fwk9psba)",
-      "exampleSentences": [
-        {
-          "id": "yslmgv7l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886051"
-        },
-        {
-          "id": "lc52cx8m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537435"
-        },
-        {
-          "id": "i0m8qpjj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39504269"
-        },
-        {
-          "id": "9em8863m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206265"
-        },
-        {
-          "id": "49pii9cy",
-          "corpus": "cantohok",
-          "line": "49pii9cy"
-        },
-        {
-          "id": "a7vp9sbi",
-          "corpus": "cantohok",
-          "line": "1w9gdecn"
-        }
-      ]
+      "word": "whoever"
     }
   ],
   "traditional": "嘅人",
   "jyutping": "ge3 jan4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "Careful: the order is the reverse of English. The action comes first, then 嘅人 ge3 jan4. For \"no matter who\" see: [無論邊個 mou4 leon6 bin1 go3](fwk9psba)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "yslmgv7l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886051"
+    },
+    {
+      "id": "lc52cx8m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537435"
+    },
+    {
+      "id": "i0m8qpjj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39504269"
+    },
+    {
+      "id": "9em8863m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206265"
+    },
+    {
+      "id": "49pii9cy",
+      "corpus": "cantohok",
+      "line": "49pii9cy"
+    },
+    {
+      "id": "a7vp9sbi",
+      "corpus": "cantohok",
+      "line": "1w9gdecn"
+    }
+  ]
 }

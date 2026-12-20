@@ -1,58 +1,55 @@
 {
   "id": "elvh0vqe",
   "partOfSpeech": "verb",
+  "meaning": "to sense or become aware of",
   "english": [
     {
       "id": "8lcn7tmd",
-      "word": "intuit",
-      "meaning": "to sense or become aware of",
-      "exampleSentences": [
-        {
-          "id": "timg7lun",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041164"
-        },
-        {
-          "id": "quztjuha",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38939797"
-        },
-        {
-          "id": "l0wsylhx",
-          "corpus": "cantohok",
-          "line": "l0wsylhx"
-        }
-      ]
+      "word": "intuit"
     },
     {
       "id": "ho2o253h",
-      "word": "perceive",
-      "meaning": "to sense or become aware of",
-      "exampleSentences": [
-        {
-          "id": "909lrzav",
-          "corpus": "cantohok",
-          "line": "909lrzav"
-        },
-        {
-          "id": "3m0ss914",
-          "corpus": "cantohok",
-          "line": "u7pkvm6o"
-        },
-        {
-          "id": "wvyri84g",
-          "corpus": "cantohok",
-          "line": "ykou3qaq"
-        },
-        {
-          "id": "nqugiawc",
-          "corpus": "cantohok",
-          "line": "hxnhu7s6"
-        }
-      ]
+      "word": "perceive"
     }
   ],
   "traditional": "感覺到",
   "jyutping": "gam2 gok3 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "timg7lun",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041164"
+    },
+    {
+      "id": "quztjuha",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38939797"
+    },
+    {
+      "id": "l0wsylhx",
+      "corpus": "cantohok",
+      "line": "l0wsylhx"
+    },
+    {
+      "id": "909lrzav",
+      "corpus": "cantohok",
+      "line": "909lrzav"
+    },
+    {
+      "id": "3m0ss914",
+      "corpus": "cantohok",
+      "line": "u7pkvm6o"
+    },
+    {
+      "id": "wvyri84g",
+      "corpus": "cantohok",
+      "line": "ykou3qaq"
+    },
+    {
+      "id": "nqugiawc",
+      "corpus": "cantohok",
+      "line": "hxnhu7s6"
+    }
+  ]
 }

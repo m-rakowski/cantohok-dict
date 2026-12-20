@@ -1,54 +1,49 @@
 {
   "id": "tjqah8e4",
   "partOfSpeech": "noun",
+  "meaning": "written text of a play or film",
   "english": [
     {
       "id": "mv5jzpsj",
-      "word": "script",
-      "meaning": "written text of a play or film",
-      "exampleSentences": [
-        {
-          "id": "cdkkqx13",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925029"
-        },
-        {
-          "id": "jl1rfsmk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018222"
-        },
-        {
-          "id": "bysfeaji",
-          "corpus": "cantohok",
-          "line": "bysfeaji"
-        },
-        {
-          "id": "5f1lyg6c",
-          "corpus": "cantohok",
-          "line": "sqeofm8r"
-        }
-      ]
+      "word": "script"
     },
     {
       "id": "5v269y6g",
-      "word": "screenplay",
-      "meaning": "written text of a play or film",
-      "exampleSentences": [
-        {
-          "id": "1eoz4c1c",
-          "corpus": "cantohok",
-          "line": "1eoz4c1c"
-        }
-      ]
+      "word": "screenplay"
     },
     {
       "id": "cnyz6f9a",
-      "word": "play script",
-      "meaning": "written text of a play or film",
-      "exampleSentences": []
+      "word": "play script"
     }
   ],
   "traditional": "劇本",
   "jyutping": "kek6 bun2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cdkkqx13",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925029"
+    },
+    {
+      "id": "jl1rfsmk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018222"
+    },
+    {
+      "id": "bysfeaji",
+      "corpus": "cantohok",
+      "line": "bysfeaji"
+    },
+    {
+      "id": "5f1lyg6c",
+      "corpus": "cantohok",
+      "line": "sqeofm8r"
+    },
+    {
+      "id": "1eoz4c1c",
+      "corpus": "cantohok",
+      "line": "1eoz4c1c"
+    }
+  ]
 }

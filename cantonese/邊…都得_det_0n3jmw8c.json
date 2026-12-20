@@ -1,27 +1,27 @@
 {
   "id": "0n3jmw8c",
   "partOfSpeech": "det",
+  "meaning": "either one is fine",
   "english": [
     {
       "id": "bv4yiudr",
-      "word": "either",
-      "meaning": "either one is fine",
-      "note": "the gap after 邊 takes a classifier, eg. 個 go3 for many things. With more than two choices it means \"any one is fine\"",
-      "exampleSentences": [
-        {
-          "id": "27grz4xr",
-          "corpus": "cantohok",
-          "line": "27grz4xr"
-        },
-        {
-          "id": "w2smksp2",
-          "corpus": "cantohok",
-          "line": "9lgs17pz"
-        }
-      ]
+      "word": "either"
     }
   ],
   "traditional": "邊…都得",
   "jyutping": "bin1 … dou1 dak1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the gap after 邊 takes a classifier, eg. 個 go3 for many things. With more than two choices it means \"any one is fine\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "27grz4xr",
+      "corpus": "cantohok",
+      "line": "27grz4xr"
+    },
+    {
+      "id": "w2smksp2",
+      "corpus": "cantohok",
+      "line": "9lgs17pz"
+    }
+  ]
 }

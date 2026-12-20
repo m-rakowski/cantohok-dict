@@ -1,46 +1,42 @@
 {
   "id": "ekdjgzst",
   "partOfSpeech": "verb",
+  "meaning": "to insult or humiliate someone",
   "english": [
     {
       "id": "cu90yf74",
-      "word": "insult",
-      "meaning": "to insult or humiliate someone",
-      "note": "rather formal. The person goes right after it: 唔好侮辱我 m4 hou2 mou5 juk6 ngo5 \"don't insult me\"",
-      "exampleSentences": [
-        {
-          "id": "76ji7y82",
-          "corpus": "tatoeba",
-          "line": "5795825"
-        },
-        {
-          "id": "3l9jxqm0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205951"
-        },
-        {
-          "id": "4ljjkuwa",
-          "corpus": "cantohok",
-          "line": "4ljjkuwa"
-        }
-      ]
+      "word": "insult"
     },
     {
       "id": "h91yqsiy",
-      "word": "humiliate",
-      "meaning": "to insult or humiliate someone",
-      "register": "written",
-      "note": "rather formal. The person goes right after it: 唔好侮辱我 m4 hou2 mou5 juk6 ngo5 \"don't insult me\"",
-      "exampleSentences": [
-        {
-          "id": "0hhme84k",
-          "corpus": "cantohok",
-          "line": "0hhme84k"
-        }
-      ]
+      "word": "humiliate"
     }
   ],
   "traditional": "侮辱",
   "jyutping": "mou5 juk6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "rather formal. The person goes right after it: 唔好侮辱我 m4 hou2 mou5 juk6 ngo5 \"don't insult me\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "76ji7y82",
+      "corpus": "tatoeba",
+      "line": "5795825"
+    },
+    {
+      "id": "3l9jxqm0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205951"
+    },
+    {
+      "id": "4ljjkuwa",
+      "corpus": "cantohok",
+      "line": "4ljjkuwa"
+    },
+    {
+      "id": "0hhme84k",
+      "corpus": "cantohok",
+      "line": "0hhme84k"
+    }
+  ]
 }

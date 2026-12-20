@@ -1,49 +1,46 @@
 {
   "id": "gu7ggdsq",
   "partOfSpeech": "adj",
+  "meaning": "kind-hearted, well-meaning",
   "english": [
     {
       "id": "8w342y0u",
-      "word": "kind",
-      "meaning": "kind-hearted, well-meaning",
-      "note": "a kind person is [好心人 hou2 sam1 jan4](n4c50l8n)",
-      "exampleSentences": [
-        {
-          "id": "nnebbn77",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206413"
-        },
-        {
-          "id": "alqoevvk",
-          "corpus": "cantohok",
-          "line": "alqoevvk"
-        },
-        {
-          "id": "rmck30ic",
-          "corpus": "cantohok",
-          "line": "rmck30ic"
-        },
-        {
-          "id": "m9gelilb",
-          "corpus": "cantohok",
-          "line": "m9gelilb"
-        },
-        {
-          "id": "p3r0cyyo",
-          "corpus": "cantohok",
-          "line": "1fg3m2pq"
-        }
-      ]
+      "word": "kind"
     },
     {
       "id": "k1e4mxii",
-      "word": "kind-hearted",
-      "meaning": "kind-hearted, well-meaning",
-      "note": "a kind person is [好心人 hou2 sam1 jan4](n4c50l8n)",
-      "exampleSentences": []
+      "word": "kind-hearted"
     }
   ],
   "traditional": "好心",
   "jyutping": "hou2 sam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a kind person is [好心人 hou2 sam1 jan4](n4c50l8n)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "nnebbn77",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206413"
+    },
+    {
+      "id": "alqoevvk",
+      "corpus": "cantohok",
+      "line": "alqoevvk"
+    },
+    {
+      "id": "rmck30ic",
+      "corpus": "cantohok",
+      "line": "rmck30ic"
+    },
+    {
+      "id": "m9gelilb",
+      "corpus": "cantohok",
+      "line": "m9gelilb"
+    },
+    {
+      "id": "p3r0cyyo",
+      "corpus": "cantohok",
+      "line": "1fg3m2pq"
+    }
+  ]
 }

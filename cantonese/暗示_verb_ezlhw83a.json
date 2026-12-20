@@ -1,26 +1,26 @@
 {
   "id": "ezlhw83a",
   "partOfSpeech": "verb",
+  "meaning": "hint, suggest without saying directly",
   "english": [
     {
       "id": "tjkyd5j3",
-      "word": "imply",
-      "meaning": "hint, suggest without saying directly",
-      "exampleSentences": [
-        {
-          "id": "w2i0yozi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272465"
-        },
-        {
-          "id": "4d2h6sw0",
-          "corpus": "cantohok",
-          "line": "4d2h6sw0"
-        }
-      ]
+      "word": "imply"
     }
   ],
   "traditional": "暗示",
   "jyutping": "am3 si6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w2i0yozi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272465"
+    },
+    {
+      "id": "4d2h6sw0",
+      "corpus": "cantohok",
+      "line": "4d2h6sw0"
+    }
+  ]
 }

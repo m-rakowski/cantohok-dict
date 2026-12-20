@@ -1,47 +1,47 @@
 {
   "id": "cm743sfq",
   "partOfSpeech": "conj",
+  "meaning": "particle linking a describing clause to a noun",
   "english": [
     {
       "id": "le8ljgxo",
-      "word": "that",
-      "meaning": "particle linking a describing clause to a noun",
-      "note": "the describing part comes first and the noun last, the reverse of English: 我買嘅書 ngo5 maai5 ge3 syu1 \"the book that I bought\". Careful: not for \"that\" after think or say, or for pointing, which is 嗰 go2.",
-      "exampleSentences": [
-        {
-          "id": "pwmtvubd",
-          "corpus": "cantohok",
-          "line": "pwmtvubd"
-        },
-        {
-          "id": "44vlxhng",
-          "corpus": "cantohok",
-          "line": "rue684iw"
-        },
-        {
-          "id": "hwkw1jjp",
-          "corpus": "cantohok",
-          "line": "6bb37pj1"
-        },
-        {
-          "id": "3nhymgd9",
-          "corpus": "hambaanglaang",
-          "line": "00235#0066"
-        },
-        {
-          "id": "7rg52i1z",
-          "corpus": "cantohok",
-          "line": "j96a4r53"
-        },
-        {
-          "id": "vg9m1b54",
-          "corpus": "cantohok",
-          "line": "918tivly"
-        }
-      ]
+      "word": "that"
     }
   ],
   "traditional": "嘅",
   "jyutping": "ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the describing part comes first and the noun last, the reverse of English: 我買嘅書 ngo5 maai5 ge3 syu1 \"the book that I bought\". Careful: not for \"that\" after think or say, or for pointing, which is 嗰 go2.",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "pwmtvubd",
+      "corpus": "cantohok",
+      "line": "pwmtvubd"
+    },
+    {
+      "id": "44vlxhng",
+      "corpus": "cantohok",
+      "line": "rue684iw"
+    },
+    {
+      "id": "hwkw1jjp",
+      "corpus": "cantohok",
+      "line": "6bb37pj1"
+    },
+    {
+      "id": "3nhymgd9",
+      "corpus": "hambaanglaang",
+      "line": "00235#0066"
+    },
+    {
+      "id": "7rg52i1z",
+      "corpus": "cantohok",
+      "line": "j96a4r53"
+    },
+    {
+      "id": "vg9m1b54",
+      "corpus": "cantohok",
+      "line": "918tivly"
+    }
+  ]
 }

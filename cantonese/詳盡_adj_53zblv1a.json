@@ -1,36 +1,32 @@
 {
   "id": "53zblv1a",
   "partOfSpeech": "adj",
+  "meaning": "thorough and full of detail",
   "english": [
     {
       "id": "lr8vxwjv",
-      "word": "detailed",
-      "meaning": "thorough and full of detail",
-      "register": "written",
-      "note": "written and formal. In speech, \"detailed\" is usually [詳細 coeng4 sai3](6qgsxmqj)",
-      "exampleSentences": [
-        {
-          "id": "bodl34qd",
-          "corpus": "cantohok",
-          "line": "bodl34qd"
-        }
-      ]
+      "word": "detailed"
     },
     {
       "id": "4girm0ly",
-      "word": "comprehensive",
-      "meaning": "thorough and full of detail",
-      "note": "written and formal. In speech, \"detailed\" is usually [詳細 coeng4 sai3](6qgsxmqj)",
-      "exampleSentences": [
-        {
-          "id": "3rd8ogko",
-          "corpus": "cantohok",
-          "line": "3rd8ogko"
-        }
-      ]
+      "word": "comprehensive"
     }
   ],
   "traditional": "詳盡",
   "jyutping": "coeng4 zeon6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal. In speech, \"detailed\" is usually [詳細 coeng4 sai3](6qgsxmqj)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bodl34qd",
+      "corpus": "cantohok",
+      "line": "bodl34qd"
+    },
+    {
+      "id": "3rd8ogko",
+      "corpus": "cantohok",
+      "line": "3rd8ogko"
+    }
+  ]
 }

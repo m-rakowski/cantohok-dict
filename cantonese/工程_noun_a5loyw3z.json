@@ -1,31 +1,31 @@
 {
   "id": "a5loyw3z",
   "partOfSpeech": "noun",
+  "meaning": "engineering as a technical field",
   "english": [
     {
       "id": "xv4pz5ux",
-      "word": "engineering",
-      "meaning": "engineering as a technical field",
-      "exampleSentences": [
-        {
-          "id": "28kkocbz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071734"
-        },
-        {
-          "id": "3wtvcmfn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924916"
-        },
-        {
-          "id": "98ytk7ya",
-          "corpus": "cantohok",
-          "line": "98ytk7ya"
-        }
-      ]
+      "word": "engineering"
     }
   ],
   "traditional": "工程",
   "jyutping": "gung1 cing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "28kkocbz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071734"
+    },
+    {
+      "id": "3wtvcmfn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924916"
+    },
+    {
+      "id": "98ytk7ya",
+      "corpus": "cantohok",
+      "line": "98ytk7ya"
+    }
+  ]
 }

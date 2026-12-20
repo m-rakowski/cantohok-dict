@@ -1,33 +1,33 @@
 {
   "id": "2rq6hx3f",
   "partOfSpeech": "noun",
+  "meaning": "the time when night begins",
   "english": [
     {
       "id": "z4ztvfx8",
-      "word": "nightfall",
-      "meaning": "the time when night begins",
-      "register": "written",
-      "note": "written style. In speech, usually 天黑 tin1 hak1 \"get dark\"",
-      "exampleSentences": [
-        {
-          "id": "l36vrfny",
-          "corpus": "cantohok",
-          "line": "l36vrfny"
-        },
-        {
-          "id": "keojjoc2",
-          "corpus": "tatoeba",
-          "line": "9541335"
-        },
-        {
-          "id": "a3wfcriw",
-          "corpus": "hambaanglaang",
-          "line": "00248p#0030"
-        }
-      ]
+      "word": "nightfall"
     }
   ],
   "traditional": "入夜",
   "jyutping": "jap6 je6",
-  "cantonesePartOfSpeech": "time word"
+  "register": "written",
+  "note": "written style. In speech, usually 天黑 tin1 hak1 \"get dark\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "l36vrfny",
+      "corpus": "cantohok",
+      "line": "l36vrfny"
+    },
+    {
+      "id": "keojjoc2",
+      "corpus": "tatoeba",
+      "line": "9541335"
+    },
+    {
+      "id": "a3wfcriw",
+      "corpus": "hambaanglaang",
+      "line": "00248p#0030"
+    }
+  ]
 }

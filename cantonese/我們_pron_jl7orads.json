@@ -1,33 +1,33 @@
 {
   "id": "jl7orads",
   "partOfSpeech": "pron",
+  "meaning": "first person plural pronoun",
   "english": [
     {
       "id": "990vki1p",
-      "word": "we",
-      "meaning": "first person plural pronoun",
-      "register": "written",
-      "note": "written and formal; in speech, say [我哋 ngo5 dei6](tw0ub4wp)",
-      "exampleSentences": [
-        {
-          "id": "sw0itzx0",
-          "corpus": "cantohok",
-          "line": "sw0itzx0"
-        },
-        {
-          "id": "7xpvfidq",
-          "corpus": "tatoeba",
-          "line": "1069481"
-        },
-        {
-          "id": "jw5y2a9i",
-          "corpus": "tatoeba",
-          "line": "1530720"
-        }
-      ]
+      "word": "we"
     }
   ],
   "traditional": "我們",
   "jyutping": "ngo5 mun4",
-  "cantonesePartOfSpeech": "pronoun"
+  "register": "written",
+  "note": "written and formal; in speech, say [我哋 ngo5 dei6](tw0ub4wp)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "sw0itzx0",
+      "corpus": "cantohok",
+      "line": "sw0itzx0"
+    },
+    {
+      "id": "7xpvfidq",
+      "corpus": "tatoeba",
+      "line": "1069481"
+    },
+    {
+      "id": "jw5y2a9i",
+      "corpus": "tatoeba",
+      "line": "1530720"
+    }
+  ]
 }

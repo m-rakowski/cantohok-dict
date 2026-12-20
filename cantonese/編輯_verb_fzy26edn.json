@@ -1,51 +1,51 @@
 {
   "id": "fzy26edn",
   "partOfSpeech": "verb",
+  "meaning": "revise text or content",
   "english": [
     {
       "id": "okdsboa0",
-      "word": "edit",
-      "meaning": "revise text or content",
-      "exampleSentences": [
-        {
-          "id": "dt5ik522",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37012323"
-        },
-        {
-          "id": "utoki2h9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39502967"
-        },
-        {
-          "id": "48if28q1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504868"
-        },
-        {
-          "id": "uys06v1b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212082"
-        },
-        {
-          "id": "o71ymdlf",
-          "corpus": "cantohok",
-          "line": "o71ymdlf"
-        },
-        {
-          "id": "tbnid3ym",
-          "corpus": "cantohok",
-          "line": "wurb4f7d"
-        },
-        {
-          "id": "ppxqldo7",
-          "corpus": "cantohok",
-          "line": "aanzz3se"
-        }
-      ]
+      "word": "edit"
     }
   ],
   "traditional": "編輯",
   "jyutping": "pin1 cap1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "dt5ik522",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37012323"
+    },
+    {
+      "id": "utoki2h9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39502967"
+    },
+    {
+      "id": "48if28q1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504868"
+    },
+    {
+      "id": "uys06v1b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212082"
+    },
+    {
+      "id": "o71ymdlf",
+      "corpus": "cantohok",
+      "line": "o71ymdlf"
+    },
+    {
+      "id": "tbnid3ym",
+      "corpus": "cantohok",
+      "line": "wurb4f7d"
+    },
+    {
+      "id": "ppxqldo7",
+      "corpus": "cantohok",
+      "line": "aanzz3se"
+    }
+  ]
 }

@@ -1,50 +1,46 @@
 {
   "id": "4ejzwqfo",
   "partOfSpeech": "adj",
+  "meaning": "gentle and tender in manner or touch",
   "english": [
     {
       "id": "p6q4effz",
-      "word": "gentle",
-      "meaning": "gentle and tender in manner or touch",
-      "note": "describes a person, their voice or their touch. Careful: tender food is [腍 nam4](62c0rctp)",
-      "exampleSentences": [
-        {
-          "id": "ed6loihz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895807"
-        },
-        {
-          "id": "6mptnhf1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010981"
-        },
-        {
-          "id": "8x731bz8",
-          "corpus": "cantohok",
-          "line": "8x731bz8"
-        }
-      ]
+      "word": "gentle"
     },
     {
       "id": "rttnxp0v",
-      "word": "tender",
-      "meaning": "gentle and tender in manner or touch",
-      "note": "describes a person, their voice or their touch. Careful: tender food is [腍 nam4](62c0rctp)",
-      "exampleSentences": [
-        {
-          "id": "l5512kfh",
-          "corpus": "cantohok",
-          "line": "l5512kfh"
-        },
-        {
-          "id": "a31vwfej",
-          "corpus": "cantohok",
-          "line": "8ui89z9i"
-        }
-      ]
+      "word": "tender"
     }
   ],
   "traditional": "溫柔",
   "jyutping": "wan1 jau4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "describes a person, their voice or their touch. Careful: tender food is [腍 nam4](62c0rctp)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ed6loihz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895807"
+    },
+    {
+      "id": "6mptnhf1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010981"
+    },
+    {
+      "id": "8x731bz8",
+      "corpus": "cantohok",
+      "line": "8x731bz8"
+    },
+    {
+      "id": "l5512kfh",
+      "corpus": "cantohok",
+      "line": "l5512kfh"
+    },
+    {
+      "id": "a31vwfej",
+      "corpus": "cantohok",
+      "line": "8ui89z9i"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "hyb9c0e6",
   "partOfSpeech": "noun",
+  "meaning": "a drop or decrease",
   "english": [
     {
       "id": "nd5htefw",
-      "word": "fall",
-      "meaning": "a drop or decrease",
-      "exampleSentences": [
-        {
-          "id": "lp0hzrnh",
-          "corpus": "cantohok",
-          "line": "lp0hzrnh"
-        }
-      ]
+      "word": "fall"
     },
     {
       "id": "zluj48kv",
-      "word": "decline",
-      "meaning": "a drop or decrease",
-      "exampleSentences": [
-        {
-          "id": "9n6rzu4w",
-          "corpus": "cantohok",
-          "line": "04kpla82"
-        },
-        {
-          "id": "mm1bsq05",
-          "corpus": "cantohok",
-          "line": "mm1bsq05"
-        }
-      ]
+      "word": "decline"
     }
   ],
   "traditional": "下降",
   "jyutping": "haa6 gong3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "lp0hzrnh",
+      "corpus": "cantohok",
+      "line": "lp0hzrnh"
+    },
+    {
+      "id": "9n6rzu4w",
+      "corpus": "cantohok",
+      "line": "04kpla82"
+    },
+    {
+      "id": "mm1bsq05",
+      "corpus": "cantohok",
+      "line": "mm1bsq05"
+    }
+  ]
 }

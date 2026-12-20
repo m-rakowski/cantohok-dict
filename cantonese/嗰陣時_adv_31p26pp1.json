@@ -1,55 +1,51 @@
 {
   "id": "31p26pp1",
   "partOfSpeech": "adv",
+  "meaning": "at that time, back then",
   "english": [
     {
       "id": "ggigw20t",
-      "word": "whilst",
-      "meaning": "at that time, back then",
-      "note": "Careful: not \"then\" meaning \"next\", which is 跟住 gan1 zyu6. Also shortened to 嗰陣 go2 zan6.",
-      "exampleSentences": [
-        {
-          "id": "11ox22nt",
-          "corpus": "hkcancor",
-          "line": "ec520ae934f9bf4d"
-        }
-      ]
+      "word": "whilst"
     },
     {
       "id": "3ynd48dk",
-      "word": "then",
-      "meaning": "at that time, back then",
-      "note": "Careful: not \"then\" meaning \"next\", which is 跟住 gan1 zyu6. Also shortened to 嗰陣 go2 zan6.",
-      "exampleSentences": [
-        {
-          "id": "mx1cddto",
-          "corpus": "tatoeba",
-          "line": "523973"
-        },
-        {
-          "id": "734enfaz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765824"
-        },
-        {
-          "id": "icvriozt",
-          "corpus": "hkcancor",
-          "line": "9da785858ef0fb26"
-        },
-        {
-          "id": "wlhcwf7h",
-          "corpus": "hkcancor",
-          "line": "c89f2d5799caba01"
-        },
-        {
-          "id": "k4a10340",
-          "corpus": "cantohok",
-          "line": "k4a10340"
-        }
-      ]
+      "word": "then"
     }
   ],
   "traditional": "嗰陣時",
   "jyutping": "go2 zan6 si4",
-  "cantonesePartOfSpeech": "time word"
+  "note": "Careful: not \"then\" meaning \"next\", which is 跟住 gan1 zyu6. Also shortened to 嗰陣 go2 zan6.",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "11ox22nt",
+      "corpus": "hkcancor",
+      "line": "ec520ae934f9bf4d"
+    },
+    {
+      "id": "mx1cddto",
+      "corpus": "tatoeba",
+      "line": "523973"
+    },
+    {
+      "id": "734enfaz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765824"
+    },
+    {
+      "id": "icvriozt",
+      "corpus": "hkcancor",
+      "line": "9da785858ef0fb26"
+    },
+    {
+      "id": "wlhcwf7h",
+      "corpus": "hkcancor",
+      "line": "c89f2d5799caba01"
+    },
+    {
+      "id": "k4a10340",
+      "corpus": "cantohok",
+      "line": "k4a10340"
+    }
+  ]
 }

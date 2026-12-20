@@ -1,63 +1,60 @@
 {
   "id": "4cb18qxm",
   "partOfSpeech": "noun",
+  "meaning": "historical period",
   "english": [
     {
       "id": "hn1cl84q",
-      "word": "era",
-      "meaning": "historical period",
-      "exampleSentences": [
-        {
-          "id": "c7qxnzx2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069160"
-        },
-        {
-          "id": "8ox3vcgs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504864"
-        },
-        {
-          "id": "jy4pqo0o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880776"
-        },
-        {
-          "id": "f8rdxwbv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39210228"
-        },
-        {
-          "id": "dpfcywnw",
-          "corpus": "cantohok",
-          "line": "dpfcywnw"
-        }
-      ]
+      "word": "era"
     },
     {
       "id": "1ez3fz4h",
-      "word": "age",
-      "meaning": "historical period",
-      "exampleSentences": [
-        {
-          "id": "wp97ki4k",
-          "corpus": "tatoeba",
-          "line": "4646174"
-        },
-        {
-          "id": "nduce8d8",
-          "corpus": "cantohok",
-          "line": "nduce8d8"
-        },
-        {
-          "id": "7z0tgup2",
-          "corpus": "cantohok",
-          "line": "6ntwdgd3"
-        }
-      ]
+      "word": "age"
     }
   ],
   "traditional": "時代",
   "jyutping": "si4 doi6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c7qxnzx2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069160"
+    },
+    {
+      "id": "8ox3vcgs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504864"
+    },
+    {
+      "id": "jy4pqo0o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880776"
+    },
+    {
+      "id": "f8rdxwbv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39210228"
+    },
+    {
+      "id": "dpfcywnw",
+      "corpus": "cantohok",
+      "line": "dpfcywnw"
+    },
+    {
+      "id": "wp97ki4k",
+      "corpus": "tatoeba",
+      "line": "4646174"
+    },
+    {
+      "id": "nduce8d8",
+      "corpus": "cantohok",
+      "line": "nduce8d8"
+    },
+    {
+      "id": "7z0tgup2",
+      "corpus": "cantohok",
+      "line": "6ntwdgd3"
+    }
+  ]
 }

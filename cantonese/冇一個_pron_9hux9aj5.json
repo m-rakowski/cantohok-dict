@@ -1,42 +1,42 @@
 {
   "id": "9hux9aj5",
   "partOfSpeech": "pron",
+  "meaning": "not a single one",
   "english": [
     {
       "id": "4j8g24w1",
-      "word": "none",
-      "meaning": "not a single one",
-      "note": "the noun can go right after: 冇一個人 mou5 jat1 go3 jan4 \"not a single person\". 個 go3 changes to match the noun's classifier",
-      "exampleSentences": [
-        {
-          "id": "f19a9sqe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33090764"
-        },
-        {
-          "id": "2mjtqbao",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449789"
-        },
-        {
-          "id": "qbbgv06o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145244"
-        },
-        {
-          "id": "1oqb1g9r",
-          "corpus": "cantohok",
-          "line": "1oqb1g9r"
-        },
-        {
-          "id": "fke78v00",
-          "corpus": "tatoeba",
-          "line": "5946696"
-        }
-      ]
+      "word": "none"
     }
   ],
   "traditional": "冇一個",
   "jyutping": "mou5 jat1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "the noun can go right after: 冇一個人 mou5 jat1 go3 jan4 \"not a single person\". 個 go3 changes to match the noun's classifier",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "f19a9sqe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33090764"
+    },
+    {
+      "id": "2mjtqbao",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449789"
+    },
+    {
+      "id": "qbbgv06o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145244"
+    },
+    {
+      "id": "1oqb1g9r",
+      "corpus": "cantohok",
+      "line": "1oqb1g9r"
+    },
+    {
+      "id": "fke78v00",
+      "corpus": "tatoeba",
+      "line": "5946696"
+    }
+  ]
 }

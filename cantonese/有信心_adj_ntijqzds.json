@@ -1,55 +1,51 @@
 {
   "id": "ntijqzds",
   "partOfSpeech": "adj",
+  "meaning": "sure of oneself or of success",
   "english": [
     {
       "id": "bn9iaxkr",
-      "word": "confident",
-      "meaning": "sure of oneself or of success",
-      "note": "eg. 佢好有信心 keoi5 hou2 jau5 seon3 sam1 \"he's very confident\". Opposite: 冇信心 mou5 seon3 sam1. See also: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\"",
-      "exampleSentences": [
-        {
-          "id": "j1bg5ruh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38914502"
-        },
-        {
-          "id": "6ken8aup",
-          "corpus": "cantohok",
-          "line": "6ken8aup"
-        },
-        {
-          "id": "xpercvxh",
-          "corpus": "cantohok",
-          "line": "jejg90tk"
-        },
-        {
-          "id": "nzheg5y6",
-          "corpus": "tatoeba",
-          "line": "422989"
-        },
-        {
-          "id": "w3luottb",
-          "corpus": "cantohok",
-          "line": "x4wiqzw3"
-        }
-      ]
+      "word": "confident"
     },
     {
       "id": "d3czuurc",
-      "word": "self-confident",
-      "meaning": "sure of oneself or of success",
-      "note": "eg. 佢好有信心 keoi5 hou2 jau5 seon3 sam1 \"he's very confident\". Opposite: 冇信心 mou5 seon3 sam1. See also: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\"",
-      "exampleSentences": [
-        {
-          "id": "9p8db1me",
-          "corpus": "cantohok",
-          "line": "jftiz5oy"
-        }
-      ]
+      "word": "self-confident"
     }
   ],
   "traditional": "有信心",
   "jyutping": "jau5 seon3 sam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 佢好有信心 keoi5 hou2 jau5 seon3 sam1 \"he's very confident\". Opposite: 冇信心 mou5 seon3 sam1. See also: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "j1bg5ruh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38914502"
+    },
+    {
+      "id": "6ken8aup",
+      "corpus": "cantohok",
+      "line": "6ken8aup"
+    },
+    {
+      "id": "xpercvxh",
+      "corpus": "cantohok",
+      "line": "jejg90tk"
+    },
+    {
+      "id": "nzheg5y6",
+      "corpus": "tatoeba",
+      "line": "422989"
+    },
+    {
+      "id": "w3luottb",
+      "corpus": "cantohok",
+      "line": "x4wiqzw3"
+    },
+    {
+      "id": "9p8db1me",
+      "corpus": "cantohok",
+      "line": "jftiz5oy"
+    }
+  ]
 }

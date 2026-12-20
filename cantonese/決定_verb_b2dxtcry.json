@@ -1,60 +1,56 @@
 {
   "id": "b2dxtcry",
   "partOfSpeech": "verb",
+  "meaning": "make up one's mind, settle a matter",
   "english": [
     {
       "id": "kie1k84h",
-      "word": "decide",
-      "meaning": "make up one's mind, settle a matter",
-      "note": "what you decide to do goes right after: 我決定唔去 ngo5 kyut3 ding6 m4 heoi3 \"I decided not to go\". \"Have you decided?\" is 你決定咗未呀 nei5 kyut3 ding6 zo2 mei6 aa3",
-      "exampleSentences": [
-        {
-          "id": "pld3r9xq",
-          "corpus": "tatoeba",
-          "line": "5761248"
-        },
-        {
-          "id": "dhdjlfhx",
-          "corpus": "tatoeba",
-          "line": "4534016"
-        },
-        {
-          "id": "5puu35hf",
-          "corpus": "tatoeba",
-          "line": "4534094"
-        },
-        {
-          "id": "xj7paflx",
-          "corpus": "tatoeba",
-          "line": "389515"
-        },
-        {
-          "id": "1qc121lh",
-          "corpus": "tatoeba",
-          "line": "5761382"
-        },
-        {
-          "id": "e4hq0qgl",
-          "corpus": "cantohok",
-          "line": "e4hq0qgl"
-        }
-      ]
+      "word": "decide"
     },
     {
       "id": "mhx4mcoq",
-      "word": "determine",
-      "meaning": "make up one's mind, settle a matter",
-      "note": "what you decide to do goes right after: 我決定唔去 ngo5 kyut3 ding6 m4 heoi3 \"I decided not to go\". \"Have you decided?\" is 你決定咗未呀 nei5 kyut3 ding6 zo2 mei6 aa3",
-      "exampleSentences": [
-        {
-          "id": "agfdxayh",
-          "corpus": "tatoeba",
-          "line": "554586"
-        }
-      ]
+      "word": "determine"
     }
   ],
   "traditional": "決定",
   "jyutping": "kyut3 ding6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what you decide to do goes right after: 我決定唔去 ngo5 kyut3 ding6 m4 heoi3 \"I decided not to go\". \"Have you decided?\" is 你決定咗未呀 nei5 kyut3 ding6 zo2 mei6 aa3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pld3r9xq",
+      "corpus": "tatoeba",
+      "line": "5761248"
+    },
+    {
+      "id": "dhdjlfhx",
+      "corpus": "tatoeba",
+      "line": "4534016"
+    },
+    {
+      "id": "5puu35hf",
+      "corpus": "tatoeba",
+      "line": "4534094"
+    },
+    {
+      "id": "xj7paflx",
+      "corpus": "tatoeba",
+      "line": "389515"
+    },
+    {
+      "id": "1qc121lh",
+      "corpus": "tatoeba",
+      "line": "5761382"
+    },
+    {
+      "id": "e4hq0qgl",
+      "corpus": "cantohok",
+      "line": "e4hq0qgl"
+    },
+    {
+      "id": "agfdxayh",
+      "corpus": "tatoeba",
+      "line": "554586"
+    }
+  ]
 }

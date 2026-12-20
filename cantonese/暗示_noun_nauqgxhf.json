@@ -1,32 +1,30 @@
 {
   "id": "nauqgxhf",
   "partOfSpeech": "noun",
+  "meaning": "indirect hint or allusion",
   "english": [
     {
       "id": "2diso9ok",
-      "word": "allusion",
-      "meaning": "indirect hint or allusion",
-      "exampleSentences": []
+      "word": "allusion"
     },
     {
       "id": "9g6riuzq",
-      "word": "hint",
-      "meaning": "indirect hint or allusion",
-      "exampleSentences": [
-        {
-          "id": "r8ewww0i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800152"
-        },
-        {
-          "id": "megartv2",
-          "corpus": "cantohok",
-          "line": "megartv2"
-        }
-      ]
+      "word": "hint"
     }
   ],
   "traditional": "暗示",
   "jyutping": "am3 si6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r8ewww0i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800152"
+    },
+    {
+      "id": "megartv2",
+      "corpus": "cantohok",
+      "line": "megartv2"
+    }
+  ]
 }

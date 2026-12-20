@@ -1,27 +1,27 @@
 {
   "id": "nt5to6k3",
   "partOfSpeech": "det",
+  "meaning": "a large number or amount of",
   "english": [
     {
       "id": "7ejoijyt",
-      "word": "a lot of",
-      "meaning": "a large number or amount of",
-      "note": "goes before the noun, for things you can count and things you can't. For \"have a lot of\", see: 有好多 jau5 hou2 do1",
-      "exampleSentences": [
-        {
-          "id": "5ecddno5",
-          "corpus": "hkcancor",
-          "line": "d65a808bea899f23"
-        },
-        {
-          "id": "cve3hxxd",
-          "corpus": "cantohok",
-          "line": "cve3hxxd"
-        }
-      ]
+      "word": "a lot of"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "goes before the noun, for things you can count and things you can't. For \"have a lot of\", see: 有好多 jau5 hou2 do1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "5ecddno5",
+      "corpus": "hkcancor",
+      "line": "d65a808bea899f23"
+    },
+    {
+      "id": "cve3hxxd",
+      "corpus": "cantohok",
+      "line": "cve3hxxd"
+    }
+  ]
 }

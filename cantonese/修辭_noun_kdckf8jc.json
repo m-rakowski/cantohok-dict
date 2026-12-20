@@ -1,33 +1,33 @@
 {
   "id": "kdckf8jc",
   "partOfSpeech": "noun",
+  "meaning": "art of using words effectively",
   "english": [
     {
       "id": "qdui6n0k",
-      "word": "rhetoric",
-      "meaning": "art of using words effectively",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "z8z2auxc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067753"
-        },
-        {
-          "id": "6cmbcrvd",
-          "corpus": "cantohok",
-          "line": "6cmbcrvd"
-        },
-        {
-          "id": "1dtb4vut",
-          "corpus": "cantohok",
-          "line": "lr3ox9t1"
-        }
-      ]
+      "word": "rhetoric"
     }
   ],
   "traditional": "修辭",
   "jyutping": "sau1 ci4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z8z2auxc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067753"
+    },
+    {
+      "id": "6cmbcrvd",
+      "corpus": "cantohok",
+      "line": "6cmbcrvd"
+    },
+    {
+      "id": "1dtb4vut",
+      "corpus": "cantohok",
+      "line": "lr3ox9t1"
+    }
+  ]
 }

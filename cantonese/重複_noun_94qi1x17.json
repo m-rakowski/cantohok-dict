@@ -1,33 +1,30 @@
 {
   "id": "94qi1x17",
   "partOfSpeech": "noun",
+  "meaning": "duplication or repetition, something occurring again",
   "english": [
     {
       "id": "mfwdcup6",
-      "word": "duplication",
-      "meaning": "duplication or repetition, something occurring again",
-      "exampleSentences": [
-        {
-          "id": "nws77g37",
-          "corpus": "cantohok",
-          "line": "nws77g37"
-        }
-      ]
+      "word": "duplication"
     },
     {
       "id": "kwug08hf",
-      "word": "repetition",
-      "meaning": "duplication or repetition, something occurring again",
-      "exampleSentences": [
-        {
-          "id": "gv7z7x5e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212142"
-        }
-      ]
+      "word": "repetition"
     }
   ],
   "traditional": "重複",
   "jyutping": "cung4 fuk1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nws77g37",
+      "corpus": "cantohok",
+      "line": "nws77g37"
+    },
+    {
+      "id": "gv7z7x5e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212142"
+    }
+  ]
 }

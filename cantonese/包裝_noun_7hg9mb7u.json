@@ -1,37 +1,37 @@
 {
   "id": "7hg9mb7u",
   "partOfSpeech": "noun",
+  "meaning": "wrapping, packaging",
   "english": [
     {
       "id": "os622ewg",
-      "word": "wrap",
-      "meaning": "wrapping, packaging",
-      "note": "wrapping paper is [包裝紙 baau1 zong1 zi2](uwvd2j6o)",
-      "exampleSentences": [
-        {
-          "id": "swt0bg5v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945443"
-        },
-        {
-          "id": "lo12j10w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925132"
-        },
-        {
-          "id": "peph4e6p",
-          "corpus": "cantohok",
-          "line": "peph4e6p"
-        },
-        {
-          "id": "bqgg70ih",
-          "corpus": "cantohok",
-          "line": "ygmgcvgj"
-        }
-      ]
+      "word": "wrap"
     }
   ],
   "traditional": "包裝",
   "jyutping": "baau1 zong1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "wrapping paper is [包裝紙 baau1 zong1 zi2](uwvd2j6o)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "swt0bg5v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945443"
+    },
+    {
+      "id": "lo12j10w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925132"
+    },
+    {
+      "id": "peph4e6p",
+      "corpus": "cantohok",
+      "line": "peph4e6p"
+    },
+    {
+      "id": "bqgg70ih",
+      "corpus": "cantohok",
+      "line": "ygmgcvgj"
+    }
+  ]
 }

@@ -1,34 +1,31 @@
 {
   "id": "zr9bz6sm",
   "partOfSpeech": "adj",
+  "meaning": "careless, not careful enough",
   "english": [
     {
       "id": "kd483ekn",
-      "word": "negligent",
-      "meaning": "careless, not careful enough",
-      "note": "opposite: [小心 siu2 sam1](bx0yexuh) \"careful\", also what you say to warn someone: \"watch out!\"",
-      "exampleSentences": []
+      "word": "negligent"
     },
     {
       "id": "6w8qtymd",
-      "word": "careless",
-      "meaning": "careless, not careful enough",
-      "note": "opposite: [小心 siu2 sam1](bx0yexuh) \"careful\", also what you say to warn someone: \"watch out!\"",
-      "exampleSentences": [
-        {
-          "id": "rixqxahj",
-          "corpus": "tatoeba",
-          "line": "417768"
-        },
-        {
-          "id": "800bu6rs",
-          "corpus": "cantohok",
-          "line": "800bu6rs"
-        }
-      ]
+      "word": "careless"
     }
   ],
   "traditional": "唔小心",
   "jyutping": "m4 siu2 sam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [小心 siu2 sam1](bx0yexuh) \"careful\", also what you say to warn someone: \"watch out!\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "rixqxahj",
+      "corpus": "tatoeba",
+      "line": "417768"
+    },
+    {
+      "id": "800bu6rs",
+      "corpus": "cantohok",
+      "line": "800bu6rs"
+    }
+  ]
 }

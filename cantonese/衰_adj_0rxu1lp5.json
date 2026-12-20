@@ -1,73 +1,65 @@
 {
   "id": "0rxu1lp5",
   "partOfSpeech": "adj",
+  "meaning": "mean, unkind (a person or behaviour)",
   "english": [
     {
       "id": "n9wimght",
-      "word": "nasty",
-      "meaning": "mean, unkind (a person or behaviour)",
-      "note": "eg. 好衰 hou2 seoi1 \"so mean\", which can also be said teasingly to friends. [衰人 seoi1 jan4](5fg366hv) \"nasty person\"",
-      "exampleSentences": [
-        {
-          "id": "k8d8huo6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206391"
-        },
-        {
-          "id": "rixuz9h1",
-          "corpus": "cantohok",
-          "line": "rixuz9h1"
-        }
-      ]
+      "word": "nasty"
     },
     {
       "id": "s4ccyojf",
-      "word": "mean",
-      "meaning": "mean, unkind (a person or behaviour)",
-      "note": "eg. 好衰 hou2 seoi1 \"so mean\", which can also be said teasingly to friends. [衰人 seoi1 jan4](5fg366hv) \"nasty person\"",
-      "exampleSentences": [
-        {
-          "id": "lgndpvrj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32353215"
-        },
-        {
-          "id": "o8is2f8m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39300165"
-        },
-        {
-          "id": "lh71qjmp",
-          "corpus": "cantohok",
-          "line": "lh71qjmp"
-        },
-        {
-          "id": "jn26n7m6",
-          "corpus": "hambaanglaang",
-          "line": "00040p#0040"
-        },
-        {
-          "id": "fqko6vsy",
-          "corpus": "cantohok",
-          "line": "fqko6vsy"
-        }
-      ]
+      "word": "mean"
     },
     {
       "id": "ecqblbjt",
-      "word": "unkind",
-      "meaning": "mean, unkind (a person or behaviour)",
-      "note": "eg. 好衰 hou2 seoi1 \"so mean\", which can also be said teasingly to friends. [衰人 seoi1 jan4](5fg366hv) \"nasty person\"",
-      "exampleSentences": [
-        {
-          "id": "m8v7mm9v",
-          "corpus": "cantohok",
-          "line": "m8v7mm9v"
-        }
-      ]
+      "word": "unkind"
     }
   ],
   "traditional": "衰",
   "jyutping": "seoi1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 好衰 hou2 seoi1 \"so mean\", which can also be said teasingly to friends. [衰人 seoi1 jan4](5fg366hv) \"nasty person\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "k8d8huo6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206391"
+    },
+    {
+      "id": "rixuz9h1",
+      "corpus": "cantohok",
+      "line": "rixuz9h1"
+    },
+    {
+      "id": "lgndpvrj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32353215"
+    },
+    {
+      "id": "o8is2f8m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39300165"
+    },
+    {
+      "id": "lh71qjmp",
+      "corpus": "cantohok",
+      "line": "lh71qjmp"
+    },
+    {
+      "id": "jn26n7m6",
+      "corpus": "hambaanglaang",
+      "line": "00040p#0040"
+    },
+    {
+      "id": "fqko6vsy",
+      "corpus": "cantohok",
+      "line": "fqko6vsy"
+    },
+    {
+      "id": "m8v7mm9v",
+      "corpus": "cantohok",
+      "line": "m8v7mm9v"
+    }
+  ]
 }

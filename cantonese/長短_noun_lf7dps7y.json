@@ -1,27 +1,27 @@
 {
   "id": "lf7dps7y",
   "partOfSpeech": "noun",
+  "meaning": "how long or short something is",
   "english": [
     {
       "id": "7xvbm0n1",
-      "word": "length",
-      "meaning": "how long or short something is",
-      "note": "made of 長 coeng4 \"long\" and [短 dyun2](pz0ut926) \"short\". For a measured length see: [長度 coeng4 dou6](3cw6ze2p)",
-      "exampleSentences": [
-        {
-          "id": "zhj60bph",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39214343"
-        },
-        {
-          "id": "g63mv7iq",
-          "corpus": "cantohok",
-          "line": "g63mv7iq"
-        }
-      ]
+      "word": "length"
     }
   ],
   "traditional": "長短",
   "jyutping": "coeng4 dyun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "made of 長 coeng4 \"long\" and [短 dyun2](pz0ut926) \"short\". For a measured length see: [長度 coeng4 dou6](3cw6ze2p)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zhj60bph",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39214343"
+    },
+    {
+      "id": "g63mv7iq",
+      "corpus": "cantohok",
+      "line": "g63mv7iq"
+    }
+  ]
 }

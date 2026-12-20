@@ -1,99 +1,84 @@
 {
   "id": "ud1x9mop",
   "partOfSpeech": "verb",
+  "meaning": "need; require",
   "english": [
     {
       "id": "660oxe24",
-      "word": "need",
-      "meaning": "need; require",
-      "note": "needing something as well as needing to do something",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "wcmy2v0z",
-          "corpus": "tatoeba",
-          "line": "7909751"
-        },
-        {
-          "id": "bkpgwpl2",
-          "corpus": "tatoeba",
-          "line": "5761047"
-        },
-        {
-          "id": "xdx0zja0",
-          "corpus": "tatoeba",
-          "line": "5761048"
-        },
-        {
-          "id": "cn3dua66",
-          "corpus": "tatoeba",
-          "line": "5730009"
-        }
-      ]
+      "word": "need"
     },
     {
       "id": "ny09dnuh",
-      "word": "have to",
-      "meaning": "need; require",
-      "note": "needing something as well as needing to do something",
-      "exampleSentences": [
-        {
-          "id": "ohsxg8eo",
-          "corpus": "tatoeba",
-          "line": "6107152"
-        },
-        {
-          "id": "3h55sidv",
-          "corpus": "tatoeba",
-          "line": "4676029"
-        },
-        {
-          "id": "n26oxldf",
-          "corpus": "tatoeba",
-          "line": "5774650"
-        },
-        {
-          "id": "e2kbcpsf",
-          "corpus": "tatoeba",
-          "line": "386773"
-        }
-      ]
+      "word": "have to"
     },
     {
       "id": "clhi8xzl",
-      "word": "want",
-      "meaning": "need; require",
-      "note": "needing something as well as needing to do something",
-      "exampleSentences": [
-        {
-          "id": "mrsrrjub",
-          "corpus": "cantohok",
-          "line": "tzr9x28d"
-        }
-      ]
+      "word": "want"
     },
     {
       "id": "0bptlp7f",
-      "word": "must",
-      "meaning": "need; require",
-      "note": "needing something as well as needing to do something",
-      "exampleSentences": [
-        {
-          "id": "xsrjwrpf",
-          "corpus": "cantohok",
-          "line": "xsrjwrpf"
-        }
-      ]
+      "word": "must"
     },
     {
       "id": "p61krlr8",
-      "word": "require",
-      "meaning": "need; require",
-      "note": "needing something as well as needing to do something",
-      "exampleSentences": []
+      "word": "require"
     }
   ],
   "traditional": "要",
   "jyutping": "jiu3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "needing something as well as needing to do something",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "wcmy2v0z",
+      "corpus": "tatoeba",
+      "line": "7909751"
+    },
+    {
+      "id": "bkpgwpl2",
+      "corpus": "tatoeba",
+      "line": "5761047"
+    },
+    {
+      "id": "xdx0zja0",
+      "corpus": "tatoeba",
+      "line": "5761048"
+    },
+    {
+      "id": "cn3dua66",
+      "corpus": "tatoeba",
+      "line": "5730009"
+    },
+    {
+      "id": "ohsxg8eo",
+      "corpus": "tatoeba",
+      "line": "6107152"
+    },
+    {
+      "id": "3h55sidv",
+      "corpus": "tatoeba",
+      "line": "4676029"
+    },
+    {
+      "id": "n26oxldf",
+      "corpus": "tatoeba",
+      "line": "5774650"
+    },
+    {
+      "id": "e2kbcpsf",
+      "corpus": "tatoeba",
+      "line": "386773"
+    },
+    {
+      "id": "mrsrrjub",
+      "corpus": "cantohok",
+      "line": "tzr9x28d"
+    },
+    {
+      "id": "xsrjwrpf",
+      "corpus": "cantohok",
+      "line": "xsrjwrpf"
+    }
+  ]
 }

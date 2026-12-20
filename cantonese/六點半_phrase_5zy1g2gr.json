@@ -1,37 +1,37 @@
 {
   "id": "5zy1g2gr",
   "partOfSpeech": "phrase",
+  "meaning": "half past six, 6:30",
   "english": [
     {
       "id": "em88qive",
-      "word": "half past six",
-      "meaning": "half past six, 6:30",
-      "note": "the time goes before the verb: 我六點半起身 ngo5 luk6 dim2 bun3 hei2 san1 \"I get up at 6:30\"",
-      "exampleSentences": [
-        {
-          "id": "cozkmmgg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41059112"
-        },
-        {
-          "id": "cv5de5fg",
-          "corpus": "cantohok",
-          "line": "x0dhj6j9"
-        },
-        {
-          "id": "y6l0emu6",
-          "corpus": "cantohok",
-          "line": "1qxihb5l"
-        },
-        {
-          "id": "lhj13wrp",
-          "corpus": "tatoeba",
-          "line": "12108284"
-        }
-      ]
+      "word": "half past six"
     }
   ],
   "traditional": "六點半",
   "jyutping": "luk6 dim2 bun3",
-  "cantonesePartOfSpeech": "time word"
+  "note": "the time goes before the verb: 我六點半起身 ngo5 luk6 dim2 bun3 hei2 san1 \"I get up at 6:30\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "cozkmmgg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41059112"
+    },
+    {
+      "id": "cv5de5fg",
+      "corpus": "cantohok",
+      "line": "x0dhj6j9"
+    },
+    {
+      "id": "y6l0emu6",
+      "corpus": "cantohok",
+      "line": "1qxihb5l"
+    },
+    {
+      "id": "lhj13wrp",
+      "corpus": "tatoeba",
+      "line": "12108284"
+    }
+  ]
 }

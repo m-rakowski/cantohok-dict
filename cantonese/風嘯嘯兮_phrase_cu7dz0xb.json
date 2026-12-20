@@ -1,22 +1,22 @@
 {
   "id": "cu7dz0xb",
   "partOfSpeech": "phrase",
+  "meaning": "literary phrase for a bleak, howling wind",
   "english": [
     {
       "id": "gw7tixn9",
-      "word": "the wind howls",
-      "meaning": "literary phrase for a bleak, howling wind",
-      "note": "literary, with the classical particle 兮 hai4; not something to say in everyday speech",
-      "exampleSentences": [
-        {
-          "id": "smduhgo5",
-          "corpus": "hkcancor",
-          "line": "0d07085a045ab038"
-        }
-      ]
+      "word": "the wind howls"
     }
   ],
   "traditional": "風嘯嘯兮",
   "jyutping": "fung1 siu1 siu1 hai4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "literary, with the classical particle 兮 hai4; not something to say in everyday speech",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "smduhgo5",
+      "corpus": "hkcancor",
+      "line": "0d07085a045ab038"
+    }
+  ]
 }

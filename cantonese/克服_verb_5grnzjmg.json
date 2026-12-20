@@ -1,33 +1,30 @@
 {
   "id": "5grnzjmg",
   "partOfSpeech": "verb",
+  "meaning": "to get over a difficulty or fear",
   "english": [
     {
       "id": "vpv5pppa",
-      "word": "conquer",
-      "meaning": "to get over a difficulty or fear",
-      "exampleSentences": [
-        {
-          "id": "thld01va",
-          "corpus": "cantohok",
-          "line": "thld01va"
-        }
-      ]
+      "word": "conquer"
     },
     {
       "id": "xv1vhedd",
-      "word": "overcome",
-      "meaning": "to get over a difficulty or fear",
-      "exampleSentences": [
-        {
-          "id": "tvsxfsmg",
-          "corpus": "cantohok",
-          "line": "tvsxfsmg"
-        }
-      ]
+      "word": "overcome"
     }
   ],
   "traditional": "克服",
   "jyutping": "hak1 fuk6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "thld01va",
+      "corpus": "cantohok",
+      "line": "thld01va"
+    },
+    {
+      "id": "tvsxfsmg",
+      "corpus": "cantohok",
+      "line": "tvsxfsmg"
+    }
+  ]
 }

@@ -1,83 +1,75 @@
 {
   "id": "z2bhnial",
   "partOfSpeech": "adj",
+  "meaning": "basic, forming the foundation",
   "english": [
     {
       "id": "b89a5d36",
-      "word": "elementary",
-      "meaning": "basic, forming the foundation",
-      "note": "can go right before the noun: 基本知識 gei1 bun2 zi1 sik1 \"basic knowledge\". For \"basically\" use [基本上 gei1 bun2 soeng6](pfe36yds)",
-      "exampleSentences": [
-        {
-          "id": "5fnxip3w",
-          "corpus": "cantohok",
-          "line": "5fnxip3w"
-        }
-      ]
+      "word": "elementary"
     },
     {
       "id": "1duqg2g9",
-      "word": "basic",
-      "meaning": "basic, forming the foundation",
-      "note": "can go right before the noun: 基本知識 gei1 bun2 zi1 sik1 \"basic knowledge\". For \"basically\" use [基本上 gei1 bun2 soeng6](pfe36yds)",
-      "exampleSentences": [
-        {
-          "id": "su7iznzq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40808979"
-        },
-        {
-          "id": "ghqi01b2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40830205"
-        },
-        {
-          "id": "v03zysde",
-          "corpus": "cantohok",
-          "line": "v03zysde"
-        },
-        {
-          "id": "viqfa9ho",
-          "corpus": "cantohok",
-          "line": "iv7ayhua"
-        },
-        {
-          "id": "03sy7edu",
-          "corpus": "cantohok",
-          "line": "wd06kr40"
-        },
-        {
-          "id": "c7biabc7",
-          "corpus": "cantohok",
-          "line": "zvxla627"
-        },
-        {
-          "id": "bxso78xl",
-          "corpus": "hambaanglaang",
-          "line": "00065#0020"
-        },
-        {
-          "id": "brnikvix",
-          "corpus": "cantohok",
-          "line": "brnikvix"
-        }
-      ]
+      "word": "basic"
     },
     {
       "id": "24jav2wm",
-      "word": "fundamental",
-      "meaning": "basic, forming the foundation",
-      "note": "can go right before the noun: 基本知識 gei1 bun2 zi1 sik1 \"basic knowledge\". For \"basically\" use [基本上 gei1 bun2 soeng6](pfe36yds)",
-      "exampleSentences": [
-        {
-          "id": "rjad849o",
-          "corpus": "cantohok",
-          "line": "rjad849o"
-        }
-      ]
+      "word": "fundamental"
     }
   ],
   "traditional": "基本",
   "jyutping": "gei1 bun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "can go right before the noun: 基本知識 gei1 bun2 zi1 sik1 \"basic knowledge\". For \"basically\" use [基本上 gei1 bun2 soeng6](pfe36yds)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5fnxip3w",
+      "corpus": "cantohok",
+      "line": "5fnxip3w"
+    },
+    {
+      "id": "su7iznzq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40808979"
+    },
+    {
+      "id": "ghqi01b2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40830205"
+    },
+    {
+      "id": "v03zysde",
+      "corpus": "cantohok",
+      "line": "v03zysde"
+    },
+    {
+      "id": "viqfa9ho",
+      "corpus": "cantohok",
+      "line": "iv7ayhua"
+    },
+    {
+      "id": "03sy7edu",
+      "corpus": "cantohok",
+      "line": "wd06kr40"
+    },
+    {
+      "id": "c7biabc7",
+      "corpus": "cantohok",
+      "line": "zvxla627"
+    },
+    {
+      "id": "bxso78xl",
+      "corpus": "hambaanglaang",
+      "line": "00065#0020"
+    },
+    {
+      "id": "brnikvix",
+      "corpus": "cantohok",
+      "line": "brnikvix"
+    },
+    {
+      "id": "rjad849o",
+      "corpus": "cantohok",
+      "line": "rjad849o"
+    }
+  ]
 }

@@ -1,67 +1,67 @@
 {
   "id": "ouajk9vb",
   "partOfSpeech": "det",
+  "meaning": "classifier used like \"the\" before a noun",
   "english": [
     {
       "id": "ys1gu4nm",
-      "word": "the",
-      "meaning": "classifier used like \"the\" before a noun",
-      "note": "goes right before the noun, or between owner and noun: 個電話喺邊度 go3 din6 waa2 hai2 bin1 dou6 \"where's the phone?\", 我個鼻好痕 ngo5 go3 bei6 hou2 han4 \"my nose is itchy\". Careful: not every noun takes 個, eg. a book takes [本 bun2](fc97k429) and a car takes 架 gaa3",
-      "exampleSentences": [
-        {
-          "id": "un674srl",
-          "corpus": "tatoeba",
-          "line": "1733315"
-        },
-        {
-          "id": "hk0j8xbr",
-          "corpus": "tatoeba",
-          "line": "984834"
-        },
-        {
-          "id": "412gl98h",
-          "corpus": "cantohok",
-          "line": "e69ynxm3"
-        },
-        {
-          "id": "eqihqchx",
-          "corpus": "cantohok",
-          "line": "fwmfzzv3"
-        },
-        {
-          "id": "5rmf2zb5",
-          "corpus": "cantohok",
-          "line": "inwjgsxe"
-        },
-        {
-          "id": "dr9cie7z",
-          "corpus": "cantohok",
-          "line": "qpwxu6n3"
-        },
-        {
-          "id": "3mutkckg",
-          "corpus": "cantohok",
-          "line": "fwqde18s"
-        },
-        {
-          "id": "ejlh769h",
-          "corpus": "cantohok",
-          "line": "mrom0360"
-        },
-        {
-          "id": "u1zljzgy",
-          "corpus": "cantohok",
-          "line": "ffhbn4au"
-        },
-        {
-          "id": "86i1jj4d",
-          "corpus": "cantohok",
-          "line": "u6u042kq"
-        }
-      ]
+      "word": "the"
     }
   ],
   "traditional": "個",
   "jyutping": "go3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes right before the noun, or between owner and noun: 個電話喺邊度 go3 din6 waa2 hai2 bin1 dou6 \"where's the phone?\", 我個鼻好痕 ngo5 go3 bei6 hou2 han4 \"my nose is itchy\". Careful: not every noun takes 個, eg. a book takes [本 bun2](fc97k429) and a car takes 架 gaa3",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "un674srl",
+      "corpus": "tatoeba",
+      "line": "1733315"
+    },
+    {
+      "id": "hk0j8xbr",
+      "corpus": "tatoeba",
+      "line": "984834"
+    },
+    {
+      "id": "412gl98h",
+      "corpus": "cantohok",
+      "line": "e69ynxm3"
+    },
+    {
+      "id": "eqihqchx",
+      "corpus": "cantohok",
+      "line": "fwmfzzv3"
+    },
+    {
+      "id": "5rmf2zb5",
+      "corpus": "cantohok",
+      "line": "inwjgsxe"
+    },
+    {
+      "id": "dr9cie7z",
+      "corpus": "cantohok",
+      "line": "qpwxu6n3"
+    },
+    {
+      "id": "3mutkckg",
+      "corpus": "cantohok",
+      "line": "fwqde18s"
+    },
+    {
+      "id": "ejlh769h",
+      "corpus": "cantohok",
+      "line": "mrom0360"
+    },
+    {
+      "id": "u1zljzgy",
+      "corpus": "cantohok",
+      "line": "ffhbn4au"
+    },
+    {
+      "id": "86i1jj4d",
+      "corpus": "cantohok",
+      "line": "u6u042kq"
+    }
+  ]
 }

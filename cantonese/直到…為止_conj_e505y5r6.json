@@ -1,33 +1,33 @@
 {
   "id": "e505y5r6",
   "partOfSpeech": "conj",
+  "meaning": "up to a certain time or event",
   "english": [
     {
       "id": "591gow20",
-      "word": "until",
-      "meaning": "up to a certain time or event",
-      "register": "written",
-      "note": "written and formal. The end point goes between 直到 zik6 dou3 and 為止 wai4 zi2. For \"not until\", see: [直到…先 zik6 dou3 … sin1](zxooba7j)",
-      "exampleSentences": [
-        {
-          "id": "l9ydjbhc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990207"
-        },
-        {
-          "id": "bldp7bxk",
-          "corpus": "cantohok",
-          "line": "bldp7bxk"
-        },
-        {
-          "id": "dxd69ztx",
-          "corpus": "cantohok",
-          "line": "o5sa07lr"
-        }
-      ]
+      "word": "until"
     }
   ],
   "traditional": "直到…為止",
   "jyutping": "zik6 dou3 … wai4 zi2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "register": "written",
+  "note": "written and formal. The end point goes between 直到 zik6 dou3 and 為止 wai4 zi2. For \"not until\", see: [直到…先 zik6 dou3 … sin1](zxooba7j)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "l9ydjbhc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990207"
+    },
+    {
+      "id": "bldp7bxk",
+      "corpus": "cantohok",
+      "line": "bldp7bxk"
+    },
+    {
+      "id": "dxd69ztx",
+      "corpus": "cantohok",
+      "line": "o5sa07lr"
+    }
+  ]
 }

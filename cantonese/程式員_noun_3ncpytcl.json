@@ -1,26 +1,26 @@
 {
   "id": "3ncpytcl",
   "partOfSpeech": "noun",
+  "meaning": "computer programmer",
   "english": [
     {
       "id": "9h070mla",
-      "word": "programmer",
-      "meaning": "computer programmer",
-      "exampleSentences": [
-        {
-          "id": "v69xaf1u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145244"
-        },
-        {
-          "id": "39tmiafa",
-          "corpus": "cantohok",
-          "line": "39tmiafa"
-        }
-      ]
+      "word": "programmer"
     }
   ],
   "traditional": "程式員",
   "jyutping": "cing4 sik1 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v69xaf1u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145244"
+    },
+    {
+      "id": "39tmiafa",
+      "corpus": "cantohok",
+      "line": "39tmiafa"
+    }
+  ]
 }

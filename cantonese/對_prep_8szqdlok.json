@@ -1,27 +1,27 @@
 {
   "id": "8szqdlok",
   "partOfSpeech": "prep",
+  "meaning": "against, between two opposing sides",
   "english": [
     {
       "id": "qonru6fn",
-      "word": "versus",
-      "meaning": "against, between two opposing sides",
-      "note": "goes between the two sides, eg. two teams in a match",
-      "exampleSentences": [
-        {
-          "id": "tw8li2hu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041543"
-        },
-        {
-          "id": "a4i330mq",
-          "corpus": "cantohok",
-          "line": "a4i330mq"
-        }
-      ]
+      "word": "versus"
     }
   ],
   "traditional": "對",
   "jyutping": "deoi3",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes between the two sides, eg. two teams in a match",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "tw8li2hu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041543"
+    },
+    {
+      "id": "a4i330mq",
+      "corpus": "cantohok",
+      "line": "a4i330mq"
+    }
+  ]
 }

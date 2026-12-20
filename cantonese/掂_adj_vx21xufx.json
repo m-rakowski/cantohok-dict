@@ -1,45 +1,41 @@
 {
   "id": "vx21xufx",
   "partOfSpeech": "adj",
+  "meaning": "able to get the job done",
   "english": [
     {
       "id": "jt6zc6jt",
-      "word": "competent",
-      "meaning": "able to get the job done",
-      "note": "colloquial. Opposite: [唔掂 m4 dim6](p3ys89v6). Also in [搞掂 gaau2 dim6](ax14kbkw) \"get something done\".",
-      "exampleSentences": [
-        {
-          "id": "c32nhu3i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37550557"
-        },
-        {
-          "id": "w3ggve1t",
-          "corpus": "hkcancor",
-          "line": "2dcbc8fd52017487"
-        },
-        {
-          "id": "lh4nagpk",
-          "corpus": "cantohok",
-          "line": "lh4nagpk"
-        }
-      ]
+      "word": "competent"
     },
     {
       "id": "o3icq997",
-      "word": "capable",
-      "meaning": "able to get the job done",
-      "note": "colloquial. Opposite: [唔掂 m4 dim6](p3ys89v6). Also in [搞掂 gaau2 dim6](ax14kbkw) \"get something done\".",
-      "exampleSentences": [
-        {
-          "id": "8n03fx9e",
-          "corpus": "cantohok",
-          "line": "8n03fx9e"
-        }
-      ]
+      "word": "capable"
     }
   ],
   "traditional": "掂",
   "jyutping": "dim6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "colloquial. Opposite: [唔掂 m4 dim6](p3ys89v6). Also in [搞掂 gaau2 dim6](ax14kbkw) \"get something done\".",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "c32nhu3i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37550557"
+    },
+    {
+      "id": "w3ggve1t",
+      "corpus": "hkcancor",
+      "line": "2dcbc8fd52017487"
+    },
+    {
+      "id": "lh4nagpk",
+      "corpus": "cantohok",
+      "line": "lh4nagpk"
+    },
+    {
+      "id": "8n03fx9e",
+      "corpus": "cantohok",
+      "line": "8n03fx9e"
+    }
+  ]
 }

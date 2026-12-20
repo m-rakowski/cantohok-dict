@@ -1,67 +1,60 @@
 {
   "id": "2ozs4r1x",
   "partOfSpeech": "verb",
+  "meaning": "to check, look up or look into",
   "english": [
     {
       "id": "mk9x58n3",
-      "word": "check",
-      "meaning": "to check, look up or look into",
-      "note": "for inspecting or examining something, also 檢查 gim2 caa4. For investigating a matter or a case, 調查 diu6 caa4",
-      "exampleSentences": [
-        {
-          "id": "zn30pazu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156232"
-        },
-        {
-          "id": "1nkoh6kq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990283"
-        },
-        {
-          "id": "m4rwrgc9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39107279"
-        },
-        {
-          "id": "2s2a8g7p",
-          "corpus": "cantohok",
-          "line": "2s2a8g7p"
-        },
-        {
-          "id": "fx7qlq6a",
-          "corpus": "cantohok",
-          "line": "cpf36nn4"
-        }
-      ]
+      "word": "check"
     },
     {
       "id": "33t8ir7n",
-      "word": "investigate",
-      "meaning": "to check, look up or look into",
-      "note": "for inspecting or examining something, also 檢查 gim2 caa4. For investigating a matter or a case, 調查 diu6 caa4",
-      "exampleSentences": [
-        {
-          "id": "jiqhaf9u",
-          "corpus": "cantohok",
-          "line": "56edq683"
-        },
-        {
-          "id": "mj9heo8j",
-          "corpus": "cantohok",
-          "line": "xmq16c9k"
-        }
-      ]
+      "word": "investigate"
     },
     {
       "id": "xndxd2kf",
-      "word": "examine",
-      "meaning": "to check, look up or look into",
-      "note": "for inspecting or examining something, also 檢查 gim2 caa4. For investigating a matter or a case, 調查 diu6 caa4",
-      "exampleSentences": []
+      "word": "examine"
     }
   ],
   "traditional": "查",
   "jyutping": "caa4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for inspecting or examining something, also 檢查 gim2 caa4. For investigating a matter or a case, 調查 diu6 caa4",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zn30pazu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156232"
+    },
+    {
+      "id": "1nkoh6kq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990283"
+    },
+    {
+      "id": "m4rwrgc9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39107279"
+    },
+    {
+      "id": "2s2a8g7p",
+      "corpus": "cantohok",
+      "line": "2s2a8g7p"
+    },
+    {
+      "id": "fx7qlq6a",
+      "corpus": "cantohok",
+      "line": "cpf36nn4"
+    },
+    {
+      "id": "jiqhaf9u",
+      "corpus": "cantohok",
+      "line": "56edq683"
+    },
+    {
+      "id": "mj9heo8j",
+      "corpus": "cantohok",
+      "line": "xmq16c9k"
+    }
+  ]
 }

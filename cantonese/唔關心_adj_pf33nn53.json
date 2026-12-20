@@ -1,31 +1,31 @@
 {
   "id": "pf33nn53",
   "partOfSpeech": "adj",
+  "meaning": "not caring, indifferent",
   "english": [
     {
       "id": "17jqbd4z",
-      "word": "unconcerned",
-      "meaning": "not caring, indifferent",
-      "exampleSentences": [
-        {
-          "id": "7ls16v5r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843191"
-        },
-        {
-          "id": "9nypautk",
-          "corpus": "cantohok",
-          "line": "9nypautk"
-        },
-        {
-          "id": "5q0zg7w7",
-          "corpus": "cantohok",
-          "line": "eimfmdv7"
-        }
-      ]
+      "word": "unconcerned"
     }
   ],
   "traditional": "唔關心",
   "jyutping": "m4 gwaan1 sam1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7ls16v5r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843191"
+    },
+    {
+      "id": "9nypautk",
+      "corpus": "cantohok",
+      "line": "9nypautk"
+    },
+    {
+      "id": "5q0zg7w7",
+      "corpus": "cantohok",
+      "line": "eimfmdv7"
+    }
+  ]
 }

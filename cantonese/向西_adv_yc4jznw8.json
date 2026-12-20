@@ -1,40 +1,36 @@
 {
   "id": "yc4jznw8",
   "partOfSpeech": "adv",
+  "meaning": "toward the west",
   "english": [
     {
       "id": "5h7uwldb",
-      "word": "west",
-      "meaning": "toward the west",
-      "note": "usually goes before the verb of movement",
-      "exampleSentences": [
-        {
-          "id": "5x6w29r0",
-          "corpus": "cantohok",
-          "line": "5x6w29r0"
-        },
-        {
-          "id": "iunonqnp",
-          "corpus": "cantohok",
-          "line": "n0m8reef"
-        }
-      ]
+      "word": "west"
     },
     {
       "id": "ct9y2ldo",
-      "word": "westward",
-      "meaning": "toward the west",
-      "note": "usually goes before the verb of movement",
-      "exampleSentences": [
-        {
-          "id": "tb8efyiz",
-          "corpus": "cantohok",
-          "line": "tb8efyiz"
-        }
-      ]
+      "word": "westward"
     }
   ],
   "traditional": "向西",
   "jyutping": "hoeng3 sai1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "usually goes before the verb of movement",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "5x6w29r0",
+      "corpus": "cantohok",
+      "line": "5x6w29r0"
+    },
+    {
+      "id": "iunonqnp",
+      "corpus": "cantohok",
+      "line": "n0m8reef"
+    },
+    {
+      "id": "tb8efyiz",
+      "corpus": "cantohok",
+      "line": "tb8efyiz"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "8nbxhwyc",
   "partOfSpeech": "verb",
+  "meaning": "to spend time together having fun",
   "english": [
     {
       "id": "b8qo7b0o",
-      "word": "hang out",
-      "meaning": "to spend time together having fun",
-      "note": "literally \"play together\", but [玩 waan2](jf4cma61) isn't only for children: adults use it for having fun too",
-      "exampleSentences": [
-        {
-          "id": "a0vf2q8u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40975137"
-        },
-        {
-          "id": "t69g9inm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537179"
-        },
-        {
-          "id": "rmwptcvu",
-          "corpus": "cantohok",
-          "line": "rmwptcvu"
-        }
-      ]
+      "word": "hang out"
     }
   ],
   "traditional": "一齊玩",
   "jyutping": "jat1 cai4 waan2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "literally \"play together\", but [玩 waan2](jf4cma61) isn't only for children: adults use it for having fun too",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "a0vf2q8u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40975137"
+    },
+    {
+      "id": "t69g9inm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537179"
+    },
+    {
+      "id": "rmwptcvu",
+      "corpus": "cantohok",
+      "line": "rmwptcvu"
+    }
+  ]
 }

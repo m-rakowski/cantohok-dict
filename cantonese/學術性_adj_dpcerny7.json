@@ -1,33 +1,30 @@
 {
   "id": "dpcerny7",
   "partOfSpeech": "adj",
+  "meaning": "of an academic or scholarly nature",
   "english": [
     {
       "id": "uqeb2tbr",
-      "word": "academic",
-      "meaning": "of an academic or scholarly nature",
-      "exampleSentences": [
-        {
-          "id": "wjq68aon",
-          "corpus": "cantohok",
-          "line": "wjq68aon"
-        }
-      ]
+      "word": "academic"
     },
     {
       "id": "96jhxwzg",
-      "word": "scholarly",
-      "meaning": "of an academic or scholarly nature",
-      "exampleSentences": [
-        {
-          "id": "vi9jjagt",
-          "corpus": "cantohok",
-          "line": "vi9jjagt"
-        }
-      ]
+      "word": "scholarly"
     }
   ],
   "traditional": "學術性",
   "jyutping": "hok6 seot6 sing3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wjq68aon",
+      "corpus": "cantohok",
+      "line": "wjq68aon"
+    },
+    {
+      "id": "vi9jjagt",
+      "corpus": "cantohok",
+      "line": "vi9jjagt"
+    }
+  ]
 }

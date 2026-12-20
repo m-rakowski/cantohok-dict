@@ -1,33 +1,30 @@
 {
   "id": "zhbatqya",
   "partOfSpeech": "verb",
+  "meaning": "to guess or infer from clues",
   "english": [
     {
       "id": "rxkr7a2o",
-      "word": "hypothesize",
-      "meaning": "to guess or infer from clues",
-      "exampleSentences": [
-        {
-          "id": "rong2tp3",
-          "corpus": "cantohok",
-          "line": "rong2tp3"
-        }
-      ]
+      "word": "hypothesize"
     },
     {
       "id": "j7055zgi",
-      "word": "conjecture",
-      "meaning": "to guess or infer from clues",
-      "exampleSentences": [
-        {
-          "id": "qp0q77wy",
-          "corpus": "cantohok",
-          "line": "qp0q77wy"
-        }
-      ]
+      "word": "conjecture"
     }
   ],
   "traditional": "推測",
   "jyutping": "teoi1 cak1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rong2tp3",
+      "corpus": "cantohok",
+      "line": "rong2tp3"
+    },
+    {
+      "id": "qp0q77wy",
+      "corpus": "cantohok",
+      "line": "qp0q77wy"
+    }
+  ]
 }

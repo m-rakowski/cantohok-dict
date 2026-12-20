@@ -1,26 +1,26 @@
 {
   "id": "8x59d2te",
   "partOfSpeech": "noun",
+  "meaning": "compass direction between north and west",
   "english": [
     {
       "id": "fmi63g11",
-      "word": "northwest",
-      "meaning": "compass direction between north and west",
-      "exampleSentences": [
-        {
-          "id": "1koca1no",
-          "corpus": "cantohok",
-          "line": "1koca1no"
-        },
-        {
-          "id": "vlvno6vi",
-          "corpus": "cantohok",
-          "line": "wt9z899j"
-        }
-      ]
+      "word": "northwest"
     }
   ],
   "traditional": "西北",
   "jyutping": "sai1 bak1",
-  "cantonesePartOfSpeech": "direction word"
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "1koca1no",
+      "corpus": "cantohok",
+      "line": "1koca1no"
+    },
+    {
+      "id": "vlvno6vi",
+      "corpus": "cantohok",
+      "line": "wt9z899j"
+    }
+  ]
 }

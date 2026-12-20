@@ -1,40 +1,37 @@
 {
   "id": "tvxkcjxl",
   "partOfSpeech": "adj",
+  "meaning": "worth it, good value",
   "english": [
     {
       "id": "0bx4t677",
-      "word": "worth",
-      "meaning": "worth it, good value",
-      "note": "for good value: 好抵 hou2 dai2 \"great deal\", 唔抵 m4 dai2 \"not worth it\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "zhsawcx5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39317877"
-        },
-        {
-          "id": "xu3u2ik1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919327"
-        },
-        {
-          "id": "n3rixhmk",
-          "corpus": "cantohok",
-          "line": "n3rixhmk"
-        }
-      ]
+      "word": "worth"
     },
     {
       "id": "v199ag7p",
-      "word": "worthwhile",
-      "meaning": "worth it, good value",
-      "note": "for good value: 好抵 hou2 dai2 \"great deal\", 唔抵 m4 dai2 \"not worth it\"",
-      "exampleSentences": []
+      "word": "worthwhile"
     }
   ],
   "traditional": "抵",
   "jyutping": "dai2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for good value: 好抵 hou2 dai2 \"great deal\", 唔抵 m4 dai2 \"not worth it\"",
+  "cantonesePartOfSpeech": "adjective",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "zhsawcx5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39317877"
+    },
+    {
+      "id": "xu3u2ik1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919327"
+    },
+    {
+      "id": "n3rixhmk",
+      "corpus": "cantohok",
+      "line": "n3rixhmk"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "hbveypup",
   "partOfSpeech": "noun",
+  "meaning": "the farming industry",
   "english": [
     {
       "id": "pm3rtwrd",
-      "word": "agriculture",
-      "meaning": "the farming industry",
-      "exampleSentences": [
-        {
-          "id": "3bbxvi5g",
-          "corpus": "cantohok",
-          "line": "3bbxvi5g"
-        }
-      ]
+      "word": "agriculture"
     },
     {
       "id": "uyl9iyw6",
-      "word": "farming",
-      "meaning": "the farming industry",
-      "exampleSentences": [
-        {
-          "id": "iebvw8gn",
-          "corpus": "cantohok",
-          "line": "iebvw8gn"
-        }
-      ]
+      "word": "farming"
     }
   ],
   "traditional": "農業",
   "jyutping": "nung4 jip6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3bbxvi5g",
+      "corpus": "cantohok",
+      "line": "3bbxvi5g"
+    },
+    {
+      "id": "iebvw8gn",
+      "corpus": "cantohok",
+      "line": "iebvw8gn"
+    }
+  ]
 }

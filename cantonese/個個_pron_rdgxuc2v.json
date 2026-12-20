@@ -1,80 +1,76 @@
 {
   "id": "rdgxuc2v",
   "partOfSpeech": "pron",
+  "meaning": "every single person",
   "english": [
     {
       "id": "ynsx6fwv",
-      "word": "everybody",
-      "meaning": "every single person",
-      "note": "usually followed by 都 dou1: 個個都好攰 go3 go3 dou1 hou2 gui6 \"everyone's tired\". \"Not everyone\" is 唔係個個 m4 hai6 go3 go3.",
-      "exampleSentences": [
-        {
-          "id": "d5m2z3pt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38922068"
-        },
-        {
-          "id": "6nvzhpxv",
-          "corpus": "tatoeba",
-          "line": "6108431"
-        },
-        {
-          "id": "fgpdblq1",
-          "corpus": "tatoeba",
-          "line": "392927"
-        },
-        {
-          "id": "gqx7ht5b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37059245"
-        },
-        {
-          "id": "hh6syz91",
-          "corpus": "tatoeba",
-          "line": "12053281"
-        },
-        {
-          "id": "kgvoofij",
-          "corpus": "hambaanglaang",
-          "line": "00176p#0030"
-        },
-        {
-          "id": "seej668u",
-          "corpus": "wiktionary",
-          "line": "1cfaf2f2bf01"
-        },
-        {
-          "id": "ly9cjjh7",
-          "corpus": "wiktionary",
-          "line": "a26ad96faa55"
-        },
-        {
-          "id": "0sz4cvle",
-          "corpus": "wiktionary",
-          "line": "34594d053b1b"
-        }
-      ]
+      "word": "everybody"
     },
     {
       "id": "nropkg5r",
-      "word": "all",
-      "meaning": "every single person",
-      "note": "usually followed by 都 dou1: 個個都好攰 go3 go3 dou1 hou2 gui6 \"everyone's tired\". \"Not everyone\" is 唔係個個 m4 hai6 go3 go3.",
-      "exampleSentences": [
-        {
-          "id": "ncwu0wqk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106409"
-        },
-        {
-          "id": "30pl7duo",
-          "corpus": "tatoeba",
-          "line": "470274"
-        }
-      ]
+      "word": "all"
     }
   ],
   "traditional": "個個",
   "jyutping": "go3 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "usually followed by 都 dou1: 個個都好攰 go3 go3 dou1 hou2 gui6 \"everyone's tired\". \"Not everyone\" is 唔係個個 m4 hai6 go3 go3.",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "d5m2z3pt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38922068"
+    },
+    {
+      "id": "6nvzhpxv",
+      "corpus": "tatoeba",
+      "line": "6108431"
+    },
+    {
+      "id": "fgpdblq1",
+      "corpus": "tatoeba",
+      "line": "392927"
+    },
+    {
+      "id": "gqx7ht5b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37059245"
+    },
+    {
+      "id": "hh6syz91",
+      "corpus": "tatoeba",
+      "line": "12053281"
+    },
+    {
+      "id": "kgvoofij",
+      "corpus": "hambaanglaang",
+      "line": "00176p#0030"
+    },
+    {
+      "id": "seej668u",
+      "corpus": "wiktionary",
+      "line": "1cfaf2f2bf01"
+    },
+    {
+      "id": "ly9cjjh7",
+      "corpus": "wiktionary",
+      "line": "a26ad96faa55"
+    },
+    {
+      "id": "0sz4cvle",
+      "corpus": "wiktionary",
+      "line": "34594d053b1b"
+    },
+    {
+      "id": "ncwu0wqk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106409"
+    },
+    {
+      "id": "30pl7duo",
+      "corpus": "tatoeba",
+      "line": "470274"
+    }
+  ]
 }

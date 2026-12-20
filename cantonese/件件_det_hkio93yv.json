@@ -1,27 +1,27 @@
 {
   "id": "hkio93yv",
   "partOfSpeech": "det",
+  "meaning": "each and every piece",
   "english": [
     {
       "id": "4iqev766",
-      "word": "each",
-      "meaning": "each and every piece",
-      "note": "doubled classifier [件 gin6](vms83pr5), so only for things counted with 件, eg. clothes, luggage, matters. Usually followed by 都 dou1",
-      "exampleSentences": [
-        {
-          "id": "rdzh385x",
-          "corpus": "hkcancor",
-          "line": "a5cca3c8f0b26f27"
-        },
-        {
-          "id": "mrnezc02",
-          "corpus": "cantohok",
-          "line": "9t5vh9n0"
-        }
-      ]
+      "word": "each"
     }
   ],
   "traditional": "件件",
   "jyutping": "gin6 gin6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "doubled classifier [件 gin6](vms83pr5), so only for things counted with 件, eg. clothes, luggage, matters. Usually followed by 都 dou1",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "rdzh385x",
+      "corpus": "hkcancor",
+      "line": "a5cca3c8f0b26f27"
+    },
+    {
+      "id": "mrnezc02",
+      "corpus": "cantohok",
+      "line": "9t5vh9n0"
+    }
+  ]
 }

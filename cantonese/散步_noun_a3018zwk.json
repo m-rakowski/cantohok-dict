@@ -1,70 +1,66 @@
 {
   "id": "a3018zwk",
   "partOfSpeech": "noun",
+  "meaning": "a leisurely walk for pleasure or exercise",
   "english": [
     {
       "id": "x95crj0u",
-      "word": "stroll",
-      "meaning": "a leisurely walk for pleasure or exercise",
-      "note": "often follows 去: 去散步 heoi3 saan3 bou6 \"go for a walk\". The place comes before 散步: 去公園散步 heoi3 gung1 jyun2 saan3 bou6 \"go for a walk in the park\"",
-      "exampleSentences": [
-        {
-          "id": "jvq7agmy",
-          "corpus": "cantohok",
-          "line": "jvq7agmy"
-        }
-      ]
+      "word": "stroll"
     },
     {
       "id": "ctpikuwz",
-      "word": "walk",
-      "meaning": "a leisurely walk for pleasure or exercise",
-      "note": "often follows 去: 去散步 heoi3 saan3 bou6 \"go for a walk\". The place comes before 散步: 去公園散步 heoi3 gung1 jyun2 saan3 bou6 \"go for a walk in the park\"",
-      "exampleSentences": [
-        {
-          "id": "2qzsqz5r",
-          "corpus": "tatoeba",
-          "line": "6005138"
-        },
-        {
-          "id": "3ladlv18",
-          "corpus": "tatoeba",
-          "line": "395801"
-        },
-        {
-          "id": "z2l5ug6c",
-          "corpus": "tatoeba",
-          "line": "402229"
-        },
-        {
-          "id": "g98wska8",
-          "corpus": "cantohok",
-          "line": "g98wska8"
-        },
-        {
-          "id": "s6c24hh8",
-          "corpus": "tatoeba",
-          "line": "5355303"
-        },
-        {
-          "id": "ugojnan3",
-          "corpus": "tatoeba",
-          "line": "1572646"
-        },
-        {
-          "id": "gh9464bn",
-          "corpus": "tatoeba",
-          "line": "616293"
-        },
-        {
-          "id": "nz908whq",
-          "corpus": "hambaanglaang",
-          "line": "00204#0046"
-        }
-      ]
+      "word": "walk"
     }
   ],
   "traditional": "散步",
   "jyutping": "saan3 bou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often follows 去: 去散步 heoi3 saan3 bou6 \"go for a walk\". The place comes before 散步: 去公園散步 heoi3 gung1 jyun2 saan3 bou6 \"go for a walk in the park\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jvq7agmy",
+      "corpus": "cantohok",
+      "line": "jvq7agmy"
+    },
+    {
+      "id": "2qzsqz5r",
+      "corpus": "tatoeba",
+      "line": "6005138"
+    },
+    {
+      "id": "3ladlv18",
+      "corpus": "tatoeba",
+      "line": "395801"
+    },
+    {
+      "id": "z2l5ug6c",
+      "corpus": "tatoeba",
+      "line": "402229"
+    },
+    {
+      "id": "g98wska8",
+      "corpus": "cantohok",
+      "line": "g98wska8"
+    },
+    {
+      "id": "s6c24hh8",
+      "corpus": "tatoeba",
+      "line": "5355303"
+    },
+    {
+      "id": "ugojnan3",
+      "corpus": "tatoeba",
+      "line": "1572646"
+    },
+    {
+      "id": "gh9464bn",
+      "corpus": "tatoeba",
+      "line": "616293"
+    },
+    {
+      "id": "nz908whq",
+      "corpus": "hambaanglaang",
+      "line": "00204#0046"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "nm5qhf3b",
   "partOfSpeech": "noun",
+  "meaning": "hardness of a material",
   "english": [
     {
       "id": "z1e1x3tp",
-      "word": "solidity",
-      "meaning": "hardness of a material",
-      "exampleSentences": [
-        {
-          "id": "nqm2kolm",
-          "corpus": "cantohok",
-          "line": "nqm2kolm"
-        }
-      ]
+      "word": "solidity"
     },
     {
       "id": "ybldpx2o",
-      "word": "firmness",
-      "meaning": "hardness of a material",
-      "exampleSentences": [
-        {
-          "id": "f2wemolo",
-          "corpus": "cantohok",
-          "line": "f2wemolo"
-        },
-        {
-          "id": "nfjdf6zw",
-          "corpus": "cantohok",
-          "line": "pbvy24ja"
-        }
-      ]
+      "word": "firmness"
     }
   ],
   "traditional": "硬度",
   "jyutping": "ngaang6 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nqm2kolm",
+      "corpus": "cantohok",
+      "line": "nqm2kolm"
+    },
+    {
+      "id": "f2wemolo",
+      "corpus": "cantohok",
+      "line": "f2wemolo"
+    },
+    {
+      "id": "nfjdf6zw",
+      "corpus": "cantohok",
+      "line": "pbvy24ja"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "dnr3b7y3",
   "partOfSpeech": "adj",
+  "meaning": "living, not dead",
   "english": [
     {
       "id": "clr41kdi",
-      "word": "alive",
-      "meaning": "living, not dead",
-      "note": "literally \"not yet dead\", so it can sound blunt when talking about people",
-      "exampleSentences": [
-        {
-          "id": "9k4ekcs3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858207"
-        },
-        {
-          "id": "by8vrz22",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32322225"
-        },
-        {
-          "id": "2w10aep4",
-          "corpus": "cantohok",
-          "line": "2w10aep4"
-        }
-      ]
+      "word": "alive"
     }
   ],
   "traditional": "未死",
   "jyutping": "mei6 sei2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "literally \"not yet dead\", so it can sound blunt when talking about people",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9k4ekcs3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858207"
+    },
+    {
+      "id": "by8vrz22",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32322225"
+    },
+    {
+      "id": "2w10aep4",
+      "corpus": "cantohok",
+      "line": "2w10aep4"
+    }
+  ]
 }

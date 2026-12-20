@@ -1,55 +1,51 @@
 {
   "id": "1yibdox7",
   "partOfSpeech": "adj",
+  "meaning": "possible, may happen or become so",
   "english": [
     {
       "id": "nwm0ntcp",
-      "word": "possible",
-      "meaning": "possible, may happen or become so",
-      "note": "for \"likely, probable\", say [好有可能 hou2 jau5 ho2 nang4](z3umtqdb)",
-      "exampleSentences": [
-        {
-          "id": "stn3a95w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945174"
-        },
-        {
-          "id": "ltsos00o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37067226"
-        },
-        {
-          "id": "keyvdvqb",
-          "corpus": "cantohok",
-          "line": "07sr545b"
-        },
-        {
-          "id": "5je7pddp",
-          "corpus": "cantohok",
-          "line": "5je7pddp"
-        },
-        {
-          "id": "pula6m2q",
-          "corpus": "cantohok",
-          "line": "c9lungho"
-        }
-      ]
+      "word": "possible"
     },
     {
       "id": "t3gimj5c",
-      "word": "potential",
-      "meaning": "possible, may happen or become so",
-      "note": "for \"likely, probable\", say [好有可能 hou2 jau5 ho2 nang4](z3umtqdb)",
-      "exampleSentences": [
-        {
-          "id": "pzqfey2p",
-          "corpus": "cantohok",
-          "line": "pzqfey2p"
-        }
-      ]
+      "word": "potential"
     }
   ],
   "traditional": "有可能",
   "jyutping": "jau5 ho2 nang4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for \"likely, probable\", say [好有可能 hou2 jau5 ho2 nang4](z3umtqdb)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "stn3a95w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945174"
+    },
+    {
+      "id": "ltsos00o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37067226"
+    },
+    {
+      "id": "keyvdvqb",
+      "corpus": "cantohok",
+      "line": "07sr545b"
+    },
+    {
+      "id": "5je7pddp",
+      "corpus": "cantohok",
+      "line": "5je7pddp"
+    },
+    {
+      "id": "pula6m2q",
+      "corpus": "cantohok",
+      "line": "c9lungho"
+    },
+    {
+      "id": "pzqfey2p",
+      "corpus": "cantohok",
+      "line": "pzqfey2p"
+    }
+  ]
 }

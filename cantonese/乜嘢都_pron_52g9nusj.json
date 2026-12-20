@@ -1,65 +1,61 @@
 {
   "id": "52g9nusj",
   "partOfSpeech": "pron",
+  "meaning": "anything or everything, with no exceptions",
   "english": [
     {
       "id": "8dyd1rl8",
-      "word": "anything",
-      "meaning": "anything or everything, with no exceptions",
-      "note": "goes before the verb, even when it is the object: 我乜嘢都唔知 ngo5 mat1 je5 dou1 m4 zi1 \"I don't know anything\". With 唔 or 冇 it means \"nothing, not anything\".",
-      "exampleSentences": [
-        {
-          "id": "fqzd0xxp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37568089"
-        },
-        {
-          "id": "onxdq60v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198243"
-        },
-        {
-          "id": "svtmyots",
-          "corpus": "cantohok",
-          "line": "svtmyots"
-        },
-        {
-          "id": "is278etj",
-          "corpus": "tatoeba",
-          "line": "12276063"
-        }
-      ]
+      "word": "anything"
     },
     {
       "id": "43ohh1az",
-      "word": "everything",
-      "meaning": "anything or everything, with no exceptions",
-      "note": "goes before the verb, even when it is the object: 我乜嘢都唔知 ngo5 mat1 je5 dou1 m4 zi1 \"I don't know anything\". With 唔 or 冇 it means \"nothing, not anything\".",
-      "exampleSentences": [
-        {
-          "id": "m9t28nvx",
-          "corpus": "cantohok",
-          "line": "m9t28nvx"
-        },
-        {
-          "id": "r1guwhyy",
-          "corpus": "tatoeba",
-          "line": "1929129"
-        },
-        {
-          "id": "u4anray4",
-          "corpus": "cantohok",
-          "line": "tetsgrzs"
-        },
-        {
-          "id": "uwfjr87f",
-          "corpus": "cantohok",
-          "line": "eat3fijo"
-        }
-      ]
+      "word": "everything"
     }
   ],
   "traditional": "乜嘢都",
   "jyutping": "mat1 je5 dou1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes before the verb, even when it is the object: 我乜嘢都唔知 ngo5 mat1 je5 dou1 m4 zi1 \"I don't know anything\". With 唔 or 冇 it means \"nothing, not anything\".",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "fqzd0xxp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37568089"
+    },
+    {
+      "id": "onxdq60v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198243"
+    },
+    {
+      "id": "svtmyots",
+      "corpus": "cantohok",
+      "line": "svtmyots"
+    },
+    {
+      "id": "is278etj",
+      "corpus": "tatoeba",
+      "line": "12276063"
+    },
+    {
+      "id": "m9t28nvx",
+      "corpus": "cantohok",
+      "line": "m9t28nvx"
+    },
+    {
+      "id": "r1guwhyy",
+      "corpus": "tatoeba",
+      "line": "1929129"
+    },
+    {
+      "id": "u4anray4",
+      "corpus": "cantohok",
+      "line": "tetsgrzs"
+    },
+    {
+      "id": "uwfjr87f",
+      "corpus": "cantohok",
+      "line": "eat3fijo"
+    }
+  ]
 }

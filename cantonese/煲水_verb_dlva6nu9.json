@@ -1,32 +1,32 @@
 {
   "id": "dlva6nu9",
   "partOfSpeech": "verb",
+  "meaning": "boil water, as in a kettle",
   "english": [
     {
       "id": "ivr3i8r7",
-      "word": "boil",
-      "meaning": "boil water, as in a kettle",
-      "note": "水 seoi2 \"water\" is already part of the word: 煲水沖茶 bou1 seoi2 cung1 caa4 \"boil water to make tea\"",
-      "exampleSentences": [
-        {
-          "id": "kbuoouyb",
-          "corpus": "cantohok",
-          "line": "kbuoouyb"
-        },
-        {
-          "id": "j3yijuqo",
-          "corpus": "tatoeba",
-          "line": "1711883"
-        },
-        {
-          "id": "js4e3ay2",
-          "corpus": "cantohok",
-          "line": "btrs6rie"
-        }
-      ]
+      "word": "boil"
     }
   ],
   "traditional": "煲水",
   "jyutping": "bou1 seoi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "水 seoi2 \"water\" is already part of the word: 煲水沖茶 bou1 seoi2 cung1 caa4 \"boil water to make tea\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kbuoouyb",
+      "corpus": "cantohok",
+      "line": "kbuoouyb"
+    },
+    {
+      "id": "j3yijuqo",
+      "corpus": "tatoeba",
+      "line": "1711883"
+    },
+    {
+      "id": "js4e3ay2",
+      "corpus": "cantohok",
+      "line": "btrs6rie"
+    }
+  ]
 }

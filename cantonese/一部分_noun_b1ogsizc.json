@@ -1,47 +1,45 @@
 {
   "id": "b1ogsizc",
   "partOfSpeech": "noun",
+  "meaning": "a piece or share of a whole",
   "english": [
     {
       "id": "kkbxlnej",
-      "word": "part",
-      "meaning": "a piece or share of a whole",
-      "exampleSentences": [
-        {
-          "id": "4c1d1n7l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449643"
-        },
-        {
-          "id": "m1wlg6xm",
-          "corpus": "cantohok",
-          "line": "jkc65puh"
-        },
-        {
-          "id": "8j8sc526",
-          "corpus": "cantohok",
-          "line": "0jyh3fdg"
-        },
-        {
-          "id": "2r63thho",
-          "corpus": "cantohok",
-          "line": "2r63thho"
-        },
-        {
-          "id": "3c1jb695",
-          "corpus": "cantohok",
-          "line": "bv1oe1lu"
-        }
-      ]
+      "word": "part"
     },
     {
       "id": "eegyxgo0",
-      "word": "portion",
-      "meaning": "a piece or share of a whole",
-      "exampleSentences": []
+      "word": "portion"
     }
   ],
   "traditional": "一部分",
   "jyutping": "jat1 bou6 fan6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4c1d1n7l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449643"
+    },
+    {
+      "id": "m1wlg6xm",
+      "corpus": "cantohok",
+      "line": "jkc65puh"
+    },
+    {
+      "id": "8j8sc526",
+      "corpus": "cantohok",
+      "line": "0jyh3fdg"
+    },
+    {
+      "id": "2r63thho",
+      "corpus": "cantohok",
+      "line": "2r63thho"
+    },
+    {
+      "id": "3c1jb695",
+      "corpus": "cantohok",
+      "line": "bv1oe1lu"
+    }
+  ]
 }

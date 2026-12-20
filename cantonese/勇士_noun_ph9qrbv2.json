@@ -1,32 +1,30 @@
 {
   "id": "ph9qrbv2",
   "partOfSpeech": "noun",
+  "meaning": "brave fighter or courageous person",
   "english": [
     {
       "id": "wj481d0z",
-      "word": "warrior",
-      "meaning": "brave fighter or courageous person",
-      "exampleSentences": [
-        {
-          "id": "qh3fl5zx",
-          "corpus": "cantohok",
-          "line": "qh3fl5zx"
-        },
-        {
-          "id": "mn8vtl1e",
-          "corpus": "hambaanglaang",
-          "line": "00238#0002"
-        }
-      ]
+      "word": "warrior"
     },
     {
       "id": "epvxzdi7",
-      "word": "brave person",
-      "meaning": "brave fighter or courageous person",
-      "exampleSentences": []
+      "word": "brave person"
     }
   ],
   "traditional": "勇士",
   "jyutping": "jung5 si6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qh3fl5zx",
+      "corpus": "cantohok",
+      "line": "qh3fl5zx"
+    },
+    {
+      "id": "mn8vtl1e",
+      "corpus": "hambaanglaang",
+      "line": "00238#0002"
+    }
+  ]
 }

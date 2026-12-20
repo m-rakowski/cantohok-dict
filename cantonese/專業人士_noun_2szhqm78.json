@@ -1,43 +1,40 @@
 {
   "id": "2szhqm78",
   "partOfSpeech": "noun",
+  "meaning": "member of a skilled profession",
   "english": [
     {
       "id": "7ufycsn4",
-      "word": "professional",
-      "meaning": "member of a skilled profession",
-      "exampleSentences": [
-        {
-          "id": "8y9q1mk2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39116004"
-        },
-        {
-          "id": "oz9zurw4",
-          "corpus": "cantohok",
-          "line": "nrctqacr"
-        },
-        {
-          "id": "epy2rjtx",
-          "corpus": "cantohok",
-          "line": "epy2rjtx"
-        }
-      ]
+      "word": "professional"
     },
     {
       "id": "3z6mkap6",
-      "word": "practitioner",
-      "meaning": "member of a skilled profession",
-      "exampleSentences": [
-        {
-          "id": "9ojir7a6",
-          "corpus": "cantohok",
-          "line": "9ojir7a6"
-        }
-      ]
+      "word": "practitioner"
     }
   ],
   "traditional": "專業人士",
   "jyutping": "zyun1 jip6 jan4 si6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8y9q1mk2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39116004"
+    },
+    {
+      "id": "oz9zurw4",
+      "corpus": "cantohok",
+      "line": "nrctqacr"
+    },
+    {
+      "id": "epy2rjtx",
+      "corpus": "cantohok",
+      "line": "epy2rjtx"
+    },
+    {
+      "id": "9ojir7a6",
+      "corpus": "cantohok",
+      "line": "9ojir7a6"
+    }
+  ]
 }

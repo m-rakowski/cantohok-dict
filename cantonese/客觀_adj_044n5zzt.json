@@ -1,35 +1,31 @@
 {
   "id": "044n5zzt",
   "partOfSpeech": "adj",
+  "meaning": "unbiased, based on facts",
   "english": [
     {
       "id": "pku81mmc",
-      "word": "objective",
-      "meaning": "unbiased, based on facts",
-      "note": "opposite: [主觀 zyu2 gun1](kv4fzkh9) \"subjective\"",
-      "exampleSentences": [
-        {
-          "id": "cu3txp52",
-          "corpus": "cantohok",
-          "line": "cu3txp52"
-        }
-      ]
+      "word": "objective"
     },
     {
       "id": "wbxyummt",
-      "word": "unbiased",
-      "meaning": "unbiased, based on facts",
-      "note": "opposite: [主觀 zyu2 gun1](kv4fzkh9) \"subjective\"",
-      "exampleSentences": [
-        {
-          "id": "rqdugmso",
-          "corpus": "cantohok",
-          "line": "rqdugmso"
-        }
-      ]
+      "word": "unbiased"
     }
   ],
   "traditional": "客觀",
   "jyutping": "haak3 gun1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [主觀 zyu2 gun1](kv4fzkh9) \"subjective\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "cu3txp52",
+      "corpus": "cantohok",
+      "line": "cu3txp52"
+    },
+    {
+      "id": "rqdugmso",
+      "corpus": "cantohok",
+      "line": "rqdugmso"
+    }
+  ]
 }

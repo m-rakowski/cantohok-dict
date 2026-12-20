@@ -1,55 +1,51 @@
 {
   "id": "dnkhxzqe",
   "partOfSpeech": "prep",
+  "meaning": "when it comes to, speaking of (a topic)",
   "english": [
     {
       "id": "t7mjjgyn",
-      "word": "regarding",
-      "meaning": "when it comes to, speaking of (a topic)",
-      "note": "goes before the topic, to bring it up or switch to it",
-      "exampleSentences": [
-        {
-          "id": "y9us81yc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38872650"
-        },
-        {
-          "id": "41ptcszh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067224"
-        },
-        {
-          "id": "d05milng",
-          "corpus": "cantohok",
-          "line": "d05milng"
-        },
-        {
-          "id": "d20e6ib5",
-          "corpus": "cantohok",
-          "line": "aklito0i"
-        },
-        {
-          "id": "cbhbvy7d",
-          "corpus": "cantohok",
-          "line": "tgfhaex2"
-        }
-      ]
+      "word": "regarding"
     },
     {
       "id": "8eo83a2u",
-      "word": "concerning",
-      "meaning": "when it comes to, speaking of (a topic)",
-      "note": "goes before the topic, to bring it up or switch to it",
-      "exampleSentences": [
-        {
-          "id": "xeyqp64i",
-          "corpus": "cantohok",
-          "line": "xeyqp64i"
-        }
-      ]
+      "word": "concerning"
     }
   ],
   "traditional": "講到",
   "jyutping": "gong2 dou3",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes before the topic, to bring it up or switch to it",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "y9us81yc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38872650"
+    },
+    {
+      "id": "41ptcszh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067224"
+    },
+    {
+      "id": "d05milng",
+      "corpus": "cantohok",
+      "line": "d05milng"
+    },
+    {
+      "id": "d20e6ib5",
+      "corpus": "cantohok",
+      "line": "aklito0i"
+    },
+    {
+      "id": "cbhbvy7d",
+      "corpus": "cantohok",
+      "line": "tgfhaex2"
+    },
+    {
+      "id": "xeyqp64i",
+      "corpus": "cantohok",
+      "line": "xeyqp64i"
+    }
+  ]
 }

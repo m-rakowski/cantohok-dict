@@ -1,27 +1,27 @@
 {
   "id": "rqg07blg",
   "partOfSpeech": "adj",
+  "meaning": "unusual, peculiar",
   "english": [
     {
       "id": "kpecj43a",
-      "word": "strange",
-      "meaning": "unusual, peculiar",
-      "note": "for everyday \"strange, weird\", the more common word is [奇怪 kei4 gwaai3](4kbcrt5o)",
-      "exampleSentences": [
-        {
-          "id": "lt8vlaww",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37298350"
-        },
-        {
-          "id": "5cxmhn69",
-          "corpus": "hkcancor",
-          "line": "31061b113fc40b1e"
-        }
-      ]
+      "word": "strange"
     }
   ],
   "traditional": "奇特",
   "jyutping": "kei4 dak6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for everyday \"strange, weird\", the more common word is [奇怪 kei4 gwaai3](4kbcrt5o)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "lt8vlaww",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37298350"
+    },
+    {
+      "id": "5cxmhn69",
+      "corpus": "hkcancor",
+      "line": "31061b113fc40b1e"
+    }
+  ]
 }

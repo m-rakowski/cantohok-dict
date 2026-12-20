@@ -1,27 +1,27 @@
 {
   "id": "khpqj6y2",
   "partOfSpeech": "adj",
+  "meaning": "impossible to explain",
   "english": [
     {
       "id": "6mtcr5ye",
-      "word": "inexplicable",
-      "meaning": "impossible to explain",
-      "note": "literally \"explain\" plus 唔到 \"not able to\"",
-      "exampleSentences": [
-        {
-          "id": "b0jo2jbn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38935699"
-        },
-        {
-          "id": "yl4rob89",
-          "corpus": "cantohok",
-          "line": "yl4rob89"
-        }
-      ]
+      "word": "inexplicable"
     }
   ],
   "traditional": "解釋唔到",
   "jyutping": "gaai2 sik1 m4 dou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "literally \"explain\" plus 唔到 \"not able to\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "b0jo2jbn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38935699"
+    },
+    {
+      "id": "yl4rob89",
+      "corpus": "cantohok",
+      "line": "yl4rob89"
+    }
+  ]
 }

@@ -1,69 +1,66 @@
 {
   "id": "azv2mr9r",
   "partOfSpeech": "adj",
+  "meaning": "having good luck",
   "english": [
     {
       "id": "ndgi9ejo",
-      "word": "lucky",
-      "meaning": "having good luck",
-      "note": "eg. 你好好彩 nei5 hou2 hou2 coi2 \"you're very lucky\". Also starts a sentence to mean \"luckily\". Opposite: [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
-      "exampleSentences": [
-        {
-          "id": "4ag90q9c",
-          "corpus": "tatoeba",
-          "line": "6318073"
-        },
-        {
-          "id": "bdujsja8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058369"
-        },
-        {
-          "id": "61d6qgfj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154849"
-        },
-        {
-          "id": "8wopltv6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37067516"
-        },
-        {
-          "id": "jtj5b3bv",
-          "corpus": "tatoeba",
-          "line": "526538"
-        },
-        {
-          "id": "1q3y5gt8",
-          "corpus": "hambaanglaang",
-          "line": "00167p#0048"
-        },
-        {
-          "id": "yaicalvr",
-          "corpus": "tatoeba",
-          "line": "385682"
-        },
-        {
-          "id": "8hajicla",
-          "corpus": "cantohok",
-          "line": "8chsn5ke"
-        },
-        {
-          "id": "kwykvkbt",
-          "corpus": "cantohok",
-          "line": "kwykvkbt"
-        }
-      ]
+      "word": "lucky"
     },
     {
       "id": "9kl6p3au",
-      "word": "fortunate",
-      "meaning": "having good luck",
-      "note": "eg. 你好好彩 nei5 hou2 hou2 coi2 \"you're very lucky\". Also starts a sentence to mean \"luckily\". Opposite: [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
-      "exampleSentences": []
+      "word": "fortunate"
     }
   ],
   "traditional": "好彩",
   "jyutping": "hou2 coi2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 你好好彩 nei5 hou2 hou2 coi2 \"you're very lucky\". Also starts a sentence to mean \"luckily\". Opposite: [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "4ag90q9c",
+      "corpus": "tatoeba",
+      "line": "6318073"
+    },
+    {
+      "id": "bdujsja8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058369"
+    },
+    {
+      "id": "61d6qgfj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154849"
+    },
+    {
+      "id": "8wopltv6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37067516"
+    },
+    {
+      "id": "jtj5b3bv",
+      "corpus": "tatoeba",
+      "line": "526538"
+    },
+    {
+      "id": "1q3y5gt8",
+      "corpus": "hambaanglaang",
+      "line": "00167p#0048"
+    },
+    {
+      "id": "yaicalvr",
+      "corpus": "tatoeba",
+      "line": "385682"
+    },
+    {
+      "id": "8hajicla",
+      "corpus": "cantohok",
+      "line": "8chsn5ke"
+    },
+    {
+      "id": "kwykvkbt",
+      "corpus": "cantohok",
+      "line": "kwykvkbt"
+    }
+  ]
 }

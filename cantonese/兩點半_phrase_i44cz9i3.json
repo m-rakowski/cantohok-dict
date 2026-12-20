@@ -1,37 +1,37 @@
 {
   "id": "i44cz9i3",
   "partOfSpeech": "phrase",
+  "meaning": "2:30 on the clock",
   "english": [
     {
       "id": "ovpz55o9",
-      "word": "half past two",
-      "meaning": "2:30 on the clock",
-      "note": "半 bun3 \"half\" goes after the hour. Careful: two o'clock is [兩點 loeng5 dim2](08zemcvx), with [兩 loeng5](utyxhpom), not [二 ji6](zoa8c1pc).",
-      "exampleSentences": [
-        {
-          "id": "beljv6ce",
-          "corpus": "tatoeba",
-          "line": "6961885"
-        },
-        {
-          "id": "3sz3cwjr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843448"
-        },
-        {
-          "id": "g9b0gvio",
-          "corpus": "tatoeba",
-          "line": "6981913"
-        },
-        {
-          "id": "07jn1q9j",
-          "corpus": "tatoeba",
-          "line": "5761194"
-        }
-      ]
+      "word": "half past two"
     }
   ],
   "traditional": "兩點半",
   "jyutping": "loeng5 dim2 bun3",
-  "cantonesePartOfSpeech": "time word"
+  "note": "半 bun3 \"half\" goes after the hour. Careful: two o'clock is [兩點 loeng5 dim2](08zemcvx), with [兩 loeng5](utyxhpom), not [二 ji6](zoa8c1pc).",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "beljv6ce",
+      "corpus": "tatoeba",
+      "line": "6961885"
+    },
+    {
+      "id": "3sz3cwjr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843448"
+    },
+    {
+      "id": "g9b0gvio",
+      "corpus": "tatoeba",
+      "line": "6981913"
+    },
+    {
+      "id": "07jn1q9j",
+      "corpus": "tatoeba",
+      "line": "5761194"
+    }
+  ]
 }

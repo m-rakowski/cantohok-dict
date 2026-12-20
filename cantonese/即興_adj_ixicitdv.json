@@ -1,32 +1,30 @@
 {
   "id": "ixicitdv",
   "partOfSpeech": "adj",
+  "meaning": "improvised, done on the spot without planning",
   "english": [
     {
       "id": "sj113zgl",
-      "word": "improvisational",
-      "meaning": "improvised, done on the spot without planning",
-      "exampleSentences": []
+      "word": "improvisational"
     },
     {
       "id": "ia672sul",
-      "word": "spontaneous",
-      "meaning": "improvised, done on the spot without planning",
-      "exampleSentences": [
-        {
-          "id": "mc42u4lw",
-          "corpus": "cantohok",
-          "line": "mc42u4lw"
-        },
-        {
-          "id": "26rlyj54",
-          "corpus": "cantohok",
-          "line": "7vm4s66t"
-        }
-      ]
+      "word": "spontaneous"
     }
   ],
   "traditional": "即興",
   "jyutping": "zik1 hing3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "mc42u4lw",
+      "corpus": "cantohok",
+      "line": "mc42u4lw"
+    },
+    {
+      "id": "26rlyj54",
+      "corpus": "cantohok",
+      "line": "7vm4s66t"
+    }
+  ]
 }

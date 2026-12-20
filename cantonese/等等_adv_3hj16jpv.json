@@ -1,42 +1,42 @@
 {
   "id": "3hj16jpv",
   "partOfSpeech": "adv",
+  "meaning": "and so on, at the end of a list",
   "english": [
     {
       "id": "ue3krza3",
-      "word": "and so on",
-      "meaning": "and so on, at the end of a list",
-      "note": "goes after the last item: 茶、咖啡等等 caa4, gaa3 fe1 dang2 dang2 \"tea, coffee and so on\".",
-      "exampleSentences": [
-        {
-          "id": "vlxaaw29",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34891764"
-        },
-        {
-          "id": "ppf8qera",
-          "corpus": "cantohok",
-          "line": "ppf8qera"
-        },
-        {
-          "id": "idwxgopo",
-          "corpus": "hambaanglaang",
-          "line": "00279p#0002"
-        },
-        {
-          "id": "s0tyjhnu",
-          "corpus": "tatoeba",
-          "line": "415937"
-        },
-        {
-          "id": "o1lpbofr",
-          "corpus": "hambaanglaang",
-          "line": "00241p#0029"
-        }
-      ]
+      "word": "and so on"
     }
   ],
   "traditional": "等等",
   "jyutping": "dang2 dang2",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes after the last item: 茶、咖啡等等 caa4, gaa3 fe1 dang2 dang2 \"tea, coffee and so on\".",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "vlxaaw29",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34891764"
+    },
+    {
+      "id": "ppf8qera",
+      "corpus": "cantohok",
+      "line": "ppf8qera"
+    },
+    {
+      "id": "idwxgopo",
+      "corpus": "hambaanglaang",
+      "line": "00279p#0002"
+    },
+    {
+      "id": "s0tyjhnu",
+      "corpus": "tatoeba",
+      "line": "415937"
+    },
+    {
+      "id": "o1lpbofr",
+      "corpus": "hambaanglaang",
+      "line": "00241p#0029"
+    }
+  ]
 }

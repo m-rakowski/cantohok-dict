@@ -1,50 +1,46 @@
 {
   "id": "tg0hsay0",
   "partOfSpeech": "verb",
+  "meaning": "to line up or arrange in proper order",
   "english": [
     {
       "id": "v5g40nfb",
-      "word": "line",
-      "meaning": "to line up or arrange in proper order",
-      "note": "the 好 hou2 on the end shows the result: things end up properly in place",
-      "exampleSentences": [
-        {
-          "id": "fqko74tz",
-          "corpus": "cantohok",
-          "line": "fqko74tz"
-        }
-      ]
+      "word": "line"
     },
     {
       "id": "yj2erk6g",
-      "word": "arrange",
-      "meaning": "to line up or arrange in proper order",
-      "note": "the 好 hou2 on the end shows the result: things end up properly in place",
-      "exampleSentences": [
-        {
-          "id": "8apls296",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40926801"
-        },
-        {
-          "id": "is4rxq9k",
-          "corpus": "cantohok",
-          "line": "is4rxq9k"
-        },
-        {
-          "id": "2jqx8gnf",
-          "corpus": "cantohok",
-          "line": "8afgi41t"
-        },
-        {
-          "id": "2hzxcd9t",
-          "corpus": "cantohok",
-          "line": "09hni1g3"
-        }
-      ]
+      "word": "arrange"
     }
   ],
   "traditional": "排好",
   "jyutping": "paai4 hou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the 好 hou2 on the end shows the result: things end up properly in place",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fqko74tz",
+      "corpus": "cantohok",
+      "line": "fqko74tz"
+    },
+    {
+      "id": "8apls296",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40926801"
+    },
+    {
+      "id": "is4rxq9k",
+      "corpus": "cantohok",
+      "line": "is4rxq9k"
+    },
+    {
+      "id": "2jqx8gnf",
+      "corpus": "cantohok",
+      "line": "8afgi41t"
+    },
+    {
+      "id": "2hzxcd9t",
+      "corpus": "cantohok",
+      "line": "09hni1g3"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "1rr9bcgt",
   "partOfSpeech": "adj",
+  "meaning": "inborn, present from birth",
   "english": [
     {
       "id": "pajmyfql",
-      "word": "inborn",
-      "meaning": "inborn, present from birth",
-      "note": "before a noun, usually takes 嘅: [天生嘅 tin1 saang1 ge3](12eeijf6)",
-      "exampleSentences": [
-        {
-          "id": "tklujj73",
-          "corpus": "cantohok",
-          "line": "tklujj73"
-        }
-      ]
+      "word": "inborn"
     },
     {
       "id": "in9xwkfx",
-      "word": "innate",
-      "meaning": "inborn, present from birth",
-      "note": "before a noun, usually takes 嘅: [天生嘅 tin1 saang1 ge3](12eeijf6)",
-      "exampleSentences": [
-        {
-          "id": "zithu1vs",
-          "corpus": "cantohok",
-          "line": "zithu1vs"
-        }
-      ]
+      "word": "innate"
     }
   ],
   "traditional": "天生",
   "jyutping": "tin1 saang1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "before a noun, usually takes 嘅: [天生嘅 tin1 saang1 ge3](12eeijf6)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "tklujj73",
+      "corpus": "cantohok",
+      "line": "tklujj73"
+    },
+    {
+      "id": "zithu1vs",
+      "corpus": "cantohok",
+      "line": "zithu1vs"
+    }
+  ]
 }

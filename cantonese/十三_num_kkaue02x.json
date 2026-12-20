@@ -1,52 +1,52 @@
 {
   "id": "kkaue02x",
   "partOfSpeech": "num",
+  "meaning": "the number 13",
   "english": [
     {
       "id": "vkydiyeq",
-      "word": "thirteen",
-      "meaning": "the number 13",
-      "note": "for age, add 歲 seoi3 right after, with no word for \"be\": 我十三歲 ngo5 sap6 saam1 seoi3 \"I'm thirteen\"",
-      "exampleSentences": [
-        {
-          "id": "9ol8rda4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40736126"
-        },
-        {
-          "id": "7184cycj",
-          "corpus": "hkcancor",
-          "line": "f98922960983b2b2"
-        },
-        {
-          "id": "ueccrh4c",
-          "corpus": "hkcancor",
-          "line": "62a6d8a76516418c"
-        },
-        {
-          "id": "j9fyf643",
-          "corpus": "cantohok",
-          "line": "j9fyf643"
-        },
-        {
-          "id": "ge3k459a",
-          "corpus": "tatoeba",
-          "line": "5761234"
-        },
-        {
-          "id": "c5blhneb",
-          "corpus": "cantohok",
-          "line": "d84bbaub"
-        },
-        {
-          "id": "k6h4gzld",
-          "corpus": "tatoeba",
-          "line": "12093449"
-        }
-      ]
+      "word": "thirteen"
     }
   ],
   "traditional": "十三",
   "jyutping": "sap6 saam1",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "for age, add 歲 seoi3 right after, with no word for \"be\": 我十三歲 ngo5 sap6 saam1 seoi3 \"I'm thirteen\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "9ol8rda4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40736126"
+    },
+    {
+      "id": "7184cycj",
+      "corpus": "hkcancor",
+      "line": "f98922960983b2b2"
+    },
+    {
+      "id": "ueccrh4c",
+      "corpus": "hkcancor",
+      "line": "62a6d8a76516418c"
+    },
+    {
+      "id": "j9fyf643",
+      "corpus": "cantohok",
+      "line": "j9fyf643"
+    },
+    {
+      "id": "ge3k459a",
+      "corpus": "tatoeba",
+      "line": "5761234"
+    },
+    {
+      "id": "c5blhneb",
+      "corpus": "cantohok",
+      "line": "d84bbaub"
+    },
+    {
+      "id": "k6h4gzld",
+      "corpus": "tatoeba",
+      "line": "12093449"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "aivsx3ui",
   "partOfSpeech": "adj",
+  "meaning": "not sure, not certain",
   "english": [
     {
       "id": "dbtl4kic",
-      "word": "uncertain",
-      "meaning": "not sure, not certain",
-      "note": "eg. someone asks you the time a shop closes or whether a friend is coming: 我唔肯定 ngo5 m4 hang2 ding6 \"I'm not sure\". Opposite: [肯定 hang2 ding6](uqg1p5iz)",
-      "exampleSentences": [
-        {
-          "id": "nt99s3l5",
-          "corpus": "tatoeba",
-          "line": "5734080"
-        },
-        {
-          "id": "55ajhtmm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040821"
-        },
-        {
-          "id": "k6rdat5t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973109"
-        },
-        {
-          "id": "ky6v78cb",
-          "corpus": "cantohok",
-          "line": "ky6v78cb"
-        }
-      ]
+      "word": "uncertain"
     },
     {
       "id": "omimukvz",
-      "word": "unsure",
-      "meaning": "not sure, not certain",
-      "note": "eg. someone asks you the time a shop closes or whether a friend is coming: 我唔肯定 ngo5 m4 hang2 ding6 \"I'm not sure\". Opposite: [肯定 hang2 ding6](uqg1p5iz)",
-      "exampleSentences": [
-        {
-          "id": "sjcaqtfd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40817296"
-        },
-        {
-          "id": "x4ifter3",
-          "corpus": "cantohok",
-          "line": "x4ifter3"
-        }
-      ]
+      "word": "unsure"
     }
   ],
   "traditional": "唔肯定",
   "jyutping": "m4 hang2 ding6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. someone asks you the time a shop closes or whether a friend is coming: 我唔肯定 ngo5 m4 hang2 ding6 \"I'm not sure\". Opposite: [肯定 hang2 ding6](uqg1p5iz)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "nt99s3l5",
+      "corpus": "tatoeba",
+      "line": "5734080"
+    },
+    {
+      "id": "55ajhtmm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040821"
+    },
+    {
+      "id": "k6rdat5t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973109"
+    },
+    {
+      "id": "ky6v78cb",
+      "corpus": "cantohok",
+      "line": "ky6v78cb"
+    },
+    {
+      "id": "sjcaqtfd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40817296"
+    },
+    {
+      "id": "x4ifter3",
+      "corpus": "cantohok",
+      "line": "x4ifter3"
+    }
+  ]
 }

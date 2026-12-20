@@ -1,48 +1,45 @@
 {
   "id": "q11nh4ie",
   "partOfSpeech": "adj",
+  "meaning": "eye-catching, easy to see",
   "english": [
     {
       "id": "fyygpnm9",
-      "word": "prominent",
-      "meaning": "eye-catching, easy to see",
-      "exampleSentences": [
-        {
-          "id": "11dgsk79",
-          "corpus": "cantohok",
-          "line": "11dgsk79"
-        },
-        {
-          "id": "134ihs03",
-          "corpus": "cantohok",
-          "line": "zv5pi76a"
-        }
-      ]
+      "word": "prominent"
     },
     {
       "id": "kwleg1u2",
-      "word": "noticeable",
-      "meaning": "eye-catching, easy to see",
-      "exampleSentences": [
-        {
-          "id": "r8mykkz9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040118"
-        },
-        {
-          "id": "4k2vxmvl",
-          "corpus": "cantohok",
-          "line": "4k2vxmvl"
-        },
-        {
-          "id": "ut7sg4xj",
-          "corpus": "cantohok",
-          "line": "2mkjcgat"
-        }
-      ]
+      "word": "noticeable"
     }
   ],
   "traditional": "顯眼",
   "jyutping": "hin2 ngaan5",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "11dgsk79",
+      "corpus": "cantohok",
+      "line": "11dgsk79"
+    },
+    {
+      "id": "134ihs03",
+      "corpus": "cantohok",
+      "line": "zv5pi76a"
+    },
+    {
+      "id": "r8mykkz9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040118"
+    },
+    {
+      "id": "4k2vxmvl",
+      "corpus": "cantohok",
+      "line": "4k2vxmvl"
+    },
+    {
+      "id": "ut7sg4xj",
+      "corpus": "cantohok",
+      "line": "2mkjcgat"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "xmtx7wki",
   "partOfSpeech": "adj",
+  "meaning": "stuck, unable to move",
   "english": [
     {
       "id": "j6q1sh8v",
-      "word": "stuck",
-      "meaning": "stuck, unable to move",
-      "note": "[郁 juk1](hyhxhrup) \"move\" plus 唔到 m4 dou2 \"can't\". For a person or thing that physically cannot budge",
-      "exampleSentences": [
-        {
-          "id": "riu9cqbi",
-          "corpus": "cantohok",
-          "line": "oyytqcmn"
-        },
-        {
-          "id": "y9mpxyv7",
-          "corpus": "cantohok",
-          "line": "y9mpxyv7"
-        },
-        {
-          "id": "hqwr2xgq",
-          "corpus": "cantohok",
-          "line": "92vq075k"
-        },
-        {
-          "id": "wxbx10ph",
-          "corpus": "cantohok",
-          "line": "3aavezt3"
-        },
-        {
-          "id": "llgv4k1z",
-          "corpus": "cantohok",
-          "line": "tvrcmfi0"
-        },
-        {
-          "id": "mq0dna2o",
-          "corpus": "cantohok",
-          "line": "gcpc75jl"
-        }
-      ]
+      "word": "stuck"
     },
     {
       "id": "ullxml0h",
-      "word": "unable to move",
-      "meaning": "stuck, unable to move",
-      "note": "[郁 juk1](hyhxhrup) \"move\" plus 唔到 m4 dou2 \"can't\". For a person or thing that physically cannot budge",
-      "exampleSentences": [
-        {
-          "id": "w3muahgq",
-          "corpus": "cantohok",
-          "line": "w3muahgq"
-        }
-      ]
+      "word": "unable to move"
     }
   ],
   "traditional": "郁唔到",
   "jyutping": "juk1 m4 dou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[郁 juk1](hyhxhrup) \"move\" plus 唔到 m4 dou2 \"can't\". For a person or thing that physically cannot budge",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "riu9cqbi",
+      "corpus": "cantohok",
+      "line": "oyytqcmn"
+    },
+    {
+      "id": "y9mpxyv7",
+      "corpus": "cantohok",
+      "line": "y9mpxyv7"
+    },
+    {
+      "id": "hqwr2xgq",
+      "corpus": "cantohok",
+      "line": "92vq075k"
+    },
+    {
+      "id": "wxbx10ph",
+      "corpus": "cantohok",
+      "line": "3aavezt3"
+    },
+    {
+      "id": "llgv4k1z",
+      "corpus": "cantohok",
+      "line": "tvrcmfi0"
+    },
+    {
+      "id": "mq0dna2o",
+      "corpus": "cantohok",
+      "line": "gcpc75jl"
+    },
+    {
+      "id": "w3muahgq",
+      "corpus": "cantohok",
+      "line": "w3muahgq"
+    }
+  ]
 }

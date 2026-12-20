@@ -1,60 +1,56 @@
 {
   "id": "xncysief",
   "partOfSpeech": "noun",
+  "meaning": "a physical or inner sense of something",
   "english": [
     {
       "id": "mep30i8q",
-      "word": "feeling",
-      "meaning": "a physical or inner sense of something",
-      "note": "a noun. To say \"I feel that…\" or \"I think…\", use [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "3pyvbxhw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40941030"
-        },
-        {
-          "id": "kgn0wp99",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140921"
-        },
-        {
-          "id": "pt1iqdbc",
-          "corpus": "cantohok",
-          "line": "pt1iqdbc"
-        },
-        {
-          "id": "rik2dqdo",
-          "corpus": "cantohok",
-          "line": "9q4z5z5h"
-        },
-        {
-          "id": "p12wbul5",
-          "corpus": "cantohok",
-          "line": "r3v89yn7"
-        }
-      ]
+      "word": "feeling"
     },
     {
       "id": "2gypd7bn",
-      "word": "sensation",
-      "meaning": "a physical or inner sense of something",
-      "note": "a noun. To say \"I feel that…\" or \"I think…\", use [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "h48ylv0p",
-          "corpus": "cantohok",
-          "line": "h48ylv0p"
-        },
-        {
-          "id": "z7p3rlsk",
-          "corpus": "cantohok",
-          "line": "7owghy4e"
-        }
-      ]
+      "word": "sensation"
     }
   ],
   "traditional": "感覺",
   "jyutping": "gam2 gok3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a noun. To say \"I feel that…\" or \"I think…\", use [覺得 gok3 dak1](vomtrmqa)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3pyvbxhw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40941030"
+    },
+    {
+      "id": "kgn0wp99",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140921"
+    },
+    {
+      "id": "pt1iqdbc",
+      "corpus": "cantohok",
+      "line": "pt1iqdbc"
+    },
+    {
+      "id": "rik2dqdo",
+      "corpus": "cantohok",
+      "line": "9q4z5z5h"
+    },
+    {
+      "id": "p12wbul5",
+      "corpus": "cantohok",
+      "line": "r3v89yn7"
+    },
+    {
+      "id": "h48ylv0p",
+      "corpus": "cantohok",
+      "line": "h48ylv0p"
+    },
+    {
+      "id": "z7p3rlsk",
+      "corpus": "cantohok",
+      "line": "7owghy4e"
+    }
+  ]
 }

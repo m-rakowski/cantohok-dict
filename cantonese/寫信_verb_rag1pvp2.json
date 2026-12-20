@@ -1,57 +1,57 @@
 {
   "id": "rag1pvp2",
   "partOfSpeech": "verb",
+  "meaning": "write a letter",
   "english": [
     {
       "id": "krj5lojw",
-      "word": "write a letter",
-      "meaning": "write a letter",
-      "note": "the person you write to comes after [俾 bei2](r1hp4yae): 寫信俾你 se2 seon3 bei2 nei5 \"write to you\"",
-      "exampleSentences": [
-        {
-          "id": "vul1pv5n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34960380"
-        },
-        {
-          "id": "rdf9izc3",
-          "corpus": "hkcancor",
-          "line": "5111a4fd86e3c5d3"
-        },
-        {
-          "id": "1plakphm",
-          "corpus": "tatoeba",
-          "line": "3463030"
-        },
-        {
-          "id": "8ai0jxu2",
-          "corpus": "tatoeba",
-          "line": "481458"
-        },
-        {
-          "id": "c9yyaaqc",
-          "corpus": "tatoeba",
-          "line": "868382"
-        },
-        {
-          "id": "tbxjdbsi",
-          "corpus": "tatoeba",
-          "line": "554632"
-        },
-        {
-          "id": "tq8qqpiy",
-          "corpus": "cantohok",
-          "line": "t065tg5s"
-        },
-        {
-          "id": "bv0wbz25",
-          "corpus": "cantohok",
-          "line": "ptmbk21m"
-        }
-      ]
+      "word": "write a letter"
     }
   ],
   "traditional": "寫信",
   "jyutping": "se2 seon3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person you write to comes after [俾 bei2](r1hp4yae): 寫信俾你 se2 seon3 bei2 nei5 \"write to you\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vul1pv5n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34960380"
+    },
+    {
+      "id": "rdf9izc3",
+      "corpus": "hkcancor",
+      "line": "5111a4fd86e3c5d3"
+    },
+    {
+      "id": "1plakphm",
+      "corpus": "tatoeba",
+      "line": "3463030"
+    },
+    {
+      "id": "8ai0jxu2",
+      "corpus": "tatoeba",
+      "line": "481458"
+    },
+    {
+      "id": "c9yyaaqc",
+      "corpus": "tatoeba",
+      "line": "868382"
+    },
+    {
+      "id": "tbxjdbsi",
+      "corpus": "tatoeba",
+      "line": "554632"
+    },
+    {
+      "id": "tq8qqpiy",
+      "corpus": "cantohok",
+      "line": "t065tg5s"
+    },
+    {
+      "id": "bv0wbz25",
+      "corpus": "cantohok",
+      "line": "ptmbk21m"
+    }
+  ]
 }

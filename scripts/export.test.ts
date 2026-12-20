@@ -146,7 +146,7 @@ test('every export says which words a person has checked; Pleco marks the rest a
   const files = validFixture()
   const path = 'cantonese/星期四_noun_ppppppp3.json'
   const page = JSON.parse(files[path])
-  page.english[0].checked = true
+  page.checked = true
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const checked = loadValidRepo(writeTree(storeAllPages(files)))
   const csv = toCsv(checked).split('\n')
@@ -231,28 +231,20 @@ function pagesFixture(): Record<string, string> {
   const files = validFixture()
   const write = (path: string, value: unknown) => (files[path] = JSON.stringify(value, null, 2) + '\n')
   const thursday = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json'])
-  thursday.english[0].exampleSentences = [ex('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3')]
+  thursday.exampleSentences = [ex('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3')]
   write('cantonese/星期四_noun_ppppppp3.json', thursday)
   write('cantonese/星期四_noun_ppppppp4.json', {
     id: 'ppppppp4',
     partOfSpeech: 'noun',
     traditional: '星期四',
     jyutping: 'sing1 kei4 sei3',
-    english: [
-      {
-        word: 'Thurs',
-        meaning: 'weekday name',
-        register: 'written',
-        note: 'Short for Thursday.',
-        exampleSentences: [
-          ex('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
-        ],
-      },
-      {
-        word: 'Thursday',
-        meaning: 'weekday name',
-        exampleSentences: [ex('Thursday is busy.', '星期四好忙。', 'sing1 kei4 sei3 hou2 mong4')],
-      },
+    meaning: 'weekday name',
+    register: 'written',
+    note: 'Short for Thursday.',
+    english: [{ word: 'Thurs' }, { word: 'Thursday' }],
+    exampleSentences: [
+      ex('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
+      ex('Thursday is busy.', '星期四好忙。', 'sing1 kei4 sei3 hou2 mong4'),
     ],
   })
   write('cantonese/週四_noun_ppppppp0.json', {
@@ -260,7 +252,10 @@ function pagesFixture(): Record<string, string> {
     partOfSpeech: 'noun',
     traditional: '週四',
     jyutping: 'zau1 sei3',
-    english: [{ word: 'Thursday', meaning: 'fourth weekday', note: 'Used in writing.', exampleSentences: [] }],
+    meaning: 'fourth weekday',
+    note: 'Used in writing.',
+    english: [{ word: 'Thursday' }],
+    exampleSentences: [],
   })
   const lookup = JSON.parse(files['pages-by-id.json'])
   lookup.ppppppp0 = 'ppppppp0'
@@ -275,7 +270,7 @@ function pagesFixture(): Record<string, string> {
 
 const pagesRepo = () => loadValidRepo(writeTree(storeAllPages(pagesFixture())))
 
-test('toJsonl reads the pages: order, id-less entries, fallbacks and the example rule', () => {
+test('toJsonl reads the pages: order, id-less entries, fallbacks and the page text on every word', () => {
   const lines = toJsonl(pagesRepo())
     .trimEnd()
     .split('\n')
@@ -306,7 +301,7 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the example
       note: 'Used in writing.',
     },
     {
-      // own position (1) names the word, so it wins over the earlier sentence that also does
+      // the second word of a page: the page's register, note and first sentence, as its first word has them
       id: 'ppppppp4:Thursday',
       ...thursday,
       meaning: 'weekday name',
@@ -314,8 +309,9 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the example
       traditional: '星期四',
       jyutping: 'sing1 kei4 sei3',
       share: 0,
-      note: '',
-      example: shown('Thursday is busy.', '星期四好忙。', 'sing1 kei4 sei3 hou2 mong4'),
+      register: 'written',
+      note: 'Short for Thursday.',
+      example: shown('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
     },
     {
       id: 'aaaaaaa2',
@@ -395,7 +391,7 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
-  page.english[0].exampleSentences.push(
+  page.exampleSentences.push(
     // 的士 twice: only the first is bolded, in the text and in the reading. Nothing says which
     // copy is the word (in 呢套戲好好睇 only the first 好 means "very"), and the first usually is.
     ex('Cab after cab went by.', '的士一架架的士過。', 'dik1 si2 jat1 gaa3 gaa3 dik1 si2 gwo3'),
@@ -418,11 +414,11 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
   )
 })
 
-test('toCsv shows the first sentence of the entry, and none for an entry with none', () => {
+test('toCsv shows the first sentence of the page on every row of the page', () => {
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
-  const [first] = page.english[0].exampleSentences
+  const [first] = page.exampleSentences
   const other = {
     id: 'sssssss2',
     english: 'The Cabbage was cheap.',
@@ -430,8 +426,8 @@ test('toCsv shows the first sentence of the entry, and none for an entry with no
     jyutping: 'je4 coi3 hou2 peng4',
     source: { by: 'contributor' },
   }
-  page.english[0].exampleSentences = [first, other]
-  page.english.push({ word: 'off', meaning: 'taxi', exampleSentences: [] })
+  page.exampleSentences = [first, other]
+  page.english.push({ word: 'off' })
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const rows = toCsv(loadValidRepo(writeTree(storeAllPages(files)))).split('\n')
   const cab = rows.find(line => line.startsWith('aaaaaaa1,'))
@@ -440,14 +436,15 @@ test('toCsv shows the first sentence of the entry, and none for an entry with no
     'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
   )
   const off = rows.find(line => line.startsWith('ppppppp1:off,'))
-  assert.equal(off, 'ppppppp1:off,off,noun,taxi,的士,dik1 si2,,,,,,,,')
+  // The page's second word: the same meaning, note and sentence, under its own id and word.
+  assert.equal(off, cab!.replace('aaaaaaa1,cab,', 'ppppppp1:off,off,'))
 })
 
 test("the exports name a copied sentence's corpus line, and who wrote its English", () => {
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
-  page.english[0].exampleSentences[0] = { id: 'sssssss1', corpus: 'hkcancor', line: '5a5bd02187dbff6a' }
+  page.exampleSentences[0] = { id: 'sssssss1', corpus: 'hkcancor', line: '5a5bd02187dbff6a' }
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const copied = loadValidRepo(writeTree(storeAllPages(files)))
   const cab = toCsv(copied)
@@ -465,7 +462,7 @@ test("the csv names who rewrote a written sentence's English", () => {
   const files = validFixture()
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = readResolvedPage(files, path)
-  page.english[0].exampleSentences[0].source = { by: 'gpt-5.6-luna', englishBy: 'claude-opus-5.5' }
+  page.exampleSentences[0].source = { by: 'gpt-5.6-luna', englishBy: 'claude-opus-5.5' }
   storeResolvedPage(files, path, page)
   const cab = toCsv(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
@@ -482,7 +479,9 @@ test('the English exports leave out an entry with no English word', () => {
         traditional: '啊',
         partOfSpeech: null,
         jyutping: 'aa3',
-        english: [{ word: null, meaning: 'softens a question', exampleSentences: [] }],
+        meaning: 'softens a question',
+        english: [{ word: null }],
+        exampleSentences: [],
       },
       null,
       2,
@@ -502,7 +501,7 @@ test('toPleco bolds the first run that sounds like the word when characters and 
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
   // "Uber" is read as two syllables: 4 Chinese characters, 6 syllables, so positions cannot be lined up.
-  page.english[0].exampleSentences = [ex('I took an Uber taxi.', '我搭Uber的士。', 'ngo5 daap3 jau1 baa4 dik1 si2')]
+  page.exampleSentences = [ex('I took an Uber taxi.', '我搭Uber的士。', 'ngo5 daap3 jau1 baa4 dik1 si2')]
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const cab = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')

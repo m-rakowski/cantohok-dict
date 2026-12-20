@@ -1,32 +1,32 @@
 {
   "id": "d99c3tc3",
   "partOfSpeech": "phrase",
+  "meaning": "on the way, during the journey",
   "english": [
     {
       "id": "nu7mcdrd",
-      "word": "on the way",
-      "meaning": "on the way, during the journey",
-      "note": "goes before the verb: 我途中撞到阿Tom ngo5 tou4 zung1 zong6 dou2 aa3 Tom \"I ran into Tom on the way\"",
-      "exampleSentences": [
-        {
-          "id": "avq15zzr",
-          "corpus": "tatoeba",
-          "line": "5360858"
-        },
-        {
-          "id": "vx6yxd16",
-          "corpus": "cantohok",
-          "line": "3uwnsi7a"
-        },
-        {
-          "id": "pyl5hvta",
-          "corpus": "cantohok",
-          "line": "c07fzfag"
-        }
-      ]
+      "word": "on the way"
     }
   ],
   "traditional": "途中",
   "jyutping": "tou4 zung1",
-  "cantonesePartOfSpeech": "place word"
+  "note": "goes before the verb: 我途中撞到阿Tom ngo5 tou4 zung1 zong6 dou2 aa3 Tom \"I ran into Tom on the way\"",
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "avq15zzr",
+      "corpus": "tatoeba",
+      "line": "5360858"
+    },
+    {
+      "id": "vx6yxd16",
+      "corpus": "cantohok",
+      "line": "3uwnsi7a"
+    },
+    {
+      "id": "pyl5hvta",
+      "corpus": "cantohok",
+      "line": "c07fzfag"
+    }
+  ]
 }

@@ -29,32 +29,25 @@ export interface Row {
   register?: Register
   note: string
   example?: Example
-  /** A person has checked the entry (`EnglishEntry.checked`). */
+  /** A person has checked the page's meaning and note (`PageFile.checked`). */
   checked?: true
 }
 
 /**
- * One English word on a page, with its own meaning. `exampleSentences` are the sentences shown with
- * this word (always present, possibly empty). An entry with an `id` came from the dictionary's
- * first build; an entry without an `id` is one an editor added.
+ * One English word of a page. An entry with an `id` came from the dictionary's first build or was given one since; an
+ * entry without an `id` is one an editor added. What the page says about its words (meaning, note, register,
+ * sentences) is the page's, once.
  */
 export interface EnglishEntry {
-  /** Null when English has no word for it (a sentence-final particle like 啊); `meaning` then says what it does. */
+  /** Null when English has no word for it (a sentence-final particle like 啊); the page's `meaning` then says what it does. */
   word: string | null
   id?: string
-  meaning: string
-  note?: string
-  register?: Register
-  /** A person has checked this word's meaning and note; absent, it is as the AI wrote it. */
-  checked?: true
-  exampleSentences: Example[]
 }
 
 /**
  * A Cantonese word page: cantonese/<traditional>_<partOfSpeech>_<id>.json (or <traditional>_<id>.json with no English
- * word). It has one reading and one sense; a second
- * sense of the same word is a second page file. The page has no meaning, note or register of its own: each English
- * entry carries its own.
+ * word). It has one reading and one sense; a second sense of the same word is a second page file. So it has one
+ * meaning, one note, one register and one list of sentences, whichever of its English words a reader came by.
  */
 export interface PageFile {
   id: string
@@ -62,7 +55,15 @@ export interface PageFile {
   /** The English word's type; null exactly when no entry has an English word. */
   partOfSpeech: string | null
   jyutping: string
+  /** What the word means on this page, in plain words. */
+  meaning: string
+  note?: string
+  register?: Register
+  /** A person has checked this page's meaning and note; absent, they are as the AI wrote them. */
+  checked?: true
   english: EnglishEntry[]
+  /** The sentences the page shows (always present, possibly empty). */
+  exampleSentences: Example[]
   /** What kind of word it is in Cantonese ("time word"); `partOfSpeech` is the English word's. */
   cantonesePartOfSpeech?: string
   /** Other spellings of the word, none equal to `traditional`. */

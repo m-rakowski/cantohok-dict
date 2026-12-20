@@ -1,37 +1,32 @@
 {
   "id": "tg4oladw",
   "partOfSpeech": "noun",
+  "meaning": "beast, brute (insult for a cruel person)",
   "english": [
     {
       "id": "il830u31",
-      "word": "beast",
-      "meaning": "beast, brute (insult for a cruel person)",
-      "register": "vulgar",
-      "note": "vulgar: a very strong insult for a cruel or brutal person. Do not use it lightly.",
-      "exampleSentences": [
-        {
-          "id": "trd6xhx3",
-          "corpus": "cantohok",
-          "line": "trd6xhx3"
-        }
-      ]
+      "word": "beast"
     },
     {
       "id": "aihrxy27",
-      "word": "brute",
-      "meaning": "beast, brute (insult for a cruel person)",
-      "register": "vulgar",
-      "note": "vulgar: a very strong insult for a cruel or brutal person. Do not use it lightly.",
-      "exampleSentences": [
-        {
-          "id": "kc4mtbiv",
-          "corpus": "cantohok",
-          "line": "kc4mtbiv"
-        }
-      ]
+      "word": "brute"
     }
   ],
   "traditional": "畜生",
   "jyutping": "cuk1 saang1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "vulgar",
+  "note": "vulgar: a very strong insult for a cruel or brutal person. Do not use it lightly.",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "trd6xhx3",
+      "corpus": "cantohok",
+      "line": "trd6xhx3"
+    },
+    {
+      "id": "kc4mtbiv",
+      "corpus": "cantohok",
+      "line": "kc4mtbiv"
+    }
+  ]
 }

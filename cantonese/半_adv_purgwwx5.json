@@ -1,37 +1,37 @@
 {
   "id": "purgwwx5",
   "partOfSpeech": "adv",
+  "meaning": "half, partly",
   "english": [
     {
       "id": "0d9tjkqu",
-      "word": "half",
-      "meaning": "half, partly",
-      "note": "goes before the verb or adjective: 半透明 bun3 tau3 ming4 \"semi-transparent\"",
-      "exampleSentences": [
-        {
-          "id": "73nnvlls",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924773"
-        },
-        {
-          "id": "9qdxlujs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34358102"
-        },
-        {
-          "id": "cp9bn4tx",
-          "corpus": "cantohok",
-          "line": "cp9bn4tx"
-        },
-        {
-          "id": "b10v9n7e",
-          "corpus": "cantohok",
-          "line": "tryg07yj"
-        }
-      ]
+      "word": "half"
     }
   ],
   "traditional": "半",
   "jyutping": "bun3",
-  "cantonesePartOfSpeech": "prefix"
+  "note": "goes before the verb or adjective: 半透明 bun3 tau3 ming4 \"semi-transparent\"",
+  "cantonesePartOfSpeech": "prefix",
+  "exampleSentences": [
+    {
+      "id": "73nnvlls",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924773"
+    },
+    {
+      "id": "9qdxlujs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34358102"
+    },
+    {
+      "id": "cp9bn4tx",
+      "corpus": "cantohok",
+      "line": "cp9bn4tx"
+    },
+    {
+      "id": "b10v9n7e",
+      "corpus": "cantohok",
+      "line": "tryg07yj"
+    }
+  ]
 }

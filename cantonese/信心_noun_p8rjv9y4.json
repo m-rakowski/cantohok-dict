@@ -1,68 +1,60 @@
 {
   "id": "p8rjv9y4",
   "partOfSpeech": "noun",
+  "meaning": "confidence or trust, in yourself, someone or an outcome",
   "english": [
     {
       "id": "083x0qat",
-      "word": "confidence",
-      "meaning": "confidence or trust, in yourself, someone or an outcome",
-      "note": "\"to be confident\" is [有信心 jau5 seon3 sam1](ntijqzds), literally \"have confidence\"",
-      "exampleSentences": [
-        {
-          "id": "4i7u2nne",
-          "corpus": "hkcancor",
-          "line": "85ca2ad32ea2979c"
-        },
-        {
-          "id": "jejg90tk",
-          "corpus": "cantohok",
-          "line": "jejg90tk"
-        },
-        {
-          "id": "pvfhyz2v",
-          "corpus": "cantohok",
-          "line": "dh8mttkg"
-        },
-        {
-          "id": "ll05vpqa",
-          "corpus": "cantohok",
-          "line": "mstqw2z5"
-        }
-      ]
+      "word": "confidence"
     },
     {
       "id": "ci9a8890",
-      "word": "self-confidence",
-      "meaning": "confidence or trust, in yourself, someone or an outcome",
-      "note": "\"to be confident\" is [有信心 jau5 seon3 sam1](ntijqzds), literally \"have confidence\"",
-      "exampleSentences": [
-        {
-          "id": "v6xdkqt5",
-          "corpus": "hkcancor",
-          "line": "7f110f49ef66554b"
-        },
-        {
-          "id": "jftiz5oy",
-          "corpus": "cantohok",
-          "line": "jftiz5oy"
-        }
-      ]
+      "word": "self-confidence"
     },
     {
       "id": "8vkt4233",
-      "word": "faith",
-      "meaning": "confidence or trust, in yourself, someone or an outcome",
-      "note": "\"to be confident\" is [有信心 jau5 seon3 sam1](ntijqzds), literally \"have confidence\"",
-      "exampleSentences": [
-        {
-          "id": "1820bsl5",
-          "corpus": "cantohok",
-          "line": "1820bsl5"
-        }
-      ]
+      "word": "faith"
     }
   ],
   "traditional": "信心",
   "jyutping": "seon3 sam1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"to be confident\" is [有信心 jau5 seon3 sam1](ntijqzds), literally \"have confidence\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4i7u2nne",
+      "corpus": "hkcancor",
+      "line": "85ca2ad32ea2979c"
+    },
+    {
+      "id": "jejg90tk",
+      "corpus": "cantohok",
+      "line": "jejg90tk"
+    },
+    {
+      "id": "pvfhyz2v",
+      "corpus": "cantohok",
+      "line": "dh8mttkg"
+    },
+    {
+      "id": "ll05vpqa",
+      "corpus": "cantohok",
+      "line": "mstqw2z5"
+    },
+    {
+      "id": "v6xdkqt5",
+      "corpus": "hkcancor",
+      "line": "7f110f49ef66554b"
+    },
+    {
+      "id": "jftiz5oy",
+      "corpus": "cantohok",
+      "line": "jftiz5oy"
+    },
+    {
+      "id": "1820bsl5",
+      "corpus": "cantohok",
+      "line": "1820bsl5"
+    }
+  ]
 }

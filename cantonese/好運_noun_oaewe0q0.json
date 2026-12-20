@@ -1,45 +1,41 @@
 {
   "id": "oaewe0q0",
   "partOfSpeech": "noun",
+  "meaning": "good luck",
   "english": [
     {
       "id": "jbmnzxjd",
-      "word": "fortune",
-      "meaning": "good luck",
-      "note": "eg. 祝你好運 zuk1 nei5 hou2 wan6 \"good luck!\". For luck in general, good or bad, see: [運氣 wan6 hei3](t7p16kdn)",
-      "exampleSentences": [
-        {
-          "id": "n6g89dvu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31605940"
-        },
-        {
-          "id": "qc1wyuue",
-          "corpus": "cantohok",
-          "line": "qc1wyuue"
-        },
-        {
-          "id": "13yvy1hv",
-          "corpus": "hambaanglaang",
-          "line": "00251p#0029"
-        }
-      ]
+      "word": "fortune"
     },
     {
       "id": "z7351fpt",
-      "word": "luck",
-      "meaning": "good luck",
-      "note": "eg. 祝你好運 zuk1 nei5 hou2 wan6 \"good luck!\". For luck in general, good or bad, see: [運氣 wan6 hei3](t7p16kdn)",
-      "exampleSentences": [
-        {
-          "id": "xd78uvmo",
-          "corpus": "cantohok",
-          "line": "xd78uvmo"
-        }
-      ]
+      "word": "luck"
     }
   ],
   "traditional": "好運",
   "jyutping": "hou2 wan6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 祝你好運 zuk1 nei5 hou2 wan6 \"good luck!\". For luck in general, good or bad, see: [運氣 wan6 hei3](t7p16kdn)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n6g89dvu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31605940"
+    },
+    {
+      "id": "qc1wyuue",
+      "corpus": "cantohok",
+      "line": "qc1wyuue"
+    },
+    {
+      "id": "13yvy1hv",
+      "corpus": "hambaanglaang",
+      "line": "00251p#0029"
+    },
+    {
+      "id": "xd78uvmo",
+      "corpus": "cantohok",
+      "line": "xd78uvmo"
+    }
+  ]
 }

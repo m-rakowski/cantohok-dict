@@ -1,45 +1,41 @@
 {
   "id": "y836eg9i",
   "partOfSpeech": "adj",
+  "meaning": "with nothing or nobody inside",
   "english": [
     {
       "id": "k1w0fkkq",
-      "word": "empty",
-      "meaning": "with nothing or nobody inside",
-      "note": "eg. 個樽係空嘅 go3 zeon1 hai6 hung1 ge3 \"the bottle is empty\". 空 sounds the same as 凶 hung1 \"bad luck\", so property ads often call a vacant flat [吉 gat1](1jjht46f) \"lucky\" instead",
-      "exampleSentences": [
-        {
-          "id": "m86g6fsh",
-          "corpus": "tatoeba",
-          "line": "7032072"
-        },
-        {
-          "id": "j9tud806",
-          "corpus": "tatoeba",
-          "line": "534265"
-        },
-        {
-          "id": "zxhcahxd",
-          "corpus": "cantohok",
-          "line": "zxhcahxd"
-        }
-      ]
+      "word": "empty"
     },
     {
       "id": "cxm86n38",
-      "word": "vacant",
-      "meaning": "with nothing or nobody inside",
-      "note": "eg. 個樽係空嘅 go3 zeon1 hai6 hung1 ge3 \"the bottle is empty\". 空 sounds the same as 凶 hung1 \"bad luck\", so property ads often call a vacant flat [吉 gat1](1jjht46f) \"lucky\" instead",
-      "exampleSentences": [
-        {
-          "id": "jr5nxpau",
-          "corpus": "cantohok",
-          "line": "jr5nxpau"
-        }
-      ]
+      "word": "vacant"
     }
   ],
   "traditional": "空",
   "jyutping": "hung1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 個樽係空嘅 go3 zeon1 hai6 hung1 ge3 \"the bottle is empty\". 空 sounds the same as 凶 hung1 \"bad luck\", so property ads often call a vacant flat [吉 gat1](1jjht46f) \"lucky\" instead",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "m86g6fsh",
+      "corpus": "tatoeba",
+      "line": "7032072"
+    },
+    {
+      "id": "j9tud806",
+      "corpus": "tatoeba",
+      "line": "534265"
+    },
+    {
+      "id": "zxhcahxd",
+      "corpus": "cantohok",
+      "line": "zxhcahxd"
+    },
+    {
+      "id": "jr5nxpau",
+      "corpus": "cantohok",
+      "line": "jr5nxpau"
+    }
+  ]
 }

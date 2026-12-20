@@ -1,35 +1,31 @@
 {
   "id": "ujwbzlvj",
   "partOfSpeech": "adj",
+  "meaning": "less important, not the main one",
   "english": [
     {
       "id": "i87c8hz8",
-      "word": "minor",
-      "meaning": "less important, not the main one",
-      "note": "opposite: [主要 zyu2 jiu3](mbmjo0bk) \"main\"",
-      "exampleSentences": [
-        {
-          "id": "nio2cifs",
-          "corpus": "cantohok",
-          "line": "nio2cifs"
-        }
-      ]
+      "word": "minor"
     },
     {
       "id": "516cqypx",
-      "word": "secondary",
-      "meaning": "less important, not the main one",
-      "note": "opposite: [主要 zyu2 jiu3](mbmjo0bk) \"main\"",
-      "exampleSentences": [
-        {
-          "id": "18m8kaeo",
-          "corpus": "cantohok",
-          "line": "18m8kaeo"
-        }
-      ]
+      "word": "secondary"
     }
   ],
   "traditional": "次要",
   "jyutping": "ci3 jiu3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [主要 zyu2 jiu3](mbmjo0bk) \"main\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "nio2cifs",
+      "corpus": "cantohok",
+      "line": "nio2cifs"
+    },
+    {
+      "id": "18m8kaeo",
+      "corpus": "cantohok",
+      "line": "18m8kaeo"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "84v1b015",
   "partOfSpeech": "pron",
+  "meaning": "a small number of people or things, the minority",
   "english": [
     {
       "id": "vn3yuk1g",
-      "word": "few",
-      "meaning": "a small number of people or things, the minority",
-      "note": "opposite: [多數 do1 sou3](f8l3oe3q) \"majority, most\"",
-      "exampleSentences": [
-        {
-          "id": "bu4iknl8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32421761"
-        },
-        {
-          "id": "2lgaka0c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32366844"
-        },
-        {
-          "id": "q1bf9i84",
-          "corpus": "cantohok",
-          "line": "q1bf9i84"
-        },
-        {
-          "id": "10g56r9f",
-          "corpus": "hambaanglaang",
-          "line": "00227p#0014"
-        }
-      ]
+      "word": "few"
     }
   ],
   "traditional": "少數",
   "jyutping": "siu2 sou3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "opposite: [多數 do1 sou3](f8l3oe3q) \"majority, most\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "bu4iknl8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32421761"
+    },
+    {
+      "id": "2lgaka0c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32366844"
+    },
+    {
+      "id": "q1bf9i84",
+      "corpus": "cantohok",
+      "line": "q1bf9i84"
+    },
+    {
+      "id": "10g56r9f",
+      "corpus": "hambaanglaang",
+      "line": "00227p#0014"
+    }
+  ]
 }

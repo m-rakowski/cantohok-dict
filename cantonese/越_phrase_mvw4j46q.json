@@ -1,52 +1,52 @@
 {
   "id": "mvw4j46q",
   "partOfSpeech": "phrase",
+  "meaning": "the more … the more, used in pairs",
   "english": [
     {
       "id": "v647uaxj",
-      "word": "the more",
-      "meaning": "the more … the more, used in pairs",
-      "note": "put 越 before both halves: 越多越好 jyut6 do1 jyut6 hou2 \"the more the better\". For \"more and more\" see: 越嚟越 jyut6 lei4 jyut6",
-      "exampleSentences": [
-        {
-          "id": "j9y1l5ht",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38900378"
-        },
-        {
-          "id": "kjoztk7k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37576677"
-        },
-        {
-          "id": "1ptnq7ew",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38910564"
-        },
-        {
-          "id": "xo615c38",
-          "corpus": "hkcancor",
-          "line": "48a3681883507cb4"
-        },
-        {
-          "id": "s22cqr2t",
-          "corpus": "tatoeba",
-          "line": "2479131"
-        },
-        {
-          "id": "rx8cl2iw",
-          "corpus": "tatoeba",
-          "line": "1901832"
-        },
-        {
-          "id": "9n3v5obe",
-          "corpus": "hambaanglaang",
-          "line": "00165p#0010"
-        }
-      ]
+      "word": "the more"
     }
   ],
   "traditional": "越",
   "jyutping": "jyut6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "put 越 before both halves: 越多越好 jyut6 do1 jyut6 hou2 \"the more the better\". For \"more and more\" see: 越嚟越 jyut6 lei4 jyut6",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "j9y1l5ht",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38900378"
+    },
+    {
+      "id": "kjoztk7k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37576677"
+    },
+    {
+      "id": "1ptnq7ew",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38910564"
+    },
+    {
+      "id": "xo615c38",
+      "corpus": "hkcancor",
+      "line": "48a3681883507cb4"
+    },
+    {
+      "id": "s22cqr2t",
+      "corpus": "tatoeba",
+      "line": "2479131"
+    },
+    {
+      "id": "rx8cl2iw",
+      "corpus": "tatoeba",
+      "line": "1901832"
+    },
+    {
+      "id": "9n3v5obe",
+      "corpus": "hambaanglaang",
+      "line": "00165p#0010"
+    }
+  ]
 }

@@ -1,43 +1,40 @@
 {
   "id": "21vvin2i",
   "partOfSpeech": "verb",
+  "meaning": "to make into one; to make the same throughout",
   "english": [
     {
       "id": "04khthek",
-      "word": "unify",
-      "meaning": "to make into one; to make the same throughout",
-      "exampleSentences": [
-        {
-          "id": "gwsa26mn",
-          "corpus": "cantohok",
-          "line": "gwsa26mn"
-        }
-      ]
+      "word": "unify"
     },
     {
       "id": "6fkco22l",
-      "word": "standardize",
-      "meaning": "to make into one; to make the same throughout",
-      "exampleSentences": [
-        {
-          "id": "ju77n8ad",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040980"
-        },
-        {
-          "id": "3c21eoui",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865753"
-        },
-        {
-          "id": "k22xnjzw",
-          "corpus": "cantohok",
-          "line": "k22xnjzw"
-        }
-      ]
+      "word": "standardize"
     }
   ],
   "traditional": "統一",
   "jyutping": "tung2 jat1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gwsa26mn",
+      "corpus": "cantohok",
+      "line": "gwsa26mn"
+    },
+    {
+      "id": "ju77n8ad",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040980"
+    },
+    {
+      "id": "3c21eoui",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865753"
+    },
+    {
+      "id": "k22xnjzw",
+      "corpus": "cantohok",
+      "line": "k22xnjzw"
+    }
+  ]
 }

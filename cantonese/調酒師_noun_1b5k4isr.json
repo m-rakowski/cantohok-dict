@@ -1,33 +1,30 @@
 {
   "id": "1b5k4isr",
   "partOfSpeech": "noun",
+  "meaning": "bartender",
   "english": [
     {
       "id": "m9kcqngk",
-      "word": "bartender",
-      "meaning": "bartender",
-      "exampleSentences": [
-        {
-          "id": "wa2dny96",
-          "corpus": "cantohok",
-          "line": "wa2dny96"
-        }
-      ]
+      "word": "bartender"
     },
     {
       "id": "f1gr76sy",
-      "word": "barman",
-      "meaning": "bartender",
-      "exampleSentences": [
-        {
-          "id": "98vsuzvb",
-          "corpus": "cantohok",
-          "line": "98vsuzvb"
-        }
-      ]
+      "word": "barman"
     }
   ],
   "traditional": "調酒師",
   "jyutping": "tiu4 zau2 si1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wa2dny96",
+      "corpus": "cantohok",
+      "line": "wa2dny96"
+    },
+    {
+      "id": "98vsuzvb",
+      "corpus": "cantohok",
+      "line": "98vsuzvb"
+    }
+  ]
 }

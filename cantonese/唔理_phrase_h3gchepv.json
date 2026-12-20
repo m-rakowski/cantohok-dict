@@ -1,27 +1,27 @@
 {
   "id": "h3gchepv",
   "partOfSpeech": "phrase",
+  "meaning": "regardless of (what, who or how)",
   "english": [
     {
       "id": "c36bgapa",
-      "word": "no matter",
-      "meaning": "regardless of (what, who or how)",
-      "note": "goes before a question word, and the second half of the sentence usually has 都 dou1",
-      "exampleSentences": [
-        {
-          "id": "67jzjexv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38961317"
-        },
-        {
-          "id": "wehjc064",
-          "corpus": "cantohok",
-          "line": "7xe7ju3q"
-        }
-      ]
+      "word": "no matter"
     }
   ],
   "traditional": "唔理",
   "jyutping": "m4 lei5",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes before a question word, and the second half of the sentence usually has 都 dou1",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "67jzjexv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38961317"
+    },
+    {
+      "id": "wehjc064",
+      "corpus": "cantohok",
+      "line": "7xe7ju3q"
+    }
+  ]
 }

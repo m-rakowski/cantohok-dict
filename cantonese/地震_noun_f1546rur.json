@@ -1,64 +1,61 @@
 {
   "id": "f1546rur",
   "partOfSpeech": "noun",
+  "meaning": "shaking of the ground",
   "english": [
     {
       "id": "udkuasjb",
-      "word": "earthquake",
-      "meaning": "shaking of the ground",
-      "note": "counted with [場 coeng4](ahbfd60d): 一場地震 jat1 coeng4 dei6 zan3 \"an earthquake\"",
-      "exampleSentences": [
-        {
-          "id": "7e2415kv",
-          "corpus": "tatoeba",
-          "line": "5355332"
-        },
-        {
-          "id": "oemwonx9",
-          "corpus": "tatoeba",
-          "line": "7996157"
-        },
-        {
-          "id": "81xled86",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925391"
-        },
-        {
-          "id": "rt8a43eh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39312139"
-        },
-        {
-          "id": "76qqj68w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39115367"
-        },
-        {
-          "id": "tsqnjw01",
-          "corpus": "cantohok",
-          "line": "tsqnjw01"
-        },
-        {
-          "id": "imn6qsdz",
-          "corpus": "cantohok",
-          "line": "p12azqc4"
-        },
-        {
-          "id": "s2gb37c9",
-          "corpus": "cantohok",
-          "line": "vu5x1fut"
-        }
-      ]
+      "word": "earthquake"
     },
     {
       "id": "viwiehbh",
-      "word": "quake",
-      "meaning": "shaking of the ground",
-      "note": "counted with [場 coeng4](ahbfd60d): 一場地震 jat1 coeng4 dei6 zan3 \"an earthquake\"",
-      "exampleSentences": []
+      "word": "quake"
     }
   ],
   "traditional": "地震",
   "jyutping": "dei6 zan3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [場 coeng4](ahbfd60d): 一場地震 jat1 coeng4 dei6 zan3 \"an earthquake\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7e2415kv",
+      "corpus": "tatoeba",
+      "line": "5355332"
+    },
+    {
+      "id": "oemwonx9",
+      "corpus": "tatoeba",
+      "line": "7996157"
+    },
+    {
+      "id": "81xled86",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925391"
+    },
+    {
+      "id": "rt8a43eh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39312139"
+    },
+    {
+      "id": "76qqj68w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39115367"
+    },
+    {
+      "id": "tsqnjw01",
+      "corpus": "cantohok",
+      "line": "tsqnjw01"
+    },
+    {
+      "id": "imn6qsdz",
+      "corpus": "cantohok",
+      "line": "p12azqc4"
+    },
+    {
+      "id": "s2gb37c9",
+      "corpus": "cantohok",
+      "line": "vu5x1fut"
+    }
+  ]
 }

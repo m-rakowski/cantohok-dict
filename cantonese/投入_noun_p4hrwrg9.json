@@ -1,45 +1,39 @@
 {
   "id": "p4hrwrg9",
   "partOfSpeech": "noun",
+  "meaning": "wholehearted devotion or active involvement in something",
   "english": [
     {
       "id": "qtrlg2u5",
-      "word": "dedication",
-      "meaning": "wholehearted devotion or active involvement in something",
-      "exampleSentences": [
-        {
-          "id": "df3rsu4u",
-          "corpus": "cantohok",
-          "line": "df3rsu4u"
-        }
-      ]
+      "word": "dedication"
     },
     {
       "id": "137zak47",
-      "word": "involvement",
-      "meaning": "wholehearted devotion or active involvement in something",
-      "exampleSentences": [
-        {
-          "id": "ofaknawh",
-          "corpus": "cantohok",
-          "line": "ofaknawh"
-        }
-      ]
+      "word": "involvement"
     },
     {
       "id": "gvghnh6n",
-      "word": "commitment",
-      "meaning": "wholehearted devotion or active involvement in something",
-      "exampleSentences": [
-        {
-          "id": "sw1vhmvn",
-          "corpus": "cantohok",
-          "line": "sw1vhmvn"
-        }
-      ]
+      "word": "commitment"
     }
   ],
   "traditional": "投入",
   "jyutping": "tau4 jap6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "df3rsu4u",
+      "corpus": "cantohok",
+      "line": "df3rsu4u"
+    },
+    {
+      "id": "ofaknawh",
+      "corpus": "cantohok",
+      "line": "ofaknawh"
+    },
+    {
+      "id": "sw1vhmvn",
+      "corpus": "cantohok",
+      "line": "sw1vhmvn"
+    }
+  ]
 }

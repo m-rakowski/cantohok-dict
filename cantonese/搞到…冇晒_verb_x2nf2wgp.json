@@ -1,37 +1,37 @@
 {
   "id": "x2nf2wgp",
   "partOfSpeech": "verb",
+  "meaning": "to cause someone to lose all of something",
   "english": [
     {
       "id": "14clhhh9",
-      "word": "deprive",
-      "meaning": "to cause someone to lose all of something",
-      "note": "a spoken pattern with a gap: the person affected goes after 搞到, and the thing they lose goes after 冇 mou5晒",
-      "exampleSentences": [
-        {
-          "id": "z7f1jycv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39281151"
-        },
-        {
-          "id": "o5tyfq5m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38890580"
-        },
-        {
-          "id": "aq95yry3",
-          "corpus": "cantohok",
-          "line": "aq95yry3"
-        },
-        {
-          "id": "mul09uup",
-          "corpus": "cantohok",
-          "line": "78s6aq93"
-        }
-      ]
+      "word": "deprive"
     }
   ],
   "traditional": "搞到…冇晒",
   "jyutping": "gaau2 dou3 … mou5 saai3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "a spoken pattern with a gap: the person affected goes after 搞到, and the thing they lose goes after 冇 mou5晒",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "z7f1jycv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39281151"
+    },
+    {
+      "id": "o5tyfq5m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38890580"
+    },
+    {
+      "id": "aq95yry3",
+      "corpus": "cantohok",
+      "line": "aq95yry3"
+    },
+    {
+      "id": "mul09uup",
+      "corpus": "cantohok",
+      "line": "78s6aq93"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "cpeylxjh",
   "partOfSpeech": "verb",
+  "meaning": "to enter by force, intrude",
   "english": [
     {
       "id": "txuikuhe",
-      "word": "invade",
-      "meaning": "to enter by force, intrude",
-      "exampleSentences": [
-        {
-          "id": "62a03tzx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39223452"
-        },
-        {
-          "id": "cn5pbfjm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896027"
-        },
-        {
-          "id": "jo2zrmgs",
-          "corpus": "cantohok",
-          "line": "jo2zrmgs"
-        },
-        {
-          "id": "bsiq9n8q",
-          "corpus": "hambaanglaang",
-          "line": "00250p#0014"
-        }
-      ]
+      "word": "invade"
     }
   ],
   "traditional": "入侵",
   "jyutping": "jap6 cam1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "62a03tzx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39223452"
+    },
+    {
+      "id": "cn5pbfjm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896027"
+    },
+    {
+      "id": "jo2zrmgs",
+      "corpus": "cantohok",
+      "line": "jo2zrmgs"
+    },
+    {
+      "id": "bsiq9n8q",
+      "corpus": "hambaanglaang",
+      "line": "00250p#0014"
+    }
+  ]
 }

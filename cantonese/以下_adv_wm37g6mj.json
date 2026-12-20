@@ -1,28 +1,28 @@
 {
   "id": "wm37g6mj",
   "partOfSpeech": "adv",
+  "meaning": "below, later in a text",
   "english": [
     {
       "id": "lvr2onn8",
-      "word": "below",
-      "meaning": "below, later in a text",
-      "register": "written",
-      "note": "written and formal. For a place lower down, see: [下面 haa6 min6](z4xkf32h)",
-      "exampleSentences": [
-        {
-          "id": "ushdyox8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39190971"
-        },
-        {
-          "id": "th9a4c5n",
-          "corpus": "cantohok",
-          "line": "th9a4c5n"
-        }
-      ]
+      "word": "below"
     }
   ],
   "traditional": "以下",
   "jyutping": "ji5 haa6",
-  "cantonesePartOfSpeech": "direction word"
+  "register": "written",
+  "note": "written and formal. For a place lower down, see: [下面 haa6 min6](z4xkf32h)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "ushdyox8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39190971"
+    },
+    {
+      "id": "th9a4c5n",
+      "corpus": "cantohok",
+      "line": "th9a4c5n"
+    }
+  ]
 }

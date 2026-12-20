@@ -1,70 +1,66 @@
 {
   "id": "jpa53whe",
   "partOfSpeech": "prep",
+  "meaning": "on the subject of",
   "english": [
     {
       "id": "mbj32jm2",
-      "word": "about",
-      "meaning": "on the subject of",
-      "note": "goes before the topic. To describe a noun, add 嘅 and then the noun: 關於中國嘅書 gwaan1 jyu1 zung1 gwok3 ge3 syu1 \"a book about China\". Careful: \"about\" meaning \"roughly\" is 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "gl1u2jwu",
-          "corpus": "hkcancor",
-          "line": "918da3ce2c7d3f32"
-        },
-        {
-          "id": "dor6rqyr",
-          "corpus": "cantohok",
-          "line": "dor6rqyr"
-        },
-        {
-          "id": "e81sfjww",
-          "corpus": "cantohok",
-          "line": "m64kcrdw"
-        },
-        {
-          "id": "2n56xe1m",
-          "corpus": "cantohok",
-          "line": "enai2ndu"
-        },
-        {
-          "id": "haoeyfy8",
-          "corpus": "tatoeba",
-          "line": "1448411"
-        },
-        {
-          "id": "2jj1ddq8",
-          "corpus": "cantohok",
-          "line": "xk2if6g9"
-        },
-        {
-          "id": "juzrzoa2",
-          "corpus": "tatoeba",
-          "line": "5355349"
-        }
-      ]
+      "word": "about"
     },
     {
       "id": "xafs4vbx",
-      "word": "regarding",
-      "meaning": "on the subject of",
-      "note": "goes before the topic. To describe a noun, add 嘅 and then the noun: 關於中國嘅書 gwaan1 jyu1 zung1 gwok3 ge3 syu1 \"a book about China\". Careful: \"about\" meaning \"roughly\" is 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "f2kyjq8n",
-          "corpus": "cantohok",
-          "line": "f2kyjq8n"
-        },
-        {
-          "id": "p7ctj0z5",
-          "corpus": "tatoeba",
-          "line": "1895028"
-        }
-      ]
+      "word": "regarding"
     }
   ],
   "traditional": "關於",
   "jyutping": "gwaan1 jyu1",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes before the topic. To describe a noun, add 嘅 and then the noun: 關於中國嘅書 gwaan1 jyu1 zung1 gwok3 ge3 syu1 \"a book about China\". Careful: \"about\" meaning \"roughly\" is 大概 daai6 koi3.",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "gl1u2jwu",
+      "corpus": "hkcancor",
+      "line": "918da3ce2c7d3f32"
+    },
+    {
+      "id": "dor6rqyr",
+      "corpus": "cantohok",
+      "line": "dor6rqyr"
+    },
+    {
+      "id": "e81sfjww",
+      "corpus": "cantohok",
+      "line": "m64kcrdw"
+    },
+    {
+      "id": "2n56xe1m",
+      "corpus": "cantohok",
+      "line": "enai2ndu"
+    },
+    {
+      "id": "haoeyfy8",
+      "corpus": "tatoeba",
+      "line": "1448411"
+    },
+    {
+      "id": "2jj1ddq8",
+      "corpus": "cantohok",
+      "line": "xk2if6g9"
+    },
+    {
+      "id": "juzrzoa2",
+      "corpus": "tatoeba",
+      "line": "5355349"
+    },
+    {
+      "id": "f2kyjq8n",
+      "corpus": "cantohok",
+      "line": "f2kyjq8n"
+    },
+    {
+      "id": "p7ctj0z5",
+      "corpus": "tatoeba",
+      "line": "1895028"
+    }
+  ]
 }

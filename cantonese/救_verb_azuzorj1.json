@@ -1,70 +1,66 @@
 {
   "id": "azuzorj1",
   "partOfSpeech": "verb",
+  "meaning": "rescue or save from danger",
   "english": [
     {
       "id": "j84lfsxe",
-      "word": "rescue",
-      "meaning": "rescue or save from danger",
-      "note": "to shout \"help!\", say [救命 gau3 meng6](hixo1mi6). Careful: not for saving money, see: 慳 haan1",
-      "exampleSentences": [
-        {
-          "id": "c8zwbzkx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39412403"
-        },
-        {
-          "id": "j5aysyi9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41059078"
-        },
-        {
-          "id": "kg2p53kf",
-          "corpus": "cantohok",
-          "line": "kg2p53kf"
-        },
-        {
-          "id": "efdc6p0h",
-          "corpus": "tatoeba",
-          "line": "7986204"
-        },
-        {
-          "id": "wswbab9u",
-          "corpus": "cantohok",
-          "line": "ja22l7o2"
-        },
-        {
-          "id": "595uj3fy",
-          "corpus": "cantohok",
-          "line": "qh3fl5zx"
-        },
-        {
-          "id": "ye69qz29",
-          "corpus": "cantohok",
-          "line": "s5pafsp1"
-        }
-      ]
+      "word": "rescue"
     },
     {
       "id": "1khw51ki",
-      "word": "save",
-      "meaning": "rescue or save from danger",
-      "note": "to shout \"help!\", say [救命 gau3 meng6](hixo1mi6). Careful: not for saving money, see: 慳 haan1",
-      "exampleSentences": [
-        {
-          "id": "voh5o1oi",
-          "corpus": "cantohok",
-          "line": "voh5o1oi"
-        },
-        {
-          "id": "fg535a8j",
-          "corpus": "cantohok",
-          "line": "tcbrd5uc"
-        }
-      ]
+      "word": "save"
     }
   ],
   "traditional": "救",
   "jyutping": "gau3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "to shout \"help!\", say [救命 gau3 meng6](hixo1mi6). Careful: not for saving money, see: 慳 haan1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "c8zwbzkx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39412403"
+    },
+    {
+      "id": "j5aysyi9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41059078"
+    },
+    {
+      "id": "kg2p53kf",
+      "corpus": "cantohok",
+      "line": "kg2p53kf"
+    },
+    {
+      "id": "efdc6p0h",
+      "corpus": "tatoeba",
+      "line": "7986204"
+    },
+    {
+      "id": "wswbab9u",
+      "corpus": "cantohok",
+      "line": "ja22l7o2"
+    },
+    {
+      "id": "595uj3fy",
+      "corpus": "cantohok",
+      "line": "qh3fl5zx"
+    },
+    {
+      "id": "ye69qz29",
+      "corpus": "cantohok",
+      "line": "s5pafsp1"
+    },
+    {
+      "id": "voh5o1oi",
+      "corpus": "cantohok",
+      "line": "voh5o1oi"
+    },
+    {
+      "id": "fg535a8j",
+      "corpus": "cantohok",
+      "line": "tcbrd5uc"
+    }
+  ]
 }

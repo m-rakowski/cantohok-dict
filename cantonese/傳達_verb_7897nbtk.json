@@ -1,40 +1,36 @@
 {
   "id": "7897nbtk",
   "partOfSpeech": "verb",
+  "meaning": "pass on a message or idea",
   "english": [
     {
       "id": "gq3qetez",
-      "word": "convey",
-      "meaning": "pass on a message or idea",
-      "note": "rather formal, for getting information or meaning across. For people communicating with each other, see 溝通 gau1 tung1",
-      "exampleSentences": [
-        {
-          "id": "u89tl360",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058361"
-        },
-        {
-          "id": "13aa7r0l",
-          "corpus": "cantohok",
-          "line": "13aa7r0l"
-        }
-      ]
+      "word": "convey"
     },
     {
       "id": "0l4rdlwo",
-      "word": "communicate",
-      "meaning": "pass on a message or idea",
-      "note": "rather formal, for getting information or meaning across. For people communicating with each other, see 溝通 gau1 tung1",
-      "exampleSentences": [
-        {
-          "id": "3oyxzzi3",
-          "corpus": "cantohok",
-          "line": "3oyxzzi3"
-        }
-      ]
+      "word": "communicate"
     }
   ],
   "traditional": "傳達",
   "jyutping": "cyun4 daat6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "rather formal, for getting information or meaning across. For people communicating with each other, see 溝通 gau1 tung1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "u89tl360",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058361"
+    },
+    {
+      "id": "13aa7r0l",
+      "corpus": "cantohok",
+      "line": "13aa7r0l"
+    },
+    {
+      "id": "3oyxzzi3",
+      "corpus": "cantohok",
+      "line": "3oyxzzi3"
+    }
+  ]
 }

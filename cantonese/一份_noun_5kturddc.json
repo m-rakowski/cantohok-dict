@@ -1,34 +1,31 @@
 {
   "id": "5kturddc",
   "partOfSpeech": "noun",
+  "meaning": "one share or portion",
   "english": [
     {
       "id": "carnf6qr",
-      "word": "share",
-      "meaning": "one share or portion",
-      "note": "made of 一 jat1 \"one\" and 份 fan6, the counting word for shares and portions, so the number can change. An extra helping is [多一份 do1 jat1 fan6](8cdp45k1)",
-      "exampleSentences": [
-        {
-          "id": "fqjkd9so",
-          "corpus": "cantohok",
-          "line": "fqjkd9so"
-        },
-        {
-          "id": "ojys5hge",
-          "corpus": "cantohok",
-          "line": "1wj63omt"
-        }
-      ]
+      "word": "share"
     },
     {
       "id": "zxs3j10i",
-      "word": "portion",
-      "meaning": "one share or portion",
-      "note": "made of 一 jat1 \"one\" and 份 fan6, the counting word for shares and portions, so the number can change. An extra helping is [多一份 do1 jat1 fan6](8cdp45k1)",
-      "exampleSentences": []
+      "word": "portion"
     }
   ],
   "traditional": "一份",
   "jyutping": "jat1 fan6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "made of 一 jat1 \"one\" and 份 fan6, the counting word for shares and portions, so the number can change. An extra helping is [多一份 do1 jat1 fan6](8cdp45k1)",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "fqjkd9so",
+      "corpus": "cantohok",
+      "line": "fqjkd9so"
+    },
+    {
+      "id": "ojys5hge",
+      "corpus": "cantohok",
+      "line": "1wj63omt"
+    }
+  ]
 }

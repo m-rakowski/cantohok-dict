@@ -1,33 +1,30 @@
 {
   "id": "2az0tvff",
   "partOfSpeech": "noun",
+  "meaning": "mint-flavoured sweet",
   "english": [
     {
       "id": "qsohq6al",
-      "word": "peppermint sweet",
-      "meaning": "mint-flavoured sweet",
-      "exampleSentences": [
-        {
-          "id": "kwrcwsox",
-          "corpus": "cantohok",
-          "line": "kwrcwsox"
-        }
-      ]
+      "word": "peppermint sweet"
     },
     {
       "id": "b1a2u2d4",
-      "word": "mint",
-      "meaning": "mint-flavoured sweet",
-      "exampleSentences": [
-        {
-          "id": "td8ytxya",
-          "corpus": "cantohok",
-          "line": "td8ytxya"
-        }
-      ]
+      "word": "mint"
     }
   ],
   "traditional": "薄荷糖",
   "jyutping": "bok6 ho4 tong2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kwrcwsox",
+      "corpus": "cantohok",
+      "line": "kwrcwsox"
+    },
+    {
+      "id": "td8ytxya",
+      "corpus": "cantohok",
+      "line": "td8ytxya"
+    }
+  ]
 }

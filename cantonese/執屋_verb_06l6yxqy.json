@@ -1,27 +1,27 @@
 {
   "id": "06l6yxqy",
   "partOfSpeech": "verb",
+  "meaning": "tidy and clean up one's home",
   "english": [
     {
       "id": "nupyjl72",
-      "word": "tidy up",
-      "meaning": "tidy and clean up one's home",
-      "note": "屋 uk1 \"house\" is already part of the word, so it is about the home: 我今日要執屋 ngo5 gam1 jat6 jiu3 zap1 uk1 \"I have to tidy up at home today\"",
-      "exampleSentences": [
-        {
-          "id": "tbwj4ypl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747329"
-        },
-        {
-          "id": "ktntzd0o",
-          "corpus": "tatoeba",
-          "line": "6108619"
-        }
-      ]
+      "word": "tidy up"
     }
   ],
   "traditional": "執屋",
   "jyutping": "zap1 uk1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "屋 uk1 \"house\" is already part of the word, so it is about the home: 我今日要執屋 ngo5 gam1 jat6 jiu3 zap1 uk1 \"I have to tidy up at home today\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tbwj4ypl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747329"
+    },
+    {
+      "id": "ktntzd0o",
+      "corpus": "tatoeba",
+      "line": "6108619"
+    }
+  ]
 }

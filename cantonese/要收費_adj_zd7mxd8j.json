@@ -1,27 +1,27 @@
 {
   "id": "zd7mxd8j",
   "partOfSpeech": "adj",
+  "meaning": "not free, requiring payment",
   "english": [
     {
       "id": "zqws2mp2",
-      "word": "paid",
-      "meaning": "not free, requiring payment",
-      "note": "Careful: it means there is a charge, not that something has already been paid for. Opposite: [免費 min5 fai3](ytpihz8n) \"free of charge\"",
-      "exampleSentences": [
-        {
-          "id": "qtuisr3l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38939972"
-        },
-        {
-          "id": "41lbr77l",
-          "corpus": "cantohok",
-          "line": "41lbr77l"
-        }
-      ]
+      "word": "paid"
     }
   ],
   "traditional": "要收費",
   "jyutping": "jiu3 sau1 fai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: it means there is a charge, not that something has already been paid for. Opposite: [免費 min5 fai3](ytpihz8n) \"free of charge\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qtuisr3l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38939972"
+    },
+    {
+      "id": "41lbr77l",
+      "corpus": "cantohok",
+      "line": "41lbr77l"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "bx9ky7x9",
   "partOfSpeech": "adv",
+  "meaning": "damn, like crazy (strong emphasis)",
   "english": [
     {
       "id": "tc488nje",
-      "word": "damn",
-      "meaning": "damn, like crazy (strong emphasis)",
-      "register": "slang",
-      "note": "slang. For a plain \"very\", use 好 hou2",
-      "exampleSentences": [
-        {
-          "id": "x8cdp7pt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32302091"
-        },
-        {
-          "id": "d4gsr7jn",
-          "corpus": "cantohok",
-          "line": "d4gsr7jn"
-        }
-      ]
+      "word": "damn"
     }
   ],
   "traditional": "死咁",
   "jyutping": "sei2 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "slang",
+  "note": "slang. For a plain \"very\", use 好 hou2",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "x8cdp7pt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32302091"
+    },
+    {
+      "id": "d4gsr7jn",
+      "corpus": "cantohok",
+      "line": "d4gsr7jn"
+    }
+  ]
 }

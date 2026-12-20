@@ -1,38 +1,35 @@
 {
   "id": "gnsply9k",
   "partOfSpeech": "noun",
+  "meaning": "computer or phone freeze or crash",
   "english": [
     {
       "id": "464x4q2h",
-      "word": "hang",
-      "meaning": "computer or phone freeze or crash",
-      "exampleSentences": [
-        {
-          "id": "j3vwihug",
-          "corpus": "cantohok",
-          "line": "j3vwihug"
-        }
-      ]
+      "word": "hang"
     },
     {
       "id": "eo9eqpdw",
-      "word": "crash",
-      "meaning": "computer or phone freeze or crash",
-      "exampleSentences": [
-        {
-          "id": "ul6fxrwy",
-          "corpus": "cantohok",
-          "line": "53xpeohs"
-        },
-        {
-          "id": "q11aov18",
-          "corpus": "cantohok",
-          "line": "q11aov18"
-        }
-      ]
+      "word": "crash"
     }
   ],
   "traditional": "死機",
   "jyutping": "sei2 gei1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "j3vwihug",
+      "corpus": "cantohok",
+      "line": "j3vwihug"
+    },
+    {
+      "id": "ul6fxrwy",
+      "corpus": "cantohok",
+      "line": "53xpeohs"
+    },
+    {
+      "id": "q11aov18",
+      "corpus": "cantohok",
+      "line": "q11aov18"
+    }
+  ]
 }

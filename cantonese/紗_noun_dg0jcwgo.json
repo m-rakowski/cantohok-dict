@@ -1,31 +1,31 @@
 {
   "id": "dg0jcwgo",
   "partOfSpeech": "noun",
+  "meaning": "gauze, thin fabric",
   "english": [
     {
       "id": "871swwe0",
-      "word": "gauze",
-      "meaning": "gauze, thin fabric",
-      "exampleSentences": [
-        {
-          "id": "lq5dhvmt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434516"
-        },
-        {
-          "id": "xrnnwt6b",
-          "corpus": "cantohok",
-          "line": "xrnnwt6b"
-        },
-        {
-          "id": "ypgtzf3c",
-          "corpus": "cantohok",
-          "line": "7xo7kgb7"
-        }
-      ]
+      "word": "gauze"
     }
   ],
   "traditional": "紗",
   "jyutping": "saa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lq5dhvmt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434516"
+    },
+    {
+      "id": "xrnnwt6b",
+      "corpus": "cantohok",
+      "line": "xrnnwt6b"
+    },
+    {
+      "id": "ypgtzf3c",
+      "corpus": "cantohok",
+      "line": "7xo7kgb7"
+    }
+  ]
 }

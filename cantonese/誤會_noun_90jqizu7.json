@@ -1,49 +1,46 @@
 {
   "id": "90jqizu7",
   "partOfSpeech": "noun",
+  "meaning": "a misunderstanding",
   "english": [
     {
       "id": "rdpl2wbo",
-      "word": "mix-up",
-      "meaning": "a misunderstanding",
-      "note": "eg. 有啲誤會 jau5 di1 ng6 wui6 \"there's been a bit of a misunderstanding\". Also a verb, \"misunderstand\": [誤會 ng6 wui6](tpooth3g)",
-      "exampleSentences": []
+      "word": "mix-up"
     },
     {
       "id": "nrdbmp0v",
-      "word": "misunderstanding",
-      "meaning": "a misunderstanding",
-      "note": "eg. 有啲誤會 jau5 di1 ng6 wui6 \"there's been a bit of a misunderstanding\". Also a verb, \"misunderstand\": [誤會 ng6 wui6](tpooth3g)",
-      "exampleSentences": [
-        {
-          "id": "nmgqglq5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39280881"
-        },
-        {
-          "id": "ct56h6c0",
-          "corpus": "tatoeba",
-          "line": "5641406"
-        },
-        {
-          "id": "tmr0nw2d",
-          "corpus": "cantohok",
-          "line": "tmr0nw2d"
-        },
-        {
-          "id": "4ps92hgt",
-          "corpus": "cantohok",
-          "line": "dvzpuwzt"
-        },
-        {
-          "id": "23gfty0f",
-          "corpus": "wiktionary",
-          "line": "39b8d2500813"
-        }
-      ]
+      "word": "misunderstanding"
     }
   ],
   "traditional": "誤會",
   "jyutping": "ng6 wui6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 有啲誤會 jau5 di1 ng6 wui6 \"there's been a bit of a misunderstanding\". Also a verb, \"misunderstand\": [誤會 ng6 wui6](tpooth3g)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nmgqglq5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39280881"
+    },
+    {
+      "id": "ct56h6c0",
+      "corpus": "tatoeba",
+      "line": "5641406"
+    },
+    {
+      "id": "tmr0nw2d",
+      "corpus": "cantohok",
+      "line": "tmr0nw2d"
+    },
+    {
+      "id": "4ps92hgt",
+      "corpus": "cantohok",
+      "line": "dvzpuwzt"
+    },
+    {
+      "id": "23gfty0f",
+      "corpus": "wiktionary",
+      "line": "39b8d2500813"
+    }
+  ]
 }

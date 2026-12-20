@@ -1,52 +1,52 @@
 {
   "id": "y5ck50x4",
   "partOfSpeech": "verb",
+  "meaning": "record sound or video",
   "english": [
     {
       "id": "dwgr5cfx",
-      "word": "record",
-      "meaning": "record sound or video",
-      "note": "for sound, also 錄音 luk6 jam1; for video, 錄影 luk6 jing2",
-      "exampleSentences": [
-        {
-          "id": "w6oe0ypu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624149"
-        },
-        {
-          "id": "tvlrl9bn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37625067"
-        },
-        {
-          "id": "n207ubbh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33373542"
-        },
-        {
-          "id": "apx9cwij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173134"
-        },
-        {
-          "id": "3cyqo3mr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924327"
-        },
-        {
-          "id": "vqgs3ucb",
-          "corpus": "cantohok",
-          "line": "vqgs3ucb"
-        },
-        {
-          "id": "14au6sl7",
-          "corpus": "cantohok",
-          "line": "lago0ozt"
-        }
-      ]
+      "word": "record"
     }
   ],
   "traditional": "錄",
   "jyutping": "luk6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for sound, also 錄音 luk6 jam1; for video, 錄影 luk6 jing2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w6oe0ypu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624149"
+    },
+    {
+      "id": "tvlrl9bn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37625067"
+    },
+    {
+      "id": "n207ubbh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33373542"
+    },
+    {
+      "id": "apx9cwij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173134"
+    },
+    {
+      "id": "3cyqo3mr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924327"
+    },
+    {
+      "id": "vqgs3ucb",
+      "corpus": "cantohok",
+      "line": "vqgs3ucb"
+    },
+    {
+      "id": "14au6sl7",
+      "corpus": "cantohok",
+      "line": "lago0ozt"
+    }
+  ]
 }

@@ -1,78 +1,70 @@
 {
   "id": "6qvqtxk6",
   "partOfSpeech": "prep",
+  "meaning": "up to a place or time",
   "english": [
     {
       "id": "27zdoppc",
-      "word": "to",
-      "meaning": "up to a place or time",
-      "note": "often right after the verb: 做到十點 zou6 dou3 sap6 dim2 \"work until ten\". \"From … to …\" is 由 jau4 … 到: 由九點到五點 jau4 gau2 dim2 dou3 ng5 dim2 \"from nine to five\"",
-      "exampleSentences": [
-        {
-          "id": "zvfw2j9t",
-          "corpus": "tatoeba",
-          "line": "857738"
-        },
-        {
-          "id": "ydesrr2r",
-          "corpus": "tatoeba",
-          "line": "4826770"
-        },
-        {
-          "id": "3n7711ww",
-          "corpus": "cantohok",
-          "line": "3n7711ww"
-        },
-        {
-          "id": "qya2tnxc",
-          "corpus": "tatoeba",
-          "line": "403428"
-        }
-      ]
+      "word": "to"
     },
     {
       "id": "su9pclai",
-      "word": "until",
-      "meaning": "up to a place or time",
-      "note": "often right after the verb: 做到十點 zou6 dou3 sap6 dim2 \"work until ten\". \"From … to …\" is 由 jau4 … 到: 由九點到五點 jau4 gau2 dim2 dou3 ng5 dim2 \"from nine to five\"",
-      "exampleSentences": [
-        {
-          "id": "oaovmx1v",
-          "corpus": "hkcancor",
-          "line": "7b7eb468dcc7b098"
-        },
-        {
-          "id": "qsvwkk0x",
-          "corpus": "tatoeba",
-          "line": "6362125"
-        },
-        {
-          "id": "ay2hnj72",
-          "corpus": "cantohok",
-          "line": "ay2hnj72"
-        },
-        {
-          "id": "gwhyie40",
-          "corpus": "cantohok",
-          "line": "79t6qgue"
-        }
-      ]
+      "word": "until"
     },
     {
       "id": "1ga4z0p8",
-      "word": "till",
-      "meaning": "up to a place or time",
-      "note": "often right after the verb: 做到十點 zou6 dou3 sap6 dim2 \"work until ten\". \"From … to …\" is 由 jau4 … 到: 由九點到五點 jau4 gau2 dim2 dou3 ng5 dim2 \"from nine to five\"",
-      "exampleSentences": [
-        {
-          "id": "vd1vp13u",
-          "corpus": "tatoeba",
-          "line": "1747097"
-        }
-      ]
+      "word": "till"
     }
   ],
   "traditional": "到",
   "jyutping": "dou3",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "often right after the verb: 做到十點 zou6 dou3 sap6 dim2 \"work until ten\". \"From … to …\" is 由 jau4 … 到: 由九點到五點 jau4 gau2 dim2 dou3 ng5 dim2 \"from nine to five\"",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "zvfw2j9t",
+      "corpus": "tatoeba",
+      "line": "857738"
+    },
+    {
+      "id": "ydesrr2r",
+      "corpus": "tatoeba",
+      "line": "4826770"
+    },
+    {
+      "id": "3n7711ww",
+      "corpus": "cantohok",
+      "line": "3n7711ww"
+    },
+    {
+      "id": "qya2tnxc",
+      "corpus": "tatoeba",
+      "line": "403428"
+    },
+    {
+      "id": "oaovmx1v",
+      "corpus": "hkcancor",
+      "line": "7b7eb468dcc7b098"
+    },
+    {
+      "id": "qsvwkk0x",
+      "corpus": "tatoeba",
+      "line": "6362125"
+    },
+    {
+      "id": "ay2hnj72",
+      "corpus": "cantohok",
+      "line": "ay2hnj72"
+    },
+    {
+      "id": "gwhyie40",
+      "corpus": "cantohok",
+      "line": "79t6qgue"
+    },
+    {
+      "id": "vd1vp13u",
+      "corpus": "tatoeba",
+      "line": "1747097"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "b2lc6c8o",
   "partOfSpeech": "adj",
+  "meaning": "broadcast as it happens",
   "english": [
     {
       "id": "u26kansh",
-      "word": "live",
-      "meaning": "broadcast as it happens",
-      "exampleSentences": [
-        {
-          "id": "e58cv8y4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31179964"
-        },
-        {
-          "id": "ajid5a7k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924842"
-        },
-        {
-          "id": "flpjzzao",
-          "corpus": "cantohok",
-          "line": "flpjzzao"
-        },
-        {
-          "id": "a4l2l02l",
-          "corpus": "cantohok",
-          "line": "ajd7izvo"
-        }
-      ]
+      "word": "live"
     }
   ],
   "traditional": "直播",
   "jyutping": "zik6 bo3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "e58cv8y4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31179964"
+    },
+    {
+      "id": "ajid5a7k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924842"
+    },
+    {
+      "id": "flpjzzao",
+      "corpus": "cantohok",
+      "line": "flpjzzao"
+    },
+    {
+      "id": "a4l2l02l",
+      "corpus": "cantohok",
+      "line": "ajd7izvo"
+    }
+  ]
 }

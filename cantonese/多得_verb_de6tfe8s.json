@@ -1,42 +1,42 @@
 {
   "id": "de6tfe8s",
   "partOfSpeech": "verb",
+  "meaning": "owe to, thanks to someone or something",
   "english": [
     {
       "id": "8fw99vni",
-      "word": "owe to",
-      "meaning": "owe to, thanks to someone or something",
-      "note": "goes before the person or thing responsible. Can be sarcastic, like \"thanks a lot to …\", when blaming something for a bad result",
-      "exampleSentences": [
-        {
-          "id": "9p90r4m8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40857017"
-        },
-        {
-          "id": "efysvhg8",
-          "corpus": "cantohok",
-          "line": "efysvhg8"
-        },
-        {
-          "id": "nhqif18c",
-          "corpus": "cantohok",
-          "line": "p59kes8r"
-        },
-        {
-          "id": "1wk027rn",
-          "corpus": "cantohok",
-          "line": "mr2zdbfu"
-        },
-        {
-          "id": "2d9iifrq",
-          "corpus": "tatoeba",
-          "line": "415927"
-        }
-      ]
+      "word": "owe to"
     }
   ],
   "traditional": "多得",
   "jyutping": "do1 dak1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the person or thing responsible. Can be sarcastic, like \"thanks a lot to …\", when blaming something for a bad result",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9p90r4m8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40857017"
+    },
+    {
+      "id": "efysvhg8",
+      "corpus": "cantohok",
+      "line": "efysvhg8"
+    },
+    {
+      "id": "nhqif18c",
+      "corpus": "cantohok",
+      "line": "p59kes8r"
+    },
+    {
+      "id": "1wk027rn",
+      "corpus": "cantohok",
+      "line": "mr2zdbfu"
+    },
+    {
+      "id": "2d9iifrq",
+      "corpus": "tatoeba",
+      "line": "415927"
+    }
+  ]
 }

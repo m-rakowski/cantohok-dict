@@ -1,27 +1,27 @@
 {
   "id": "cigd8fus",
   "partOfSpeech": "verb",
+  "meaning": "invite to a wedding or formal banquet",
   "english": [
     {
       "id": "qd0p9gjj",
-      "word": "invite",
-      "meaning": "invite to a wedding or formal banquet",
-      "note": "although 飲 jam2 means \"drink\", this is about a banquet, especially a wedding. The more general, formal \"invite\" is [邀請 jiu1 cing2](920wr2s5)",
-      "exampleSentences": [
-        {
-          "id": "sc73xc8u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504934"
-        },
-        {
-          "id": "fyfcwoht",
-          "corpus": "hkcancor",
-          "line": "a1bd6883829875b5"
-        }
-      ]
+      "word": "invite"
     }
   ],
   "traditional": "請飲",
   "jyutping": "ceng2 jam2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "although 飲 jam2 means \"drink\", this is about a banquet, especially a wedding. The more general, formal \"invite\" is [邀請 jiu1 cing2](920wr2s5)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "sc73xc8u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504934"
+    },
+    {
+      "id": "fyfcwoht",
+      "corpus": "hkcancor",
+      "line": "a1bd6883829875b5"
+    }
+  ]
 }

@@ -1,44 +1,41 @@
 {
   "id": "fohg1kzm",
   "partOfSpeech": "noun",
+  "meaning": "regime, the government holding power",
   "english": [
     {
       "id": "ntb07ldv",
-      "word": "regime",
-      "meaning": "regime, the government holding power",
-      "note": "about political power and who holds it. For the government as an organisation, see: 政府 zing3 fu2",
-      "exampleSentences": [
-        {
-          "id": "n32calki",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37059080"
-        },
-        {
-          "id": "darhaxvk",
-          "corpus": "cantohok",
-          "line": "darhaxvk"
-        },
-        {
-          "id": "u9iexg6t",
-          "corpus": "cantohok",
-          "line": "gqpv4t0y"
-        },
-        {
-          "id": "1u1ez7js",
-          "corpus": "cantohok",
-          "line": "d2y5iz02"
-        }
-      ]
+      "word": "regime"
     },
     {
       "id": "ifb5cwzb",
-      "word": "government",
-      "meaning": "regime, the government holding power",
-      "note": "about political power and who holds it. For the government as an organisation, see: 政府 zing3 fu2",
-      "exampleSentences": []
+      "word": "government"
     }
   ],
   "traditional": "政權",
   "jyutping": "zing3 kyun4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "about political power and who holds it. For the government as an organisation, see: 政府 zing3 fu2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n32calki",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37059080"
+    },
+    {
+      "id": "darhaxvk",
+      "corpus": "cantohok",
+      "line": "darhaxvk"
+    },
+    {
+      "id": "u9iexg6t",
+      "corpus": "cantohok",
+      "line": "gqpv4t0y"
+    },
+    {
+      "id": "1u1ez7js",
+      "corpus": "cantohok",
+      "line": "d2y5iz02"
+    }
+  ]
 }

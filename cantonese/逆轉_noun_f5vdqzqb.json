@@ -1,31 +1,31 @@
 {
   "id": "f5vdqzqb",
   "partOfSpeech": "noun",
+  "meaning": "a turnaround to the opposite",
   "english": [
     {
       "id": "o73ac5gq",
-      "word": "reversal",
-      "meaning": "a turnaround to the opposite",
-      "exampleSentences": [
-        {
-          "id": "jum7x8t7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057098"
-        },
-        {
-          "id": "y504t465",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40835069"
-        },
-        {
-          "id": "jt183qnk",
-          "corpus": "cantohok",
-          "line": "zavi06so"
-        }
-      ]
+      "word": "reversal"
     }
   ],
   "traditional": "逆轉",
   "jyutping": "jik6 zyun2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jum7x8t7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057098"
+    },
+    {
+      "id": "y504t465",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40835069"
+    },
+    {
+      "id": "jt183qnk",
+      "corpus": "cantohok",
+      "line": "zavi06so"
+    }
+  ]
 }

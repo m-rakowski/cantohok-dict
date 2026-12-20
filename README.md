@@ -7,10 +7,10 @@ For thousands of English words, it gives you:
 - the Cantonese words people in Hong Kong actually use
 - Jyutping, so you know how to say them
 - a short note on when to use each one
-- example sentences, in the order each English word shows them (`exampleSentences`), each a pointer at its line in `corpus/`, where every sentence is stored once: the open corpora's, and those written for this dictionary (`corpus/cantohok/`)
+- example sentences, in the order each page shows them (`exampleSentences`), each a pointer at its line in `corpus/`, where every sentence is stored once: the open corpora's, and those written for this dictionary (`corpus/cantohok/`)
 - about 35,000 real Cantonese sentences from open corpora, each with Jyutping and English ([corpus/](corpus/README.md))
 
-It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome. An English word a person has checked carries `"checked": true` in its page file; every other word is as the AI wrote it, and the Pleco file says so under it.
+It was made with AI and hasn't been checked word by word yet, so expect mistakes, especially in the Jyutping. Fixes are very welcome. A page whose meaning and note a person has checked carries `"checked": true`; every other page's are as the AI wrote them, and the Pleco file says so under its words.
 
 ## Example
 

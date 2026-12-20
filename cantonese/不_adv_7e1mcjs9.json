@@ -1,33 +1,33 @@
 {
   "id": "7e1mcjs9",
   "partOfSpeech": "adv",
+  "meaning": "\"not\" in written and formal language",
   "english": [
     {
       "id": "k698882l",
-      "word": "not",
-      "meaning": "\"not\" in written and formal language",
-      "register": "written",
-      "note": "written and formal; in speech, usually [唔 m4](gyl2rq16). You will still hear it inside set words, eg. [不過 bat1 gwo3](7uuccjeu) \"but\" and [不如 bat1 jyu4](4466hrqf) \"how about\".",
-      "exampleSentences": [
-        {
-          "id": "rkrbgppq",
-          "corpus": "tatoeba",
-          "line": "1068957"
-        },
-        {
-          "id": "geg6pf9n",
-          "corpus": "cantohok",
-          "line": "geg6pf9n"
-        },
-        {
-          "id": "6v9lepll",
-          "corpus": "tatoeba",
-          "line": "1894961"
-        }
-      ]
+      "word": "not"
     }
   ],
   "traditional": "不",
   "jyutping": "bat1",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "written and formal; in speech, usually [唔 m4](gyl2rq16). You will still hear it inside set words, eg. [不過 bat1 gwo3](7uuccjeu) \"but\" and [不如 bat1 jyu4](4466hrqf) \"how about\".",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "rkrbgppq",
+      "corpus": "tatoeba",
+      "line": "1068957"
+    },
+    {
+      "id": "geg6pf9n",
+      "corpus": "cantohok",
+      "line": "geg6pf9n"
+    },
+    {
+      "id": "6v9lepll",
+      "corpus": "tatoeba",
+      "line": "1894961"
+    }
+  ]
 }

@@ -1,65 +1,61 @@
 {
   "id": "e8xijkfd",
   "partOfSpeech": "verb",
+  "meaning": "guess correctly, see coming or work out",
   "english": [
     {
       "id": "q4ktjxin",
-      "word": "foresee",
-      "meaning": "guess correctly, see coming or work out",
-      "note": "[估 gu2](rgtx8vnn) is \"guess\"; adding 到 means you manage to get it. Also learn 估唔到 gu2 m4 dou3 \"didn't expect\"",
-      "exampleSentences": [
-        {
-          "id": "4nzifml2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843282"
-        },
-        {
-          "id": "r06x3puo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111189"
-        },
-        {
-          "id": "yxv551em",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39312227"
-        },
-        {
-          "id": "1jwsatgv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32314933"
-        },
-        {
-          "id": "39w0be5i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154955"
-        },
-        {
-          "id": "47z7ojxb",
-          "corpus": "cantohok",
-          "line": "47z7ojxb"
-        }
-      ]
+      "word": "foresee"
     },
     {
       "id": "kikapnv5",
-      "word": "infer",
-      "meaning": "guess correctly, see coming or work out",
-      "note": "[估 gu2](rgtx8vnn) is \"guess\"; adding 到 means you manage to get it. Also learn 估唔到 gu2 m4 dou3 \"didn't expect\"",
-      "exampleSentences": [
-        {
-          "id": "lqhxn1ye",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895803"
-        },
-        {
-          "id": "0gl042ra",
-          "corpus": "cantohok",
-          "line": "0gl042ra"
-        }
-      ]
+      "word": "infer"
     }
   ],
   "traditional": "估到",
   "jyutping": "gu2 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[估 gu2](rgtx8vnn) is \"guess\"; adding 到 means you manage to get it. Also learn 估唔到 gu2 m4 dou3 \"didn't expect\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4nzifml2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843282"
+    },
+    {
+      "id": "r06x3puo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111189"
+    },
+    {
+      "id": "yxv551em",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39312227"
+    },
+    {
+      "id": "1jwsatgv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32314933"
+    },
+    {
+      "id": "39w0be5i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154955"
+    },
+    {
+      "id": "47z7ojxb",
+      "corpus": "cantohok",
+      "line": "47z7ojxb"
+    },
+    {
+      "id": "lqhxn1ye",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895803"
+    },
+    {
+      "id": "0gl042ra",
+      "corpus": "cantohok",
+      "line": "0gl042ra"
+    }
+  ]
 }

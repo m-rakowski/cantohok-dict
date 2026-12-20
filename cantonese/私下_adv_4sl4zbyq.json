@@ -1,37 +1,37 @@
 {
   "id": "4sl4zbyq",
   "partOfSpeech": "adv",
+  "meaning": "in private, not publicly",
   "english": [
     {
       "id": "9lvxyrib",
-      "word": "privately",
-      "meaning": "in private, not publicly",
-      "note": "also [私底下 si1 dai2 haa6](pb18icpa)",
-      "exampleSentences": [
-        {
-          "id": "kavwzrs1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951924"
-        },
-        {
-          "id": "vcqhn8f3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913049"
-        },
-        {
-          "id": "pfq4zzdc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925123"
-        },
-        {
-          "id": "m3r65lzu",
-          "corpus": "cantohok",
-          "line": "m3r65lzu"
-        }
-      ]
+      "word": "privately"
     }
   ],
   "traditional": "私下",
   "jyutping": "si1 haa6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "also [私底下 si1 dai2 haa6](pb18icpa)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "kavwzrs1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951924"
+    },
+    {
+      "id": "vcqhn8f3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913049"
+    },
+    {
+      "id": "pfq4zzdc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925123"
+    },
+    {
+      "id": "m3r65lzu",
+      "corpus": "cantohok",
+      "line": "m3r65lzu"
+    }
+  ]
 }

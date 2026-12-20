@@ -1,31 +1,31 @@
 {
   "id": "5j8o3c85",
   "partOfSpeech": "noun",
+  "meaning": "deadline or allowed period",
   "english": [
     {
       "id": "u2m46jnn",
-      "word": "time limit",
-      "meaning": "deadline or allowed period",
-      "exampleSentences": [
-        {
-          "id": "c0icx1sb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37565021"
-        },
-        {
-          "id": "4ebzmze2",
-          "corpus": "cantohok",
-          "line": "4ebzmze2"
-        },
-        {
-          "id": "qx71gumy",
-          "corpus": "cantohok",
-          "line": "thfuqyxz"
-        }
-      ]
+      "word": "time limit"
     }
   ],
   "traditional": "期限",
   "jyutping": "kei4 haan6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c0icx1sb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37565021"
+    },
+    {
+      "id": "4ebzmze2",
+      "corpus": "cantohok",
+      "line": "4ebzmze2"
+    },
+    {
+      "id": "qx71gumy",
+      "corpus": "cantohok",
+      "line": "thfuqyxz"
+    }
+  ]
 }

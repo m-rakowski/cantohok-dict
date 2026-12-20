@@ -1,52 +1,52 @@
 {
   "id": "idv3x1b2",
   "partOfSpeech": "num",
+  "meaning": "the number 1,000",
   "english": [
     {
       "id": "9sp952z8",
-      "word": "thousand",
-      "meaning": "the number 1,000",
-      "note": "takes a number in front: 一千 jat1 cin1 \"one thousand\", 三千 saam1 cin1 \"three thousand\". Careful: ten thousand has its own word, 萬 maan6: 一萬 jat1 maan6",
-      "exampleSentences": [
-        {
-          "id": "kn2yuu20",
-          "corpus": "cantohok",
-          "line": "kn2yuu20"
-        },
-        {
-          "id": "vukrzxe9",
-          "corpus": "cantohok",
-          "line": "qn1c1o6w"
-        },
-        {
-          "id": "emzn6l8t",
-          "corpus": "cantohok",
-          "line": "xyjtjlo8"
-        },
-        {
-          "id": "358vu4u0",
-          "corpus": "cantohok",
-          "line": "k8y4i3cw"
-        },
-        {
-          "id": "v6b8vave",
-          "corpus": "tatoeba",
-          "line": "6467305"
-        },
-        {
-          "id": "nq6c3msr",
-          "corpus": "cantohok",
-          "line": "5jxi9cez"
-        },
-        {
-          "id": "hy3y4a1l",
-          "corpus": "cantohok",
-          "line": "o1758xld"
-        }
-      ]
+      "word": "thousand"
     }
   ],
   "traditional": "千",
   "jyutping": "cin1",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "takes a number in front: 一千 jat1 cin1 \"one thousand\", 三千 saam1 cin1 \"three thousand\". Careful: ten thousand has its own word, 萬 maan6: 一萬 jat1 maan6",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "kn2yuu20",
+      "corpus": "cantohok",
+      "line": "kn2yuu20"
+    },
+    {
+      "id": "vukrzxe9",
+      "corpus": "cantohok",
+      "line": "qn1c1o6w"
+    },
+    {
+      "id": "emzn6l8t",
+      "corpus": "cantohok",
+      "line": "xyjtjlo8"
+    },
+    {
+      "id": "358vu4u0",
+      "corpus": "cantohok",
+      "line": "k8y4i3cw"
+    },
+    {
+      "id": "v6b8vave",
+      "corpus": "tatoeba",
+      "line": "6467305"
+    },
+    {
+      "id": "nq6c3msr",
+      "corpus": "cantohok",
+      "line": "5jxi9cez"
+    },
+    {
+      "id": "hy3y4a1l",
+      "corpus": "cantohok",
+      "line": "o1758xld"
+    }
+  ]
 }

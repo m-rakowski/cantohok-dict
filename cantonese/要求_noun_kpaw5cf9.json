@@ -1,65 +1,61 @@
 {
   "id": "kpaw5cf9",
   "partOfSpeech": "noun",
+  "meaning": "a demand; a requirement",
   "english": [
     {
       "id": "6aeh6pcg",
-      "word": "demand",
-      "meaning": "a demand; a requirement",
-      "note": "[要求高 jiu1 kau4 gou1](vxqtnuxs) means \"demanding\"",
-      "exampleSentences": [
-        {
-          "id": "4cui5vtu",
-          "corpus": "cantohok",
-          "line": "3tpec8hj"
-        },
-        {
-          "id": "x17m2v3x",
-          "corpus": "cantohok",
-          "line": "uwlndl5n"
-        },
-        {
-          "id": "8k4bvfm3",
-          "corpus": "cantohok",
-          "line": "8k4bvfm3"
-        },
-        {
-          "id": "gdxs5do4",
-          "corpus": "cantohok",
-          "line": "jio3ulrv"
-        }
-      ]
+      "word": "demand"
     },
     {
       "id": "uoopvs4r",
-      "word": "requirement",
-      "meaning": "a demand; a requirement",
-      "note": "[要求高 jiu1 kau4 gou1](vxqtnuxs) means \"demanding\"",
-      "exampleSentences": [
-        {
-          "id": "phxxmfs3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999705"
-        },
-        {
-          "id": "hnr79srp",
-          "corpus": "cantohok",
-          "line": "tf6vgejv"
-        },
-        {
-          "id": "j2ktzynu",
-          "corpus": "cantohok",
-          "line": "sn63jo9n"
-        },
-        {
-          "id": "6ijf949x",
-          "corpus": "cantohok",
-          "line": "6zsjnc1l"
-        }
-      ]
+      "word": "requirement"
     }
   ],
   "traditional": "要求",
   "jyutping": "jiu1 kau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "[要求高 jiu1 kau4 gou1](vxqtnuxs) means \"demanding\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4cui5vtu",
+      "corpus": "cantohok",
+      "line": "3tpec8hj"
+    },
+    {
+      "id": "x17m2v3x",
+      "corpus": "cantohok",
+      "line": "uwlndl5n"
+    },
+    {
+      "id": "8k4bvfm3",
+      "corpus": "cantohok",
+      "line": "8k4bvfm3"
+    },
+    {
+      "id": "gdxs5do4",
+      "corpus": "cantohok",
+      "line": "jio3ulrv"
+    },
+    {
+      "id": "phxxmfs3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999705"
+    },
+    {
+      "id": "hnr79srp",
+      "corpus": "cantohok",
+      "line": "tf6vgejv"
+    },
+    {
+      "id": "j2ktzynu",
+      "corpus": "cantohok",
+      "line": "sn63jo9n"
+    },
+    {
+      "id": "6ijf949x",
+      "corpus": "cantohok",
+      "line": "6zsjnc1l"
+    }
+  ]
 }

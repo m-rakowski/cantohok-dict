@@ -1,37 +1,37 @@
 {
   "id": "nvke4fdo",
   "partOfSpeech": "phrase",
+  "meaning": "a very small amount",
   "english": [
     {
       "id": "qpiiyl9u",
-      "word": "a tiny bit",
-      "meaning": "a very small amount",
-      "note": "even smaller than [一啲 jat1 di1](tojxgy8v) \"a little\"",
-      "exampleSentences": [
-        {
-          "id": "2w45ske0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865918"
-        },
-        {
-          "id": "8mf6v0se",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156654"
-        },
-        {
-          "id": "v0v3xvpt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39124947"
-        },
-        {
-          "id": "fchjuz9l",
-          "corpus": "hkcancor",
-          "line": "3a6c63de28055a60"
-        }
-      ]
+      "word": "a tiny bit"
     }
   ],
   "traditional": "一啲啲",
   "jyutping": "jat1 di1 di1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "even smaller than [一啲 jat1 di1](tojxgy8v) \"a little\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "2w45ske0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865918"
+    },
+    {
+      "id": "8mf6v0se",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156654"
+    },
+    {
+      "id": "v0v3xvpt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39124947"
+    },
+    {
+      "id": "fchjuz9l",
+      "corpus": "hkcancor",
+      "line": "3a6c63de28055a60"
+    }
+  ]
 }

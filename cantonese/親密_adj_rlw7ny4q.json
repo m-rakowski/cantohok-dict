@@ -1,38 +1,35 @@
 {
   "id": "rlw7ny4q",
   "partOfSpeech": "adj",
+  "meaning": "emotionally close, as in a relationship",
   "english": [
     {
       "id": "n4clqi1x",
-      "word": "intimate",
-      "meaning": "emotionally close, as in a relationship",
-      "exampleSentences": [
-        {
-          "id": "hrzua0mn",
-          "corpus": "cantohok",
-          "line": "hrzua0mn"
-        }
-      ]
+      "word": "intimate"
     },
     {
       "id": "sybnxi57",
-      "word": "close",
-      "meaning": "emotionally close, as in a relationship",
-      "exampleSentences": [
-        {
-          "id": "87bzw2yn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38871421"
-        },
-        {
-          "id": "kjwupug5",
-          "corpus": "cantohok",
-          "line": "kjwupug5"
-        }
-      ]
+      "word": "close"
     }
   ],
   "traditional": "親密",
   "jyutping": "can1 mat6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "hrzua0mn",
+      "corpus": "cantohok",
+      "line": "hrzua0mn"
+    },
+    {
+      "id": "87bzw2yn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38871421"
+    },
+    {
+      "id": "kjwupug5",
+      "corpus": "cantohok",
+      "line": "kjwupug5"
+    }
+  ]
 }

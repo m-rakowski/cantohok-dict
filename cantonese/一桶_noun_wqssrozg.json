@@ -1,27 +1,27 @@
 {
   "id": "wqssrozg",
   "partOfSpeech": "noun",
+  "meaning": "a bucketful, one bucket of something",
   "english": [
     {
       "id": "dergjfxw",
-      "word": "bucket",
-      "meaning": "a bucketful, one bucket of something",
-      "note": "made of 一 jat1 \"one\" and [桶 tung2](22m96o4z). For the bucket itself see: [水桶 seoi2 tung2](7bru1onn)",
-      "exampleSentences": [
-        {
-          "id": "kkp4gbgi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39130057"
-        },
-        {
-          "id": "9zroqlhf",
-          "corpus": "cantohok",
-          "line": "9zroqlhf"
-        }
-      ]
+      "word": "bucket"
     }
   ],
   "traditional": "一桶",
   "jyutping": "jat1 tung2",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "made of 一 jat1 \"one\" and [桶 tung2](22m96o4z). For the bucket itself see: [水桶 seoi2 tung2](7bru1onn)",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "kkp4gbgi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39130057"
+    },
+    {
+      "id": "9zroqlhf",
+      "corpus": "cantohok",
+      "line": "9zroqlhf"
+    }
+  ]
 }

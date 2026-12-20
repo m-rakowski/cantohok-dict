@@ -1,40 +1,36 @@
 {
   "id": "422qrdx4",
   "partOfSpeech": "verb",
+  "meaning": "replace, take the place of",
   "english": [
     {
       "id": "0zt823u6",
-      "word": "displace",
-      "meaning": "replace, take the place of",
-      "note": "for a new thing or person taking over from the old one. Similar: [代替 doi6 tai3](cetdvh6b) \"substitute, stand in for\"",
-      "exampleSentences": [
-        {
-          "id": "mbtyr3u2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32428220"
-        },
-        {
-          "id": "f0sqvorr",
-          "corpus": "cantohok",
-          "line": "f0sqvorr"
-        }
-      ]
+      "word": "displace"
     },
     {
       "id": "cspi0b0h",
-      "word": "substitute",
-      "meaning": "replace, take the place of",
-      "note": "for a new thing or person taking over from the old one. Similar: [代替 doi6 tai3](cetdvh6b) \"substitute, stand in for\"",
-      "exampleSentences": [
-        {
-          "id": "pu09dlim",
-          "corpus": "cantohok",
-          "line": "pu09dlim"
-        }
-      ]
+      "word": "substitute"
     }
   ],
   "traditional": "取代",
   "jyutping": "ceoi2 doi6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for a new thing or person taking over from the old one. Similar: [代替 doi6 tai3](cetdvh6b) \"substitute, stand in for\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mbtyr3u2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32428220"
+    },
+    {
+      "id": "f0sqvorr",
+      "corpus": "cantohok",
+      "line": "f0sqvorr"
+    },
+    {
+      "id": "pu09dlim",
+      "corpus": "cantohok",
+      "line": "pu09dlim"
+    }
+  ]
 }

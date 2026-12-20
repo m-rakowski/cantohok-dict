@@ -1,32 +1,32 @@
 {
   "id": "3glqspgy",
   "partOfSpeech": "pron",
+  "meaning": "one more, or a different one",
   "english": [
     {
       "id": "kkaxy09k",
-      "word": "another one",
-      "meaning": "one more, or a different one",
-      "note": "個 go3 is the general classifier; swap it for the noun's own classifier when that is different",
-      "exampleSentences": [
-        {
-          "id": "eolzek2l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39213631"
-        },
-        {
-          "id": "lnii7obk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38955888"
-        },
-        {
-          "id": "2234vtsq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32316006"
-        }
-      ]
+      "word": "another one"
     }
   ],
   "traditional": "另外一個",
   "jyutping": "ling6 ngoi6 jat1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "個 go3 is the general classifier; swap it for the noun's own classifier when that is different",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "eolzek2l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39213631"
+    },
+    {
+      "id": "lnii7obk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38955888"
+    },
+    {
+      "id": "2234vtsq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32316006"
+    }
+  ]
 }

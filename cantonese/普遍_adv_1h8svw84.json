@@ -1,65 +1,56 @@
 {
   "id": "1h8svw84",
   "partOfSpeech": "adv",
+  "meaning": "by most people, in most cases",
   "english": [
     {
       "id": "yex9kicc",
-      "word": "widely",
-      "meaning": "by most people, in most cases",
-      "note": "rather formal. Goes before the verb, eg. one like [認為 jing6 wai4](kgqam4ai) \"think\". For \"usually\", as a habit, use [通常 tung1 soeng4](aulzc73k)",
-      "exampleSentences": [
-        {
-          "id": "5bpg7oj0",
-          "corpus": "cantohok",
-          "line": "5bpg7oj0"
-        },
-        {
-          "id": "7ookud1l",
-          "corpus": "cantohok",
-          "line": "eupna2sz"
-        },
-        {
-          "id": "prb4sav5",
-          "corpus": "cantohok",
-          "line": "121r3qmy"
-        }
-      ]
+      "word": "widely"
     },
     {
       "id": "n6xrt14l",
-      "word": "commonly",
-      "meaning": "by most people, in most cases",
-      "register": "written",
-      "note": "rather formal. Goes before the verb, eg. one like [認為 jing6 wai4](kgqam4ai) \"think\". For \"usually\", as a habit, use [通常 tung1 soeng4](aulzc73k)",
-      "exampleSentences": [
-        {
-          "id": "f99ktyhm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924972"
-        },
-        {
-          "id": "2hh8de3l",
-          "corpus": "cantohok",
-          "line": "2hh8de3l"
-        }
-      ]
+      "word": "commonly"
     },
     {
       "id": "uz7axpml",
-      "word": "generally",
-      "meaning": "by most people, in most cases",
-      "register": "written",
-      "note": "rather formal. Goes before the verb, eg. one like [認為 jing6 wai4](kgqam4ai) \"think\". For \"usually\", as a habit, use [通常 tung1 soeng4](aulzc73k)",
-      "exampleSentences": [
-        {
-          "id": "idfv5u85",
-          "corpus": "cantohok",
-          "line": "idfv5u85"
-        }
-      ]
+      "word": "generally"
     }
   ],
   "traditional": "普遍",
   "jyutping": "pou2 pin3",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "rather formal. Goes before the verb, eg. one like [認為 jing6 wai4](kgqam4ai) \"think\". For \"usually\", as a habit, use [通常 tung1 soeng4](aulzc73k)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "5bpg7oj0",
+      "corpus": "cantohok",
+      "line": "5bpg7oj0"
+    },
+    {
+      "id": "7ookud1l",
+      "corpus": "cantohok",
+      "line": "eupna2sz"
+    },
+    {
+      "id": "prb4sav5",
+      "corpus": "cantohok",
+      "line": "121r3qmy"
+    },
+    {
+      "id": "f99ktyhm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924972"
+    },
+    {
+      "id": "2hh8de3l",
+      "corpus": "cantohok",
+      "line": "2hh8de3l"
+    },
+    {
+      "id": "idfv5u85",
+      "corpus": "cantohok",
+      "line": "idfv5u85"
+    }
+  ]
 }

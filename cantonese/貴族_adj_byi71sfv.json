@@ -1,26 +1,26 @@
 {
   "id": "byi71sfv",
   "partOfSpeech": "adj",
+  "meaning": "aristocratic, of noble birth",
   "english": [
     {
       "id": "c15nki3c",
-      "word": "noble",
-      "meaning": "aristocratic, of noble birth",
-      "exampleSentences": [
-        {
-          "id": "4s2kv3tx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011336"
-        },
-        {
-          "id": "z3qd9jag",
-          "corpus": "cantohok",
-          "line": "z3qd9jag"
-        }
-      ]
+      "word": "noble"
     }
   ],
   "traditional": "貴族",
   "jyutping": "gwai3 zuk6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "4s2kv3tx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011336"
+    },
+    {
+      "id": "z3qd9jag",
+      "corpus": "cantohok",
+      "line": "z3qd9jag"
+    }
+  ]
 }

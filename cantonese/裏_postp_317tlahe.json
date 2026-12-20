@@ -1,27 +1,27 @@
 {
   "id": "317tlahe",
   "partOfSpeech": "postp",
+  "meaning": "in, within; placed after a noun",
   "english": [
     {
       "id": "mlkkr4pu",
-      "word": "inside",
-      "meaning": "in, within; placed after a noun",
-      "note": "goes after the noun, as in [心裏 sam1 leoi5](37h92d2l) \"in one's heart\". For a physical place, you can use 入面 jap6 min6",
-      "exampleSentences": [
-        {
-          "id": "rshoje5d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865756"
-        },
-        {
-          "id": "dh272wwp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947575"
-        }
-      ]
+      "word": "inside"
     }
   ],
   "traditional": "裏",
   "jyutping": "leoi5",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the noun, as in [心裏 sam1 leoi5](37h92d2l) \"in one's heart\". For a physical place, you can use 入面 jap6 min6",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "rshoje5d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865756"
+    },
+    {
+      "id": "dh272wwp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947575"
+    }
+  ]
 }

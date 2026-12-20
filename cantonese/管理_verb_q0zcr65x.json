@@ -1,64 +1,59 @@
 {
   "id": "q0zcr65x",
   "partOfSpeech": "verb",
+  "meaning": "to manage, run or be in charge of",
   "english": [
     {
       "id": "grprv1xv",
-      "word": "rule",
-      "meaning": "to manage, run or be in charge of",
-      "exampleSentences": []
+      "word": "rule"
     },
     {
       "id": "okoxt4fk",
-      "word": "oversee",
-      "meaning": "to manage, run or be in charge of",
-      "exampleSentences": [
-        {
-          "id": "6r2whndt",
-          "corpus": "cantohok",
-          "line": "6r2whndt"
-        }
-      ]
+      "word": "oversee"
     },
     {
       "id": "cl3f1z30",
-      "word": "manage",
-      "meaning": "to manage, run or be in charge of",
-      "exampleSentences": [
-        {
-          "id": "7shaq60b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141028"
-        },
-        {
-          "id": "wauqpery",
-          "corpus": "cantohok",
-          "line": "wauqpery"
-        },
-        {
-          "id": "glipohob",
-          "corpus": "cantohok",
-          "line": "psi13n8d"
-        },
-        {
-          "id": "j5aj7x6b",
-          "corpus": "cantohok",
-          "line": "sio9n9ta"
-        },
-        {
-          "id": "kh8jh4c6",
-          "corpus": "hambaanglaang",
-          "line": "00160p#0036"
-        },
-        {
-          "id": "y5ckchtg",
-          "corpus": "cantohok",
-          "line": "owucq3bh"
-        }
-      ]
+      "word": "manage"
     }
   ],
   "traditional": "管理",
   "jyutping": "gun2 lei5",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6r2whndt",
+      "corpus": "cantohok",
+      "line": "6r2whndt"
+    },
+    {
+      "id": "7shaq60b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141028"
+    },
+    {
+      "id": "wauqpery",
+      "corpus": "cantohok",
+      "line": "wauqpery"
+    },
+    {
+      "id": "glipohob",
+      "corpus": "cantohok",
+      "line": "psi13n8d"
+    },
+    {
+      "id": "j5aj7x6b",
+      "corpus": "cantohok",
+      "line": "sio9n9ta"
+    },
+    {
+      "id": "kh8jh4c6",
+      "corpus": "hambaanglaang",
+      "line": "00160p#0036"
+    },
+    {
+      "id": "y5ckchtg",
+      "corpus": "cantohok",
+      "line": "owucq3bh"
+    }
+  ]
 }

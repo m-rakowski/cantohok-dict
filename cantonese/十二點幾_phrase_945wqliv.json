@@ -1,22 +1,22 @@
 {
   "id": "945wqliv",
   "partOfSpeech": "phrase",
+  "meaning": "a little after twelve o'clock",
   "english": [
     {
       "id": "vyz9erpg",
-      "word": "a little after twelve",
-      "meaning": "a little after twelve o'clock",
-      "note": "幾 gei2 here stands for some minutes past the hour, without saying exactly how many",
-      "exampleSentences": [
-        {
-          "id": "0dxu4idx",
-          "corpus": "hkcancor",
-          "line": "fea51ffffccb7df9"
-        }
-      ]
+      "word": "a little after twelve"
     }
   ],
   "traditional": "十二點幾",
   "jyutping": "sap6 ji6 dim2 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "幾 gei2 here stands for some minutes past the hour, without saying exactly how many",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "0dxu4idx",
+      "corpus": "hkcancor",
+      "line": "fea51ffffccb7df9"
+    }
+  ]
 }

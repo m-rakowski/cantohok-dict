@@ -1,37 +1,32 @@
 {
   "id": "ogv2blpx",
   "partOfSpeech": "verb",
+  "meaning": "portray in words or pictures",
   "english": [
     {
       "id": "9ybf22nz",
-      "word": "depict",
-      "meaning": "portray in words or pictures",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "ldtsuxeg",
-          "corpus": "cantohok",
-          "line": "ldtsuxeg"
-        }
-      ]
+      "word": "depict"
     },
     {
       "id": "e696rzxp",
-      "word": "portray",
-      "meaning": "portray in words or pictures",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "ykpf7pb5",
-          "corpus": "cantohok",
-          "line": "ykpf7pb5"
-        }
-      ]
+      "word": "portray"
     }
   ],
   "traditional": "描繪",
   "jyutping": "miu4 kui2",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ldtsuxeg",
+      "corpus": "cantohok",
+      "line": "ldtsuxeg"
+    },
+    {
+      "id": "ykpf7pb5",
+      "corpus": "cantohok",
+      "line": "ykpf7pb5"
+    }
+  ]
 }

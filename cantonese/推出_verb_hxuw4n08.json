@@ -1,68 +1,60 @@
 {
   "id": "hxuw4n08",
   "partOfSpeech": "verb",
+  "meaning": "to bring out something new to the public",
   "english": [
     {
       "id": "ojiv6nmw",
-      "word": "debut",
-      "meaning": "to bring out something new to the public",
-      "note": "eg. a company putting a new product or service on the market",
-      "exampleSentences": [
-        {
-          "id": "4pevm4uv",
-          "corpus": "cantohok",
-          "line": "4pevm4uv"
-        }
-      ]
+      "word": "debut"
     },
     {
       "id": "9gi5cm8p",
-      "word": "release",
-      "meaning": "to bring out something new to the public",
-      "note": "eg. a company putting a new product or service on the market",
-      "exampleSentences": [
-        {
-          "id": "vyxdlqrx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198789"
-        },
-        {
-          "id": "bhvo0yj4",
-          "corpus": "cantohok",
-          "line": "bhvo0yj4"
-        }
-      ]
+      "word": "release"
     },
     {
       "id": "ve8z3dn3",
-      "word": "launch",
-      "meaning": "to bring out something new to the public",
-      "note": "eg. a company putting a new product or service on the market",
-      "exampleSentences": [
-        {
-          "id": "ef8bma8w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38927667"
-        },
-        {
-          "id": "kw9l21cb",
-          "corpus": "cantohok",
-          "line": "kw9l21cb"
-        },
-        {
-          "id": "9wal8225",
-          "corpus": "cantohok",
-          "line": "tnrgmyhx"
-        },
-        {
-          "id": "ncz8j5y0",
-          "corpus": "cantohok",
-          "line": "kd05qx2c"
-        }
-      ]
+      "word": "launch"
     }
   ],
   "traditional": "推出",
   "jyutping": "teoi1 ceot1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. a company putting a new product or service on the market",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4pevm4uv",
+      "corpus": "cantohok",
+      "line": "4pevm4uv"
+    },
+    {
+      "id": "vyxdlqrx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198789"
+    },
+    {
+      "id": "bhvo0yj4",
+      "corpus": "cantohok",
+      "line": "bhvo0yj4"
+    },
+    {
+      "id": "ef8bma8w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38927667"
+    },
+    {
+      "id": "kw9l21cb",
+      "corpus": "cantohok",
+      "line": "kw9l21cb"
+    },
+    {
+      "id": "9wal8225",
+      "corpus": "cantohok",
+      "line": "tnrgmyhx"
+    },
+    {
+      "id": "ncz8j5y0",
+      "corpus": "cantohok",
+      "line": "kd05qx2c"
+    }
+  ]
 }

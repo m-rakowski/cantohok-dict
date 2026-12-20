@@ -1,27 +1,27 @@
 {
   "id": "1800ep9q",
   "partOfSpeech": "verb",
+  "meaning": "find someone guilty in court",
   "english": [
     {
       "id": "ztv8ujzo",
-      "word": "convict",
-      "meaning": "find someone guilty in court",
-      "note": "the person goes in the gap: after [判 pun3](a8dxc6u8), before [有罪 jau5 zeoi6](ibo9oke0) \"guilty\"",
-      "exampleSentences": [
-        {
-          "id": "9ghvevav",
-          "corpus": "cantohok",
-          "line": "9ghvevav"
-        },
-        {
-          "id": "cuu1baeb",
-          "corpus": "cantohok",
-          "line": "ybtrsozn"
-        }
-      ]
+      "word": "convict"
     }
   ],
   "traditional": "判…有罪",
   "jyutping": "pun3 … jau5 zeoi6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person goes in the gap: after [判 pun3](a8dxc6u8), before [有罪 jau5 zeoi6](ibo9oke0) \"guilty\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "9ghvevav",
+      "corpus": "cantohok",
+      "line": "9ghvevav"
+    },
+    {
+      "id": "cuu1baeb",
+      "corpus": "cantohok",
+      "line": "ybtrsozn"
+    }
+  ]
 }

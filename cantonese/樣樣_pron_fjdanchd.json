@@ -1,42 +1,42 @@
 {
   "id": "fjdanchd",
   "partOfSpeech": "pron",
+  "meaning": "every single thing",
   "english": [
     {
       "id": "98y85erl",
-      "word": "everything",
-      "meaning": "every single thing",
-      "note": "usually followed by 都 dou1, before the verb or adjective",
-      "exampleSentences": [
-        {
-          "id": "4m4uyi36",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37623416"
-        },
-        {
-          "id": "okdiql14",
-          "corpus": "hkcancor",
-          "line": "78681e5cb2c89697"
-        },
-        {
-          "id": "jgdd6haw",
-          "corpus": "hkcancor",
-          "line": "49d433edf53c6ff3"
-        },
-        {
-          "id": "lpi15h2d",
-          "corpus": "cantohok",
-          "line": "0w7os7kj"
-        },
-        {
-          "id": "utikbpqo",
-          "corpus": "cantohok",
-          "line": "lsih75pd"
-        }
-      ]
+      "word": "everything"
     }
   ],
   "traditional": "樣樣",
   "jyutping": "joeng6 joeng6",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "usually followed by 都 dou1, before the verb or adjective",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "4m4uyi36",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37623416"
+    },
+    {
+      "id": "okdiql14",
+      "corpus": "hkcancor",
+      "line": "78681e5cb2c89697"
+    },
+    {
+      "id": "jgdd6haw",
+      "corpus": "hkcancor",
+      "line": "49d433edf53c6ff3"
+    },
+    {
+      "id": "lpi15h2d",
+      "corpus": "cantohok",
+      "line": "0w7os7kj"
+    },
+    {
+      "id": "utikbpqo",
+      "corpus": "cantohok",
+      "line": "lsih75pd"
+    }
+  ]
 }

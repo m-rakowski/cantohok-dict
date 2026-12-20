@@ -1,78 +1,70 @@
 {
   "id": "qggq099g",
   "partOfSpeech": "noun",
+  "meaning": "one's view or comments on something",
   "english": [
     {
       "id": "o2zk4gj2",
-      "word": "opinion",
-      "meaning": "one's view or comments on something",
-      "note": "eg. 我冇意見 ngo5 mou5 ji3 gin3 \"I have no objection, I'm fine with it\". Can also mean a complaint or objection. See also: [畀意見 bei2 ji3 gin3](mdrlq6vm) \"give advice\"",
-      "exampleSentences": [
-        {
-          "id": "ofzq9ltu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39485012"
-        },
-        {
-          "id": "yrqbi9dv",
-          "corpus": "hkcancor",
-          "line": "c6d67bc3ee660481"
-        },
-        {
-          "id": "z2hsszi4",
-          "corpus": "cantohok",
-          "line": "z2hsszi4"
-        },
-        {
-          "id": "j0p9b3ix",
-          "corpus": "cantohok",
-          "line": "umn8z7e2"
-        },
-        {
-          "id": "8gifwcx4",
-          "corpus": "tatoeba",
-          "line": "6106585"
-        },
-        {
-          "id": "8fvegtyu",
-          "corpus": "cantohok",
-          "line": "m8o59sae"
-        }
-      ]
+      "word": "opinion"
     },
     {
       "id": "s7xme3p5",
-      "word": "feedback",
-      "meaning": "one's view or comments on something",
-      "note": "eg. 我冇意見 ngo5 mou5 ji3 gin3 \"I have no objection, I'm fine with it\". Can also mean a complaint or objection. See also: [畀意見 bei2 ji3 gin3](mdrlq6vm) \"give advice\"",
-      "exampleSentences": [
-        {
-          "id": "vte9110w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33505827"
-        },
-        {
-          "id": "k8zfr6e3",
-          "corpus": "cantohok",
-          "line": "yuhaag4t"
-        }
-      ]
+      "word": "feedback"
     },
     {
       "id": "hk7fq40a",
-      "word": "comment",
-      "meaning": "one's view or comments on something",
-      "note": "eg. 我冇意見 ngo5 mou5 ji3 gin3 \"I have no objection, I'm fine with it\". Can also mean a complaint or objection. See also: [畀意見 bei2 ji3 gin3](mdrlq6vm) \"give advice\"",
-      "exampleSentences": [
-        {
-          "id": "jhriimk9",
-          "corpus": "cantohok",
-          "line": "tulfk631"
-        }
-      ]
+      "word": "comment"
     }
   ],
   "traditional": "意見",
   "jyutping": "ji3 gin3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 我冇意見 ngo5 mou5 ji3 gin3 \"I have no objection, I'm fine with it\". Can also mean a complaint or objection. See also: [畀意見 bei2 ji3 gin3](mdrlq6vm) \"give advice\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ofzq9ltu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39485012"
+    },
+    {
+      "id": "yrqbi9dv",
+      "corpus": "hkcancor",
+      "line": "c6d67bc3ee660481"
+    },
+    {
+      "id": "z2hsszi4",
+      "corpus": "cantohok",
+      "line": "z2hsszi4"
+    },
+    {
+      "id": "j0p9b3ix",
+      "corpus": "cantohok",
+      "line": "umn8z7e2"
+    },
+    {
+      "id": "8gifwcx4",
+      "corpus": "tatoeba",
+      "line": "6106585"
+    },
+    {
+      "id": "8fvegtyu",
+      "corpus": "cantohok",
+      "line": "m8o59sae"
+    },
+    {
+      "id": "vte9110w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33505827"
+    },
+    {
+      "id": "k8zfr6e3",
+      "corpus": "cantohok",
+      "line": "yuhaag4t"
+    },
+    {
+      "id": "jhriimk9",
+      "corpus": "cantohok",
+      "line": "tulfk631"
+    }
+  ]
 }

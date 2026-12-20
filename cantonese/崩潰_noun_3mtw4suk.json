@@ -1,42 +1,42 @@
 {
   "id": "3mtw4suk",
   "partOfSpeech": "noun",
+  "meaning": "collapse or meltdown",
   "english": [
     {
       "id": "y70dt1w3",
-      "word": "breakdown",
-      "meaning": "collapse or meltdown",
-      "note": "\"emotional breakdown\" is [情緒崩潰 cing4 seoi5 bang1 kui2](16mlta7z)",
-      "exampleSentences": [
-        {
-          "id": "ot7r96l8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205135"
-        },
-        {
-          "id": "z3vhdv2w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956295"
-        },
-        {
-          "id": "eao8v074",
-          "corpus": "cantohok",
-          "line": "eao8v074"
-        },
-        {
-          "id": "ok92vw6x",
-          "corpus": "cantohok",
-          "line": "sv284a2g"
-        },
-        {
-          "id": "mnxmsjyr",
-          "corpus": "cantohok",
-          "line": "gx3sqred"
-        }
-      ]
+      "word": "breakdown"
     }
   ],
   "traditional": "崩潰",
   "jyutping": "bang1 kui2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "\"emotional breakdown\" is [情緒崩潰 cing4 seoi5 bang1 kui2](16mlta7z)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ot7r96l8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205135"
+    },
+    {
+      "id": "z3vhdv2w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956295"
+    },
+    {
+      "id": "eao8v074",
+      "corpus": "cantohok",
+      "line": "eao8v074"
+    },
+    {
+      "id": "ok92vw6x",
+      "corpus": "cantohok",
+      "line": "sv284a2g"
+    },
+    {
+      "id": "mnxmsjyr",
+      "corpus": "cantohok",
+      "line": "gx3sqred"
+    }
+  ]
 }

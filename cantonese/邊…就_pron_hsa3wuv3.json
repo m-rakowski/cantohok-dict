@@ -1,57 +1,57 @@
 {
   "id": "hsa3wuv3",
   "partOfSpeech": "pron",
+  "meaning": "whichever one, that one",
   "english": [
     {
       "id": "143exdxf",
-      "word": "whichever",
-      "meaning": "whichever one, that one",
-      "note": "a two-part pattern: 邊 bin1 goes in the first half, 就 zau6 starts the second, and the question word is often repeated: 你鍾意邊個就邊個 nei5 zung1 ji3 bin1 go3 zau6 bin1 go3 \"whichever one you like\"",
-      "exampleSentences": [
-        {
-          "id": "gjpaamod",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41009500"
-        },
-        {
-          "id": "rp84axa5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31939612"
-        },
-        {
-          "id": "6gh7ujid",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38874117"
-        },
-        {
-          "id": "mjz97naz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40640552"
-        },
-        {
-          "id": "4a5x32py",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39324289"
-        },
-        {
-          "id": "uvhaqtk0",
-          "corpus": "cantohok",
-          "line": "uvhaqtk0"
-        },
-        {
-          "id": "g2z9ck0n",
-          "corpus": "cantohok",
-          "line": "mqmuh5tm"
-        },
-        {
-          "id": "4wn9e02o",
-          "corpus": "tatoeba",
-          "line": "868348"
-        }
-      ]
+      "word": "whichever"
     }
   ],
   "traditional": "邊…就",
   "jyutping": "bin1 … zau6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "a two-part pattern: 邊 bin1 goes in the first half, 就 zau6 starts the second, and the question word is often repeated: 你鍾意邊個就邊個 nei5 zung1 ji3 bin1 go3 zau6 bin1 go3 \"whichever one you like\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "gjpaamod",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41009500"
+    },
+    {
+      "id": "rp84axa5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31939612"
+    },
+    {
+      "id": "6gh7ujid",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38874117"
+    },
+    {
+      "id": "mjz97naz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40640552"
+    },
+    {
+      "id": "4a5x32py",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39324289"
+    },
+    {
+      "id": "uvhaqtk0",
+      "corpus": "cantohok",
+      "line": "uvhaqtk0"
+    },
+    {
+      "id": "g2z9ck0n",
+      "corpus": "cantohok",
+      "line": "mqmuh5tm"
+    },
+    {
+      "id": "4wn9e02o",
+      "corpus": "tatoeba",
+      "line": "868348"
+    }
+  ]
 }

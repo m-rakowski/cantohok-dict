@@ -1,66 +1,60 @@
 {
   "id": "abeheyx8",
   "partOfSpeech": "noun",
+  "meaning": "backing or approval for a person or cause",
   "english": [
     {
       "id": "zghzdq9y",
-      "word": "endorsement",
-      "meaning": "backing or approval for a person or cause",
-      "note": "a person who gives it, a supporter, is a [支持者 zi1 ci4 ze2](d02kavhx)",
-      "exampleSentences": [
-        {
-          "id": "neowlq57",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282334"
-        },
-        {
-          "id": "8hrziiyc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885925"
-        },
-        {
-          "id": "ib25taky",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155110"
-        },
-        {
-          "id": "xr3boros",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173590"
-        },
-        {
-          "id": "jdcffr25",
-          "corpus": "cantohok",
-          "line": "c0gr0nlb"
-        },
-        {
-          "id": "kxlozyaz",
-          "corpus": "cantohok",
-          "line": "pfxvsvbo"
-        },
-        {
-          "id": "iqq2erra",
-          "corpus": "cantohok",
-          "line": "m60w7j4r"
-        }
-      ]
+      "word": "endorsement"
     },
     {
       "id": "42t7fx1s",
-      "word": "support",
-      "meaning": "backing or approval for a person or cause",
-      "note": "a person who gives it, a supporter, is a [支持者 zi1 ci4 ze2](d02kavhx)",
-      "exampleSentences": []
+      "word": "support"
     },
     {
       "id": "93v0wssq",
-      "word": "backing",
-      "meaning": "backing or approval for a person or cause",
-      "note": "a person who gives it, a supporter, is a [支持者 zi1 ci4 ze2](d02kavhx)",
-      "exampleSentences": []
+      "word": "backing"
     }
   ],
   "traditional": "支持",
   "jyutping": "zi1 ci4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a person who gives it, a supporter, is a [支持者 zi1 ci4 ze2](d02kavhx)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "neowlq57",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282334"
+    },
+    {
+      "id": "8hrziiyc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885925"
+    },
+    {
+      "id": "ib25taky",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155110"
+    },
+    {
+      "id": "xr3boros",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173590"
+    },
+    {
+      "id": "jdcffr25",
+      "corpus": "cantohok",
+      "line": "c0gr0nlb"
+    },
+    {
+      "id": "kxlozyaz",
+      "corpus": "cantohok",
+      "line": "pfxvsvbo"
+    },
+    {
+      "id": "iqq2erra",
+      "corpus": "cantohok",
+      "line": "m60w7j4r"
+    }
+  ]
 }

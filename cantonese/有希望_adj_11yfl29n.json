@@ -1,50 +1,46 @@
 {
   "id": "11yfl29n",
   "partOfSpeech": "adj",
+  "meaning": "promising, with a good chance of success",
   "english": [
     {
       "id": "m3z4qupr",
-      "word": "encouraging",
-      "meaning": "promising, with a good chance of success",
-      "note": "literally \"have hope\". What may happen can follow it: 有希望通過考試 jau5 hei1 mong6 tung1 gwo3 haau2 si3 \"have a chance of passing the exam\"",
-      "exampleSentences": [
-        {
-          "id": "htw0g6ya",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066503"
-        },
-        {
-          "id": "82m7jzc9",
-          "corpus": "cantohok",
-          "line": "pyipofe7"
-        },
-        {
-          "id": "ajy41p59",
-          "corpus": "tatoeba",
-          "line": "1902129"
-        },
-        {
-          "id": "f11a4m0o",
-          "corpus": "cantohok",
-          "line": "f11a4m0o"
-        }
-      ]
+      "word": "encouraging"
     },
     {
       "id": "3fwz6z8t",
-      "word": "hopeful",
-      "meaning": "promising, with a good chance of success",
-      "note": "literally \"have hope\". What may happen can follow it: 有希望通過考試 jau5 hei1 mong6 tung1 gwo3 haau2 si3 \"have a chance of passing the exam\"",
-      "exampleSentences": [
-        {
-          "id": "6ehf01p2",
-          "corpus": "cantohok",
-          "line": "6ehf01p2"
-        }
-      ]
+      "word": "hopeful"
     }
   ],
   "traditional": "有希望",
   "jyutping": "jau5 hei1 mong6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "literally \"have hope\". What may happen can follow it: 有希望通過考試 jau5 hei1 mong6 tung1 gwo3 haau2 si3 \"have a chance of passing the exam\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "htw0g6ya",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066503"
+    },
+    {
+      "id": "82m7jzc9",
+      "corpus": "cantohok",
+      "line": "pyipofe7"
+    },
+    {
+      "id": "ajy41p59",
+      "corpus": "tatoeba",
+      "line": "1902129"
+    },
+    {
+      "id": "f11a4m0o",
+      "corpus": "cantohok",
+      "line": "f11a4m0o"
+    },
+    {
+      "id": "6ehf01p2",
+      "corpus": "cantohok",
+      "line": "6ehf01p2"
+    }
+  ]
 }

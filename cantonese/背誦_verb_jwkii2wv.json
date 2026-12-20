@@ -1,28 +1,28 @@
 {
   "id": "jwkii2wv",
   "partOfSpeech": "verb",
+  "meaning": "recite from memory",
   "english": [
     {
       "id": "ri3j1r26",
-      "word": "recite",
-      "meaning": "recite from memory",
-      "register": "written",
-      "note": "written and formal; for learning a text by heart at school, say [背書 bui6 syu1](su9tibg2)",
-      "exampleSentences": [
-        {
-          "id": "nno8tbfz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38919106"
-        },
-        {
-          "id": "gcfahf8r",
-          "corpus": "cantohok",
-          "line": "gcfahf8r"
-        }
-      ]
+      "word": "recite"
     }
   ],
   "traditional": "背誦",
   "jyutping": "bui6 zung6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal; for learning a text by heart at school, say [背書 bui6 syu1](su9tibg2)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nno8tbfz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38919106"
+    },
+    {
+      "id": "gcfahf8r",
+      "corpus": "cantohok",
+      "line": "gcfahf8r"
+    }
+  ]
 }

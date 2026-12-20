@@ -1,27 +1,27 @@
 {
   "id": "c0e6614e",
   "partOfSpeech": "noun",
+  "meaning": "title, a name or label",
   "english": [
     {
       "id": "0lkhjdha",
-      "word": "title",
-      "meaning": "title, a name or label",
-      "note": "for \"name\" in speech, often read 名 meng2. A book title is [書名 syu1 meng2](f8bvkyj6), a film title [戲名 hei3 meng2](gv4h46ft).",
-      "exampleSentences": [
-        {
-          "id": "6yqs4x24",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888400"
-        },
-        {
-          "id": "u3bocdic",
-          "corpus": "cantohok",
-          "line": "u3bocdic"
-        }
-      ]
+      "word": "title"
     }
   ],
   "traditional": "名",
   "jyutping": "ming4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for \"name\" in speech, often read 名 meng2. A book title is [書名 syu1 meng2](f8bvkyj6), a film title [戲名 hei3 meng2](gv4h46ft).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6yqs4x24",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888400"
+    },
+    {
+      "id": "u3bocdic",
+      "corpus": "cantohok",
+      "line": "u3bocdic"
+    }
+  ]
 }

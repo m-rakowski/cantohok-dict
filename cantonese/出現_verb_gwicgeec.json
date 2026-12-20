@@ -1,85 +1,74 @@
 {
   "id": "gwicgeec",
   "partOfSpeech": "verb",
+  "meaning": "to show up, come into view or come about",
   "english": [
     {
       "id": "m7fy0tmc",
-      "word": "appear",
-      "meaning": "to show up, come into view or come about",
-      "note": "for people turning up: 佢冇出現 keoi5 mou5 ceot1 jin6 \"he didn't show up\". Also for problems coming up. For an event happening, see [發生 faat3 sang1](idx5ft8h)",
-      "exampleSentences": [
-        {
-          "id": "4ir9krtl",
-          "corpus": "tatoeba",
-          "line": "6005111"
-        },
-        {
-          "id": "uxyczo2x",
-          "corpus": "cantohok",
-          "line": "uxyczo2x"
-        },
-        {
-          "id": "ie4vcju6",
-          "corpus": "tatoeba",
-          "line": "6108468"
-        },
-        {
-          "id": "gwf9a8wr",
-          "corpus": "tatoeba",
-          "line": "4544235"
-        },
-        {
-          "id": "v1b02e5h",
-          "corpus": "tatoeba",
-          "line": "6108469"
-        },
-        {
-          "id": "mj7lgq1q",
-          "corpus": "tatoeba",
-          "line": "426739"
-        },
-        {
-          "id": "6avf5m10",
-          "corpus": "cantohok",
-          "line": "wtqzbyd4"
-        }
-      ]
+      "word": "appear"
     },
     {
       "id": "alavphg9",
-      "word": "emerge",
-      "meaning": "to show up, come into view or come about",
-      "note": "for people turning up: 佢冇出現 keoi5 mou5 ceot1 jin6 \"he didn't show up\". Also for problems coming up. For an event happening, see [發生 faat3 sang1](idx5ft8h)",
-      "exampleSentences": []
+      "word": "emerge"
     },
     {
       "id": "grz61fow",
-      "word": "arise",
-      "meaning": "to show up, come into view or come about",
-      "note": "for people turning up: 佢冇出現 keoi5 mou5 ceot1 jin6 \"he didn't show up\". Also for problems coming up. For an event happening, see [發生 faat3 sang1](idx5ft8h)",
-      "exampleSentences": [
-        {
-          "id": "q8744i16",
-          "corpus": "hambaanglaang",
-          "line": "00284p#0006"
-        }
-      ]
+      "word": "arise"
     },
     {
       "id": "nzp8sg2b",
-      "word": "occur",
-      "meaning": "to show up, come into view or come about",
-      "note": "for people turning up: 佢冇出現 keoi5 mou5 ceot1 jin6 \"he didn't show up\". Also for problems coming up. For an event happening, see [發生 faat3 sang1](idx5ft8h)",
-      "exampleSentences": [
-        {
-          "id": "xpddkq07",
-          "corpus": "hkcancor",
-          "line": "92390f171af5b036"
-        }
-      ]
+      "word": "occur"
     }
   ],
   "traditional": "出現",
   "jyutping": "ceot1 jin6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for people turning up: 佢冇出現 keoi5 mou5 ceot1 jin6 \"he didn't show up\". Also for problems coming up. For an event happening, see [發生 faat3 sang1](idx5ft8h)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4ir9krtl",
+      "corpus": "tatoeba",
+      "line": "6005111"
+    },
+    {
+      "id": "uxyczo2x",
+      "corpus": "cantohok",
+      "line": "uxyczo2x"
+    },
+    {
+      "id": "ie4vcju6",
+      "corpus": "tatoeba",
+      "line": "6108468"
+    },
+    {
+      "id": "gwf9a8wr",
+      "corpus": "tatoeba",
+      "line": "4544235"
+    },
+    {
+      "id": "v1b02e5h",
+      "corpus": "tatoeba",
+      "line": "6108469"
+    },
+    {
+      "id": "mj7lgq1q",
+      "corpus": "tatoeba",
+      "line": "426739"
+    },
+    {
+      "id": "6avf5m10",
+      "corpus": "cantohok",
+      "line": "wtqzbyd4"
+    },
+    {
+      "id": "q8744i16",
+      "corpus": "hambaanglaang",
+      "line": "00284p#0006"
+    },
+    {
+      "id": "xpddkq07",
+      "corpus": "hkcancor",
+      "line": "92390f171af5b036"
+    }
+  ]
 }

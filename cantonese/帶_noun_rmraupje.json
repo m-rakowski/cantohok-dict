@@ -1,40 +1,36 @@
 {
   "id": "rmraupje",
   "partOfSpeech": "noun",
+  "meaning": "strip of material, band or ribbon",
   "english": [
     {
       "id": "aqkdzjr1",
-      "word": "band",
-      "meaning": "strip of material, band or ribbon",
-      "note": "counted with [條 tiu4](a04ruioe). For a ribbon you can also say [絲帶 si1 daai3](7u1g5nyp)",
-      "exampleSentences": [
-        {
-          "id": "de36m61v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31606243"
-        },
-        {
-          "id": "ccf1eeai",
-          "corpus": "cantohok",
-          "line": "ccf1eeai"
-        }
-      ]
+      "word": "band"
     },
     {
       "id": "ker2im15",
-      "word": "ribbon",
-      "meaning": "strip of material, band or ribbon",
-      "note": "counted with [條 tiu4](a04ruioe). For a ribbon you can also say [絲帶 si1 daai3](7u1g5nyp)",
-      "exampleSentences": [
-        {
-          "id": "lz2xkeym",
-          "corpus": "cantohok",
-          "line": "lz2xkeym"
-        }
-      ]
+      "word": "ribbon"
     }
   ],
   "traditional": "帶",
   "jyutping": "daai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [條 tiu4](a04ruioe). For a ribbon you can also say [絲帶 si1 daai3](7u1g5nyp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "de36m61v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31606243"
+    },
+    {
+      "id": "ccf1eeai",
+      "corpus": "cantohok",
+      "line": "ccf1eeai"
+    },
+    {
+      "id": "lz2xkeym",
+      "corpus": "cantohok",
+      "line": "lz2xkeym"
+    }
+  ]
 }

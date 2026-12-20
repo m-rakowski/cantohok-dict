@@ -1,72 +1,65 @@
 {
   "id": "46l1fts1",
   "partOfSpeech": "prep",
+  "meaning": "in, inside (a place or container)",
   "english": [
     {
       "id": "vmaun2pr",
-      "word": "in",
-      "meaning": "in, inside (a place or container)",
-      "note": "the place or container goes in the middle: 喺袋入面 hai2 doi2 jap6 min6 \"in the bag\"",
-      "exampleSentences": [
-        {
-          "id": "lf9v5ur7",
-          "corpus": "cantohok",
-          "line": "lf9v5ur7"
-        },
-        {
-          "id": "i57k000d",
-          "corpus": "cantohok",
-          "line": "qdree9ul"
-        },
-        {
-          "id": "wtkq6t0o",
-          "corpus": "cantohok",
-          "line": "gwi6taou"
-        },
-        {
-          "id": "nsi8q4fi",
-          "corpus": "cantohok",
-          "line": "kl25590d"
-        },
-        {
-          "id": "sjbcvxmq",
-          "corpus": "cantohok",
-          "line": "q3u2gh22"
-        },
-        {
-          "id": "gz9oo6lc",
-          "corpus": "cantohok",
-          "line": "86qsst6i"
-        },
-        {
-          "id": "17uasoyo",
-          "corpus": "tatoeba",
-          "line": "5953740"
-        }
-      ]
+      "word": "in"
     },
     {
       "id": "8apvfzow",
-      "word": "inside",
-      "meaning": "in, inside (a place or container)",
-      "note": "the place or container goes in the middle: 喺袋入面 hai2 doi2 jap6 min6 \"in the bag\"",
-      "exampleSentences": [
-        {
-          "id": "kl84e119",
-          "corpus": "cantohok",
-          "line": "kl84e119"
-        }
-      ]
+      "word": "inside"
     },
     {
       "id": "i6m480ow",
-      "word": "within",
-      "meaning": "in, inside (a place or container)",
-      "note": "the place or container goes in the middle: 喺袋入面 hai2 doi2 jap6 min6 \"in the bag\"",
-      "exampleSentences": []
+      "word": "within"
     }
   ],
   "traditional": "喺…入面",
   "jyutping": "hai2 … jap6 min6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the place or container goes in the middle: 喺袋入面 hai2 doi2 jap6 min6 \"in the bag\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "lf9v5ur7",
+      "corpus": "cantohok",
+      "line": "lf9v5ur7"
+    },
+    {
+      "id": "i57k000d",
+      "corpus": "cantohok",
+      "line": "qdree9ul"
+    },
+    {
+      "id": "wtkq6t0o",
+      "corpus": "cantohok",
+      "line": "gwi6taou"
+    },
+    {
+      "id": "nsi8q4fi",
+      "corpus": "cantohok",
+      "line": "kl25590d"
+    },
+    {
+      "id": "sjbcvxmq",
+      "corpus": "cantohok",
+      "line": "q3u2gh22"
+    },
+    {
+      "id": "gz9oo6lc",
+      "corpus": "cantohok",
+      "line": "86qsst6i"
+    },
+    {
+      "id": "17uasoyo",
+      "corpus": "tatoeba",
+      "line": "5953740"
+    },
+    {
+      "id": "kl84e119",
+      "corpus": "cantohok",
+      "line": "kl84e119"
+    }
+  ]
 }

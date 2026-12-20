@@ -1,60 +1,56 @@
 {
   "id": "cp9zowkt",
   "partOfSpeech": "pron",
+  "meaning": "himself or herself",
   "english": [
     {
       "id": "25oa7opa",
-      "word": "herself",
-      "meaning": "himself or herself",
-      "note": "佢 keoi5 plus [自己 zi6 gei2](zqpkjq74) \"self\". Also for \"his or her own\": 佢自己有間屋 keoi5 zi6 gei2 jau5 gaan1 uk1 \"he has a house of his own\"",
-      "exampleSentences": [
-        {
-          "id": "q9kn6md4",
-          "corpus": "cantohok",
-          "line": "q9kn6md4"
-        }
-      ]
+      "word": "herself"
     },
     {
       "id": "y6f33zfg",
-      "word": "himself",
-      "meaning": "himself or herself",
-      "note": "佢 keoi5 plus [自己 zi6 gei2](zqpkjq74) \"self\". Also for \"his or her own\": 佢自己有間屋 keoi5 zi6 gei2 jau5 gaan1 uk1 \"he has a house of his own\"",
-      "exampleSentences": [
-        {
-          "id": "obs733f5",
-          "corpus": "tatoeba",
-          "line": "6318074"
-        },
-        {
-          "id": "biv1kdn6",
-          "corpus": "tatoeba",
-          "line": "385509"
-        },
-        {
-          "id": "np0a8vdi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31180315"
-        },
-        {
-          "id": "st8tv1s0",
-          "corpus": "cantohok",
-          "line": "st8tv1s0"
-        },
-        {
-          "id": "lv31aqtm",
-          "corpus": "cantohok",
-          "line": "i6zbjfwr"
-        },
-        {
-          "id": "8noyjifd",
-          "corpus": "cantohok",
-          "line": "rah3vhu2"
-        }
-      ]
+      "word": "himself"
     }
   ],
   "traditional": "佢自己",
   "jyutping": "keoi5 zi6 gei2",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "佢 keoi5 plus [自己 zi6 gei2](zqpkjq74) \"self\". Also for \"his or her own\": 佢自己有間屋 keoi5 zi6 gei2 jau5 gaan1 uk1 \"he has a house of his own\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "q9kn6md4",
+      "corpus": "cantohok",
+      "line": "q9kn6md4"
+    },
+    {
+      "id": "obs733f5",
+      "corpus": "tatoeba",
+      "line": "6318074"
+    },
+    {
+      "id": "biv1kdn6",
+      "corpus": "tatoeba",
+      "line": "385509"
+    },
+    {
+      "id": "np0a8vdi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31180315"
+    },
+    {
+      "id": "st8tv1s0",
+      "corpus": "cantohok",
+      "line": "st8tv1s0"
+    },
+    {
+      "id": "lv31aqtm",
+      "corpus": "cantohok",
+      "line": "i6zbjfwr"
+    },
+    {
+      "id": "8noyjifd",
+      "corpus": "cantohok",
+      "line": "rah3vhu2"
+    }
+  ]
 }

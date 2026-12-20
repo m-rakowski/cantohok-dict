@@ -1,28 +1,28 @@
 {
   "id": "zxooba7j",
   "partOfSpeech": "conj",
+  "meaning": "not before, only when",
   "english": [
     {
       "id": "uqj2ip9n",
-      "word": "until",
-      "meaning": "not before, only when",
-      "register": "written",
-      "note": "the two parts wrap around the event waited for: 直到 goes before it, 先 sin1 goes before the verb of what happens then, after the subject. Means something does not happen until that point.",
-      "exampleSentences": [
-        {
-          "id": "qo9hswby",
-          "corpus": "cantohok",
-          "line": "qo9hswby"
-        },
-        {
-          "id": "c1rs77kx",
-          "corpus": "hambaanglaang",
-          "line": "00239p#0020"
-        }
-      ]
+      "word": "until"
     }
   ],
   "traditional": "直到…先",
   "jyutping": "zik6 dou3 … sin1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "register": "written",
+  "note": "the two parts wrap around the event waited for: 直到 goes before it, 先 sin1 goes before the verb of what happens then, after the subject. Means something does not happen until that point.",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "qo9hswby",
+      "corpus": "cantohok",
+      "line": "qo9hswby"
+    },
+    {
+      "id": "c1rs77kx",
+      "corpus": "hambaanglaang",
+      "line": "00239p#0020"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "fki5nw9l",
   "partOfSpeech": "noun",
+  "meaning": "a person's mind or mental state",
   "english": [
     {
       "id": "wksyzu35",
-      "word": "psyche",
-      "meaning": "a person's mind or mental state",
-      "note": "eg. 心理準備 sam1 lei5 zeon2 bei6 \"mental preparation\". The subject you study is [心理學 sam1 lei5 hok6](gpvhdmxg).",
-      "exampleSentences": [
-        {
-          "id": "n03578pc",
-          "corpus": "tatoeba",
-          "line": "6481241"
-        },
-        {
-          "id": "b9f0mmyk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40524973"
-        },
-        {
-          "id": "r72d6o2u",
-          "corpus": "cantohok",
-          "line": "6untamjx"
-        },
-        {
-          "id": "6na575bl",
-          "corpus": "cantohok",
-          "line": "bsjqzprn"
-        }
-      ]
+      "word": "psyche"
     },
     {
       "id": "9139iy40",
-      "word": "psychology",
-      "meaning": "a person's mind or mental state",
-      "note": "eg. 心理準備 sam1 lei5 zeon2 bei6 \"mental preparation\". The subject you study is [心理學 sam1 lei5 hok6](gpvhdmxg).",
-      "exampleSentences": [
-        {
-          "id": "10v8k8f6",
-          "corpus": "cantohok",
-          "line": "10v8k8f6"
-        },
-        {
-          "id": "t1cm71mg",
-          "corpus": "cantohok",
-          "line": "mhfg9ytc"
-        }
-      ]
+      "word": "psychology"
     }
   ],
   "traditional": "心理",
   "jyutping": "sam1 lei5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 心理準備 sam1 lei5 zeon2 bei6 \"mental preparation\". The subject you study is [心理學 sam1 lei5 hok6](gpvhdmxg).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n03578pc",
+      "corpus": "tatoeba",
+      "line": "6481241"
+    },
+    {
+      "id": "b9f0mmyk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40524973"
+    },
+    {
+      "id": "r72d6o2u",
+      "corpus": "cantohok",
+      "line": "6untamjx"
+    },
+    {
+      "id": "6na575bl",
+      "corpus": "cantohok",
+      "line": "bsjqzprn"
+    },
+    {
+      "id": "10v8k8f6",
+      "corpus": "cantohok",
+      "line": "10v8k8f6"
+    },
+    {
+      "id": "t1cm71mg",
+      "corpus": "cantohok",
+      "line": "mhfg9ytc"
+    }
+  ]
 }

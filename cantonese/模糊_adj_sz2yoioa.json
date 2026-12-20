@@ -1,62 +1,60 @@
 {
   "id": "sz2yoioa",
   "partOfSpeech": "adj",
+  "meaning": "unclear, indistinct or blurred",
   "english": [
     {
       "id": "sabf0asz",
-      "word": "vague",
-      "meaning": "unclear, indistinct or blurred",
-      "exampleSentences": [
-        {
-          "id": "vocsditz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263193"
-        },
-        {
-          "id": "p5qjivf4",
-          "corpus": "cantohok",
-          "line": "p5qjivf4"
-        },
-        {
-          "id": "ze4fvnhm",
-          "corpus": "cantohok",
-          "line": "ze4fvnhm"
-        },
-        {
-          "id": "s2q9tu8y",
-          "corpus": "cantohok",
-          "line": "s2q9tu8y"
-        },
-        {
-          "id": "2kfykr0i",
-          "corpus": "cantohok",
-          "line": "ouv8zhao"
-        },
-        {
-          "id": "7sk6u09y",
-          "corpus": "cantohok",
-          "line": "7sk6u09y"
-        },
-        {
-          "id": "znq5u5zx",
-          "corpus": "cantohok",
-          "line": "znq5u5zx"
-        },
-        {
-          "id": "8h01odzz",
-          "corpus": "cantohok",
-          "line": "uaz2mdze"
-        }
-      ]
+      "word": "vague"
     },
     {
       "id": "wxxoahom",
-      "word": "blurry",
-      "meaning": "unclear, indistinct or blurred",
-      "exampleSentences": []
+      "word": "blurry"
     }
   ],
   "traditional": "模糊",
   "jyutping": "mou4 wu4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vocsditz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263193"
+    },
+    {
+      "id": "p5qjivf4",
+      "corpus": "cantohok",
+      "line": "p5qjivf4"
+    },
+    {
+      "id": "ze4fvnhm",
+      "corpus": "cantohok",
+      "line": "ze4fvnhm"
+    },
+    {
+      "id": "s2q9tu8y",
+      "corpus": "cantohok",
+      "line": "s2q9tu8y"
+    },
+    {
+      "id": "2kfykr0i",
+      "corpus": "cantohok",
+      "line": "ouv8zhao"
+    },
+    {
+      "id": "7sk6u09y",
+      "corpus": "cantohok",
+      "line": "7sk6u09y"
+    },
+    {
+      "id": "znq5u5zx",
+      "corpus": "cantohok",
+      "line": "znq5u5zx"
+    },
+    {
+      "id": "8h01odzz",
+      "corpus": "cantohok",
+      "line": "uaz2mdze"
+    }
+  ]
 }

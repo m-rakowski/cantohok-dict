@@ -1,74 +1,71 @@
 {
   "id": "3l3fnuj4",
   "partOfSpeech": "verb",
+  "meaning": "giving advice or saying what is right to do",
   "english": [
     {
       "id": "b8d2pov0",
-      "word": "should",
-      "meaning": "giving advice or saying what is right to do",
-      "note": "goes before the verb: 你應該食多啲生果 nei5 jing1 goi1 sik6 do1 di1 saang1 gwo2 \"you should eat more fruit\". \"Should not\" is 唔應該 m4 jing1 goi1",
-      "exampleSentences": [
-        {
-          "id": "sgw89m2t",
-          "corpus": "tatoeba",
-          "line": "595048"
-        },
-        {
-          "id": "0vvg7x4p",
-          "corpus": "tatoeba",
-          "line": "7999880"
-        },
-        {
-          "id": "hegut94o",
-          "corpus": "tatoeba",
-          "line": "534148"
-        },
-        {
-          "id": "5akkx3bf",
-          "corpus": "tatoeba",
-          "line": "616983"
-        },
-        {
-          "id": "shzannm1",
-          "corpus": "tatoeba",
-          "line": "683094"
-        },
-        {
-          "id": "j45t3ats",
-          "corpus": "tatoeba",
-          "line": "5792975"
-        },
-        {
-          "id": "y0fq4uxh",
-          "corpus": "tatoeba",
-          "line": "506861"
-        },
-        {
-          "id": "8xepo4sk",
-          "corpus": "tatoeba",
-          "line": "2183241"
-        },
-        {
-          "id": "gw1795ek",
-          "corpus": "tatoeba",
-          "line": "6976632"
-        },
-        {
-          "id": "dq8tfc2t",
-          "corpus": "tatoeba",
-          "line": "851661"
-        }
-      ]
+      "word": "should"
     },
     {
       "id": "smosoayb",
-      "word": "ought to",
-      "meaning": "giving advice or saying what is right to do",
-      "note": "goes before the verb: 你應該食多啲生果 nei5 jing1 goi1 sik6 do1 di1 saang1 gwo2 \"you should eat more fruit\". \"Should not\" is 唔應該 m4 jing1 goi1",
-      "exampleSentences": []
+      "word": "ought to"
     }
   ],
   "traditional": "應該",
   "jyutping": "jing1 goi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the verb: 你應該食多啲生果 nei5 jing1 goi1 sik6 do1 di1 saang1 gwo2 \"you should eat more fruit\". \"Should not\" is 唔應該 m4 jing1 goi1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "sgw89m2t",
+      "corpus": "tatoeba",
+      "line": "595048"
+    },
+    {
+      "id": "0vvg7x4p",
+      "corpus": "tatoeba",
+      "line": "7999880"
+    },
+    {
+      "id": "hegut94o",
+      "corpus": "tatoeba",
+      "line": "534148"
+    },
+    {
+      "id": "5akkx3bf",
+      "corpus": "tatoeba",
+      "line": "616983"
+    },
+    {
+      "id": "shzannm1",
+      "corpus": "tatoeba",
+      "line": "683094"
+    },
+    {
+      "id": "j45t3ats",
+      "corpus": "tatoeba",
+      "line": "5792975"
+    },
+    {
+      "id": "y0fq4uxh",
+      "corpus": "tatoeba",
+      "line": "506861"
+    },
+    {
+      "id": "8xepo4sk",
+      "corpus": "tatoeba",
+      "line": "2183241"
+    },
+    {
+      "id": "gw1795ek",
+      "corpus": "tatoeba",
+      "line": "6976632"
+    },
+    {
+      "id": "dq8tfc2t",
+      "corpus": "tatoeba",
+      "line": "851661"
+    }
+  ]
 }

@@ -1,93 +1,78 @@
 {
   "id": "rtmr1o83",
   "partOfSpeech": "adv",
+  "meaning": "almost; roughly",
   "english": [
     {
       "id": "slaqc281",
-      "word": "almost",
-      "meaning": "almost; roughly",
-      "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "j54j2nml",
-          "corpus": "tatoeba",
-          "line": "6475109"
-        },
-        {
-          "id": "d7o4yxr3",
-          "corpus": "cantohok",
-          "line": "d7o4yxr3"
-        },
-        {
-          "id": "ixbuntv3",
-          "corpus": "tatoeba",
-          "line": "5798532"
-        },
-        {
-          "id": "a874wgdj",
-          "corpus": "tatoeba",
-          "line": "851663"
-        },
-        {
-          "id": "govqmkyb",
-          "corpus": "tatoeba",
-          "line": "5794972"
-        }
-      ]
+      "word": "almost"
     },
     {
       "id": "3o1xoe1t",
-      "word": "nearly",
-      "meaning": "almost; roughly",
-      "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "wn01f0bz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39121062"
-        },
-        {
-          "id": "qohv41e9",
-          "corpus": "cantohok",
-          "line": "qohv41e9"
-        }
-      ]
+      "word": "nearly"
     },
     {
       "id": "at5dx1vu",
-      "word": "about",
-      "meaning": "almost; roughly",
-      "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "lkwxccfe",
-          "corpus": "cantohok",
-          "line": "lkwxccfe"
-        }
-      ]
+      "word": "about"
     },
     {
       "id": "usm2r9ix",
-      "word": "approximately",
-      "meaning": "almost; roughly",
-      "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
-      "exampleSentences": [
-        {
-          "id": "g8du2bt8",
-          "corpus": "cantohok",
-          "line": "g8du2bt8"
-        }
-      ]
+      "word": "approximately"
     },
     {
       "id": "s3xqhp9h",
-      "word": "practically",
-      "meaning": "almost; roughly",
-      "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
-      "exampleSentences": []
+      "word": "practically"
     }
   ],
   "traditional": "差唔多",
   "jyutping": "caa1 m4 do1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before what it describes: 差唔多每日 caa1 m4 do1 mui5 jat6 \"almost every day\". For a rough guess, also 大概 daai6 koi3.",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "j54j2nml",
+      "corpus": "tatoeba",
+      "line": "6475109"
+    },
+    {
+      "id": "d7o4yxr3",
+      "corpus": "cantohok",
+      "line": "d7o4yxr3"
+    },
+    {
+      "id": "ixbuntv3",
+      "corpus": "tatoeba",
+      "line": "5798532"
+    },
+    {
+      "id": "a874wgdj",
+      "corpus": "tatoeba",
+      "line": "851663"
+    },
+    {
+      "id": "govqmkyb",
+      "corpus": "tatoeba",
+      "line": "5794972"
+    },
+    {
+      "id": "wn01f0bz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39121062"
+    },
+    {
+      "id": "qohv41e9",
+      "corpus": "cantohok",
+      "line": "qohv41e9"
+    },
+    {
+      "id": "lkwxccfe",
+      "corpus": "cantohok",
+      "line": "lkwxccfe"
+    },
+    {
+      "id": "g8du2bt8",
+      "corpus": "cantohok",
+      "line": "g8du2bt8"
+    }
+  ]
 }

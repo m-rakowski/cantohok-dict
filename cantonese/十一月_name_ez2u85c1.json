@@ -1,26 +1,26 @@
 {
   "id": "ez2u85c1",
   "partOfSpeech": "name",
+  "meaning": "eleventh month of the year",
   "english": [
     {
       "id": "qaav18zm",
-      "word": "November",
-      "meaning": "eleventh month of the year",
-      "exampleSentences": [
-        {
-          "id": "a436b6sl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960570"
-        },
-        {
-          "id": "l2ij57d1",
-          "corpus": "cantohok",
-          "line": "l2ij57d1"
-        }
-      ]
+      "word": "November"
     }
   ],
   "traditional": "十一月",
   "jyutping": "sap6 jat1 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "a436b6sl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960570"
+    },
+    {
+      "id": "l2ij57d1",
+      "corpus": "cantohok",
+      "line": "l2ij57d1"
+    }
+  ]
 }

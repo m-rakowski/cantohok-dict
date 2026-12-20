@@ -1,31 +1,31 @@
 {
   "id": "ot0eoj7b",
   "partOfSpeech": "noun",
+  "meaning": "service staff member",
   "english": [
     {
       "id": "zdl1lc3e",
-      "word": "attendant",
-      "meaning": "service staff member",
-      "exampleSentences": [
-        {
-          "id": "lsn0bhtl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32366933"
-        },
-        {
-          "id": "xkc2lj4u",
-          "corpus": "hkcancor",
-          "line": "ec29912c24e01ab8"
-        },
-        {
-          "id": "aag1gym2",
-          "corpus": "cantohok",
-          "line": "4694fwvu"
-        }
-      ]
+      "word": "attendant"
     }
   ],
   "traditional": "服務員",
   "jyutping": "fuk6 mou6 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lsn0bhtl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32366933"
+    },
+    {
+      "id": "xkc2lj4u",
+      "corpus": "hkcancor",
+      "line": "ec29912c24e01ab8"
+    },
+    {
+      "id": "aag1gym2",
+      "corpus": "cantohok",
+      "line": "4694fwvu"
+    }
+  ]
 }

@@ -1,65 +1,61 @@
 {
   "id": "a510hpbp",
   "partOfSpeech": "verb",
+  "meaning": "to hate, to strongly dislike",
   "english": [
     {
       "id": "kgv7mwyf",
-      "word": "hate",
-      "meaning": "to hate, to strongly dislike",
-      "note": "goes right before the thing or person you hate: 我好憎蚊 ngo5 hou2 zang1 man1 \"I really hate mosquitoes\". Also [乞人憎 hat1 jan4 zang1](4wgvru1h) \"annoying, detestable\"",
-      "exampleSentences": [
-        {
-          "id": "ktwdnnqe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41043062"
-        },
-        {
-          "id": "clp1dpsc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41043097"
-        },
-        {
-          "id": "gmfqpblw",
-          "corpus": "cantohok",
-          "line": "gmfqpblw"
-        },
-        {
-          "id": "wwvu677t",
-          "corpus": "cantohok",
-          "line": "3cmgpnvy"
-        },
-        {
-          "id": "oj9pwkn2",
-          "corpus": "tatoeba",
-          "line": "4826777"
-        },
-        {
-          "id": "z81ri1rd",
-          "corpus": "tatoeba",
-          "line": "6118378"
-        },
-        {
-          "id": "niywbuko",
-          "corpus": "cantohok",
-          "line": "6rtvubem"
-        }
-      ]
+      "word": "hate"
     },
     {
       "id": "7xz0jy3g",
-      "word": "detest",
-      "meaning": "to hate, to strongly dislike",
-      "note": "goes right before the thing or person you hate: 我好憎蚊 ngo5 hou2 zang1 man1 \"I really hate mosquitoes\". Also [乞人憎 hat1 jan4 zang1](4wgvru1h) \"annoying, detestable\"",
-      "exampleSentences": [
-        {
-          "id": "nfjue0s8",
-          "corpus": "cantohok",
-          "line": "nfjue0s8"
-        }
-      ]
+      "word": "detest"
     }
   ],
   "traditional": "憎",
   "jyutping": "zang1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes right before the thing or person you hate: 我好憎蚊 ngo5 hou2 zang1 man1 \"I really hate mosquitoes\". Also [乞人憎 hat1 jan4 zang1](4wgvru1h) \"annoying, detestable\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ktwdnnqe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41043062"
+    },
+    {
+      "id": "clp1dpsc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41043097"
+    },
+    {
+      "id": "gmfqpblw",
+      "corpus": "cantohok",
+      "line": "gmfqpblw"
+    },
+    {
+      "id": "wwvu677t",
+      "corpus": "cantohok",
+      "line": "3cmgpnvy"
+    },
+    {
+      "id": "oj9pwkn2",
+      "corpus": "tatoeba",
+      "line": "4826777"
+    },
+    {
+      "id": "z81ri1rd",
+      "corpus": "tatoeba",
+      "line": "6118378"
+    },
+    {
+      "id": "niywbuko",
+      "corpus": "cantohok",
+      "line": "6rtvubem"
+    },
+    {
+      "id": "nfjue0s8",
+      "corpus": "cantohok",
+      "line": "nfjue0s8"
+    }
+  ]
 }

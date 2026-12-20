@@ -1,52 +1,52 @@
 {
   "id": "2vcfbuvy",
   "partOfSpeech": "prep",
+  "meaning": "besides, on top of something",
   "english": [
     {
       "id": "ws4tqvm9",
-      "word": "besides",
-      "meaning": "besides, on top of something",
-      "note": "Careful: goes after the first thing mentioned, not before it like English \"besides\"",
-      "exampleSentences": [
-        {
-          "id": "o9y24kx3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882895"
-        },
-        {
-          "id": "54b82sqb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31259871"
-        },
-        {
-          "id": "baxbtrhr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38889443"
-        },
-        {
-          "id": "c1l88gkt",
-          "corpus": "cantohok",
-          "line": "7b06rux5"
-        },
-        {
-          "id": "wa4auxab",
-          "corpus": "cantohok",
-          "line": "nlyqmydh"
-        },
-        {
-          "id": "tttnpzgv",
-          "corpus": "cantohok",
-          "line": "x4mze32m"
-        },
-        {
-          "id": "5ovx5uyx",
-          "corpus": "cantohok",
-          "line": "7s8tgksa"
-        }
-      ]
+      "word": "besides"
     }
   ],
   "traditional": "之餘",
   "jyutping": "zi1 jyu4",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "Careful: goes after the first thing mentioned, not before it like English \"besides\"",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "o9y24kx3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882895"
+    },
+    {
+      "id": "54b82sqb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31259871"
+    },
+    {
+      "id": "baxbtrhr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38889443"
+    },
+    {
+      "id": "c1l88gkt",
+      "corpus": "cantohok",
+      "line": "7b06rux5"
+    },
+    {
+      "id": "wa4auxab",
+      "corpus": "cantohok",
+      "line": "nlyqmydh"
+    },
+    {
+      "id": "tttnpzgv",
+      "corpus": "cantohok",
+      "line": "x4mze32m"
+    },
+    {
+      "id": "5ovx5uyx",
+      "corpus": "cantohok",
+      "line": "7s8tgksa"
+    }
+  ]
 }

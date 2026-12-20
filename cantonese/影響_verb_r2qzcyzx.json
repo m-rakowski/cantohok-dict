@@ -1,58 +1,55 @@
 {
   "id": "r2qzcyzx",
   "partOfSpeech": "verb",
+  "meaning": "to have an effect on",
   "english": [
     {
       "id": "9iegjx4z",
-      "word": "affect",
-      "meaning": "to have an effect on",
-      "exampleSentences": [
-        {
-          "id": "pv75d5v6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272255"
-        },
-        {
-          "id": "4acplw4i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504947"
-        },
-        {
-          "id": "ar479ulg",
-          "corpus": "cantohok",
-          "line": "8rho1lyb"
-        },
-        {
-          "id": "tmybkaan",
-          "corpus": "cantohok",
-          "line": "f3v6d1zk"
-        },
-        {
-          "id": "ccjxf22v",
-          "corpus": "cantohok",
-          "line": "ccjxf22v"
-        },
-        {
-          "id": "md3u40tt",
-          "corpus": "cantohok",
-          "line": "k0vbytmz"
-        }
-      ]
+      "word": "affect"
     },
     {
       "id": "8t5o044f",
-      "word": "influence",
-      "meaning": "to have an effect on",
-      "exampleSentences": [
-        {
-          "id": "dus26h7k",
-          "corpus": "cantohok",
-          "line": "dus26h7k"
-        }
-      ]
+      "word": "influence"
     }
   ],
   "traditional": "影響",
   "jyutping": "jing2 hoeng2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pv75d5v6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272255"
+    },
+    {
+      "id": "4acplw4i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504947"
+    },
+    {
+      "id": "ar479ulg",
+      "corpus": "cantohok",
+      "line": "8rho1lyb"
+    },
+    {
+      "id": "tmybkaan",
+      "corpus": "cantohok",
+      "line": "f3v6d1zk"
+    },
+    {
+      "id": "ccjxf22v",
+      "corpus": "cantohok",
+      "line": "ccjxf22v"
+    },
+    {
+      "id": "md3u40tt",
+      "corpus": "cantohok",
+      "line": "k0vbytmz"
+    },
+    {
+      "id": "dus26h7k",
+      "corpus": "cantohok",
+      "line": "dus26h7k"
+    }
+  ]
 }

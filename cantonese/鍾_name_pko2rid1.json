@@ -1,31 +1,31 @@
 {
   "id": "pko2rid1",
   "partOfSpeech": "name",
+  "meaning": "Chinese surname",
   "english": [
     {
       "id": "p5m8yjkf",
-      "word": "Chung",
-      "meaning": "Chinese surname",
-      "exampleSentences": [
-        {
-          "id": "h572yjvq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896075"
-        },
-        {
-          "id": "axg4ft6v",
-          "corpus": "hkcancor",
-          "line": "555b324615a8a352"
-        },
-        {
-          "id": "jeim48k3",
-          "corpus": "hkcancor",
-          "line": "73a99c9d296e822d"
-        }
-      ]
+      "word": "Chung"
     }
   ],
   "traditional": "鍾",
   "jyutping": "zung1",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "h572yjvq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896075"
+    },
+    {
+      "id": "axg4ft6v",
+      "corpus": "hkcancor",
+      "line": "555b324615a8a352"
+    },
+    {
+      "id": "jeim48k3",
+      "corpus": "hkcancor",
+      "line": "73a99c9d296e822d"
+    }
+  ]
 }

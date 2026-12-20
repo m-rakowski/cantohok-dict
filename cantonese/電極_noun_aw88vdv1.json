@@ -1,26 +1,26 @@
 {
   "id": "aw88vdv1",
   "partOfSpeech": "noun",
+  "meaning": "electrode",
   "english": [
     {
       "id": "n5c073tc",
-      "word": "electrode",
-      "meaning": "electrode",
-      "exampleSentences": [
-        {
-          "id": "cggao7av",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957710"
-        },
-        {
-          "id": "44glwd86",
-          "corpus": "cantohok",
-          "line": "44glwd86"
-        }
-      ]
+      "word": "electrode"
     }
   ],
   "traditional": "電極",
   "jyutping": "din6 gik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cggao7av",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957710"
+    },
+    {
+      "id": "44glwd86",
+      "corpus": "cantohok",
+      "line": "44glwd86"
+    }
+  ]
 }

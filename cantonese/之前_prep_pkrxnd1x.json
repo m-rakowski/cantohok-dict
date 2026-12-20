@@ -1,27 +1,27 @@
 {
   "id": "pkrxnd1x",
   "partOfSpeech": "prep",
+  "meaning": "by, no later than a time",
   "english": [
     {
       "id": "6w3gyyeg",
-      "word": "by",
-      "meaning": "by, no later than a time",
-      "note": "Careful: goes after the time, not before it: 十點之前 sap6 dim2 zi1 cin4 \"by ten o'clock\". The verb comes after that: 我十點之前返屋企 ngo5 sap6 dim2 zi1 cin4 faan1 uk1 kei2 \"I'll be home by ten\"",
-      "exampleSentences": [
-        {
-          "id": "cvesqy6o",
-          "corpus": "cantohok",
-          "line": "cvesqy6o"
-        },
-        {
-          "id": "p9jqu4hg",
-          "corpus": "tatoeba",
-          "line": "5797639"
-        }
-      ]
+      "word": "by"
     }
   ],
   "traditional": "之前",
   "jyutping": "zi1 cin4",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "Careful: goes after the time, not before it: 十點之前 sap6 dim2 zi1 cin4 \"by ten o'clock\". The verb comes after that: 我十點之前返屋企 ngo5 sap6 dim2 zi1 cin4 faan1 uk1 kei2 \"I'll be home by ten\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "cvesqy6o",
+      "corpus": "cantohok",
+      "line": "cvesqy6o"
+    },
+    {
+      "id": "p9jqu4hg",
+      "corpus": "tatoeba",
+      "line": "5797639"
+    }
+  ]
 }

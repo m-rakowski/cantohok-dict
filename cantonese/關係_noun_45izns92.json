@@ -1,62 +1,55 @@
 {
   "id": "45izns92",
   "partOfSpeech": "noun",
+  "meaning": "connection or relevance between people or things",
   "english": [
     {
       "id": "mq830859",
-      "word": "bearing",
-      "meaning": "connection or relevance between people or things",
-      "note": "common in [有關係 jau5 gwaan1 hai6](d272u74t) \"be related\" and [冇關係 mou5 gwaan1 hai6](paqsy6er) \"be unrelated\". The thing it is related to is introduced with [同 tung4](89w6r98n) \"with\".",
-      "exampleSentences": [
-        {
-          "id": "ehqwlnsq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956296"
-        },
-        {
-          "id": "wvp9axpw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924220"
-        },
-        {
-          "id": "rhr5hhca",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38927672"
-        },
-        {
-          "id": "ldjvlsij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39105984"
-        },
-        {
-          "id": "1p6puy7z",
-          "corpus": "cantohok",
-          "line": "1p6puy7z"
-        }
-      ]
+      "word": "bearing"
     },
     {
       "id": "xvhe1mpi",
-      "word": "association",
-      "meaning": "connection or relevance between people or things",
-      "note": "common in [有關係 jau5 gwaan1 hai6](d272u74t) \"be related\" and [冇關係 mou5 gwaan1 hai6](paqsy6er) \"be unrelated\". The thing it is related to is introduced with [同 tung4](89w6r98n) \"with\".",
-      "exampleSentences": []
+      "word": "association"
     },
     {
       "id": "6wq232bs",
-      "word": "link",
-      "meaning": "connection or relevance between people or things",
-      "note": "common in [有關係 jau5 gwaan1 hai6](d272u74t) \"be related\" and [冇關係 mou5 gwaan1 hai6](paqsy6er) \"be unrelated\". The thing it is related to is introduced with [同 tung4](89w6r98n) \"with\".",
-      "exampleSentences": [
-        {
-          "id": "l7ijzqhb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113268"
-        }
-      ]
+      "word": "link"
     }
   ],
   "traditional": "關係",
   "jyutping": "gwaan1 hai6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "common in [有關係 jau5 gwaan1 hai6](d272u74t) \"be related\" and [冇關係 mou5 gwaan1 hai6](paqsy6er) \"be unrelated\". The thing it is related to is introduced with [同 tung4](89w6r98n) \"with\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ehqwlnsq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956296"
+    },
+    {
+      "id": "wvp9axpw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924220"
+    },
+    {
+      "id": "rhr5hhca",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38927672"
+    },
+    {
+      "id": "ldjvlsij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39105984"
+    },
+    {
+      "id": "1p6puy7z",
+      "corpus": "cantohok",
+      "line": "1p6puy7z"
+    },
+    {
+      "id": "l7ijzqhb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113268"
+    }
+  ]
 }

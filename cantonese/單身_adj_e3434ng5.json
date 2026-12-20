@@ -1,55 +1,51 @@
 {
   "id": "e3434ng5",
   "partOfSpeech": "adj",
+  "meaning": "not married or in a relationship",
   "english": [
     {
       "id": "tuianaku",
-      "word": "unattached",
-      "meaning": "not married or in a relationship",
-      "note": "about relationship status: 我仲係單身 ngo5 zung6 hai6 daan1 san1 \"I'm still single\"",
-      "exampleSentences": [
-        {
-          "id": "o6wehkpp",
-          "corpus": "cantohok",
-          "line": "o6wehkpp"
-        }
-      ]
+      "word": "unattached"
     },
     {
       "id": "ibjcyooh",
-      "word": "single",
-      "meaning": "not married or in a relationship",
-      "note": "about relationship status: 我仲係單身 ngo5 zung6 hai6 daan1 san1 \"I'm still single\"",
-      "exampleSentences": [
-        {
-          "id": "gf312voe",
-          "corpus": "tatoeba",
-          "line": "393366"
-        },
-        {
-          "id": "pjxqqjj0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843067"
-        },
-        {
-          "id": "sepwdrhj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40764244"
-        },
-        {
-          "id": "8a8tp67v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114001"
-        },
-        {
-          "id": "wxilfm0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41059340"
-        }
-      ]
+      "word": "single"
     }
   ],
   "traditional": "單身",
   "jyutping": "daan1 san1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "about relationship status: 我仲係單身 ngo5 zung6 hai6 daan1 san1 \"I'm still single\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "o6wehkpp",
+      "corpus": "cantohok",
+      "line": "o6wehkpp"
+    },
+    {
+      "id": "gf312voe",
+      "corpus": "tatoeba",
+      "line": "393366"
+    },
+    {
+      "id": "pjxqqjj0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843067"
+    },
+    {
+      "id": "sepwdrhj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40764244"
+    },
+    {
+      "id": "8a8tp67v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114001"
+    },
+    {
+      "id": "wxilfm0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41059340"
+    }
+  ]
 }

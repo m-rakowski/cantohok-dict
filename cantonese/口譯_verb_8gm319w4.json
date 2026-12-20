@@ -1,26 +1,26 @@
 {
   "id": "8gm319w4",
   "partOfSpeech": "verb",
+  "meaning": "translate speech aloud between languages",
   "english": [
     {
       "id": "a8pfzmmn",
-      "word": "interpret",
-      "meaning": "translate speech aloud between languages",
-      "exampleSentences": [
-        {
-          "id": "uzht2874",
-          "corpus": "cantohok",
-          "line": "uzht2874"
-        },
-        {
-          "id": "iktbwstf",
-          "corpus": "cantohok",
-          "line": "iktbwstf"
-        }
-      ]
+      "word": "interpret"
     }
   ],
   "traditional": "口譯",
   "jyutping": "hau2 jik6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "uzht2874",
+      "corpus": "cantohok",
+      "line": "uzht2874"
+    },
+    {
+      "id": "iktbwstf",
+      "corpus": "cantohok",
+      "line": "iktbwstf"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "46ykc8xd",
   "partOfSpeech": "adj",
+  "meaning": "stupid, foolish (rude)",
   "english": [
     {
       "id": "kxufdpas",
-      "word": "dumb",
-      "meaning": "stupid, foolish (rude)",
-      "note": "a rude insult, much harsher than 傻 so4. Do not use it with strangers",
-      "exampleSentences": [
-        {
-          "id": "60njltq5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38912194"
-        },
-        {
-          "id": "s5yqhytl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32299556"
-        },
-        {
-          "id": "geqg79um",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822187"
-        },
-        {
-          "id": "9crmt3sc",
-          "corpus": "tatoeba",
-          "line": "605954"
-        }
-      ]
+      "word": "dumb"
     },
     {
       "id": "joykgtz2",
-      "word": "silly",
-      "meaning": "stupid, foolish (rude)",
-      "note": "a rude insult, much harsher than 傻 so4. Do not use it with strangers",
-      "exampleSentences": [
-        {
-          "id": "v4jjalo6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156588"
-        },
-        {
-          "id": "6tb4hfor",
-          "corpus": "hkcancor",
-          "line": "54991150682cdde3"
-        },
-        {
-          "id": "nn9af71l",
-          "corpus": "cantohok",
-          "line": "nn9af71l"
-        }
-      ]
+      "word": "silly"
     }
   ],
   "traditional": "戇居",
   "jyutping": "ngong6 geoi1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a rude insult, much harsher than 傻 so4. Do not use it with strangers",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "60njltq5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38912194"
+    },
+    {
+      "id": "s5yqhytl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32299556"
+    },
+    {
+      "id": "geqg79um",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822187"
+    },
+    {
+      "id": "9crmt3sc",
+      "corpus": "tatoeba",
+      "line": "605954"
+    },
+    {
+      "id": "v4jjalo6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156588"
+    },
+    {
+      "id": "6tb4hfor",
+      "corpus": "hkcancor",
+      "line": "54991150682cdde3"
+    },
+    {
+      "id": "nn9af71l",
+      "corpus": "cantohok",
+      "line": "nn9af71l"
+    }
+  ]
 }

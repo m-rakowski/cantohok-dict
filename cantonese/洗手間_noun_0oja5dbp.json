@@ -1,60 +1,49 @@
 {
   "id": "0oja5dbp",
   "partOfSpeech": "noun",
+  "meaning": "toilet, restroom",
   "english": [
     {
       "id": "7a14x2dv",
-      "word": "restroom",
-      "meaning": "toilet, restroom",
-      "note": "politer than [廁所 ci3 so2](jr3tfg3o). In a restaurant or shop, ask 洗手間喺邊 sai2 sau2 gaan1 hai2 bin1 \"where is the toilet?\"",
-      "exampleSentences": [
-        {
-          "id": "a3a4lte3",
-          "corpus": "cantohok",
-          "line": "a3a4lte3"
-        }
-      ]
+      "word": "restroom"
     },
     {
       "id": "uqjpnmsv",
-      "word": "toilet",
-      "meaning": "toilet, restroom",
-      "note": "politer than [廁所 ci3 so2](jr3tfg3o). In a restaurant or shop, ask 洗手間喺邊 sai2 sau2 gaan1 hai2 bin1 \"where is the toilet?\"",
-      "exampleSentences": [
-        {
-          "id": "mpw7gkz3",
-          "corpus": "tatoeba",
-          "line": "750841"
-        },
-        {
-          "id": "jsdivwjf",
-          "corpus": "cantohok",
-          "line": "jsdivwjf"
-        }
-      ]
+      "word": "toilet"
     },
     {
       "id": "k4ov7kr8",
-      "word": "bathroom",
-      "meaning": "toilet, restroom",
-      "note": "politer than [廁所 ci3 so2](jr3tfg3o). In a restaurant or shop, ask 洗手間喺邊 sai2 sau2 gaan1 hai2 bin1 \"where is the toilet?\"",
-      "exampleSentences": [
-        {
-          "id": "srs2mi42",
-          "corpus": "cantohok",
-          "line": "srs2mi42"
-        }
-      ]
+      "word": "bathroom"
     },
     {
       "id": "s6x42hhc",
-      "word": "lavatory",
-      "meaning": "toilet, restroom",
-      "note": "politer than [廁所 ci3 so2](jr3tfg3o). In a restaurant or shop, ask 洗手間喺邊 sai2 sau2 gaan1 hai2 bin1 \"where is the toilet?\"",
-      "exampleSentences": []
+      "word": "lavatory"
     }
   ],
   "traditional": "洗手間",
   "jyutping": "sai2 sau2 gaan1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "politer than [廁所 ci3 so2](jr3tfg3o). In a restaurant or shop, ask 洗手間喺邊 sai2 sau2 gaan1 hai2 bin1 \"where is the toilet?\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "a3a4lte3",
+      "corpus": "cantohok",
+      "line": "a3a4lte3"
+    },
+    {
+      "id": "mpw7gkz3",
+      "corpus": "tatoeba",
+      "line": "750841"
+    },
+    {
+      "id": "jsdivwjf",
+      "corpus": "cantohok",
+      "line": "jsdivwjf"
+    },
+    {
+      "id": "srs2mi42",
+      "corpus": "cantohok",
+      "line": "srs2mi42"
+    }
+  ]
 }

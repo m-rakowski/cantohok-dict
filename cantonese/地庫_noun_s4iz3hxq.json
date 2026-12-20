@@ -1,32 +1,30 @@
 {
   "id": "s4iz3hxq",
   "partOfSpeech": "noun",
+  "meaning": "basement, floor below ground",
   "english": [
     {
       "id": "dsjm1xea",
-      "word": "basement",
-      "meaning": "basement, floor below ground",
-      "exampleSentences": [
-        {
-          "id": "sqse2ibg",
-          "corpus": "cantohok",
-          "line": "sqse2ibg"
-        },
-        {
-          "id": "xeevnf1x",
-          "corpus": "cantohok",
-          "line": "xeevnf1x"
-        }
-      ]
+      "word": "basement"
     },
     {
       "id": "ak8hoad6",
-      "word": "cellar",
-      "meaning": "basement, floor below ground",
-      "exampleSentences": []
+      "word": "cellar"
     }
   ],
   "traditional": "地庫",
   "jyutping": "dei6 fu3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sqse2ibg",
+      "corpus": "cantohok",
+      "line": "sqse2ibg"
+    },
+    {
+      "id": "xeevnf1x",
+      "corpus": "cantohok",
+      "line": "xeevnf1x"
+    }
+  ]
 }

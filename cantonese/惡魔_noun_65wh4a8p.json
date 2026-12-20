@@ -1,31 +1,31 @@
 {
   "id": "65wh4a8p",
   "partOfSpeech": "noun",
+  "meaning": "devil, evil demon",
   "english": [
     {
       "id": "xz1ozq5h",
-      "word": "devil",
-      "meaning": "devil, evil demon",
-      "exampleSentences": [
-        {
-          "id": "skgexcsj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434621"
-        },
-        {
-          "id": "sierucfg",
-          "corpus": "cantohok",
-          "line": "sierucfg"
-        },
-        {
-          "id": "l4ws8tel",
-          "corpus": "cantohok",
-          "line": "ikm87udx"
-        }
-      ]
+      "word": "devil"
     }
   ],
   "traditional": "惡魔",
   "jyutping": "ok3 mo1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "skgexcsj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434621"
+    },
+    {
+      "id": "sierucfg",
+      "corpus": "cantohok",
+      "line": "sierucfg"
+    },
+    {
+      "id": "l4ws8tel",
+      "corpus": "cantohok",
+      "line": "ikm87udx"
+    }
+  ]
 }

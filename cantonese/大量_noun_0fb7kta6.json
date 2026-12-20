@@ -1,49 +1,41 @@
 {
   "id": "0fb7kta6",
   "partOfSpeech": "noun",
+  "meaning": "a large amount",
   "english": [
     {
       "id": "bg008r2q",
-      "word": "large amount",
-      "meaning": "a large amount",
-      "register": "written",
-      "note": "rather written. In speech, often just [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": [
-        {
-          "id": "3zmnkpab",
-          "corpus": "cantohok",
-          "line": "3zmnkpab"
-        }
-      ]
+      "word": "large amount"
     },
     {
       "id": "3t3awvkc",
-      "word": "large quantity",
-      "meaning": "a large amount",
-      "note": "rather written. In speech, often just [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": [
-        {
-          "id": "d1u44m8w",
-          "corpus": "cantohok",
-          "line": "d1u44m8w"
-        }
-      ]
+      "word": "large quantity"
     },
     {
       "id": "5dgt6t0r",
-      "word": "large volume",
-      "meaning": "a large amount",
-      "note": "rather written. In speech, often just [好多 hou2 do1](98k3nqn6)",
-      "exampleSentences": [
-        {
-          "id": "azdmw6xs",
-          "corpus": "cantohok",
-          "line": "azdmw6xs"
-        }
-      ]
+      "word": "large volume"
     }
   ],
   "traditional": "大量",
   "jyutping": "daai6 loeng6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "rather written. In speech, often just [好多 hou2 do1](98k3nqn6)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "3zmnkpab",
+      "corpus": "cantohok",
+      "line": "3zmnkpab"
+    },
+    {
+      "id": "d1u44m8w",
+      "corpus": "cantohok",
+      "line": "d1u44m8w"
+    },
+    {
+      "id": "azdmw6xs",
+      "corpus": "cantohok",
+      "line": "azdmw6xs"
+    }
+  ]
 }

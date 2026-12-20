@@ -63,41 +63,40 @@ const byText = (a: string, b: string): number => (a < b ? -1 : a > b ? 1 : 0)
 function eachRow(repo: Repo): ExportRow[] {
   const rows: ExportRow[] = []
   for (const page of repo.pages) {
+    // A sentence's id, and the cantohok line a written one sits on, name it inside the repo only; the exports carry
+    // its text and who wrote it, or the corpus line it is. The sentences are the page's, so every row of a page
+    // lists the same ones.
+    const examples = page.exampleSentences.map(({ english, traditional, jyutping, source }) => ({
+      english,
+      traditional,
+      jyutping,
+      ...(source
+        ? {
+            source:
+              'by' in source ? { by: source.by, ...(source.englishBy ? { englishBy: source.englishBy } : {}) } : source,
+          }
+        : {}),
+    }))
     // The running place on the page is the entry's position in its English list.
     page.english.forEach((entry, position) => {
       // The exports are English → Cantonese: an entry English has no word for (啊) has no line to be found under.
       // A page holding one has no English type either (check.ts), so neither is null below.
       if (entry.word === null || page.partOfSpeech === null) return
-      // A sentence's id, and the cantohok line a written one sits on, name it inside the repo only; the exports carry
-      // its text and who wrote it, or the corpus line it is.
-      const examples = entry.exampleSentences.map(({ english, traditional, jyutping, source }) => ({
-        english,
-        traditional,
-        jyutping,
-        ...(source
-          ? {
-              source:
-                'by' in source
-                  ? { by: source.by, ...(source.englishBy ? { englishBy: source.englishBy } : {}) }
-                  : source,
-            }
-          : {}),
-      }))
       const row: ExportRow = {
         id: entry.id ?? `${page.id}:${entry.word}`,
         term: entry.word,
         pageId: page.id,
         sequence: position,
         partOfSpeech: page.partOfSpeech,
-        meaning: entry.meaning,
+        meaning: page.meaning,
         traditional: page.traditional,
         jyutping: page.jyutping,
         // A link's words, not its code: no reader of an export draws links.
-        note: notePlainText(entry.note ?? ''),
+        note: notePlainText(page.note ?? ''),
         examples,
       }
-      if (entry.register !== undefined) row.register = entry.register
-      if (entry.checked) row.checked = true
+      if (page.register !== undefined) row.register = page.register
+      if (page.checked) row.checked = true
       if (page.basedOn !== undefined) row.basedOn = page.basedOn
       if (examples[0]) row.example = examples[0]
       rows.push(row)

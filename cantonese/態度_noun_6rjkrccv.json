@@ -1,62 +1,60 @@
 {
   "id": "6rjkrccv",
   "partOfSpeech": "noun",
+  "meaning": "a person's attitude, the way they act toward someone or something",
   "english": [
     {
       "id": "flgksjbm",
-      "word": "attitude",
-      "meaning": "a person's attitude, the way they act toward someone or something",
-      "exampleSentences": [
-        {
-          "id": "yvvkotmu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156109"
-        },
-        {
-          "id": "06sslsuc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31211517"
-        },
-        {
-          "id": "lznaxt77",
-          "corpus": "cantohok",
-          "line": "lznaxt77"
-        },
-        {
-          "id": "5nauiofh",
-          "corpus": "cantohok",
-          "line": "ta4uiusk"
-        },
-        {
-          "id": "htojrtys",
-          "corpus": "cantohok",
-          "line": "ilkjdw2o"
-        },
-        {
-          "id": "yfkn1p4l",
-          "corpus": "cantohok",
-          "line": "yfkn1p4l"
-        },
-        {
-          "id": "vc27yywn",
-          "corpus": "cantohok",
-          "line": "s4wfd4fk"
-        },
-        {
-          "id": "6ff182c4",
-          "corpus": "cantohok",
-          "line": "cdm77q9p"
-        }
-      ]
+      "word": "attitude"
     },
     {
       "id": "18jj6dwn",
-      "word": "manner",
-      "meaning": "a person's attitude, the way they act toward someone or something",
-      "exampleSentences": []
+      "word": "manner"
     }
   ],
   "traditional": "態度",
   "jyutping": "taai3 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yvvkotmu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156109"
+    },
+    {
+      "id": "06sslsuc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31211517"
+    },
+    {
+      "id": "lznaxt77",
+      "corpus": "cantohok",
+      "line": "lznaxt77"
+    },
+    {
+      "id": "5nauiofh",
+      "corpus": "cantohok",
+      "line": "ta4uiusk"
+    },
+    {
+      "id": "htojrtys",
+      "corpus": "cantohok",
+      "line": "ilkjdw2o"
+    },
+    {
+      "id": "yfkn1p4l",
+      "corpus": "cantohok",
+      "line": "yfkn1p4l"
+    },
+    {
+      "id": "vc27yywn",
+      "corpus": "cantohok",
+      "line": "s4wfd4fk"
+    },
+    {
+      "id": "6ff182c4",
+      "corpus": "cantohok",
+      "line": "cdm77q9p"
+    }
+  ]
 }

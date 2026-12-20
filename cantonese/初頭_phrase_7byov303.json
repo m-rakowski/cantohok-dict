@@ -1,27 +1,27 @@
 {
   "id": "7byov303",
   "partOfSpeech": "phrase",
+  "meaning": "in the beginning",
   "english": [
     {
       "id": "wzspms42",
-      "word": "at first",
-      "meaning": "in the beginning",
-      "note": "also said [初初 co1 co1](8c9z1go7) or [初時 co1 si4](u08hdui8)",
-      "exampleSentences": [
-        {
-          "id": "lqe09o7k",
-          "corpus": "hkcancor",
-          "line": "09267a3ddcda268f"
-        },
-        {
-          "id": "z902c6vd",
-          "corpus": "hkcancor",
-          "line": "341cebd54a349e3c"
-        }
-      ]
+      "word": "at first"
     }
   ],
   "traditional": "初頭",
   "jyutping": "co1 tau4",
-  "cantonesePartOfSpeech": "time word"
+  "note": "also said [初初 co1 co1](8c9z1go7) or [初時 co1 si4](u08hdui8)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "lqe09o7k",
+      "corpus": "hkcancor",
+      "line": "09267a3ddcda268f"
+    },
+    {
+      "id": "z902c6vd",
+      "corpus": "hkcancor",
+      "line": "341cebd54a349e3c"
+    }
+  ]
 }

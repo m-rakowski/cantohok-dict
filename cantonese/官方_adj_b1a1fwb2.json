@@ -1,55 +1,51 @@
 {
   "id": "b1a1fwb2",
   "partOfSpeech": "adj",
+  "meaning": "from the government or an authority",
   "english": [
     {
       "id": "f4om25mx",
-      "word": "official",
-      "meaning": "from the government or an authority",
-      "note": "opposite: [非官方 fei1 gun1 fong1](88rp21l9) \"unofficial\"",
-      "exampleSentences": [
-        {
-          "id": "hf6qvwei",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37110065"
-        },
-        {
-          "id": "n1v1q7i6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35518798"
-        },
-        {
-          "id": "lwa9v5jr",
-          "corpus": "cantohok",
-          "line": "lwa9v5jr"
-        },
-        {
-          "id": "1ixd0jvm",
-          "corpus": "cantohok",
-          "line": "ti8pzszo"
-        },
-        {
-          "id": "ui8cs0qn",
-          "corpus": "cantohok",
-          "line": "de6i2buf"
-        }
-      ]
+      "word": "official"
     },
     {
       "id": "2qpeky4b",
-      "word": "governmental",
-      "meaning": "from the government or an authority",
-      "note": "opposite: [非官方 fei1 gun1 fong1](88rp21l9) \"unofficial\"",
-      "exampleSentences": [
-        {
-          "id": "p6h7j4fk",
-          "corpus": "cantohok",
-          "line": "p6h7j4fk"
-        }
-      ]
+      "word": "governmental"
     }
   ],
   "traditional": "官方",
   "jyutping": "gun1 fong1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "opposite: [非官方 fei1 gun1 fong1](88rp21l9) \"unofficial\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "hf6qvwei",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37110065"
+    },
+    {
+      "id": "n1v1q7i6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35518798"
+    },
+    {
+      "id": "lwa9v5jr",
+      "corpus": "cantohok",
+      "line": "lwa9v5jr"
+    },
+    {
+      "id": "1ixd0jvm",
+      "corpus": "cantohok",
+      "line": "ti8pzszo"
+    },
+    {
+      "id": "ui8cs0qn",
+      "corpus": "cantohok",
+      "line": "de6i2buf"
+    },
+    {
+      "id": "p6h7j4fk",
+      "corpus": "cantohok",
+      "line": "p6h7j4fk"
+    }
+  ]
 }

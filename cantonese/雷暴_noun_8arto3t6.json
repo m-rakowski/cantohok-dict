@@ -1,31 +1,31 @@
 {
   "id": "8arto3t6",
   "partOfSpeech": "noun",
+  "meaning": "thunderstorm",
   "english": [
     {
       "id": "rm8ocar9",
-      "word": "thunderstorm",
-      "meaning": "thunderstorm",
-      "exampleSentences": [
-        {
-          "id": "cjeazq6p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888385"
-        },
-        {
-          "id": "m4t0cxij",
-          "corpus": "cantohok",
-          "line": "m4t0cxij"
-        },
-        {
-          "id": "bd3h59fn",
-          "corpus": "cantohok",
-          "line": "msgoyj2j"
-        }
-      ]
+      "word": "thunderstorm"
     }
   ],
   "traditional": "雷暴",
   "jyutping": "leoi4 bou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cjeazq6p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888385"
+    },
+    {
+      "id": "m4t0cxij",
+      "corpus": "cantohok",
+      "line": "m4t0cxij"
+    },
+    {
+      "id": "bd3h59fn",
+      "corpus": "cantohok",
+      "line": "msgoyj2j"
+    }
+  ]
 }

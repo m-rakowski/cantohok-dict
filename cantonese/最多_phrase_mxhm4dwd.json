@@ -1,62 +1,62 @@
 {
   "id": "mxhm4dwd",
   "partOfSpeech": "phrase",
+  "meaning": "no more than, at the very most",
   "english": [
     {
       "id": "eq9ff2dk",
-      "word": "at most",
-      "meaning": "no more than, at the very most",
-      "note": "goes before the verb: 我最多俾到一百蚊 ngo5 zeoi3 do1 bei2 dou2 jat1 baak3 man1 \"I can pay 100 dollars at most\". Also starts an offer of a fallback, like \"if it comes to it\": 最多我陪你去 zeoi3 do1 ngo5 pui4 nei5 heoi3 \"if it comes to it, I'll go with you\".",
-      "exampleSentences": [
-        {
-          "id": "fhwwtjwl",
-          "corpus": "tatoeba",
-          "line": "7999717"
-        },
-        {
-          "id": "28f2ttcb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40909931"
-        },
-        {
-          "id": "78inzbqh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38876246"
-        },
-        {
-          "id": "cz2tdxq1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222904"
-        },
-        {
-          "id": "wb05gdxm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33782144"
-        },
-        {
-          "id": "wcl8vmsb",
-          "corpus": "hambaanglaang",
-          "line": "00202#0015"
-        },
-        {
-          "id": "bo1be5dm",
-          "corpus": "hambaanglaang",
-          "line": "00153p#0020"
-        },
-        {
-          "id": "2r7srjxn",
-          "corpus": "hkcancor",
-          "line": "3181aecbc3919e2e"
-        },
-        {
-          "id": "ac5w8ts3",
-          "corpus": "cantohok",
-          "line": "ac5w8ts3"
-        }
-      ]
+      "word": "at most"
     }
   ],
   "traditional": "最多",
   "jyutping": "zeoi3 do1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 我最多俾到一百蚊 ngo5 zeoi3 do1 bei2 dou2 jat1 baak3 man1 \"I can pay 100 dollars at most\". Also starts an offer of a fallback, like \"if it comes to it\": 最多我陪你去 zeoi3 do1 ngo5 pui4 nei5 heoi3 \"if it comes to it, I'll go with you\".",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "fhwwtjwl",
+      "corpus": "tatoeba",
+      "line": "7999717"
+    },
+    {
+      "id": "28f2ttcb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40909931"
+    },
+    {
+      "id": "78inzbqh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38876246"
+    },
+    {
+      "id": "cz2tdxq1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222904"
+    },
+    {
+      "id": "wb05gdxm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33782144"
+    },
+    {
+      "id": "wcl8vmsb",
+      "corpus": "hambaanglaang",
+      "line": "00202#0015"
+    },
+    {
+      "id": "bo1be5dm",
+      "corpus": "hambaanglaang",
+      "line": "00153p#0020"
+    },
+    {
+      "id": "2r7srjxn",
+      "corpus": "hkcancor",
+      "line": "3181aecbc3919e2e"
+    },
+    {
+      "id": "ac5w8ts3",
+      "corpus": "cantohok",
+      "line": "ac5w8ts3"
+    }
+  ]
 }

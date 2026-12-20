@@ -1,78 +1,70 @@
 {
   "id": "55piftnl",
   "partOfSpeech": "adj",
+  "meaning": "good for the environment",
   "english": [
     {
       "id": "zas8t798",
-      "word": "environmental",
-      "meaning": "good for the environment",
-      "note": "eg. 好環保 hou2 waan4 bou2 \"very eco-friendly\", 環保袋 waan4 bou2 doi2 \"reusable shopping bag\"",
-      "exampleSentences": [
-        {
-          "id": "apr446b8",
-          "corpus": "cantohok",
-          "line": "apr446b8"
-        },
-        {
-          "id": "v1su6a36",
-          "corpus": "cantohok",
-          "line": "6eyfub4d"
-        },
-        {
-          "id": "0nsdbaxi",
-          "corpus": "cantohok",
-          "line": "c57urknj"
-        }
-      ]
+      "word": "environmental"
     },
     {
       "id": "lpayw240",
-      "word": "environmentally friendly",
-      "meaning": "good for the environment",
-      "note": "eg. 好環保 hou2 waan4 bou2 \"very eco-friendly\", 環保袋 waan4 bou2 doi2 \"reusable shopping bag\"",
-      "exampleSentences": [
-        {
-          "id": "fe7ywhtb",
-          "corpus": "tatoeba",
-          "line": "5734156"
-        },
-        {
-          "id": "9rzbm200",
-          "corpus": "cantohok",
-          "line": "993pvbic"
-        },
-        {
-          "id": "b6r4eatm",
-          "corpus": "cantohok",
-          "line": "b6r4eatm"
-        },
-        {
-          "id": "27q4q5a8",
-          "corpus": "cantohok",
-          "line": "27q4q5a8"
-        }
-      ]
+      "word": "environmentally friendly"
     },
     {
       "id": "sdu2qyx1",
-      "word": "green",
-      "meaning": "good for the environment",
-      "note": "eg. 好環保 hou2 waan4 bou2 \"very eco-friendly\", 環保袋 waan4 bou2 doi2 \"reusable shopping bag\"",
-      "exampleSentences": [
-        {
-          "id": "makyu5vf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834669"
-        },
-        {
-          "id": "nr4accqa",
-          "corpus": "cantohok",
-          "line": "nr4accqa"
-        }
-      ]
+      "word": "green"
     }
   ],
   "traditional": "環保",
   "jyutping": "waan4 bou2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 好環保 hou2 waan4 bou2 \"very eco-friendly\", 環保袋 waan4 bou2 doi2 \"reusable shopping bag\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "apr446b8",
+      "corpus": "cantohok",
+      "line": "apr446b8"
+    },
+    {
+      "id": "v1su6a36",
+      "corpus": "cantohok",
+      "line": "6eyfub4d"
+    },
+    {
+      "id": "0nsdbaxi",
+      "corpus": "cantohok",
+      "line": "c57urknj"
+    },
+    {
+      "id": "fe7ywhtb",
+      "corpus": "tatoeba",
+      "line": "5734156"
+    },
+    {
+      "id": "9rzbm200",
+      "corpus": "cantohok",
+      "line": "993pvbic"
+    },
+    {
+      "id": "b6r4eatm",
+      "corpus": "cantohok",
+      "line": "b6r4eatm"
+    },
+    {
+      "id": "27q4q5a8",
+      "corpus": "cantohok",
+      "line": "27q4q5a8"
+    },
+    {
+      "id": "makyu5vf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834669"
+    },
+    {
+      "id": "nr4accqa",
+      "corpus": "cantohok",
+      "line": "nr4accqa"
+    }
+  ]
 }

@@ -1,52 +1,52 @@
 {
   "id": "bmn4nnez",
   "partOfSpeech": "prep",
+  "meaning": "linking particle for possession and description, like 's or \"of\"",
   "english": [
     {
       "id": "yyghwb06",
-      "word": "of",
-      "meaning": "linking particle for possession and description, like 's or \"of\"",
-      "note": "Careful: the order is often the reverse of \"of\". The owner or description comes first, then 嘅, then the thing: 我嘅朋友 ngo5 ge3 pang4 jau5 \"my friend\", 好靚嘅鞋 hou2 leng3 ge3 haai4 \"nice shoes\". With owners, a classifier often takes its place: 我本書 ngo5 bun2 syu1 \"my book\".",
-      "exampleSentences": [
-        {
-          "id": "ldb91yie",
-          "corpus": "tatoeba",
-          "line": "3364415"
-        },
-        {
-          "id": "venmm3j0",
-          "corpus": "tatoeba",
-          "line": "6082050"
-        },
-        {
-          "id": "los3utni",
-          "corpus": "tatoeba",
-          "line": "583783"
-        },
-        {
-          "id": "vtt6sx1l",
-          "corpus": "tatoeba",
-          "line": "1132246"
-        },
-        {
-          "id": "3vf3sc38",
-          "corpus": "tatoeba",
-          "line": "519752"
-        },
-        {
-          "id": "vkkwvahz",
-          "corpus": "cantohok",
-          "line": "vkkwvahz"
-        },
-        {
-          "id": "rhwtkt0e",
-          "corpus": "cantohok",
-          "line": "kmn33x0h"
-        }
-      ]
+      "word": "of"
     }
   ],
   "traditional": "嘅",
   "jyutping": "ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "Careful: the order is often the reverse of \"of\". The owner or description comes first, then 嘅, then the thing: 我嘅朋友 ngo5 ge3 pang4 jau5 \"my friend\", 好靚嘅鞋 hou2 leng3 ge3 haai4 \"nice shoes\". With owners, a classifier often takes its place: 我本書 ngo5 bun2 syu1 \"my book\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ldb91yie",
+      "corpus": "tatoeba",
+      "line": "3364415"
+    },
+    {
+      "id": "venmm3j0",
+      "corpus": "tatoeba",
+      "line": "6082050"
+    },
+    {
+      "id": "los3utni",
+      "corpus": "tatoeba",
+      "line": "583783"
+    },
+    {
+      "id": "vtt6sx1l",
+      "corpus": "tatoeba",
+      "line": "1132246"
+    },
+    {
+      "id": "3vf3sc38",
+      "corpus": "tatoeba",
+      "line": "519752"
+    },
+    {
+      "id": "vkkwvahz",
+      "corpus": "cantohok",
+      "line": "vkkwvahz"
+    },
+    {
+      "id": "rhwtkt0e",
+      "corpus": "cantohok",
+      "line": "kmn33x0h"
+    }
+  ]
 }

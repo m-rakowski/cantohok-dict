@@ -1,45 +1,41 @@
 {
   "id": "g1thlzg2",
   "partOfSpeech": "adj",
+  "meaning": "pure, not mixed with anything",
   "english": [
     {
       "id": "mrl0rxj4",
-      "word": "pure",
-      "meaning": "pure, not mixed with anything",
-      "note": "goes before the noun: 純酒精 seon4 zau2 zing1 \"pure alcohol\"",
-      "exampleSentences": [
-        {
-          "id": "iqzsqhab",
-          "corpus": "cantohok",
-          "line": "iqzsqhab"
-        },
-        {
-          "id": "cmz5rez4",
-          "corpus": "cantohok",
-          "line": "cmz5rez4"
-        }
-      ]
+      "word": "pure"
     },
     {
       "id": "6lucut7a",
-      "word": "unadulterated",
-      "meaning": "pure, not mixed with anything",
-      "note": "goes before the noun: 純酒精 seon4 zau2 zing1 \"pure alcohol\"",
-      "exampleSentences": [
-        {
-          "id": "2tc8srr8",
-          "corpus": "cantohok",
-          "line": "2tc8srr8"
-        },
-        {
-          "id": "mhy6dsvg",
-          "corpus": "tatoeba",
-          "line": "3364398"
-        }
-      ]
+      "word": "unadulterated"
     }
   ],
   "traditional": "純",
   "jyutping": "seon4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "goes before the noun: 純酒精 seon4 zau2 zing1 \"pure alcohol\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "iqzsqhab",
+      "corpus": "cantohok",
+      "line": "iqzsqhab"
+    },
+    {
+      "id": "cmz5rez4",
+      "corpus": "cantohok",
+      "line": "cmz5rez4"
+    },
+    {
+      "id": "2tc8srr8",
+      "corpus": "cantohok",
+      "line": "2tc8srr8"
+    },
+    {
+      "id": "mhy6dsvg",
+      "corpus": "tatoeba",
+      "line": "3364398"
+    }
+  ]
 }

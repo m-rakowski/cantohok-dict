@@ -1,62 +1,55 @@
 {
   "id": "25iu381d",
   "partOfSpeech": "adj",
+  "meaning": "useful in real life, practical",
   "english": [
     {
       "id": "4xi33uqi",
-      "word": "functional",
-      "meaning": "useful in real life, practical",
-      "note": "opposite: [唔實用 m4 sat6 jung6](h1vn9qub) \"impractical\"",
-      "exampleSentences": [
-        {
-          "id": "x89b1i78",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999231"
-        },
-        {
-          "id": "l9vklcxq",
-          "corpus": "cantohok",
-          "line": "l9vklcxq"
-        },
-        {
-          "id": "9rzaz50t",
-          "corpus": "cantohok",
-          "line": "b964ho5m"
-        },
-        {
-          "id": "b4pnfn79",
-          "corpus": "cantohok",
-          "line": "wudmvg90"
-        }
-      ]
+      "word": "functional"
     },
     {
       "id": "ntm0f946",
-      "word": "utilitarian",
-      "meaning": "useful in real life, practical",
-      "note": "opposite: [唔實用 m4 sat6 jung6](h1vn9qub) \"impractical\"",
-      "exampleSentences": []
+      "word": "utilitarian"
     },
     {
       "id": "uxyi6rl8",
-      "word": "practical",
-      "meaning": "useful in real life, practical",
-      "note": "opposite: [唔實用 m4 sat6 jung6](h1vn9qub) \"impractical\"",
-      "exampleSentences": [
-        {
-          "id": "bvwm1k0q",
-          "corpus": "cantohok",
-          "line": "bvwm1k0q"
-        },
-        {
-          "id": "avu9o30e",
-          "corpus": "cantohok",
-          "line": "5bdx58lf"
-        }
-      ]
+      "word": "practical"
     }
   ],
   "traditional": "實用",
   "jyutping": "sat6 jung6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [唔實用 m4 sat6 jung6](h1vn9qub) \"impractical\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "x89b1i78",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999231"
+    },
+    {
+      "id": "l9vklcxq",
+      "corpus": "cantohok",
+      "line": "l9vklcxq"
+    },
+    {
+      "id": "9rzaz50t",
+      "corpus": "cantohok",
+      "line": "b964ho5m"
+    },
+    {
+      "id": "b4pnfn79",
+      "corpus": "cantohok",
+      "line": "wudmvg90"
+    },
+    {
+      "id": "bvwm1k0q",
+      "corpus": "cantohok",
+      "line": "bvwm1k0q"
+    },
+    {
+      "id": "avu9o30e",
+      "corpus": "cantohok",
+      "line": "5bdx58lf"
+    }
+  ]
 }

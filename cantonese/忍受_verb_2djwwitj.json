@@ -1,38 +1,35 @@
 {
   "id": "2djwwitj",
   "partOfSpeech": "verb",
+  "meaning": "put up with something unpleasant",
   "english": [
     {
       "id": "zdq9d69g",
-      "word": "endure",
-      "meaning": "put up with something unpleasant",
-      "exampleSentences": [
-        {
-          "id": "nqe5j3nn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31649786"
-        },
-        {
-          "id": "h9ju1by0",
-          "corpus": "cantohok",
-          "line": "h9ju1by0"
-        }
-      ]
+      "word": "endure"
     },
     {
       "id": "dse7dwsj",
-      "word": "tolerate",
-      "meaning": "put up with something unpleasant",
-      "exampleSentences": [
-        {
-          "id": "hco4t9md",
-          "corpus": "cantohok",
-          "line": "hco4t9md"
-        }
-      ]
+      "word": "tolerate"
     }
   ],
   "traditional": "忍受",
   "jyutping": "jan2 sau6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nqe5j3nn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31649786"
+    },
+    {
+      "id": "h9ju1by0",
+      "corpus": "cantohok",
+      "line": "h9ju1by0"
+    },
+    {
+      "id": "hco4t9md",
+      "corpus": "cantohok",
+      "line": "hco4t9md"
+    }
+  ]
 }

@@ -1,50 +1,46 @@
 {
   "id": "zwvzarfj",
   "partOfSpeech": "adj",
+  "meaning": "straight, not bent or roundabout",
   "english": [
     {
       "id": "jah2g2i9",
-      "word": "straight",
-      "meaning": "straight, not bent or roundabout",
-      "note": "eg. in a taxi, [直行 zik6 haang4](acpwahv6) \"go straight ahead\". For \"direct\" or \"directly\", as in dealing with someone directly, the word is 直接 zik6 zip3.",
-      "exampleSentences": [
-        {
-          "id": "xa5alhyn",
-          "corpus": "cantohok",
-          "line": "xa5alhyn"
-        },
-        {
-          "id": "fpixv1pi",
-          "corpus": "cantohok",
-          "line": "o0tfyi2j"
-        },
-        {
-          "id": "187l74q9",
-          "corpus": "hambaanglaang",
-          "line": "00192p#0023"
-        }
-      ]
+      "word": "straight"
     },
     {
       "id": "jetmn5af",
-      "word": "direct",
-      "meaning": "straight, not bent or roundabout",
-      "note": "eg. in a taxi, [直行 zik6 haang4](acpwahv6) \"go straight ahead\". For \"direct\" or \"directly\", as in dealing with someone directly, the word is 直接 zik6 zip3.",
-      "exampleSentences": [
-        {
-          "id": "maf0ckfs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40900038"
-        },
-        {
-          "id": "qd248kqv",
-          "corpus": "cantohok",
-          "line": "qd248kqv"
-        }
-      ]
+      "word": "direct"
     }
   ],
   "traditional": "直",
   "jyutping": "zik6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. in a taxi, [直行 zik6 haang4](acpwahv6) \"go straight ahead\". For \"direct\" or \"directly\", as in dealing with someone directly, the word is 直接 zik6 zip3.",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "xa5alhyn",
+      "corpus": "cantohok",
+      "line": "xa5alhyn"
+    },
+    {
+      "id": "fpixv1pi",
+      "corpus": "cantohok",
+      "line": "o0tfyi2j"
+    },
+    {
+      "id": "187l74q9",
+      "corpus": "hambaanglaang",
+      "line": "00192p#0023"
+    },
+    {
+      "id": "maf0ckfs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40900038"
+    },
+    {
+      "id": "qd248kqv",
+      "corpus": "cantohok",
+      "line": "qd248kqv"
+    }
+  ]
 }

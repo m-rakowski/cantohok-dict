@@ -1,34 +1,31 @@
 {
   "id": "d0ypbaoc",
   "partOfSpeech": "noun",
+  "meaning": "Chinese (Lunar) New Year",
   "english": [
     {
       "id": "lk2hwzds",
-      "word": "Chinese New Year",
-      "meaning": "Chinese (Lunar) New Year",
-      "note": "in everyday talk, often just [新年 san1 nin4](d5ge16f1)",
-      "exampleSentences": [
-        {
-          "id": "79j6wfa6",
-          "corpus": "cantohok",
-          "line": "tw9fybmn"
-        },
-        {
-          "id": "lx91tpc8",
-          "corpus": "cantohok",
-          "line": "c0alvt79"
-        }
-      ]
+      "word": "Chinese New Year"
     },
     {
       "id": "33ckh35r",
-      "word": "Lunar New Year",
-      "meaning": "Chinese (Lunar) New Year",
-      "note": "in everyday talk, often just [新年 san1 nin4](d5ge16f1)",
-      "exampleSentences": []
+      "word": "Lunar New Year"
     }
   ],
   "traditional": "農曆新年",
   "jyutping": "nung4 lik6 san1 nin4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in everyday talk, often just [新年 san1 nin4](d5ge16f1)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "79j6wfa6",
+      "corpus": "cantohok",
+      "line": "tw9fybmn"
+    },
+    {
+      "id": "lx91tpc8",
+      "corpus": "cantohok",
+      "line": "c0alvt79"
+    }
+  ]
 }

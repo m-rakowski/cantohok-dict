@@ -1,27 +1,27 @@
 {
   "id": "1hk7m7wc",
   "partOfSpeech": "prep",
+  "meaning": "from a past event onwards",
   "english": [
     {
       "id": "xt2fzmkn",
-      "word": "since",
-      "meaning": "from a past event onwards",
-      "note": "wraps around the starting event: 自從 zi6 cung4 goes before it and 之後 zi1 hau6 after it",
-      "exampleSentences": [
-        {
-          "id": "iire6ycf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39010417"
-        },
-        {
-          "id": "la0hznkt",
-          "corpus": "cantohok",
-          "line": "la0hznkt"
-        }
-      ]
+      "word": "since"
     }
   ],
   "traditional": "自從…之後",
   "jyutping": "zi6 cung4 … zi1 hau6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "wraps around the starting event: 自從 zi6 cung4 goes before it and 之後 zi1 hau6 after it",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "iire6ycf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39010417"
+    },
+    {
+      "id": "la0hznkt",
+      "corpus": "cantohok",
+      "line": "la0hznkt"
+    }
+  ]
 }

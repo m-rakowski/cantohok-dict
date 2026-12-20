@@ -1,50 +1,46 @@
 {
   "id": "6fzyv0j0",
   "partOfSpeech": "noun",
+  "meaning": "queue of people or vehicles waiting",
   "english": [
     {
       "id": "r599yqt0",
-      "word": "queue",
-      "meaning": "queue of people or vehicles waiting",
-      "note": "counted with [條 tiu4](a04ruioe). \"to queue, line up\" is [排隊 paai4 deoi6](g6gox805)",
-      "exampleSentences": [
-        {
-          "id": "7z01r4m5",
-          "corpus": "cantohok",
-          "line": "y92pmrva"
-        },
-        {
-          "id": "2zr0mxwm",
-          "corpus": "cantohok",
-          "line": "v4jxejpq"
-        },
-        {
-          "id": "e2ku1746",
-          "corpus": "cantohok",
-          "line": "vpck7voq"
-        },
-        {
-          "id": "vv9xphkv",
-          "corpus": "cantohok",
-          "line": "vv9xphkv"
-        }
-      ]
+      "word": "queue"
     },
     {
       "id": "0yikjts9",
-      "word": "line",
-      "meaning": "queue of people or vehicles waiting",
-      "note": "counted with [條 tiu4](a04ruioe). \"to queue, line up\" is [排隊 paai4 deoi6](g6gox805)",
-      "exampleSentences": [
-        {
-          "id": "gv77akyn",
-          "corpus": "cantohok",
-          "line": "gv77akyn"
-        }
-      ]
+      "word": "line"
     }
   ],
   "traditional": "隊",
   "jyutping": "deoi6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "counted with [條 tiu4](a04ruioe). \"to queue, line up\" is [排隊 paai4 deoi6](g6gox805)",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "7z01r4m5",
+      "corpus": "cantohok",
+      "line": "y92pmrva"
+    },
+    {
+      "id": "2zr0mxwm",
+      "corpus": "cantohok",
+      "line": "v4jxejpq"
+    },
+    {
+      "id": "e2ku1746",
+      "corpus": "cantohok",
+      "line": "vpck7voq"
+    },
+    {
+      "id": "vv9xphkv",
+      "corpus": "cantohok",
+      "line": "vv9xphkv"
+    },
+    {
+      "id": "gv77akyn",
+      "corpus": "cantohok",
+      "line": "gv77akyn"
+    }
+  ]
 }

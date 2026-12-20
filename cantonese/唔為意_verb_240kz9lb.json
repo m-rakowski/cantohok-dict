@@ -1,31 +1,31 @@
 {
   "id": "240kz9lb",
   "partOfSpeech": "verb",
+  "meaning": "not notice, be unaware of something",
   "english": [
     {
       "id": "41fuksxq",
-      "word": "fail to notice",
-      "meaning": "not notice, be unaware of something",
-      "exampleSentences": [
-        {
-          "id": "qvg6ywmf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37623391"
-        },
-        {
-          "id": "0egektra",
-          "corpus": "cantohok",
-          "line": "0egektra"
-        },
-        {
-          "id": "oc26orww",
-          "corpus": "cantohok",
-          "line": "ft55ai7x"
-        }
-      ]
+      "word": "fail to notice"
     }
   ],
   "traditional": "唔為意",
   "jyutping": "m4 wai4 ji3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qvg6ywmf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37623391"
+    },
+    {
+      "id": "0egektra",
+      "corpus": "cantohok",
+      "line": "0egektra"
+    },
+    {
+      "id": "oc26orww",
+      "corpus": "cantohok",
+      "line": "ft55ai7x"
+    }
+  ]
 }

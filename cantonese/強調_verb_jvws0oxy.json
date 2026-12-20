@@ -1,43 +1,40 @@
 {
   "id": "jvws0oxy",
   "partOfSpeech": "verb",
+  "meaning": "to emphasize a point",
   "english": [
     {
       "id": "b34hvkqm",
-      "word": "stress",
-      "meaning": "to emphasize a point",
-      "exampleSentences": [
-        {
-          "id": "qpwsk07m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37066647"
-        },
-        {
-          "id": "hw69iawl",
-          "corpus": "cantohok",
-          "line": "hw69iawl"
-        },
-        {
-          "id": "grctiwtp",
-          "corpus": "cantohok",
-          "line": "4jiii200"
-        }
-      ]
+      "word": "stress"
     },
     {
       "id": "6nbl7vvm",
-      "word": "highlight",
-      "meaning": "to emphasize a point",
-      "exampleSentences": [
-        {
-          "id": "vk3b4u2a",
-          "corpus": "cantohok",
-          "line": "vk3b4u2a"
-        }
-      ]
+      "word": "highlight"
     }
   ],
   "traditional": "強調",
   "jyutping": "koeng4 diu6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qpwsk07m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37066647"
+    },
+    {
+      "id": "hw69iawl",
+      "corpus": "cantohok",
+      "line": "hw69iawl"
+    },
+    {
+      "id": "grctiwtp",
+      "corpus": "cantohok",
+      "line": "4jiii200"
+    },
+    {
+      "id": "vk3b4u2a",
+      "corpus": "cantohok",
+      "line": "vk3b4u2a"
+    }
+  ]
 }

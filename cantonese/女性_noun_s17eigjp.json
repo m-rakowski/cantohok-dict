@@ -1,41 +1,37 @@
 {
   "id": "s17eigjp",
   "partOfSpeech": "noun",
+  "meaning": "female person, woman (formal)",
   "english": [
     {
       "id": "6kcy7n8p",
-      "word": "female",
-      "meaning": "female person, woman (formal)",
-      "note": "formal, eg. on forms, in the news or in surveys. In speech, usually [女人 neoi5 jan4](ph8ey9vr); the polite word is [女士 neoi5 si6](x65rarmh).",
-      "exampleSentences": [
-        {
-          "id": "ioky742q",
-          "corpus": "cantohok",
-          "line": "nk0vas1b"
-        },
-        {
-          "id": "dxi56ikz",
-          "corpus": "cantohok",
-          "line": "dxi56ikz"
-        }
-      ]
+      "word": "female"
     },
     {
       "id": "r4ngsjtz",
-      "word": "woman",
-      "meaning": "female person, woman (formal)",
-      "register": "written",
-      "note": "formal, eg. on forms, in the news or in surveys. In speech, usually [女人 neoi5 jan4](ph8ey9vr); the polite word is [女士 neoi5 si6](x65rarmh).",
-      "exampleSentences": [
-        {
-          "id": "gpbxs4e0",
-          "corpus": "cantohok",
-          "line": "gpbxs4e0"
-        }
-      ]
+      "word": "woman"
     }
   ],
   "traditional": "女性",
   "jyutping": "neoi5 sing3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, eg. on forms, in the news or in surveys. In speech, usually [女人 neoi5 jan4](ph8ey9vr); the polite word is [女士 neoi5 si6](x65rarmh).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ioky742q",
+      "corpus": "cantohok",
+      "line": "nk0vas1b"
+    },
+    {
+      "id": "dxi56ikz",
+      "corpus": "cantohok",
+      "line": "dxi56ikz"
+    },
+    {
+      "id": "gpbxs4e0",
+      "corpus": "cantohok",
+      "line": "gpbxs4e0"
+    }
+  ]
 }

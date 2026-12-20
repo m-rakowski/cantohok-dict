@@ -1,50 +1,41 @@
 {
   "id": "82goxvi6",
   "partOfSpeech": "adj",
+  "meaning": "all-inclusive, covering all sorts of things",
   "english": [
     {
       "id": "qns2zpz5",
-      "word": "inclusive",
-      "meaning": "all-inclusive, covering all sorts of things",
-      "note": "a set expression with a formal, written flavour",
-      "exampleSentences": [
-        {
-          "id": "rquw9qum",
-          "corpus": "cantohok",
-          "line": "rquw9qum"
-        }
-      ]
+      "word": "inclusive"
     },
     {
       "id": "r03yvqme",
-      "word": "all-encompassing",
-      "meaning": "all-inclusive, covering all sorts of things",
-      "register": "written",
-      "note": "a set expression with a formal, written flavour",
-      "exampleSentences": [
-        {
-          "id": "tepf6phz",
-          "corpus": "cantohok",
-          "line": "tepf6phz"
-        }
-      ]
+      "word": "all-encompassing"
     },
     {
       "id": "pj2nlijs",
-      "word": "comprehensive",
-      "meaning": "all-inclusive, covering all sorts of things",
-      "register": "written",
-      "note": "a set expression with a formal, written flavour",
-      "exampleSentences": [
-        {
-          "id": "chrcpadr",
-          "corpus": "cantohok",
-          "line": "chrcpadr"
-        }
-      ]
+      "word": "comprehensive"
     }
   ],
   "traditional": "包羅萬有",
   "jyutping": "baau1 lo4 maan6 jau5",
-  "cantonesePartOfSpeech": "idiom"
+  "register": "written",
+  "note": "a set expression with a formal, written flavour",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "rquw9qum",
+      "corpus": "cantohok",
+      "line": "rquw9qum"
+    },
+    {
+      "id": "tepf6phz",
+      "corpus": "cantohok",
+      "line": "tepf6phz"
+    },
+    {
+      "id": "chrcpadr",
+      "corpus": "cantohok",
+      "line": "chrcpadr"
+    }
+  ]
 }

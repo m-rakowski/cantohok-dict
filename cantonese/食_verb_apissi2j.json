@@ -1,52 +1,52 @@
 {
   "id": "apissi2j",
   "partOfSpeech": "verb",
+  "meaning": "take an opponent's piece in a board game",
   "english": [
     {
       "id": "wt3hje75",
-      "word": "capture a piece",
-      "meaning": "take an opponent's piece in a board game",
-      "note": "same word as [食 sik6](yuefvlen) \"eat\". The attacking piece goes before it and the captured piece after, eg. in Chinese chess: 車食馬 geoi1 sik6 maa5 \"the rook takes the knight\"",
-      "exampleSentences": [
-        {
-          "id": "kjvgx636",
-          "corpus": "cantohok",
-          "line": "kjvgx636"
-        },
-        {
-          "id": "lp7btz0u",
-          "corpus": "cantohok",
-          "line": "62sofi8h"
-        },
-        {
-          "id": "5f4g45sl",
-          "corpus": "hkcancor",
-          "line": "f26db2c784029829"
-        },
-        {
-          "id": "1o99nn6u",
-          "corpus": "cantohok",
-          "line": "n8qp7lrs"
-        },
-        {
-          "id": "8jd5wmcc",
-          "corpus": "cantohok",
-          "line": "jhfb1fvq"
-        },
-        {
-          "id": "wa1em7ne",
-          "corpus": "cantohok",
-          "line": "e8aq7z9p"
-        },
-        {
-          "id": "6q6onivt",
-          "corpus": "wiktionary",
-          "line": "b19406d99fad"
-        }
-      ]
+      "word": "capture a piece"
     }
   ],
   "traditional": "食",
   "jyutping": "sik6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "same word as [食 sik6](yuefvlen) \"eat\". The attacking piece goes before it and the captured piece after, eg. in Chinese chess: 車食馬 geoi1 sik6 maa5 \"the rook takes the knight\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kjvgx636",
+      "corpus": "cantohok",
+      "line": "kjvgx636"
+    },
+    {
+      "id": "lp7btz0u",
+      "corpus": "cantohok",
+      "line": "62sofi8h"
+    },
+    {
+      "id": "5f4g45sl",
+      "corpus": "hkcancor",
+      "line": "f26db2c784029829"
+    },
+    {
+      "id": "1o99nn6u",
+      "corpus": "cantohok",
+      "line": "n8qp7lrs"
+    },
+    {
+      "id": "8jd5wmcc",
+      "corpus": "cantohok",
+      "line": "jhfb1fvq"
+    },
+    {
+      "id": "wa1em7ne",
+      "corpus": "cantohok",
+      "line": "e8aq7z9p"
+    },
+    {
+      "id": "6q6onivt",
+      "corpus": "wiktionary",
+      "line": "b19406d99fad"
+    }
+  ]
 }

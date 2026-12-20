@@ -1,55 +1,51 @@
 {
   "id": "xv14zrv4",
   "partOfSpeech": "adj",
+  "meaning": "easy, taking little effort",
   "english": [
     {
       "id": "o6eznb6w",
-      "word": "effortless",
-      "meaning": "easy, taking little effort",
-      "note": "also \"relaxed, carefree\". For plain \"not difficult\", see: 容易 jung4 ji6",
-      "exampleSentences": [
-        {
-          "id": "kywh3ptr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070418"
-        },
-        {
-          "id": "1aygcx9o",
-          "corpus": "cantohok",
-          "line": "u1jz0izh"
-        },
-        {
-          "id": "fde2h802",
-          "corpus": "cantohok",
-          "line": "fde2h802"
-        },
-        {
-          "id": "s59q5pga",
-          "corpus": "cantohok",
-          "line": "fe14l0k5"
-        }
-      ]
+      "word": "effortless"
     },
     {
       "id": "i4xmaeua",
-      "word": "easy",
-      "meaning": "easy, taking little effort",
-      "note": "also \"relaxed, carefree\". For plain \"not difficult\", see: 容易 jung4 ji6",
-      "exampleSentences": [
-        {
-          "id": "178te4qe",
-          "corpus": "cantohok",
-          "line": "178te4qe"
-        },
-        {
-          "id": "q1hd34kw",
-          "corpus": "cantohok",
-          "line": "13bk2l03"
-        }
-      ]
+      "word": "easy"
     }
   ],
   "traditional": "輕鬆",
   "jyutping": "hing1 sung1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also \"relaxed, carefree\". For plain \"not difficult\", see: 容易 jung4 ji6",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "kywh3ptr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070418"
+    },
+    {
+      "id": "1aygcx9o",
+      "corpus": "cantohok",
+      "line": "u1jz0izh"
+    },
+    {
+      "id": "fde2h802",
+      "corpus": "cantohok",
+      "line": "fde2h802"
+    },
+    {
+      "id": "s59q5pga",
+      "corpus": "cantohok",
+      "line": "fe14l0k5"
+    },
+    {
+      "id": "178te4qe",
+      "corpus": "cantohok",
+      "line": "178te4qe"
+    },
+    {
+      "id": "q1hd34kw",
+      "corpus": "cantohok",
+      "line": "13bk2l03"
+    }
+  ]
 }

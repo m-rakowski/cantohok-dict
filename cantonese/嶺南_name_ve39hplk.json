@@ -1,27 +1,27 @@
 {
   "id": "ve39hplk",
   "partOfSpeech": "name",
+  "meaning": "Lingnan University in Hong Kong",
   "english": [
     {
       "id": "it7icgo1",
-      "word": "Lingnan University",
-      "meaning": "Lingnan University in Hong Kong",
-      "note": "short for 嶺南大學 ling5 naam4 daai6 hok6",
-      "exampleSentences": [
-        {
-          "id": "r7ipphit",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212141"
-        },
-        {
-          "id": "m6usag09",
-          "corpus": "hkcancor",
-          "line": "85d5306654db7a81"
-        }
-      ]
+      "word": "Lingnan University"
     }
   ],
   "traditional": "嶺南",
   "jyutping": "ling5 naam4",
-  "cantonesePartOfSpeech": "name"
+  "note": "short for 嶺南大學 ling5 naam4 daai6 hok6",
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "r7ipphit",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212141"
+    },
+    {
+      "id": "m6usag09",
+      "corpus": "hkcancor",
+      "line": "85d5306654db7a81"
+    }
+  ]
 }

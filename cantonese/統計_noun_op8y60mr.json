@@ -1,36 +1,36 @@
 {
   "id": "op8y60mr",
   "partOfSpeech": "noun",
+  "meaning": "statistics, counted figures",
   "english": [
     {
       "id": "vldvnigl",
-      "word": "statistics",
-      "meaning": "statistics, counted figures",
-      "exampleSentences": [
-        {
-          "id": "qxrtxeh1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228080"
-        },
-        {
-          "id": "7avz0yzp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40847091"
-        },
-        {
-          "id": "ddspcbaz",
-          "corpus": "cantohok",
-          "line": "kagr8ars"
-        },
-        {
-          "id": "n4g12vcs",
-          "corpus": "cantohok",
-          "line": "rimdojx1"
-        }
-      ]
+      "word": "statistics"
     }
   ],
   "traditional": "統計",
   "jyutping": "tung2 gai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qxrtxeh1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228080"
+    },
+    {
+      "id": "7avz0yzp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40847091"
+    },
+    {
+      "id": "ddspcbaz",
+      "corpus": "cantohok",
+      "line": "kagr8ars"
+    },
+    {
+      "id": "n4g12vcs",
+      "corpus": "cantohok",
+      "line": "rimdojx1"
+    }
+  ]
 }

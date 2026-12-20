@@ -1,55 +1,51 @@
 {
   "id": "demfbgpf",
   "partOfSpeech": "noun",
+  "meaning": "rhythm or beat, as in music",
   "english": [
     {
       "id": "xzw2ht67",
-      "word": "rhythm",
-      "meaning": "rhythm or beat, as in music",
-      "note": "a sense of rhythm is [節奏感 zit3 zau3 gam2](pfa0oh31)",
-      "exampleSentences": [
-        {
-          "id": "u1kfb1nu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966998"
-        },
-        {
-          "id": "l1fotyox",
-          "corpus": "cantohok",
-          "line": "l1fotyox"
-        },
-        {
-          "id": "485mqm7t",
-          "corpus": "cantohok",
-          "line": "umlf9kg7"
-        },
-        {
-          "id": "uqwtws6h",
-          "corpus": "cantohok",
-          "line": "ul42zlts"
-        },
-        {
-          "id": "8yragz7g",
-          "corpus": "cantohok",
-          "line": "5ji34vxw"
-        }
-      ]
+      "word": "rhythm"
     },
     {
       "id": "cd5e8zmj",
-      "word": "beat",
-      "meaning": "rhythm or beat, as in music",
-      "note": "a sense of rhythm is [節奏感 zit3 zau3 gam2](pfa0oh31)",
-      "exampleSentences": [
-        {
-          "id": "9n0g8ynj",
-          "corpus": "cantohok",
-          "line": "9n0g8ynj"
-        }
-      ]
+      "word": "beat"
     }
   ],
   "traditional": "節奏",
   "jyutping": "zit3 zau3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a sense of rhythm is [節奏感 zit3 zau3 gam2](pfa0oh31)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "u1kfb1nu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966998"
+    },
+    {
+      "id": "l1fotyox",
+      "corpus": "cantohok",
+      "line": "l1fotyox"
+    },
+    {
+      "id": "485mqm7t",
+      "corpus": "cantohok",
+      "line": "umlf9kg7"
+    },
+    {
+      "id": "uqwtws6h",
+      "corpus": "cantohok",
+      "line": "ul42zlts"
+    },
+    {
+      "id": "8yragz7g",
+      "corpus": "cantohok",
+      "line": "5ji34vxw"
+    },
+    {
+      "id": "9n0g8ynj",
+      "corpus": "cantohok",
+      "line": "9n0g8ynj"
+    }
+  ]
 }

@@ -1,33 +1,31 @@
 {
   "id": "4soauqmt",
   "partOfSpeech": "adj",
+  "meaning": "lasting forever",
   "english": [
     {
       "id": "ioj2efjs",
-      "word": "eternal",
-      "meaning": "lasting forever",
-      "exampleSentences": [
-        {
-          "id": "3r0abajv",
-          "corpus": "cantohok",
-          "line": "3r0abajv"
-        },
-        {
-          "id": "qkjghofd",
-          "corpus": "cantohok",
-          "line": "qlw3ha5t"
-        }
-      ]
+      "word": "eternal"
     },
     {
       "id": "a6f9wktg",
-      "word": "timeless",
-      "meaning": "lasting forever",
-      "register": "written",
-      "exampleSentences": []
+      "word": "timeless"
     }
   ],
   "traditional": "永恆",
   "jyutping": "wing5 hang4",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "3r0abajv",
+      "corpus": "cantohok",
+      "line": "3r0abajv"
+    },
+    {
+      "id": "qkjghofd",
+      "corpus": "cantohok",
+      "line": "qlw3ha5t"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "pz33ovpx",
   "partOfSpeech": "verb",
+  "meaning": "cure an illness or injury",
   "english": [
     {
       "id": "1psno941",
-      "word": "cure",
-      "meaning": "cure an illness or injury",
-      "note": "[醫 ji1](9dkg2wrn) \"treat\" plus 好 hou2, so the treatment worked. For the sick person getting better, see: 好返 hou2 faan1",
-      "exampleSentences": [
-        {
-          "id": "ynqywh22",
-          "corpus": "cantohok",
-          "line": "ynqywh22"
-        }
-      ]
+      "word": "cure"
     },
     {
       "id": "cutth8ry",
-      "word": "heal",
-      "meaning": "cure an illness or injury",
-      "note": "[醫 ji1](9dkg2wrn) \"treat\" plus 好 hou2, so the treatment worked. For the sick person getting better, see: 好返 hou2 faan1",
-      "exampleSentences": [
-        {
-          "id": "dmdkngjd",
-          "corpus": "cantohok",
-          "line": "dmdkngjd"
-        }
-      ]
+      "word": "heal"
     }
   ],
   "traditional": "醫好",
   "jyutping": "ji1 hou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[醫 ji1](9dkg2wrn) \"treat\" plus 好 hou2, so the treatment worked. For the sick person getting better, see: 好返 hou2 faan1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ynqywh22",
+      "corpus": "cantohok",
+      "line": "ynqywh22"
+    },
+    {
+      "id": "dmdkngjd",
+      "corpus": "cantohok",
+      "line": "dmdkngjd"
+    }
+  ]
 }

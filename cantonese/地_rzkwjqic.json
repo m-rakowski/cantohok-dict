@@ -1,36 +1,36 @@
 {
   "id": "rzkwjqic",
   "partOfSpeech": null,
+  "meaning": "added to a repeated word to make an adverb, like English -ly",
   "english": [
     {
-      "word": null,
-      "meaning": "added to a repeated word to make an adverb, like English -ly",
-      "note": "Used as in 潺潺地, dribbling.",
-      "exampleSentences": [
-        {
-          "id": "1bxbiqfb",
-          "corpus": "hkcancor",
-          "line": "06fe1e07ecf82c88"
-        },
-        {
-          "id": "atitndrv",
-          "corpus": "hambaanglaang",
-          "line": "00157p#0006"
-        },
-        {
-          "id": "2ug4k8ul",
-          "corpus": "hambaanglaang",
-          "line": "00273#0009"
-        },
-        {
-          "id": "l8jngbfh",
-          "corpus": "tatoeba",
-          "line": "421976"
-        }
-      ]
+      "word": null
     }
   ],
   "traditional": "地",
   "jyutping": "dei2",
-  "cantonesePartOfSpeech": "suffix"
+  "note": "Used as in 潺潺地, dribbling.",
+  "cantonesePartOfSpeech": "suffix",
+  "exampleSentences": [
+    {
+      "id": "1bxbiqfb",
+      "corpus": "hkcancor",
+      "line": "06fe1e07ecf82c88"
+    },
+    {
+      "id": "atitndrv",
+      "corpus": "hambaanglaang",
+      "line": "00157p#0006"
+    },
+    {
+      "id": "2ug4k8ul",
+      "corpus": "hambaanglaang",
+      "line": "00273#0009"
+    },
+    {
+      "id": "l8jngbfh",
+      "corpus": "tatoeba",
+      "line": "421976"
+    }
+  ]
 }

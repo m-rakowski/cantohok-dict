@@ -1,58 +1,55 @@
 {
   "id": "t33zbnl3",
   "partOfSpeech": "verb",
+  "meaning": "to think over carefully and thoroughly",
   "english": [
     {
       "id": "9fug4thk",
-      "word": "ponder",
-      "meaning": "to think over carefully and thoroughly",
-      "exampleSentences": [
-        {
-          "id": "q3900d72",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300586"
-        },
-        {
-          "id": "xc7px9he",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39318906"
-        },
-        {
-          "id": "g1jqveej",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973640"
-        },
-        {
-          "id": "8awmzh38",
-          "corpus": "cantohok",
-          "line": "8awmzh38"
-        },
-        {
-          "id": "wiwkzuo2",
-          "corpus": "cantohok",
-          "line": "eb1yywsz"
-        },
-        {
-          "id": "tt0kyj3c",
-          "corpus": "cantohok",
-          "line": "w9aef3wx"
-        }
-      ]
+      "word": "ponder"
     },
     {
       "id": "8b1zli9t",
-      "word": "deliberate",
-      "meaning": "to think over carefully and thoroughly",
-      "exampleSentences": [
-        {
-          "id": "s2u92smn",
-          "corpus": "cantohok",
-          "line": "s2u92smn"
-        }
-      ]
+      "word": "deliberate"
     }
   ],
   "traditional": "諗清楚",
   "jyutping": "nam2 cing1 co2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "q3900d72",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300586"
+    },
+    {
+      "id": "xc7px9he",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39318906"
+    },
+    {
+      "id": "g1jqveej",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973640"
+    },
+    {
+      "id": "8awmzh38",
+      "corpus": "cantohok",
+      "line": "8awmzh38"
+    },
+    {
+      "id": "wiwkzuo2",
+      "corpus": "cantohok",
+      "line": "eb1yywsz"
+    },
+    {
+      "id": "tt0kyj3c",
+      "corpus": "cantohok",
+      "line": "w9aef3wx"
+    },
+    {
+      "id": "s2u92smn",
+      "corpus": "cantohok",
+      "line": "s2u92smn"
+    }
+  ]
 }

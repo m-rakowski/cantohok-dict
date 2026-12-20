@@ -1,50 +1,41 @@
 {
   "id": "e5w1hsng",
   "partOfSpeech": "adj",
+  "meaning": "making people feel uneasy",
   "english": [
     {
       "id": "zq1a7z8u",
-      "word": "disquieting",
-      "meaning": "making people feel uneasy",
-      "register": "written",
-      "note": "written and formal. A more spoken-style choice is [令人唔安樂 ling6 jan4 m4 on1 lok6](lwt10uyi)",
-      "exampleSentences": [
-        {
-          "id": "5y4ruts5",
-          "corpus": "cantohok",
-          "line": "5y4ruts5"
-        }
-      ]
+      "word": "disquieting"
     },
     {
       "id": "l8cytoae",
-      "word": "unsettling",
-      "meaning": "making people feel uneasy",
-      "register": "written",
-      "note": "written and formal. A more spoken-style choice is [令人唔安樂 ling6 jan4 m4 on1 lok6](lwt10uyi)",
-      "exampleSentences": [
-        {
-          "id": "65xc1gzz",
-          "corpus": "cantohok",
-          "line": "65xc1gzz"
-        }
-      ]
+      "word": "unsettling"
     },
     {
       "id": "a9nh1h8m",
-      "word": "unnerving",
-      "meaning": "making people feel uneasy",
-      "note": "written and formal. A more spoken-style choice is [令人唔安樂 ling6 jan4 m4 on1 lok6](lwt10uyi)",
-      "exampleSentences": [
-        {
-          "id": "1fkob3jw",
-          "corpus": "cantohok",
-          "line": "1fkob3jw"
-        }
-      ]
+      "word": "unnerving"
     }
   ],
   "traditional": "令人不安",
   "jyutping": "ling6 jan4 bat1 on1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "register": "written",
+  "note": "written and formal. A more spoken-style choice is [令人唔安樂 ling6 jan4 m4 on1 lok6](lwt10uyi)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "5y4ruts5",
+      "corpus": "cantohok",
+      "line": "5y4ruts5"
+    },
+    {
+      "id": "65xc1gzz",
+      "corpus": "cantohok",
+      "line": "65xc1gzz"
+    },
+    {
+      "id": "1fkob3jw",
+      "corpus": "cantohok",
+      "line": "1fkob3jw"
+    }
+  ]
 }

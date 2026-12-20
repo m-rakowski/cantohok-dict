@@ -1,37 +1,37 @@
 {
   "id": "vhc6t34r",
   "partOfSpeech": "verb",
+  "meaning": "to like one thing more",
   "english": [
     {
       "id": "mpv0a5qo",
-      "word": "prefer",
-      "meaning": "to like one thing more",
-      "note": "to name both things, as in \"prefer A to B\", use [鍾意…多過 zung1 ji3 … do1 gwo3](z4d0y1sj)",
-      "exampleSentences": [
-        {
-          "id": "1h88n8lc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800244"
-        },
-        {
-          "id": "qkffc3sk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925487"
-        },
-        {
-          "id": "29sljpip",
-          "corpus": "cantohok",
-          "line": "29sljpip"
-        },
-        {
-          "id": "72xl1avm",
-          "corpus": "cantohok",
-          "line": "7hurwrhe"
-        }
-      ]
+      "word": "prefer"
     }
   ],
   "traditional": "比較鍾意",
   "jyutping": "bei2 gaau3 zung1 ji3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "to name both things, as in \"prefer A to B\", use [鍾意…多過 zung1 ji3 … do1 gwo3](z4d0y1sj)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1h88n8lc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800244"
+    },
+    {
+      "id": "qkffc3sk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925487"
+    },
+    {
+      "id": "29sljpip",
+      "corpus": "cantohok",
+      "line": "29sljpip"
+    },
+    {
+      "id": "72xl1avm",
+      "corpus": "cantohok",
+      "line": "7hurwrhe"
+    }
+  ]
 }

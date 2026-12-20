@@ -1,42 +1,37 @@
 {
   "id": "b8sykxsv",
   "partOfSpeech": "verb",
+  "meaning": "shut up; get lost",
   "english": [
     {
       "id": "3x9mqnr1",
-      "word": "shut up",
-      "meaning": "shut up; get lost",
-      "register": "slang",
-      "note": "rude slang, like \"piss off\": do not use it with strangers. 收皮啦你 sau1 pei4 laa1 nei5 \"oh, shut up!\"",
-      "exampleSentences": [
-        {
-          "id": "owqxxdr0",
-          "corpus": "tatoeba",
-          "line": "8891963"
-        }
-      ]
+      "word": "shut up"
     },
     {
       "id": "v4y7ap27",
-      "word": "go away",
-      "meaning": "shut up; get lost",
-      "register": "slang",
-      "note": "rude slang, like \"piss off\": do not use it with strangers. 收皮啦你 sau1 pei4 laa1 nei5 \"oh, shut up!\"",
-      "exampleSentences": [
-        {
-          "id": "1lnbodok",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140759"
-        },
-        {
-          "id": "hv64y603",
-          "corpus": "cantohok",
-          "line": "hv64y603"
-        }
-      ]
+      "word": "go away"
     }
   ],
   "traditional": "收皮",
   "jyutping": "sau1 pei4",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "rude slang, like \"piss off\": do not use it with strangers. 收皮啦你 sau1 pei4 laa1 nei5 \"oh, shut up!\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "owqxxdr0",
+      "corpus": "tatoeba",
+      "line": "8891963"
+    },
+    {
+      "id": "1lnbodok",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140759"
+    },
+    {
+      "id": "hv64y603",
+      "corpus": "cantohok",
+      "line": "hv64y603"
+    }
+  ]
 }

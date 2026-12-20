@@ -1,48 +1,45 @@
 {
   "id": "zwnzseq4",
   "partOfSpeech": "noun",
+  "meaning": "sudden violent attack",
   "english": [
     {
       "id": "yyfholcn",
-      "word": "assault",
-      "meaning": "sudden violent attack",
-      "exampleSentences": [
-        {
-          "id": "q4f4ddi3",
-          "corpus": "cantohok",
-          "line": "q4f4ddi3"
-        }
-      ]
+      "word": "assault"
     },
     {
       "id": "bm1hjmcx",
-      "word": "attack",
-      "meaning": "sudden violent attack",
-      "exampleSentences": [
-        {
-          "id": "mtv1r7mz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998899"
-        },
-        {
-          "id": "t9aqpesp",
-          "corpus": "cantohok",
-          "line": "t9aqpesp"
-        },
-        {
-          "id": "h3394izf",
-          "corpus": "cantohok",
-          "line": "ons917pj"
-        },
-        {
-          "id": "6efmcc8k",
-          "corpus": "cantohok",
-          "line": "6efmcc8k"
-        }
-      ]
+      "word": "attack"
     }
   ],
   "traditional": "襲擊",
   "jyutping": "zaap6 gik1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "q4f4ddi3",
+      "corpus": "cantohok",
+      "line": "q4f4ddi3"
+    },
+    {
+      "id": "mtv1r7mz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998899"
+    },
+    {
+      "id": "t9aqpesp",
+      "corpus": "cantohok",
+      "line": "t9aqpesp"
+    },
+    {
+      "id": "h3394izf",
+      "corpus": "cantohok",
+      "line": "ons917pj"
+    },
+    {
+      "id": "6efmcc8k",
+      "corpus": "cantohok",
+      "line": "6efmcc8k"
+    }
+  ]
 }

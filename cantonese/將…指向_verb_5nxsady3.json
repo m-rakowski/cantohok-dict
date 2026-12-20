@@ -1,27 +1,27 @@
 {
   "id": "5nxsady3",
   "partOfSpeech": "verb",
+  "meaning": "to point something at a target",
   "english": [
     {
       "id": "3gkdad7p",
-      "word": "aim at",
-      "meaning": "to point something at a target",
-      "note": "the thing you aim goes between [將 zoeng1](r0y44vmm) and [指向 zi2 hoeng3](qjp3btwf), and the target goes after",
-      "exampleSentences": [
-        {
-          "id": "nuuineua",
-          "corpus": "cantohok",
-          "line": "nuuineua"
-        },
-        {
-          "id": "jzqhtigu",
-          "corpus": "cantohok",
-          "line": "7ss7fk16"
-        }
-      ]
+      "word": "aim at"
     }
   ],
   "traditional": "將…指向",
   "jyutping": "zoeng1 … zi2 hoeng3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing you aim goes between [將 zoeng1](r0y44vmm) and [指向 zi2 hoeng3](qjp3btwf), and the target goes after",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "nuuineua",
+      "corpus": "cantohok",
+      "line": "nuuineua"
+    },
+    {
+      "id": "jzqhtigu",
+      "corpus": "cantohok",
+      "line": "7ss7fk16"
+    }
+  ]
 }

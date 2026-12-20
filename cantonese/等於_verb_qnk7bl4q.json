@@ -1,70 +1,66 @@
 {
   "id": "qnk7bl4q",
   "partOfSpeech": "verb",
+  "meaning": "to be the same as in value or effect",
   "english": [
     {
       "id": "xxhy8b7y",
-      "word": "equal",
-      "meaning": "to be the same as in value or effect",
-      "note": "for sums: 一加一等於二 jat1 gaa1 jat1 dang2 jyu1 ji6 \"one plus one equals two\". 唔等於 m4 dang2 jyu1 is like \"doesn't mean\", eg. being able to do something doesn't mean you should.",
-      "exampleSentences": [
-        {
-          "id": "3w441akr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35062272"
-        },
-        {
-          "id": "0t5huekv",
-          "corpus": "cantohok",
-          "line": "dphyr0ca"
-        },
-        {
-          "id": "1r7fcztc",
-          "corpus": "cantohok",
-          "line": "4wa7i4ye"
-        },
-        {
-          "id": "yeuj5qcq",
-          "corpus": "cantohok",
-          "line": "z63b9l90"
-        },
-        {
-          "id": "mdgsijq4",
-          "corpus": "cantohok",
-          "line": "rc6zgwt9"
-        },
-        {
-          "id": "3zie164o",
-          "corpus": "cantohok",
-          "line": "3zie164o"
-        },
-        {
-          "id": "7meuzxkx",
-          "corpus": "cantohok",
-          "line": "l5hdes29"
-        }
-      ]
+      "word": "equal"
     },
     {
       "id": "8o304q9k",
-      "word": "be equivalent to",
-      "meaning": "to be the same as in value or effect",
-      "note": "for sums: 一加一等於二 jat1 gaa1 jat1 dang2 jyu1 ji6 \"one plus one equals two\". 唔等於 m4 dang2 jyu1 is like \"doesn't mean\", eg. being able to do something doesn't mean you should.",
-      "exampleSentences": [
-        {
-          "id": "vv7myz0x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219814"
-        },
-        {
-          "id": "mn4aevgb",
-          "corpus": "tatoeba",
-          "line": "7999922"
-        }
-      ]
+      "word": "be equivalent to"
     }
   ],
   "traditional": "等於",
   "jyutping": "dang2 jyu1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for sums: 一加一等於二 jat1 gaa1 jat1 dang2 jyu1 ji6 \"one plus one equals two\". 唔等於 m4 dang2 jyu1 is like \"doesn't mean\", eg. being able to do something doesn't mean you should.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3w441akr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35062272"
+    },
+    {
+      "id": "0t5huekv",
+      "corpus": "cantohok",
+      "line": "dphyr0ca"
+    },
+    {
+      "id": "1r7fcztc",
+      "corpus": "cantohok",
+      "line": "4wa7i4ye"
+    },
+    {
+      "id": "yeuj5qcq",
+      "corpus": "cantohok",
+      "line": "z63b9l90"
+    },
+    {
+      "id": "mdgsijq4",
+      "corpus": "cantohok",
+      "line": "rc6zgwt9"
+    },
+    {
+      "id": "3zie164o",
+      "corpus": "cantohok",
+      "line": "3zie164o"
+    },
+    {
+      "id": "7meuzxkx",
+      "corpus": "cantohok",
+      "line": "l5hdes29"
+    },
+    {
+      "id": "vv7myz0x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219814"
+    },
+    {
+      "id": "mn4aevgb",
+      "corpus": "tatoeba",
+      "line": "7999922"
+    }
+  ]
 }

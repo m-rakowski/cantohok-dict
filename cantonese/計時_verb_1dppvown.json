@@ -1,31 +1,31 @@
 {
   "id": "1dppvown",
   "partOfSpeech": "verb",
+  "meaning": "to measure how long something takes",
   "english": [
     {
       "id": "vx772wyq",
-      "word": "time",
-      "meaning": "to measure how long something takes",
-      "exampleSentences": [
-        {
-          "id": "nzwtia5i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925366"
-        },
-        {
-          "id": "dh9cxjmp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32386581"
-        },
-        {
-          "id": "ntjey5vl",
-          "corpus": "cantohok",
-          "line": "ntjey5vl"
-        }
-      ]
+      "word": "time"
     }
   ],
   "traditional": "計時",
   "jyutping": "gai3 si4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nzwtia5i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925366"
+    },
+    {
+      "id": "dh9cxjmp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32386581"
+    },
+    {
+      "id": "ntjey5vl",
+      "corpus": "cantohok",
+      "line": "ntjey5vl"
+    }
+  ]
 }

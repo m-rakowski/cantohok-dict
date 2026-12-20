@@ -1,75 +1,71 @@
 {
   "id": "p01mgiri",
   "partOfSpeech": "adv",
+  "meaning": "by oneself, without company",
   "english": [
     {
       "id": "jegnqop5",
-      "word": "solo",
-      "meaning": "by oneself, without company",
-      "note": "can go before the verb: 一個人去 jat1 go3 jan4 heoi3 \"go alone\". Also said with 自己 in front: 自己一個人 zi6 gei2 jat1 go3 jan4 \"all by oneself\"",
-      "exampleSentences": [
-        {
-          "id": "t3lzivwo",
-          "corpus": "tatoeba",
-          "line": "1132196"
-        },
-        {
-          "id": "tzstr38r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39121062"
-        },
-        {
-          "id": "cux3ema0",
-          "corpus": "tatoeba",
-          "line": "6103513"
-        },
-        {
-          "id": "60px2oqp",
-          "corpus": "cantohok",
-          "line": "60px2oqp"
-        },
-        {
-          "id": "puyd0ntw",
-          "corpus": "cantohok",
-          "line": "bhp87bwi"
-        },
-        {
-          "id": "ssntjzb0",
-          "corpus": "cantohok",
-          "line": "fq8azhsg"
-        },
-        {
-          "id": "uxo6mfep",
-          "corpus": "cantohok",
-          "line": "dba6ylak"
-        }
-      ]
+      "word": "solo"
     },
     {
       "id": "8m2e18h2",
-      "word": "alone",
-      "meaning": "by oneself, without company",
-      "note": "can go before the verb: 一個人去 jat1 go3 jan4 heoi3 \"go alone\". Also said with 自己 in front: 自己一個人 zi6 gei2 jat1 go3 jan4 \"all by oneself\"",
-      "exampleSentences": [
-        {
-          "id": "ca0894x8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948667"
-        },
-        {
-          "id": "5028aok6",
-          "corpus": "tatoeba",
-          "line": "395071"
-        },
-        {
-          "id": "1filr50z",
-          "corpus": "cantohok",
-          "line": "a6d91d9u"
-        }
-      ]
+      "word": "alone"
     }
   ],
   "traditional": "一個人",
   "jyutping": "jat1 go3 jan4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "can go before the verb: 一個人去 jat1 go3 jan4 heoi3 \"go alone\". Also said with 自己 in front: 自己一個人 zi6 gei2 jat1 go3 jan4 \"all by oneself\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "t3lzivwo",
+      "corpus": "tatoeba",
+      "line": "1132196"
+    },
+    {
+      "id": "tzstr38r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39121062"
+    },
+    {
+      "id": "cux3ema0",
+      "corpus": "tatoeba",
+      "line": "6103513"
+    },
+    {
+      "id": "60px2oqp",
+      "corpus": "cantohok",
+      "line": "60px2oqp"
+    },
+    {
+      "id": "puyd0ntw",
+      "corpus": "cantohok",
+      "line": "bhp87bwi"
+    },
+    {
+      "id": "ssntjzb0",
+      "corpus": "cantohok",
+      "line": "fq8azhsg"
+    },
+    {
+      "id": "uxo6mfep",
+      "corpus": "cantohok",
+      "line": "dba6ylak"
+    },
+    {
+      "id": "ca0894x8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948667"
+    },
+    {
+      "id": "5028aok6",
+      "corpus": "tatoeba",
+      "line": "395071"
+    },
+    {
+      "id": "1filr50z",
+      "corpus": "cantohok",
+      "line": "a6d91d9u"
+    }
+  ]
 }

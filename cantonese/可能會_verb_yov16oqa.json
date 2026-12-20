@@ -1,67 +1,67 @@
 {
   "id": "yov16oqa",
   "partOfSpeech": "verb",
+  "meaning": "may possibly do or happen",
   "english": [
     {
       "id": "w8ckggzy",
-      "word": "might",
-      "meaning": "may possibly do or happen",
-      "note": "goes before the verb: 佢可能會嚟 keoi5 ho2 nang4 wui5 lai4 \"he may come\"",
-      "exampleSentences": [
-        {
-          "id": "2k2upbbg",
-          "corpus": "tatoeba",
-          "line": "1572649"
-        },
-        {
-          "id": "6dia9ocq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39319593"
-        },
-        {
-          "id": "f6wqk4vk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924901"
-        },
-        {
-          "id": "3bkqs71b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32327298"
-        },
-        {
-          "id": "m07zeyls",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155517"
-        },
-        {
-          "id": "oxf3rmp4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39125413"
-        },
-        {
-          "id": "mygo171v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564860"
-        },
-        {
-          "id": "wgygqar7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504947"
-        },
-        {
-          "id": "vngleaux",
-          "corpus": "cantohok",
-          "line": "vngleaux"
-        },
-        {
-          "id": "fr7joa82",
-          "corpus": "cantohok",
-          "line": "u4d0uvga"
-        }
-      ]
+      "word": "might"
     }
   ],
   "traditional": "可能會",
   "jyutping": "ho2 nang4 wui5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb: 佢可能會嚟 keoi5 ho2 nang4 wui5 lai4 \"he may come\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "2k2upbbg",
+      "corpus": "tatoeba",
+      "line": "1572649"
+    },
+    {
+      "id": "6dia9ocq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39319593"
+    },
+    {
+      "id": "f6wqk4vk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924901"
+    },
+    {
+      "id": "3bkqs71b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32327298"
+    },
+    {
+      "id": "m07zeyls",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155517"
+    },
+    {
+      "id": "oxf3rmp4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39125413"
+    },
+    {
+      "id": "mygo171v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564860"
+    },
+    {
+      "id": "wgygqar7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504947"
+    },
+    {
+      "id": "vngleaux",
+      "corpus": "cantohok",
+      "line": "vngleaux"
+    },
+    {
+      "id": "fr7joa82",
+      "corpus": "cantohok",
+      "line": "u4d0uvga"
+    }
+  ]
 }

@@ -1,75 +1,71 @@
 {
   "id": "d5d271es",
   "partOfSpeech": "conj",
+  "meaning": "although … (still)",
   "english": [
     {
       "id": "7mlw7jsr",
-      "word": "though",
-      "meaning": "although … (still)",
-      "note": "comes in two halves: 雖然 seoi1 jin4 in the first part, 但係 daan6 hai6 starting the second. Careful: unlike English, keep the \"but\". The subject can go before 雖然: 佢雖然年輕，但係好有經驗 keoi5 seoi1 jin4 nin4 hing1, daan6 hai6 hou2 jau5 ging1 jim6 \"although young, he is very experienced\"",
-      "exampleSentences": [
-        {
-          "id": "wle3e6c5",
-          "corpus": "cantohok",
-          "line": "wle3e6c5"
-        },
-        {
-          "id": "hqg15lny",
-          "corpus": "tatoeba",
-          "line": "1902783"
-        },
-        {
-          "id": "pq1tf4qu",
-          "corpus": "cantohok",
-          "line": "oa385j42"
-        },
-        {
-          "id": "tj8asdg6",
-          "corpus": "hambaanglaang",
-          "line": "00009#0001"
-        }
-      ]
+      "word": "though"
     },
     {
       "id": "gkxtntlq",
-      "word": "although",
-      "meaning": "although … (still)",
-      "note": "comes in two halves: 雖然 seoi1 jin4 in the first part, 但係 daan6 hai6 starting the second. Careful: unlike English, keep the \"but\". The subject can go before 雖然: 佢雖然年輕，但係好有經驗 keoi5 seoi1 jin4 nin4 hing1, daan6 hai6 hou2 jau5 ging1 jim6 \"although young, he is very experienced\"",
-      "exampleSentences": [
-        {
-          "id": "o43ysppu",
-          "corpus": "cantohok",
-          "line": "o43ysppu"
-        },
-        {
-          "id": "de3jys0s",
-          "corpus": "cantohok",
-          "line": "2e8eis3r"
-        },
-        {
-          "id": "2likfjqe",
-          "corpus": "tatoeba",
-          "line": "433904"
-        },
-        {
-          "id": "tps5lbh6",
-          "corpus": "cantohok",
-          "line": "i2tkzhls"
-        },
-        {
-          "id": "1dc6wg3e",
-          "corpus": "tatoeba",
-          "line": "428638"
-        },
-        {
-          "id": "3xl600lz",
-          "corpus": "cantohok",
-          "line": "ysjrhyob"
-        }
-      ]
+      "word": "although"
     }
   ],
   "traditional": "雖然…但係",
   "jyutping": "seoi1 jin4 … daan6 hai6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "comes in two halves: 雖然 seoi1 jin4 in the first part, 但係 daan6 hai6 starting the second. Careful: unlike English, keep the \"but\". The subject can go before 雖然: 佢雖然年輕，但係好有經驗 keoi5 seoi1 jin4 nin4 hing1, daan6 hai6 hou2 jau5 ging1 jim6 \"although young, he is very experienced\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "wle3e6c5",
+      "corpus": "cantohok",
+      "line": "wle3e6c5"
+    },
+    {
+      "id": "hqg15lny",
+      "corpus": "tatoeba",
+      "line": "1902783"
+    },
+    {
+      "id": "pq1tf4qu",
+      "corpus": "cantohok",
+      "line": "oa385j42"
+    },
+    {
+      "id": "tj8asdg6",
+      "corpus": "hambaanglaang",
+      "line": "00009#0001"
+    },
+    {
+      "id": "o43ysppu",
+      "corpus": "cantohok",
+      "line": "o43ysppu"
+    },
+    {
+      "id": "de3jys0s",
+      "corpus": "cantohok",
+      "line": "2e8eis3r"
+    },
+    {
+      "id": "2likfjqe",
+      "corpus": "tatoeba",
+      "line": "433904"
+    },
+    {
+      "id": "tps5lbh6",
+      "corpus": "cantohok",
+      "line": "i2tkzhls"
+    },
+    {
+      "id": "1dc6wg3e",
+      "corpus": "tatoeba",
+      "line": "428638"
+    },
+    {
+      "id": "3xl600lz",
+      "corpus": "cantohok",
+      "line": "ysjrhyob"
+    }
+  ]
 }

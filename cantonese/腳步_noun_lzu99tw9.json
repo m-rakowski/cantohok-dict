@@ -1,40 +1,36 @@
 {
   "id": "lzu99tw9",
   "partOfSpeech": "noun",
+  "meaning": "footstep; pace of walking",
   "english": [
     {
       "id": "22dvhe5d",
-      "word": "tread",
-      "meaning": "footstep; pace of walking",
-      "note": "the sound of footsteps is 腳步聲 goek3 bou6 sing1",
-      "exampleSentences": [
-        {
-          "id": "4wrjnqoh",
-          "corpus": "hambaanglaang",
-          "line": "00157p#0036"
-        },
-        {
-          "id": "efk1f98w",
-          "corpus": "cantohok",
-          "line": "efk1f98w"
-        }
-      ]
+      "word": "tread"
     },
     {
       "id": "tn07btpa",
-      "word": "pace",
-      "meaning": "footstep; pace of walking",
-      "note": "the sound of footsteps is 腳步聲 goek3 bou6 sing1",
-      "exampleSentences": [
-        {
-          "id": "junqe5cp",
-          "corpus": "cantohok",
-          "line": "junqe5cp"
-        }
-      ]
+      "word": "pace"
     }
   ],
   "traditional": "腳步",
   "jyutping": "goek3 bou6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the sound of footsteps is 腳步聲 goek3 bou6 sing1",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4wrjnqoh",
+      "corpus": "hambaanglaang",
+      "line": "00157p#0036"
+    },
+    {
+      "id": "efk1f98w",
+      "corpus": "cantohok",
+      "line": "efk1f98w"
+    },
+    {
+      "id": "junqe5cp",
+      "corpus": "cantohok",
+      "line": "junqe5cp"
+    }
+  ]
 }

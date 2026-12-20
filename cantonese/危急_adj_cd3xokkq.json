@@ -1,38 +1,35 @@
 {
   "id": "cd3xokkq",
   "partOfSpeech": "adj",
+  "meaning": "urgently serious, in immediate danger",
   "english": [
     {
       "id": "ndrrnkf1",
-      "word": "acute",
-      "meaning": "urgently serious, in immediate danger",
-      "exampleSentences": [
-        {
-          "id": "l1aq9hjv",
-          "corpus": "cantohok",
-          "line": "l1aq9hjv"
-        },
-        {
-          "id": "i6bce4f2",
-          "corpus": "cantohok",
-          "line": "jknf8z9i"
-        }
-      ]
+      "word": "acute"
     },
     {
       "id": "t7ixq2eu",
-      "word": "critical",
-      "meaning": "urgently serious, in immediate danger",
-      "exampleSentences": [
-        {
-          "id": "tkg5kzno",
-          "corpus": "tatoeba",
-          "line": "1692133"
-        }
-      ]
+      "word": "critical"
     }
   ],
   "traditional": "危急",
   "jyutping": "ngai4 gap1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "l1aq9hjv",
+      "corpus": "cantohok",
+      "line": "l1aq9hjv"
+    },
+    {
+      "id": "i6bce4f2",
+      "corpus": "cantohok",
+      "line": "jknf8z9i"
+    },
+    {
+      "id": "tkg5kzno",
+      "corpus": "tatoeba",
+      "line": "1692133"
+    }
+  ]
 }

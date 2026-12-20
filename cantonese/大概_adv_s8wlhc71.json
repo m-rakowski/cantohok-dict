@@ -1,68 +1,60 @@
 {
   "id": "s8wlhc71",
   "partOfSpeech": "adv",
+  "meaning": "as a rough estimate",
   "english": [
     {
       "id": "x5jyfznr",
-      "word": "roughly",
-      "meaning": "as a rough estimate",
-      "note": "goes before the number, amount or time you are estimating. 左右 zo2 jau6 also means \"about\" but goes after the number",
-      "exampleSentences": [
-        {
-          "id": "a7oexld1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31284029"
-        },
-        {
-          "id": "ou5w18w6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31714071"
-        },
-        {
-          "id": "g9m7iola",
-          "corpus": "cantohok",
-          "line": "g9m7iola"
-        },
-        {
-          "id": "1p8a5jz5",
-          "corpus": "cantohok",
-          "line": "u03wufnc"
-        },
-        {
-          "id": "fpx5lpd4",
-          "corpus": "cantohok",
-          "line": "y64ll6m2"
-        }
-      ]
+      "word": "roughly"
     },
     {
       "id": "g1ixzoey",
-      "word": "about",
-      "meaning": "as a rough estimate",
-      "note": "goes before the number, amount or time you are estimating. 左右 zo2 jau6 also means \"about\" but goes after the number",
-      "exampleSentences": [
-        {
-          "id": "sxngshou",
-          "corpus": "cantohok",
-          "line": "sxngshou"
-        }
-      ]
+      "word": "about"
     },
     {
       "id": "crl7b0k6",
-      "word": "approximately",
-      "meaning": "as a rough estimate",
-      "note": "goes before the number, amount or time you are estimating. 左右 zo2 jau6 also means \"about\" but goes after the number",
-      "exampleSentences": [
-        {
-          "id": "ej4ij2y1",
-          "corpus": "cantohok",
-          "line": "ej4ij2y1"
-        }
-      ]
+      "word": "approximately"
     }
   ],
   "traditional": "大概",
   "jyutping": "daai6 koi3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the number, amount or time you are estimating. 左右 zo2 jau6 also means \"about\" but goes after the number",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "a7oexld1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31284029"
+    },
+    {
+      "id": "ou5w18w6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31714071"
+    },
+    {
+      "id": "g9m7iola",
+      "corpus": "cantohok",
+      "line": "g9m7iola"
+    },
+    {
+      "id": "1p8a5jz5",
+      "corpus": "cantohok",
+      "line": "u03wufnc"
+    },
+    {
+      "id": "fpx5lpd4",
+      "corpus": "cantohok",
+      "line": "y64ll6m2"
+    },
+    {
+      "id": "sxngshou",
+      "corpus": "cantohok",
+      "line": "sxngshou"
+    },
+    {
+      "id": "ej4ij2y1",
+      "corpus": "cantohok",
+      "line": "ej4ij2y1"
+    }
+  ]
 }

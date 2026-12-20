@@ -1,26 +1,26 @@
 {
   "id": "a1ctfti3",
   "partOfSpeech": "noun",
+  "meaning": "small printed card",
   "english": [
     {
       "id": "y5hixcdv",
-      "word": "card",
-      "meaning": "small printed card",
-      "exampleSentences": [
-        {
-          "id": "simcuni8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37579569"
-        },
-        {
-          "id": "s3pa7kvq",
-          "corpus": "cantohok",
-          "line": "s3pa7kvq"
-        }
-      ]
+      "word": "card"
     }
   ],
   "traditional": "卡片",
   "jyutping": "kaat1 pin2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "simcuni8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37579569"
+    },
+    {
+      "id": "s3pa7kvq",
+      "corpus": "cantohok",
+      "line": "s3pa7kvq"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "k0e3ke4b",
   "partOfSpeech": "noun",
+  "meaning": "thread or thin string",
   "english": [
     {
       "id": "x3vjyjgu",
-      "word": "thread",
-      "meaning": "thread or thin string",
-      "note": "also for the strings of an instrument: 結他線 git3 taa1 sin3 \"guitar strings\". Thicker string is [繩 sing2](nxvernvi).",
-      "exampleSentences": [
-        {
-          "id": "az98g28s",
-          "corpus": "cantohok",
-          "line": "az98g28s"
-        },
-        {
-          "id": "w593y8g9",
-          "corpus": "cantohok",
-          "line": "obrup22t"
-        },
-        {
-          "id": "5ltkm6os",
-          "corpus": "cantohok",
-          "line": "zva4mr7w"
-        },
-        {
-          "id": "551ouo3j",
-          "corpus": "cantohok",
-          "line": "fcd5sks2"
-        },
-        {
-          "id": "19ds5fza",
-          "corpus": "cantohok",
-          "line": "v9t9kla7"
-        }
-      ]
+      "word": "thread"
     },
     {
       "id": "17dx03wi",
-      "word": "string",
-      "meaning": "thread or thin string",
-      "note": "also for the strings of an instrument: 結他線 git3 taa1 sin3 \"guitar strings\". Thicker string is [繩 sing2](nxvernvi).",
-      "exampleSentences": [
-        {
-          "id": "g4gexenj",
-          "corpus": "cantohok",
-          "line": "g4gexenj"
-        },
-        {
-          "id": "t5xd63gg",
-          "corpus": "tatoeba",
-          "line": "6487521"
-        }
-      ]
+      "word": "string"
     }
   ],
   "traditional": "線",
   "jyutping": "sin3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also for the strings of an instrument: 結他線 git3 taa1 sin3 \"guitar strings\". Thicker string is [繩 sing2](nxvernvi).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "az98g28s",
+      "corpus": "cantohok",
+      "line": "az98g28s"
+    },
+    {
+      "id": "w593y8g9",
+      "corpus": "cantohok",
+      "line": "obrup22t"
+    },
+    {
+      "id": "5ltkm6os",
+      "corpus": "cantohok",
+      "line": "zva4mr7w"
+    },
+    {
+      "id": "551ouo3j",
+      "corpus": "cantohok",
+      "line": "fcd5sks2"
+    },
+    {
+      "id": "19ds5fza",
+      "corpus": "cantohok",
+      "line": "v9t9kla7"
+    },
+    {
+      "id": "g4gexenj",
+      "corpus": "cantohok",
+      "line": "g4gexenj"
+    },
+    {
+      "id": "t5xd63gg",
+      "corpus": "tatoeba",
+      "line": "6487521"
+    }
+  ]
 }

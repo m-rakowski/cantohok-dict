@@ -1,60 +1,56 @@
 {
   "id": "b5onvsra",
   "partOfSpeech": "adj",
+  "meaning": "special, not ordinary",
   "english": [
     {
       "id": "mpqwai47",
-      "word": "special",
-      "meaning": "special, not ordinary",
-      "note": "eg. 好特別 hou2 dak6 bit6 \"very special\", 特別場合 dak6 bit6 coeng4 hap6 \"special occasion\". [特別係 dak6 bit6 hai6](nbcxd52x) means \"especially\"",
-      "exampleSentences": [
-        {
-          "id": "euqdj9hx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38911058"
-        },
-        {
-          "id": "crm78ioo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865706"
-        },
-        {
-          "id": "tikwe2fh",
-          "corpus": "cantohok",
-          "line": "tikwe2fh"
-        },
-        {
-          "id": "emn3idjf",
-          "corpus": "cantohok",
-          "line": "2ik5kywx"
-        },
-        {
-          "id": "zw0zifu1",
-          "corpus": "cantohok",
-          "line": "u3bocdic"
-        },
-        {
-          "id": "hught5cs",
-          "corpus": "tatoeba",
-          "line": "5729998"
-        }
-      ]
+      "word": "special"
     },
     {
       "id": "aj1y3gby",
-      "word": "unusual",
-      "meaning": "special, not ordinary",
-      "note": "eg. 好特別 hou2 dak6 bit6 \"very special\", 特別場合 dak6 bit6 coeng4 hap6 \"special occasion\". [特別係 dak6 bit6 hai6](nbcxd52x) means \"especially\"",
-      "exampleSentences": [
-        {
-          "id": "tz4pw3q7",
-          "corpus": "cantohok",
-          "line": "tz4pw3q7"
-        }
-      ]
+      "word": "unusual"
     }
   ],
   "traditional": "特別",
   "jyutping": "dak6 bit6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 好特別 hou2 dak6 bit6 \"very special\", 特別場合 dak6 bit6 coeng4 hap6 \"special occasion\". [特別係 dak6 bit6 hai6](nbcxd52x) means \"especially\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "euqdj9hx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38911058"
+    },
+    {
+      "id": "crm78ioo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865706"
+    },
+    {
+      "id": "tikwe2fh",
+      "corpus": "cantohok",
+      "line": "tikwe2fh"
+    },
+    {
+      "id": "emn3idjf",
+      "corpus": "cantohok",
+      "line": "2ik5kywx"
+    },
+    {
+      "id": "zw0zifu1",
+      "corpus": "cantohok",
+      "line": "u3bocdic"
+    },
+    {
+      "id": "hught5cs",
+      "corpus": "tatoeba",
+      "line": "5729998"
+    },
+    {
+      "id": "tz4pw3q7",
+      "corpus": "cantohok",
+      "line": "tz4pw3q7"
+    }
+  ]
 }

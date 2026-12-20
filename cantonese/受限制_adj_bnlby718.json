@@ -1,31 +1,31 @@
 {
   "id": "bnlby718",
   "partOfSpeech": "adj",
+  "meaning": "restricted, kept within limits",
   "english": [
     {
       "id": "p3v816fc",
-      "word": "constrained",
-      "meaning": "restricted, kept within limits",
-      "exampleSentences": [
-        {
-          "id": "c9ypo6a6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111200"
-        },
-        {
-          "id": "tu82nt95",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39230145"
-        },
-        {
-          "id": "ksjvvib7",
-          "corpus": "cantohok",
-          "line": "ksjvvib7"
-        }
-      ]
+      "word": "constrained"
     }
   ],
   "traditional": "受限制",
   "jyutping": "sau6 haan6 zai3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "c9ypo6a6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111200"
+    },
+    {
+      "id": "tu82nt95",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39230145"
+    },
+    {
+      "id": "ksjvvib7",
+      "corpus": "cantohok",
+      "line": "ksjvvib7"
+    }
+  ]
 }

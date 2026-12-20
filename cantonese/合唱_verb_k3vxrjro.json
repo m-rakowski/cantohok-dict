@@ -1,27 +1,27 @@
 {
   "id": "k3vxrjro",
   "partOfSpeech": "verb",
+  "meaning": "to sing as a group, in chorus",
   "english": [
     {
       "id": "umcj1hsk",
-      "word": "sing together",
-      "meaning": "to sing as a group, in chorus",
-      "note": "a choir is a [合唱團 hap6 coeng3 tyun4](ignvmhfo)",
-      "exampleSentences": [
-        {
-          "id": "kac06ybg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041233"
-        },
-        {
-          "id": "rek6zsre",
-          "corpus": "hkcancor",
-          "line": "f12168405d3304ea"
-        }
-      ]
+      "word": "sing together"
     }
   ],
   "traditional": "合唱",
   "jyutping": "hap6 coeng3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a choir is a [合唱團 hap6 coeng3 tyun4](ignvmhfo)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kac06ybg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041233"
+    },
+    {
+      "id": "rek6zsre",
+      "corpus": "hkcancor",
+      "line": "f12168405d3304ea"
+    }
+  ]
 }

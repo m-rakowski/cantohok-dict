@@ -1,40 +1,36 @@
 {
   "id": "x43cet3h",
   "partOfSpeech": "adj",
+  "meaning": "having good luck",
   "english": [
     {
       "id": "z88kb190",
-      "word": "fortunate",
-      "meaning": "having good luck",
-      "note": "in everyday speech, [好彩 hou2 coi2](azv2mr9r) is very common for \"lucky\"",
-      "exampleSentences": [
-        {
-          "id": "b156px7g",
-          "corpus": "cantohok",
-          "line": "b156px7g"
-        }
-      ]
+      "word": "fortunate"
     },
     {
       "id": "vc1lrlnl",
-      "word": "lucky",
-      "meaning": "having good luck",
-      "note": "in everyday speech, [好彩 hou2 coi2](azv2mr9r) is very common for \"lucky\"",
-      "exampleSentences": [
-        {
-          "id": "xx7vw83m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223619"
-        },
-        {
-          "id": "22tvwr9j",
-          "corpus": "cantohok",
-          "line": "22tvwr9j"
-        }
-      ]
+      "word": "lucky"
     }
   ],
   "traditional": "幸運",
   "jyutping": "hang6 wan6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "in everyday speech, [好彩 hou2 coi2](azv2mr9r) is very common for \"lucky\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "b156px7g",
+      "corpus": "cantohok",
+      "line": "b156px7g"
+    },
+    {
+      "id": "xx7vw83m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223619"
+    },
+    {
+      "id": "22tvwr9j",
+      "corpus": "cantohok",
+      "line": "22tvwr9j"
+    }
+  ]
 }

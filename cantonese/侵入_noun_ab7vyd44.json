@@ -1,36 +1,32 @@
 {
   "id": "ab7vyd44",
   "partOfSpeech": "noun",
+  "meaning": "unwanted or forced entry into a place, system or body",
   "english": [
     {
       "id": "dv8mjmqa",
-      "word": "invasion",
-      "meaning": "unwanted or forced entry into a place, system or body",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "rk0iyh51",
-          "corpus": "cantohok",
-          "line": "rk0iyh51"
-        }
-      ]
+      "word": "invasion"
     },
     {
       "id": "m5cadcai",
-      "word": "intrusion",
-      "meaning": "unwanted or forced entry into a place, system or body",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "z5kldrzz",
-          "corpus": "cantohok",
-          "line": "z5kldrzz"
-        }
-      ]
+      "word": "intrusion"
     }
   ],
   "traditional": "侵入",
   "jyutping": "cam1 jap6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rk0iyh51",
+      "corpus": "cantohok",
+      "line": "rk0iyh51"
+    },
+    {
+      "id": "z5kldrzz",
+      "corpus": "cantohok",
+      "line": "z5kldrzz"
+    }
+  ]
 }

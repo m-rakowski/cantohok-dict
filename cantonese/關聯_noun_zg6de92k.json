@@ -1,26 +1,26 @@
 {
   "id": "zg6de92k",
   "partOfSpeech": "noun",
+  "meaning": "correlation, a link between things",
   "english": [
     {
       "id": "x2v4i7u2",
-      "word": "correlation",
-      "meaning": "correlation, a link between things",
-      "exampleSentences": [
-        {
-          "id": "gur2zyaz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851853"
-        },
-        {
-          "id": "ekf27at2",
-          "corpus": "cantohok",
-          "line": "ekf27at2"
-        }
-      ]
+      "word": "correlation"
     }
   ],
   "traditional": "關聯",
   "jyutping": "gwaan1 lyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gur2zyaz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851853"
+    },
+    {
+      "id": "ekf27at2",
+      "corpus": "cantohok",
+      "line": "ekf27at2"
+    }
+  ]
 }

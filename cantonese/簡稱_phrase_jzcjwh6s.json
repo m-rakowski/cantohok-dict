@@ -1,26 +1,26 @@
 {
   "id": "jzcjwh6s",
   "partOfSpeech": "phrase",
+  "meaning": "called by a shortened name",
   "english": [
     {
       "id": "1pdes62w",
-      "word": "for short",
-      "meaning": "called by a shortened name",
-      "exampleSentences": [
-        {
-          "id": "jcojmsda",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37047352"
-        },
-        {
-          "id": "9m7qqu08",
-          "corpus": "hkcancor",
-          "line": "389c11dc1ddda861"
-        }
-      ]
+      "word": "for short"
     }
   ],
   "traditional": "簡稱",
   "jyutping": "gaan2 cing1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jcojmsda",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37047352"
+    },
+    {
+      "id": "9m7qqu08",
+      "corpus": "hkcancor",
+      "line": "389c11dc1ddda861"
+    }
+  ]
 }

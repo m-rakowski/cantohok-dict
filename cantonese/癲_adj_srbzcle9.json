@@ -1,80 +1,71 @@
 {
   "id": "srbzcle9",
   "partOfSpeech": "adj",
+  "meaning": "insane, or wildly out of control",
   "english": [
     {
       "id": "05lhlnzy",
-      "word": "wild",
-      "meaning": "insane, or wildly out of control",
-      "register": "slang",
-      "note": "slang: 你癲咗 nei5 din1 zo2 \"you're insane\". Also for situations that are extreme or unbelievable. Careful: \"mad\" meaning angry is 嬲 nau1",
-      "exampleSentences": []
+      "word": "wild"
     },
     {
       "id": "1ogr7g7v",
-      "word": "crazy",
-      "meaning": "insane, or wildly out of control",
-      "register": "slang",
-      "note": "slang: 你癲咗 nei5 din1 zo2 \"you're insane\". Also for situations that are extreme or unbelievable. Careful: \"mad\" meaning angry is 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "kutyi8az",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449379"
-        },
-        {
-          "id": "fd8wxzhy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39184070"
-        },
-        {
-          "id": "6rjnujxn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40880521"
-        },
-        {
-          "id": "gpgid3ma",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35519027"
-        },
-        {
-          "id": "yp3pt2g3",
-          "corpus": "tatoeba",
-          "line": "12133411"
-        },
-        {
-          "id": "ddxtr9da",
-          "corpus": "cantohok",
-          "line": "5vkzmc3d"
-        },
-        {
-          "id": "i2ezc020",
-          "corpus": "hambaanglaang",
-          "line": "00198#0022"
-        },
-        {
-          "id": "rt755e6f",
-          "corpus": "wiktionary",
-          "line": "f2d5ef472a83"
-        }
-      ]
+      "word": "crazy"
     },
     {
       "id": "a2ga7cbq",
-      "word": "mad",
-      "meaning": "insane, or wildly out of control",
-      "register": "slang",
-      "note": "slang: 你癲咗 nei5 din1 zo2 \"you're insane\". Also for situations that are extreme or unbelievable. Careful: \"mad\" meaning angry is 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "mfrxcuui",
-          "corpus": "wiktionary",
-          "line": "724fdff722dc"
-        }
-      ]
+      "word": "mad"
     }
   ],
   "traditional": "癲",
   "jyutping": "din1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang: 你癲咗 nei5 din1 zo2 \"you're insane\". Also for situations that are extreme or unbelievable. Careful: \"mad\" meaning angry is 嬲 nau1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "kutyi8az",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449379"
+    },
+    {
+      "id": "fd8wxzhy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39184070"
+    },
+    {
+      "id": "6rjnujxn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40880521"
+    },
+    {
+      "id": "gpgid3ma",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35519027"
+    },
+    {
+      "id": "yp3pt2g3",
+      "corpus": "tatoeba",
+      "line": "12133411"
+    },
+    {
+      "id": "ddxtr9da",
+      "corpus": "cantohok",
+      "line": "5vkzmc3d"
+    },
+    {
+      "id": "i2ezc020",
+      "corpus": "hambaanglaang",
+      "line": "00198#0022"
+    },
+    {
+      "id": "rt755e6f",
+      "corpus": "wiktionary",
+      "line": "f2d5ef472a83"
+    },
+    {
+      "id": "mfrxcuui",
+      "corpus": "wiktionary",
+      "line": "724fdff722dc"
+    }
+  ]
 }

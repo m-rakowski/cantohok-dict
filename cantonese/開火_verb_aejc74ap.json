@@ -1,26 +1,26 @@
 {
   "id": "aejc74ap",
   "partOfSpeech": "verb",
+  "meaning": "shoot a weapon, open fire",
   "english": [
     {
       "id": "yewlugod",
-      "word": "fire",
-      "meaning": "shoot a weapon, open fire",
-      "exampleSentences": [
-        {
-          "id": "fa4ya4gf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40873681"
-        },
-        {
-          "id": "g9yhvv8i",
-          "corpus": "cantohok",
-          "line": "g9yhvv8i"
-        }
-      ]
+      "word": "fire"
     }
   ],
   "traditional": "開火",
   "jyutping": "hoi1 fo2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fa4ya4gf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40873681"
+    },
+    {
+      "id": "g9yhvv8i",
+      "corpus": "cantohok",
+      "line": "g9yhvv8i"
+    }
+  ]
 }

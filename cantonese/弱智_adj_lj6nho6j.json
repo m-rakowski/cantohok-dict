@@ -1,33 +1,33 @@
 {
   "id": "lj6nho6j",
   "partOfSpeech": "adj",
+  "meaning": "intellectually disabled; stupid (as an insult)",
   "english": [
     {
       "id": "dzj5xwzj",
-      "word": "retarded",
-      "meaning": "intellectually disabled; stupid (as an insult)",
-      "register": "vulgar",
-      "note": "vulgar: a strong and offensive insult, and not a respectful way to talk about disability. Do not use it",
-      "exampleSentences": [
-        {
-          "id": "5mqu00bs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223911"
-        },
-        {
-          "id": "zgu0rmi3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272559"
-        },
-        {
-          "id": "0bdyaw4h",
-          "corpus": "cantohok",
-          "line": "0bdyaw4h"
-        }
-      ]
+      "word": "retarded"
     }
   ],
   "traditional": "弱智",
   "jyutping": "joek6 zi3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "vulgar",
+  "note": "vulgar: a strong and offensive insult, and not a respectful way to talk about disability. Do not use it",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "5mqu00bs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223911"
+    },
+    {
+      "id": "zgu0rmi3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272559"
+    },
+    {
+      "id": "0bdyaw4h",
+      "corpus": "cantohok",
+      "line": "0bdyaw4h"
+    }
+  ]
 }

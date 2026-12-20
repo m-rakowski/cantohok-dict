@@ -1,38 +1,35 @@
 {
   "id": "ml6u5l6w",
   "partOfSpeech": "noun",
+  "meaning": "adventure, risky undertaking",
   "english": [
     {
       "id": "hf4i870f",
-      "word": "adventure",
-      "meaning": "adventure, risky undertaking",
-      "exampleSentences": [
-        {
-          "id": "kuurhl3i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496282"
-        },
-        {
-          "id": "u0xa20kw",
-          "corpus": "cantohok",
-          "line": "u0xa20kw"
-        }
-      ]
+      "word": "adventure"
     },
     {
       "id": "pigfqo61",
-      "word": "venture",
-      "meaning": "adventure, risky undertaking",
-      "exampleSentences": [
-        {
-          "id": "zmiffisp",
-          "corpus": "cantohok",
-          "line": "zmiffisp"
-        }
-      ]
+      "word": "venture"
     }
   ],
   "traditional": "冒險",
   "jyutping": "mou6 him2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kuurhl3i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496282"
+    },
+    {
+      "id": "u0xa20kw",
+      "corpus": "cantohok",
+      "line": "u0xa20kw"
+    },
+    {
+      "id": "zmiffisp",
+      "corpus": "cantohok",
+      "line": "zmiffisp"
+    }
+  ]
 }

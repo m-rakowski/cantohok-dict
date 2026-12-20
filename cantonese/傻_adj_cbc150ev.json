@@ -1,78 +1,70 @@
 {
   "id": "cbc150ev",
   "partOfSpeech": "adj",
+  "meaning": "silly, stupid",
   "english": [
     {
       "id": "s1jhznkq",
-      "word": "silly",
-      "meaning": "silly, stupid",
-      "note": "can be light teasing between friends, but can also insult, so be careful with people you don't know well. Eg. 你以為我傻㗎 nei5 ji5 wai4 ngo5 so4 gaa4 \"you think I'm stupid?\"",
-      "exampleSentences": [
-        {
-          "id": "pgmlih6v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058076"
-        },
-        {
-          "id": "e73ar7cm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39464921"
-        },
-        {
-          "id": "f3nkmblv",
-          "corpus": "cantohok",
-          "line": "f3nkmblv"
-        },
-        {
-          "id": "pt0n3y65",
-          "corpus": "hambaanglaang",
-          "line": "00045#0014"
-        },
-        {
-          "id": "jkr48tg4",
-          "corpus": "wiktionary",
-          "line": "a2774718d5f1"
-        }
-      ]
+      "word": "silly"
     },
     {
       "id": "i4c73q7y",
-      "word": "foolish",
-      "meaning": "silly, stupid",
-      "note": "can be light teasing between friends, but can also insult, so be careful with people you don't know well. Eg. 你以為我傻㗎 nei5 ji5 wai4 ngo5 so4 gaa4 \"you think I'm stupid?\"",
-      "exampleSentences": [
-        {
-          "id": "dedfmq3q",
-          "corpus": "tatoeba",
-          "line": "4534082"
-        },
-        {
-          "id": "yxq6qb0b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39230091"
-        },
-        {
-          "id": "9jwgupnc",
-          "corpus": "cantohok",
-          "line": "9jwgupnc"
-        }
-      ]
+      "word": "foolish"
     },
     {
       "id": "r9t08qdm",
-      "word": "dumb",
-      "meaning": "silly, stupid",
-      "note": "can be light teasing between friends, but can also insult, so be careful with people you don't know well. Eg. 你以為我傻㗎 nei5 ji5 wai4 ngo5 so4 gaa4 \"you think I'm stupid?\"",
-      "exampleSentences": [
-        {
-          "id": "r28q3q4t",
-          "corpus": "tatoeba",
-          "line": "6005139"
-        }
-      ]
+      "word": "dumb"
     }
   ],
   "traditional": "傻",
   "jyutping": "so4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "can be light teasing between friends, but can also insult, so be careful with people you don't know well. Eg. 你以為我傻㗎 nei5 ji5 wai4 ngo5 so4 gaa4 \"you think I'm stupid?\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "pgmlih6v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058076"
+    },
+    {
+      "id": "e73ar7cm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39464921"
+    },
+    {
+      "id": "f3nkmblv",
+      "corpus": "cantohok",
+      "line": "f3nkmblv"
+    },
+    {
+      "id": "pt0n3y65",
+      "corpus": "hambaanglaang",
+      "line": "00045#0014"
+    },
+    {
+      "id": "jkr48tg4",
+      "corpus": "wiktionary",
+      "line": "a2774718d5f1"
+    },
+    {
+      "id": "dedfmq3q",
+      "corpus": "tatoeba",
+      "line": "4534082"
+    },
+    {
+      "id": "yxq6qb0b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39230091"
+    },
+    {
+      "id": "9jwgupnc",
+      "corpus": "cantohok",
+      "line": "9jwgupnc"
+    },
+    {
+      "id": "r28q3q4t",
+      "corpus": "tatoeba",
+      "line": "6005139"
+    }
+  ]
 }

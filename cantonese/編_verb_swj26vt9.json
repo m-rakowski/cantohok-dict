@@ -1,37 +1,37 @@
 {
   "id": "swj26vt9",
   "partOfSpeech": "verb",
+  "meaning": "edit or compile (a book)",
   "english": [
     {
       "id": "4lp1thqs",
-      "word": "edit",
-      "meaning": "edit or compile (a book)",
-      "note": "for editing video or film, see [剪輯 zin2 cap1](f3yv0mdk)",
-      "exampleSentences": [
-        {
-          "id": "biunnhh2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34027889"
-        },
-        {
-          "id": "1tpbagip",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40640502"
-        },
-        {
-          "id": "lesc4qab",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31211857"
-        },
-        {
-          "id": "9ynicuhw",
-          "corpus": "hkcancor",
-          "line": "e04e959444e614f8"
-        }
-      ]
+      "word": "edit"
     }
   ],
   "traditional": "編",
   "jyutping": "pin1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for editing video or film, see [剪輯 zin2 cap1](f3yv0mdk)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "biunnhh2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34027889"
+    },
+    {
+      "id": "1tpbagip",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40640502"
+    },
+    {
+      "id": "lesc4qab",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31211857"
+    },
+    {
+      "id": "9ynicuhw",
+      "corpus": "hkcancor",
+      "line": "e04e959444e614f8"
+    }
+  ]
 }

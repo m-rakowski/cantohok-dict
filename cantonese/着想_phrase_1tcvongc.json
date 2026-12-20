@@ -1,32 +1,32 @@
 {
   "id": "1tcvongc",
   "partOfSpeech": "phrase",
+  "meaning": "with someone's interests in mind",
   "english": [
     {
       "id": "cahj3k5p",
-      "word": "for the sake of",
-      "meaning": "with someone's interests in mind",
-      "note": "wraps around the person with 為: 為你着想 wai6 nei5 zoek6 soeng2 \"for your sake\", 為其他人着想 wai6 kei4 taa1 jan4 zoek6 soeng2 \"think of others\"",
-      "exampleSentences": [
-        {
-          "id": "nmfcv9fc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671416"
-        },
-        {
-          "id": "b4zei7x3",
-          "corpus": "hkcancor",
-          "line": "6c60d06bc36d3932"
-        },
-        {
-          "id": "p9r70ft8",
-          "corpus": "hambaanglaang",
-          "line": "00066#0028"
-        }
-      ]
+      "word": "for the sake of"
     }
   ],
   "traditional": "着想",
   "jyutping": "zoek6 soeng2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "wraps around the person with 為: 為你着想 wai6 nei5 zoek6 soeng2 \"for your sake\", 為其他人着想 wai6 kei4 taa1 jan4 zoek6 soeng2 \"think of others\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nmfcv9fc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671416"
+    },
+    {
+      "id": "b4zei7x3",
+      "corpus": "hkcancor",
+      "line": "6c60d06bc36d3932"
+    },
+    {
+      "id": "p9r70ft8",
+      "corpus": "hambaanglaang",
+      "line": "00066#0028"
+    }
+  ]
 }

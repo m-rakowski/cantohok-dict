@@ -1,52 +1,47 @@
 {
   "id": "yqyn5g1e",
   "partOfSpeech": "prep",
+  "meaning": "because of, due to",
   "english": [
     {
       "id": "7nf45vh3",
-      "word": "because of",
-      "meaning": "because of, due to",
-      "register": "written",
-      "note": "written and formal. In speech, usually 因為 jan1 wai6",
-      "exampleSentences": [
-        {
-          "id": "2rbog8j6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34941190"
-        },
-        {
-          "id": "49lnuuhc",
-          "corpus": "cantohok",
-          "line": "49lnuuhc"
-        },
-        {
-          "id": "dbsqr52q",
-          "corpus": "cantohok",
-          "line": "u6h22hif"
-        },
-        {
-          "id": "pjmog5o3",
-          "corpus": "cantohok",
-          "line": "4vd9en54"
-        }
-      ]
+      "word": "because of"
     },
     {
       "id": "qykj3g6x",
-      "word": "owing to",
-      "meaning": "because of, due to",
-      "register": "written",
-      "note": "written and formal. In speech, usually 因為 jan1 wai6",
-      "exampleSentences": [
-        {
-          "id": "wlwe96hs",
-          "corpus": "cantohok",
-          "line": "wlwe96hs"
-        }
-      ]
+      "word": "owing to"
     }
   ],
   "traditional": "由於",
   "jyutping": "jau4 jyu1",
-  "cantonesePartOfSpeech": "conjunction"
+  "register": "written",
+  "note": "written and formal. In speech, usually 因為 jan1 wai6",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "2rbog8j6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34941190"
+    },
+    {
+      "id": "49lnuuhc",
+      "corpus": "cantohok",
+      "line": "49lnuuhc"
+    },
+    {
+      "id": "dbsqr52q",
+      "corpus": "cantohok",
+      "line": "u6h22hif"
+    },
+    {
+      "id": "pjmog5o3",
+      "corpus": "cantohok",
+      "line": "4vd9en54"
+    },
+    {
+      "id": "wlwe96hs",
+      "corpus": "cantohok",
+      "line": "wlwe96hs"
+    }
+  ]
 }

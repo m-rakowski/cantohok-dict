@@ -1,35 +1,31 @@
 {
   "id": "i88g0sv5",
   "partOfSpeech": "adj",
+  "meaning": "icy cold, freezing",
   "english": [
     {
       "id": "flj37yon",
-      "word": "freezing",
-      "meaning": "icy cold, freezing",
-      "note": "more vivid than plain 凍 dung3 \"cold\"",
-      "exampleSentences": [
-        {
-          "id": "cju6p716",
-          "corpus": "cantohok",
-          "line": "cju6p716"
-        }
-      ]
+      "word": "freezing"
     },
     {
       "id": "10futx7j",
-      "word": "icy",
-      "meaning": "icy cold, freezing",
-      "note": "more vivid than plain 凍 dung3 \"cold\"",
-      "exampleSentences": [
-        {
-          "id": "coe4snfg",
-          "corpus": "cantohok",
-          "line": "coe4snfg"
-        }
-      ]
+      "word": "icy"
     }
   ],
   "traditional": "凍冰冰",
   "jyutping": "dung3 bing1 bing1",
-  "cantonesePartOfSpeech": "descriptive word"
+  "note": "more vivid than plain 凍 dung3 \"cold\"",
+  "cantonesePartOfSpeech": "descriptive word",
+  "exampleSentences": [
+    {
+      "id": "cju6p716",
+      "corpus": "cantohok",
+      "line": "cju6p716"
+    },
+    {
+      "id": "coe4snfg",
+      "corpus": "cantohok",
+      "line": "coe4snfg"
+    }
+  ]
 }

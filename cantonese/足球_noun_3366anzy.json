@@ -1,55 +1,51 @@
 {
   "id": "3366anzy",
   "partOfSpeech": "noun",
+  "meaning": "soccer (association football)",
   "english": [
     {
       "id": "6cailvd3",
-      "word": "football",
-      "meaning": "soccer (association football)",
-      "note": "\"play football\" uses [踢 tek3](5afmta0l): 踢足球 tek3 zuk1 kau4. In casual speech, often [踢波 tek3 bo1](wtu7tbo9)",
-      "exampleSentences": [
-        {
-          "id": "o8kigpjc",
-          "corpus": "cantohok",
-          "line": "o8kigpjc"
-        },
-        {
-          "id": "f361oi7i",
-          "corpus": "cantohok",
-          "line": "64j7kmb7"
-        },
-        {
-          "id": "886q8u5l",
-          "corpus": "cantohok",
-          "line": "bl3jx13e"
-        },
-        {
-          "id": "94ap6kl5",
-          "corpus": "tatoeba",
-          "line": "6479116"
-        },
-        {
-          "id": "4rf33itn",
-          "corpus": "cantohok",
-          "line": "4qkcbt06"
-        }
-      ]
+      "word": "football"
     },
     {
       "id": "6im2n1rc",
-      "word": "soccer",
-      "meaning": "soccer (association football)",
-      "note": "\"play football\" uses [踢 tek3](5afmta0l): 踢足球 tek3 zuk1 kau4. In casual speech, often [踢波 tek3 bo1](wtu7tbo9)",
-      "exampleSentences": [
-        {
-          "id": "rxcymrh4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38911934"
-        }
-      ]
+      "word": "soccer"
     }
   ],
   "traditional": "足球",
   "jyutping": "zuk1 kau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"play football\" uses [踢 tek3](5afmta0l): 踢足球 tek3 zuk1 kau4. In casual speech, often [踢波 tek3 bo1](wtu7tbo9)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o8kigpjc",
+      "corpus": "cantohok",
+      "line": "o8kigpjc"
+    },
+    {
+      "id": "f361oi7i",
+      "corpus": "cantohok",
+      "line": "64j7kmb7"
+    },
+    {
+      "id": "886q8u5l",
+      "corpus": "cantohok",
+      "line": "bl3jx13e"
+    },
+    {
+      "id": "94ap6kl5",
+      "corpus": "tatoeba",
+      "line": "6479116"
+    },
+    {
+      "id": "4rf33itn",
+      "corpus": "cantohok",
+      "line": "4qkcbt06"
+    },
+    {
+      "id": "rxcymrh4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38911934"
+    }
+  ]
 }

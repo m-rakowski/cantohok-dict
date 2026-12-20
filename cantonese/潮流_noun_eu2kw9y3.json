@@ -1,50 +1,46 @@
 {
   "id": "eu2kw9y3",
   "partOfSpeech": "noun",
+  "meaning": "current fashion, popular trend",
   "english": [
     {
       "id": "zg6yhq8p",
-      "word": "fashion",
-      "meaning": "current fashion, popular trend",
-      "note": "for \"trendy, stylish\" as a description, use the shorter [潮 ciu4](v2ruxovp)",
-      "exampleSentences": [
-        {
-          "id": "9r2c55r4",
-          "corpus": "cantohok",
-          "line": "9r2c55r4"
-        }
-      ]
+      "word": "fashion"
     },
     {
       "id": "mx24t12s",
-      "word": "trend",
-      "meaning": "current fashion, popular trend",
-      "note": "for \"trendy, stylish\" as a description, use the shorter [潮 ciu4](v2ruxovp)",
-      "exampleSentences": [
-        {
-          "id": "0pnfxz8b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40641435"
-        },
-        {
-          "id": "zflfjpa9",
-          "corpus": "cantohok",
-          "line": "zflfjpa9"
-        },
-        {
-          "id": "i8l3o8cm",
-          "corpus": "cantohok",
-          "line": "pk2jff3m"
-        },
-        {
-          "id": "dxxw2dvs",
-          "corpus": "cantohok",
-          "line": "2rcd43fl"
-        }
-      ]
+      "word": "trend"
     }
   ],
   "traditional": "潮流",
   "jyutping": "ciu4 lau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for \"trendy, stylish\" as a description, use the shorter [潮 ciu4](v2ruxovp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9r2c55r4",
+      "corpus": "cantohok",
+      "line": "9r2c55r4"
+    },
+    {
+      "id": "0pnfxz8b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40641435"
+    },
+    {
+      "id": "zflfjpa9",
+      "corpus": "cantohok",
+      "line": "zflfjpa9"
+    },
+    {
+      "id": "i8l3o8cm",
+      "corpus": "cantohok",
+      "line": "pk2jff3m"
+    },
+    {
+      "id": "dxxw2dvs",
+      "corpus": "cantohok",
+      "line": "2rcd43fl"
+    }
+  ]
 }

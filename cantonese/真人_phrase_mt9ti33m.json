@@ -1,46 +1,46 @@
 {
   "id": "mt9ti33m",
   "partOfSpeech": "phrase",
+  "meaning": "in the flesh, not on screen or in a photo",
   "english": [
     {
       "id": "nmj0xcd3",
-      "word": "in person",
-      "meaning": "in the flesh, not on screen or in a photo",
-      "exampleSentences": [
-        {
-          "id": "8o7fej5z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40880521"
-        },
-        {
-          "id": "60pn3ll2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671383"
-        },
-        {
-          "id": "w4um92a3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671414"
-        },
-        {
-          "id": "a7gcxwmx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040453"
-        },
-        {
-          "id": "m678zgyr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880133"
-        },
-        {
-          "id": "nn7sjsgq",
-          "corpus": "cantohok",
-          "line": "yr7yiy9c"
-        }
-      ]
+      "word": "in person"
     }
   ],
   "traditional": "真人",
   "jyutping": "zan1 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8o7fej5z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40880521"
+    },
+    {
+      "id": "60pn3ll2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671383"
+    },
+    {
+      "id": "w4um92a3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671414"
+    },
+    {
+      "id": "a7gcxwmx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040453"
+    },
+    {
+      "id": "m678zgyr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880133"
+    },
+    {
+      "id": "nn7sjsgq",
+      "corpus": "cantohok",
+      "line": "yr7yiy9c"
+    }
+  ]
 }

@@ -1,41 +1,37 @@
 {
   "id": "wheevtx1",
   "partOfSpeech": "adj",
+  "meaning": "favourable, giving an advantage or benefit",
   "english": [
     {
       "id": "hmg9pr8n",
-      "word": "advantageous",
-      "meaning": "favourable, giving an advantage or benefit",
-      "note": "on the formal side. To say who it is good for, put 對 deoi3 and the person before it",
-      "exampleSentences": [
-        {
-          "id": "1lvdd71s",
-          "corpus": "cantohok",
-          "line": "1lvdd71s"
-        }
-      ]
+      "word": "advantageous"
     },
     {
       "id": "vs135z7h",
-      "word": "beneficial",
-      "meaning": "favourable, giving an advantage or benefit",
-      "register": "written",
-      "note": "on the formal side. To say who it is good for, put 對 deoi3 and the person before it",
-      "exampleSentences": [
-        {
-          "id": "lxd4997q",
-          "corpus": "cantohok",
-          "line": "1rfy8ja9"
-        },
-        {
-          "id": "rggc3vne",
-          "corpus": "cantohok",
-          "line": "rggc3vne"
-        }
-      ]
+      "word": "beneficial"
     }
   ],
   "traditional": "有利",
   "jyutping": "jau5 lei6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "on the formal side. To say who it is good for, put 對 deoi3 and the person before it",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "1lvdd71s",
+      "corpus": "cantohok",
+      "line": "1lvdd71s"
+    },
+    {
+      "id": "lxd4997q",
+      "corpus": "cantohok",
+      "line": "1rfy8ja9"
+    },
+    {
+      "id": "rggc3vne",
+      "corpus": "cantohok",
+      "line": "rggc3vne"
+    }
+  ]
 }

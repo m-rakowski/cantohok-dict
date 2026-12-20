@@ -1,42 +1,37 @@
 {
   "id": "d4dehj4e",
   "partOfSpeech": "verb",
+  "meaning": "to challenge someone to a fight or match",
   "english": [
     {
       "id": "8yeynbuf",
-      "word": "challenge to a fight",
-      "meaning": "to challenge someone to a fight or match",
-      "register": "slang",
-      "note": "slang: especially for video games, also used for other competitive games or fights. The general word for \"challenge\" is 挑戰 tiu1 zin3",
-      "exampleSentences": [
-        {
-          "id": "ih6nzwno",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300851"
-        },
-        {
-          "id": "ir9jfzzp",
-          "corpus": "cantohok",
-          "line": "ir9jfzzp"
-        }
-      ]
+      "word": "challenge to a fight"
     },
     {
       "id": "fdkwqjk6",
-      "word": "challenge",
-      "meaning": "to challenge someone to a fight or match",
-      "register": "slang",
-      "note": "slang: especially for video games, also used for other competitive games or fights. The general word for \"challenge\" is 挑戰 tiu1 zin3",
-      "exampleSentences": [
-        {
-          "id": "qxf5p7eh",
-          "corpus": "cantohok",
-          "line": "qxf5p7eh"
-        }
-      ]
+      "word": "challenge"
     }
   ],
   "traditional": "挑機",
   "jyutping": "tiu1 gei1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang: especially for video games, also used for other competitive games or fights. The general word for \"challenge\" is 挑戰 tiu1 zin3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ih6nzwno",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300851"
+    },
+    {
+      "id": "ir9jfzzp",
+      "corpus": "cantohok",
+      "line": "ir9jfzzp"
+    },
+    {
+      "id": "qxf5p7eh",
+      "corpus": "cantohok",
+      "line": "qxf5p7eh"
+    }
+  ]
 }

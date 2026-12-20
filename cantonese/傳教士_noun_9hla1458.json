@@ -1,32 +1,30 @@
 {
   "id": "9hla1458",
   "partOfSpeech": "noun",
+  "meaning": "person who spreads a religion",
   "english": [
     {
       "id": "p1waxldb",
-      "word": "preacher",
-      "meaning": "person who spreads a religion",
-      "exampleSentences": [
-        {
-          "id": "05heyvif",
-          "corpus": "cantohok",
-          "line": "05heyvif"
-        },
-        {
-          "id": "1jyk917s",
-          "corpus": "cantohok",
-          "line": "1jyk917s"
-        }
-      ]
+      "word": "preacher"
     },
     {
       "id": "0j4j5ejv",
-      "word": "missionary",
-      "meaning": "person who spreads a religion",
-      "exampleSentences": []
+      "word": "missionary"
     }
   ],
   "traditional": "傳教士",
   "jyutping": "cyun4 gaau3 si6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "05heyvif",
+      "corpus": "cantohok",
+      "line": "05heyvif"
+    },
+    {
+      "id": "1jyk917s",
+      "corpus": "cantohok",
+      "line": "1jyk917s"
+    }
+  ]
 }

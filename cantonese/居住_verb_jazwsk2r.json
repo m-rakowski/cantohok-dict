@@ -1,32 +1,32 @@
 {
   "id": "jazwsk2r",
   "partOfSpeech": "verb",
+  "meaning": "to live in a place",
   "english": [
     {
       "id": "zj9tvnao",
-      "word": "reside",
-      "meaning": "to live in a place",
-      "note": "more formal than [住 zyu6](lempkjk5), the usual word in speech for living somewhere",
-      "exampleSentences": [
-        {
-          "id": "40v9ii4x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39230403"
-        },
-        {
-          "id": "x5fdqauw",
-          "corpus": "cantohok",
-          "line": "tsdu390s"
-        },
-        {
-          "id": "26bbz8i0",
-          "corpus": "hambaanglaang",
-          "line": "00209#0000"
-        }
-      ]
+      "word": "reside"
     }
   ],
   "traditional": "居住",
   "jyutping": "geoi1 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "more formal than [住 zyu6](lempkjk5), the usual word in speech for living somewhere",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "40v9ii4x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39230403"
+    },
+    {
+      "id": "x5fdqauw",
+      "corpus": "cantohok",
+      "line": "tsdu390s"
+    },
+    {
+      "id": "26bbz8i0",
+      "corpus": "hambaanglaang",
+      "line": "00209#0000"
+    }
+  ]
 }

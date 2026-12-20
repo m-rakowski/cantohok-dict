@@ -1,43 +1,43 @@
 {
   "id": "alciy72r",
   "partOfSpeech": "verb",
+  "meaning": "fail a test or exam",
   "english": [
     {
       "id": "6p8iumme",
-      "word": "flunk",
-      "meaning": "fail a test or exam",
-      "register": "slang",
-      "note": "slang.",
-      "exampleSentences": [
-        {
-          "id": "xenqj8sc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851840"
-        },
-        {
-          "id": "ime96npt",
-          "corpus": "cantohok",
-          "line": "ime96npt"
-        },
-        {
-          "id": "ycfopt7o",
-          "corpus": "cantohok",
-          "line": "bcltr6i9"
-        },
-        {
-          "id": "rrhw5l5w",
-          "corpus": "tatoeba",
-          "line": "459781"
-        },
-        {
-          "id": "nua5rdfn",
-          "corpus": "tatoeba",
-          "line": "616664"
-        }
-      ]
+      "word": "flunk"
     }
   ],
   "traditional": "肥佬",
   "jyutping": "fei4 lou2",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xenqj8sc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851840"
+    },
+    {
+      "id": "ime96npt",
+      "corpus": "cantohok",
+      "line": "ime96npt"
+    },
+    {
+      "id": "ycfopt7o",
+      "corpus": "cantohok",
+      "line": "bcltr6i9"
+    },
+    {
+      "id": "rrhw5l5w",
+      "corpus": "tatoeba",
+      "line": "459781"
+    },
+    {
+      "id": "nua5rdfn",
+      "corpus": "tatoeba",
+      "line": "616664"
+    }
+  ]
 }

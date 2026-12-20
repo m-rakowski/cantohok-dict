@@ -1,32 +1,32 @@
 {
   "id": "40eshqa3",
   "partOfSpeech": "noun",
+  "meaning": "prose, writing that is not poetry",
   "english": [
     {
       "id": "40kbxnvi",
-      "word": "prose",
-      "meaning": "prose, writing that is not poetry",
-      "note": "also a piece of this kind, an essay: 寫散文 se2 saan2 man4 \"write an essay\"",
-      "exampleSentences": [
-        {
-          "id": "s0gwq11g",
-          "corpus": "cantohok",
-          "line": "s0gwq11g"
-        },
-        {
-          "id": "mv3lftp7",
-          "corpus": "tatoeba",
-          "line": "6535888"
-        },
-        {
-          "id": "bpi8vji7",
-          "corpus": "cantohok",
-          "line": "59nlss4i"
-        }
-      ]
+      "word": "prose"
     }
   ],
   "traditional": "散文",
   "jyutping": "saan2 man4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also a piece of this kind, an essay: 寫散文 se2 saan2 man4 \"write an essay\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "s0gwq11g",
+      "corpus": "cantohok",
+      "line": "s0gwq11g"
+    },
+    {
+      "id": "mv3lftp7",
+      "corpus": "tatoeba",
+      "line": "6535888"
+    },
+    {
+      "id": "bpi8vji7",
+      "corpus": "cantohok",
+      "line": "59nlss4i"
+    }
+  ]
 }

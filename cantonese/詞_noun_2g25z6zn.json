@@ -1,48 +1,48 @@
 {
   "id": "2g25z6zn",
   "partOfSpeech": "noun",
+  "meaning": "word, as a unit of language",
   "english": [
     {
       "id": "biww88c5",
-      "word": "word",
-      "meaning": "word, as a unit of language",
-      "register": "written",
-      "note": "mostly seen in compounds, eg. [名詞 ming4 ci4](eqe0frkz) \"noun\", [歌詞 go1 ci4](wxgpsiq5) \"lyrics\"",
-      "exampleSentences": [
-        {
-          "id": "yidiabwr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126510"
-        },
-        {
-          "id": "2kuwa204",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_36034233"
-        },
-        {
-          "id": "m67xmeqq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38899696"
-        },
-        {
-          "id": "ikc09fco",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113943"
-        },
-        {
-          "id": "isn2prwv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37566214"
-        },
-        {
-          "id": "ioi625so",
-          "corpus": "cantohok",
-          "line": "p8r0zklg"
-        }
-      ]
+      "word": "word"
     }
   ],
   "traditional": "詞",
   "jyutping": "ci4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "mostly seen in compounds, eg. [名詞 ming4 ci4](eqe0frkz) \"noun\", [歌詞 go1 ci4](wxgpsiq5) \"lyrics\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yidiabwr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126510"
+    },
+    {
+      "id": "2kuwa204",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_36034233"
+    },
+    {
+      "id": "m67xmeqq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38899696"
+    },
+    {
+      "id": "ikc09fco",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113943"
+    },
+    {
+      "id": "isn2prwv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37566214"
+    },
+    {
+      "id": "ioi625so",
+      "corpus": "cantohok",
+      "line": "p8r0zklg"
+    }
+  ]
 }

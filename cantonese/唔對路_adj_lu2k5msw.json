@@ -1,35 +1,31 @@
 {
   "id": "lu2k5msw",
   "partOfSpeech": "adj",
+  "meaning": "not right, something seems wrong",
   "english": [
     {
       "id": "swxk0jnv",
-      "word": "off",
-      "meaning": "not right, something seems wrong",
-      "note": "spoken. Say it when you sense something is wrong, eg. someone is acting unusually or a situation feels odd: 有啲唔對路 jau5 di1 m4 deoi3 lou6 \"something's a bit off\"",
-      "exampleSentences": [
-        {
-          "id": "j7129qx0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39258362"
-        }
-      ]
+      "word": "off"
     },
     {
       "id": "yeazbwyz",
-      "word": "strange",
-      "meaning": "not right, something seems wrong",
-      "note": "spoken. Say it when you sense something is wrong, eg. someone is acting unusually or a situation feels odd: 有啲唔對路 jau5 di1 m4 deoi3 lou6 \"something's a bit off\"",
-      "exampleSentences": [
-        {
-          "id": "e1mrb5zi",
-          "corpus": "hambaanglaang",
-          "line": "00171p#0006"
-        }
-      ]
+      "word": "strange"
     }
   ],
   "traditional": "唔對路",
   "jyutping": "m4 deoi3 lou6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "spoken. Say it when you sense something is wrong, eg. someone is acting unusually or a situation feels odd: 有啲唔對路 jau5 di1 m4 deoi3 lou6 \"something's a bit off\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "j7129qx0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39258362"
+    },
+    {
+      "id": "e1mrb5zi",
+      "corpus": "hambaanglaang",
+      "line": "00171p#0006"
+    }
+  ]
 }

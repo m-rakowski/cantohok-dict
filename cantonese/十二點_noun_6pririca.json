@@ -1,42 +1,42 @@
 {
   "id": "6pririca",
   "partOfSpeech": "noun",
+  "meaning": "12:00 on the clock",
   "english": [
     {
       "id": "5hkzm34i",
-      "word": "twelve o'clock",
-      "meaning": "12:00 on the clock",
-      "note": "can be noon or midnight. To be clear, midnight is [半夜十二點 bun3 je6 sap6 ji6 dim2](bfkkvpuc)",
-      "exampleSentences": [
-        {
-          "id": "xuhp5bvv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298616"
-        },
-        {
-          "id": "3nfpd9d3",
-          "corpus": "hkcancor",
-          "line": "c4156784ab5c6c79"
-        },
-        {
-          "id": "sdu7olpu",
-          "corpus": "cantohok",
-          "line": "sdu7olpu"
-        },
-        {
-          "id": "2d5ap0c4",
-          "corpus": "tatoeba",
-          "line": "678865"
-        },
-        {
-          "id": "tizmxh94",
-          "corpus": "tatoeba",
-          "line": "7987852"
-        }
-      ]
+      "word": "twelve o'clock"
     }
   ],
   "traditional": "十二點",
   "jyutping": "sap6 ji6 dim2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "can be noon or midnight. To be clear, midnight is [半夜十二點 bun3 je6 sap6 ji6 dim2](bfkkvpuc)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "xuhp5bvv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298616"
+    },
+    {
+      "id": "3nfpd9d3",
+      "corpus": "hkcancor",
+      "line": "c4156784ab5c6c79"
+    },
+    {
+      "id": "sdu7olpu",
+      "corpus": "cantohok",
+      "line": "sdu7olpu"
+    },
+    {
+      "id": "2d5ap0c4",
+      "corpus": "tatoeba",
+      "line": "678865"
+    },
+    {
+      "id": "tizmxh94",
+      "corpus": "tatoeba",
+      "line": "7987852"
+    }
+  ]
 }

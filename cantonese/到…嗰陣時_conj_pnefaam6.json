@@ -1,27 +1,27 @@
 {
   "id": "pnefaam6",
   "partOfSpeech": "conj",
+  "meaning": "when, by the time (something happens)",
   "english": [
     {
       "id": "r0brxh1n",
-      "word": "when",
-      "meaning": "when, by the time (something happens)",
-      "note": "the event goes in the middle, between 到 dou3 and 嗰陣時 go2 zan6 si4. Careful: not for asking \"when?\", which is [幾時 gei2 si4](mivkrtgy)",
-      "exampleSentences": [
-        {
-          "id": "69hssa86",
-          "corpus": "cantohok",
-          "line": "69hssa86"
-        },
-        {
-          "id": "aimtw7c4",
-          "corpus": "cantohok",
-          "line": "nyyuhesp"
-        }
-      ]
+      "word": "when"
     }
   ],
   "traditional": "到…嗰陣時",
   "jyutping": "dou3 … go2 zan6 si4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the event goes in the middle, between 到 dou3 and 嗰陣時 go2 zan6 si4. Careful: not for asking \"when?\", which is [幾時 gei2 si4](mivkrtgy)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "69hssa86",
+      "corpus": "cantohok",
+      "line": "69hssa86"
+    },
+    {
+      "id": "aimtw7c4",
+      "corpus": "cantohok",
+      "line": "nyyuhesp"
+    }
+  ]
 }

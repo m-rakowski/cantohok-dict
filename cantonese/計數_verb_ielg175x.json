@@ -1,37 +1,37 @@
 {
   "id": "ielg175x",
   "partOfSpeech": "verb",
+  "meaning": "do arithmetic, calculate",
   "english": [
     {
       "id": "cyt0hw35",
-      "word": "do sums",
-      "meaning": "do arithmetic, calculate",
-      "note": "for counting things one by one, see: [數 sou2](q4k4qe7p). A calculator is [計數機 gai3 sou3 gei1](k07xskxv)",
-      "exampleSentences": [
-        {
-          "id": "t15ln72j",
-          "corpus": "hkcancor",
-          "line": "cf0de3d8b97e7764"
-        },
-        {
-          "id": "wps389d3",
-          "corpus": "hambaanglaang",
-          "line": "00286p#0008"
-        },
-        {
-          "id": "f0fxov6x",
-          "corpus": "cantohok",
-          "line": "9yo6yob2"
-        },
-        {
-          "id": "20yawnfi",
-          "corpus": "hambaanglaang",
-          "line": "00252p#0010"
-        }
-      ]
+      "word": "do sums"
     }
   ],
   "traditional": "計數",
   "jyutping": "gai3 sou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for counting things one by one, see: [數 sou2](q4k4qe7p). A calculator is [計數機 gai3 sou3 gei1](k07xskxv)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "t15ln72j",
+      "corpus": "hkcancor",
+      "line": "cf0de3d8b97e7764"
+    },
+    {
+      "id": "wps389d3",
+      "corpus": "hambaanglaang",
+      "line": "00286p#0008"
+    },
+    {
+      "id": "f0fxov6x",
+      "corpus": "cantohok",
+      "line": "9yo6yob2"
+    },
+    {
+      "id": "20yawnfi",
+      "corpus": "hambaanglaang",
+      "line": "00252p#0010"
+    }
+  ]
 }

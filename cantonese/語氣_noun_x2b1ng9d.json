@@ -1,39 +1,36 @@
 {
   "id": "x2b1ng9d",
   "partOfSpeech": "noun",
+  "meaning": "tone of voice, way of speaking",
   "english": [
     {
       "id": "s6l5dzzj",
-      "word": "tone",
-      "meaning": "tone of voice, way of speaking",
-      "note": "the attitude heard in someone's words. Careful: for the pitch tones of Cantonese, use [聲調 sing1 diu6](pj0hzlpp)",
-      "exampleSentences": [
-        {
-          "id": "95zycpsr",
-          "corpus": "cantohok",
-          "line": "ycccas4l"
-        },
-        {
-          "id": "9lxzllz5",
-          "corpus": "cantohok",
-          "line": "cjtgdv8n"
-        },
-        {
-          "id": "qs56vvt2",
-          "corpus": "cantohok",
-          "line": "qs56vvt2"
-        }
-      ]
+      "word": "tone"
     },
     {
       "id": "wipd5xub",
-      "word": "manner of speaking",
-      "meaning": "tone of voice, way of speaking",
-      "note": "the attitude heard in someone's words. Careful: for the pitch tones of Cantonese, use [聲調 sing1 diu6](pj0hzlpp)",
-      "exampleSentences": []
+      "word": "manner of speaking"
     }
   ],
   "traditional": "語氣",
   "jyutping": "jyu5 hei3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the attitude heard in someone's words. Careful: for the pitch tones of Cantonese, use [聲調 sing1 diu6](pj0hzlpp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "95zycpsr",
+      "corpus": "cantohok",
+      "line": "ycccas4l"
+    },
+    {
+      "id": "9lxzllz5",
+      "corpus": "cantohok",
+      "line": "cjtgdv8n"
+    },
+    {
+      "id": "qs56vvt2",
+      "corpus": "cantohok",
+      "line": "qs56vvt2"
+    }
+  ]
 }

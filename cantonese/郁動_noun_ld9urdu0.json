@@ -1,35 +1,31 @@
 {
   "id": "ld9urdu0",
   "partOfSpeech": "noun",
+  "meaning": "physical movement",
   "english": [
     {
       "id": "9yov42l8",
-      "word": "movement",
-      "meaning": "physical movement",
-      "note": "a spoken word. The verb \"to move\" is [郁 juk1](hyhxhrup)",
-      "exampleSentences": [
-        {
-          "id": "aa44fcrh",
-          "corpus": "cantohok",
-          "line": "aa44fcrh"
-        }
-      ]
+      "word": "movement"
     },
     {
       "id": "dxfdql39",
-      "word": "motion",
-      "meaning": "physical movement",
-      "note": "a spoken word. The verb \"to move\" is [郁 juk1](hyhxhrup)",
-      "exampleSentences": [
-        {
-          "id": "vosdbbqn",
-          "corpus": "cantohok",
-          "line": "vosdbbqn"
-        }
-      ]
+      "word": "motion"
     }
   ],
   "traditional": "郁動",
   "jyutping": "juk1 dung6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a spoken word. The verb \"to move\" is [郁 juk1](hyhxhrup)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "aa44fcrh",
+      "corpus": "cantohok",
+      "line": "aa44fcrh"
+    },
+    {
+      "id": "vosdbbqn",
+      "corpus": "cantohok",
+      "line": "vosdbbqn"
+    }
+  ]
 }

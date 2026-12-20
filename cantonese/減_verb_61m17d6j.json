@@ -1,27 +1,27 @@
 {
   "id": "61m17d6j",
   "partOfSpeech": "verb",
+  "meaning": "take one number or amount away from another",
   "english": [
     {
       "id": "zpm7wjr8",
-      "word": "subtract",
-      "meaning": "take one number or amount away from another",
-      "note": "in a sum it goes between the two numbers, like \"minus\". Opposite: [加 gaa1](y3cgne62)",
-      "exampleSentences": [
-        {
-          "id": "dnvv1jc1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40909997"
-        },
-        {
-          "id": "rc6zgwt9",
-          "corpus": "cantohok",
-          "line": "rc6zgwt9"
-        }
-      ]
+      "word": "subtract"
     }
   ],
   "traditional": "減",
   "jyutping": "gaam2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "in a sum it goes between the two numbers, like \"minus\". Opposite: [加 gaa1](y3cgne62)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "dnvv1jc1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40909997"
+    },
+    {
+      "id": "rc6zgwt9",
+      "corpus": "cantohok",
+      "line": "rc6zgwt9"
+    }
+  ]
 }

@@ -1,47 +1,47 @@
 {
   "id": "rfc8ufia",
   "partOfSpeech": "adj",
+  "meaning": "unable to hear",
   "english": [
     {
       "id": "7nt30iyu",
-      "word": "deaf",
-      "meaning": "unable to hear",
-      "note": "also said 耳聾 ji5 lung4",
-      "exampleSentences": [
-        {
-          "id": "jn6hq8g8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011189"
-        },
-        {
-          "id": "f8cpswj3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40808848"
-        },
-        {
-          "id": "rtl27vgz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40930845"
-        },
-        {
-          "id": "ww9v3y7j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40909975"
-        },
-        {
-          "id": "obafhaqs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40650085"
-        },
-        {
-          "id": "3hnhx2s0",
-          "corpus": "cantohok",
-          "line": "3hnhx2s0"
-        }
-      ]
+      "word": "deaf"
     }
   ],
   "traditional": "聾",
   "jyutping": "lung4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also said 耳聾 ji5 lung4",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "jn6hq8g8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011189"
+    },
+    {
+      "id": "f8cpswj3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40808848"
+    },
+    {
+      "id": "rtl27vgz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40930845"
+    },
+    {
+      "id": "ww9v3y7j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40909975"
+    },
+    {
+      "id": "obafhaqs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40650085"
+    },
+    {
+      "id": "3hnhx2s0",
+      "corpus": "cantohok",
+      "line": "3hnhx2s0"
+    }
+  ]
 }

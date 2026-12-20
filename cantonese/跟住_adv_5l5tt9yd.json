@@ -1,83 +1,75 @@
 {
   "id": "5l5tt9yd",
   "partOfSpeech": "adv",
+  "meaning": "after that, next in order",
   "english": [
     {
       "id": "qvuxrmud",
-      "word": "then",
-      "meaning": "after that, next in order",
-      "note": "starts the sentence about the next step: 跟住我哋要去邊呀 gan1 zyu6 ngo5 dei6 jiu3 heoi3 bin1 aa3 \"where are we going next?\". Careful: not for \"next\" before a noun, as in [下次 haa6 ci3](ry2alud2) \"next time\"",
-      "exampleSentences": [
-        {
-          "id": "4k3otgxj",
-          "corpus": "cantohok",
-          "line": "i8ezaytw"
-        },
-        {
-          "id": "c5152cng",
-          "corpus": "hambaanglaang",
-          "line": "00012#0001"
-        },
-        {
-          "id": "kaasnvx4",
-          "corpus": "cantohok",
-          "line": "kaasnvx4"
-        },
-        {
-          "id": "iw5ri6yg",
-          "corpus": "cantohok",
-          "line": "5l6hin0y"
-        },
-        {
-          "id": "yt0fma18",
-          "corpus": "hambaanglaang",
-          "line": "00167p#0044"
-        },
-        {
-          "id": "htl5lrcj",
-          "corpus": "hambaanglaang",
-          "line": "00143p#0008"
-        }
-      ]
+      "word": "then"
     },
     {
       "id": "qi3w9ua6",
-      "word": "afterwards",
-      "meaning": "after that, next in order",
-      "note": "starts the sentence about the next step: 跟住我哋要去邊呀 gan1 zyu6 ngo5 dei6 jiu3 heoi3 bin1 aa3 \"where are we going next?\". Careful: not for \"next\" before a noun, as in [下次 haa6 ci3](ry2alud2) \"next time\"",
-      "exampleSentences": [
-        {
-          "id": "3ut2m06z",
-          "corpus": "tatoeba",
-          "line": "387614"
-        },
-        {
-          "id": "yjwkdcke",
-          "corpus": "cantohok",
-          "line": "yjwkdcke"
-        }
-      ]
+      "word": "afterwards"
     },
     {
       "id": "h09qqhcj",
-      "word": "next",
-      "meaning": "after that, next in order",
-      "note": "starts the sentence about the next step: 跟住我哋要去邊呀 gan1 zyu6 ngo5 dei6 jiu3 heoi3 bin1 aa3 \"where are we going next?\". Careful: not for \"next\" before a noun, as in [下次 haa6 ci3](ry2alud2) \"next time\"",
-      "exampleSentences": [
-        {
-          "id": "62h5bbcv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035865"
-        },
-        {
-          "id": "gv4qp44k",
-          "corpus": "wiktionary",
-          "line": "4e75372fe206"
-        }
-      ]
+      "word": "next"
     }
   ],
   "traditional": "跟住",
   "jyutping": "gan1 zyu6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "starts the sentence about the next step: 跟住我哋要去邊呀 gan1 zyu6 ngo5 dei6 jiu3 heoi3 bin1 aa3 \"where are we going next?\". Careful: not for \"next\" before a noun, as in [下次 haa6 ci3](ry2alud2) \"next time\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "4k3otgxj",
+      "corpus": "cantohok",
+      "line": "i8ezaytw"
+    },
+    {
+      "id": "c5152cng",
+      "corpus": "hambaanglaang",
+      "line": "00012#0001"
+    },
+    {
+      "id": "kaasnvx4",
+      "corpus": "cantohok",
+      "line": "kaasnvx4"
+    },
+    {
+      "id": "iw5ri6yg",
+      "corpus": "cantohok",
+      "line": "5l6hin0y"
+    },
+    {
+      "id": "yt0fma18",
+      "corpus": "hambaanglaang",
+      "line": "00167p#0044"
+    },
+    {
+      "id": "htl5lrcj",
+      "corpus": "hambaanglaang",
+      "line": "00143p#0008"
+    },
+    {
+      "id": "3ut2m06z",
+      "corpus": "tatoeba",
+      "line": "387614"
+    },
+    {
+      "id": "yjwkdcke",
+      "corpus": "cantohok",
+      "line": "yjwkdcke"
+    },
+    {
+      "id": "62h5bbcv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035865"
+    },
+    {
+      "id": "gv4qp44k",
+      "corpus": "wiktionary",
+      "line": "4e75372fe206"
+    }
+  ]
 }

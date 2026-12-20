@@ -1,47 +1,40 @@
 {
   "id": "4puqetlr",
   "partOfSpeech": "noun",
+  "meaning": "motive, what drives someone to do something",
   "english": [
     {
       "id": "tctdidmz",
-      "word": "motive",
-      "meaning": "motive, what drives someone to do something",
-      "note": "for an everyday \"reason\", see: [原因 jyun4 jan1](cid1wb5j) or [理由 lei5 jau4](ff6btxtu)",
-      "exampleSentences": [
-        {
-          "id": "5lb5q2g6",
-          "corpus": "tatoeba",
-          "line": "5359786"
-        },
-        {
-          "id": "0cpbrxit",
-          "corpus": "cantohok",
-          "line": "0cpbrxit"
-        }
-      ]
+      "word": "motive"
     },
     {
       "id": "imcf1a43",
-      "word": "motivation",
-      "meaning": "motive, what drives someone to do something",
-      "note": "for an everyday \"reason\", see: [原因 jyun4 jan1](cid1wb5j) or [理由 lei5 jau4](ff6btxtu)",
-      "exampleSentences": []
+      "word": "motivation"
     },
     {
       "id": "po1ia0op",
-      "word": "reason",
-      "meaning": "motive, what drives someone to do something",
-      "note": "for an everyday \"reason\", see: [原因 jyun4 jan1](cid1wb5j) or [理由 lei5 jau4](ff6btxtu)",
-      "exampleSentences": [
-        {
-          "id": "vq1i3jfd",
-          "corpus": "cantohok",
-          "line": "vq1i3jfd"
-        }
-      ]
+      "word": "reason"
     }
   ],
   "traditional": "動機",
   "jyutping": "dung6 gei1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for an everyday \"reason\", see: [原因 jyun4 jan1](cid1wb5j) or [理由 lei5 jau4](ff6btxtu)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5lb5q2g6",
+      "corpus": "tatoeba",
+      "line": "5359786"
+    },
+    {
+      "id": "0cpbrxit",
+      "corpus": "cantohok",
+      "line": "0cpbrxit"
+    },
+    {
+      "id": "vq1i3jfd",
+      "corpus": "cantohok",
+      "line": "vq1i3jfd"
+    }
+  ]
 }

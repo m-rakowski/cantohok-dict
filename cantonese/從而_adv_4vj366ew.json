@@ -1,33 +1,33 @@
 {
   "id": "4vj366ew",
   "partOfSpeech": "adv",
+  "meaning": "by that means, leading to a result",
   "english": [
     {
       "id": "eij9ihys",
-      "word": "thereby",
-      "meaning": "by that means, leading to a result",
-      "register": "written",
-      "note": "written and formal; in speech, usually [咁就 gam3 zau6](1rkihudg)",
-      "exampleSentences": [
-        {
-          "id": "tue07uu2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38921039"
-        },
-        {
-          "id": "1yfva9vp",
-          "corpus": "hkcancor",
-          "line": "6476e9374e12c735"
-        },
-        {
-          "id": "3cq9zm53",
-          "corpus": "cantohok",
-          "line": "3cq9zm53"
-        }
-      ]
+      "word": "thereby"
     }
   ],
   "traditional": "從而",
   "jyutping": "cung4 ji4",
-  "cantonesePartOfSpeech": "conjunction"
+  "register": "written",
+  "note": "written and formal; in speech, usually [咁就 gam3 zau6](1rkihudg)",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "tue07uu2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38921039"
+    },
+    {
+      "id": "1yfva9vp",
+      "corpus": "hkcancor",
+      "line": "6476e9374e12c735"
+    },
+    {
+      "id": "3cq9zm53",
+      "corpus": "cantohok",
+      "line": "3cq9zm53"
+    }
+  ]
 }

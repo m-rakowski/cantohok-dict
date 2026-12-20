@@ -1,47 +1,47 @@
 {
   "id": "7joftyff",
   "partOfSpeech": "pron",
+  "meaning": "the same, no different",
   "english": [
     {
       "id": "ck6ajwmr",
-      "word": "same",
-      "meaning": "the same, no different",
-      "note": "no 係 needed before it: 兩個一樣 loeng5 go3 jat1 joeng6 \"the two are the same\". For \"not the same\", say [唔一樣 m4 jat1 joeng6](t8zw2umk)",
-      "exampleSentences": [
-        {
-          "id": "mwjy1oln",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40984557"
-        },
-        {
-          "id": "sk35vutw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955348"
-        },
-        {
-          "id": "namc88z4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902646"
-        },
-        {
-          "id": "zl8bxqqu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955516"
-        },
-        {
-          "id": "ipe1lhlp",
-          "corpus": "cantohok",
-          "line": "ipe1lhlp"
-        },
-        {
-          "id": "hdjgcmmr",
-          "corpus": "hambaanglaang",
-          "line": "00012#0002"
-        }
-      ]
+      "word": "same"
     }
   ],
   "traditional": "一樣",
   "jyutping": "jat1 joeng6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "no 係 needed before it: 兩個一樣 loeng5 go3 jat1 joeng6 \"the two are the same\". For \"not the same\", say [唔一樣 m4 jat1 joeng6](t8zw2umk)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "mwjy1oln",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40984557"
+    },
+    {
+      "id": "sk35vutw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955348"
+    },
+    {
+      "id": "namc88z4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902646"
+    },
+    {
+      "id": "zl8bxqqu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955516"
+    },
+    {
+      "id": "ipe1lhlp",
+      "corpus": "cantohok",
+      "line": "ipe1lhlp"
+    },
+    {
+      "id": "hdjgcmmr",
+      "corpus": "hambaanglaang",
+      "line": "00012#0002"
+    }
+  ]
 }

@@ -1,53 +1,50 @@
 {
   "id": "9pa3qhyp",
   "partOfSpeech": "noun",
+  "meaning": "two-way exchange between people",
   "english": [
     {
       "id": "ravyomgq",
-      "word": "interaction",
-      "meaning": "two-way exchange between people",
-      "exampleSentences": [
-        {
-          "id": "4oa17oxc",
-          "corpus": "cantohok",
-          "line": "4oa17oxc"
-        }
-      ]
+      "word": "interaction"
     },
     {
       "id": "9vjjnm2l",
-      "word": "communication",
-      "meaning": "two-way exchange between people",
-      "exampleSentences": [
-        {
-          "id": "kpkftn5s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37562389"
-        },
-        {
-          "id": "5n6gigfx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357901"
-        },
-        {
-          "id": "qf5557e9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38940928"
-        },
-        {
-          "id": "bfj03qs9",
-          "corpus": "hkcancor",
-          "line": "dd966f056aebfb5a"
-        },
-        {
-          "id": "qau1el39",
-          "corpus": "cantohok",
-          "line": "tc81byfz"
-        }
-      ]
+      "word": "communication"
     }
   ],
   "traditional": "交流",
   "jyutping": "gaau1 lau4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4oa17oxc",
+      "corpus": "cantohok",
+      "line": "4oa17oxc"
+    },
+    {
+      "id": "kpkftn5s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37562389"
+    },
+    {
+      "id": "5n6gigfx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357901"
+    },
+    {
+      "id": "qf5557e9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38940928"
+    },
+    {
+      "id": "bfj03qs9",
+      "corpus": "hkcancor",
+      "line": "dd966f056aebfb5a"
+    },
+    {
+      "id": "qau1el39",
+      "corpus": "cantohok",
+      "line": "tc81byfz"
+    }
+  ]
 }

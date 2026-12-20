@@ -1,43 +1,40 @@
 {
   "id": "dqkzw36r",
   "partOfSpeech": "adj",
+  "meaning": "against the law",
   "english": [
     {
       "id": "p96dcxta",
-      "word": "criminal",
-      "meaning": "against the law",
-      "exampleSentences": [
-        {
-          "id": "2rhq5a5u",
-          "corpus": "cantohok",
-          "line": "2rhq5a5u"
-        }
-      ]
+      "word": "criminal"
     },
     {
       "id": "qo80nmm3",
-      "word": "illegal",
-      "meaning": "against the law",
-      "exampleSentences": [
-        {
-          "id": "bhkes1c6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39505770"
-        },
-        {
-          "id": "4jrfrepp",
-          "corpus": "cantohok",
-          "line": "w5yrt7o9"
-        },
-        {
-          "id": "vqm06cut",
-          "corpus": "cantohok",
-          "line": "vqm06cut"
-        }
-      ]
+      "word": "illegal"
     }
   ],
   "traditional": "違法",
   "jyutping": "wai4 faat3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2rhq5a5u",
+      "corpus": "cantohok",
+      "line": "2rhq5a5u"
+    },
+    {
+      "id": "bhkes1c6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39505770"
+    },
+    {
+      "id": "4jrfrepp",
+      "corpus": "cantohok",
+      "line": "w5yrt7o9"
+    },
+    {
+      "id": "vqm06cut",
+      "corpus": "cantohok",
+      "line": "vqm06cut"
+    }
+  ]
 }

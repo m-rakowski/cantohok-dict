@@ -1,55 +1,51 @@
 {
   "id": "57amwaqb",
   "partOfSpeech": "conj",
+  "meaning": "even though, despite the fact that",
   "english": [
     {
       "id": "wgzi0ywd",
-      "word": "although",
-      "meaning": "even though, despite the fact that",
-      "note": "Careful: unlike English, the other half of the sentence usually still takes [但係 daan6 hai6](05kazzp5) \"but\".",
-      "exampleSentences": [
-        {
-          "id": "loqrt7x0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38971315"
-        },
-        {
-          "id": "xv262661",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010965"
-        },
-        {
-          "id": "ktypamcb",
-          "corpus": "cantohok",
-          "line": "ktypamcb"
-        },
-        {
-          "id": "246mix1c",
-          "corpus": "cantohok",
-          "line": "3dz8cwc0"
-        },
-        {
-          "id": "ct580khp",
-          "corpus": "cantohok",
-          "line": "0aoltuur"
-        }
-      ]
+      "word": "although"
     },
     {
       "id": "gkrf50y4",
-      "word": "though",
-      "meaning": "even though, despite the fact that",
-      "note": "Careful: unlike English, the other half of the sentence usually still takes [但係 daan6 hai6](05kazzp5) \"but\".",
-      "exampleSentences": [
-        {
-          "id": "bbcpsz7u",
-          "corpus": "cantohok",
-          "line": "bbcpsz7u"
-        }
-      ]
+      "word": "though"
     }
   ],
   "traditional": "雖然",
   "jyutping": "seoi1 jin4",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "Careful: unlike English, the other half of the sentence usually still takes [但係 daan6 hai6](05kazzp5) \"but\".",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "loqrt7x0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38971315"
+    },
+    {
+      "id": "xv262661",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010965"
+    },
+    {
+      "id": "ktypamcb",
+      "corpus": "cantohok",
+      "line": "ktypamcb"
+    },
+    {
+      "id": "246mix1c",
+      "corpus": "cantohok",
+      "line": "3dz8cwc0"
+    },
+    {
+      "id": "ct580khp",
+      "corpus": "cantohok",
+      "line": "0aoltuur"
+    },
+    {
+      "id": "bbcpsz7u",
+      "corpus": "cantohok",
+      "line": "bbcpsz7u"
+    }
+  ]
 }

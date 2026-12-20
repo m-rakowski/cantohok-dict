@@ -1,70 +1,66 @@
 {
   "id": "v2mn0oi3",
   "partOfSpeech": "noun",
+  "meaning": "station or stop for public transport",
   "english": [
     {
       "id": "shlw4gq4",
-      "word": "station",
-      "meaning": "station or stop for public transport",
-      "note": "eg. [巴士站 baa1 si2 zaam6](zxnq3rth) \"bus stop\", [地鐵站 dei6 tit3 zaam6](o44pnheg) \"MTR station\", 下一個站 haa6 jat1 go3 zaam6 \"the next stop\"",
-      "exampleSentences": [
-        {
-          "id": "vh62fs6j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834096"
-        },
-        {
-          "id": "hv8d1qlj",
-          "corpus": "cantohok",
-          "line": "vt98l9yu"
-        },
-        {
-          "id": "6kwreqvl",
-          "corpus": "cantohok",
-          "line": "6kwreqvl"
-        },
-        {
-          "id": "7bajqne8",
-          "corpus": "hambaanglaang",
-          "line": "00045#0037"
-        },
-        {
-          "id": "pkq33gfm",
-          "corpus": "cantohok",
-          "line": "1fx0lq49"
-        }
-      ]
+      "word": "station"
     },
     {
       "id": "hwuch6qi",
-      "word": "stop",
-      "meaning": "station or stop for public transport",
-      "note": "eg. [巴士站 baa1 si2 zaam6](zxnq3rth) \"bus stop\", [地鐵站 dei6 tit3 zaam6](o44pnheg) \"MTR station\", 下一個站 haa6 jat1 go3 zaam6 \"the next stop\"",
-      "exampleSentences": [
-        {
-          "id": "ynd69j7c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759497"
-        },
-        {
-          "id": "ukpl6a18",
-          "corpus": "tatoeba",
-          "line": "598143"
-        },
-        {
-          "id": "hmh9mipv",
-          "corpus": "cantohok",
-          "line": "rp4weed1"
-        },
-        {
-          "id": "h0c2qug7",
-          "corpus": "hambaanglaang",
-          "line": "00045#0029"
-        }
-      ]
+      "word": "stop"
     }
   ],
   "traditional": "站",
   "jyutping": "zaam6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. [巴士站 baa1 si2 zaam6](zxnq3rth) \"bus stop\", [地鐵站 dei6 tit3 zaam6](o44pnheg) \"MTR station\", 下一個站 haa6 jat1 go3 zaam6 \"the next stop\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vh62fs6j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834096"
+    },
+    {
+      "id": "hv8d1qlj",
+      "corpus": "cantohok",
+      "line": "vt98l9yu"
+    },
+    {
+      "id": "6kwreqvl",
+      "corpus": "cantohok",
+      "line": "6kwreqvl"
+    },
+    {
+      "id": "7bajqne8",
+      "corpus": "hambaanglaang",
+      "line": "00045#0037"
+    },
+    {
+      "id": "pkq33gfm",
+      "corpus": "cantohok",
+      "line": "1fx0lq49"
+    },
+    {
+      "id": "ynd69j7c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759497"
+    },
+    {
+      "id": "ukpl6a18",
+      "corpus": "tatoeba",
+      "line": "598143"
+    },
+    {
+      "id": "hmh9mipv",
+      "corpus": "cantohok",
+      "line": "rp4weed1"
+    },
+    {
+      "id": "h0c2qug7",
+      "corpus": "hambaanglaang",
+      "line": "00045#0029"
+    }
+  ]
 }

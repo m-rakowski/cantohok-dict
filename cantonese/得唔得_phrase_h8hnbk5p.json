@@ -1,72 +1,72 @@
 {
   "id": "h8hnbk5p",
   "partOfSpeech": "phrase",
+  "meaning": "asking if something is all right or possible",
   "english": [
     {
       "id": "gsruln8f",
-      "word": "is it okay?",
-      "meaning": "asking if something is all right or possible",
-      "note": "add it after what you want to do: 我開窗得唔得呀？ ngo5 hoi1 coeng1 dak1 m4 dak1 aa3 \"can I open the window?\". Answer 得 dak1 for yes or 唔得 m4 dak1 for no",
-      "exampleSentences": [
-        {
-          "id": "gypfszij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272053"
-        },
-        {
-          "id": "vzlgrpfc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222837"
-        },
-        {
-          "id": "nwl60mxh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39293064"
-        },
-        {
-          "id": "bt6p21ri",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39115361"
-        },
-        {
-          "id": "vvn56d1i",
-          "corpus": "cantohok",
-          "line": "68f47v5p"
-        },
-        {
-          "id": "6t71rlxy",
-          "corpus": "tatoeba",
-          "line": "5751012"
-        },
-        {
-          "id": "btekac00",
-          "corpus": "cantohok",
-          "line": "j2bdw49b"
-        },
-        {
-          "id": "a8h6bcuq",
-          "corpus": "cantohok",
-          "line": "a8h6bcuq"
-        },
-        {
-          "id": "vyqpp9qd",
-          "corpus": "tatoeba",
-          "line": "12133463"
-        },
-        {
-          "id": "inn6dn7o",
-          "corpus": "cantohok",
-          "line": "toayp68i"
-        },
-        {
-          "id": "o3jwgyvm",
-          "corpus": "wiktionary",
-          "line": "4d02be3ca341"
-        }
-      ]
+      "word": "is it okay?"
     }
   ],
   "traditional": "得唔得",
   "jyutping": "dak1 m4 dak1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "add it after what you want to do: 我開窗得唔得呀？ ngo5 hoi1 coeng1 dak1 m4 dak1 aa3 \"can I open the window?\". Answer 得 dak1 for yes or 唔得 m4 dak1 for no",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "gypfszij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272053"
+    },
+    {
+      "id": "vzlgrpfc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222837"
+    },
+    {
+      "id": "nwl60mxh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39293064"
+    },
+    {
+      "id": "bt6p21ri",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39115361"
+    },
+    {
+      "id": "vvn56d1i",
+      "corpus": "cantohok",
+      "line": "68f47v5p"
+    },
+    {
+      "id": "6t71rlxy",
+      "corpus": "tatoeba",
+      "line": "5751012"
+    },
+    {
+      "id": "btekac00",
+      "corpus": "cantohok",
+      "line": "j2bdw49b"
+    },
+    {
+      "id": "a8h6bcuq",
+      "corpus": "cantohok",
+      "line": "a8h6bcuq"
+    },
+    {
+      "id": "vyqpp9qd",
+      "corpus": "tatoeba",
+      "line": "12133463"
+    },
+    {
+      "id": "inn6dn7o",
+      "corpus": "cantohok",
+      "line": "toayp68i"
+    },
+    {
+      "id": "o3jwgyvm",
+      "corpus": "wiktionary",
+      "line": "4d02be3ca341"
+    }
+  ]
 }

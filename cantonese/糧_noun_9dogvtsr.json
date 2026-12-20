@@ -1,55 +1,51 @@
 {
   "id": "9dogvtsr",
   "partOfSpeech": "noun",
+  "meaning": "wages from a job",
   "english": [
     {
       "id": "upmo0dda",
-      "word": "pay",
-      "meaning": "wages from a job",
-      "note": "casual. Heard a lot in [出糧 ceot1 loeng4](g38fhh0b) \"get paid\". For how much someone earns, see [人工 jan4 gung1](7xo99b5x).",
-      "exampleSentences": [
-        {
-          "id": "5i3exezv",
-          "corpus": "hkcancor",
-          "line": "038c9212f545457c"
-        },
-        {
-          "id": "as1w4zp2",
-          "corpus": "hkcancor",
-          "line": "574ca87532792a64"
-        },
-        {
-          "id": "78xzc2hn",
-          "corpus": "cantohok",
-          "line": "78xzc2hn"
-        },
-        {
-          "id": "2un2ioni",
-          "corpus": "cantohok",
-          "line": "osildoi5"
-        }
-      ]
+      "word": "pay"
     },
     {
       "id": "a8w0702d",
-      "word": "salary",
-      "meaning": "wages from a job",
-      "note": "casual. Heard a lot in [出糧 ceot1 loeng4](g38fhh0b) \"get paid\". For how much someone earns, see [人工 jan4 gung1](7xo99b5x).",
-      "exampleSentences": [
-        {
-          "id": "axbpbc29",
-          "corpus": "cantohok",
-          "line": "axbpbc29"
-        },
-        {
-          "id": "6fdutiz1",
-          "corpus": "cantohok",
-          "line": "sr978ulv"
-        }
-      ]
+      "word": "salary"
     }
   ],
   "traditional": "糧",
   "jyutping": "loeng4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "casual. Heard a lot in [出糧 ceot1 loeng4](g38fhh0b) \"get paid\". For how much someone earns, see [人工 jan4 gung1](7xo99b5x).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5i3exezv",
+      "corpus": "hkcancor",
+      "line": "038c9212f545457c"
+    },
+    {
+      "id": "as1w4zp2",
+      "corpus": "hkcancor",
+      "line": "574ca87532792a64"
+    },
+    {
+      "id": "78xzc2hn",
+      "corpus": "cantohok",
+      "line": "78xzc2hn"
+    },
+    {
+      "id": "2un2ioni",
+      "corpus": "cantohok",
+      "line": "osildoi5"
+    },
+    {
+      "id": "axbpbc29",
+      "corpus": "cantohok",
+      "line": "axbpbc29"
+    },
+    {
+      "id": "6fdutiz1",
+      "corpus": "cantohok",
+      "line": "sr978ulv"
+    }
+  ]
 }

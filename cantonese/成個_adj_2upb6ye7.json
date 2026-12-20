@@ -1,62 +1,62 @@
 {
   "id": "2upb6ye7",
   "partOfSpeech": "adj",
+  "meaning": "the whole, entire",
   "english": [
     {
       "id": "4qn8bdms",
-      "word": "whole",
-      "meaning": "the whole, entire",
-      "note": "goes before the noun. 個 go3 is a classifier, so a noun counted with a different classifier takes that one after 成 seng4 instead",
-      "exampleSentences": [
-        {
-          "id": "23b1921q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40950088"
-        },
-        {
-          "id": "o2kexd83",
-          "corpus": "cantohok",
-          "line": "p4nm4f2f"
-        },
-        {
-          "id": "gtoh81j4",
-          "corpus": "cantohok",
-          "line": "duo8mje6"
-        },
-        {
-          "id": "5tdehhlp",
-          "corpus": "cantohok",
-          "line": "3xpqtmuj"
-        },
-        {
-          "id": "ucjfmwi7",
-          "corpus": "cantohok",
-          "line": "b7qy5r93"
-        },
-        {
-          "id": "fxlo31o8",
-          "corpus": "cantohok",
-          "line": "uzu9f91a"
-        },
-        {
-          "id": "z09uhrwm",
-          "corpus": "cantohok",
-          "line": "vc0h1c1d"
-        },
-        {
-          "id": "76v73bit",
-          "corpus": "cantohok",
-          "line": "ovlpcq5r"
-        },
-        {
-          "id": "8749jmln",
-          "corpus": "cantohok",
-          "line": "2v8nq4j4"
-        }
-      ]
+      "word": "whole"
     }
   ],
   "traditional": "成個",
   "jyutping": "seng4 go3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun. 個 go3 is a classifier, so a noun counted with a different classifier takes that one after 成 seng4 instead",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "23b1921q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40950088"
+    },
+    {
+      "id": "o2kexd83",
+      "corpus": "cantohok",
+      "line": "p4nm4f2f"
+    },
+    {
+      "id": "gtoh81j4",
+      "corpus": "cantohok",
+      "line": "duo8mje6"
+    },
+    {
+      "id": "5tdehhlp",
+      "corpus": "cantohok",
+      "line": "3xpqtmuj"
+    },
+    {
+      "id": "ucjfmwi7",
+      "corpus": "cantohok",
+      "line": "b7qy5r93"
+    },
+    {
+      "id": "fxlo31o8",
+      "corpus": "cantohok",
+      "line": "uzu9f91a"
+    },
+    {
+      "id": "z09uhrwm",
+      "corpus": "cantohok",
+      "line": "vc0h1c1d"
+    },
+    {
+      "id": "76v73bit",
+      "corpus": "cantohok",
+      "line": "ovlpcq5r"
+    },
+    {
+      "id": "8749jmln",
+      "corpus": "cantohok",
+      "line": "2v8nq4j4"
+    }
+  ]
 }

@@ -1,56 +1,50 @@
 {
   "id": "ddde3zyf",
   "partOfSpeech": "adj",
+  "meaning": "expecting things to turn out well",
   "english": [
     {
       "id": "u80mbxcw",
-      "word": "optimistic",
-      "meaning": "expecting things to turn out well",
-      "note": "opposite: [悲觀 bei1 gun1](g530kqd8) \"pessimistic\"",
-      "exampleSentences": [
-        {
-          "id": "7ni73bbc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881479"
-        },
-        {
-          "id": "gjcwtbkq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40464025"
-        },
-        {
-          "id": "tyykztkj",
-          "corpus": "cantohok",
-          "line": "tyykztkj"
-        },
-        {
-          "id": "260f4l1j",
-          "corpus": "cantohok",
-          "line": "260f4l1j"
-        },
-        {
-          "id": "t7hhoq20",
-          "corpus": "cantohok",
-          "line": "t7hhoq20"
-        }
-      ]
+      "word": "optimistic"
     },
     {
       "id": "914sbzun",
-      "word": "positive",
-      "meaning": "expecting things to turn out well",
-      "note": "opposite: [悲觀 bei1 gun1](g530kqd8) \"pessimistic\"",
-      "exampleSentences": []
+      "word": "positive"
     },
     {
       "id": "n2ldmsdf",
-      "word": "hopeful",
-      "meaning": "expecting things to turn out well",
-      "note": "opposite: [悲觀 bei1 gun1](g530kqd8) \"pessimistic\"",
-      "exampleSentences": []
+      "word": "hopeful"
     }
   ],
   "traditional": "樂觀",
   "jyutping": "lok6 gun1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [悲觀 bei1 gun1](g530kqd8) \"pessimistic\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "7ni73bbc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881479"
+    },
+    {
+      "id": "gjcwtbkq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40464025"
+    },
+    {
+      "id": "tyykztkj",
+      "corpus": "cantohok",
+      "line": "tyykztkj"
+    },
+    {
+      "id": "260f4l1j",
+      "corpus": "cantohok",
+      "line": "260f4l1j"
+    },
+    {
+      "id": "t7hhoq20",
+      "corpus": "cantohok",
+      "line": "t7hhoq20"
+    }
+  ]
 }

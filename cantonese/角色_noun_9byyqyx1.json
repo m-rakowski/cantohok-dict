@@ -1,58 +1,55 @@
 {
   "id": "9byyqyx1",
   "partOfSpeech": "noun",
+  "meaning": "part in a story, film or play; a person's role",
   "english": [
     {
       "id": "1mavaamz",
-      "word": "role",
-      "meaning": "part in a story, film or play; a person's role",
-      "exampleSentences": [
-        {
-          "id": "yzqqvaok",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998777"
-        },
-        {
-          "id": "yxpgxam5",
-          "corpus": "cantohok",
-          "line": "yxpgxam5"
-        },
-        {
-          "id": "8mwj92ao",
-          "corpus": "cantohok",
-          "line": "t1jl7c0n"
-        }
-      ]
+      "word": "role"
     },
     {
       "id": "wxwjfvcw",
-      "word": "character",
-      "meaning": "part in a story, film or play; a person's role",
-      "exampleSentences": [
-        {
-          "id": "z8stz5bn",
-          "corpus": "cantohok",
-          "line": "z8stz5bn"
-        },
-        {
-          "id": "k9ae2qrt",
-          "corpus": "cantohok",
-          "line": "hzqfd7ti"
-        },
-        {
-          "id": "4ggkyjhv",
-          "corpus": "cantohok",
-          "line": "eu425e56"
-        },
-        {
-          "id": "qanmoeuq",
-          "corpus": "cantohok",
-          "line": "lnmfyihf"
-        }
-      ]
+      "word": "character"
     }
   ],
   "traditional": "角色",
   "jyutping": "gok3 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yzqqvaok",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998777"
+    },
+    {
+      "id": "yxpgxam5",
+      "corpus": "cantohok",
+      "line": "yxpgxam5"
+    },
+    {
+      "id": "8mwj92ao",
+      "corpus": "cantohok",
+      "line": "t1jl7c0n"
+    },
+    {
+      "id": "z8stz5bn",
+      "corpus": "cantohok",
+      "line": "z8stz5bn"
+    },
+    {
+      "id": "k9ae2qrt",
+      "corpus": "cantohok",
+      "line": "hzqfd7ti"
+    },
+    {
+      "id": "4ggkyjhv",
+      "corpus": "cantohok",
+      "line": "eu425e56"
+    },
+    {
+      "id": "qanmoeuq",
+      "corpus": "cantohok",
+      "line": "lnmfyihf"
+    }
+  ]
 }

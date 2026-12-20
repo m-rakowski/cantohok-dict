@@ -1,75 +1,64 @@
 {
   "id": "jpujr8hs",
   "partOfSpeech": "verb",
+  "meaning": "spread or transmit (information, ideas, disease)",
   "english": [
     {
       "id": "askk8f0z",
-      "word": "disseminate",
-      "meaning": "spread or transmit (information, ideas, disease)",
-      "note": "rather formal. Used eg. for a virus: 病毒經空氣傳播 beng6 duk6 ging1 hung1 hei3 cyun4 bo3 \"the virus spreads through the air\"",
-      "exampleSentences": [
-        {
-          "id": "5voo7l63",
-          "corpus": "cantohok",
-          "line": "5voo7l63"
-        },
-        {
-          "id": "n26bn6j9",
-          "corpus": "cantohok",
-          "line": "n26bn6j9"
-        }
-      ]
+      "word": "disseminate"
     },
     {
       "id": "0skmvfd8",
-      "word": "broadcast",
-      "meaning": "spread or transmit (information, ideas, disease)",
-      "note": "rather formal. Used eg. for a virus: 病毒經空氣傳播 beng6 duk6 ging1 hung1 hei3 cyun4 bo3 \"the virus spreads through the air\"",
-      "exampleSentences": []
+      "word": "broadcast"
     },
     {
       "id": "j7gw2wpj",
-      "word": "transmit",
-      "meaning": "spread or transmit (information, ideas, disease)",
-      "note": "rather formal. Used eg. for a virus: 病毒經空氣傳播 beng6 duk6 ging1 hung1 hei3 cyun4 bo3 \"the virus spreads through the air\"",
-      "exampleSentences": [
-        {
-          "id": "ejq4e2jh",
-          "corpus": "cantohok",
-          "line": "dbbdyzzz"
-        },
-        {
-          "id": "emeb1uxg",
-          "corpus": "cantohok",
-          "line": "emeb1uxg"
-        },
-        {
-          "id": "4trgeyhc",
-          "corpus": "cantohok",
-          "line": "cn2b9be5"
-        },
-        {
-          "id": "yz3fb6ol",
-          "corpus": "hambaanglaang",
-          "line": "00155p#0030"
-        }
-      ]
+      "word": "transmit"
     },
     {
       "id": "b80vkit7",
-      "word": "spread",
-      "meaning": "spread or transmit (information, ideas, disease)",
-      "note": "rather formal. Used eg. for a virus: 病毒經空氣傳播 beng6 duk6 ging1 hung1 hei3 cyun4 bo3 \"the virus spreads through the air\"",
-      "exampleSentences": [
-        {
-          "id": "k23k5zou",
-          "corpus": "cantohok",
-          "line": "k23k5zou"
-        }
-      ]
+      "word": "spread"
     }
   ],
   "traditional": "傳播",
   "jyutping": "cyun4 bo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "rather formal. Used eg. for a virus: 病毒經空氣傳播 beng6 duk6 ging1 hung1 hei3 cyun4 bo3 \"the virus spreads through the air\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5voo7l63",
+      "corpus": "cantohok",
+      "line": "5voo7l63"
+    },
+    {
+      "id": "n26bn6j9",
+      "corpus": "cantohok",
+      "line": "n26bn6j9"
+    },
+    {
+      "id": "ejq4e2jh",
+      "corpus": "cantohok",
+      "line": "dbbdyzzz"
+    },
+    {
+      "id": "emeb1uxg",
+      "corpus": "cantohok",
+      "line": "emeb1uxg"
+    },
+    {
+      "id": "4trgeyhc",
+      "corpus": "cantohok",
+      "line": "cn2b9be5"
+    },
+    {
+      "id": "yz3fb6ol",
+      "corpus": "hambaanglaang",
+      "line": "00155p#0030"
+    },
+    {
+      "id": "k23k5zou",
+      "corpus": "cantohok",
+      "line": "k23k5zou"
+    }
+  ]
 }

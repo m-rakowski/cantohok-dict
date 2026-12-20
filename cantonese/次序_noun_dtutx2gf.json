@@ -1,50 +1,46 @@
 {
   "id": "dtutx2gf",
   "partOfSpeech": "noun",
+  "meaning": "the order in which things come",
   "english": [
     {
       "id": "9wx3shkn",
-      "word": "sequence",
-      "meaning": "the order in which things come",
-      "note": "\"in order, one after another\" is [順住次序 seon6 zyu6 ci3 zeoi6](p9qqvkfk)",
-      "exampleSentences": [
-        {
-          "id": "vm2z3hpd",
-          "corpus": "cantohok",
-          "line": "vm2z3hpd"
-        }
-      ]
+      "word": "sequence"
     },
     {
       "id": "3gttvoo6",
-      "word": "order",
-      "meaning": "the order in which things come",
-      "note": "\"in order, one after another\" is [順住次序 seon6 zyu6 ci3 zeoi6](p9qqvkfk)",
-      "exampleSentences": [
-        {
-          "id": "163ycru5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40926801"
-        },
-        {
-          "id": "wvbn96ex",
-          "corpus": "cantohok",
-          "line": "09hni1g3"
-        },
-        {
-          "id": "kjfbldw1",
-          "corpus": "cantohok",
-          "line": "kjfbldw1"
-        },
-        {
-          "id": "borg40ms",
-          "corpus": "cantohok",
-          "line": "dhe15q7n"
-        }
-      ]
+      "word": "order"
     }
   ],
   "traditional": "次序",
   "jyutping": "ci3 zeoi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"in order, one after another\" is [順住次序 seon6 zyu6 ci3 zeoi6](p9qqvkfk)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vm2z3hpd",
+      "corpus": "cantohok",
+      "line": "vm2z3hpd"
+    },
+    {
+      "id": "163ycru5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40926801"
+    },
+    {
+      "id": "wvbn96ex",
+      "corpus": "cantohok",
+      "line": "09hni1g3"
+    },
+    {
+      "id": "kjfbldw1",
+      "corpus": "cantohok",
+      "line": "kjfbldw1"
+    },
+    {
+      "id": "borg40ms",
+      "corpus": "cantohok",
+      "line": "dhe15q7n"
+    }
+  ]
 }

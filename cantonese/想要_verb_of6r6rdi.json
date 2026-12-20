@@ -1,42 +1,42 @@
 {
   "id": "of6r6rdi",
   "partOfSpeech": "verb",
+  "meaning": "want, wish to have",
   "english": [
     {
       "id": "m5gzqej0",
-      "word": "want",
-      "meaning": "want, wish to have",
-      "note": "for \"want to\" do something, [想 soeng2](op9tl17y) alone goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "0wluh54v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37568001"
-        },
-        {
-          "id": "kqaejr5h",
-          "corpus": "cantohok",
-          "line": "wpvmhhkm"
-        },
-        {
-          "id": "65r9msf0",
-          "corpus": "cantohok",
-          "line": "raorr0xw"
-        },
-        {
-          "id": "nz8om42i",
-          "corpus": "cantohok",
-          "line": "18e193al"
-        },
-        {
-          "id": "mf6t243g",
-          "corpus": "cantohok",
-          "line": "mf6t243g"
-        }
-      ]
+      "word": "want"
     }
   ],
   "traditional": "想要",
   "jyutping": "soeng2 jiu3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for \"want to\" do something, [想 soeng2](op9tl17y) alone goes before the verb",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0wluh54v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37568001"
+    },
+    {
+      "id": "kqaejr5h",
+      "corpus": "cantohok",
+      "line": "wpvmhhkm"
+    },
+    {
+      "id": "65r9msf0",
+      "corpus": "cantohok",
+      "line": "raorr0xw"
+    },
+    {
+      "id": "nz8om42i",
+      "corpus": "cantohok",
+      "line": "18e193al"
+    },
+    {
+      "id": "mf6t243g",
+      "corpus": "cantohok",
+      "line": "mf6t243g"
+    }
+  ]
 }

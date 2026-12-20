@@ -1,41 +1,37 @@
 {
   "id": "xs67itfb",
   "partOfSpeech": "noun",
+  "meaning": "skilled manual worker",
   "english": [
     {
       "id": "29hokvl1",
-      "word": "craftsman",
-      "meaning": "skilled manual worker",
-      "register": "written",
-      "note": "written and formal. In speech, a skilled tradesperson is often called [師傅 si1 fu6](35yamxd4)",
-      "exampleSentences": [
-        {
-          "id": "xfig4960",
-          "corpus": "cantohok",
-          "line": "xfig4960"
-        },
-        {
-          "id": "hit6atub",
-          "corpus": "cantohok",
-          "line": "w8o40lzi"
-        },
-        {
-          "id": "ywfppd0h",
-          "corpus": "cantohok",
-          "line": "odn4pzmh"
-        }
-      ]
+      "word": "craftsman"
     },
     {
       "id": "zme54foe",
-      "word": "artisan",
-      "meaning": "skilled manual worker",
-      "register": "written",
-      "note": "written and formal. In speech, a skilled tradesperson is often called [師傅 si1 fu6](35yamxd4)",
-      "exampleSentences": []
+      "word": "artisan"
     }
   ],
   "traditional": "工匠",
   "jyutping": "gung1 zoeng6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. In speech, a skilled tradesperson is often called [師傅 si1 fu6](35yamxd4)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xfig4960",
+      "corpus": "cantohok",
+      "line": "xfig4960"
+    },
+    {
+      "id": "hit6atub",
+      "corpus": "cantohok",
+      "line": "w8o40lzi"
+    },
+    {
+      "id": "ywfppd0h",
+      "corpus": "cantohok",
+      "line": "odn4pzmh"
+    }
+  ]
 }

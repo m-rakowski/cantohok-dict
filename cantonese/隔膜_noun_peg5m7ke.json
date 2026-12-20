@@ -1,31 +1,31 @@
 {
   "id": "peg5m7ke",
   "partOfSpeech": "noun",
+  "meaning": "emotional distance between people",
   "english": [
     {
       "id": "ezfoijt6",
-      "word": "coldness",
-      "meaning": "emotional distance between people",
-      "exampleSentences": [
-        {
-          "id": "bb4d0pgc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913064"
-        },
-        {
-          "id": "ladblxp6",
-          "corpus": "hkcancor",
-          "line": "a7a73fa4fe7c2f71"
-        },
-        {
-          "id": "r0efvnuc",
-          "corpus": "cantohok",
-          "line": "r0efvnuc"
-        }
-      ]
+      "word": "coldness"
     }
   ],
   "traditional": "隔膜",
   "jyutping": "gaak3 mok6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bb4d0pgc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913064"
+    },
+    {
+      "id": "ladblxp6",
+      "corpus": "hkcancor",
+      "line": "a7a73fa4fe7c2f71"
+    },
+    {
+      "id": "r0efvnuc",
+      "corpus": "cantohok",
+      "line": "r0efvnuc"
+    }
+  ]
 }

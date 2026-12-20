@@ -1,27 +1,27 @@
 {
   "id": "crm9seb3",
   "partOfSpeech": "verb",
+  "meaning": "to rent or rent out",
   "english": [
     {
       "id": "mdpkbxcd",
-      "word": "rent",
-      "meaning": "to rent or rent out",
-      "note": "works for both the tenant and the owner; [租畀人 zou1 bei2 jan4](yekn1rqk) makes \"rent out\" clear. \"pay rent\" is [交租 gaau1 zou1](3v2nfl98)",
-      "exampleSentences": [
-        {
-          "id": "k06yuvt3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39244639"
-        },
-        {
-          "id": "4bvs5xqr",
-          "corpus": "cantohok",
-          "line": "4bvs5xqr"
-        }
-      ]
+      "word": "rent"
     }
   ],
   "traditional": "租",
   "jyutping": "zou1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "works for both the tenant and the owner; [租畀人 zou1 bei2 jan4](yekn1rqk) makes \"rent out\" clear. \"pay rent\" is [交租 gaau1 zou1](3v2nfl98)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "k06yuvt3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39244639"
+    },
+    {
+      "id": "4bvs5xqr",
+      "corpus": "cantohok",
+      "line": "4bvs5xqr"
+    }
+  ]
 }

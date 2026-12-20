@@ -1,83 +1,75 @@
 {
   "id": "rvhsud53",
   "partOfSpeech": "verb",
+  "meaning": "not allow someone to do something",
   "english": [
     {
       "id": "8s78rcmt",
-      "word": "forbid",
-      "meaning": "not allow someone to do something",
-      "note": "the person goes right after it, then the action: 媽媽唔准我去 maa4 maa1 m4 zeon2 ngo5 heoi3 \"Mom won't let me go\"",
-      "exampleSentences": [
-        {
-          "id": "1g5ecfbl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142132"
-        },
-        {
-          "id": "w3b5tm6x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31842225"
-        },
-        {
-          "id": "t5e6vbhw",
-          "corpus": "cantohok",
-          "line": "t5e6vbhw"
-        },
-        {
-          "id": "fcmw11s2",
-          "corpus": "hambaanglaang",
-          "line": "00118p#0013"
-        },
-        {
-          "id": "3zr0jhc9",
-          "corpus": "cantohok",
-          "line": "4e9ffaj5"
-        },
-        {
-          "id": "rvj6enx5",
-          "corpus": "hambaanglaang",
-          "line": "00157p#0025"
-        },
-        {
-          "id": "09ldul8n",
-          "corpus": "cantohok",
-          "line": "uhhwnj1z"
-        },
-        {
-          "id": "698xvy15",
-          "corpus": "cantohok",
-          "line": "2ps7znu3"
-        }
-      ]
+      "word": "forbid"
     },
     {
       "id": "a49mr0at",
-      "word": "ban",
-      "meaning": "not allow someone to do something",
-      "note": "the person goes right after it, then the action: 媽媽唔准我去 maa4 maa1 m4 zeon2 ngo5 heoi3 \"Mom won't let me go\"",
-      "exampleSentences": [
-        {
-          "id": "xq8ww8pb",
-          "corpus": "cantohok",
-          "line": "xq8ww8pb"
-        }
-      ]
+      "word": "ban"
     },
     {
       "id": "aeqi3k4s",
-      "word": "prohibit",
-      "meaning": "not allow someone to do something",
-      "note": "the person goes right after it, then the action: 媽媽唔准我去 maa4 maa1 m4 zeon2 ngo5 heoi3 \"Mom won't let me go\"",
-      "exampleSentences": [
-        {
-          "id": "23iism5n",
-          "corpus": "cantohok",
-          "line": "23iism5n"
-        }
-      ]
+      "word": "prohibit"
     }
   ],
   "traditional": "唔准",
   "jyutping": "m4 zeon2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it, then the action: 媽媽唔准我去 maa4 maa1 m4 zeon2 ngo5 heoi3 \"Mom won't let me go\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1g5ecfbl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142132"
+    },
+    {
+      "id": "w3b5tm6x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31842225"
+    },
+    {
+      "id": "t5e6vbhw",
+      "corpus": "cantohok",
+      "line": "t5e6vbhw"
+    },
+    {
+      "id": "fcmw11s2",
+      "corpus": "hambaanglaang",
+      "line": "00118p#0013"
+    },
+    {
+      "id": "3zr0jhc9",
+      "corpus": "cantohok",
+      "line": "4e9ffaj5"
+    },
+    {
+      "id": "rvj6enx5",
+      "corpus": "hambaanglaang",
+      "line": "00157p#0025"
+    },
+    {
+      "id": "09ldul8n",
+      "corpus": "cantohok",
+      "line": "uhhwnj1z"
+    },
+    {
+      "id": "698xvy15",
+      "corpus": "cantohok",
+      "line": "2ps7znu3"
+    },
+    {
+      "id": "xq8ww8pb",
+      "corpus": "cantohok",
+      "line": "xq8ww8pb"
+    },
+    {
+      "id": "23iism5n",
+      "corpus": "cantohok",
+      "line": "23iism5n"
+    }
+  ]
 }

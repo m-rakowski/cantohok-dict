@@ -1,33 +1,33 @@
 {
   "id": "xmrk8yp9",
   "partOfSpeech": "adj",
+  "meaning": "widespread, broad in range",
   "english": [
     {
       "id": "evbv7a0i",
-      "word": "widespread",
-      "meaning": "widespread, broad in range",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "z0j7cdxm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882441"
-        },
-        {
-          "id": "qgxvtn4f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973364"
-        },
-        {
-          "id": "xdstrrn4",
-          "corpus": "cantohok",
-          "line": "xdstrrn4"
-        }
-      ]
+      "word": "widespread"
     }
   ],
   "traditional": "廣泛",
   "jyutping": "gwong2 faan6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "z0j7cdxm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882441"
+    },
+    {
+      "id": "qgxvtn4f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973364"
+    },
+    {
+      "id": "xdstrrn4",
+      "corpus": "cantohok",
+      "line": "xdstrrn4"
+    }
+  ]
 }

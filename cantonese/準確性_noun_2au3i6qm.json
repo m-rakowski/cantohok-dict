@@ -1,28 +1,28 @@
 {
   "id": "2au3i6qm",
   "partOfSpeech": "noun",
+  "meaning": "accuracy, being free from error",
   "english": [
     {
       "id": "6nijednc",
-      "word": "correctness",
-      "meaning": "accuracy, being free from error",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "obicj4an",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39193452"
-        },
-        {
-          "id": "quieuhpm",
-          "corpus": "cantohok",
-          "line": "quieuhpm"
-        }
-      ]
+      "word": "correctness"
     }
   ],
   "traditional": "準確性",
   "jyutping": "zeon2 kok3 sing3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "obicj4an",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39193452"
+    },
+    {
+      "id": "quieuhpm",
+      "corpus": "cantohok",
+      "line": "quieuhpm"
+    }
+  ]
 }

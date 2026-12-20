@@ -1,33 +1,33 @@
 {
   "id": "o5hx73s3",
   "partOfSpeech": "adj",
+  "meaning": "crazy, absurd",
   "english": [
     {
       "id": "jq5uceqx",
-      "word": "ludicrous",
-      "meaning": "crazy, absurd",
-      "register": "slang",
-      "note": "slang. Also means \"crazy, mad\", so it can easily insult when said about a person",
-      "exampleSentences": [
-        {
-          "id": "48uu641j",
-          "corpus": "cantohok",
-          "line": "48uu641j"
-        },
-        {
-          "id": "ljffidkm",
-          "corpus": "hkcancor",
-          "line": "1b2dd21f2e955bfe"
-        },
-        {
-          "id": "r6dynjmh",
-          "corpus": "cantohok",
-          "line": "lg32sl85"
-        }
-      ]
+      "word": "ludicrous"
     }
   ],
   "traditional": "痴線",
   "jyutping": "ci1 sin3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang. Also means \"crazy, mad\", so it can easily insult when said about a person",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "48uu641j",
+      "corpus": "cantohok",
+      "line": "48uu641j"
+    },
+    {
+      "id": "ljffidkm",
+      "corpus": "hkcancor",
+      "line": "1b2dd21f2e955bfe"
+    },
+    {
+      "id": "r6dynjmh",
+      "corpus": "cantohok",
+      "line": "lg32sl85"
+    }
+  ]
 }

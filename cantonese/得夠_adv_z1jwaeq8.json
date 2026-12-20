@@ -1,32 +1,32 @@
 {
   "id": "z1jwaeq8",
   "partOfSpeech": "adv",
+  "meaning": "enough, to a sufficient degree",
   "english": [
     {
       "id": "oed80dci",
-      "word": "sufficiently",
-      "meaning": "enough, to a sufficient degree",
-      "note": "goes after the verb: 學得夠 hok6 dak1 gau3 \"learn enough\"",
-      "exampleSentences": [
-        {
-          "id": "xomlkls3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113907"
-        },
-        {
-          "id": "66cke2sq",
-          "corpus": "cantohok",
-          "line": "66cke2sq"
-        },
-        {
-          "id": "gvpjqbae",
-          "corpus": "tatoeba",
-          "line": "5928734"
-        }
-      ]
+      "word": "sufficiently"
     }
   ],
   "traditional": "得夠",
   "jyutping": "dak1 gau3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after the verb: 學得夠 hok6 dak1 gau3 \"learn enough\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "xomlkls3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113907"
+    },
+    {
+      "id": "66cke2sq",
+      "corpus": "cantohok",
+      "line": "66cke2sq"
+    },
+    {
+      "id": "gvpjqbae",
+      "corpus": "tatoeba",
+      "line": "5928734"
+    }
+  ]
 }

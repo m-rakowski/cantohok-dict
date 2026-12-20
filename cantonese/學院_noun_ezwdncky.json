@@ -1,38 +1,35 @@
 {
   "id": "ezwdncky",
   "partOfSpeech": "noun",
+  "meaning": "college or faculty of a university",
   "english": [
     {
       "id": "iku0uo2n",
-      "word": "faculty",
-      "meaning": "college or faculty of a university",
-      "exampleSentences": [
-        {
-          "id": "zmngzrbj",
-          "corpus": "cantohok",
-          "line": "zmngzrbj"
-        }
-      ]
+      "word": "faculty"
     },
     {
       "id": "3617mkay",
-      "word": "college",
-      "meaning": "college or faculty of a university",
-      "exampleSentences": [
-        {
-          "id": "xb3ll2dc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807704"
-        },
-        {
-          "id": "27fuyyjl",
-          "corpus": "cantohok",
-          "line": "27fuyyjl"
-        }
-      ]
+      "word": "college"
     }
   ],
   "traditional": "學院",
   "jyutping": "hok6 jyun2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zmngzrbj",
+      "corpus": "cantohok",
+      "line": "zmngzrbj"
+    },
+    {
+      "id": "xb3ll2dc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807704"
+    },
+    {
+      "id": "27fuyyjl",
+      "corpus": "cantohok",
+      "line": "27fuyyjl"
+    }
+  ]
 }

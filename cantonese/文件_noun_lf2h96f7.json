@@ -1,78 +1,70 @@
 {
   "id": "lf2h96f7",
   "partOfSpeech": "noun",
+  "meaning": "document or paperwork; computer file",
   "english": [
     {
       "id": "yeeiiq4y",
-      "word": "document",
-      "meaning": "document or paperwork; computer file",
-      "note": "counted with [份 fan6](p53pvwtf)",
-      "exampleSentences": [
-        {
-          "id": "ize7s2nv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910551"
-        },
-        {
-          "id": "hdpz9ve8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699245"
-        },
-        {
-          "id": "8zyhljig",
-          "corpus": "cantohok",
-          "line": "5ihnd0u0"
-        },
-        {
-          "id": "d3oq4vfb",
-          "corpus": "cantohok",
-          "line": "d3oq4vfb"
-        },
-        {
-          "id": "kxkl8rwr",
-          "corpus": "cantohok",
-          "line": "vrumyd9h"
-        }
-      ]
+      "word": "document"
     },
     {
       "id": "rz7rd82h",
-      "word": "paperwork",
-      "meaning": "document or paperwork; computer file",
-      "note": "counted with [份 fan6](p53pvwtf)",
-      "exampleSentences": [
-        {
-          "id": "2m74ncxt",
-          "corpus": "cantohok",
-          "line": "2m74ncxt"
-        }
-      ]
+      "word": "paperwork"
     },
     {
       "id": "dgo1kk04",
-      "word": "file",
-      "meaning": "document or paperwork; computer file",
-      "note": "counted with [份 fan6](p53pvwtf)",
-      "exampleSentences": [
-        {
-          "id": "aupziejy",
-          "corpus": "cantohok",
-          "line": "aupziejy"
-        },
-        {
-          "id": "xktputbh",
-          "corpus": "cantohok",
-          "line": "10vqtxki"
-        },
-        {
-          "id": "nlbyvsy1",
-          "corpus": "cantohok",
-          "line": "q6ca2g7s"
-        }
-      ]
+      "word": "file"
     }
   ],
   "traditional": "文件",
   "jyutping": "man4 gin2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [份 fan6](p53pvwtf)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ize7s2nv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910551"
+    },
+    {
+      "id": "hdpz9ve8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699245"
+    },
+    {
+      "id": "8zyhljig",
+      "corpus": "cantohok",
+      "line": "5ihnd0u0"
+    },
+    {
+      "id": "d3oq4vfb",
+      "corpus": "cantohok",
+      "line": "d3oq4vfb"
+    },
+    {
+      "id": "kxkl8rwr",
+      "corpus": "cantohok",
+      "line": "vrumyd9h"
+    },
+    {
+      "id": "2m74ncxt",
+      "corpus": "cantohok",
+      "line": "2m74ncxt"
+    },
+    {
+      "id": "aupziejy",
+      "corpus": "cantohok",
+      "line": "aupziejy"
+    },
+    {
+      "id": "xktputbh",
+      "corpus": "cantohok",
+      "line": "10vqtxki"
+    },
+    {
+      "id": "nlbyvsy1",
+      "corpus": "cantohok",
+      "line": "q6ca2g7s"
+    }
+  ]
 }

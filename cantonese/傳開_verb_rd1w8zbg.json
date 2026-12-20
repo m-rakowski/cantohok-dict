@@ -1,51 +1,45 @@
 {
   "id": "rd1w8zbg",
   "partOfSpeech": "verb",
+  "meaning": "to spread from person to person (news, rumours)",
   "english": [
     {
       "id": "yqsiuram",
-      "word": "spread (of rumors)",
-      "meaning": "to spread from person to person (news, rumours)",
-      "note": "the news or rumour goes first: 消息傳開 siu1 sik1 cyun4 hoi1 \"the news spread\"",
-      "exampleSentences": []
+      "word": "spread (of rumors)"
     },
     {
       "id": "o0a3nkls",
-      "word": "spread",
-      "meaning": "to spread from person to person (news, rumours)",
-      "note": "the news or rumour goes first: 消息傳開 siu1 sik1 cyun4 hoi1 \"the news spread\"",
-      "exampleSentences": [
-        {
-          "id": "hh2yvpuf",
-          "corpus": "cantohok",
-          "line": "hh2yvpuf"
-        },
-        {
-          "id": "c7ocq72z",
-          "corpus": "cantohok",
-          "line": "t92k4f1n"
-        },
-        {
-          "id": "9yv9qzj5",
-          "corpus": "tatoeba",
-          "line": "1069277"
-        },
-        {
-          "id": "78zdvo7w",
-          "corpus": "cantohok",
-          "line": "x0w7v2jr"
-        }
-      ]
+      "word": "spread"
     },
     {
       "id": "0tbcpcxl",
-      "word": "circulate",
-      "meaning": "to spread from person to person (news, rumours)",
-      "note": "the news or rumour goes first: 消息傳開 siu1 sik1 cyun4 hoi1 \"the news spread\"",
-      "exampleSentences": []
+      "word": "circulate"
     }
   ],
   "traditional": "傳開",
   "jyutping": "cyun4 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the news or rumour goes first: 消息傳開 siu1 sik1 cyun4 hoi1 \"the news spread\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hh2yvpuf",
+      "corpus": "cantohok",
+      "line": "hh2yvpuf"
+    },
+    {
+      "id": "c7ocq72z",
+      "corpus": "cantohok",
+      "line": "t92k4f1n"
+    },
+    {
+      "id": "9yv9qzj5",
+      "corpus": "tatoeba",
+      "line": "1069277"
+    },
+    {
+      "id": "78zdvo7w",
+      "corpus": "cantohok",
+      "line": "x0w7v2jr"
+    }
+  ]
 }

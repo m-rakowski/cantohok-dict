@@ -1,43 +1,40 @@
 {
   "id": "a96wmtak",
   "partOfSpeech": "verb",
+  "meaning": "to rule over a country or people",
   "english": [
     {
       "id": "r1nyt76j",
-      "word": "rule",
-      "meaning": "to rule over a country or people",
-      "exampleSentences": [
-        {
-          "id": "8xqy4p8o",
-          "corpus": "cantohok",
-          "line": "v441d1zh"
-        },
-        {
-          "id": "yxz7mbuc",
-          "corpus": "cantohok",
-          "line": "e61b4oso"
-        },
-        {
-          "id": "karqkoeo",
-          "corpus": "cantohok",
-          "line": "karqkoeo"
-        }
-      ]
+      "word": "rule"
     },
     {
       "id": "ngb3zx18",
-      "word": "govern",
-      "meaning": "to rule over a country or people",
-      "exampleSentences": [
-        {
-          "id": "trnk7now",
-          "corpus": "cantohok",
-          "line": "trnk7now"
-        }
-      ]
+      "word": "govern"
     }
   ],
   "traditional": "統治",
   "jyutping": "tung2 zi6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8xqy4p8o",
+      "corpus": "cantohok",
+      "line": "v441d1zh"
+    },
+    {
+      "id": "yxz7mbuc",
+      "corpus": "cantohok",
+      "line": "e61b4oso"
+    },
+    {
+      "id": "karqkoeo",
+      "corpus": "cantohok",
+      "line": "karqkoeo"
+    },
+    {
+      "id": "trnk7now",
+      "corpus": "cantohok",
+      "line": "trnk7now"
+    }
+  ]
 }

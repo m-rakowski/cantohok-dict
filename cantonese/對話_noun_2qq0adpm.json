@@ -1,72 +1,65 @@
 {
   "id": "2qq0adpm",
   "partOfSpeech": "noun",
+  "meaning": "a conversation or dialogue, talk between people",
   "english": [
     {
       "id": "rc8mljmd",
-      "word": "dialogue",
-      "meaning": "a conversation or dialogue, talk between people",
-      "note": "for a casual chat, see: [傾偈 king1 gai2](mdafmtv1)",
-      "exampleSentences": []
+      "word": "dialogue"
     },
     {
       "id": "zo7uali6",
-      "word": "conversation",
-      "meaning": "a conversation or dialogue, talk between people",
-      "note": "for a casual chat, see: [傾偈 king1 gai2](mdafmtv1)",
-      "exampleSentences": [
-        {
-          "id": "y7tygoy7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067309"
-        },
-        {
-          "id": "0kpkul3s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852233"
-        },
-        {
-          "id": "ou0smyc1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38941303"
-        },
-        {
-          "id": "p9uelzb8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885553"
-        },
-        {
-          "id": "thkeub30",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955457"
-        },
-        {
-          "id": "rkt9yhqw",
-          "corpus": "cantohok",
-          "line": "rkt9yhqw"
-        },
-        {
-          "id": "a5ef4ntc",
-          "corpus": "cantohok",
-          "line": "02f4m37t"
-        }
-      ]
+      "word": "conversation"
     },
     {
       "id": "kym599gp",
-      "word": "talk",
-      "meaning": "a conversation or dialogue, talk between people",
-      "note": "for a casual chat, see: [傾偈 king1 gai2](mdafmtv1)",
-      "exampleSentences": [
-        {
-          "id": "zj2ohjup",
-          "corpus": "cantohok",
-          "line": "zj2ohjup"
-        }
-      ]
+      "word": "talk"
     }
   ],
   "traditional": "對話",
   "jyutping": "deoi3 waa6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a casual chat, see: [傾偈 king1 gai2](mdafmtv1)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y7tygoy7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067309"
+    },
+    {
+      "id": "0kpkul3s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852233"
+    },
+    {
+      "id": "ou0smyc1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38941303"
+    },
+    {
+      "id": "p9uelzb8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885553"
+    },
+    {
+      "id": "thkeub30",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955457"
+    },
+    {
+      "id": "rkt9yhqw",
+      "corpus": "cantohok",
+      "line": "rkt9yhqw"
+    },
+    {
+      "id": "a5ef4ntc",
+      "corpus": "cantohok",
+      "line": "02f4m37t"
+    },
+    {
+      "id": "zj2ohjup",
+      "corpus": "cantohok",
+      "line": "zj2ohjup"
+    }
+  ]
 }

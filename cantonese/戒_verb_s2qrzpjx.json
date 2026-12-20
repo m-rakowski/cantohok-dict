@@ -1,54 +1,51 @@
 {
   "id": "s2qrzpjx",
   "partOfSpeech": "verb",
+  "meaning": "give up a habit, eg. smoking or drinking",
   "english": [
     {
       "id": "8abdgd71",
-      "word": "give up",
-      "meaning": "give up a habit, eg. smoking or drinking",
-      "note": "eg. 戒煙 gaai3 jin1 \"quit smoking\", 戒酒 gaai3 zau2 \"quit drinking\". Careful: not for quitting a job, see: 辭職 ci4 zik1",
-      "exampleSentences": [
-        {
-          "id": "c0otc2cy",
-          "corpus": "tatoeba",
-          "line": "5734077"
-        },
-        {
-          "id": "t2rgj7yr",
-          "corpus": "tatoeba",
-          "line": "5374517"
-        },
-        {
-          "id": "zmp3va2p",
-          "corpus": "cantohok",
-          "line": "zmp3va2p"
-        },
-        {
-          "id": "c7n0t3y1",
-          "corpus": "cantohok",
-          "line": "nnhoncq3"
-        },
-        {
-          "id": "m6yox5qk",
-          "corpus": "cantohok",
-          "line": "cqj7igu0"
-        },
-        {
-          "id": "47tkwbcf",
-          "corpus": "tatoeba",
-          "line": "12056894"
-        }
-      ]
+      "word": "give up"
     },
     {
       "id": "ccn8awds",
-      "word": "quit",
-      "meaning": "give up a habit, eg. smoking or drinking",
-      "note": "eg. 戒煙 gaai3 jin1 \"quit smoking\", 戒酒 gaai3 zau2 \"quit drinking\". Careful: not for quitting a job, see: 辭職 ci4 zik1",
-      "exampleSentences": []
+      "word": "quit"
     }
   ],
   "traditional": "戒",
   "jyutping": "gaai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 戒煙 gaai3 jin1 \"quit smoking\", 戒酒 gaai3 zau2 \"quit drinking\". Careful: not for quitting a job, see: 辭職 ci4 zik1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "c0otc2cy",
+      "corpus": "tatoeba",
+      "line": "5734077"
+    },
+    {
+      "id": "t2rgj7yr",
+      "corpus": "tatoeba",
+      "line": "5374517"
+    },
+    {
+      "id": "zmp3va2p",
+      "corpus": "cantohok",
+      "line": "zmp3va2p"
+    },
+    {
+      "id": "c7n0t3y1",
+      "corpus": "cantohok",
+      "line": "nnhoncq3"
+    },
+    {
+      "id": "m6yox5qk",
+      "corpus": "cantohok",
+      "line": "cqj7igu0"
+    },
+    {
+      "id": "47tkwbcf",
+      "corpus": "tatoeba",
+      "line": "12056894"
+    }
+  ]
 }

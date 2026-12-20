@@ -1,27 +1,27 @@
 {
   "id": "af9opaye",
   "partOfSpeech": "adj",
+  "meaning": "alone, unaccompanied",
   "english": [
     {
       "id": "u980czwa",
-      "word": "solo",
-      "meaning": "alone, unaccompanied",
-      "note": "for doing something alone, in speech usually [一個人 jat1 go3 jan4](whqnm0eh)",
-      "exampleSentences": [
-        {
-          "id": "csfke4uh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924327"
-        },
-        {
-          "id": "d3rdh330",
-          "corpus": "cantohok",
-          "line": "d3rdh330"
-        }
-      ]
+      "word": "solo"
     }
   ],
   "traditional": "單獨",
   "jyutping": "daan1 duk6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "for doing something alone, in speech usually [一個人 jat1 go3 jan4](whqnm0eh)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "csfke4uh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924327"
+    },
+    {
+      "id": "d3rdh330",
+      "corpus": "cantohok",
+      "line": "d3rdh330"
+    }
+  ]
 }

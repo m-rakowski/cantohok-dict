@@ -1,33 +1,30 @@
 {
   "id": "r04oy6i1",
   "partOfSpeech": "noun",
+  "meaning": "quantity produced",
   "english": [
     {
       "id": "fffzvc5g",
-      "word": "output",
-      "meaning": "quantity produced",
-      "exampleSentences": [
-        {
-          "id": "p99xuf0j",
-          "corpus": "cantohok",
-          "line": "p99xuf0j"
-        }
-      ]
+      "word": "output"
     },
     {
       "id": "yockmw2d",
-      "word": "production",
-      "meaning": "quantity produced",
-      "exampleSentences": [
-        {
-          "id": "0ms1bbma",
-          "corpus": "cantohok",
-          "line": "0ms1bbma"
-        }
-      ]
+      "word": "production"
     }
   ],
   "traditional": "產量",
   "jyutping": "caan2 loeng6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "p99xuf0j",
+      "corpus": "cantohok",
+      "line": "p99xuf0j"
+    },
+    {
+      "id": "0ms1bbma",
+      "corpus": "cantohok",
+      "line": "0ms1bbma"
+    }
+  ]
 }

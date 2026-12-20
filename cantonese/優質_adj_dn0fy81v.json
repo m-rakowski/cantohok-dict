@@ -1,26 +1,26 @@
 {
   "id": "dn0fy81v",
   "partOfSpeech": "adj",
+  "meaning": "of very high quality",
   "english": [
     {
       "id": "9saczigm",
-      "word": "top-quality",
-      "meaning": "of very high quality",
-      "exampleSentences": [
-        {
-          "id": "9byyvcad",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39134978"
-        },
-        {
-          "id": "vmftoycr",
-          "corpus": "cantohok",
-          "line": "vmftoycr"
-        }
-      ]
+      "word": "top-quality"
     }
   ],
   "traditional": "優質",
   "jyutping": "jau1 zat1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9byyvcad",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39134978"
+    },
+    {
+      "id": "vmftoycr",
+      "corpus": "cantohok",
+      "line": "vmftoycr"
+    }
+  ]
 }

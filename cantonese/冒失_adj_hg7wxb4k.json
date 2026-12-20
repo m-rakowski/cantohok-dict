@@ -1,36 +1,32 @@
 {
   "id": "hg7wxb4k",
   "partOfSpeech": "adj",
+  "meaning": "rash and careless in behaviour",
   "english": [
     {
       "id": "lbyi8d9u",
-      "word": "impulsive",
-      "meaning": "rash and careless in behaviour",
-      "note": "written style",
-      "exampleSentences": [
-        {
-          "id": "arrmlnn5",
-          "corpus": "cantohok",
-          "line": "arrmlnn5"
-        }
-      ]
+      "word": "impulsive"
     },
     {
       "id": "lwsv3umn",
-      "word": "rash",
-      "meaning": "rash and careless in behaviour",
-      "register": "written",
-      "note": "written style",
-      "exampleSentences": [
-        {
-          "id": "ij7f868q",
-          "corpus": "cantohok",
-          "line": "ij7f868q"
-        }
-      ]
+      "word": "rash"
     }
   ],
   "traditional": "冒失",
   "jyutping": "mou6 sat1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written style",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "arrmlnn5",
+      "corpus": "cantohok",
+      "line": "arrmlnn5"
+    },
+    {
+      "id": "ij7f868q",
+      "corpus": "cantohok",
+      "line": "ij7f868q"
+    }
+  ]
 }

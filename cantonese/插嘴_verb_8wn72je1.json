@@ -1,43 +1,40 @@
 {
   "id": "8wn72je1",
   "partOfSpeech": "verb",
+  "meaning": "to cut in while someone else is speaking",
   "english": [
     {
       "id": "3nwqae39",
-      "word": "interrupt",
-      "meaning": "to cut in while someone else is speaking",
-      "exampleSentences": [
-        {
-          "id": "6r5o866u",
-          "corpus": "cantohok",
-          "line": "6r5o866u"
-        },
-        {
-          "id": "szr4a5p9",
-          "corpus": "cantohok",
-          "line": "w80so80m"
-        }
-      ]
+      "word": "interrupt"
     },
     {
       "id": "hlybw4bt",
-      "word": "interject",
-      "meaning": "to cut in while someone else is speaking",
-      "exampleSentences": [
-        {
-          "id": "7wcmyqdx",
-          "corpus": "cantohok",
-          "line": "7wcmyqdx"
-        },
-        {
-          "id": "7m99pzv1",
-          "corpus": "cantohok",
-          "line": "johi7wt6"
-        }
-      ]
+      "word": "interject"
     }
   ],
   "traditional": "插嘴",
   "jyutping": "caap3 zeoi2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6r5o866u",
+      "corpus": "cantohok",
+      "line": "6r5o866u"
+    },
+    {
+      "id": "szr4a5p9",
+      "corpus": "cantohok",
+      "line": "w80so80m"
+    },
+    {
+      "id": "7wcmyqdx",
+      "corpus": "cantohok",
+      "line": "7wcmyqdx"
+    },
+    {
+      "id": "7m99pzv1",
+      "corpus": "cantohok",
+      "line": "johi7wt6"
+    }
+  ]
 }

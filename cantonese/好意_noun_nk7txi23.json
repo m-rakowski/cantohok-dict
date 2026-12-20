@@ -1,40 +1,36 @@
 {
   "id": "nk7txi23",
   "partOfSpeech": "noun",
+  "meaning": "kind intention, goodwill",
   "english": [
     {
       "id": "6numj2ns",
-      "word": "goodwill",
-      "meaning": "kind intention, goodwill",
-      "note": "eg. thanking someone for a kind offer or gesture, also when politely turning it down",
-      "exampleSentences": [
-        {
-          "id": "uchpcaxm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35521551"
-        }
-      ]
+      "word": "goodwill"
     },
     {
       "id": "tfe8svds",
-      "word": "kindness",
-      "meaning": "kind intention, goodwill",
-      "note": "eg. thanking someone for a kind offer or gesture, also when politely turning it down",
-      "exampleSentences": [
-        {
-          "id": "cqucn5s9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32367028"
-        },
-        {
-          "id": "m4z85026",
-          "corpus": "cantohok",
-          "line": "m4z85026"
-        }
-      ]
+      "word": "kindness"
     }
   ],
   "traditional": "好意",
   "jyutping": "hou2 ji3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. thanking someone for a kind offer or gesture, also when politely turning it down",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uchpcaxm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35521551"
+    },
+    {
+      "id": "cqucn5s9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32367028"
+    },
+    {
+      "id": "m4z85026",
+      "corpus": "cantohok",
+      "line": "m4z85026"
+    }
+  ]
 }

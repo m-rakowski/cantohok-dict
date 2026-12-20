@@ -1,33 +1,30 @@
 {
   "id": "ei2rs5ni",
   "partOfSpeech": "adj",
+  "meaning": "carrying an electric current",
   "english": [
     {
       "id": "i3aytnwy",
-      "word": "live",
-      "meaning": "carrying an electric current",
-      "exampleSentences": [
-        {
-          "id": "ww7w1jlz",
-          "corpus": "cantohok",
-          "line": "ww7w1jlz"
-        }
-      ]
+      "word": "live"
     },
     {
       "id": "nxij3clg",
-      "word": "electrified",
-      "meaning": "carrying an electric current",
-      "exampleSentences": [
-        {
-          "id": "zgjdk8q9",
-          "corpus": "cantohok",
-          "line": "zgjdk8q9"
-        }
-      ]
+      "word": "electrified"
     }
   ],
   "traditional": "帶電",
   "jyutping": "daai3 din6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ww7w1jlz",
+      "corpus": "cantohok",
+      "line": "ww7w1jlz"
+    },
+    {
+      "id": "zgjdk8q9",
+      "corpus": "cantohok",
+      "line": "zgjdk8q9"
+    }
+  ]
 }

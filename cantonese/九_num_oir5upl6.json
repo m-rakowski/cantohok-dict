@@ -1,57 +1,57 @@
 {
   "id": "oir5upl6",
   "partOfSpeech": "num",
+  "meaning": "the number 9",
   "english": [
     {
       "id": "k32yaftn",
-      "word": "nine",
-      "meaning": "the number 9",
-      "note": "order matters in bigger numbers: 十九 sap6 gau2 \"nineteen\", 九十 gau2 sap6 \"ninety\". For the time: [九點 gau2 dim2](klq8r754) \"nine o'clock\"",
-      "exampleSentences": [
-        {
-          "id": "qo5o3ptq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40764490"
-        },
-        {
-          "id": "6huktnhb",
-          "corpus": "tatoeba",
-          "line": "6005129"
-        },
-        {
-          "id": "5a4eh2nw",
-          "corpus": "cantohok",
-          "line": "5a4eh2nw"
-        },
-        {
-          "id": "6glohaw1",
-          "corpus": "tatoeba",
-          "line": "382488"
-        },
-        {
-          "id": "b9oe68e6",
-          "corpus": "cantohok",
-          "line": "ft28fn9d"
-        },
-        {
-          "id": "b1ylugni",
-          "corpus": "cantohok",
-          "line": "j8uv1q81"
-        },
-        {
-          "id": "yu0smg8n",
-          "corpus": "tatoeba",
-          "line": "6961897"
-        },
-        {
-          "id": "3tcps4lp",
-          "corpus": "hambaanglaang",
-          "line": "00019#0025"
-        }
-      ]
+      "word": "nine"
     }
   ],
   "traditional": "九",
   "jyutping": "gau2",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "order matters in bigger numbers: 十九 sap6 gau2 \"nineteen\", 九十 gau2 sap6 \"ninety\". For the time: [九點 gau2 dim2](klq8r754) \"nine o'clock\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "qo5o3ptq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40764490"
+    },
+    {
+      "id": "6huktnhb",
+      "corpus": "tatoeba",
+      "line": "6005129"
+    },
+    {
+      "id": "5a4eh2nw",
+      "corpus": "cantohok",
+      "line": "5a4eh2nw"
+    },
+    {
+      "id": "6glohaw1",
+      "corpus": "tatoeba",
+      "line": "382488"
+    },
+    {
+      "id": "b9oe68e6",
+      "corpus": "cantohok",
+      "line": "ft28fn9d"
+    },
+    {
+      "id": "b1ylugni",
+      "corpus": "cantohok",
+      "line": "j8uv1q81"
+    },
+    {
+      "id": "yu0smg8n",
+      "corpus": "tatoeba",
+      "line": "6961897"
+    },
+    {
+      "id": "3tcps4lp",
+      "corpus": "hambaanglaang",
+      "line": "00019#0025"
+    }
+  ]
 }

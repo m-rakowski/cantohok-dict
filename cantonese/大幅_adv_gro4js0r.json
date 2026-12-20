@@ -1,48 +1,41 @@
 {
   "id": "gro4js0r",
   "partOfSpeech": "adv",
+  "meaning": "by a large amount or degree",
   "english": [
     {
       "id": "9v9szkww",
-      "word": "significantly",
-      "meaning": "by a large amount or degree",
-      "note": "formal, mostly for changes such as prices or figures going up or down, eg. in the news. Goes before the verb. In everyday speech, 好多 hou2 do1 is common",
-      "exampleSentences": [
-        {
-          "id": "hijwb1eg",
-          "corpus": "cantohok",
-          "line": "hijwb1eg"
-        },
-        {
-          "id": "ld2xas1c",
-          "corpus": "cantohok",
-          "line": "ld2xas1c"
-        }
-      ]
+      "word": "significantly"
     },
     {
       "id": "9cxmakrh",
-      "word": "substantially",
-      "meaning": "by a large amount or degree",
-      "note": "formal, mostly for changes such as prices or figures going up or down, eg. in the news. Goes before the verb. In everyday speech, 好多 hou2 do1 is common",
-      "exampleSentences": [
-        {
-          "id": "2338awc4",
-          "corpus": "cantohok",
-          "line": "2338awc4"
-        }
-      ]
+      "word": "substantially"
     },
     {
       "id": "lj1u2lyj",
-      "word": "considerably",
-      "meaning": "by a large amount or degree",
-      "register": "written",
-      "note": "formal, mostly for changes such as prices or figures going up or down, eg. in the news. Goes before the verb. In everyday speech, 好多 hou2 do1 is common",
-      "exampleSentences": []
+      "word": "considerably"
     }
   ],
   "traditional": "大幅",
   "jyutping": "daai6 fuk1",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "formal, mostly for changes such as prices or figures going up or down, eg. in the news. Goes before the verb. In everyday speech, 好多 hou2 do1 is common",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "hijwb1eg",
+      "corpus": "cantohok",
+      "line": "hijwb1eg"
+    },
+    {
+      "id": "ld2xas1c",
+      "corpus": "cantohok",
+      "line": "ld2xas1c"
+    },
+    {
+      "id": "2338awc4",
+      "corpus": "cantohok",
+      "line": "2338awc4"
+    }
+  ]
 }

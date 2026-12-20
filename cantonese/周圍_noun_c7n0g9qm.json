@@ -1,45 +1,41 @@
 {
   "id": "c7n0g9qm",
   "partOfSpeech": "noun",
+  "meaning": "the area around a place or person",
   "english": [
     {
       "id": "unwohb2z",
-      "word": "surroundings",
-      "meaning": "the area around a place or person",
-      "note": "goes after the place or person it surrounds. For \"the area nearby\", also see [附近 fu6 gan6](0r77ikfu)",
-      "exampleSentences": [
-        {
-          "id": "a8loa60i",
-          "corpus": "cantohok",
-          "line": "a8loa60i"
-        },
-        {
-          "id": "bdjhm47z",
-          "corpus": "cantohok",
-          "line": "96yeknja"
-        },
-        {
-          "id": "puvvsweq",
-          "corpus": "cantohok",
-          "line": "puvvsweq"
-        }
-      ]
+      "word": "surroundings"
     },
     {
       "id": "4xeo3plq",
-      "word": "vicinity",
-      "meaning": "the area around a place or person",
-      "note": "goes after the place or person it surrounds. For \"the area nearby\", also see [附近 fu6 gan6](0r77ikfu)",
-      "exampleSentences": [
-        {
-          "id": "iquo1y8x",
-          "corpus": "cantohok",
-          "line": "iquo1y8x"
-        }
-      ]
+      "word": "vicinity"
     }
   ],
   "traditional": "周圍",
   "jyutping": "zau1 wai4",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the place or person it surrounds. For \"the area nearby\", also see [附近 fu6 gan6](0r77ikfu)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "a8loa60i",
+      "corpus": "cantohok",
+      "line": "a8loa60i"
+    },
+    {
+      "id": "bdjhm47z",
+      "corpus": "cantohok",
+      "line": "96yeknja"
+    },
+    {
+      "id": "puvvsweq",
+      "corpus": "cantohok",
+      "line": "puvvsweq"
+    },
+    {
+      "id": "iquo1y8x",
+      "corpus": "cantohok",
+      "line": "iquo1y8x"
+    }
+  ]
 }

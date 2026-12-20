@@ -1,26 +1,26 @@
 {
   "id": "3gzjlzw9",
   "partOfSpeech": "noun",
+  "meaning": "grammatical third person",
   "english": [
     {
       "id": "j4p6xgm8",
-      "word": "third person",
-      "meaning": "grammatical third person",
-      "exampleSentences": [
-        {
-          "id": "con0e03u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396434"
-        },
-        {
-          "id": "ot3glnbb",
-          "corpus": "cantohok",
-          "line": "ot3glnbb"
-        }
-      ]
+      "word": "third person"
     }
   ],
   "traditional": "第三人稱",
   "jyutping": "dai6 saam1 jan4 cing1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "con0e03u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396434"
+    },
+    {
+      "id": "ot3glnbb",
+      "corpus": "cantohok",
+      "line": "ot3glnbb"
+    }
+  ]
 }

@@ -1,77 +1,70 @@
 {
   "id": "8iedwgb5",
   "partOfSpeech": "noun",
+  "meaning": "audience, people watching",
   "english": [
     {
       "id": "c0vl97k2",
-      "word": "audience",
-      "meaning": "audience, people watching",
-      "note": "for people who are listening, see: [聽眾 ting3 zung3](tihc27if)",
-      "exampleSentences": [
-        {
-          "id": "kpvqrrf5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37066574"
-        },
-        {
-          "id": "k4v466ep",
-          "corpus": "cantohok",
-          "line": "k4v466ep"
-        },
-        {
-          "id": "uivf2fn6",
-          "corpus": "cantohok",
-          "line": "1tfgxvic"
-        },
-        {
-          "id": "xzlgxg5d",
-          "corpus": "cantohok",
-          "line": "2zbab9r5"
-        },
-        {
-          "id": "kpdxb9e2",
-          "corpus": "cantohok",
-          "line": "6jnw5zy6"
-        },
-        {
-          "id": "0flt2rc4",
-          "corpus": "cantohok",
-          "line": "kqvz7i2v"
-        },
-        {
-          "id": "gymty4kn",
-          "corpus": "cantohok",
-          "line": "6c0kw5d1"
-        }
-      ]
+      "word": "audience"
     },
     {
       "id": "hnu8gk6r",
-      "word": "spectator",
-      "meaning": "audience, people watching",
-      "note": "for people who are listening, see: [聽眾 ting3 zung3](tihc27if)",
-      "exampleSentences": []
+      "word": "spectator"
     },
     {
       "id": "9tf8e9l8",
-      "word": "viewer",
-      "meaning": "audience, people watching",
-      "note": "for people who are listening, see: [聽眾 ting3 zung3](tihc27if)",
-      "exampleSentences": [
-        {
-          "id": "h1sn1gmt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38935194"
-        },
-        {
-          "id": "ixdp4ykm",
-          "corpus": "cantohok",
-          "line": "ekrkcyxy"
-        }
-      ]
+      "word": "viewer"
     }
   ],
   "traditional": "觀眾",
   "jyutping": "gun1 zung3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for people who are listening, see: [聽眾 ting3 zung3](tihc27if)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kpvqrrf5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37066574"
+    },
+    {
+      "id": "k4v466ep",
+      "corpus": "cantohok",
+      "line": "k4v466ep"
+    },
+    {
+      "id": "uivf2fn6",
+      "corpus": "cantohok",
+      "line": "1tfgxvic"
+    },
+    {
+      "id": "xzlgxg5d",
+      "corpus": "cantohok",
+      "line": "2zbab9r5"
+    },
+    {
+      "id": "kpdxb9e2",
+      "corpus": "cantohok",
+      "line": "6jnw5zy6"
+    },
+    {
+      "id": "0flt2rc4",
+      "corpus": "cantohok",
+      "line": "kqvz7i2v"
+    },
+    {
+      "id": "gymty4kn",
+      "corpus": "cantohok",
+      "line": "6c0kw5d1"
+    },
+    {
+      "id": "h1sn1gmt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38935194"
+    },
+    {
+      "id": "ixdp4ykm",
+      "corpus": "cantohok",
+      "line": "ekrkcyxy"
+    }
+  ]
 }

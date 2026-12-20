@@ -1,33 +1,30 @@
 {
   "id": "spyyfks4",
   "partOfSpeech": "noun",
+  "meaning": "guess made without proof",
   "english": [
     {
       "id": "lauslrgd",
-      "word": "speculation",
-      "meaning": "guess made without proof",
-      "exampleSentences": [
-        {
-          "id": "dr4s6plr",
-          "corpus": "cantohok",
-          "line": "dr4s6plr"
-        }
-      ]
+      "word": "speculation"
     },
     {
       "id": "uhhdasd1",
-      "word": "conjecture",
-      "meaning": "guess made without proof",
-      "exampleSentences": [
-        {
-          "id": "uyfymftq",
-          "corpus": "cantohok",
-          "line": "uyfymftq"
-        }
-      ]
+      "word": "conjecture"
     }
   ],
   "traditional": "猜測",
   "jyutping": "caai1 cak1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dr4s6plr",
+      "corpus": "cantohok",
+      "line": "dr4s6plr"
+    },
+    {
+      "id": "uyfymftq",
+      "corpus": "cantohok",
+      "line": "uyfymftq"
+    }
+  ]
 }

@@ -1,50 +1,46 @@
 {
   "id": "tyq8j3o8",
   "partOfSpeech": "noun",
+  "meaning": "stage or phase of a process",
   "english": [
     {
       "id": "3rfbn0y7",
-      "word": "stage",
-      "meaning": "stage or phase of a process",
-      "note": "Careful: not a stage you perform on, see: [舞臺 mou5 toi4](bpex6xks)",
-      "exampleSentences": [
-        {
-          "id": "ehq8d47a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888726"
-        },
-        {
-          "id": "2lpv54o2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496274"
-        },
-        {
-          "id": "fdq891w6",
-          "corpus": "cantohok",
-          "line": "fdq891w6"
-        },
-        {
-          "id": "d2qp6oqy",
-          "corpus": "cantohok",
-          "line": "v4kpr0vt"
-        }
-      ]
+      "word": "stage"
     },
     {
       "id": "9vb7gqw7",
-      "word": "phase",
-      "meaning": "stage or phase of a process",
-      "note": "Careful: not a stage you perform on, see: [舞臺 mou5 toi4](bpex6xks)",
-      "exampleSentences": [
-        {
-          "id": "1wt02cgb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145331"
-        }
-      ]
+      "word": "phase"
     }
   ],
   "traditional": "階段",
   "jyutping": "gaai1 dyun6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: not a stage you perform on, see: [舞臺 mou5 toi4](bpex6xks)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ehq8d47a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888726"
+    },
+    {
+      "id": "2lpv54o2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496274"
+    },
+    {
+      "id": "fdq891w6",
+      "corpus": "cantohok",
+      "line": "fdq891w6"
+    },
+    {
+      "id": "d2qp6oqy",
+      "corpus": "cantohok",
+      "line": "v4kpr0vt"
+    },
+    {
+      "id": "1wt02cgb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145331"
+    }
+  ]
 }

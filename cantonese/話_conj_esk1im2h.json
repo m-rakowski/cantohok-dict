@@ -1,27 +1,27 @@
 {
   "id": "esk1im2h",
   "partOfSpeech": "conj",
+  "meaning": "word ending an \"if\" clause",
   "english": [
     {
       "id": "ntatku47",
-      "word": "if",
-      "meaning": "word ending an \"if\" clause",
-      "note": "goes at the end of the \"if\" part, not the start, usually as [嘅話 ge3 waa2](eq2bbe46). Often paired with [如果 jyu4 gwo2](jns0hjya) at the start",
-      "exampleSentences": [
-        {
-          "id": "26dyuzn8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38888241"
-        },
-        {
-          "id": "bka0ckfv",
-          "corpus": "hkcancor",
-          "line": "3ffdfdf8de6a09e0"
-        }
-      ]
+      "word": "if"
     }
   ],
   "traditional": "話",
   "jyutping": "waa2",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes at the end of the \"if\" part, not the start, usually as [嘅話 ge3 waa2](eq2bbe46). Often paired with [如果 jyu4 gwo2](jns0hjya) at the start",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "26dyuzn8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38888241"
+    },
+    {
+      "id": "bka0ckfv",
+      "corpus": "hkcancor",
+      "line": "3ffdfdf8de6a09e0"
+    }
+  ]
 }

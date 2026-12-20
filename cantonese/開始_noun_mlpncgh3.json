@@ -1,50 +1,46 @@
 {
   "id": "mlpncgh3",
   "partOfSpeech": "noun",
+  "meaning": "the point where something begins",
   "english": [
     {
       "id": "5nmjldx3",
-      "word": "start",
-      "meaning": "the point where something begins",
-      "note": "also the verb \"to start\". Common in [一開始 jat1 hoi1 ci2](mstjuue5) \"at first, right from the start\"",
-      "exampleSentences": [
-        {
-          "id": "sumo6lo3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40185963"
-        },
-        {
-          "id": "q4bw23le",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537555"
-        },
-        {
-          "id": "olboqnxn",
-          "corpus": "hambaanglaang",
-          "line": "00067#0011"
-        },
-        {
-          "id": "daxx159j",
-          "corpus": "cantohok",
-          "line": "daxx159j"
-        }
-      ]
+      "word": "start"
     },
     {
       "id": "eob1iz0v",
-      "word": "beginning",
-      "meaning": "the point where something begins",
-      "note": "also the verb \"to start\". Common in [一開始 jat1 hoi1 ci2](mstjuue5) \"at first, right from the start\"",
-      "exampleSentences": [
-        {
-          "id": "l51snnyq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40927079"
-        }
-      ]
+      "word": "beginning"
     }
   ],
   "traditional": "開始",
   "jyutping": "hoi1 ci2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also the verb \"to start\". Common in [一開始 jat1 hoi1 ci2](mstjuue5) \"at first, right from the start\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sumo6lo3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40185963"
+    },
+    {
+      "id": "q4bw23le",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537555"
+    },
+    {
+      "id": "olboqnxn",
+      "corpus": "hambaanglaang",
+      "line": "00067#0011"
+    },
+    {
+      "id": "daxx159j",
+      "corpus": "cantohok",
+      "line": "daxx159j"
+    },
+    {
+      "id": "l51snnyq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40927079"
+    }
+  ]
 }

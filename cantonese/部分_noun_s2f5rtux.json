@@ -1,77 +1,64 @@
 {
   "id": "s2f5rtux",
   "partOfSpeech": "noun",
+  "meaning": "a part of a whole",
   "english": [
     {
       "id": "xanl9djc",
-      "word": "section",
-      "meaning": "a part of a whole",
-      "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
-      "exampleSentences": [
-        {
-          "id": "o39lle0h",
-          "corpus": "cantohok",
-          "line": "o39lle0h"
-        },
-        {
-          "id": "woa9bea0",
-          "corpus": "cantohok",
-          "line": "xa4fzn6b"
-        }
-      ]
+      "word": "section"
     },
     {
       "id": "i3s5loll",
-      "word": "segment",
-      "meaning": "a part of a whole",
-      "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
-      "exampleSentences": []
+      "word": "segment"
     },
     {
       "id": "0ywe8wh1",
-      "word": "portion",
-      "meaning": "a part of a whole",
-      "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
-      "exampleSentences": []
+      "word": "portion"
     },
     {
       "id": "8ulsauaj",
-      "word": "part",
-      "meaning": "a part of a whole",
-      "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
-      "exampleSentences": [
-        {
-          "id": "2sl53zzl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113261"
-        },
-        {
-          "id": "kx8p6epe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066055"
-        },
-        {
-          "id": "foubiu8u",
-          "corpus": "cantohok",
-          "line": "2id9e9gq"
-        },
-        {
-          "id": "1j53ujeu",
-          "corpus": "cantohok",
-          "line": "q69bbrvl"
-        }
-      ]
+      "word": "part"
     },
     {
       "id": "416u3o2m",
-      "word": "component",
-      "meaning": "a part of a whole",
-      "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
-      "exampleSentences": []
+      "word": "component"
     }
   ],
   "traditional": "部分",
   "jyutping": "bou6 fan6",
+  "note": "eg. [一部分 jat1 bou6 fan6](b1ogsizc) \"one part\", [大部分 daai6 bou6 fan6](9rl3dpm8) \"most, the majority\"",
   "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o39lle0h",
+      "corpus": "cantohok",
+      "line": "o39lle0h"
+    },
+    {
+      "id": "woa9bea0",
+      "corpus": "cantohok",
+      "line": "xa4fzn6b"
+    },
+    {
+      "id": "2sl53zzl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113261"
+    },
+    {
+      "id": "kx8p6epe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066055"
+    },
+    {
+      "id": "foubiu8u",
+      "corpus": "cantohok",
+      "line": "2id9e9gq"
+    },
+    {
+      "id": "1j53ujeu",
+      "corpus": "cantohok",
+      "line": "q69bbrvl"
+    }
+  ],
   "variants": ["部份"]
 }

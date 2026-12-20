@@ -1,79 +1,74 @@
 {
   "id": "u8puwftf",
   "partOfSpeech": "noun",
+  "meaning": "speed, how fast something moves or happens",
   "english": [
     {
       "id": "6tm55vrb",
-      "word": "speed",
-      "meaning": "speed, how fast something moves or happens",
-      "exampleSentences": [
-        {
-          "id": "onvek181",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120693"
-        },
-        {
-          "id": "6eyskobv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33505907"
-        },
-        {
-          "id": "vuzba2j2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39202290"
-        },
-        {
-          "id": "nbo5qv5c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807746"
-        },
-        {
-          "id": "vt4qyf7l",
-          "corpus": "cantohok",
-          "line": "vt4qyf7l"
-        },
-        {
-          "id": "ysqo6gh4",
-          "corpus": "cantohok",
-          "line": "7hb9znb1"
-        },
-        {
-          "id": "rvlb4zgt",
-          "corpus": "cantohok",
-          "line": "myd4ghbs"
-        },
-        {
-          "id": "fv35d8q5",
-          "corpus": "cantohok",
-          "line": "hik9dmj4"
-        },
-        {
-          "id": "nm1nvc35",
-          "corpus": "cantohok",
-          "line": "ewj09zoa"
-        }
-      ]
+      "word": "speed"
     },
     {
       "id": "ga9ytcgj",
-      "word": "pace",
-      "meaning": "speed, how fast something moves or happens",
-      "exampleSentences": [
-        {
-          "id": "2tgmhwsq",
-          "corpus": "cantohok",
-          "line": "2tgmhwsq"
-        }
-      ]
+      "word": "pace"
     },
     {
       "id": "nbizlbfj",
-      "word": "rate",
-      "meaning": "speed, how fast something moves or happens",
-      "exampleSentences": []
+      "word": "rate"
     }
   ],
   "traditional": "速度",
   "jyutping": "cuk1 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "onvek181",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120693"
+    },
+    {
+      "id": "6eyskobv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33505907"
+    },
+    {
+      "id": "vuzba2j2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39202290"
+    },
+    {
+      "id": "nbo5qv5c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807746"
+    },
+    {
+      "id": "vt4qyf7l",
+      "corpus": "cantohok",
+      "line": "vt4qyf7l"
+    },
+    {
+      "id": "ysqo6gh4",
+      "corpus": "cantohok",
+      "line": "7hb9znb1"
+    },
+    {
+      "id": "rvlb4zgt",
+      "corpus": "cantohok",
+      "line": "myd4ghbs"
+    },
+    {
+      "id": "fv35d8q5",
+      "corpus": "cantohok",
+      "line": "hik9dmj4"
+    },
+    {
+      "id": "nm1nvc35",
+      "corpus": "cantohok",
+      "line": "ewj09zoa"
+    },
+    {
+      "id": "2tgmhwsq",
+      "corpus": "cantohok",
+      "line": "2tgmhwsq"
+    }
+  ]
 }

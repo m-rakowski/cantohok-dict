@@ -1,78 +1,70 @@
 {
   "id": "4bx10vx1",
   "partOfSpeech": "adv",
+  "meaning": "in the past, earlier than now",
   "english": [
     {
       "id": "ptca6tnz",
-      "word": "before",
-      "meaning": "in the past, earlier than now",
-      "note": "goes before the verb: 我以前住喺香港 ngo5 ji5 cin4 zyu6 hai2 hoeng1 gong2 \"I used to live in Hong Kong\". For \"before doing something\", it goes after the action: 返工以前 faan1 gung1 ji5 cin4 \"before work\". Opposite: [以後 ji5 hau6](edk1lrhf)",
-      "exampleSentences": [
-        {
-          "id": "667ur4wd",
-          "corpus": "tatoeba",
-          "line": "421983"
-        },
-        {
-          "id": "dfha39g7",
-          "corpus": "cantohok",
-          "line": "dfha39g7"
-        },
-        {
-          "id": "mw41e5vq",
-          "corpus": "tatoeba",
-          "line": "12112117"
-        },
-        {
-          "id": "xc88nbrr",
-          "corpus": "tatoeba",
-          "line": "385658"
-        }
-      ]
+      "word": "before"
     },
     {
       "id": "blu60dqg",
-      "word": "previously",
-      "meaning": "in the past, earlier than now",
-      "note": "goes before the verb: 我以前住喺香港 ngo5 ji5 cin4 zyu6 hai2 hoeng1 gong2 \"I used to live in Hong Kong\". For \"before doing something\", it goes after the action: 返工以前 faan1 gung1 ji5 cin4 \"before work\". Opposite: [以後 ji5 hau6](edk1lrhf)",
-      "exampleSentences": [
-        {
-          "id": "c03b0cui",
-          "corpus": "cantohok",
-          "line": "c03b0cui"
-        }
-      ]
+      "word": "previously"
     },
     {
       "id": "1c3gtj52",
-      "word": "formerly",
-      "meaning": "in the past, earlier than now",
-      "note": "goes before the verb: 我以前住喺香港 ngo5 ji5 cin4 zyu6 hai2 hoeng1 gong2 \"I used to live in Hong Kong\". For \"before doing something\", it goes after the action: 返工以前 faan1 gung1 ji5 cin4 \"before work\". Opposite: [以後 ji5 hau6](edk1lrhf)",
-      "exampleSentences": [
-        {
-          "id": "o0nwpvnp",
-          "corpus": "cantohok",
-          "line": "o0nwpvnp"
-        },
-        {
-          "id": "79fj8zx0",
-          "corpus": "cantohok",
-          "line": "17bdj7py"
-        },
-        {
-          "id": "7l9njrg3",
-          "corpus": "cantohok",
-          "line": "x4gzqi2u"
-        },
-        {
-          "id": "8zkrs8sq",
-          "corpus": "cantohok",
-          "line": "am4f255i"
-        }
-      ]
+      "word": "formerly"
     }
   ],
   "traditional": "以前",
   "jyutping": "ji5 cin4",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before the verb: 我以前住喺香港 ngo5 ji5 cin4 zyu6 hai2 hoeng1 gong2 \"I used to live in Hong Kong\". For \"before doing something\", it goes after the action: 返工以前 faan1 gung1 ji5 cin4 \"before work\". Opposite: [以後 ji5 hau6](edk1lrhf)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "667ur4wd",
+      "corpus": "tatoeba",
+      "line": "421983"
+    },
+    {
+      "id": "dfha39g7",
+      "corpus": "cantohok",
+      "line": "dfha39g7"
+    },
+    {
+      "id": "mw41e5vq",
+      "corpus": "tatoeba",
+      "line": "12112117"
+    },
+    {
+      "id": "xc88nbrr",
+      "corpus": "tatoeba",
+      "line": "385658"
+    },
+    {
+      "id": "c03b0cui",
+      "corpus": "cantohok",
+      "line": "c03b0cui"
+    },
+    {
+      "id": "o0nwpvnp",
+      "corpus": "cantohok",
+      "line": "o0nwpvnp"
+    },
+    {
+      "id": "79fj8zx0",
+      "corpus": "cantohok",
+      "line": "17bdj7py"
+    },
+    {
+      "id": "7l9njrg3",
+      "corpus": "cantohok",
+      "line": "x4gzqi2u"
+    },
+    {
+      "id": "8zkrs8sq",
+      "corpus": "cantohok",
+      "line": "am4f255i"
+    }
+  ]
 }

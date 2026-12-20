@@ -1,40 +1,36 @@
 {
   "id": "4zwk3tad",
   "partOfSpeech": "adj",
+  "meaning": "spoken, not written",
   "english": [
     {
       "id": "sujzrhwq",
-      "word": "oral",
-      "meaning": "spoken, not written",
-      "note": "for the adverb \"verbally\", see: [口頭上 hau2 tau4 soeng6](0pjcgycf)",
-      "exampleSentences": [
-        {
-          "id": "vgjoaqww",
-          "corpus": "cantohok",
-          "line": "vgjoaqww"
-        }
-      ]
+      "word": "oral"
     },
     {
       "id": "e8ozpuj3",
-      "word": "verbal",
-      "meaning": "spoken, not written",
-      "note": "for the adverb \"verbally\", see: [口頭上 hau2 tau4 soeng6](0pjcgycf)",
-      "exampleSentences": [
-        {
-          "id": "2l2yan6a",
-          "corpus": "cantohok",
-          "line": "2l2yan6a"
-        },
-        {
-          "id": "mrkavdr7",
-          "corpus": "cantohok",
-          "line": "vlm7sgvp"
-        }
-      ]
+      "word": "verbal"
     }
   ],
   "traditional": "口頭",
   "jyutping": "hau2 tau4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "for the adverb \"verbally\", see: [口頭上 hau2 tau4 soeng6](0pjcgycf)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "vgjoaqww",
+      "corpus": "cantohok",
+      "line": "vgjoaqww"
+    },
+    {
+      "id": "2l2yan6a",
+      "corpus": "cantohok",
+      "line": "2l2yan6a"
+    },
+    {
+      "id": "mrkavdr7",
+      "corpus": "cantohok",
+      "line": "vlm7sgvp"
+    }
+  ]
 }

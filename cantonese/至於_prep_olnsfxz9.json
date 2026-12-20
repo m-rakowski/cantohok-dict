@@ -1,32 +1,32 @@
 {
   "id": "olnsfxz9",
   "partOfSpeech": "prep",
+  "meaning": "as for, turning to another person or topic",
   "english": [
     {
       "id": "lwn0occ1",
-      "word": "concerning",
-      "meaning": "as for, turning to another person or topic",
-      "note": "goes at the start of the sentence, before the new topic: 至於家家 zi3 jyu1 gaa1 gaa1 \"as for Kary\"",
-      "exampleSentences": [
-        {
-          "id": "rryxz2vb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39201087"
-        },
-        {
-          "id": "on95bojb",
-          "corpus": "cantohok",
-          "line": "on95bojb"
-        },
-        {
-          "id": "f884fds5",
-          "corpus": "hambaanglaang",
-          "line": "00206#0021"
-        }
-      ]
+      "word": "concerning"
     }
   ],
   "traditional": "至於",
   "jyutping": "zi3 jyu1",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes at the start of the sentence, before the new topic: 至於家家 zi3 jyu1 gaa1 gaa1 \"as for Kary\"",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "rryxz2vb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39201087"
+    },
+    {
+      "id": "on95bojb",
+      "corpus": "cantohok",
+      "line": "on95bojb"
+    },
+    {
+      "id": "f884fds5",
+      "corpus": "hambaanglaang",
+      "line": "00206#0021"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "i9my1l8m",
   "partOfSpeech": "verb",
+  "meaning": "to refer someone, telling them to go somewhere else",
   "english": [
     {
       "id": "k23lig6o",
-      "word": "refer",
-      "meaning": "to refer someone, telling them to go somewhere else",
-      "note": "the person goes between 叫 giu3 and 去 heoi3, and the place or service comes after 去",
-      "exampleSentences": [
-        {
-          "id": "am7f8ul3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040938"
-        },
-        {
-          "id": "n0c9dhlx",
-          "corpus": "cantohok",
-          "line": "n0c9dhlx"
-        },
-        {
-          "id": "xw0zvbcx",
-          "corpus": "cantohok",
-          "line": "u5g7yuq1"
-        },
-        {
-          "id": "cppf9u0s",
-          "corpus": "cantohok",
-          "line": "hk3xdc5v"
-        }
-      ]
+      "word": "refer"
     }
   ],
   "traditional": "叫…去",
   "jyutping": "giu3 … heoi3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person goes between 叫 giu3 and 去 heoi3, and the place or service comes after 去",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "am7f8ul3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040938"
+    },
+    {
+      "id": "n0c9dhlx",
+      "corpus": "cantohok",
+      "line": "n0c9dhlx"
+    },
+    {
+      "id": "xw0zvbcx",
+      "corpus": "cantohok",
+      "line": "u5g7yuq1"
+    },
+    {
+      "id": "cppf9u0s",
+      "corpus": "cantohok",
+      "line": "hk3xdc5v"
+    }
+  ]
 }

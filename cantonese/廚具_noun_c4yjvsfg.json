@@ -1,32 +1,30 @@
 {
   "id": "c4yjvsfg",
   "partOfSpeech": "noun",
+  "meaning": "kitchen utensils and cookware",
   "english": [
     {
       "id": "bz89ygay",
-      "word": "utensil",
-      "meaning": "kitchen utensils and cookware",
-      "exampleSentences": [
-        {
-          "id": "0ji80p1c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40640297"
-        },
-        {
-          "id": "czhxjm24",
-          "corpus": "cantohok",
-          "line": "czhxjm24"
-        }
-      ]
+      "word": "utensil"
     },
     {
       "id": "ddzgtlta",
-      "word": "kitchenware",
-      "meaning": "kitchen utensils and cookware",
-      "exampleSentences": []
+      "word": "kitchenware"
     }
   ],
   "traditional": "廚具",
   "jyutping": "cyu4 geoi6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0ji80p1c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40640297"
+    },
+    {
+      "id": "czhxjm24",
+      "corpus": "cantohok",
+      "line": "czhxjm24"
+    }
+  ]
 }

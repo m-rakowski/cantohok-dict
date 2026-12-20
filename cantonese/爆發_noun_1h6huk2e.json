@@ -1,31 +1,31 @@
 {
   "id": "1h6huk2e",
   "partOfSpeech": "noun",
+  "meaning": "sudden outbreak, eg. of a disease",
   "english": [
     {
       "id": "kj0h16rk",
-      "word": "outbreak",
-      "meaning": "sudden outbreak, eg. of a disease",
-      "exampleSentences": [
-        {
-          "id": "4rd0p98e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223584"
-        },
-        {
-          "id": "x2qdpasn",
-          "corpus": "cantohok",
-          "line": "x2qdpasn"
-        },
-        {
-          "id": "jdr797ge",
-          "corpus": "cantohok",
-          "line": "n5yd2odq"
-        }
-      ]
+      "word": "outbreak"
     }
   ],
   "traditional": "爆發",
   "jyutping": "baau3 faat3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4rd0p98e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223584"
+    },
+    {
+      "id": "x2qdpasn",
+      "corpus": "cantohok",
+      "line": "x2qdpasn"
+    },
+    {
+      "id": "jdr797ge",
+      "corpus": "cantohok",
+      "line": "n5yd2odq"
+    }
+  ]
 }

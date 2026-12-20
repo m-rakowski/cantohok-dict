@@ -1,40 +1,36 @@
 {
   "id": "xxcwdkam",
   "partOfSpeech": "noun",
+  "meaning": "container for rubbish",
   "english": [
     {
       "id": "5ucm9f5x",
-      "word": "bin",
-      "meaning": "container for rubbish",
-      "note": "counted with [個 go3](me4zcwcy). 垃圾 laap6 saap3 on its own is the rubbish itself",
-      "exampleSentences": [
-        {
-          "id": "1l8v6w01",
-          "corpus": "cantohok",
-          "line": "1l8v6w01"
-        },
-        {
-          "id": "6c9n97sa",
-          "corpus": "cantohok",
-          "line": "6orzolh2"
-        }
-      ]
+      "word": "bin"
     },
     {
       "id": "15pficxb",
-      "word": "dustbin",
-      "meaning": "container for rubbish",
-      "note": "counted with [個 go3](me4zcwcy). 垃圾 laap6 saap3 on its own is the rubbish itself",
-      "exampleSentences": [
-        {
-          "id": "ds0k3cb7",
-          "corpus": "cantohok",
-          "line": "ds0k3cb7"
-        }
-      ]
+      "word": "dustbin"
     }
   ],
   "traditional": "垃圾桶",
   "jyutping": "laap6 saap3 tung2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). 垃圾 laap6 saap3 on its own is the rubbish itself",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1l8v6w01",
+      "corpus": "cantohok",
+      "line": "1l8v6w01"
+    },
+    {
+      "id": "6c9n97sa",
+      "corpus": "cantohok",
+      "line": "6orzolh2"
+    },
+    {
+      "id": "ds0k3cb7",
+      "corpus": "cantohok",
+      "line": "ds0k3cb7"
+    }
+  ]
 }

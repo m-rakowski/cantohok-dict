@@ -1,57 +1,57 @@
 {
   "id": "ecud2m1p",
   "partOfSpeech": "postp",
+  "meaning": "possessive marker, like 's",
   "english": [
     {
       "id": "l68qxsmz",
-      "word": "of",
-      "meaning": "possessive marker, like 's",
-      "note": "goes after the owner: 我嘅屋企 ngo5 ge3 uk1 kei2 \"my home\", 佢哋嘅 keoi5 dei6 ge3 \"their, theirs\". Careful: the order is the reverse of English \"of\", the owner comes first",
-      "exampleSentences": [
-        {
-          "id": "mo5yudor",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33805900"
-        },
-        {
-          "id": "bpbp2gmz",
-          "corpus": "cantohok",
-          "line": "bpbp2gmz"
-        },
-        {
-          "id": "fpjl0tul",
-          "corpus": "cantohok",
-          "line": "c4vg2rq0"
-        },
-        {
-          "id": "zh4hj2th",
-          "corpus": "cantohok",
-          "line": "3kkvhmvw"
-        },
-        {
-          "id": "y04gnrpg",
-          "corpus": "cantohok",
-          "line": "zcy453am"
-        },
-        {
-          "id": "dhnypjd6",
-          "corpus": "cantohok",
-          "line": "fkahg82e"
-        },
-        {
-          "id": "f617h66y",
-          "corpus": "cantohok",
-          "line": "bi6fxkm5"
-        },
-        {
-          "id": "1ch0f4df",
-          "corpus": "wiktionary",
-          "line": "2430ca82b9cf"
-        }
-      ]
+      "word": "of"
     }
   ],
   "traditional": "嘅",
   "jyutping": "ge3",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes after the owner: 我嘅屋企 ngo5 ge3 uk1 kei2 \"my home\", 佢哋嘅 keoi5 dei6 ge3 \"their, theirs\". Careful: the order is the reverse of English \"of\", the owner comes first",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "mo5yudor",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33805900"
+    },
+    {
+      "id": "bpbp2gmz",
+      "corpus": "cantohok",
+      "line": "bpbp2gmz"
+    },
+    {
+      "id": "fpjl0tul",
+      "corpus": "cantohok",
+      "line": "c4vg2rq0"
+    },
+    {
+      "id": "zh4hj2th",
+      "corpus": "cantohok",
+      "line": "3kkvhmvw"
+    },
+    {
+      "id": "y04gnrpg",
+      "corpus": "cantohok",
+      "line": "zcy453am"
+    },
+    {
+      "id": "dhnypjd6",
+      "corpus": "cantohok",
+      "line": "fkahg82e"
+    },
+    {
+      "id": "f617h66y",
+      "corpus": "cantohok",
+      "line": "bi6fxkm5"
+    },
+    {
+      "id": "1ch0f4df",
+      "corpus": "wiktionary",
+      "line": "2430ca82b9cf"
+    }
+  ]
 }

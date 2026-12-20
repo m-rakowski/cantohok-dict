@@ -1,40 +1,36 @@
 {
   "id": "fpnq1hl2",
   "partOfSpeech": "verb",
+  "meaning": "to marry a woman",
   "english": [
     {
       "id": "rl7m305x",
-      "word": "take a wife",
-      "meaning": "to marry a woman",
-      "note": "Careful: only for a man taking a wife; a woman marrying a man is [嫁 gaa3](szbukroe). 娶佢做老婆 ceoi2 keoi5 zou6 lou5 po4 \"marry her\"",
-      "exampleSentences": [
-        {
-          "id": "dnbiddfr",
-          "corpus": "cantohok",
-          "line": "dnbiddfr"
-        }
-      ]
+      "word": "take a wife"
     },
     {
       "id": "k3kptndo",
-      "word": "marry (of a man)",
-      "meaning": "to marry a woman",
-      "note": "Careful: only for a man taking a wife; a woman marrying a man is [嫁 gaa3](szbukroe). 娶佢做老婆 ceoi2 keoi5 zou6 lou5 po4 \"marry her\"",
-      "exampleSentences": [
-        {
-          "id": "mn97mhzx",
-          "corpus": "cantohok",
-          "line": "mn97mhzx"
-        },
-        {
-          "id": "5cwl0t1d",
-          "corpus": "tatoeba",
-          "line": "526391"
-        }
-      ]
+      "word": "marry (of a man)"
     }
   ],
   "traditional": "娶",
   "jyutping": "ceoi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: only for a man taking a wife; a woman marrying a man is [嫁 gaa3](szbukroe). 娶佢做老婆 ceoi2 keoi5 zou6 lou5 po4 \"marry her\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "dnbiddfr",
+      "corpus": "cantohok",
+      "line": "dnbiddfr"
+    },
+    {
+      "id": "mn97mhzx",
+      "corpus": "cantohok",
+      "line": "mn97mhzx"
+    },
+    {
+      "id": "5cwl0t1d",
+      "corpus": "tatoeba",
+      "line": "526391"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "9m01mkun",
   "partOfSpeech": "adj",
+  "meaning": "not to be relied on or trusted",
   "english": [
     {
       "id": "av0gfy2y",
-      "word": "unreliable",
-      "meaning": "not to be relied on or trusted",
-      "note": "opposite: [可靠 ho2 kaau3](1snq8b94) \"reliable\"",
-      "exampleSentences": [
-        {
-          "id": "882061yz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39136226"
-        },
-        {
-          "id": "82c8l5fb",
-          "corpus": "cantohok",
-          "line": "82c8l5fb"
-        },
-        {
-          "id": "mfjy7riv",
-          "corpus": "tatoeba",
-          "line": "4826911"
-        },
-        {
-          "id": "i3s9sat2",
-          "corpus": "cantohok",
-          "line": "l69l865x"
-        }
-      ]
+      "word": "unreliable"
     }
   ],
   "traditional": "唔可靠",
   "jyutping": "m4 ho2 kaau3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [可靠 ho2 kaau3](1snq8b94) \"reliable\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "882061yz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39136226"
+    },
+    {
+      "id": "82c8l5fb",
+      "corpus": "cantohok",
+      "line": "82c8l5fb"
+    },
+    {
+      "id": "mfjy7riv",
+      "corpus": "tatoeba",
+      "line": "4826911"
+    },
+    {
+      "id": "i3s9sat2",
+      "corpus": "cantohok",
+      "line": "l69l865x"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "99wn0v9g",
   "partOfSpeech": "noun",
+  "meaning": "voice-over narrator in a film or documentary",
   "english": [
     {
       "id": "g9fl3y8v",
-      "word": "narrator",
-      "meaning": "voice-over narrator in a film or documentary",
-      "exampleSentences": [
-        {
-          "id": "xqwq01bt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38913584"
-        },
-        {
-          "id": "hxrvwfya",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957839"
-        },
-        {
-          "id": "z3nz003f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883004"
-        },
-        {
-          "id": "siwk5hdf",
-          "corpus": "cantohok",
-          "line": "siwk5hdf"
-        }
-      ]
+      "word": "narrator"
     }
   ],
   "traditional": "旁白",
   "jyutping": "pong4 baak6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xqwq01bt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38913584"
+    },
+    {
+      "id": "hxrvwfya",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957839"
+    },
+    {
+      "id": "z3nz003f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883004"
+    },
+    {
+      "id": "siwk5hdf",
+      "corpus": "cantohok",
+      "line": "siwk5hdf"
+    }
+  ]
 }

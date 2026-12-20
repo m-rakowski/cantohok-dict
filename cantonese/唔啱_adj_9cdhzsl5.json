@@ -1,34 +1,31 @@
 {
   "id": "9cdhzsl5",
   "partOfSpeech": "adj",
+  "meaning": "not appropriate or not suitable",
   "english": [
     {
       "id": "o0h0fvve",
-      "word": "improper",
-      "meaning": "not appropriate or not suitable",
-      "note": "also means \"wrong, incorrect\". Opposite: 啱 ngaam1",
-      "exampleSentences": []
+      "word": "improper"
     },
     {
       "id": "wamx7u0m",
-      "word": "unsuitable",
-      "meaning": "not appropriate or not suitable",
-      "note": "also means \"wrong, incorrect\". Opposite: 啱 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "sdsmfe4i",
-          "corpus": "cantohok",
-          "line": "1kykonak"
-        },
-        {
-          "id": "rmxujek3",
-          "corpus": "cantohok",
-          "line": "rmxujek3"
-        }
-      ]
+      "word": "unsuitable"
     }
   ],
   "traditional": "唔啱",
   "jyutping": "m4 ngaam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also means \"wrong, incorrect\". Opposite: 啱 ngaam1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "sdsmfe4i",
+      "corpus": "cantohok",
+      "line": "1kykonak"
+    },
+    {
+      "id": "rmxujek3",
+      "corpus": "cantohok",
+      "line": "rmxujek3"
+    }
+  ]
 }

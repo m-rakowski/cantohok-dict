@@ -1,32 +1,32 @@
 {
   "id": "2510jw6i",
   "partOfSpeech": "adv",
+  "meaning": "very likely",
   "english": [
     {
       "id": "m1qugrs4",
-      "word": "probably",
-      "meaning": "very likely",
-      "note": "goes before the verb, often with 會 wui5 for things still to come: 今日好可能會落雨 gam1 jat6 hou2 ho2 nang4 wui5 lok6 jyu5 \"it will probably rain today\"",
-      "exampleSentences": [
-        {
-          "id": "1khbf6ht",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39201134"
-        },
-        {
-          "id": "k79ewvor",
-          "corpus": "cantohok",
-          "line": "k79ewvor"
-        },
-        {
-          "id": "jv6zen39",
-          "corpus": "tatoeba",
-          "line": "1321380"
-        }
-      ]
+      "word": "probably"
     }
   ],
   "traditional": "好可能",
   "jyutping": "hou2 ho2 nang4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, often with 會 wui5 for things still to come: 今日好可能會落雨 gam1 jat6 hou2 ho2 nang4 wui5 lok6 jyu5 \"it will probably rain today\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "1khbf6ht",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39201134"
+    },
+    {
+      "id": "k79ewvor",
+      "corpus": "cantohok",
+      "line": "k79ewvor"
+    },
+    {
+      "id": "jv6zen39",
+      "corpus": "tatoeba",
+      "line": "1321380"
+    }
+  ]
 }

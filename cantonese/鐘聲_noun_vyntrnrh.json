@@ -1,38 +1,35 @@
 {
   "id": "vyntrnrh",
   "partOfSpeech": "noun",
+  "meaning": "the sound of a bell ringing",
   "english": [
     {
       "id": "xt29aemh",
-      "word": "ring",
-      "meaning": "the sound of a bell ringing",
-      "exampleSentences": [
-        {
-          "id": "wqfqid9s",
-          "corpus": "cantohok",
-          "line": "wqfqid9s"
-        }
-      ]
+      "word": "ring"
     },
     {
       "id": "vs4nns5h",
-      "word": "bell sound",
-      "meaning": "the sound of a bell ringing",
-      "exampleSentences": [
-        {
-          "id": "xmc4obzx",
-          "corpus": "cantohok",
-          "line": "xmc4obzx"
-        },
-        {
-          "id": "4ox3p5wy",
-          "corpus": "cantohok",
-          "line": "xbzcrrt7"
-        }
-      ]
+      "word": "bell sound"
     }
   ],
   "traditional": "鐘聲",
   "jyutping": "zung1 seng1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wqfqid9s",
+      "corpus": "cantohok",
+      "line": "wqfqid9s"
+    },
+    {
+      "id": "xmc4obzx",
+      "corpus": "cantohok",
+      "line": "xmc4obzx"
+    },
+    {
+      "id": "4ox3p5wy",
+      "corpus": "cantohok",
+      "line": "xbzcrrt7"
+    }
+  ]
 }

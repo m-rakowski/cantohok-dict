@@ -1,38 +1,35 @@
 {
   "id": "bbgj7niz",
   "partOfSpeech": "noun",
+  "meaning": "unsolved mystery, puzzling matter",
   "english": [
     {
       "id": "0oxsknko",
-      "word": "mystery",
-      "meaning": "unsolved mystery, puzzling matter",
-      "exampleSentences": [
-        {
-          "id": "zlesq5cc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931136"
-        },
-        {
-          "id": "q17v9nz6",
-          "corpus": "cantohok",
-          "line": "q17v9nz6"
-        }
-      ]
+      "word": "mystery"
     },
     {
       "id": "evwizi2c",
-      "word": "puzzle",
-      "meaning": "unsolved mystery, puzzling matter",
-      "exampleSentences": [
-        {
-          "id": "tvhtxybz",
-          "corpus": "cantohok",
-          "line": "tvhtxybz"
-        }
-      ]
+      "word": "puzzle"
     }
   ],
   "traditional": "謎團",
   "jyutping": "mai4 tyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zlesq5cc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931136"
+    },
+    {
+      "id": "q17v9nz6",
+      "corpus": "cantohok",
+      "line": "q17v9nz6"
+    },
+    {
+      "id": "tvhtxybz",
+      "corpus": "cantohok",
+      "line": "tvhtxybz"
+    }
+  ]
 }

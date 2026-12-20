@@ -1,33 +1,33 @@
 {
   "id": "jb8lon2b",
   "partOfSpeech": "adj",
+  "meaning": "lying along the coast",
   "english": [
     {
       "id": "3ae0zx6x",
-      "word": "coastal",
-      "meaning": "lying along the coast",
-      "register": "written",
-      "note": "formal and written, mostly for regions and cities",
-      "exampleSentences": [
-        {
-          "id": "3xponj6v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216937"
-        },
-        {
-          "id": "cls0im8a",
-          "corpus": "cantohok",
-          "line": "cls0im8a"
-        },
-        {
-          "id": "trr21wqr",
-          "corpus": "cantohok",
-          "line": "ygmgy5sh"
-        }
-      ]
+      "word": "coastal"
     }
   ],
   "traditional": "沿海",
   "jyutping": "jyun4 hoi2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "formal and written, mostly for regions and cities",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "3xponj6v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216937"
+    },
+    {
+      "id": "cls0im8a",
+      "corpus": "cantohok",
+      "line": "cls0im8a"
+    },
+    {
+      "id": "trr21wqr",
+      "corpus": "cantohok",
+      "line": "ygmgy5sh"
+    }
+  ]
 }

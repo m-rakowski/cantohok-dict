@@ -1,50 +1,46 @@
 {
   "id": "pf1px8zn",
   "partOfSpeech": "noun",
+  "meaning": "self-confidence, belief in yourself",
   "english": [
     {
       "id": "xhhl58xc",
-      "word": "confidence",
-      "meaning": "self-confidence, belief in yourself",
-      "note": "having it or not: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\", [冇自信 mou5 zi6 seon3](dzghseue) \"insecure\"",
-      "exampleSentences": [
-        {
-          "id": "34s1h3od",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955994"
-        },
-        {
-          "id": "o3vt0mts",
-          "corpus": "cantohok",
-          "line": "o3vt0mts"
-        },
-        {
-          "id": "sz6busky",
-          "corpus": "cantohok",
-          "line": "0skcu2w0"
-        }
-      ]
+      "word": "confidence"
     },
     {
       "id": "tgvl47se",
-      "word": "self-confidence",
-      "meaning": "self-confidence, belief in yourself",
-      "note": "having it or not: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\", [冇自信 mou5 zi6 seon3](dzghseue) \"insecure\"",
-      "exampleSentences": [
-        {
-          "id": "gp3noady",
-          "corpus": "cantohok",
-          "line": "gp3noady"
-        },
-        {
-          "id": "req5eyli",
-          "corpus": "cantohok",
-          "line": "req5eyli"
-        }
-      ]
+      "word": "self-confidence"
     }
   ],
   "traditional": "自信",
   "jyutping": "zi6 seon3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "having it or not: [有自信 jau5 zi6 seon3](wdk11xma) \"self-confident\", [冇自信 mou5 zi6 seon3](dzghseue) \"insecure\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "34s1h3od",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955994"
+    },
+    {
+      "id": "o3vt0mts",
+      "corpus": "cantohok",
+      "line": "o3vt0mts"
+    },
+    {
+      "id": "sz6busky",
+      "corpus": "cantohok",
+      "line": "0skcu2w0"
+    },
+    {
+      "id": "gp3noady",
+      "corpus": "cantohok",
+      "line": "gp3noady"
+    },
+    {
+      "id": "req5eyli",
+      "corpus": "cantohok",
+      "line": "req5eyli"
+    }
+  ]
 }

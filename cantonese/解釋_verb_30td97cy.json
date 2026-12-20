@@ -1,77 +1,70 @@
 {
   "id": "30td97cy",
   "partOfSpeech": "verb",
+  "meaning": "explain or interpret; give the reason for",
   "english": [
     {
       "id": "v3ce5008",
-      "word": "account for",
-      "meaning": "explain or interpret; give the reason for",
-      "note": "\"explain to me\" is 解釋俾我聽 gaai2 sik1 bei2 ngo5 teng1: the listener goes between 俾 and 聽. Handy in class: 可唔可以解釋俾我聽 ho2 m4 ho2 ji5 gaai2 sik1 bei2 ngo5 teng1 \"can you explain it to me?\"",
-      "exampleSentences": [
-        {
-          "id": "45c5utfr",
-          "corpus": "cantohok",
-          "line": "45c5utfr"
-        }
-      ]
+      "word": "account for"
     },
     {
       "id": "tn0mm71h",
-      "word": "explain",
-      "meaning": "explain or interpret; give the reason for",
-      "note": "\"explain to me\" is 解釋俾我聽 gaai2 sik1 bei2 ngo5 teng1: the listener goes between 俾 and 聽. Handy in class: 可唔可以解釋俾我聽 ho2 m4 ho2 ji5 gaai2 sik1 bei2 ngo5 teng1 \"can you explain it to me?\"",
-      "exampleSentences": [
-        {
-          "id": "dz7n37q5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300644"
-        },
-        {
-          "id": "u5p9qu0a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066101"
-        },
-        {
-          "id": "ahh7jngf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38964283"
-        },
-        {
-          "id": "gav7rrdo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39105822"
-        },
-        {
-          "id": "5wo2kvqr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39103415"
-        },
-        {
-          "id": "j3m8o6h2",
-          "corpus": "cantohok",
-          "line": "j3m8o6h2"
-        },
-        {
-          "id": "ovgc2m84",
-          "corpus": "tatoeba",
-          "line": "692074"
-        },
-        {
-          "id": "0cmf2gk8",
-          "corpus": "tatoeba",
-          "line": "5921076"
-        }
-      ]
+      "word": "explain"
     },
     {
       "id": "bmtesqhx",
-      "word": "interpret",
-      "meaning": "explain or interpret; give the reason for",
-      "note": "\"explain to me\" is 解釋俾我聽 gaai2 sik1 bei2 ngo5 teng1: the listener goes between 俾 and 聽. Handy in class: 可唔可以解釋俾我聽 ho2 m4 ho2 ji5 gaai2 sik1 bei2 ngo5 teng1 \"can you explain it to me?\"",
-      "exampleSentences": []
+      "word": "interpret"
     }
   ],
   "traditional": "解釋",
   "jyutping": "gaai2 sik1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "\"explain to me\" is 解釋俾我聽 gaai2 sik1 bei2 ngo5 teng1: the listener goes between 俾 and 聽. Handy in class: 可唔可以解釋俾我聽 ho2 m4 ho2 ji5 gaai2 sik1 bei2 ngo5 teng1 \"can you explain it to me?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "45c5utfr",
+      "corpus": "cantohok",
+      "line": "45c5utfr"
+    },
+    {
+      "id": "dz7n37q5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300644"
+    },
+    {
+      "id": "u5p9qu0a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066101"
+    },
+    {
+      "id": "ahh7jngf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38964283"
+    },
+    {
+      "id": "gav7rrdo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39105822"
+    },
+    {
+      "id": "5wo2kvqr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39103415"
+    },
+    {
+      "id": "j3m8o6h2",
+      "corpus": "cantohok",
+      "line": "j3m8o6h2"
+    },
+    {
+      "id": "ovgc2m84",
+      "corpus": "tatoeba",
+      "line": "692074"
+    },
+    {
+      "id": "0cmf2gk8",
+      "corpus": "tatoeba",
+      "line": "5921076"
+    }
+  ]
 }

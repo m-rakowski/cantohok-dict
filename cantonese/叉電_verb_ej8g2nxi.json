@@ -1,60 +1,56 @@
 {
   "id": "ej8g2nxi",
   "partOfSpeech": "verb",
+  "meaning": "to charge a battery or device",
   "english": [
     {
       "id": "z38gmguf",
-      "word": "recharge",
-      "meaning": "to charge a battery or device",
-      "note": "eg. your phone is running low: 冇地方叉電 mou5 dei6 fong1 caa1 din6 \"nowhere to charge\". Also said [充電 cung1 din6](b2hfsrd1)",
-      "exampleSentences": [
-        {
-          "id": "h71vu8ks",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39478139"
-        },
-        {
-          "id": "2lf3we3c",
-          "corpus": "cantohok",
-          "line": "2lf3we3c"
-        },
-        {
-          "id": "cqp2ndch",
-          "corpus": "hambaanglaang",
-          "line": "00019#0017"
-        },
-        {
-          "id": "vikzu4hq",
-          "corpus": "cantohok",
-          "line": "imaus91x"
-        }
-      ]
+      "word": "recharge"
     },
     {
       "id": "qhjyfgj0",
-      "word": "charge",
-      "meaning": "to charge a battery or device",
-      "note": "eg. your phone is running low: 冇地方叉電 mou5 dei6 fong1 caa1 din6 \"nowhere to charge\". Also said [充電 cung1 din6](b2hfsrd1)",
-      "exampleSentences": [
-        {
-          "id": "sfrcvbkl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31372890"
-        },
-        {
-          "id": "parz3oex",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39134499"
-        },
-        {
-          "id": "vxvt1hme",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948823"
-        }
-      ]
+      "word": "charge"
     }
   ],
   "traditional": "叉電",
   "jyutping": "caa1 din6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. your phone is running low: 冇地方叉電 mou5 dei6 fong1 caa1 din6 \"nowhere to charge\". Also said [充電 cung1 din6](b2hfsrd1)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "h71vu8ks",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39478139"
+    },
+    {
+      "id": "2lf3we3c",
+      "corpus": "cantohok",
+      "line": "2lf3we3c"
+    },
+    {
+      "id": "cqp2ndch",
+      "corpus": "hambaanglaang",
+      "line": "00019#0017"
+    },
+    {
+      "id": "vikzu4hq",
+      "corpus": "cantohok",
+      "line": "imaus91x"
+    },
+    {
+      "id": "sfrcvbkl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31372890"
+    },
+    {
+      "id": "parz3oex",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39134499"
+    },
+    {
+      "id": "vxvt1hme",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948823"
+    }
+  ]
 }

@@ -1,37 +1,32 @@
 {
   "id": "7p8iajgl",
   "partOfSpeech": "adv",
+  "meaning": "strongly, with every effort",
   "english": [
     {
       "id": "fwlj14w1",
-      "word": "strongly",
-      "meaning": "strongly, with every effort",
-      "register": "written",
-      "note": "formal. Goes before the verb, often for opposing or recommending something. For physical force, say [大力 daai6 lik6](3kfiwn2l)",
-      "exampleSentences": [
-        {
-          "id": "tu4ifq81",
-          "corpus": "cantohok",
-          "line": "tu4ifq81"
-        }
-      ]
+      "word": "strongly"
     },
     {
       "id": "zd01qlal",
-      "word": "vigorously",
-      "meaning": "strongly, with every effort",
-      "register": "written",
-      "note": "formal. Goes before the verb, often for opposing or recommending something. For physical force, say [大力 daai6 lik6](3kfiwn2l)",
-      "exampleSentences": [
-        {
-          "id": "risam0h3",
-          "corpus": "cantohok",
-          "line": "risam0h3"
-        }
-      ]
+      "word": "vigorously"
     }
   ],
   "traditional": "極力",
   "jyutping": "gik6 lik6",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "formal. Goes before the verb, often for opposing or recommending something. For physical force, say [大力 daai6 lik6](3kfiwn2l)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "tu4ifq81",
+      "corpus": "cantohok",
+      "line": "tu4ifq81"
+    },
+    {
+      "id": "risam0h3",
+      "corpus": "cantohok",
+      "line": "risam0h3"
+    }
+  ]
 }

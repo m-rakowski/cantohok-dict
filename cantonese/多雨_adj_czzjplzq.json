@@ -1,28 +1,28 @@
 {
   "id": "czzjplzq",
   "partOfSpeech": "adj",
+  "meaning": "having a lot of rain",
   "english": [
     {
       "id": "5bigskm2",
-      "word": "rainy",
-      "meaning": "having a lot of rain",
-      "register": "written",
-      "note": "written, as in descriptions of weather or climate",
-      "exampleSentences": [
-        {
-          "id": "ax9zekc5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40736286"
-        },
-        {
-          "id": "4cicengg",
-          "corpus": "cantohok",
-          "line": "4cicengg"
-        }
-      ]
+      "word": "rainy"
     }
   ],
   "traditional": "多雨",
   "jyutping": "do1 jyu5",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written, as in descriptions of weather or climate",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ax9zekc5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40736286"
+    },
+    {
+      "id": "4cicengg",
+      "corpus": "cantohok",
+      "line": "4cicengg"
+    }
+  ]
 }

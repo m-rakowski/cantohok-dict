@@ -1,43 +1,40 @@
 {
   "id": "xc216ysr",
   "partOfSpeech": "noun",
+  "meaning": "country one legally belongs to",
   "english": [
     {
       "id": "ab18msnu",
-      "word": "nationality",
-      "meaning": "country one legally belongs to",
-      "exampleSentences": [
-        {
-          "id": "r343lsed",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604637"
-        },
-        {
-          "id": "un9qpi15",
-          "corpus": "cantohok",
-          "line": "un9qpi15"
-        },
-        {
-          "id": "jof1u2lf",
-          "corpus": "cantohok",
-          "line": "sny89kdc"
-        }
-      ]
+      "word": "nationality"
     },
     {
       "id": "vuaztmpw",
-      "word": "citizenship",
-      "meaning": "country one legally belongs to",
-      "exampleSentences": [
-        {
-          "id": "ugsh7tpk",
-          "corpus": "cantohok",
-          "line": "ugsh7tpk"
-        }
-      ]
+      "word": "citizenship"
     }
   ],
   "traditional": "國籍",
   "jyutping": "gwok3 zik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r343lsed",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604637"
+    },
+    {
+      "id": "un9qpi15",
+      "corpus": "cantohok",
+      "line": "un9qpi15"
+    },
+    {
+      "id": "jof1u2lf",
+      "corpus": "cantohok",
+      "line": "sny89kdc"
+    },
+    {
+      "id": "ugsh7tpk",
+      "corpus": "cantohok",
+      "line": "ugsh7tpk"
+    }
+  ]
 }

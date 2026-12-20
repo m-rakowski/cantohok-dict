@@ -1,81 +1,77 @@
 {
   "id": "p3p5b9id",
   "partOfSpeech": "adv",
+  "meaning": "how much, how many",
   "english": [
     {
       "id": "jqdt770m",
-      "word": "how much",
-      "meaning": "how much, how many",
-      "note": "for amounts and numbers: 幾多錢 gei2 do1 cin2 \"how much money\", 幾多歲 gei2 do1 seoi3 \"how old\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "uop6kdr0",
-          "corpus": "tatoeba",
-          "line": "5797621"
-        },
-        {
-          "id": "d24c2kkm",
-          "corpus": "tatoeba",
-          "line": "403765"
-        },
-        {
-          "id": "9bmokg56",
-          "corpus": "tatoeba",
-          "line": "457692"
-        },
-        {
-          "id": "1zrx8m24",
-          "corpus": "tatoeba",
-          "line": "1363609"
-        },
-        {
-          "id": "c388fmy4",
-          "corpus": "cantohok",
-          "line": "c388fmy4"
-        },
-        {
-          "id": "1120jhp3",
-          "corpus": "wiktionary",
-          "line": "4fc8cde09f7f"
-        },
-        {
-          "id": "g3uxqxil",
-          "corpus": "wiktionary",
-          "line": "03ef151ab8fd"
-        }
-      ]
+      "word": "how much"
     },
     {
       "id": "qxlfu203",
-      "word": "how many",
-      "meaning": "how much, how many",
-      "note": "for amounts and numbers: 幾多錢 gei2 do1 cin2 \"how much money\", 幾多歲 gei2 do1 seoi3 \"how old\"",
-      "exampleSentences": [
-        {
-          "id": "f38phrsp",
-          "corpus": "tatoeba",
-          "line": "2272636"
-        },
-        {
-          "id": "7w55q3s1",
-          "corpus": "tatoeba",
-          "line": "1752436"
-        },
-        {
-          "id": "irpzq0ph",
-          "corpus": "tatoeba",
-          "line": "5355358"
-        },
-        {
-          "id": "wdt3vy0h",
-          "corpus": "tatoeba",
-          "line": "6005111"
-        }
-      ]
+      "word": "how many"
     }
   ],
   "traditional": "幾多",
   "jyutping": "gei2 do1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "for amounts and numbers: 幾多錢 gei2 do1 cin2 \"how much money\", 幾多歲 gei2 do1 seoi3 \"how old\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "uop6kdr0",
+      "corpus": "tatoeba",
+      "line": "5797621"
+    },
+    {
+      "id": "d24c2kkm",
+      "corpus": "tatoeba",
+      "line": "403765"
+    },
+    {
+      "id": "9bmokg56",
+      "corpus": "tatoeba",
+      "line": "457692"
+    },
+    {
+      "id": "1zrx8m24",
+      "corpus": "tatoeba",
+      "line": "1363609"
+    },
+    {
+      "id": "c388fmy4",
+      "corpus": "cantohok",
+      "line": "c388fmy4"
+    },
+    {
+      "id": "1120jhp3",
+      "corpus": "wiktionary",
+      "line": "4fc8cde09f7f"
+    },
+    {
+      "id": "g3uxqxil",
+      "corpus": "wiktionary",
+      "line": "03ef151ab8fd"
+    },
+    {
+      "id": "f38phrsp",
+      "corpus": "tatoeba",
+      "line": "2272636"
+    },
+    {
+      "id": "7w55q3s1",
+      "corpus": "tatoeba",
+      "line": "1752436"
+    },
+    {
+      "id": "irpzq0ph",
+      "corpus": "tatoeba",
+      "line": "5355358"
+    },
+    {
+      "id": "wdt3vy0h",
+      "corpus": "tatoeba",
+      "line": "6005111"
+    }
+  ]
 }

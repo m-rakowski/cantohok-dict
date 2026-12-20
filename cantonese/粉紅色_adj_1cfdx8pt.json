@@ -1,42 +1,37 @@
 {
   "id": "1cfdx8pt",
   "partOfSpeech": "adj",
+  "meaning": "pink in colour",
   "english": [
     {
       "id": "jnv0j32q",
-      "word": "pink",
-      "meaning": "pink in colour",
-      "note": "before a noun, add 嘅: 粉紅色嘅衫 fan2 hung4 sik1 ge3 saam1 \"pink clothes\"",
-      "exampleSentences": [
-        {
-          "id": "qj7vq6sl",
-          "corpus": "hkcancor",
-          "line": "e3645a5df84cccbb"
-        },
-        {
-          "id": "jpkdzuya",
-          "corpus": "hkcancor",
-          "line": "3c37b0c5286a2d58"
-        },
-        {
-          "id": "03ih6xjh",
-          "corpus": "cantohok",
-          "line": "03ih6xjh"
-        },
-        {
-          "id": "nhug6k74",
-          "corpus": "cantohok",
-          "line": "d2f943pb"
-        },
-        {
-          "id": "5zra8nfh",
-          "corpus": "hambaanglaang",
-          "line": "00105p#0025"
-        }
-      ]
+      "word": "pink"
     }
   ],
   "traditional": "粉紅色",
   "jyutping": "fan2 hung4 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "before a noun, add 嘅: 粉紅色嘅衫 fan2 hung4 sik1 ge3 saam1 \"pink clothes\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qj7vq6sl",
+      "corpus": "hkcancor",
+      "line": "e3645a5df84cccbb"
+    },
+    {
+      "id": "03ih6xjh",
+      "corpus": "cantohok",
+      "line": "03ih6xjh"
+    },
+    {
+      "id": "nhug6k74",
+      "corpus": "cantohok",
+      "line": "d2f943pb"
+    },
+    {
+      "id": "5zra8nfh",
+      "corpus": "hambaanglaang",
+      "line": "00105p#0025"
+    }
+  ]
 }

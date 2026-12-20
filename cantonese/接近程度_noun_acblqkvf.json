@@ -1,33 +1,30 @@
 {
   "id": "acblqkvf",
   "partOfSpeech": "noun",
+  "meaning": "degree of nearness",
   "english": [
     {
       "id": "g6p2arv7",
-      "word": "closeness",
-      "meaning": "degree of nearness",
-      "exampleSentences": [
-        {
-          "id": "lec3vupl",
-          "corpus": "cantohok",
-          "line": "lec3vupl"
-        }
-      ]
+      "word": "closeness"
     },
     {
       "id": "56pw96t9",
-      "word": "proximity",
-      "meaning": "degree of nearness",
-      "exampleSentences": [
-        {
-          "id": "4b4g86g9",
-          "corpus": "cantohok",
-          "line": "4b4g86g9"
-        }
-      ]
+      "word": "proximity"
     }
   ],
   "traditional": "接近程度",
   "jyutping": "zip3 gan6 cing4 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lec3vupl",
+      "corpus": "cantohok",
+      "line": "lec3vupl"
+    },
+    {
+      "id": "4b4g86g9",
+      "corpus": "cantohok",
+      "line": "4b4g86g9"
+    }
+  ]
 }

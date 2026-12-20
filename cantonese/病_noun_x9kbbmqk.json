@@ -1,67 +1,60 @@
 {
   "id": "x9kbbmqk",
   "partOfSpeech": "noun",
+  "meaning": "disease, illness",
   "english": [
     {
       "id": "pa8cfq3p",
-      "word": "disease",
-      "meaning": "disease, illness",
-      "note": "eg. 有病就睇醫生 jau5 beng6 zau6 tai2 ji1 sang1 \"if you're sick, see a doctor\". To say someone is sick, use the adjective [病 beng6](saazlxr3): 我病咗 ngo5 beng6 zo2 \"I'm sick\"",
-      "exampleSentences": [
-        {
-          "id": "bk2jnx7k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800279"
-        },
-        {
-          "id": "d7jriuo8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31211597"
-        },
-        {
-          "id": "51po5606",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31866050"
-        },
-        {
-          "id": "i4ojqhb7",
-          "corpus": "tatoeba",
-          "line": "1083205"
-        },
-        {
-          "id": "btgpscxe",
-          "corpus": "tatoeba",
-          "line": "7853638"
-        },
-        {
-          "id": "a47267ht",
-          "corpus": "cantohok",
-          "line": "a47267ht"
-        }
-      ]
+      "word": "disease"
     },
     {
       "id": "p5au2vhk",
-      "word": "illness",
-      "meaning": "disease, illness",
-      "note": "eg. 有病就睇醫生 jau5 beng6 zau6 tai2 ji1 sang1 \"if you're sick, see a doctor\". To say someone is sick, use the adjective [病 beng6](saazlxr3): 我病咗 ngo5 beng6 zo2 \"I'm sick\"",
-      "exampleSentences": []
+      "word": "illness"
     },
     {
       "id": "82w5vkph",
-      "word": "sickness",
-      "meaning": "disease, illness",
-      "note": "eg. 有病就睇醫生 jau5 beng6 zau6 tai2 ji1 sang1 \"if you're sick, see a doctor\". To say someone is sick, use the adjective [病 beng6](saazlxr3): 我病咗 ngo5 beng6 zo2 \"I'm sick\"",
-      "exampleSentences": [
-        {
-          "id": "nvvpxu24",
-          "corpus": "cantohok",
-          "line": "nvvpxu24"
-        }
-      ]
+      "word": "sickness"
     }
   ],
   "traditional": "病",
   "jyutping": "beng6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 有病就睇醫生 jau5 beng6 zau6 tai2 ji1 sang1 \"if you're sick, see a doctor\". To say someone is sick, use the adjective [病 beng6](saazlxr3): 我病咗 ngo5 beng6 zo2 \"I'm sick\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bk2jnx7k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800279"
+    },
+    {
+      "id": "d7jriuo8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31211597"
+    },
+    {
+      "id": "51po5606",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31866050"
+    },
+    {
+      "id": "i4ojqhb7",
+      "corpus": "tatoeba",
+      "line": "1083205"
+    },
+    {
+      "id": "btgpscxe",
+      "corpus": "tatoeba",
+      "line": "7853638"
+    },
+    {
+      "id": "a47267ht",
+      "corpus": "cantohok",
+      "line": "a47267ht"
+    },
+    {
+      "id": "nvvpxu24",
+      "corpus": "cantohok",
+      "line": "nvvpxu24"
+    }
+  ]
 }

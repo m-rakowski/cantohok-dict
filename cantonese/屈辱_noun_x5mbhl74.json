@@ -1,36 +1,32 @@
 {
   "id": "x5mbhl74",
   "partOfSpeech": "noun",
+  "meaning": "humiliation, a deep blow to one's dignity",
   "english": [
     {
       "id": "82noqciq",
-      "word": "humiliation",
-      "meaning": "humiliation, a deep blow to one's dignity",
-      "register": "written",
-      "note": "formal and written, for serious humiliation",
-      "exampleSentences": [
-        {
-          "id": "511l72d7",
-          "corpus": "cantohok",
-          "line": "511l72d7"
-        }
-      ]
+      "word": "humiliation"
     },
     {
       "id": "v564oh36",
-      "word": "indignity",
-      "meaning": "humiliation, a deep blow to one's dignity",
-      "note": "formal and written, for serious humiliation",
-      "exampleSentences": [
-        {
-          "id": "nch8g4hx",
-          "corpus": "cantohok",
-          "line": "nch8g4hx"
-        }
-      ]
+      "word": "indignity"
     }
   ],
   "traditional": "屈辱",
   "jyutping": "wat1 juk6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal and written, for serious humiliation",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "511l72d7",
+      "corpus": "cantohok",
+      "line": "511l72d7"
+    },
+    {
+      "id": "nch8g4hx",
+      "corpus": "cantohok",
+      "line": "nch8g4hx"
+    }
+  ]
 }

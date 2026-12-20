@@ -1,42 +1,42 @@
 {
   "id": "vr41iwct",
   "partOfSpeech": "prep",
+  "meaning": "within a time limit or range",
   "english": [
     {
       "id": "q5anumi4",
-      "word": "within",
-      "meaning": "within a time limit or range",
-      "note": "the time or range goes in the middle, often with [之內 zi1 noi6](kb77v7ug): 喺一年之內 hai2 jat1 nin4 zi1 noi6 \"within a year\"",
-      "exampleSentences": [
-        {
-          "id": "hagiscgb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114001"
-        },
-        {
-          "id": "a88g5a5x",
-          "corpus": "cantohok",
-          "line": "a88g5a5x"
-        },
-        {
-          "id": "nsha9goo",
-          "corpus": "cantohok",
-          "line": "r9x6me8c"
-        },
-        {
-          "id": "ib7tqm52",
-          "corpus": "tatoeba",
-          "line": "421827"
-        },
-        {
-          "id": "tansvscy",
-          "corpus": "cantohok",
-          "line": "is9j3pn9"
-        }
-      ]
+      "word": "within"
     }
   ],
   "traditional": "喺…內",
   "jyutping": "hai2 … noi6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the time or range goes in the middle, often with [之內 zi1 noi6](kb77v7ug): 喺一年之內 hai2 jat1 nin4 zi1 noi6 \"within a year\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "hagiscgb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114001"
+    },
+    {
+      "id": "a88g5a5x",
+      "corpus": "cantohok",
+      "line": "a88g5a5x"
+    },
+    {
+      "id": "nsha9goo",
+      "corpus": "cantohok",
+      "line": "r9x6me8c"
+    },
+    {
+      "id": "ib7tqm52",
+      "corpus": "tatoeba",
+      "line": "421827"
+    },
+    {
+      "id": "tansvscy",
+      "corpus": "cantohok",
+      "line": "is9j3pn9"
+    }
+  ]
 }

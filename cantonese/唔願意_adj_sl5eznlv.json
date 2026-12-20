@@ -1,35 +1,31 @@
 {
   "id": "sl5eznlv",
   "partOfSpeech": "adj",
+  "meaning": "not willing to do something",
   "english": [
     {
       "id": "9ek2chqz",
-      "word": "reluctant",
-      "meaning": "not willing to do something",
-      "note": "goes before the verb. 唔肯 m4 hang2 is closer to \"refuse to\"",
-      "exampleSentences": [
-        {
-          "id": "v1pqfzum",
-          "corpus": "cantohok",
-          "line": "v1pqfzum"
-        }
-      ]
+      "word": "reluctant"
     },
     {
       "id": "c1w5obj2",
-      "word": "unwilling",
-      "meaning": "not willing to do something",
-      "note": "goes before the verb. 唔肯 m4 hang2 is closer to \"refuse to\"",
-      "exampleSentences": [
-        {
-          "id": "bee979xn",
-          "corpus": "cantohok",
-          "line": "bee979xn"
-        }
-      ]
+      "word": "unwilling"
     }
   ],
   "traditional": "唔願意",
   "jyutping": "m4 jyun6 ji3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the verb. 唔肯 m4 hang2 is closer to \"refuse to\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "v1pqfzum",
+      "corpus": "cantohok",
+      "line": "v1pqfzum"
+    },
+    {
+      "id": "bee979xn",
+      "corpus": "cantohok",
+      "line": "bee979xn"
+    }
+  ]
 }

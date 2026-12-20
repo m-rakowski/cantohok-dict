@@ -1,31 +1,31 @@
 {
   "id": "6j4u1nx0",
   "partOfSpeech": "noun",
+  "meaning": "person directly involved in a legal case or contract",
   "english": [
     {
       "id": "pf3nf51b",
-      "word": "party",
-      "meaning": "person directly involved in a legal case or contract",
-      "exampleSentences": [
-        {
-          "id": "i93x8t0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916744"
-        },
-        {
-          "id": "8sjlhv5d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907667"
-        },
-        {
-          "id": "yxmcahov",
-          "corpus": "cantohok",
-          "line": "yxmcahov"
-        }
-      ]
+      "word": "party"
     }
   ],
   "traditional": "當事人",
   "jyutping": "dong1 si6 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "i93x8t0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916744"
+    },
+    {
+      "id": "8sjlhv5d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907667"
+    },
+    {
+      "id": "yxmcahov",
+      "corpus": "cantohok",
+      "line": "yxmcahov"
+    }
+  ]
 }

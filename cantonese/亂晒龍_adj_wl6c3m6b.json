@@ -1,48 +1,40 @@
 {
   "id": "wl6c3m6b",
   "partOfSpeech": "adj",
+  "meaning": "in a complete mess, chaotic",
   "english": [
     {
       "id": "nnovnyld",
-      "word": "in disorder",
-      "meaning": "in a complete mess, chaotic",
-      "note": "colloquial, for casual speech",
-      "exampleSentences": [
-        {
-          "id": "9tyt1v1c",
-          "corpus": "cantohok",
-          "line": "kjnh4gbj"
-        }
-      ]
+      "word": "in disorder"
     },
     {
       "id": "bsscob23",
-      "word": "chaotic",
-      "meaning": "in a complete mess, chaotic",
-      "note": "colloquial, for casual speech",
-      "exampleSentences": [
-        {
-          "id": "b6ro4aaj",
-          "corpus": "cantohok",
-          "line": "b6ro4aaj"
-        }
-      ]
+      "word": "chaotic"
     },
     {
       "id": "vbo0h0ak",
-      "word": "jumbled",
-      "meaning": "in a complete mess, chaotic",
-      "note": "colloquial, for casual speech",
-      "exampleSentences": [
-        {
-          "id": "vdst05wk",
-          "corpus": "cantohok",
-          "line": "vdst05wk"
-        }
-      ]
+      "word": "jumbled"
     }
   ],
   "traditional": "亂晒龍",
   "jyutping": "lyun6 saai3 lung4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "colloquial, for casual speech",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9tyt1v1c",
+      "corpus": "cantohok",
+      "line": "kjnh4gbj"
+    },
+    {
+      "id": "b6ro4aaj",
+      "corpus": "cantohok",
+      "line": "b6ro4aaj"
+    },
+    {
+      "id": "vdst05wk",
+      "corpus": "cantohok",
+      "line": "vdst05wk"
+    }
+  ]
 }

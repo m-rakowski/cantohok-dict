@@ -1,59 +1,56 @@
 {
   "id": "xuh6a6eh",
   "partOfSpeech": "pron",
+  "meaning": "any person at all",
   "english": [
     {
       "id": "yh5r9zem",
-      "word": "anyone",
-      "meaning": "any person at all",
-      "note": "for \"not ... anyone\", put 唔 before the verb and keep 任何人 in the sentence: 我唔信任何人 ngo5 m4 seon3 jam6 ho4 jan4 \"I don't trust anyone\"",
-      "exampleSentences": [
-        {
-          "id": "mkta8k6j",
-          "corpus": "tatoeba",
-          "line": "5774662"
-        },
-        {
-          "id": "o1dc7bol",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39293588"
-        },
-        {
-          "id": "a9up1gjo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33218564"
-        },
-        {
-          "id": "lq5sqt1m",
-          "corpus": "cantohok",
-          "line": "lq5sqt1m"
-        },
-        {
-          "id": "mcb1qxre",
-          "corpus": "tatoeba",
-          "line": "7032064"
-        },
-        {
-          "id": "8cqb3r9b",
-          "corpus": "cantohok",
-          "line": "rqdugmso"
-        },
-        {
-          "id": "3mjics15",
-          "corpus": "cantohok",
-          "line": "3ckxourd"
-        }
-      ]
+      "word": "anyone"
     },
     {
       "id": "jg6v8f86",
-      "word": "anybody",
-      "meaning": "any person at all",
-      "note": "for \"not ... anyone\", put 唔 before the verb and keep 任何人 in the sentence: 我唔信任何人 ngo5 m4 seon3 jam6 ho4 jan4 \"I don't trust anyone\"",
-      "exampleSentences": []
+      "word": "anybody"
     }
   ],
   "traditional": "任何人",
   "jyutping": "jam6 ho4 jan4",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "for \"not ... anyone\", put 唔 before the verb and keep 任何人 in the sentence: 我唔信任何人 ngo5 m4 seon3 jam6 ho4 jan4 \"I don't trust anyone\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "mkta8k6j",
+      "corpus": "tatoeba",
+      "line": "5774662"
+    },
+    {
+      "id": "o1dc7bol",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39293588"
+    },
+    {
+      "id": "a9up1gjo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33218564"
+    },
+    {
+      "id": "lq5sqt1m",
+      "corpus": "cantohok",
+      "line": "lq5sqt1m"
+    },
+    {
+      "id": "mcb1qxre",
+      "corpus": "tatoeba",
+      "line": "7032064"
+    },
+    {
+      "id": "8cqb3r9b",
+      "corpus": "cantohok",
+      "line": "rqdugmso"
+    },
+    {
+      "id": "3mjics15",
+      "corpus": "cantohok",
+      "line": "3ckxourd"
+    }
+  ]
 }

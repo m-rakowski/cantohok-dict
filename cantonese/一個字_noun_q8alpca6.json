@@ -1,32 +1,32 @@
 {
   "id": "q8alpca6",
   "partOfSpeech": "noun",
+  "meaning": "five minutes, one number on the clock face",
   "english": [
     {
       "id": "zty7nnrd",
-      "word": "five minutes",
-      "meaning": "five minutes, one number on the clock face",
-      "note": "spoken way of telling time, counting the numbers on the clock: 三個字 saam1 go3 zi6 \"fifteen minutes\", 七點兩個字 cat1 dim2 loeng5 go3 zi6 \"ten past seven\".",
-      "exampleSentences": [
-        {
-          "id": "na88zblf",
-          "corpus": "cantohok",
-          "line": "na88zblf"
-        },
-        {
-          "id": "36wlb17x",
-          "corpus": "tatoeba",
-          "line": "425957"
-        },
-        {
-          "id": "udui1ip3",
-          "corpus": "tatoeba",
-          "line": "415812"
-        }
-      ]
+      "word": "five minutes"
     }
   ],
   "traditional": "一個字",
   "jyutping": "jat1 go3 zi6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "spoken way of telling time, counting the numbers on the clock: 三個字 saam1 go3 zi6 \"fifteen minutes\", 七點兩個字 cat1 dim2 loeng5 go3 zi6 \"ten past seven\".",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "na88zblf",
+      "corpus": "cantohok",
+      "line": "na88zblf"
+    },
+    {
+      "id": "36wlb17x",
+      "corpus": "tatoeba",
+      "line": "425957"
+    },
+    {
+      "id": "udui1ip3",
+      "corpus": "tatoeba",
+      "line": "415812"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "mfbqx22w",
   "partOfSpeech": "noun",
+  "meaning": "insult, humiliating treatment",
   "english": [
     {
       "id": "1w6ntv6q",
-      "word": "indignity",
-      "meaning": "insult, humiliating treatment",
-      "exampleSentences": [
-        {
-          "id": "wwnahbmt",
-          "corpus": "cantohok",
-          "line": "wwnahbmt"
-        }
-      ]
+      "word": "indignity"
     },
     {
       "id": "rxei66pm",
-      "word": "insult",
-      "meaning": "insult, humiliating treatment",
-      "exampleSentences": [
-        {
-          "id": "7z8in4fq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998711"
-        },
-        {
-          "id": "feudl0tw",
-          "corpus": "cantohok",
-          "line": "feudl0tw"
-        }
-      ]
+      "word": "insult"
     }
   ],
   "traditional": "侮辱",
   "jyutping": "mou5 juk6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wwnahbmt",
+      "corpus": "cantohok",
+      "line": "wwnahbmt"
+    },
+    {
+      "id": "7z8in4fq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998711"
+    },
+    {
+      "id": "feudl0tw",
+      "corpus": "cantohok",
+      "line": "feudl0tw"
+    }
+  ]
 }

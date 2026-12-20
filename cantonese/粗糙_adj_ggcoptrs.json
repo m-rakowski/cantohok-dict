@@ -1,38 +1,35 @@
 {
   "id": "ggcoptrs",
   "partOfSpeech": "adj",
+  "meaning": "not smooth, rough in texture",
   "english": [
     {
       "id": "fic650ji",
-      "word": "rough",
-      "meaning": "not smooth, rough in texture",
-      "exampleSentences": [
-        {
-          "id": "gs9ji1qo",
-          "corpus": "cantohok",
-          "line": "gs9ji1qo"
-        },
-        {
-          "id": "ava5ebxf",
-          "corpus": "cantohok",
-          "line": "bkz1y1f1"
-        }
-      ]
+      "word": "rough"
     },
     {
       "id": "kgrht08c",
-      "word": "coarse",
-      "meaning": "not smooth, rough in texture",
-      "exampleSentences": [
-        {
-          "id": "jowac5mb",
-          "corpus": "cantohok",
-          "line": "jowac5mb"
-        }
-      ]
+      "word": "coarse"
     }
   ],
   "traditional": "粗糙",
   "jyutping": "cou1 cou3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "gs9ji1qo",
+      "corpus": "cantohok",
+      "line": "gs9ji1qo"
+    },
+    {
+      "id": "ava5ebxf",
+      "corpus": "cantohok",
+      "line": "bkz1y1f1"
+    },
+    {
+      "id": "jowac5mb",
+      "corpus": "cantohok",
+      "line": "jowac5mb"
+    }
+  ]
 }

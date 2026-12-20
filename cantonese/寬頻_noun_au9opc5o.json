@@ -1,26 +1,26 @@
 {
   "id": "au9opc5o",
   "partOfSpeech": "noun",
+  "meaning": "broadband internet",
   "english": [
     {
       "id": "5ix9z7jv",
-      "word": "broadband",
-      "meaning": "broadband internet",
-      "exampleSentences": [
-        {
-          "id": "sq285tdh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37012324"
-        },
-        {
-          "id": "354vm84l",
-          "corpus": "cantohok",
-          "line": "354vm84l"
-        }
-      ]
+      "word": "broadband"
     }
   ],
   "traditional": "寬頻",
   "jyutping": "fun1 pan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sq285tdh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37012324"
+    },
+    {
+      "id": "354vm84l",
+      "corpus": "cantohok",
+      "line": "354vm84l"
+    }
+  ]
 }

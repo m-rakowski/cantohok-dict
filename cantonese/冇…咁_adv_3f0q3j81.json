@@ -1,37 +1,37 @@
 {
   "id": "3f0q3j81",
   "partOfSpeech": "adv",
+  "meaning": "less … than, in comparisons",
   "english": [
     {
       "id": "neytrfru",
-      "word": "less",
-      "meaning": "less … than, in comparisons",
-      "note": "the order is A + 冇 + B + 咁 + adjective, with no word for \"than\": 呢個冇嗰個咁貴 ni1 go3 mou5 go2 go3 gam3 gwai3 \"this one is less expensive than that one\"",
-      "exampleSentences": [
-        {
-          "id": "2lrv4juv",
-          "corpus": "tatoeba",
-          "line": "4544343"
-        },
-        {
-          "id": "1d3dmam2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066377"
-        },
-        {
-          "id": "eqfh54lj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33554159"
-        },
-        {
-          "id": "wxer6tvt",
-          "corpus": "cantohok",
-          "line": "wxer6tvt"
-        }
-      ]
+      "word": "less"
     }
   ],
   "traditional": "冇…咁",
   "jyutping": "mou5 … gam3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the order is A + 冇 + B + 咁 + adjective, with no word for \"than\": 呢個冇嗰個咁貴 ni1 go3 mou5 go2 go3 gam3 gwai3 \"this one is less expensive than that one\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "2lrv4juv",
+      "corpus": "tatoeba",
+      "line": "4544343"
+    },
+    {
+      "id": "1d3dmam2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066377"
+    },
+    {
+      "id": "eqfh54lj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33554159"
+    },
+    {
+      "id": "wxer6tvt",
+      "corpus": "cantohok",
+      "line": "wxer6tvt"
+    }
+  ]
 }

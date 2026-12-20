@@ -1,79 +1,69 @@
 {
   "id": "w4lktpf1",
   "partOfSpeech": "verb",
+  "meaning": "express or put into words (feelings, ideas)",
   "english": [
     {
       "id": "1928wg6q",
-      "word": "express",
-      "meaning": "express or put into words (feelings, ideas)",
-      "note": "eg. 表達意見 biu2 daat6 ji3 gin3 \"express an opinion\"",
-      "exampleSentences": [
-        {
-          "id": "0ypd7bqo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31438286"
-        },
-        {
-          "id": "d3057j5n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931567"
-        },
-        {
-          "id": "w6t36166",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33505932"
-        },
-        {
-          "id": "o6s5ho9y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209860"
-        },
-        {
-          "id": "m1q68cj1",
-          "corpus": "cantohok",
-          "line": "m1q68cj1"
-        },
-        {
-          "id": "k71qg115",
-          "corpus": "tatoeba",
-          "line": "6106585"
-        },
-        {
-          "id": "zo63q4y1",
-          "corpus": "cantohok",
-          "line": "j1vtr3t8"
-        }
-      ]
+      "word": "express"
     },
     {
       "id": "j8po3790",
-      "word": "convey",
-      "meaning": "express or put into words (feelings, ideas)",
-      "note": "eg. 表達意見 biu2 daat6 ji3 gin3 \"express an opinion\"",
-      "exampleSentences": [
-        {
-          "id": "c316bzgr",
-          "corpus": "cantohok",
-          "line": "c316bzgr"
-        }
-      ]
+      "word": "convey"
     },
     {
       "id": "1towyn68",
-      "word": "articulate",
-      "meaning": "express or put into words (feelings, ideas)",
-      "note": "eg. 表達意見 biu2 daat6 ji3 gin3 \"express an opinion\"",
-      "exampleSentences": []
+      "word": "articulate"
     },
     {
       "id": "ltn8isyz",
-      "word": "voice",
-      "meaning": "express or put into words (feelings, ideas)",
-      "note": "eg. 表達意見 biu2 daat6 ji3 gin3 \"express an opinion\"",
-      "exampleSentences": []
+      "word": "voice"
     }
   ],
   "traditional": "表達",
   "jyutping": "biu2 daat6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 表達意見 biu2 daat6 ji3 gin3 \"express an opinion\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0ypd7bqo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31438286"
+    },
+    {
+      "id": "d3057j5n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931567"
+    },
+    {
+      "id": "w6t36166",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33505932"
+    },
+    {
+      "id": "o6s5ho9y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209860"
+    },
+    {
+      "id": "m1q68cj1",
+      "corpus": "cantohok",
+      "line": "m1q68cj1"
+    },
+    {
+      "id": "k71qg115",
+      "corpus": "tatoeba",
+      "line": "6106585"
+    },
+    {
+      "id": "zo63q4y1",
+      "corpus": "cantohok",
+      "line": "j1vtr3t8"
+    },
+    {
+      "id": "c316bzgr",
+      "corpus": "cantohok",
+      "line": "c316bzgr"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "h1uxg3a0",
   "partOfSpeech": "noun",
+  "meaning": "the very beginning",
   "english": [
     {
       "id": "rf1407td",
-      "word": "outset",
-      "meaning": "the very beginning",
-      "exampleSentences": [
-        {
-          "id": "cvdpexcb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800614"
-        },
-        {
-          "id": "gwprdfgh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998717"
-        },
-        {
-          "id": "m7p3b76z",
-          "corpus": "cantohok",
-          "line": "m7p3b76z"
-        }
-      ]
+      "word": "outset"
     }
   ],
   "traditional": "一開始",
   "jyutping": "jat1 hoi1 ci2",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "cvdpexcb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800614"
+    },
+    {
+      "id": "gwprdfgh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998717"
+    },
+    {
+      "id": "m7p3b76z",
+      "corpus": "cantohok",
+      "line": "m7p3b76z"
+    }
+  ]
 }

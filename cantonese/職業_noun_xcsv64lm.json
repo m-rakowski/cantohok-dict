@@ -1,63 +1,55 @@
 {
   "id": "xcsv64lm",
   "partOfSpeech": "noun",
+  "meaning": "occupation, line of work",
   "english": [
     {
       "id": "o0ctswfl",
-      "word": "career",
-      "meaning": "occupation, line of work",
-      "note": "rather formal, eg. on a form. For a job or work in general see: [工作 gung1 zok3](1exwsycr)",
-      "exampleSentences": [
-        {
-          "id": "ysbgs7ti",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38959167"
-        },
-        {
-          "id": "ix1t4g1f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923690"
-        },
-        {
-          "id": "84g32abq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40861592"
-        },
-        {
-          "id": "lpsc9wm6",
-          "corpus": "cantohok",
-          "line": "lpsc9wm6"
-        }
-      ]
+      "word": "career"
     },
     {
       "id": "fvq5y6at",
-      "word": "occupation",
-      "meaning": "occupation, line of work",
-      "note": "rather formal, eg. on a form. For a job or work in general see: [工作 gung1 zok3](1exwsycr)",
-      "exampleSentences": [
-        {
-          "id": "zrenznnw",
-          "corpus": "cantohok",
-          "line": "zrenznnw"
-        }
-      ]
+      "word": "occupation"
     },
     {
       "id": "xdpeu5vn",
-      "word": "profession",
-      "meaning": "occupation, line of work",
-      "note": "rather formal, eg. on a form. For a job or work in general see: [工作 gung1 zok3](1exwsycr)",
-      "exampleSentences": [
-        {
-          "id": "87hy39r2",
-          "corpus": "cantohok",
-          "line": "87hy39r2"
-        }
-      ]
+      "word": "profession"
     }
   ],
   "traditional": "職業",
   "jyutping": "zik1 jip6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "rather formal, eg. on a form. For a job or work in general see: [工作 gung1 zok3](1exwsycr)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ysbgs7ti",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38959167"
+    },
+    {
+      "id": "ix1t4g1f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923690"
+    },
+    {
+      "id": "84g32abq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40861592"
+    },
+    {
+      "id": "lpsc9wm6",
+      "corpus": "cantohok",
+      "line": "lpsc9wm6"
+    },
+    {
+      "id": "zrenznnw",
+      "corpus": "cantohok",
+      "line": "zrenznnw"
+    },
+    {
+      "id": "87hy39r2",
+      "corpus": "cantohok",
+      "line": "87hy39r2"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "souznzr1",
   "partOfSpeech": "noun",
+  "meaning": "work matters, official business",
   "english": [
     {
       "id": "mnopfzom",
-      "word": "official business",
-      "meaning": "work matters, official business",
-      "note": "eg. 唔好講公事 m4 hou2 gong2 gung1 si6 \"don't talk about work\", at a meal. Opposite: 私事 si1 si6 \"private matter\"",
-      "exampleSentences": [
-        {
-          "id": "z1gyp2eu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067200"
-        },
-        {
-          "id": "06la843j",
-          "corpus": "tatoeba",
-          "line": "759712"
-        }
-      ]
+      "word": "official business"
     }
   ],
   "traditional": "公事",
   "jyutping": "gung1 si6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 唔好講公事 m4 hou2 gong2 gung1 si6 \"don't talk about work\", at a meal. Opposite: 私事 si1 si6 \"private matter\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z1gyp2eu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067200"
+    },
+    {
+      "id": "06la843j",
+      "corpus": "tatoeba",
+      "line": "759712"
+    }
+  ]
 }

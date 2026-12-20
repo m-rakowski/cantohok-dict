@@ -1,48 +1,44 @@
 {
   "id": "np4lrb2l",
   "partOfSpeech": "noun",
+  "meaning": "script writer for stage, film or TV",
   "english": [
     {
       "id": "156jgxkb",
-      "word": "playwright",
-      "meaning": "script writer for stage, film or TV",
-      "exampleSentences": []
+      "word": "playwright"
     },
     {
       "id": "86b3y6qs",
-      "word": "dramatist",
-      "meaning": "script writer for stage, film or TV",
-      "exampleSentences": []
+      "word": "dramatist"
     },
     {
       "id": "xliaom6j",
-      "word": "screenwriter",
-      "meaning": "script writer for stage, film or TV",
-      "exampleSentences": [
-        {
-          "id": "5agnjifv",
-          "corpus": "hkcancor",
-          "line": "4613ba0cbf207d45"
-        },
-        {
-          "id": "olcwathj",
-          "corpus": "cantohok",
-          "line": "olcwathj"
-        },
-        {
-          "id": "sqeofm8r",
-          "corpus": "cantohok",
-          "line": "sqeofm8r"
-        },
-        {
-          "id": "803t2sg2",
-          "corpus": "cantohok",
-          "line": "dpyr6awp"
-        }
-      ]
+      "word": "screenwriter"
     }
   ],
   "traditional": "編劇",
   "jyutping": "pin1 kek6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5agnjifv",
+      "corpus": "hkcancor",
+      "line": "4613ba0cbf207d45"
+    },
+    {
+      "id": "olcwathj",
+      "corpus": "cantohok",
+      "line": "olcwathj"
+    },
+    {
+      "id": "sqeofm8r",
+      "corpus": "cantohok",
+      "line": "sqeofm8r"
+    },
+    {
+      "id": "803t2sg2",
+      "corpus": "cantohok",
+      "line": "dpyr6awp"
+    }
+  ]
 }

@@ -1,79 +1,70 @@
 {
   "id": "zauex1yf",
   "partOfSpeech": "adj",
+  "meaning": "moving quickly",
   "english": [
     {
       "id": "p781yctc",
-      "word": "fast",
-      "meaning": "moving quickly",
-      "note": "eg. [快啲 faai3 di1](t5qqammd) \"hurry up, faster\", 快過 faai3 gwo3 \"faster than\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "u2ssl4a9",
-          "corpus": "cantohok",
-          "line": "u2ssl4a9"
-        },
-        {
-          "id": "8w9s28uq",
-          "corpus": "tatoeba",
-          "line": "3282807"
-        },
-        {
-          "id": "q6mzufex",
-          "corpus": "tatoeba",
-          "line": "672320"
-        },
-        {
-          "id": "t0dnt2us",
-          "corpus": "cantohok",
-          "line": "3cc6uc85"
-        },
-        {
-          "id": "qu3apqn4",
-          "corpus": "tatoeba",
-          "line": "660572"
-        },
-        {
-          "id": "d3h2t7hx",
-          "corpus": "cantohok",
-          "line": "fnmugrcn"
-        },
-        {
-          "id": "ifsrlu84",
-          "corpus": "cantohok",
-          "line": "0ild8euq"
-        },
-        {
-          "id": "h5oba5z9",
-          "corpus": "cantohok",
-          "line": "rk3s2yja"
-        }
-      ]
+      "word": "fast"
     },
     {
       "id": "wustuzv9",
-      "word": "quick",
-      "meaning": "moving quickly",
-      "note": "eg. [快啲 faai3 di1](t5qqammd) \"hurry up, faster\", 快過 faai3 gwo3 \"faster than\"",
-      "exampleSentences": []
+      "word": "quick"
     },
     {
       "id": "zu8kt375",
-      "word": "rapid",
-      "meaning": "moving quickly",
-      "note": "eg. [快啲 faai3 di1](t5qqammd) \"hurry up, faster\", 快過 faai3 gwo3 \"faster than\"",
-      "exampleSentences": []
+      "word": "rapid"
     },
     {
       "id": "61pj4nr5",
-      "word": "swift",
-      "meaning": "moving quickly",
-      "note": "eg. [快啲 faai3 di1](t5qqammd) \"hurry up, faster\", 快過 faai3 gwo3 \"faster than\"",
-      "exampleSentences": []
+      "word": "swift"
     }
   ],
   "traditional": "快",
   "jyutping": "faai3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. [快啲 faai3 di1](t5qqammd) \"hurry up, faster\", 快過 faai3 gwo3 \"faster than\"",
+  "cantonesePartOfSpeech": "adjective",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "u2ssl4a9",
+      "corpus": "cantohok",
+      "line": "u2ssl4a9"
+    },
+    {
+      "id": "8w9s28uq",
+      "corpus": "tatoeba",
+      "line": "3282807"
+    },
+    {
+      "id": "q6mzufex",
+      "corpus": "tatoeba",
+      "line": "672320"
+    },
+    {
+      "id": "t0dnt2us",
+      "corpus": "cantohok",
+      "line": "3cc6uc85"
+    },
+    {
+      "id": "qu3apqn4",
+      "corpus": "tatoeba",
+      "line": "660572"
+    },
+    {
+      "id": "d3h2t7hx",
+      "corpus": "cantohok",
+      "line": "fnmugrcn"
+    },
+    {
+      "id": "ifsrlu84",
+      "corpus": "cantohok",
+      "line": "0ild8euq"
+    },
+    {
+      "id": "h5oba5z9",
+      "corpus": "cantohok",
+      "line": "rk3s2yja"
+    }
+  ]
 }

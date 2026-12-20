@@ -1,35 +1,31 @@
 {
   "id": "thn4vrzc",
   "partOfSpeech": "noun",
+  "meaning": "a bout of crying",
   "english": [
     {
       "id": "ynfyb9bk",
-      "word": "weep",
-      "meaning": "a bout of crying",
-      "note": "for the plain verb \"to cry\", use 喊 haam3",
-      "exampleSentences": [
-        {
-          "id": "jbpyxzxa",
-          "corpus": "cantohok",
-          "line": "jbpyxzxa"
-        }
-      ]
+      "word": "weep"
     },
     {
       "id": "34o7c3t5",
-      "word": "cry",
-      "meaning": "a bout of crying",
-      "note": "for the plain verb \"to cry\", use 喊 haam3",
-      "exampleSentences": [
-        {
-          "id": "ltn1m7hn",
-          "corpus": "cantohok",
-          "line": "ltn1m7hn"
-        }
-      ]
+      "word": "cry"
     }
   ],
   "traditional": "一輪喊",
   "jyutping": "jat1 leon4 haam3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for the plain verb \"to cry\", use 喊 haam3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jbpyxzxa",
+      "corpus": "cantohok",
+      "line": "jbpyxzxa"
+    },
+    {
+      "id": "ltn1m7hn",
+      "corpus": "cantohok",
+      "line": "ltn1m7hn"
+    }
+  ]
 }

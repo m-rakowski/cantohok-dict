@@ -1,32 +1,32 @@
 {
   "id": "r1s7msyr",
   "partOfSpeech": "noun",
+  "meaning": "deer, the animal",
   "english": [
     {
       "id": "chd3u3ny",
-      "word": "deer",
-      "meaning": "deer, the animal",
-      "note": "counted with 隻 zek3",
-      "exampleSentences": [
-        {
-          "id": "ipzrhlef",
-          "corpus": "cantohok",
-          "line": "ipzrhlef"
-        },
-        {
-          "id": "tmwk69mw",
-          "corpus": "cantohok",
-          "line": "tdiqr88i"
-        },
-        {
-          "id": "p4kth1lz",
-          "corpus": "tatoeba",
-          "line": "1900008"
-        }
-      ]
+      "word": "deer"
     }
   ],
   "traditional": "鹿",
   "jyutping": "luk6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with 隻 zek3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ipzrhlef",
+      "corpus": "cantohok",
+      "line": "ipzrhlef"
+    },
+    {
+      "id": "tmwk69mw",
+      "corpus": "cantohok",
+      "line": "tdiqr88i"
+    },
+    {
+      "id": "p4kth1lz",
+      "corpus": "tatoeba",
+      "line": "1900008"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "3zwflo09",
   "partOfSpeech": "noun",
+  "meaning": "mountain or hill",
   "english": [
     {
       "id": "66iifbxr",
-      "word": "mountain",
-      "meaning": "mountain or hill",
-      "note": "counted with [座 zo6](64kwd7t8). [行山 haang4 saan1](8gyzg2ht) \"go hiking\" is a very common phrase in Hong Kong",
-      "exampleSentences": [
-        {
-          "id": "2zu3ndd4",
-          "corpus": "tatoeba",
-          "line": "4464878"
-        },
-        {
-          "id": "6lg3ypov",
-          "corpus": "cantohok",
-          "line": "6lg3ypov"
-        },
-        {
-          "id": "2n7zocmp",
-          "corpus": "cantohok",
-          "line": "l4tddmuw"
-        },
-        {
-          "id": "njcg2bos",
-          "corpus": "cantohok",
-          "line": "uw3p2ncb"
-        },
-        {
-          "id": "31ln0dxn",
-          "corpus": "cantohok",
-          "line": "yre6vc8v"
-        }
-      ]
+      "word": "mountain"
     },
     {
       "id": "56cphmbd",
-      "word": "hill",
-      "meaning": "mountain or hill",
-      "note": "counted with [座 zo6](64kwd7t8). [行山 haang4 saan1](8gyzg2ht) \"go hiking\" is a very common phrase in Hong Kong",
-      "exampleSentences": [
-        {
-          "id": "pgr8288p",
-          "corpus": "cantohok",
-          "line": "pgr8288p"
-        },
-        {
-          "id": "825a5d8z",
-          "corpus": "tatoeba",
-          "line": "612050"
-        }
-      ]
+      "word": "hill"
     }
   ],
   "traditional": "山",
   "jyutping": "saan1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [座 zo6](64kwd7t8). [行山 haang4 saan1](8gyzg2ht) \"go hiking\" is a very common phrase in Hong Kong",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2zu3ndd4",
+      "corpus": "tatoeba",
+      "line": "4464878"
+    },
+    {
+      "id": "6lg3ypov",
+      "corpus": "cantohok",
+      "line": "6lg3ypov"
+    },
+    {
+      "id": "2n7zocmp",
+      "corpus": "cantohok",
+      "line": "l4tddmuw"
+    },
+    {
+      "id": "njcg2bos",
+      "corpus": "cantohok",
+      "line": "uw3p2ncb"
+    },
+    {
+      "id": "31ln0dxn",
+      "corpus": "cantohok",
+      "line": "yre6vc8v"
+    },
+    {
+      "id": "pgr8288p",
+      "corpus": "cantohok",
+      "line": "pgr8288p"
+    },
+    {
+      "id": "825a5d8z",
+      "corpus": "tatoeba",
+      "line": "612050"
+    }
+  ]
 }

@@ -1,47 +1,47 @@
 {
   "id": "yeb6smc7",
   "partOfSpeech": "noun",
+  "meaning": "battery power left in a device",
   "english": [
     {
       "id": "kg2s5wiq",
-      "word": "battery charge",
-      "meaning": "battery power left in a device",
-      "note": "eg. your phone is dying: 我部電話冇電 ngo5 bou6 din6 waa2 mou5 din6 \"my phone is out of battery\". To charge it is [叉電 caa1 din6](ej8g2nxi) or [充電 cung1 din6](b2hfsrd1)",
-      "exampleSentences": [
-        {
-          "id": "bdesun9x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37047401"
-        },
-        {
-          "id": "czk1g6t2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041188"
-        },
-        {
-          "id": "9wf32g3s",
-          "corpus": "cantohok",
-          "line": "9wf32g3s"
-        },
-        {
-          "id": "asor7gut",
-          "corpus": "hambaanglaang",
-          "line": "00019#0030"
-        },
-        {
-          "id": "mjmikwe9",
-          "corpus": "tatoeba",
-          "line": "10768673"
-        },
-        {
-          "id": "3iskx0ga",
-          "corpus": "cantohok",
-          "line": "wq2kzj0k"
-        }
-      ]
+      "word": "battery charge"
     }
   ],
   "traditional": "電",
   "jyutping": "din6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. your phone is dying: 我部電話冇電 ngo5 bou6 din6 waa2 mou5 din6 \"my phone is out of battery\". To charge it is [叉電 caa1 din6](ej8g2nxi) or [充電 cung1 din6](b2hfsrd1)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bdesun9x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37047401"
+    },
+    {
+      "id": "czk1g6t2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041188"
+    },
+    {
+      "id": "9wf32g3s",
+      "corpus": "cantohok",
+      "line": "9wf32g3s"
+    },
+    {
+      "id": "asor7gut",
+      "corpus": "hambaanglaang",
+      "line": "00019#0030"
+    },
+    {
+      "id": "mjmikwe9",
+      "corpus": "tatoeba",
+      "line": "10768673"
+    },
+    {
+      "id": "3iskx0ga",
+      "corpus": "cantohok",
+      "line": "wq2kzj0k"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "clqc2wxd",
   "partOfSpeech": "verb",
+  "meaning": "put off till later",
   "english": [
     {
       "id": "1e8kyrmj",
-      "word": "postpone",
-      "meaning": "put off till later",
-      "note": "goes before the verb: 遲啲先搞 ci4 di1 sin1 gaau2 \"deal with it later\". Also a way to turn down an invitation: 遲啲先啦 ci4 di1 sin1 laa1 \"maybe later\". For moving a set date, see [改期 goi2 kei4](dz6zc9rr)",
-      "exampleSentences": [
-        {
-          "id": "lngz8r7x",
-          "corpus": "tatoeba",
-          "line": "4646235"
-        },
-        {
-          "id": "hv78mbxu",
-          "corpus": "cantohok",
-          "line": "hv78mbxu"
-        },
-        {
-          "id": "f735qh9j",
-          "corpus": "cantohok",
-          "line": "jvsotrht"
-        },
-        {
-          "id": "5qe3c8ug",
-          "corpus": "tatoeba",
-          "line": "1589479"
-        },
-        {
-          "id": "dyopmyum",
-          "corpus": "cantohok",
-          "line": "4djumpx1"
-        },
-        {
-          "id": "9rt6od8u",
-          "corpus": "cantohok",
-          "line": "on95bojb"
-        }
-      ]
+      "word": "postpone"
     },
     {
       "id": "gln0avf8",
-      "word": "delay",
-      "meaning": "put off till later",
-      "note": "goes before the verb: 遲啲先搞 ci4 di1 sin1 gaau2 \"deal with it later\". Also a way to turn down an invitation: 遲啲先啦 ci4 di1 sin1 laa1 \"maybe later\". For moving a set date, see [改期 goi2 kei4](dz6zc9rr)",
-      "exampleSentences": [
-        {
-          "id": "ene0wrdo",
-          "corpus": "cantohok",
-          "line": "6eas1jrn"
-        }
-      ]
+      "word": "delay"
     }
   ],
   "traditional": "遲啲先",
   "jyutping": "ci4 di1 sin1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb: 遲啲先搞 ci4 di1 sin1 gaau2 \"deal with it later\". Also a way to turn down an invitation: 遲啲先啦 ci4 di1 sin1 laa1 \"maybe later\". For moving a set date, see [改期 goi2 kei4](dz6zc9rr)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "lngz8r7x",
+      "corpus": "tatoeba",
+      "line": "4646235"
+    },
+    {
+      "id": "hv78mbxu",
+      "corpus": "cantohok",
+      "line": "hv78mbxu"
+    },
+    {
+      "id": "f735qh9j",
+      "corpus": "cantohok",
+      "line": "jvsotrht"
+    },
+    {
+      "id": "5qe3c8ug",
+      "corpus": "tatoeba",
+      "line": "1589479"
+    },
+    {
+      "id": "dyopmyum",
+      "corpus": "cantohok",
+      "line": "4djumpx1"
+    },
+    {
+      "id": "9rt6od8u",
+      "corpus": "cantohok",
+      "line": "on95bojb"
+    },
+    {
+      "id": "ene0wrdo",
+      "corpus": "cantohok",
+      "line": "6eas1jrn"
+    }
+  ]
 }

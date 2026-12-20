@@ -1,33 +1,30 @@
 {
   "id": "4lzadq1l",
   "partOfSpeech": "noun",
+  "meaning": "person staying in a flat, room or hotel",
   "english": [
     {
       "id": "dyam12ck",
-      "word": "occupant",
-      "meaning": "person staying in a flat, room or hotel",
-      "exampleSentences": [
-        {
-          "id": "ms24ya2j",
-          "corpus": "cantohok",
-          "line": "bn5zsz6e"
-        }
-      ]
+      "word": "occupant"
     },
     {
       "id": "r0ydf5a0",
-      "word": "hotel guest",
-      "meaning": "person staying in a flat, room or hotel",
-      "exampleSentences": [
-        {
-          "id": "p742c3aa",
-          "corpus": "cantohok",
-          "line": "p742c3aa"
-        }
-      ]
+      "word": "hotel guest"
     }
   ],
   "traditional": "住客",
   "jyutping": "zyu6 haak3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ms24ya2j",
+      "corpus": "cantohok",
+      "line": "bn5zsz6e"
+    },
+    {
+      "id": "p742c3aa",
+      "corpus": "cantohok",
+      "line": "p742c3aa"
+    }
+  ]
 }

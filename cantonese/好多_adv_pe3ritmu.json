@@ -1,55 +1,51 @@
 {
   "id": "pe3ritmu",
   "partOfSpeech": "adv",
+  "meaning": "a lot, by a large amount",
   "english": [
     {
       "id": "nnzw875r",
-      "word": "considerably",
-      "meaning": "a lot, by a large amount",
-      "note": "goes after the verb or adjective: 好咗好多 hou2 zo2 hou2 do1 \"got much better\". In comparisons it goes at the end: 平過我好多 peng4 gwo3 ngo5 hou2 do1 \"much cheaper than mine\". Careful: don't put it in front, as English does with \"much better\".",
-      "exampleSentences": [
-        {
-          "id": "rqbikyxm",
-          "corpus": "tatoeba",
-          "line": "1401791"
-        },
-        {
-          "id": "updh8199",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39412318"
-        },
-        {
-          "id": "z8jaigqa",
-          "corpus": "tatoeba",
-          "line": "5360916"
-        },
-        {
-          "id": "mzszm3gd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40887634"
-        }
-      ]
+      "word": "considerably"
     },
     {
       "id": "393vqd82",
-      "word": "much",
-      "meaning": "a lot, by a large amount",
-      "note": "goes after the verb or adjective: 好咗好多 hou2 zo2 hou2 do1 \"got much better\". In comparisons it goes at the end: 平過我好多 peng4 gwo3 ngo5 hou2 do1 \"much cheaper than mine\". Careful: don't put it in front, as English does with \"much better\".",
-      "exampleSentences": [
-        {
-          "id": "91iknsrw",
-          "corpus": "cantohok",
-          "line": "91iknsrw"
-        },
-        {
-          "id": "jhh6mszd",
-          "corpus": "tatoeba",
-          "line": "616449"
-        }
-      ]
+      "word": "much"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes after the verb or adjective: 好咗好多 hou2 zo2 hou2 do1 \"got much better\". In comparisons it goes at the end: 平過我好多 peng4 gwo3 ngo5 hou2 do1 \"much cheaper than mine\". Careful: don't put it in front, as English does with \"much better\".",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "rqbikyxm",
+      "corpus": "tatoeba",
+      "line": "1401791"
+    },
+    {
+      "id": "updh8199",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39412318"
+    },
+    {
+      "id": "z8jaigqa",
+      "corpus": "tatoeba",
+      "line": "5360916"
+    },
+    {
+      "id": "mzszm3gd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40887634"
+    },
+    {
+      "id": "91iknsrw",
+      "corpus": "cantohok",
+      "line": "91iknsrw"
+    },
+    {
+      "id": "jhh6mszd",
+      "corpus": "tatoeba",
+      "line": "616449"
+    }
+  ]
 }

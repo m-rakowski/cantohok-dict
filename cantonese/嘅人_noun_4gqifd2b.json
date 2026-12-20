@@ -1,37 +1,37 @@
 {
   "id": "4gqifd2b",
   "partOfSpeech": "noun",
+  "meaning": "person who writes, or does another action",
   "english": [
     {
       "id": "tcpcerec",
-      "word": "person who writes",
-      "meaning": "person who writes, or does another action",
-      "note": "goes after the action, the reverse of English \"person who…\": the verb comes first, then 嘅人 ge3 jan4. For an author by profession see: [作家 zok3 gaa1](uovfgi0p)",
-      "exampleSentences": [
-        {
-          "id": "g20km0ut",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885792"
-        },
-        {
-          "id": "mfwijnty",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37303477"
-        },
-        {
-          "id": "posdago9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38878961"
-        },
-        {
-          "id": "fmlaxztc",
-          "corpus": "cantohok",
-          "line": "fmlaxztc"
-        }
-      ]
+      "word": "person who writes"
     }
   ],
   "traditional": "嘅人",
   "jyutping": "ge3 jan4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after the action, the reverse of English \"person who…\": the verb comes first, then 嘅人 ge3 jan4. For an author by profession see: [作家 zok3 gaa1](uovfgi0p)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "g20km0ut",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885792"
+    },
+    {
+      "id": "mfwijnty",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37303477"
+    },
+    {
+      "id": "posdago9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38878961"
+    },
+    {
+      "id": "fmlaxztc",
+      "corpus": "cantohok",
+      "line": "fmlaxztc"
+    }
+  ]
 }

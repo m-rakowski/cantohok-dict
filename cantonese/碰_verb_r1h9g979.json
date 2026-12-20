@@ -1,27 +1,27 @@
 {
   "id": "r1h9g979",
   "partOfSpeech": "verb",
+  "meaning": "claim a discarded mahjong tile to make three of a kind",
   "english": [
     {
       "id": "6lq39dff",
-      "word": "pung",
-      "meaning": "claim a discarded mahjong tile to make three of a kind",
-      "note": "mahjong players call out this word as they take the tile",
-      "exampleSentences": [
-        {
-          "id": "exp5eapf",
-          "corpus": "hkcancor",
-          "line": "f26db2c784029829"
-        },
-        {
-          "id": "cw5jmdpw",
-          "corpus": "hambaanglaang",
-          "line": "00169#0006"
-        }
-      ]
+      "word": "pung"
     }
   ],
   "traditional": "碰",
   "jyutping": "pung3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "mahjong players call out this word as they take the tile",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "exp5eapf",
+      "corpus": "hkcancor",
+      "line": "f26db2c784029829"
+    },
+    {
+      "id": "cw5jmdpw",
+      "corpus": "hambaanglaang",
+      "line": "00169#0006"
+    }
+  ]
 }

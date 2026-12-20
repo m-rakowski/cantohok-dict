@@ -1,32 +1,30 @@
 {
   "id": "7u30ocuk",
   "partOfSpeech": "adj",
+  "meaning": "not worried",
   "english": [
     {
       "id": "6n87l9ah",
-      "word": "unconcerned",
-      "meaning": "not worried",
-      "exampleSentences": [
-        {
-          "id": "u5pn12fw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40891321"
-        },
-        {
-          "id": "9wtekmo0",
-          "corpus": "cantohok",
-          "line": "9wtekmo0"
-        }
-      ]
+      "word": "unconcerned"
     },
     {
       "id": "a038000g",
-      "word": "not worried",
-      "meaning": "not worried",
-      "exampleSentences": []
+      "word": "not worried"
     }
   ],
   "traditional": "唔擔心",
   "jyutping": "m4 daam1 sam1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "u5pn12fw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40891321"
+    },
+    {
+      "id": "9wtekmo0",
+      "corpus": "cantohok",
+      "line": "9wtekmo0"
+    }
+  ]
 }

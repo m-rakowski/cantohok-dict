@@ -1,55 +1,51 @@
 {
   "id": "qhzye5r1",
   "partOfSpeech": "adv",
+  "meaning": "probably, as a rough guess",
   "english": [
     {
       "id": "2k9u68j2",
-      "word": "presumably",
-      "meaning": "probably, as a rough guess",
-      "note": "also means \"roughly, about\"",
-      "exampleSentences": [
-        {
-          "id": "hrtnh01b",
-          "corpus": "cantohok",
-          "line": "yazqof4g"
-        },
-        {
-          "id": "y64ll6m2",
-          "corpus": "cantohok",
-          "line": "y64ll6m2"
-        }
-      ]
+      "word": "presumably"
     },
     {
       "id": "icwn1768",
-      "word": "probably",
-      "meaning": "probably, as a rough guess",
-      "note": "also means \"roughly, about\"",
-      "exampleSentences": [
-        {
-          "id": "vj05tg3x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34802574"
-        },
-        {
-          "id": "61a09b6r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144226"
-        },
-        {
-          "id": "kqr2ifnz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35521006"
-        },
-        {
-          "id": "yvuehb69",
-          "corpus": "cantohok",
-          "line": "yvuehb69"
-        }
-      ]
+      "word": "probably"
     }
   ],
   "traditional": "大概",
   "jyutping": "daai6 koi3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "also means \"roughly, about\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "hrtnh01b",
+      "corpus": "cantohok",
+      "line": "yazqof4g"
+    },
+    {
+      "id": "y64ll6m2",
+      "corpus": "cantohok",
+      "line": "y64ll6m2"
+    },
+    {
+      "id": "vj05tg3x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34802574"
+    },
+    {
+      "id": "61a09b6r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144226"
+    },
+    {
+      "id": "kqr2ifnz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35521006"
+    },
+    {
+      "id": "yvuehb69",
+      "corpus": "cantohok",
+      "line": "yvuehb69"
+    }
+  ]
 }

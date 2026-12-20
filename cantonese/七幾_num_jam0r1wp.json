@@ -1,21 +1,21 @@
 {
   "id": "jam0r1wp",
   "partOfSpeech": "num",
+  "meaning": "a number from seventy-one to seventy-nine",
   "english": [
     {
       "id": "hfba7smp",
-      "word": "seventy-something",
-      "meaning": "a number from seventy-one to seventy-nine",
-      "exampleSentences": [
-        {
-          "id": "v40s0azg",
-          "corpus": "hkcancor",
-          "line": "3181aecbc3919e2e"
-        }
-      ]
+      "word": "seventy-something"
     }
   ],
   "traditional": "七幾",
   "jyutping": "cat1 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "v40s0azg",
+      "corpus": "hkcancor",
+      "line": "3181aecbc3919e2e"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "64vxkoi2",
   "partOfSpeech": "verb",
+  "meaning": "to cling or be stuck to each other",
   "english": [
     {
       "id": "7ni1dujz",
-      "word": "stick together",
-      "meaning": "to cling or be stuck to each other",
-      "exampleSentences": [
-        {
-          "id": "lat81dsj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113819"
-        },
-        {
-          "id": "z93rxtdr",
-          "corpus": "cantohok",
-          "line": "z93rxtdr"
-        },
-        {
-          "id": "512q1mci",
-          "corpus": "cantohok",
-          "line": "ocudacgk"
-        }
-      ]
+      "word": "stick together"
     }
   ],
   "traditional": "黐埋一齊",
   "jyutping": "ci1 maai4 jat1 cai4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "lat81dsj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113819"
+    },
+    {
+      "id": "z93rxtdr",
+      "corpus": "cantohok",
+      "line": "z93rxtdr"
+    },
+    {
+      "id": "512q1mci",
+      "corpus": "cantohok",
+      "line": "ocudacgk"
+    }
+  ]
 }

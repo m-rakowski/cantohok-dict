@@ -1,67 +1,67 @@
 {
   "id": "a9tpr2y2",
   "partOfSpeech": "verb",
+  "meaning": "marker of past experience: have done something before",
   "english": [
     {
       "id": "fwkzyyn2",
-      "word": "had",
-      "meaning": "marker of past experience: have done something before",
-      "note": "goes right after the verb: 我見過 ngo5 gin3 gwo3 \"I've seen it\". For \"never\" or \"not yet\", put 未 before the verb: 我未見過 ngo5 mei6 gin3 gwo3 \"I've never seen it\". Careful: for simply saying an action is done, use 咗 zo2.",
-      "exampleSentences": [
-        {
-          "id": "5383k0ox",
-          "corpus": "tatoeba",
-          "line": "4646201"
-        },
-        {
-          "id": "g67q5f2w",
-          "corpus": "tatoeba",
-          "line": "5794905"
-        },
-        {
-          "id": "gvxq0iy5",
-          "corpus": "tatoeba",
-          "line": "7832981"
-        },
-        {
-          "id": "yz8v4qah",
-          "corpus": "tatoeba",
-          "line": "506852"
-        },
-        {
-          "id": "wdb55ans",
-          "corpus": "tatoeba",
-          "line": "6961866"
-        },
-        {
-          "id": "3bkr4ixx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31209290"
-        },
-        {
-          "id": "dma35t3g",
-          "corpus": "cantohok",
-          "line": "dma35t3g"
-        },
-        {
-          "id": "gt25lr0y",
-          "corpus": "cantohok",
-          "line": "j5xvvid3"
-        },
-        {
-          "id": "xdza23cv",
-          "corpus": "tatoeba",
-          "line": "415799"
-        },
-        {
-          "id": "rebyil3u",
-          "corpus": "tatoeba",
-          "line": "5374503"
-        }
-      ]
+      "word": "had"
     }
   ],
   "traditional": "過",
   "jyutping": "gwo3",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes right after the verb: 我見過 ngo5 gin3 gwo3 \"I've seen it\". For \"never\" or \"not yet\", put 未 before the verb: 我未見過 ngo5 mei6 gin3 gwo3 \"I've never seen it\". Careful: for simply saying an action is done, use 咗 zo2.",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "5383k0ox",
+      "corpus": "tatoeba",
+      "line": "4646201"
+    },
+    {
+      "id": "g67q5f2w",
+      "corpus": "tatoeba",
+      "line": "5794905"
+    },
+    {
+      "id": "gvxq0iy5",
+      "corpus": "tatoeba",
+      "line": "7832981"
+    },
+    {
+      "id": "yz8v4qah",
+      "corpus": "tatoeba",
+      "line": "506852"
+    },
+    {
+      "id": "wdb55ans",
+      "corpus": "tatoeba",
+      "line": "6961866"
+    },
+    {
+      "id": "3bkr4ixx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31209290"
+    },
+    {
+      "id": "dma35t3g",
+      "corpus": "cantohok",
+      "line": "dma35t3g"
+    },
+    {
+      "id": "gt25lr0y",
+      "corpus": "cantohok",
+      "line": "j5xvvid3"
+    },
+    {
+      "id": "xdza23cv",
+      "corpus": "tatoeba",
+      "line": "415799"
+    },
+    {
+      "id": "rebyil3u",
+      "corpus": "tatoeba",
+      "line": "5374503"
+    }
+  ]
 }

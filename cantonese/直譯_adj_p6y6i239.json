@@ -1,27 +1,27 @@
 {
   "id": "p6y6i239",
   "partOfSpeech": "adj",
+  "meaning": "translated word for word",
   "english": [
     {
       "id": "6jykrf7y",
-      "word": "literal",
-      "meaning": "translated word for word",
-      "note": "about translation. For the literal meaning of words, see: [字面 zi6 min2](o9vrjzlj)",
-      "exampleSentences": [
-        {
-          "id": "yaphal1p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396432"
-        },
-        {
-          "id": "qztr5fsl",
-          "corpus": "cantohok",
-          "line": "qztr5fsl"
-        }
-      ]
+      "word": "literal"
     }
   ],
   "traditional": "直譯",
   "jyutping": "zik6 jik6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "about translation. For the literal meaning of words, see: [字面 zi6 min2](o9vrjzlj)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "yaphal1p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396432"
+    },
+    {
+      "id": "qztr5fsl",
+      "corpus": "cantohok",
+      "line": "qztr5fsl"
+    }
+  ]
 }

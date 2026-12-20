@@ -1,45 +1,39 @@
 {
   "id": "hbfyko76",
   "partOfSpeech": "adj",
+  "meaning": "shabby from age or heavy use",
   "english": [
     {
       "id": "fu26kiqd",
-      "word": "worn",
-      "meaning": "shabby from age or heavy use",
-      "exampleSentences": [
-        {
-          "id": "jgmobjg8",
-          "corpus": "cantohok",
-          "line": "jgmobjg8"
-        }
-      ]
+      "word": "worn"
     },
     {
       "id": "dp2i1tjj",
-      "word": "battered",
-      "meaning": "shabby from age or heavy use",
-      "exampleSentences": [
-        {
-          "id": "fuvgo71p",
-          "corpus": "cantohok",
-          "line": "fuvgo71p"
-        }
-      ]
+      "word": "battered"
     },
     {
       "id": "u4ckikpc",
-      "word": "old and worn",
-      "meaning": "shabby from age or heavy use",
-      "exampleSentences": [
-        {
-          "id": "bltx41pm",
-          "corpus": "cantohok",
-          "line": "bltx41pm"
-        }
-      ]
+      "word": "old and worn"
     }
   ],
   "traditional": "殘舊",
   "jyutping": "caan4 gau6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "jgmobjg8",
+      "corpus": "cantohok",
+      "line": "jgmobjg8"
+    },
+    {
+      "id": "fuvgo71p",
+      "corpus": "cantohok",
+      "line": "fuvgo71p"
+    },
+    {
+      "id": "bltx41pm",
+      "corpus": "cantohok",
+      "line": "bltx41pm"
+    }
+  ]
 }

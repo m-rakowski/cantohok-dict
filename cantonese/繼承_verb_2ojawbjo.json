@@ -1,51 +1,51 @@
 {
   "id": "2ojawbjo",
   "partOfSpeech": "verb",
+  "meaning": "take over property, a title or a role from someone before",
   "english": [
     {
       "id": "pnrnx0tm",
-      "word": "inherit",
-      "meaning": "take over property, a title or a role from someone before",
-      "exampleSentences": [
-        {
-          "id": "zdovmkn6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32379684"
-        },
-        {
-          "id": "j0ehka5w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142032"
-        },
-        {
-          "id": "m7qpyo6x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39281576"
-        },
-        {
-          "id": "2rgw71dy",
-          "corpus": "cantohok",
-          "line": "2rgw71dy"
-        },
-        {
-          "id": "oezf5aps",
-          "corpus": "tatoeba",
-          "line": "12100106"
-        },
-        {
-          "id": "ms814myi",
-          "corpus": "cantohok",
-          "line": "sgsnuz7l"
-        },
-        {
-          "id": "a89m6rhq",
-          "corpus": "hambaanglaang",
-          "line": "00220#0011"
-        }
-      ]
+      "word": "inherit"
     }
   ],
   "traditional": "繼承",
   "jyutping": "gai3 sing4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zdovmkn6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32379684"
+    },
+    {
+      "id": "j0ehka5w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142032"
+    },
+    {
+      "id": "m7qpyo6x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39281576"
+    },
+    {
+      "id": "2rgw71dy",
+      "corpus": "cantohok",
+      "line": "2rgw71dy"
+    },
+    {
+      "id": "oezf5aps",
+      "corpus": "tatoeba",
+      "line": "12100106"
+    },
+    {
+      "id": "ms814myi",
+      "corpus": "cantohok",
+      "line": "sgsnuz7l"
+    },
+    {
+      "id": "a89m6rhq",
+      "corpus": "hambaanglaang",
+      "line": "00220#0011"
+    }
+  ]
 }

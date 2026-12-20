@@ -1,36 +1,32 @@
 {
   "id": "u1e6jaeb",
   "partOfSpeech": "adj",
+  "meaning": "still in existence",
   "english": [
     {
       "id": "jee67p7t",
-      "word": "extant",
-      "meaning": "still in existence",
-      "note": "formal, mostly written",
-      "exampleSentences": [
-        {
-          "id": "t43kalpd",
-          "corpus": "cantohok",
-          "line": "t43kalpd"
-        }
-      ]
+      "word": "extant"
     },
     {
       "id": "mijdt4ai",
-      "word": "existing",
-      "meaning": "still in existence",
-      "register": "written",
-      "note": "formal, mostly written",
-      "exampleSentences": [
-        {
-          "id": "552da4pu",
-          "corpus": "cantohok",
-          "line": "552da4pu"
-        }
-      ]
+      "word": "existing"
     }
   ],
   "traditional": "現存",
   "jyutping": "jin6 cyun4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "formal, mostly written",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "t43kalpd",
+      "corpus": "cantohok",
+      "line": "t43kalpd"
+    },
+    {
+      "id": "552da4pu",
+      "corpus": "cantohok",
+      "line": "552da4pu"
+    }
+  ]
 }

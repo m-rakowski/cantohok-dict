@@ -1,26 +1,26 @@
 {
   "id": "zz3f12la",
   "partOfSpeech": "noun",
+  "meaning": "a very brief moment",
   "english": [
     {
       "id": "pf0uo9qz",
-      "word": "instant",
-      "meaning": "a very brief moment",
-      "exampleSentences": [
-        {
-          "id": "u7th3olt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858119"
-        },
-        {
-          "id": "bafiw3rq",
-          "corpus": "cantohok",
-          "line": "bafiw3rq"
-        }
-      ]
+      "word": "instant"
     }
   ],
   "traditional": "一瞬間",
   "jyutping": "jat1 seon3 gaan1",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "u7th3olt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858119"
+    },
+    {
+      "id": "bafiw3rq",
+      "corpus": "cantohok",
+      "line": "bafiw3rq"
+    }
+  ]
 }

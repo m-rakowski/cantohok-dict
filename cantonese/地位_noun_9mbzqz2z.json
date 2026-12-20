@@ -1,48 +1,45 @@
 {
   "id": "9mbzqz2z",
   "partOfSpeech": "noun",
+  "meaning": "social or professional position",
   "english": [
     {
       "id": "js79shev",
-      "word": "status",
-      "meaning": "social or professional position",
-      "exampleSentences": [
-        {
-          "id": "7eue6ffe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973999"
-        },
-        {
-          "id": "nbvffdh1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902646"
-        },
-        {
-          "id": "febiqdka",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40798432"
-        },
-        {
-          "id": "r1rf6vjb",
-          "corpus": "cantohok",
-          "line": "r1rf6vjb"
-        }
-      ]
+      "word": "status"
     },
     {
       "id": "fn4hybm5",
-      "word": "standing",
-      "meaning": "social or professional position",
-      "exampleSentences": [
-        {
-          "id": "huoddcgf",
-          "corpus": "cantohok",
-          "line": "huoddcgf"
-        }
-      ]
+      "word": "standing"
     }
   ],
   "traditional": "地位",
   "jyutping": "dei6 wai6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7eue6ffe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973999"
+    },
+    {
+      "id": "nbvffdh1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902646"
+    },
+    {
+      "id": "febiqdka",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40798432"
+    },
+    {
+      "id": "r1rf6vjb",
+      "corpus": "cantohok",
+      "line": "r1rf6vjb"
+    },
+    {
+      "id": "huoddcgf",
+      "corpus": "cantohok",
+      "line": "huoddcgf"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "9m1eaykk",
   "partOfSpeech": "adj",
+  "meaning": "taking a lot of time",
   "english": [
     {
       "id": "nfxcx76u",
-      "word": "time-consuming",
-      "meaning": "taking a lot of time",
-      "exampleSentences": [
-        {
-          "id": "34vciw5s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925390"
-        },
-        {
-          "id": "qu7n7fhz",
-          "corpus": "cantohok",
-          "line": "qu7n7fhz"
-        }
-      ]
+      "word": "time-consuming"
     }
   ],
   "traditional": "花時間",
   "jyutping": "faa1 si4 gaan3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "34vciw5s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925390"
+    },
+    {
+      "id": "qu7n7fhz",
+      "corpus": "cantohok",
+      "line": "qu7n7fhz"
+    }
+  ]
 }

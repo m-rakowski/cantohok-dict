@@ -1,31 +1,31 @@
 {
   "id": "f1wqblhf",
   "partOfSpeech": "noun",
+  "meaning": "hell, a place or state of suffering",
   "english": [
     {
       "id": "um4e6b8m",
-      "word": "hell",
-      "meaning": "hell, a place or state of suffering",
-      "exampleSentences": [
-        {
-          "id": "kfae509z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40954601"
-        },
-        {
-          "id": "r1j9ab3t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919119"
-        },
-        {
-          "id": "apwhkxza",
-          "corpus": "cantohok",
-          "line": "apwhkxza"
-        }
-      ]
+      "word": "hell"
     }
   ],
   "traditional": "地獄",
   "jyutping": "dei6 juk6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kfae509z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40954601"
+    },
+    {
+      "id": "r1j9ab3t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919119"
+    },
+    {
+      "id": "apwhkxza",
+      "corpus": "cantohok",
+      "line": "apwhkxza"
+    }
+  ]
 }

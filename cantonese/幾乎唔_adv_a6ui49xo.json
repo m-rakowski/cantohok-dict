@@ -1,31 +1,31 @@
 {
   "id": "a6ui49xo",
   "partOfSpeech": "adv",
+  "meaning": "almost not, hardly",
   "english": [
     {
       "id": "aapxo9o8",
-      "word": "scarcely",
-      "meaning": "almost not, hardly",
-      "exampleSentences": [
-        {
-          "id": "t5owcrst",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40835135"
-        },
-        {
-          "id": "ovxxib8w",
-          "corpus": "cantohok",
-          "line": "ovxxib8w"
-        },
-        {
-          "id": "1flh1p5p",
-          "corpus": "cantohok",
-          "line": "bh8slewp"
-        }
-      ]
+      "word": "scarcely"
     }
   ],
   "traditional": "幾乎唔",
   "jyutping": "gei1 fu4 m4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "t5owcrst",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40835135"
+    },
+    {
+      "id": "ovxxib8w",
+      "corpus": "cantohok",
+      "line": "ovxxib8w"
+    },
+    {
+      "id": "1flh1p5p",
+      "corpus": "cantohok",
+      "line": "bh8slewp"
+    }
+  ]
 }

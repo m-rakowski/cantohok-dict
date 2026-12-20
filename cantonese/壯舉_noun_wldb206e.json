@@ -1,50 +1,41 @@
 {
   "id": "wldb206e",
   "partOfSpeech": "noun",
+  "meaning": "impressive or heroic feat",
   "english": [
     {
       "id": "wg5braxt",
-      "word": "deed",
-      "meaning": "impressive or heroic feat",
-      "note": "written and formal. For an achievement in general see: [成就 sing4 zau6](017u46wg)",
-      "exampleSentences": [
-        {
-          "id": "kkjtavfu",
-          "corpus": "cantohok",
-          "line": "kkjtavfu"
-        }
-      ]
+      "word": "deed"
     },
     {
       "id": "o05lzpnh",
-      "word": "feat",
-      "meaning": "impressive or heroic feat",
-      "register": "written",
-      "note": "written and formal. For an achievement in general see: [成就 sing4 zau6](017u46wg)",
-      "exampleSentences": [
-        {
-          "id": "7f7xl2f8",
-          "corpus": "cantohok",
-          "line": "7f7xl2f8"
-        }
-      ]
+      "word": "feat"
     },
     {
       "id": "ciqpd6zk",
-      "word": "achievement",
-      "meaning": "impressive or heroic feat",
-      "register": "written",
-      "note": "written and formal. For an achievement in general see: [成就 sing4 zau6](017u46wg)",
-      "exampleSentences": [
-        {
-          "id": "0cecbndt",
-          "corpus": "cantohok",
-          "line": "0cecbndt"
-        }
-      ]
+      "word": "achievement"
     }
   ],
   "traditional": "壯舉",
   "jyutping": "zong3 geoi2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. For an achievement in general see: [成就 sing4 zau6](017u46wg)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kkjtavfu",
+      "corpus": "cantohok",
+      "line": "kkjtavfu"
+    },
+    {
+      "id": "7f7xl2f8",
+      "corpus": "cantohok",
+      "line": "7f7xl2f8"
+    },
+    {
+      "id": "0cecbndt",
+      "corpus": "cantohok",
+      "line": "0cecbndt"
+    }
+  ]
 }

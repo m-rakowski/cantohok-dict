@@ -1,55 +1,51 @@
 {
   "id": "50ldi0m1",
   "partOfSpeech": "prep",
+  "meaning": "passing through or by way of a place",
   "english": [
     {
       "id": "kmydoqh8",
-      "word": "through",
-      "meaning": "passing through or by way of a place",
-      "note": "also \"pass by\". The place goes right after it: 經過大街 ging1 gwo3 daai6 gaai1 \"pass the main street\"",
-      "exampleSentences": [
-        {
-          "id": "p92l42hz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40809694"
-        },
-        {
-          "id": "09eut6y6",
-          "corpus": "cantohok",
-          "line": "6206tt4o"
-        },
-        {
-          "id": "9bamnmyi",
-          "corpus": "cantohok",
-          "line": "9bamnmyi"
-        },
-        {
-          "id": "ioy4uq7i",
-          "corpus": "hambaanglaang",
-          "line": "00253p#0001"
-        },
-        {
-          "id": "i3pcdcbn",
-          "corpus": "cantohok",
-          "line": "uy6qf72s"
-        }
-      ]
+      "word": "through"
     },
     {
       "id": "730zvang",
-      "word": "via",
-      "meaning": "passing through or by way of a place",
-      "note": "also \"pass by\". The place goes right after it: 經過大街 ging1 gwo3 daai6 gaai1 \"pass the main street\"",
-      "exampleSentences": [
-        {
-          "id": "7bgo0osk",
-          "corpus": "cantohok",
-          "line": "7bgo0osk"
-        }
-      ]
+      "word": "via"
     }
   ],
   "traditional": "經過",
   "jyutping": "ging1 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also \"pass by\". The place goes right after it: 經過大街 ging1 gwo3 daai6 gaai1 \"pass the main street\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "p92l42hz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40809694"
+    },
+    {
+      "id": "09eut6y6",
+      "corpus": "cantohok",
+      "line": "6206tt4o"
+    },
+    {
+      "id": "9bamnmyi",
+      "corpus": "cantohok",
+      "line": "9bamnmyi"
+    },
+    {
+      "id": "ioy4uq7i",
+      "corpus": "hambaanglaang",
+      "line": "00253p#0001"
+    },
+    {
+      "id": "i3pcdcbn",
+      "corpus": "cantohok",
+      "line": "uy6qf72s"
+    },
+    {
+      "id": "7bgo0osk",
+      "corpus": "cantohok",
+      "line": "7bgo0osk"
+    }
+  ]
 }

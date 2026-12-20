@@ -1,33 +1,33 @@
 {
   "id": "ze1964d8",
   "partOfSpeech": "noun",
+  "meaning": "stock of words, lexicon",
   "english": [
     {
       "id": "4wydfbpf",
-      "word": "vocabulary",
-      "meaning": "stock of words, lexicon",
-      "register": "written",
-      "note": "rather formal, for words as a group. One word is a [詞 ci4](2g25z6zn)",
-      "exampleSentences": [
-        {
-          "id": "by4x0oxx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39227898"
-        },
-        {
-          "id": "1x7gbauu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206381"
-        },
-        {
-          "id": "ki0b021v",
-          "corpus": "cantohok",
-          "line": "ki0b021v"
-        }
-      ]
+      "word": "vocabulary"
     }
   ],
   "traditional": "詞彙",
   "jyutping": "ci4 wui6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "rather formal, for words as a group. One word is a [詞 ci4](2g25z6zn)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "by4x0oxx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39227898"
+    },
+    {
+      "id": "1x7gbauu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206381"
+    },
+    {
+      "id": "ki0b021v",
+      "corpus": "cantohok",
+      "line": "ki0b021v"
+    }
+  ]
 }

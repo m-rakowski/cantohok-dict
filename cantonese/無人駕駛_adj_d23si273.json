@@ -1,26 +1,26 @@
 {
   "id": "d23si273",
   "partOfSpeech": "adj",
+  "meaning": "unmanned, driverless",
   "english": [
     {
       "id": "3qjyvbro",
-      "word": "unmanned",
-      "meaning": "unmanned, driverless",
-      "exampleSentences": [
-        {
-          "id": "igdjyba8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39128940"
-        },
-        {
-          "id": "ih2rxcmr",
-          "corpus": "cantohok",
-          "line": "ih2rxcmr"
-        }
-      ]
+      "word": "unmanned"
     }
   ],
   "traditional": "無人駕駛",
   "jyutping": "mou4 jan4 gaa3 sai2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "igdjyba8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39128940"
+    },
+    {
+      "id": "ih2rxcmr",
+      "corpus": "cantohok",
+      "line": "ih2rxcmr"
+    }
+  ]
 }

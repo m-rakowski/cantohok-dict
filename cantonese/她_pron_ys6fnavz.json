@@ -1,28 +1,28 @@
 {
   "id": "ys6fnavz",
   "partOfSpeech": "pron",
+  "meaning": "third person singular pronoun, female",
   "english": [
     {
       "id": "ibujn22e",
-      "word": "she",
-      "meaning": "third person singular pronoun, female",
-      "register": "written",
-      "note": "written form. In speech, say [佢 keoi5](z68pp6q0), which covers \"she\", \"he\" and \"it\"",
-      "exampleSentences": [
-        {
-          "id": "nxepowww",
-          "corpus": "cantohok",
-          "line": "nxepowww"
-        },
-        {
-          "id": "6nvejugd",
-          "corpus": "tatoeba",
-          "line": "426991"
-        }
-      ]
+      "word": "she"
     }
   ],
   "traditional": "她",
   "jyutping": "taa1",
-  "cantonesePartOfSpeech": "pronoun"
+  "register": "written",
+  "note": "written form. In speech, say [佢 keoi5](z68pp6q0), which covers \"she\", \"he\" and \"it\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "nxepowww",
+      "corpus": "cantohok",
+      "line": "nxepowww"
+    },
+    {
+      "id": "6nvejugd",
+      "corpus": "tatoeba",
+      "line": "426991"
+    }
+  ]
 }

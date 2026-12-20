@@ -1,35 +1,31 @@
 {
   "id": "8i3yq220",
   "partOfSpeech": "noun",
+  "meaning": "sudden outburst or eruption",
   "english": [
     {
       "id": "kh1qx1pf",
-      "word": "burst",
-      "meaning": "sudden outburst or eruption",
-      "note": "a volcanic eruption is [火山爆發 fo2 saan1 baau3 faat3](haf61t8z)",
-      "exampleSentences": [
-        {
-          "id": "yfy6moyk",
-          "corpus": "cantohok",
-          "line": "yfy6moyk"
-        }
-      ]
+      "word": "burst"
     },
     {
       "id": "pduqku6h",
-      "word": "eruption",
-      "meaning": "sudden outburst or eruption",
-      "note": "a volcanic eruption is [火山爆發 fo2 saan1 baau3 faat3](haf61t8z)",
-      "exampleSentences": [
-        {
-          "id": "beanpptt",
-          "corpus": "cantohok",
-          "line": "beanpptt"
-        }
-      ]
+      "word": "eruption"
     }
   ],
   "traditional": "爆發",
   "jyutping": "baau3 faat3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a volcanic eruption is [火山爆發 fo2 saan1 baau3 faat3](haf61t8z)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "yfy6moyk",
+      "corpus": "cantohok",
+      "line": "yfy6moyk"
+    },
+    {
+      "id": "beanpptt",
+      "corpus": "cantohok",
+      "line": "beanpptt"
+    }
+  ]
 }

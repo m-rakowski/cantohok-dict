@@ -1,42 +1,42 @@
 {
   "id": "mbgouduc",
   "partOfSpeech": "verb",
+  "meaning": "to talk, say words aloud",
   "english": [
     {
       "id": "sg0i0y7q",
-      "word": "speak",
-      "meaning": "to talk, say words aloud",
-      "note": "[講嘢 gong2 je5](zm3lzg48) is very common in speech for \"talk\". To speak a language, use [講 gong2](mflkr3jo) followed by the language.",
-      "exampleSentences": [
-        {
-          "id": "j0sfmewg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39478020"
-        },
-        {
-          "id": "ef3jka0x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40422153"
-        },
-        {
-          "id": "bpnb1bzy",
-          "corpus": "cantohok",
-          "line": "bpnb1bzy"
-        },
-        {
-          "id": "ohjig2yx",
-          "corpus": "cantohok",
-          "line": "rqaagify"
-        },
-        {
-          "id": "vzju9ghg",
-          "corpus": "cantohok",
-          "line": "w3ed74bx"
-        }
-      ]
+      "word": "speak"
     }
   ],
   "traditional": "講話",
   "jyutping": "gong2 waa6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[講嘢 gong2 je5](zm3lzg48) is very common in speech for \"talk\". To speak a language, use [講 gong2](mflkr3jo) followed by the language.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "j0sfmewg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39478020"
+    },
+    {
+      "id": "ef3jka0x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40422153"
+    },
+    {
+      "id": "bpnb1bzy",
+      "corpus": "cantohok",
+      "line": "bpnb1bzy"
+    },
+    {
+      "id": "ohjig2yx",
+      "corpus": "cantohok",
+      "line": "rqaagify"
+    },
+    {
+      "id": "vzju9ghg",
+      "corpus": "cantohok",
+      "line": "w3ed74bx"
+    }
+  ]
 }

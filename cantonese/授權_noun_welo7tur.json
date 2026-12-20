@@ -1,26 +1,26 @@
 {
   "id": "welo7tur",
   "partOfSpeech": "noun",
+  "meaning": "official permission",
   "english": [
     {
       "id": "qyjtes21",
-      "word": "authorization",
-      "meaning": "official permission",
-      "exampleSentences": [
-        {
-          "id": "g80larpj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951370"
-        },
-        {
-          "id": "hnsgzmjk",
-          "corpus": "cantohok",
-          "line": "hnsgzmjk"
-        }
-      ]
+      "word": "authorization"
     }
   ],
   "traditional": "授權",
   "jyutping": "sau6 kyun4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "g80larpj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951370"
+    },
+    {
+      "id": "hnsgzmjk",
+      "corpus": "cantohok",
+      "line": "hnsgzmjk"
+    }
+  ]
 }

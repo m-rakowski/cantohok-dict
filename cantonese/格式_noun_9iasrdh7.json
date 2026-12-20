@@ -1,36 +1,36 @@
 {
   "id": "9iasrdh7",
   "partOfSpeech": "noun",
+  "meaning": "set layout or form, eg. of a file or document",
   "english": [
     {
       "id": "khf3e8v9",
-      "word": "format",
-      "meaning": "set layout or form, eg. of a file or document",
-      "exampleSentences": [
-        {
-          "id": "b1ushq5o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39280899"
-        },
-        {
-          "id": "j3seo4h2",
-          "corpus": "cantohok",
-          "line": "j3seo4h2"
-        },
-        {
-          "id": "e8541se1",
-          "corpus": "cantohok",
-          "line": "nf0wqesc"
-        },
-        {
-          "id": "tbgjxl4t",
-          "corpus": "cantohok",
-          "line": "qfmcntkf"
-        }
-      ]
+      "word": "format"
     }
   ],
   "traditional": "格式",
   "jyutping": "gaak3 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "b1ushq5o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39280899"
+    },
+    {
+      "id": "j3seo4h2",
+      "corpus": "cantohok",
+      "line": "j3seo4h2"
+    },
+    {
+      "id": "e8541se1",
+      "corpus": "cantohok",
+      "line": "nf0wqesc"
+    },
+    {
+      "id": "tbgjxl4t",
+      "corpus": "cantohok",
+      "line": "qfmcntkf"
+    }
+  ]
 }

@@ -1,34 +1,31 @@
 {
   "id": "iapoqf85",
   "partOfSpeech": "adj",
+  "meaning": "impractical, not realistic",
   "english": [
     {
       "id": "a9h5gute",
-      "word": "fanciful",
-      "meaning": "impractical, not realistic",
-      "note": "a set phrase; also said [唔切實際 m4 cit3 sat6 zai3](ybu2sqtv) or [唔現實 m4 jin6 sat6](n8oc8mlu)",
-      "exampleSentences": [
-        {
-          "id": "yzuzx68x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31939403"
-        },
-        {
-          "id": "jcf61ezc",
-          "corpus": "cantohok",
-          "line": "jcf61ezc"
-        }
-      ]
+      "word": "fanciful"
     },
     {
       "id": "ibk4ycc4",
-      "word": "unrealistic",
-      "meaning": "impractical, not realistic",
-      "note": "a set phrase; also said [唔切實際 m4 cit3 sat6 zai3](ybu2sqtv) or [唔現實 m4 jin6 sat6](n8oc8mlu)",
-      "exampleSentences": []
+      "word": "unrealistic"
     }
   ],
   "traditional": "不切實際",
   "jyutping": "bat1 cit3 sat6 zai3",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "a set phrase; also said [唔切實際 m4 cit3 sat6 zai3](ybu2sqtv) or [唔現實 m4 jin6 sat6](n8oc8mlu)",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "yzuzx68x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31939403"
+    },
+    {
+      "id": "jcf61ezc",
+      "corpus": "cantohok",
+      "line": "jcf61ezc"
+    }
+  ]
 }

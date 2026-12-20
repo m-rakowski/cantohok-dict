@@ -1,45 +1,41 @@
 {
   "id": "gmclvpbo",
   "partOfSpeech": "noun",
+  "meaning": "romantic date; arranged meeting with someone",
   "english": [
     {
       "id": "qn2fj884",
-      "word": "date",
-      "meaning": "romantic date; arranged meeting with someone",
-      "note": "for a booking, eg. with a doctor or at a restaurant, see: 預約 jyu6 joek3",
-      "exampleSentences": [
-        {
-          "id": "e98dbe98",
-          "corpus": "cantohok",
-          "line": "e98dbe98"
-        },
-        {
-          "id": "z02xwsqa",
-          "corpus": "cantohok",
-          "line": "z02xwsqa"
-        }
-      ]
+      "word": "date"
     },
     {
       "id": "dyz2s0he",
-      "word": "appointment",
-      "meaning": "romantic date; arranged meeting with someone",
-      "note": "for a booking, eg. with a doctor or at a restaurant, see: 預約 jyu6 joek3",
-      "exampleSentences": [
-        {
-          "id": "om4xvu50",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765747"
-        },
-        {
-          "id": "auikydce",
-          "corpus": "cantohok",
-          "line": "zhiatexq"
-        }
-      ]
+      "word": "appointment"
     }
   ],
   "traditional": "約會",
   "jyutping": "joek3 wui6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a booking, eg. with a doctor or at a restaurant, see: 預約 jyu6 joek3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "e98dbe98",
+      "corpus": "cantohok",
+      "line": "e98dbe98"
+    },
+    {
+      "id": "z02xwsqa",
+      "corpus": "cantohok",
+      "line": "z02xwsqa"
+    },
+    {
+      "id": "om4xvu50",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765747"
+    },
+    {
+      "id": "auikydce",
+      "corpus": "cantohok",
+      "line": "zhiatexq"
+    }
+  ]
 }

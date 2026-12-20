@@ -1,31 +1,31 @@
 {
   "id": "exh3xt1x",
   "partOfSpeech": "noun",
+  "meaning": "a country's military sea force",
   "english": [
     {
       "id": "7flzuk3u",
-      "word": "navy",
-      "meaning": "a country's military sea force",
-      "exampleSentences": [
-        {
-          "id": "0kqpkbvs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961830"
-        },
-        {
-          "id": "bpybvld3",
-          "corpus": "cantohok",
-          "line": "bpybvld3"
-        },
-        {
-          "id": "9vdu39vt",
-          "corpus": "cantohok",
-          "line": "tg9erf5q"
-        }
-      ]
+      "word": "navy"
     }
   ],
   "traditional": "海軍",
   "jyutping": "hoi2 gwan1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0kqpkbvs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961830"
+    },
+    {
+      "id": "bpybvld3",
+      "corpus": "cantohok",
+      "line": "bpybvld3"
+    },
+    {
+      "id": "9vdu39vt",
+      "corpus": "cantohok",
+      "line": "tg9erf5q"
+    }
+  ]
 }

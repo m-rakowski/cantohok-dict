@@ -1,60 +1,54 @@
 {
   "id": "opo2ifn2",
   "partOfSpeech": "noun",
+  "meaning": "what something is used for",
   "english": [
     {
       "id": "01sewwbh",
-      "word": "purpose",
-      "meaning": "what something is used for",
-      "exampleSentences": [
-        {
-          "id": "prbrvfaq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858516"
-        },
-        {
-          "id": "9ejgo0lf",
-          "corpus": "cantohok",
-          "line": "9ejgo0lf"
-        },
-        {
-          "id": "sb8z8r98",
-          "corpus": "cantohok",
-          "line": "bx6hjz77"
-        }
-      ]
+      "word": "purpose"
     },
     {
       "id": "f5fxwhgk",
-      "word": "use",
-      "meaning": "what something is used for",
-      "exampleSentences": [
-        {
-          "id": "wc4c3g3w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948658"
-        },
-        {
-          "id": "jlpskozl",
-          "corpus": "cantohok",
-          "line": "jlpskozl"
-        }
-      ]
+      "word": "use"
     },
     {
       "id": "bfs0n6ji",
-      "word": "function",
-      "meaning": "what something is used for",
-      "exampleSentences": [
-        {
-          "id": "jiwsl512",
-          "corpus": "cantohok",
-          "line": "jiwsl512"
-        }
-      ]
+      "word": "function"
     }
   ],
   "traditional": "用途",
   "jyutping": "jung6 tou4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "prbrvfaq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858516"
+    },
+    {
+      "id": "9ejgo0lf",
+      "corpus": "cantohok",
+      "line": "9ejgo0lf"
+    },
+    {
+      "id": "sb8z8r98",
+      "corpus": "cantohok",
+      "line": "bx6hjz77"
+    },
+    {
+      "id": "wc4c3g3w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948658"
+    },
+    {
+      "id": "jlpskozl",
+      "corpus": "cantohok",
+      "line": "jlpskozl"
+    },
+    {
+      "id": "jiwsl512",
+      "corpus": "cantohok",
+      "line": "jiwsl512"
+    }
+  ]
 }

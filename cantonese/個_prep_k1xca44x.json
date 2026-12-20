@@ -1,67 +1,67 @@
 {
   "id": "k1xca44x",
   "partOfSpeech": "prep",
+  "meaning": "links an owner to what is theirs",
   "english": [
     {
       "id": "g06qxtdw",
-      "word": "of",
-      "meaning": "links an owner to what is theirs",
-      "note": "the owner comes first: 我個朋友 ngo5 go3 pang4 jau5 \"my friend\". 個 go3 is a classifier, so nouns that take another one use that instead: 我架車 ngo5 gaa3 ce1 \"my car\". See also: 嘅 ge3",
-      "exampleSentences": [
-        {
-          "id": "kv2mzn0p",
-          "corpus": "tatoeba",
-          "line": "1399834"
-        },
-        {
-          "id": "m4ermjq6",
-          "corpus": "tatoeba",
-          "line": "7988138"
-        },
-        {
-          "id": "0r0xq7fi",
-          "corpus": "tatoeba",
-          "line": "5774644"
-        },
-        {
-          "id": "xfxpip0q",
-          "corpus": "tatoeba",
-          "line": "664991"
-        },
-        {
-          "id": "283iob8d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924744"
-        },
-        {
-          "id": "jvstund3",
-          "corpus": "tatoeba",
-          "line": "458814"
-        },
-        {
-          "id": "j0jnzpe2",
-          "corpus": "tatoeba",
-          "line": "4320287"
-        },
-        {
-          "id": "4ja4xh6b",
-          "corpus": "cantohok",
-          "line": "4ja4xh6b"
-        },
-        {
-          "id": "gmp0b3e4",
-          "corpus": "cantohok",
-          "line": "jrnb1tk7"
-        },
-        {
-          "id": "aobo9s41",
-          "corpus": "tatoeba",
-          "line": "1531625"
-        }
-      ]
+      "word": "of"
     }
   ],
   "traditional": "個",
   "jyutping": "go3",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "the owner comes first: 我個朋友 ngo5 go3 pang4 jau5 \"my friend\". 個 go3 is a classifier, so nouns that take another one use that instead: 我架車 ngo5 gaa3 ce1 \"my car\". See also: 嘅 ge3",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "kv2mzn0p",
+      "corpus": "tatoeba",
+      "line": "1399834"
+    },
+    {
+      "id": "m4ermjq6",
+      "corpus": "tatoeba",
+      "line": "7988138"
+    },
+    {
+      "id": "0r0xq7fi",
+      "corpus": "tatoeba",
+      "line": "5774644"
+    },
+    {
+      "id": "xfxpip0q",
+      "corpus": "tatoeba",
+      "line": "664991"
+    },
+    {
+      "id": "283iob8d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924744"
+    },
+    {
+      "id": "jvstund3",
+      "corpus": "tatoeba",
+      "line": "458814"
+    },
+    {
+      "id": "j0jnzpe2",
+      "corpus": "tatoeba",
+      "line": "4320287"
+    },
+    {
+      "id": "4ja4xh6b",
+      "corpus": "cantohok",
+      "line": "4ja4xh6b"
+    },
+    {
+      "id": "gmp0b3e4",
+      "corpus": "cantohok",
+      "line": "jrnb1tk7"
+    },
+    {
+      "id": "aobo9s41",
+      "corpus": "tatoeba",
+      "line": "1531625"
+    }
+  ]
 }

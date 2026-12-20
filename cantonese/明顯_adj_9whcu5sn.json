@@ -1,79 +1,69 @@
 {
   "id": "9whcu5sn",
   "partOfSpeech": "adj",
+  "meaning": "obvious, easy to see or notice",
   "english": [
     {
       "id": "9bgorsfp",
-      "word": "obvious",
-      "meaning": "obvious, easy to see or notice",
-      "note": "\"very obvious\" is 好明顯 hou2 ming4 hin2; the opposite is [唔明顯 m4 ming4 hin2](ecefbgus)",
-      "exampleSentences": [
-        {
-          "id": "6c4uwv9c",
-          "corpus": "hkcancor",
-          "line": "e14d766b8ef92233"
-        },
-        {
-          "id": "a210i95z",
-          "corpus": "cantohok",
-          "line": "a210i95z"
-        },
-        {
-          "id": "mt9evhfe",
-          "corpus": "cantohok",
-          "line": "mt9evhfe"
-        },
-        {
-          "id": "hi2swety",
-          "corpus": "cantohok",
-          "line": "hi2swety"
-        },
-        {
-          "id": "u10gw5k1",
-          "corpus": "cantohok",
-          "line": "25x8ik5y"
-        },
-        {
-          "id": "165ow7li",
-          "corpus": "cantohok",
-          "line": "33w7ljym"
-        }
-      ]
+      "word": "obvious"
     },
     {
       "id": "qq13bg1t",
-      "word": "apparent",
-      "meaning": "obvious, easy to see or notice",
-      "note": "\"very obvious\" is 好明顯 hou2 ming4 hin2; the opposite is [唔明顯 m4 ming4 hin2](ecefbgus)",
-      "exampleSentences": []
+      "word": "apparent"
     },
     {
       "id": "kspjqiud",
-      "word": "evident",
-      "meaning": "obvious, easy to see or notice",
-      "note": "\"very obvious\" is 好明顯 hou2 ming4 hin2; the opposite is [唔明顯 m4 ming4 hin2](ecefbgus)",
-      "exampleSentences": []
+      "word": "evident"
     },
     {
       "id": "xnru99ij",
-      "word": "noticeable",
-      "meaning": "obvious, easy to see or notice",
-      "note": "\"very obvious\" is 好明顯 hou2 ming4 hin2; the opposite is [唔明顯 m4 ming4 hin2](ecefbgus)",
-      "exampleSentences": [
-        {
-          "id": "r9ab75b0",
-          "corpus": "cantohok",
-          "line": "r9ab75b0"
-        },
-        {
-          "id": "jmvtgouo",
-          "corpus": "cantohok",
-          "line": "dl03cnli"
-        }
-      ]
+      "word": "noticeable"
     }
   ],
   "traditional": "明顯",
   "jyutping": "ming4 hin2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "\"very obvious\" is 好明顯 hou2 ming4 hin2; the opposite is [唔明顯 m4 ming4 hin2](ecefbgus)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "6c4uwv9c",
+      "corpus": "hkcancor",
+      "line": "e14d766b8ef92233"
+    },
+    {
+      "id": "a210i95z",
+      "corpus": "cantohok",
+      "line": "a210i95z"
+    },
+    {
+      "id": "mt9evhfe",
+      "corpus": "cantohok",
+      "line": "mt9evhfe"
+    },
+    {
+      "id": "hi2swety",
+      "corpus": "cantohok",
+      "line": "hi2swety"
+    },
+    {
+      "id": "u10gw5k1",
+      "corpus": "cantohok",
+      "line": "25x8ik5y"
+    },
+    {
+      "id": "165ow7li",
+      "corpus": "cantohok",
+      "line": "33w7ljym"
+    },
+    {
+      "id": "r9ab75b0",
+      "corpus": "cantohok",
+      "line": "r9ab75b0"
+    },
+    {
+      "id": "jmvtgouo",
+      "corpus": "cantohok",
+      "line": "dl03cnli"
+    }
+  ]
 }

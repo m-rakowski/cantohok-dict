@@ -1,67 +1,67 @@
 {
   "id": "o099r5ms",
   "partOfSpeech": "verb",
+  "meaning": "can't manage to do something",
   "english": [
     {
       "id": "nbd938w4",
-      "word": "fail",
-      "meaning": "can't manage to do something",
-      "note": "goes right after the verb: 搵唔到 wan2 m4 dou2 \"can't find\", 開唔到 hoi1 m4 dou2 \"can't open\"",
-      "exampleSentences": [
-        {
-          "id": "al69ou1a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39213594"
-        },
-        {
-          "id": "e1jhuojh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945615"
-        },
-        {
-          "id": "6jwgrfup",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106442"
-        },
-        {
-          "id": "ehh6thn5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39223688"
-        },
-        {
-          "id": "y6h4xqbb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31190949"
-        },
-        {
-          "id": "s41l0rk7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38960642"
-        },
-        {
-          "id": "gzgtw9up",
-          "corpus": "cantohok",
-          "line": "gzgtw9up"
-        },
-        {
-          "id": "o4n3p9cj",
-          "corpus": "tatoeba",
-          "line": "402972"
-        },
-        {
-          "id": "qhj460nf",
-          "corpus": "hambaanglaang",
-          "line": "00118p#0015"
-        },
-        {
-          "id": "1mn8zh8v",
-          "corpus": "hambaanglaang",
-          "line": "00118p#0012"
-        }
-      ]
+      "word": "fail"
     }
   ],
   "traditional": "唔到",
   "jyutping": "m4 dou2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes right after the verb: 搵唔到 wan2 m4 dou2 \"can't find\", 開唔到 hoi1 m4 dou2 \"can't open\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "al69ou1a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39213594"
+    },
+    {
+      "id": "e1jhuojh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945615"
+    },
+    {
+      "id": "6jwgrfup",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106442"
+    },
+    {
+      "id": "ehh6thn5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39223688"
+    },
+    {
+      "id": "y6h4xqbb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31190949"
+    },
+    {
+      "id": "s41l0rk7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38960642"
+    },
+    {
+      "id": "gzgtw9up",
+      "corpus": "cantohok",
+      "line": "gzgtw9up"
+    },
+    {
+      "id": "o4n3p9cj",
+      "corpus": "tatoeba",
+      "line": "402972"
+    },
+    {
+      "id": "qhj460nf",
+      "corpus": "hambaanglaang",
+      "line": "00118p#0015"
+    },
+    {
+      "id": "1mn8zh8v",
+      "corpus": "hambaanglaang",
+      "line": "00118p#0012"
+    }
+  ]
 }

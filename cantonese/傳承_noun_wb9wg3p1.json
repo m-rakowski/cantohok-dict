@@ -1,44 +1,41 @@
 {
   "id": "wb9wg3p1",
   "partOfSpeech": "noun",
+  "meaning": "tradition or heritage passed down",
   "english": [
     {
       "id": "tci1rqte",
-      "word": "legacy",
-      "meaning": "tradition or heritage passed down",
-      "note": "for money or property left to someone, see: [遺產 wai4 caan2](lyadhfop)",
-      "exampleSentences": []
+      "word": "legacy"
     },
     {
       "id": "gz6otsec",
-      "word": "heritage",
-      "meaning": "tradition or heritage passed down",
-      "note": "for money or property left to someone, see: [遺產 wai4 caan2](lyadhfop)",
-      "exampleSentences": [
-        {
-          "id": "a2eyki6h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40731001"
-        },
-        {
-          "id": "ll9hdu9y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38888856"
-        },
-        {
-          "id": "9n3pkhqx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803281"
-        },
-        {
-          "id": "4eoy8arj",
-          "corpus": "cantohok",
-          "line": "4eoy8arj"
-        }
-      ]
+      "word": "heritage"
     }
   ],
   "traditional": "傳承",
   "jyutping": "cyun4 sing4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for money or property left to someone, see: [遺產 wai4 caan2](lyadhfop)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "a2eyki6h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40731001"
+    },
+    {
+      "id": "ll9hdu9y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38888856"
+    },
+    {
+      "id": "9n3pkhqx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803281"
+    },
+    {
+      "id": "4eoy8arj",
+      "corpus": "cantohok",
+      "line": "4eoy8arj"
+    }
+  ]
 }

@@ -1,44 +1,41 @@
 {
   "id": "9daanw6x",
   "partOfSpeech": "adj",
+  "meaning": "having bad luck",
   "english": [
     {
       "id": "k821eb79",
-      "word": "hapless",
-      "meaning": "having bad luck",
-      "note": "slang: 我好黑仔 ngo5 hou2 hak1 zai2 \"I'm so unlucky\". Also [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
-      "exampleSentences": []
+      "word": "hapless"
     },
     {
       "id": "5y3b5nh3",
-      "word": "unlucky",
-      "meaning": "having bad luck",
-      "note": "slang: 我好黑仔 ngo5 hou2 hak1 zai2 \"I'm so unlucky\". Also [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
-      "exampleSentences": [
-        {
-          "id": "epdvj8ko",
-          "corpus": "tatoeba",
-          "line": "7066668"
-        },
-        {
-          "id": "yzi35c67",
-          "corpus": "cantohok",
-          "line": "yzi35c67"
-        },
-        {
-          "id": "p9wdmgs6",
-          "corpus": "cantohok",
-          "line": "qa7hbacs"
-        },
-        {
-          "id": "puptdlc9",
-          "corpus": "cantohok",
-          "line": "puptdlc9"
-        }
-      ]
+      "word": "unlucky"
     }
   ],
   "traditional": "黑仔",
   "jyutping": "hak1 zai2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "slang: 我好黑仔 ngo5 hou2 hak1 zai2 \"I'm so unlucky\". Also [唔好彩 m4 hou2 coi2](ots1qwcu) \"unlucky\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "epdvj8ko",
+      "corpus": "tatoeba",
+      "line": "7066668"
+    },
+    {
+      "id": "yzi35c67",
+      "corpus": "cantohok",
+      "line": "yzi35c67"
+    },
+    {
+      "id": "p9wdmgs6",
+      "corpus": "cantohok",
+      "line": "qa7hbacs"
+    },
+    {
+      "id": "puptdlc9",
+      "corpus": "cantohok",
+      "line": "puptdlc9"
+    }
+  ]
 }

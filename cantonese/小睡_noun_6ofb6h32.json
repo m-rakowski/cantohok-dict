@@ -1,37 +1,32 @@
 {
   "id": "6ofb6h32",
   "partOfSpeech": "noun",
+  "meaning": "short light sleep",
   "english": [
     {
       "id": "h8qlr604",
-      "word": "doze",
-      "meaning": "short light sleep",
-      "register": "written",
-      "note": "written; for an afternoon nap, say [晏覺 aan3 gaau3](hglzx8jo)",
-      "exampleSentences": [
-        {
-          "id": "kjpj0oah",
-          "corpus": "cantohok",
-          "line": "kjpj0oah"
-        }
-      ]
+      "word": "doze"
     },
     {
       "id": "g6u376j6",
-      "word": "nap",
-      "meaning": "short light sleep",
-      "register": "written",
-      "note": "written; for an afternoon nap, say [晏覺 aan3 gaau3](hglzx8jo)",
-      "exampleSentences": [
-        {
-          "id": "9e8lumtl",
-          "corpus": "cantohok",
-          "line": "9e8lumtl"
-        }
-      ]
+      "word": "nap"
     }
   ],
   "traditional": "小睡",
   "jyutping": "siu2 seoi6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written; for an afternoon nap, say [晏覺 aan3 gaau3](hglzx8jo)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kjpj0oah",
+      "corpus": "cantohok",
+      "line": "kjpj0oah"
+    },
+    {
+      "id": "9e8lumtl",
+      "corpus": "cantohok",
+      "line": "9e8lumtl"
+    }
+  ]
 }

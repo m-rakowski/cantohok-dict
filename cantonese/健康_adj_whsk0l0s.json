@@ -1,32 +1,32 @@
 {
   "id": "whsk0l0s",
   "partOfSpeech": "adj",
+  "meaning": "to do with health",
   "english": [
     {
       "id": "irumty0k",
-      "word": "health-related",
-      "meaning": "to do with health",
-      "note": "also, very commonly, \"healthy\"",
-      "exampleSentences": [
-        {
-          "id": "ne11ei4h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41036405"
-        },
-        {
-          "id": "4gerhw1v",
-          "corpus": "cantohok",
-          "line": "4gerhw1v"
-        },
-        {
-          "id": "clbg0i7p",
-          "corpus": "cantohok",
-          "line": "vw2eia2t"
-        }
-      ]
+      "word": "health-related"
     }
   ],
   "traditional": "健康",
   "jyutping": "gin6 hong1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "also, very commonly, \"healthy\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "ne11ei4h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41036405"
+    },
+    {
+      "id": "4gerhw1v",
+      "corpus": "cantohok",
+      "line": "4gerhw1v"
+    },
+    {
+      "id": "clbg0i7p",
+      "corpus": "cantohok",
+      "line": "vw2eia2t"
+    }
+  ]
 }

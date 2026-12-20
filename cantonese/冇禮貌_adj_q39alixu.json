@@ -1,45 +1,41 @@
 {
   "id": "q39alixu",
   "partOfSpeech": "adj",
+  "meaning": "bad-mannered, not polite",
   "english": [
     {
       "id": "qxnzeci2",
-      "word": "rude",
-      "meaning": "bad-mannered, not polite",
-      "note": "eg. 咁冇禮貌嘅 gam3 mou5 lai5 maau6 ge3 \"how rude!\". Opposite: 有禮貌 jau5 lai5 maau6 \"polite\"",
-      "exampleSentences": [
-        {
-          "id": "2zh0sads",
-          "corpus": "tatoeba",
-          "line": "6961879"
-        },
-        {
-          "id": "hzeyezo7",
-          "corpus": "cantohok",
-          "line": "hzeyezo7"
-        }
-      ]
+      "word": "rude"
     },
     {
       "id": "yxwa0g2a",
-      "word": "impolite",
-      "meaning": "bad-mannered, not polite",
-      "note": "eg. 咁冇禮貌嘅 gam3 mou5 lai5 maau6 ge3 \"how rude!\". Opposite: 有禮貌 jau5 lai5 maau6 \"polite\"",
-      "exampleSentences": [
-        {
-          "id": "n9vizw3b",
-          "corpus": "tatoeba",
-          "line": "7996185"
-        },
-        {
-          "id": "dybb0bp2",
-          "corpus": "cantohok",
-          "line": "dybb0bp2"
-        }
-      ]
+      "word": "impolite"
     }
   ],
   "traditional": "冇禮貌",
   "jyutping": "mou5 lai5 maau6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 咁冇禮貌嘅 gam3 mou5 lai5 maau6 ge3 \"how rude!\". Opposite: 有禮貌 jau5 lai5 maau6 \"polite\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2zh0sads",
+      "corpus": "tatoeba",
+      "line": "6961879"
+    },
+    {
+      "id": "hzeyezo7",
+      "corpus": "cantohok",
+      "line": "hzeyezo7"
+    },
+    {
+      "id": "n9vizw3b",
+      "corpus": "tatoeba",
+      "line": "7996185"
+    },
+    {
+      "id": "dybb0bp2",
+      "corpus": "cantohok",
+      "line": "dybb0bp2"
+    }
+  ]
 }

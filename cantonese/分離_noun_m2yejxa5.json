@@ -1,32 +1,30 @@
 {
   "id": "m2yejxa5",
   "partOfSpeech": "noun",
+  "meaning": "separation, being apart or detached",
   "english": [
     {
       "id": "9ufvq6yg",
-      "word": "detachment",
-      "meaning": "separation, being apart or detached",
-      "exampleSentences": []
+      "word": "detachment"
     },
     {
       "id": "gz9uju9r",
-      "word": "separation",
-      "meaning": "separation, being apart or detached",
-      "exampleSentences": [
-        {
-          "id": "d5pyemnm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843069"
-        },
-        {
-          "id": "o1folwxl",
-          "corpus": "cantohok",
-          "line": "o1folwxl"
-        }
-      ]
+      "word": "separation"
     }
   ],
   "traditional": "分離",
   "jyutping": "fan1 lei4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "d5pyemnm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843069"
+    },
+    {
+      "id": "o1folwxl",
+      "corpus": "cantohok",
+      "line": "o1folwxl"
+    }
+  ]
 }

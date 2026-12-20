@@ -1,31 +1,31 @@
 {
   "id": "e53o5aat",
   "partOfSpeech": "verb",
+  "meaning": "damage someone's reputation",
   "english": [
     {
       "id": "3fl4lg33",
-      "word": "smear",
-      "meaning": "damage someone's reputation",
-      "exampleSentences": [
-        {
-          "id": "umn17ngw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886054"
-        },
-        {
-          "id": "7i4rfxf9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604729"
-        },
-        {
-          "id": "d2u11ke5",
-          "corpus": "cantohok",
-          "line": "d2u11ke5"
-        }
-      ]
+      "word": "smear"
     }
   ],
   "traditional": "抹黑",
   "jyutping": "mut3 hak1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "umn17ngw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886054"
+    },
+    {
+      "id": "7i4rfxf9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604729"
+    },
+    {
+      "id": "d2u11ke5",
+      "corpus": "cantohok",
+      "line": "d2u11ke5"
+    }
+  ]
 }

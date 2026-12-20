@@ -1,47 +1,40 @@
 {
   "id": "0oom7tcy",
   "partOfSpeech": "noun",
+  "meaning": "vehicle or other way of getting around",
   "english": [
     {
       "id": "5kzx1ltd",
-      "word": "means of transport",
-      "meaning": "vehicle or other way of getting around",
-      "note": "a general term covering things like buses, trains and bicycles. For just a car, say [車 ce1](qdek9l7i)",
-      "exampleSentences": [
-        {
-          "id": "oam8zr4p",
-          "corpus": "cantohok",
-          "line": "oam8zr4p"
-        }
-      ]
+      "word": "means of transport"
     },
     {
       "id": "7b7yyvof",
-      "word": "vehicle",
-      "meaning": "vehicle or other way of getting around",
-      "note": "a general term covering things like buses, trains and bicycles. For just a car, say [車 ce1](qdek9l7i)",
-      "exampleSentences": []
+      "word": "vehicle"
     },
     {
       "id": "n5tygu56",
-      "word": "transport",
-      "meaning": "vehicle or other way of getting around",
-      "note": "a general term covering things like buses, trains and bicycles. For just a car, say [車 ce1](qdek9l7i)",
-      "exampleSentences": [
-        {
-          "id": "7k7yvt3j",
-          "corpus": "cantohok",
-          "line": "7k7yvt3j"
-        },
-        {
-          "id": "8zk6ugb9",
-          "corpus": "hambaanglaang",
-          "line": "00240p#0022"
-        }
-      ]
+      "word": "transport"
     }
   ],
   "traditional": "交通工具",
   "jyutping": "gaau1 tung1 gung1 geoi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a general term covering things like buses, trains and bicycles. For just a car, say [車 ce1](qdek9l7i)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "oam8zr4p",
+      "corpus": "cantohok",
+      "line": "oam8zr4p"
+    },
+    {
+      "id": "7k7yvt3j",
+      "corpus": "cantohok",
+      "line": "7k7yvt3j"
+    },
+    {
+      "id": "8zk6ugb9",
+      "corpus": "hambaanglaang",
+      "line": "00240p#0022"
+    }
+  ]
 }

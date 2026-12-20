@@ -1,35 +1,31 @@
 {
   "id": "0hlg4kc0",
   "partOfSpeech": "adj",
+  "meaning": "never-ending, going on and on",
   "english": [
     {
       "id": "ua2rsejw",
-      "word": "endless",
-      "meaning": "never-ending, going on and on",
-      "note": "usually a complaint about something annoying that drags on",
-      "exampleSentences": [
-        {
-          "id": "p4ln7rdp",
-          "corpus": "cantohok",
-          "line": "p4ln7rdp"
-        }
-      ]
+      "word": "endless"
     },
     {
       "id": "x62yamv3",
-      "word": "ceaseless",
-      "meaning": "never-ending, going on and on",
-      "note": "usually a complaint about something annoying that drags on",
-      "exampleSentences": [
-        {
-          "id": "od7e583z",
-          "corpus": "cantohok",
-          "line": "od7e583z"
-        }
-      ]
+      "word": "ceaseless"
     }
   ],
   "traditional": "冇完冇了",
   "jyutping": "mou5 jyun4 mou5 liu5",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "usually a complaint about something annoying that drags on",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "p4ln7rdp",
+      "corpus": "cantohok",
+      "line": "p4ln7rdp"
+    },
+    {
+      "id": "od7e583z",
+      "corpus": "cantohok",
+      "line": "od7e583z"
+    }
+  ]
 }

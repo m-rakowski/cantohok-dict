@@ -1,23 +1,23 @@
 {
   "id": "j5mzcyt3",
   "partOfSpeech": "det",
+  "meaning": "their, in written Chinese",
   "english": [
     {
       "id": "dw9ah9hx",
-      "word": "their",
-      "meaning": "their, in written Chinese",
-      "register": "written",
-      "note": "written only, not used in speech; when talking, say [佢哋嘅 keoi5 dei6 ge3](5z8ivbt9)",
-      "exampleSentences": [
-        {
-          "id": "g7llp8ih",
-          "corpus": "cantohok",
-          "line": "g7llp8ih"
-        }
-      ]
+      "word": "their"
     }
   ],
   "traditional": "他們的",
   "jyutping": "taa1 mun4 dik1",
-  "cantonesePartOfSpeech": "pronoun"
+  "register": "written",
+  "note": "written only, not used in speech; when talking, say [佢哋嘅 keoi5 dei6 ge3](5z8ivbt9)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "g7llp8ih",
+      "corpus": "cantohok",
+      "line": "g7llp8ih"
+    }
+  ]
 }

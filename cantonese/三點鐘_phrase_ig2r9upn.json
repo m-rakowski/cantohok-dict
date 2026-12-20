@@ -1,32 +1,32 @@
 {
   "id": "ig2r9upn",
   "partOfSpeech": "phrase",
+  "meaning": "three o'clock",
   "english": [
     {
       "id": "b467f293",
-      "word": "three o'clock",
-      "meaning": "three o'clock",
-      "note": "in speech often just 三點 saam1 dim2. The time goes before the verb: 我三點鐘返屋企 ngo5 saam1 dim2 zung1 faan1 uk1 kei2 \"I go home at three\"",
-      "exampleSentences": [
-        {
-          "id": "s7xqytis",
-          "corpus": "hkcancor",
-          "line": "55599fd153511c4c"
-        },
-        {
-          "id": "ve08vpjf",
-          "corpus": "tatoeba",
-          "line": "1959299"
-        },
-        {
-          "id": "g4focn99",
-          "corpus": "cantohok",
-          "line": "c3ox3m1i"
-        }
-      ]
+      "word": "three o'clock"
     }
   ],
   "traditional": "三點鐘",
   "jyutping": "saam1 dim2 zung1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "in speech often just 三點 saam1 dim2. The time goes before the verb: 我三點鐘返屋企 ngo5 saam1 dim2 zung1 faan1 uk1 kei2 \"I go home at three\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "s7xqytis",
+      "corpus": "hkcancor",
+      "line": "55599fd153511c4c"
+    },
+    {
+      "id": "ve08vpjf",
+      "corpus": "tatoeba",
+      "line": "1959299"
+    },
+    {
+      "id": "g4focn99",
+      "corpus": "cantohok",
+      "line": "c3ox3m1i"
+    }
+  ]
 }

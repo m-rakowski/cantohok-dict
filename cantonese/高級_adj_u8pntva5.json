@@ -1,40 +1,36 @@
 {
   "id": "u8pntva5",
   "partOfSpeech": "adj",
+  "meaning": "senior in rank or position",
   "english": [
     {
       "id": "ynck8w10",
-      "word": "senior",
-      "meaning": "senior in rank or position",
-      "note": "about rank, not age. Also common for \"high-end, fancy\"",
-      "exampleSentences": [
-        {
-          "id": "b9oq26le",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955275"
-        },
-        {
-          "id": "qolhi3ub",
-          "corpus": "cantohok",
-          "line": "qolhi3ub"
-        }
-      ]
+      "word": "senior"
     },
     {
       "id": "rkgcapnl",
-      "word": "higher-ranking",
-      "meaning": "senior in rank or position",
-      "note": "about rank, not age. Also common for \"high-end, fancy\"",
-      "exampleSentences": [
-        {
-          "id": "rnasrdsx",
-          "corpus": "cantohok",
-          "line": "rnasrdsx"
-        }
-      ]
+      "word": "higher-ranking"
     }
   ],
   "traditional": "高級",
   "jyutping": "gou1 kap1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "about rank, not age. Also common for \"high-end, fancy\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "b9oq26le",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955275"
+    },
+    {
+      "id": "qolhi3ub",
+      "corpus": "cantohok",
+      "line": "qolhi3ub"
+    },
+    {
+      "id": "rnasrdsx",
+      "corpus": "cantohok",
+      "line": "rnasrdsx"
+    }
+  ]
 }

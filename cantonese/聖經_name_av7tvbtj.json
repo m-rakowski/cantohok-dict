@@ -1,36 +1,36 @@
 {
   "id": "av7tvbtj",
   "partOfSpeech": "name",
+  "meaning": "the Christian holy book",
   "english": [
     {
       "id": "vzdb3ajj",
-      "word": "Bible",
-      "meaning": "the Christian holy book",
-      "exampleSentences": [
-        {
-          "id": "vg7ofp4o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38928421"
-        },
-        {
-          "id": "vm9ept67",
-          "corpus": "hkcancor",
-          "line": "08c0437017282293"
-        },
-        {
-          "id": "d3ul1h25",
-          "corpus": "hkcancor",
-          "line": "1c64d6a36034b221"
-        },
-        {
-          "id": "x5gt9z6d",
-          "corpus": "cantohok",
-          "line": "hspj8wvy"
-        }
-      ]
+      "word": "Bible"
     }
   ],
   "traditional": "聖經",
   "jyutping": "sing3 ging1",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "vg7ofp4o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38928421"
+    },
+    {
+      "id": "vm9ept67",
+      "corpus": "hkcancor",
+      "line": "08c0437017282293"
+    },
+    {
+      "id": "d3ul1h25",
+      "corpus": "hkcancor",
+      "line": "1c64d6a36034b221"
+    },
+    {
+      "id": "x5gt9z6d",
+      "corpus": "cantohok",
+      "line": "hspj8wvy"
+    }
+  ]
 }

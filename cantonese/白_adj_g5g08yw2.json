@@ -1,32 +1,32 @@
 {
   "id": "g5g08yw2",
   "partOfSpeech": "adj",
+  "meaning": "pale or light-skinned",
   "english": [
     {
       "id": "lrdlzhqm",
-      "word": "fair",
-      "meaning": "pale or light-skinned",
-      "note": "the same word as \"white\"",
-      "exampleSentences": [
-        {
-          "id": "lxje1b1x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889373"
-        },
-        {
-          "id": "myrix2b4",
-          "corpus": "cantohok",
-          "line": "myrix2b4"
-        },
-        {
-          "id": "xjlappmj",
-          "corpus": "cantohok",
-          "line": "lz2whhy5"
-        }
-      ]
+      "word": "fair"
     }
   ],
   "traditional": "白",
   "jyutping": "baak6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "the same word as \"white\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "lxje1b1x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889373"
+    },
+    {
+      "id": "myrix2b4",
+      "corpus": "cantohok",
+      "line": "myrix2b4"
+    },
+    {
+      "id": "xjlappmj",
+      "corpus": "cantohok",
+      "line": "lz2whhy5"
+    }
+  ]
 }

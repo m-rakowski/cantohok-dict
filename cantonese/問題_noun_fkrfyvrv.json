@@ -1,64 +1,61 @@
 {
   "id": "fkrfyvrv",
   "partOfSpeech": "noun",
+  "meaning": "something you ask",
   "english": [
     {
       "id": "wkxeq6fv",
-      "word": "question",
-      "meaning": "something you ask",
-      "note": "goes with [問 man6](92c92luv) \"ask\": 我可唔可以問個問題呀 ngo5 ho2 m4 ho2 ji5 man6 go3 man6 tai4 aa3 \"may I ask a question?\", eg. in class. Counted with [個 go3](me4zcwcy) or [條 tiu4](a04ruioe). The same word also means \"problem\"",
-      "exampleSentences": [
-        {
-          "id": "vof79726",
-          "corpus": "tatoeba",
-          "line": "1082830"
-        },
-        {
-          "id": "pnlzxb3e",
-          "corpus": "tatoeba",
-          "line": "1179647"
-        },
-        {
-          "id": "v5hubh0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529690"
-        },
-        {
-          "id": "4wpg82is",
-          "corpus": "cantohok",
-          "line": "4wpg82is"
-        },
-        {
-          "id": "l31er163",
-          "corpus": "cantohok",
-          "line": "70fjtci4"
-        },
-        {
-          "id": "jnabp1k4",
-          "corpus": "cantohok",
-          "line": "jjvcz7o1"
-        },
-        {
-          "id": "c88wjq7j",
-          "corpus": "tatoeba",
-          "line": "7988168"
-        },
-        {
-          "id": "55mhe35e",
-          "corpus": "tatoeba",
-          "line": "1892675"
-        }
-      ]
+      "word": "question"
     },
     {
       "id": "zx4r3qkc",
-      "word": "query",
-      "meaning": "something you ask",
-      "note": "goes with [問 man6](92c92luv) \"ask\": 我可唔可以問個問題呀 ngo5 ho2 m4 ho2 ji5 man6 go3 man6 tai4 aa3 \"may I ask a question?\", eg. in class. Counted with [個 go3](me4zcwcy) or [條 tiu4](a04ruioe). The same word also means \"problem\"",
-      "exampleSentences": []
+      "word": "query"
     }
   ],
   "traditional": "問題",
   "jyutping": "man6 tai4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with [問 man6](92c92luv) \"ask\": 我可唔可以問個問題呀 ngo5 ho2 m4 ho2 ji5 man6 go3 man6 tai4 aa3 \"may I ask a question?\", eg. in class. Counted with [個 go3](me4zcwcy) or [條 tiu4](a04ruioe). The same word also means \"problem\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vof79726",
+      "corpus": "tatoeba",
+      "line": "1082830"
+    },
+    {
+      "id": "pnlzxb3e",
+      "corpus": "tatoeba",
+      "line": "1179647"
+    },
+    {
+      "id": "v5hubh0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529690"
+    },
+    {
+      "id": "4wpg82is",
+      "corpus": "cantohok",
+      "line": "4wpg82is"
+    },
+    {
+      "id": "l31er163",
+      "corpus": "cantohok",
+      "line": "70fjtci4"
+    },
+    {
+      "id": "jnabp1k4",
+      "corpus": "cantohok",
+      "line": "jjvcz7o1"
+    },
+    {
+      "id": "c88wjq7j",
+      "corpus": "tatoeba",
+      "line": "7988168"
+    },
+    {
+      "id": "55mhe35e",
+      "corpus": "tatoeba",
+      "line": "1892675"
+    }
+  ]
 }

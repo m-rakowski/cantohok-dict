@@ -1,32 +1,32 @@
 {
   "id": "fijkp1p6",
   "partOfSpeech": "noun",
+  "meaning": "teaching as a job or activity",
   "english": [
     {
       "id": "emi7koop",
-      "word": "teaching",
-      "meaning": "teaching as a job or activity",
-      "note": "also works as a verb, \"to teach\": 我教書 ngo5 gaau3 syu1 \"I teach\"",
-      "exampleSentences": [
-        {
-          "id": "pjyql9oe",
-          "corpus": "hkcancor",
-          "line": "4bbbcceafdc1a931"
-        },
-        {
-          "id": "uwc9iupd",
-          "corpus": "cantohok",
-          "line": "uwc9iupd"
-        },
-        {
-          "id": "vfml902w",
-          "corpus": "hambaanglaang",
-          "line": "00187p#0007"
-        }
-      ]
+      "word": "teaching"
     }
   ],
   "traditional": "教書",
   "jyutping": "gaau3 syu1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also works as a verb, \"to teach\": 我教書 ngo5 gaau3 syu1 \"I teach\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pjyql9oe",
+      "corpus": "hkcancor",
+      "line": "4bbbcceafdc1a931"
+    },
+    {
+      "id": "uwc9iupd",
+      "corpus": "cantohok",
+      "line": "uwc9iupd"
+    },
+    {
+      "id": "vfml902w",
+      "corpus": "hambaanglaang",
+      "line": "00187p#0007"
+    }
+  ]
 }

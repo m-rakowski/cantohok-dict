@@ -1,72 +1,65 @@
 {
   "id": "z62fyox5",
   "partOfSpeech": "verb",
+  "meaning": "to duplicate, make an identical copy of",
   "english": [
     {
       "id": "tucuiq8v",
-      "word": "copy",
-      "meaning": "to duplicate, make an identical copy of",
-      "note": "a copy or replica made this way is a [複製品 fuk1 zai3 ban2](p0nxqfou). To copy in the sense of imitating someone is 模仿 mou4 fong2",
-      "exampleSentences": [
-        {
-          "id": "on52p2cf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902017"
-        },
-        {
-          "id": "2lfvitlu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32408566"
-        },
-        {
-          "id": "udntx450",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852415"
-        },
-        {
-          "id": "07rgg3n7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283473"
-        },
-        {
-          "id": "0bmtb2l4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39505128"
-        },
-        {
-          "id": "5pre7jnm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33554225"
-        },
-        {
-          "id": "ydifodz7",
-          "corpus": "cantohok",
-          "line": "ydifodz7"
-        }
-      ]
+      "word": "copy"
     },
     {
       "id": "pkp6luh6",
-      "word": "clone",
-      "meaning": "to duplicate, make an identical copy of",
-      "note": "a copy or replica made this way is a [複製品 fuk1 zai3 ban2](p0nxqfou). To copy in the sense of imitating someone is 模仿 mou4 fong2",
-      "exampleSentences": []
+      "word": "clone"
     },
     {
       "id": "h5mjngtq",
-      "word": "reproduce",
-      "meaning": "to duplicate, make an identical copy of",
-      "note": "a copy or replica made this way is a [複製品 fuk1 zai3 ban2](p0nxqfou). To copy in the sense of imitating someone is 模仿 mou4 fong2",
-      "exampleSentences": [
-        {
-          "id": "dhn4bqfg",
-          "corpus": "cantohok",
-          "line": "dhn4bqfg"
-        }
-      ]
+      "word": "reproduce"
     }
   ],
   "traditional": "複製",
   "jyutping": "fuk1 zai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a copy or replica made this way is a [複製品 fuk1 zai3 ban2](p0nxqfou). To copy in the sense of imitating someone is 模仿 mou4 fong2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "on52p2cf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902017"
+    },
+    {
+      "id": "2lfvitlu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32408566"
+    },
+    {
+      "id": "udntx450",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852415"
+    },
+    {
+      "id": "07rgg3n7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283473"
+    },
+    {
+      "id": "0bmtb2l4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39505128"
+    },
+    {
+      "id": "5pre7jnm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33554225"
+    },
+    {
+      "id": "ydifodz7",
+      "corpus": "cantohok",
+      "line": "ydifodz7"
+    },
+    {
+      "id": "dhn4bqfg",
+      "corpus": "cantohok",
+      "line": "dhn4bqfg"
+    }
+  ]
 }

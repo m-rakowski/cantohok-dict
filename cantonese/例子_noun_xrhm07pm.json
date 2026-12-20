@@ -1,69 +1,66 @@
 {
   "id": "xrhm07pm",
   "partOfSpeech": "noun",
+  "meaning": "an example that illustrates something",
   "english": [
     {
       "id": "f8zbzx3e",
-      "word": "example",
-      "meaning": "an example that illustrates something",
-      "note": "counted with [個 go3](me4zcwcy). \"give an example\" uses [舉 geoi2](1a28srm7): 舉個例子 geoi2 go3 lai6 zi2",
-      "exampleSentences": [
-        {
-          "id": "2e40v5jv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31866526"
-        },
-        {
-          "id": "hqcgkfos",
-          "corpus": "tatoeba",
-          "line": "386023"
-        },
-        {
-          "id": "1sor7qt5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851921"
-        },
-        {
-          "id": "cgghm5x3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31284072"
-        },
-        {
-          "id": "s9l173bd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40799830"
-        },
-        {
-          "id": "i32ow21p",
-          "corpus": "cantohok",
-          "line": "i32ow21p"
-        },
-        {
-          "id": "5lopbj2k",
-          "corpus": "cantohok",
-          "line": "mslq7sy2"
-        },
-        {
-          "id": "vhqx1318",
-          "corpus": "hambaanglaang",
-          "line": "00192p#0025"
-        },
-        {
-          "id": "klsq9a3p",
-          "corpus": "cantohok",
-          "line": "ctr6turl"
-        }
-      ]
+      "word": "example"
     },
     {
       "id": "7rpstver",
-      "word": "instance",
-      "meaning": "an example that illustrates something",
-      "note": "counted with [個 go3](me4zcwcy). \"give an example\" uses [舉 geoi2](1a28srm7): 舉個例子 geoi2 go3 lai6 zi2",
-      "exampleSentences": []
+      "word": "instance"
     }
   ],
   "traditional": "例子",
   "jyutping": "lai6 zi2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). \"give an example\" uses [舉 geoi2](1a28srm7): 舉個例子 geoi2 go3 lai6 zi2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2e40v5jv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31866526"
+    },
+    {
+      "id": "hqcgkfos",
+      "corpus": "tatoeba",
+      "line": "386023"
+    },
+    {
+      "id": "1sor7qt5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851921"
+    },
+    {
+      "id": "cgghm5x3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31284072"
+    },
+    {
+      "id": "s9l173bd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40799830"
+    },
+    {
+      "id": "i32ow21p",
+      "corpus": "cantohok",
+      "line": "i32ow21p"
+    },
+    {
+      "id": "5lopbj2k",
+      "corpus": "cantohok",
+      "line": "mslq7sy2"
+    },
+    {
+      "id": "vhqx1318",
+      "corpus": "hambaanglaang",
+      "line": "00192p#0025"
+    },
+    {
+      "id": "klsq9a3p",
+      "corpus": "cantohok",
+      "line": "ctr6turl"
+    }
+  ]
 }

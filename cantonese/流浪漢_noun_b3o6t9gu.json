@@ -1,33 +1,30 @@
 {
   "id": "b3o6t9gu",
   "partOfSpeech": "noun",
+  "meaning": "homeless drifter, vagrant",
   "english": [
     {
       "id": "cmdwxbpt",
-      "word": "tramp",
-      "meaning": "homeless drifter, vagrant",
-      "exampleSentences": [
-        {
-          "id": "fun71vft",
-          "corpus": "cantohok",
-          "line": "fun71vft"
-        }
-      ]
+      "word": "tramp"
     },
     {
       "id": "4xvi3gwt",
-      "word": "vagrant",
-      "meaning": "homeless drifter, vagrant",
-      "exampleSentences": [
-        {
-          "id": "ogoght57",
-          "corpus": "cantohok",
-          "line": "ogoght57"
-        }
-      ]
+      "word": "vagrant"
     }
   ],
   "traditional": "流浪漢",
   "jyutping": "lau4 long6 hon3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fun71vft",
+      "corpus": "cantohok",
+      "line": "fun71vft"
+    },
+    {
+      "id": "ogoght57",
+      "corpus": "cantohok",
+      "line": "ogoght57"
+    }
+  ]
 }

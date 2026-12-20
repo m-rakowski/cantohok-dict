@@ -1,22 +1,22 @@
 {
   "id": "exosp29k",
   "partOfSpeech": "verb",
+  "meaning": "to round off a number",
   "english": [
     {
       "id": "smn6vony",
-      "word": "round",
-      "meaning": "to round off a number",
-      "note": "literally \"drop four, take in five\": 4 and below round down, 5 and above round up",
-      "exampleSentences": [
-        {
-          "id": "nux1we7q",
-          "corpus": "cantohok",
-          "line": "nux1we7q"
-        }
-      ]
+      "word": "round"
     }
   ],
   "traditional": "四捨五入",
   "jyutping": "sei3 se2 ng5 jap6",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "literally \"drop four, take in five\": 4 and below round down, 5 and above round up",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "nux1we7q",
+      "corpus": "cantohok",
+      "line": "nux1we7q"
+    }
+  ]
 }

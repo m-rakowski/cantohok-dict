@@ -1,22 +1,22 @@
 {
   "id": "85xlbc41",
   "partOfSpeech": "phrase",
+  "meaning": "a little after four o'clock",
   "english": [
     {
       "id": "zkmdthw7",
-      "word": "a little after four",
-      "meaning": "a little after four o'clock",
-      "note": "幾 gei2 after the hour works like \"something\" in \"four something\". Handy when the exact minutes don't matter, eg. saying when you'll arrive",
-      "exampleSentences": [
-        {
-          "id": "kjgu3ify",
-          "corpus": "hkcancor",
-          "line": "fe5f74aff4356e71"
-        }
-      ]
+      "word": "a little after four"
     }
   ],
   "traditional": "四點幾",
   "jyutping": "sei3 dim2 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "幾 gei2 after the hour works like \"something\" in \"four something\". Handy when the exact minutes don't matter, eg. saying when you'll arrive",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "kjgu3ify",
+      "corpus": "hkcancor",
+      "line": "fe5f74aff4356e71"
+    }
+  ]
 }

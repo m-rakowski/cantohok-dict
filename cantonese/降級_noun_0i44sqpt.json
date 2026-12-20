@@ -1,26 +1,26 @@
 {
   "id": "0i44sqpt",
   "partOfSpeech": "noun",
+  "meaning": "lowering in rank or grade",
   "english": [
     {
       "id": "1xmiywvh",
-      "word": "demotion",
-      "meaning": "lowering in rank or grade",
-      "exampleSentences": [
-        {
-          "id": "tmszpyk6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106360"
-        },
-        {
-          "id": "d6g4ympd",
-          "corpus": "cantohok",
-          "line": "d6g4ympd"
-        }
-      ]
+      "word": "demotion"
     }
   ],
   "traditional": "降級",
   "jyutping": "gong3 kap1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tmszpyk6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106360"
+    },
+    {
+      "id": "d6g4ympd",
+      "corpus": "cantohok",
+      "line": "d6g4ympd"
+    }
+  ]
 }

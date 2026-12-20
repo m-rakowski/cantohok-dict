@@ -1,31 +1,31 @@
 {
   "id": "vcxxu888",
   "partOfSpeech": "verb",
+  "meaning": "to entertain people",
   "english": [
     {
       "id": "ltwsfrbj",
-      "word": "amuse",
-      "meaning": "to entertain people",
-      "exampleSentences": [
-        {
-          "id": "jpz8tvxb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38920082"
-        },
-        {
-          "id": "z6v9mcgm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37586107"
-        },
-        {
-          "id": "dx66juu3",
-          "corpus": "cantohok",
-          "line": "dx66juu3"
-        }
-      ]
+      "word": "amuse"
     }
   ],
   "traditional": "娛樂",
   "jyutping": "jyu4 lok6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jpz8tvxb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38920082"
+    },
+    {
+      "id": "z6v9mcgm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37586107"
+    },
+    {
+      "id": "dx66juu3",
+      "corpus": "cantohok",
+      "line": "dx66juu3"
+    }
+  ]
 }

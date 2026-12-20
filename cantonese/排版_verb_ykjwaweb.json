@@ -1,31 +1,31 @@
 {
   "id": "ykjwaweb",
   "partOfSpeech": "verb",
+  "meaning": "to lay out text and pages",
   "english": [
     {
       "id": "55edwun8",
-      "word": "format",
-      "meaning": "to lay out text and pages",
-      "exampleSentences": [
-        {
-          "id": "2n5hvvbs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31271883"
-        },
-        {
-          "id": "14hg0r1q",
-          "corpus": "cantohok",
-          "line": "14hg0r1q"
-        },
-        {
-          "id": "8vvxvy7x",
-          "corpus": "cantohok",
-          "line": "23xk4xde"
-        }
-      ]
+      "word": "format"
     }
   ],
   "traditional": "排版",
   "jyutping": "paai4 baan2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2n5hvvbs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31271883"
+    },
+    {
+      "id": "14hg0r1q",
+      "corpus": "cantohok",
+      "line": "14hg0r1q"
+    },
+    {
+      "id": "8vvxvy7x",
+      "corpus": "cantohok",
+      "line": "23xk4xde"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "3svluze8",
   "partOfSpeech": "noun",
+  "meaning": "a wish, something you hope for",
   "english": [
     {
       "id": "8kxrgli9",
-      "word": "wish",
-      "meaning": "a wish, something you hope for",
-      "note": "\"make a wish\" is 許願 heoi2 jyun6",
-      "exampleSentences": [
-        {
-          "id": "ifrffvmd",
-          "corpus": "cantohok",
-          "line": "ifrffvmd"
-        }
-      ]
+      "word": "wish"
     },
     {
       "id": "xywmujai",
-      "word": "desire",
-      "meaning": "a wish, something you hope for",
-      "note": "\"make a wish\" is 許願 heoi2 jyun6",
-      "exampleSentences": [
-        {
-          "id": "u2palq25",
-          "corpus": "cantohok",
-          "line": "u2palq25"
-        }
-      ]
+      "word": "desire"
     }
   ],
   "traditional": "願望",
   "jyutping": "jyun6 mong6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"make a wish\" is 許願 heoi2 jyun6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ifrffvmd",
+      "corpus": "cantohok",
+      "line": "ifrffvmd"
+    },
+    {
+      "id": "u2palq25",
+      "corpus": "cantohok",
+      "line": "u2palq25"
+    }
+  ]
 }

@@ -1,79 +1,71 @@
 {
   "id": "9j7p525w",
   "partOfSpeech": "noun",
+  "meaning": "a poem, or poetry in general",
   "english": [
     {
       "id": "qfpsjqkw",
-      "word": "poem",
-      "meaning": "a poem, or poetry in general",
-      "register": "written",
-      "note": "counted with [首 sau2](tbvr2xpu): 呢首詩 ni1 sau2 si1 \"this poem\". A poet is a [詩人 si1 jan4](4v0anthn)",
-      "exampleSentences": [
-        {
-          "id": "5jg8971u",
-          "corpus": "cantohok",
-          "line": "5jg8971u"
-        },
-        {
-          "id": "l5ixyv04",
-          "corpus": "tatoeba",
-          "line": "528625"
-        },
-        {
-          "id": "4xvd9ad8",
-          "corpus": "tatoeba",
-          "line": "520358"
-        },
-        {
-          "id": "yvryzvsp",
-          "corpus": "cantohok",
-          "line": "ew6im01u"
-        },
-        {
-          "id": "d1kr356y",
-          "corpus": "tatoeba",
-          "line": "400621"
-        },
-        {
-          "id": "qgp3sdra",
-          "corpus": "cantohok",
-          "line": "pl1bqsgf"
-        },
-        {
-          "id": "qbazjw4c",
-          "corpus": "hambaanglaang",
-          "line": "00036#0008"
-        }
-      ]
+      "word": "poem"
     },
     {
       "id": "hls8y896",
-      "word": "poetry",
-      "meaning": "a poem, or poetry in general",
-      "note": "counted with [首 sau2](tbvr2xpu): 呢首詩 ni1 sau2 si1 \"this poem\". A poet is a [詩人 si1 jan4](4v0anthn)",
-      "exampleSentences": [
-        {
-          "id": "iougdhp8",
-          "corpus": "cantohok",
-          "line": "iougdhp8"
-        }
-      ]
+      "word": "poetry"
     },
     {
       "id": "awdz7yyh",
-      "word": "verse",
-      "meaning": "a poem, or poetry in general",
-      "note": "counted with [首 sau2](tbvr2xpu): 呢首詩 ni1 sau2 si1 \"this poem\". A poet is a [詩人 si1 jan4](4v0anthn)",
-      "exampleSentences": [
-        {
-          "id": "t3nykq06",
-          "corpus": "cantohok",
-          "line": "t3nykq06"
-        }
-      ]
+      "word": "verse"
     }
   ],
   "traditional": "詩",
   "jyutping": "si1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "counted with [首 sau2](tbvr2xpu): 呢首詩 ni1 sau2 si1 \"this poem\". A poet is a [詩人 si1 jan4](4v0anthn)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5jg8971u",
+      "corpus": "cantohok",
+      "line": "5jg8971u"
+    },
+    {
+      "id": "l5ixyv04",
+      "corpus": "tatoeba",
+      "line": "528625"
+    },
+    {
+      "id": "4xvd9ad8",
+      "corpus": "tatoeba",
+      "line": "520358"
+    },
+    {
+      "id": "yvryzvsp",
+      "corpus": "cantohok",
+      "line": "ew6im01u"
+    },
+    {
+      "id": "d1kr356y",
+      "corpus": "tatoeba",
+      "line": "400621"
+    },
+    {
+      "id": "qgp3sdra",
+      "corpus": "cantohok",
+      "line": "pl1bqsgf"
+    },
+    {
+      "id": "qbazjw4c",
+      "corpus": "hambaanglaang",
+      "line": "00036#0008"
+    },
+    {
+      "id": "iougdhp8",
+      "corpus": "cantohok",
+      "line": "iougdhp8"
+    },
+    {
+      "id": "t3nykq06",
+      "corpus": "cantohok",
+      "line": "t3nykq06"
+    }
+  ]
 }

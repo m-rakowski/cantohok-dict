@@ -1,71 +1,67 @@
 {
   "id": "9dn6rztt",
   "partOfSpeech": "verb",
+  "meaning": "remove",
   "english": [
     {
       "id": "c627lew7",
-      "word": "take",
-      "meaning": "remove",
-      "note": "Use 攞 as the all-purpose colloquial verb for physically getting, removing, or carrying something.",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "qg9p23lb",
-          "corpus": "tatoeba",
-          "line": "532187"
-        },
-        {
-          "id": "siota4m1",
-          "corpus": "tatoeba",
-          "line": "422019"
-        },
-        {
-          "id": "jy7ln3sf",
-          "corpus": "cantohok",
-          "line": "jy7ln3sf"
-        },
-        {
-          "id": "jrhd30re",
-          "corpus": "tatoeba",
-          "line": "1902283"
-        },
-        {
-          "id": "84k2mg49",
-          "corpus": "cantohok",
-          "line": "zpxep83t"
-        },
-        {
-          "id": "iypkkj6v",
-          "corpus": "wiktionary",
-          "line": "6d52d6e3699a"
-        },
-        {
-          "id": "3y2v4czv",
-          "corpus": "wiktionary",
-          "line": "fc2738157239"
-        }
-      ]
+      "word": "take"
     },
     {
       "id": "g4k9uom3",
-      "word": "grab",
-      "meaning": "remove",
-      "note": "Use 攞 as the all-purpose colloquial verb for physically getting, removing, or carrying something.",
-      "exampleSentences": [
-        {
-          "id": "9pw6d7qi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40422141"
-        },
-        {
-          "id": "1u68dy0k",
-          "corpus": "cantohok",
-          "line": "bkvra3ka"
-        }
-      ]
+      "word": "grab"
     }
   ],
   "traditional": "攞",
   "jyutping": "lo2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Use 攞 as the all-purpose colloquial verb for physically getting, removing, or carrying something.",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "qg9p23lb",
+      "corpus": "tatoeba",
+      "line": "532187"
+    },
+    {
+      "id": "siota4m1",
+      "corpus": "tatoeba",
+      "line": "422019"
+    },
+    {
+      "id": "jy7ln3sf",
+      "corpus": "cantohok",
+      "line": "jy7ln3sf"
+    },
+    {
+      "id": "jrhd30re",
+      "corpus": "tatoeba",
+      "line": "1902283"
+    },
+    {
+      "id": "84k2mg49",
+      "corpus": "cantohok",
+      "line": "zpxep83t"
+    },
+    {
+      "id": "iypkkj6v",
+      "corpus": "wiktionary",
+      "line": "6d52d6e3699a"
+    },
+    {
+      "id": "3y2v4czv",
+      "corpus": "wiktionary",
+      "line": "fc2738157239"
+    },
+    {
+      "id": "9pw6d7qi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40422141"
+    },
+    {
+      "id": "1u68dy0k",
+      "corpus": "cantohok",
+      "line": "bkvra3ka"
+    }
+  ]
 }

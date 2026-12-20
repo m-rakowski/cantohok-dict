@@ -1,83 +1,75 @@
 {
   "id": "j3i8i314",
   "partOfSpeech": "adv",
+  "meaning": "after that, at a later point",
   "english": [
     {
       "id": "3vsrh6z2",
-      "word": "after",
-      "meaning": "after that, at a later point",
-      "note": "Careful: for \"after something\", 之後 goes after it: 放工之後 fong3 gung1 zi1 hau6 \"after work\". For \"later\" meaning in a while from now, say [遲啲 ci4 di1](b4y9by5k)",
-      "exampleSentences": [
-        {
-          "id": "a3t60yo0",
-          "corpus": "cantohok",
-          "line": "a3t60yo0"
-        },
-        {
-          "id": "4gybg6wt",
-          "corpus": "cantohok",
-          "line": "sioufzjc"
-        },
-        {
-          "id": "tyh5q1ca",
-          "corpus": "cantohok",
-          "line": "uwc9iupd"
-        },
-        {
-          "id": "baob3aba",
-          "corpus": "tatoeba",
-          "line": "618196"
-        },
-        {
-          "id": "snzxux0q",
-          "corpus": "tatoeba",
-          "line": "5735068"
-        },
-        {
-          "id": "z0gxhiqx",
-          "corpus": "tatoeba",
-          "line": "619471"
-        }
-      ]
+      "word": "after"
     },
     {
       "id": "fisqf4rq",
-      "word": "afterwards",
-      "meaning": "after that, at a later point",
-      "note": "Careful: for \"after something\", 之後 goes after it: 放工之後 fong3 gung1 zi1 hau6 \"after work\". For \"later\" meaning in a while from now, say [遲啲 ci4 di1](b4y9by5k)",
-      "exampleSentences": [
-        {
-          "id": "5id31px3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061828"
-        },
-        {
-          "id": "d9jwv2n2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39499604"
-        },
-        {
-          "id": "d9mwrinh",
-          "corpus": "hambaanglaang",
-          "line": "00045#0005"
-        }
-      ]
+      "word": "afterwards"
     },
     {
       "id": "hpedwlg3",
-      "word": "later",
-      "meaning": "after that, at a later point",
-      "note": "Careful: for \"after something\", 之後 goes after it: 放工之後 fong3 gung1 zi1 hau6 \"after work\". For \"later\" meaning in a while from now, say [遲啲 ci4 di1](b4y9by5k)",
-      "exampleSentences": [
-        {
-          "id": "c2lzj60a",
-          "corpus": "cantohok",
-          "line": "c2lzj60a"
-        }
-      ]
+      "word": "later"
     }
   ],
   "traditional": "之後",
   "jyutping": "zi1 hau6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "Careful: for \"after something\", 之後 goes after it: 放工之後 fong3 gung1 zi1 hau6 \"after work\". For \"later\" meaning in a while from now, say [遲啲 ci4 di1](b4y9by5k)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "a3t60yo0",
+      "corpus": "cantohok",
+      "line": "a3t60yo0"
+    },
+    {
+      "id": "4gybg6wt",
+      "corpus": "cantohok",
+      "line": "sioufzjc"
+    },
+    {
+      "id": "tyh5q1ca",
+      "corpus": "cantohok",
+      "line": "uwc9iupd"
+    },
+    {
+      "id": "baob3aba",
+      "corpus": "tatoeba",
+      "line": "618196"
+    },
+    {
+      "id": "snzxux0q",
+      "corpus": "tatoeba",
+      "line": "5735068"
+    },
+    {
+      "id": "z0gxhiqx",
+      "corpus": "tatoeba",
+      "line": "619471"
+    },
+    {
+      "id": "5id31px3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061828"
+    },
+    {
+      "id": "d9jwv2n2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39499604"
+    },
+    {
+      "id": "d9mwrinh",
+      "corpus": "hambaanglaang",
+      "line": "00045#0005"
+    },
+    {
+      "id": "c2lzj60a",
+      "corpus": "cantohok",
+      "line": "c2lzj60a"
+    }
+  ]
 }

@@ -1,60 +1,56 @@
 {
   "id": "4g0khgpj",
   "partOfSpeech": "adj",
+  "meaning": "intoxicated by alcohol",
   "english": [
     {
       "id": "1glecs2t",
-      "word": "drunk",
-      "meaning": "intoxicated by alcohol",
-      "note": "eg. 你醉喇 nei5 zeoi3 laa3 \"you're drunk\", 我冇醉 ngo5 mou5 zeoi3 \"I'm not drunk\". \"get drunk\" is [飲醉 jam2 zeoi3](g5hhp5ke), and \"a bit tipsy\" is [有啲醉 jau5 di1 zeoi3](e228j0uy)",
-      "exampleSentences": [
-        {
-          "id": "00vigzs6",
-          "corpus": "tatoeba",
-          "line": "3364512"
-        },
-        {
-          "id": "9s1mspuq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750081"
-        },
-        {
-          "id": "01jhwwyn",
-          "corpus": "tatoeba",
-          "line": "5641395"
-        },
-        {
-          "id": "ovlpcq5r",
-          "corpus": "cantohok",
-          "line": "ovlpcq5r"
-        },
-        {
-          "id": "drguhtd3",
-          "corpus": "tatoeba",
-          "line": "12133507"
-        },
-        {
-          "id": "p142a4bw",
-          "corpus": "cantohok",
-          "line": "dj2tg8ji"
-        }
-      ]
+      "word": "drunk"
     },
     {
       "id": "hcj6zf9c",
-      "word": "tipsy",
-      "meaning": "intoxicated by alcohol",
-      "note": "eg. 你醉喇 nei5 zeoi3 laa3 \"you're drunk\", 我冇醉 ngo5 mou5 zeoi3 \"I'm not drunk\". \"get drunk\" is [飲醉 jam2 zeoi3](g5hhp5ke), and \"a bit tipsy\" is [有啲醉 jau5 di1 zeoi3](e228j0uy)",
-      "exampleSentences": [
-        {
-          "id": "ccv8gjbq",
-          "corpus": "cantohok",
-          "line": "ccv8gjbq"
-        }
-      ]
+      "word": "tipsy"
     }
   ],
   "traditional": "醉",
   "jyutping": "zeoi3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 你醉喇 nei5 zeoi3 laa3 \"you're drunk\", 我冇醉 ngo5 mou5 zeoi3 \"I'm not drunk\". \"get drunk\" is [飲醉 jam2 zeoi3](g5hhp5ke), and \"a bit tipsy\" is [有啲醉 jau5 di1 zeoi3](e228j0uy)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "00vigzs6",
+      "corpus": "tatoeba",
+      "line": "3364512"
+    },
+    {
+      "id": "9s1mspuq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750081"
+    },
+    {
+      "id": "01jhwwyn",
+      "corpus": "tatoeba",
+      "line": "5641395"
+    },
+    {
+      "id": "ovlpcq5r",
+      "corpus": "cantohok",
+      "line": "ovlpcq5r"
+    },
+    {
+      "id": "drguhtd3",
+      "corpus": "tatoeba",
+      "line": "12133507"
+    },
+    {
+      "id": "p142a4bw",
+      "corpus": "cantohok",
+      "line": "dj2tg8ji"
+    },
+    {
+      "id": "ccv8gjbq",
+      "corpus": "cantohok",
+      "line": "ccv8gjbq"
+    }
+  ]
 }

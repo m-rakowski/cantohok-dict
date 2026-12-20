@@ -1,32 +1,30 @@
 {
   "id": "xrfm2vnh",
   "partOfSpeech": "noun",
+  "meaning": "the surface of the ground",
   "english": [
     {
       "id": "64093nc1",
-      "word": "ground",
-      "meaning": "the surface of the ground",
-      "exampleSentences": [
-        {
-          "id": "r4m2ut48",
-          "corpus": "cantohok",
-          "line": "r4m2ut48"
-        },
-        {
-          "id": "7cmnq1ss",
-          "corpus": "hambaanglaang",
-          "line": "00229#0016"
-        }
-      ]
+      "word": "ground"
     },
     {
       "id": "28z06km9",
-      "word": "ground surface",
-      "meaning": "the surface of the ground",
-      "exampleSentences": []
+      "word": "ground surface"
     }
   ],
   "traditional": "地面",
   "jyutping": "dei6 min2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r4m2ut48",
+      "corpus": "cantohok",
+      "line": "r4m2ut48"
+    },
+    {
+      "id": "7cmnq1ss",
+      "corpus": "hambaanglaang",
+      "line": "00229#0016"
+    }
+  ]
 }

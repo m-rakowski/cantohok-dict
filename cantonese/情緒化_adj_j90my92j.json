@@ -1,40 +1,36 @@
 {
   "id": "j90my92j",
   "partOfSpeech": "adj",
+  "meaning": "moody; ruled by emotions",
   "english": [
     {
       "id": "djo7s1zp",
-      "word": "moody",
-      "meaning": "moody; ruled by emotions",
-      "note": "usually a criticism, for a person or reaction driven by feelings",
-      "exampleSentences": [
-        {
-          "id": "ir91vjri",
-          "corpus": "cantohok",
-          "line": "ir91vjri"
-        }
-      ]
+      "word": "moody"
     },
     {
       "id": "hkh91o07",
-      "word": "emotional",
-      "meaning": "moody; ruled by emotions",
-      "note": "usually a criticism, for a person or reaction driven by feelings",
-      "exampleSentences": [
-        {
-          "id": "msbnxy80",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35520144"
-        },
-        {
-          "id": "xfc0b2h1",
-          "corpus": "cantohok",
-          "line": "xfc0b2h1"
-        }
-      ]
+      "word": "emotional"
     }
   ],
   "traditional": "情緒化",
   "jyutping": "cing4 seoi5 faa3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "usually a criticism, for a person or reaction driven by feelings",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ir91vjri",
+      "corpus": "cantohok",
+      "line": "ir91vjri"
+    },
+    {
+      "id": "msbnxy80",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35520144"
+    },
+    {
+      "id": "xfc0b2h1",
+      "corpus": "cantohok",
+      "line": "xfc0b2h1"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "l62hmd81",
   "partOfSpeech": "noun",
+  "meaning": "rumour, word going around",
   "english": [
     {
       "id": "wv23ldmn",
-      "word": "rumor",
-      "meaning": "rumour, word going around",
-      "exampleSentences": [
-        {
-          "id": "rlxlvdlf",
-          "corpus": "cantohok",
-          "line": "rlxlvdlf"
-        }
-      ]
+      "word": "rumor"
     },
     {
       "id": "j1ntgyaw",
-      "word": "hearsay",
-      "meaning": "rumour, word going around",
-      "exampleSentences": [
-        {
-          "id": "vvh03pmr",
-          "corpus": "cantohok",
-          "line": "vvh03pmr"
-        }
-      ]
+      "word": "hearsay"
     }
   ],
   "traditional": "風聲",
   "jyutping": "fung1 sing1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rlxlvdlf",
+      "corpus": "cantohok",
+      "line": "rlxlvdlf"
+    },
+    {
+      "id": "vvh03pmr",
+      "corpus": "cantohok",
+      "line": "vvh03pmr"
+    }
+  ]
 }

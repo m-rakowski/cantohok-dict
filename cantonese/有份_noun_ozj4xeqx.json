@@ -1,36 +1,36 @@
 {
   "id": "ozj4xeqx",
   "partOfSpeech": "noun",
+  "meaning": "having a part in something",
   "english": [
     {
       "id": "lvnsaeso",
-      "word": "involvement",
-      "meaning": "having a part in something",
-      "exampleSentences": [
-        {
-          "id": "4phk66vl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40654350"
-        },
-        {
-          "id": "vso4qr0t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998837"
-        },
-        {
-          "id": "s4kav2bp",
-          "corpus": "cantohok",
-          "line": "s4kav2bp"
-        },
-        {
-          "id": "xwk0d5l3",
-          "corpus": "hkcancor",
-          "line": "3f173cf5e6218a9a"
-        }
-      ]
+      "word": "involvement"
     }
   ],
   "traditional": "有份",
   "jyutping": "jau5 fan2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "4phk66vl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40654350"
+    },
+    {
+      "id": "vso4qr0t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998837"
+    },
+    {
+      "id": "s4kav2bp",
+      "corpus": "cantohok",
+      "line": "s4kav2bp"
+    },
+    {
+      "id": "xwk0d5l3",
+      "corpus": "hkcancor",
+      "line": "3f173cf5e6218a9a"
+    }
+  ]
 }

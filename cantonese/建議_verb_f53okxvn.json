@@ -1,78 +1,70 @@
 {
   "id": "f53okxvn",
   "partOfSpeech": "verb",
+  "meaning": "to propose or recommend a course of action",
   "english": [
     {
       "id": "no1gr9ge",
-      "word": "suggest",
-      "meaning": "to propose or recommend a course of action",
-      "note": "the person goes right after it, then the action, with no \"to\": 我建議你早啲去 ngo5 gin3 ji5 nei5 zou2 di1 heoi3 \"I suggest you go earlier\"",
-      "exampleSentences": [
-        {
-          "id": "7t1h907c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111342"
-        },
-        {
-          "id": "3jdyoh2z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39157329"
-        },
-        {
-          "id": "sejgrkox",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206047"
-        },
-        {
-          "id": "9gpja0s9",
-          "corpus": "cantohok",
-          "line": "9gpja0s9"
-        }
-      ]
+      "word": "suggest"
     },
     {
       "id": "a7plj210",
-      "word": "advise",
-      "meaning": "to propose or recommend a course of action",
-      "note": "the person goes right after it, then the action, with no \"to\": 我建議你早啲去 ngo5 gin3 ji5 nei5 zou2 di1 heoi3 \"I suggest you go earlier\"",
-      "exampleSentences": [
-        {
-          "id": "zkw83vfw",
-          "corpus": "tatoeba",
-          "line": "1531662"
-        },
-        {
-          "id": "ilex4q9d",
-          "corpus": "cantohok",
-          "line": "ilex4q9d"
-        }
-      ]
+      "word": "advise"
     },
     {
       "id": "xpozvsqb",
-      "word": "recommend",
-      "meaning": "to propose or recommend a course of action",
-      "note": "the person goes right after it, then the action, with no \"to\": 我建議你早啲去 ngo5 gin3 ji5 nei5 zou2 di1 heoi3 \"I suggest you go earlier\"",
-      "exampleSentences": [
-        {
-          "id": "g0441azn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041232"
-        },
-        {
-          "id": "gfnaa3p2",
-          "corpus": "cantohok",
-          "line": "gfnaa3p2"
-        },
-        {
-          "id": "51ct4hqo",
-          "corpus": "cantohok",
-          "line": "3b2m4tei"
-        }
-      ]
+      "word": "recommend"
     }
   ],
   "traditional": "建議",
   "jyutping": "gin3 ji5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it, then the action, with no \"to\": 我建議你早啲去 ngo5 gin3 ji5 nei5 zou2 di1 heoi3 \"I suggest you go earlier\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7t1h907c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111342"
+    },
+    {
+      "id": "3jdyoh2z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39157329"
+    },
+    {
+      "id": "sejgrkox",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206047"
+    },
+    {
+      "id": "9gpja0s9",
+      "corpus": "cantohok",
+      "line": "9gpja0s9"
+    },
+    {
+      "id": "zkw83vfw",
+      "corpus": "tatoeba",
+      "line": "1531662"
+    },
+    {
+      "id": "ilex4q9d",
+      "corpus": "cantohok",
+      "line": "ilex4q9d"
+    },
+    {
+      "id": "g0441azn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041232"
+    },
+    {
+      "id": "gfnaa3p2",
+      "corpus": "cantohok",
+      "line": "gfnaa3p2"
+    },
+    {
+      "id": "51ct4hqo",
+      "corpus": "cantohok",
+      "line": "3b2m4tei"
+    }
+  ]
 }

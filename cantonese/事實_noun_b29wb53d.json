@@ -1,59 +1,56 @@
 {
   "id": "b29wb53d",
   "partOfSpeech": "noun",
+  "meaning": "fact, what is actually true",
   "english": [
     {
       "id": "v4ugoi3g",
-      "word": "fact",
-      "meaning": "fact, what is actually true",
-      "note": "事實唔係 si6 sat6 m4 hai6 \"that's not true\". For \"in fact\" see: [事實上 si6 sat6 soeng6](w4tdnoxm)",
-      "exampleSentences": [
-        {
-          "id": "4hg0q3ne",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067550"
-        },
-        {
-          "id": "1bczyhpi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37071835"
-        },
-        {
-          "id": "7flzyehq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40821739"
-        },
-        {
-          "id": "asqqmlsh",
-          "corpus": "cantohok",
-          "line": "asqqmlsh"
-        },
-        {
-          "id": "ofreoi24",
-          "corpus": "cantohok",
-          "line": "ofreoi24"
-        },
-        {
-          "id": "pr3dwnbh",
-          "corpus": "hambaanglaang",
-          "line": "00229#0026"
-        },
-        {
-          "id": "mgoe5h23",
-          "corpus": "cantohok",
-          "line": "mgoe5h23"
-        }
-      ]
+      "word": "fact"
     },
     {
       "id": "4mme6ffd",
-      "word": "truth",
-      "meaning": "fact, what is actually true",
-      "note": "事實唔係 si6 sat6 m4 hai6 \"that's not true\". For \"in fact\" see: [事實上 si6 sat6 soeng6](w4tdnoxm)",
-      "exampleSentences": []
+      "word": "truth"
     }
   ],
   "traditional": "事實",
   "jyutping": "si6 sat6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "事實唔係 si6 sat6 m4 hai6 \"that's not true\". For \"in fact\" see: [事實上 si6 sat6 soeng6](w4tdnoxm)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4hg0q3ne",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067550"
+    },
+    {
+      "id": "1bczyhpi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37071835"
+    },
+    {
+      "id": "7flzyehq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40821739"
+    },
+    {
+      "id": "asqqmlsh",
+      "corpus": "cantohok",
+      "line": "asqqmlsh"
+    },
+    {
+      "id": "ofreoi24",
+      "corpus": "cantohok",
+      "line": "ofreoi24"
+    },
+    {
+      "id": "pr3dwnbh",
+      "corpus": "hambaanglaang",
+      "line": "00229#0026"
+    },
+    {
+      "id": "mgoe5h23",
+      "corpus": "cantohok",
+      "line": "mgoe5h23"
+    }
+  ]
 }

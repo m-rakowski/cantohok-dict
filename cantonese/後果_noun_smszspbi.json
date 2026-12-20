@@ -1,56 +1,50 @@
 {
   "id": "smszspbi",
   "partOfSpeech": "noun",
+  "meaning": "consequence, what results from an action",
   "english": [
     {
       "id": "6hlyghja",
-      "word": "consequence",
-      "meaning": "consequence, what results from an action",
-      "note": "usually something bad, as in a warning. For a neutral result see: 結果 git3 gwo2",
-      "exampleSentences": [
-        {
-          "id": "arxxr75a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38933502"
-        },
-        {
-          "id": "iqknaxqq",
-          "corpus": "cantohok",
-          "line": "iqknaxqq"
-        },
-        {
-          "id": "eglwsiu4",
-          "corpus": "cantohok",
-          "line": "y1oynymb"
-        },
-        {
-          "id": "4u5p752v",
-          "corpus": "cantohok",
-          "line": "wf5h2rcl"
-        },
-        {
-          "id": "px9x6tki",
-          "corpus": "cantohok",
-          "line": "van39onu"
-        }
-      ]
+      "word": "consequence"
     },
     {
       "id": "n1a2wne6",
-      "word": "outcome",
-      "meaning": "consequence, what results from an action",
-      "note": "usually something bad, as in a warning. For a neutral result see: 結果 git3 gwo2",
-      "exampleSentences": []
+      "word": "outcome"
     },
     {
       "id": "jk6gqdk9",
-      "word": "result",
-      "meaning": "consequence, what results from an action",
-      "note": "usually something bad, as in a warning. For a neutral result see: 結果 git3 gwo2",
-      "exampleSentences": []
+      "word": "result"
     }
   ],
   "traditional": "後果",
   "jyutping": "hau6 gwo2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "usually something bad, as in a warning. For a neutral result see: 結果 git3 gwo2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "arxxr75a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38933502"
+    },
+    {
+      "id": "iqknaxqq",
+      "corpus": "cantohok",
+      "line": "iqknaxqq"
+    },
+    {
+      "id": "eglwsiu4",
+      "corpus": "cantohok",
+      "line": "y1oynymb"
+    },
+    {
+      "id": "4u5p752v",
+      "corpus": "cantohok",
+      "line": "wf5h2rcl"
+    },
+    {
+      "id": "px9x6tki",
+      "corpus": "cantohok",
+      "line": "van39onu"
+    }
+  ]
 }

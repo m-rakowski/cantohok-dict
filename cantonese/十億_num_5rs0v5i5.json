@@ -1,27 +1,27 @@
 {
   "id": "5rs0v5i5",
   "partOfSpeech": "num",
+  "meaning": "billion, 1,000,000,000",
   "english": [
     {
       "id": "bpx95llr",
-      "word": "billion",
-      "meaning": "billion, 1,000,000,000",
-      "note": "literally \"ten hundred-millions\": Cantonese counts large numbers in units of 億 jik1, 100 million",
-      "exampleSentences": [
-        {
-          "id": "z4aqnkc0",
-          "corpus": "cantohok",
-          "line": "z4aqnkc0"
-        },
-        {
-          "id": "9ocqsple",
-          "corpus": "cantohok",
-          "line": "s6wx12dk"
-        }
-      ]
+      "word": "billion"
     }
   ],
   "traditional": "十億",
   "jyutping": "sap6 jik1",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "literally \"ten hundred-millions\": Cantonese counts large numbers in units of 億 jik1, 100 million",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "z4aqnkc0",
+      "corpus": "cantohok",
+      "line": "z4aqnkc0"
+    },
+    {
+      "id": "9ocqsple",
+      "corpus": "cantohok",
+      "line": "s6wx12dk"
+    }
+  ]
 }

@@ -1,48 +1,45 @@
 {
   "id": "z721i86n",
   "partOfSpeech": "verb",
+  "meaning": "to go through (an event or period)",
   "english": [
     {
       "id": "o2wtlkf6",
-      "word": "undergo",
-      "meaning": "to go through (an event or period)",
-      "exampleSentences": [
-        {
-          "id": "0xjjao9q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32353127"
-        },
-        {
-          "id": "0560q1xs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145331"
-        },
-        {
-          "id": "qj5orf2u",
-          "corpus": "cantohok",
-          "line": "qj5orf2u"
-        }
-      ]
+      "word": "undergo"
     },
     {
       "id": "dmoadb3m",
-      "word": "experience",
-      "meaning": "to go through (an event or period)",
-      "exampleSentences": [
-        {
-          "id": "0zgev8hj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38921393"
-        },
-        {
-          "id": "czbdp69y",
-          "corpus": "cantohok",
-          "line": "czbdp69y"
-        }
-      ]
+      "word": "experience"
     }
   ],
   "traditional": "經歷",
   "jyutping": "ging1 lik6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0xjjao9q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32353127"
+    },
+    {
+      "id": "0560q1xs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145331"
+    },
+    {
+      "id": "qj5orf2u",
+      "corpus": "cantohok",
+      "line": "qj5orf2u"
+    },
+    {
+      "id": "0zgev8hj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38921393"
+    },
+    {
+      "id": "czbdp69y",
+      "corpus": "cantohok",
+      "line": "czbdp69y"
+    }
+  ]
 }

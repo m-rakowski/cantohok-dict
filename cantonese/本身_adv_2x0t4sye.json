@@ -1,65 +1,61 @@
 {
   "id": "2x0t4sye",
   "partOfSpeech": "adv",
+  "meaning": "in itself, by its very nature",
   "english": [
     {
       "id": "b3iqc3zx",
-      "word": "inherently",
-      "meaning": "in itself, by its very nature",
-      "note": "goes after the thing you're talking about and before the verb, often with 就 zau6: 豉油本身就係液體 si6 jau4 bun2 san1 zau6 hai6 jik6 tai2 \"soy sauce is a liquid to begin with\"",
-      "exampleSentences": [
-        {
-          "id": "aqjjtf81",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32524095"
-        },
-        {
-          "id": "316516ok",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061829"
-        },
-        {
-          "id": "kswsm7yw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886014"
-        },
-        {
-          "id": "39q2b068",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205114"
-        },
-        {
-          "id": "2kmfd6hr",
-          "corpus": "cantohok",
-          "line": "2kmfd6hr"
-        }
-      ]
+      "word": "inherently"
     },
     {
       "id": "sj1deyuy",
-      "word": "intrinsically",
-      "meaning": "in itself, by its very nature",
-      "note": "goes after the thing you're talking about and before the verb, often with 就 zau6: 豉油本身就係液體 si6 jau4 bun2 san1 zau6 hai6 jik6 tai2 \"soy sauce is a liquid to begin with\"",
-      "exampleSentences": [
-        {
-          "id": "8uvup68o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955457"
-        },
-        {
-          "id": "d9bhnory",
-          "corpus": "hambaanglaang",
-          "line": "00232#0038"
-        },
-        {
-          "id": "2w7blew0",
-          "corpus": "cantohok",
-          "line": "2w7blew0"
-        }
-      ]
+      "word": "intrinsically"
     }
   ],
   "traditional": "本身",
   "jyutping": "bun2 san1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes after the thing you're talking about and before the verb, often with 就 zau6: 豉油本身就係液體 si6 jau4 bun2 san1 zau6 hai6 jik6 tai2 \"soy sauce is a liquid to begin with\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "aqjjtf81",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32524095"
+    },
+    {
+      "id": "316516ok",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061829"
+    },
+    {
+      "id": "kswsm7yw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886014"
+    },
+    {
+      "id": "39q2b068",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205114"
+    },
+    {
+      "id": "2kmfd6hr",
+      "corpus": "cantohok",
+      "line": "2kmfd6hr"
+    },
+    {
+      "id": "8uvup68o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955457"
+    },
+    {
+      "id": "d9bhnory",
+      "corpus": "hambaanglaang",
+      "line": "00232#0038"
+    },
+    {
+      "id": "2w7blew0",
+      "corpus": "cantohok",
+      "line": "2w7blew0"
+    }
+  ]
 }

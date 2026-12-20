@@ -1,75 +1,71 @@
 {
   "id": "mmaxynpm",
   "partOfSpeech": "adj",
+  "meaning": "quite a lot, quite a few",
   "english": [
     {
       "id": "qsov44ul",
-      "word": "considerable",
-      "meaning": "quite a lot, quite a few",
-      "note": "literally \"not few\". Goes before the noun, often after 有: 有唔少人 jau5 m4 siu2 jan4 \"quite a few people\"",
-      "exampleSentences": [
-        {
-          "id": "d5ahbm2w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066518"
-        },
-        {
-          "id": "z6lwunma",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126524"
-        },
-        {
-          "id": "og3662gq",
-          "corpus": "hambaanglaang",
-          "line": "00246p#0030"
-        },
-        {
-          "id": "nlsvi1dj",
-          "corpus": "hambaanglaang",
-          "line": "00194p#0022"
-        },
-        {
-          "id": "t37tkrsx",
-          "corpus": "cantohok",
-          "line": "i4cfbgfn"
-        },
-        {
-          "id": "clsj39vs",
-          "corpus": "cantohok",
-          "line": "be7u64lu"
-        },
-        {
-          "id": "jvtmwgh1",
-          "corpus": "cantohok",
-          "line": "jvtmwgh1"
-        },
-        {
-          "id": "3jenlwns",
-          "corpus": "cantohok",
-          "line": "vd0bhg77"
-        },
-        {
-          "id": "vmbcm6cj",
-          "corpus": "cantohok",
-          "line": "dlb8oxsn"
-        }
-      ]
+      "word": "considerable"
     },
     {
       "id": "jnms4phr",
-      "word": "substantial",
-      "meaning": "quite a lot, quite a few",
-      "note": "literally \"not few\". Goes before the noun, often after 有: 有唔少人 jau5 m4 siu2 jan4 \"quite a few people\"",
-      "exampleSentences": [
-        {
-          "id": "3q3tsjz7",
-          "corpus": "cantohok",
-          "line": "3q3tsjz7"
-        }
-      ]
+      "word": "substantial"
     }
   ],
   "traditional": "唔少",
   "jyutping": "m4 siu2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "literally \"not few\". Goes before the noun, often after 有: 有唔少人 jau5 m4 siu2 jan4 \"quite a few people\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "d5ahbm2w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066518"
+    },
+    {
+      "id": "z6lwunma",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126524"
+    },
+    {
+      "id": "og3662gq",
+      "corpus": "hambaanglaang",
+      "line": "00246p#0030"
+    },
+    {
+      "id": "nlsvi1dj",
+      "corpus": "hambaanglaang",
+      "line": "00194p#0022"
+    },
+    {
+      "id": "t37tkrsx",
+      "corpus": "cantohok",
+      "line": "i4cfbgfn"
+    },
+    {
+      "id": "clsj39vs",
+      "corpus": "cantohok",
+      "line": "be7u64lu"
+    },
+    {
+      "id": "jvtmwgh1",
+      "corpus": "cantohok",
+      "line": "jvtmwgh1"
+    },
+    {
+      "id": "3jenlwns",
+      "corpus": "cantohok",
+      "line": "vd0bhg77"
+    },
+    {
+      "id": "vmbcm6cj",
+      "corpus": "cantohok",
+      "line": "dlb8oxsn"
+    },
+    {
+      "id": "3q3tsjz7",
+      "corpus": "cantohok",
+      "line": "3q3tsjz7"
+    }
+  ]
 }

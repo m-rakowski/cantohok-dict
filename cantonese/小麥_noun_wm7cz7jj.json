@@ -1,31 +1,31 @@
 {
   "id": "wm7cz7jj",
   "partOfSpeech": "noun",
+  "meaning": "wheat",
   "english": [
     {
       "id": "wz5x57jc",
-      "word": "wheat",
-      "meaning": "wheat",
-      "exampleSentences": [
-        {
-          "id": "780dh2zd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35516245"
-        },
-        {
-          "id": "uvrb317q",
-          "corpus": "cantohok",
-          "line": "uvrb317q"
-        },
-        {
-          "id": "l6kzhjvl",
-          "corpus": "cantohok",
-          "line": "ej62wuwl"
-        }
-      ]
+      "word": "wheat"
     }
   ],
   "traditional": "小麥",
   "jyutping": "siu2 mak6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "780dh2zd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35516245"
+    },
+    {
+      "id": "uvrb317q",
+      "corpus": "cantohok",
+      "line": "uvrb317q"
+    },
+    {
+      "id": "l6kzhjvl",
+      "corpus": "cantohok",
+      "line": "ej62wuwl"
+    }
+  ]
 }

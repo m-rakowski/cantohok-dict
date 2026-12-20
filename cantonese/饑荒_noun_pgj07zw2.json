@@ -1,28 +1,28 @@
 {
   "id": "pgj07zw2",
   "partOfSpeech": "noun",
+  "meaning": "famine, widespread starvation",
   "english": [
     {
       "id": "9jy3q0i9",
-      "word": "famine",
-      "meaning": "famine, widespread starvation",
-      "register": "written",
-      "note": "a written, formal word",
-      "exampleSentences": [
-        {
-          "id": "4tuuljnj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223584"
-        },
-        {
-          "id": "bk6lqua7",
-          "corpus": "cantohok",
-          "line": "bk6lqua7"
-        }
-      ]
+      "word": "famine"
     }
   ],
   "traditional": "饑荒",
   "jyutping": "gei1 fong1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a written, formal word",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4tuuljnj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223584"
+    },
+    {
+      "id": "bk6lqua7",
+      "corpus": "cantohok",
+      "line": "bk6lqua7"
+    }
+  ]
 }

@@ -1,58 +1,55 @@
 {
   "id": "6rxish7f",
   "partOfSpeech": "noun",
+  "meaning": "network or web of connected things",
   "english": [
     {
       "id": "lnunp5cv",
-      "word": "network",
-      "meaning": "network or web of connected things",
-      "exampleSentences": [
-        {
-          "id": "ijfg9p6c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38888038"
-        },
-        {
-          "id": "zdu7wm2o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37121140"
-        },
-        {
-          "id": "0z7wmkyx",
-          "corpus": "cantohok",
-          "line": "9ox9f934"
-        },
-        {
-          "id": "nkxycsz4",
-          "corpus": "cantohok",
-          "line": "b6jsi5n1"
-        },
-        {
-          "id": "8ciz7mc6",
-          "corpus": "cantohok",
-          "line": "8ciz7mc6"
-        },
-        {
-          "id": "cfovjwkv",
-          "corpus": "cantohok",
-          "line": "brli35g4"
-        }
-      ]
+      "word": "network"
     },
     {
       "id": "dug8mcqe",
-      "word": "web",
-      "meaning": "network or web of connected things",
-      "exampleSentences": [
-        {
-          "id": "ot70gv7u",
-          "corpus": "cantohok",
-          "line": "ot70gv7u"
-        }
-      ]
+      "word": "web"
     }
   ],
   "traditional": "網絡",
   "jyutping": "mong5 lok6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ijfg9p6c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38888038"
+    },
+    {
+      "id": "zdu7wm2o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37121140"
+    },
+    {
+      "id": "0z7wmkyx",
+      "corpus": "cantohok",
+      "line": "9ox9f934"
+    },
+    {
+      "id": "nkxycsz4",
+      "corpus": "cantohok",
+      "line": "b6jsi5n1"
+    },
+    {
+      "id": "8ciz7mc6",
+      "corpus": "cantohok",
+      "line": "8ciz7mc6"
+    },
+    {
+      "id": "cfovjwkv",
+      "corpus": "cantohok",
+      "line": "brli35g4"
+    },
+    {
+      "id": "ot70gv7u",
+      "corpus": "cantohok",
+      "line": "ot70gv7u"
+    }
+  ]
 }

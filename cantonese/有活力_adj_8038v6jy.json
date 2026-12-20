@@ -1,43 +1,40 @@
 {
   "id": "8038v6jy",
   "partOfSpeech": "adj",
+  "meaning": "lively, full of energy",
   "english": [
     {
       "id": "dqqbfv1v",
-      "word": "dynamic",
-      "meaning": "lively, full of energy",
-      "exampleSentences": [
-        {
-          "id": "2glaulcr",
-          "corpus": "cantohok",
-          "line": "2glaulcr"
-        }
-      ]
+      "word": "dynamic"
     },
     {
       "id": "pdgiwbie",
-      "word": "energetic",
-      "meaning": "lively, full of energy",
-      "exampleSentences": [
-        {
-          "id": "jcd1xyyi",
-          "corpus": "cantohok",
-          "line": "btwin1h1"
-        },
-        {
-          "id": "yqp1tw3p",
-          "corpus": "cantohok",
-          "line": "yqp1tw3p"
-        },
-        {
-          "id": "ncf330v0",
-          "corpus": "cantohok",
-          "line": "sa4ka1cy"
-        }
-      ]
+      "word": "energetic"
     }
   ],
   "traditional": "有活力",
   "jyutping": "jau5 wut6 lik6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2glaulcr",
+      "corpus": "cantohok",
+      "line": "2glaulcr"
+    },
+    {
+      "id": "jcd1xyyi",
+      "corpus": "cantohok",
+      "line": "btwin1h1"
+    },
+    {
+      "id": "yqp1tw3p",
+      "corpus": "cantohok",
+      "line": "yqp1tw3p"
+    },
+    {
+      "id": "ncf330v0",
+      "corpus": "cantohok",
+      "line": "sa4ka1cy"
+    }
+  ]
 }

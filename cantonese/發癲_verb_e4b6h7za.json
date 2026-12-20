@@ -1,38 +1,35 @@
 {
   "id": "e4b6h7za",
   "partOfSpeech": "verb",
+  "meaning": "to freak out, go crazy",
   "english": [
     {
       "id": "g2zgtfv1",
-      "word": "freak",
-      "meaning": "to freak out, go crazy",
-      "exampleSentences": [
-        {
-          "id": "pw1hro0w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40760014"
-        },
-        {
-          "id": "ihynnjlw",
-          "corpus": "cantohok",
-          "line": "ihynnjlw"
-        }
-      ]
+      "word": "freak"
     },
     {
       "id": "4woghhsh",
-      "word": "flip out",
-      "meaning": "to freak out, go crazy",
-      "exampleSentences": [
-        {
-          "id": "xt0ehx69",
-          "corpus": "cantohok",
-          "line": "xt0ehx69"
-        }
-      ]
+      "word": "flip out"
     }
   ],
   "traditional": "發癲",
   "jyutping": "faat3 din1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pw1hro0w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40760014"
+    },
+    {
+      "id": "ihynnjlw",
+      "corpus": "cantohok",
+      "line": "ihynnjlw"
+    },
+    {
+      "id": "xt0ehx69",
+      "corpus": "cantohok",
+      "line": "xt0ehx69"
+    }
+  ]
 }

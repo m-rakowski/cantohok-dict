@@ -1,40 +1,36 @@
 {
   "id": "gx67rf5c",
   "partOfSpeech": "adj",
+  "meaning": "having value or merit",
   "english": [
     {
       "id": "w1v213j3",
-      "word": "worthy",
-      "meaning": "having value or merit",
-      "note": "for something that costs a lot of money, see: [值錢 zik6 cin2](1i8tdhva)",
-      "exampleSentences": [
-        {
-          "id": "00avsmwh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40421773"
-        },
-        {
-          "id": "uc8rv1zn",
-          "corpus": "cantohok",
-          "line": "uc8rv1zn"
-        }
-      ]
+      "word": "worthy"
     },
     {
       "id": "789y237b",
-      "word": "valuable",
-      "meaning": "having value or merit",
-      "note": "for something that costs a lot of money, see: [值錢 zik6 cin2](1i8tdhva)",
-      "exampleSentences": [
-        {
-          "id": "25mwj1vd",
-          "corpus": "cantohok",
-          "line": "25mwj1vd"
-        }
-      ]
+      "word": "valuable"
     }
   ],
   "traditional": "有價值",
   "jyutping": "jau5 gaa3 zik6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for something that costs a lot of money, see: [值錢 zik6 cin2](1i8tdhva)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "00avsmwh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40421773"
+    },
+    {
+      "id": "uc8rv1zn",
+      "corpus": "cantohok",
+      "line": "uc8rv1zn"
+    },
+    {
+      "id": "25mwj1vd",
+      "corpus": "cantohok",
+      "line": "25mwj1vd"
+    }
+  ]
 }

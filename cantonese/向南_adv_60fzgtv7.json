@@ -1,38 +1,35 @@
 {
   "id": "60fzgtv7",
   "partOfSpeech": "adv",
+  "meaning": "towards the south",
   "english": [
     {
       "id": "8bcyqgrg",
-      "word": "south",
-      "meaning": "towards the south",
-      "exampleSentences": [
-        {
-          "id": "42r59ih4",
-          "corpus": "cantohok",
-          "line": "42r59ih4"
-        },
-        {
-          "id": "dgl86161",
-          "corpus": "cantohok",
-          "line": "0elqki0s"
-        }
-      ]
+      "word": "south"
     },
     {
       "id": "wwh73ade",
-      "word": "southward",
-      "meaning": "towards the south",
-      "exampleSentences": [
-        {
-          "id": "7fxrksxa",
-          "corpus": "cantohok",
-          "line": "7fxrksxa"
-        }
-      ]
+      "word": "southward"
     }
   ],
   "traditional": "向南",
   "jyutping": "hoeng3 naam4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "42r59ih4",
+      "corpus": "cantohok",
+      "line": "42r59ih4"
+    },
+    {
+      "id": "dgl86161",
+      "corpus": "cantohok",
+      "line": "0elqki0s"
+    },
+    {
+      "id": "7fxrksxa",
+      "corpus": "cantohok",
+      "line": "7fxrksxa"
+    }
+  ]
 }

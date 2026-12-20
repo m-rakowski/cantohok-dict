@@ -1,33 +1,30 @@
 {
   "id": "rg9yyrqy",
   "partOfSpeech": "noun",
+  "meaning": "booking of a seat or table",
   "english": [
     {
       "id": "k207tpjx",
-      "word": "reservation",
-      "meaning": "booking of a seat or table",
-      "exampleSentences": [
-        {
-          "id": "y6gkl2cg",
-          "corpus": "cantohok",
-          "line": "y6gkl2cg"
-        }
-      ]
+      "word": "reservation"
     },
     {
       "id": "bnjwivqm",
-      "word": "booking",
-      "meaning": "booking of a seat or table",
-      "exampleSentences": [
-        {
-          "id": "8kpi80f2",
-          "corpus": "cantohok",
-          "line": "8kpi80f2"
-        }
-      ]
+      "word": "booking"
     }
   ],
   "traditional": "訂位",
   "jyutping": "deng6 wai2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "y6gkl2cg",
+      "corpus": "cantohok",
+      "line": "y6gkl2cg"
+    },
+    {
+      "id": "8kpi80f2",
+      "corpus": "cantohok",
+      "line": "8kpi80f2"
+    }
+  ]
 }

@@ -1,45 +1,41 @@
 {
   "id": "qmdqtz9r",
   "partOfSpeech": "noun",
+  "meaning": "situation or condition that someone or something is in",
   "english": [
     {
       "id": "0mp9523y",
-      "word": "state",
-      "meaning": "situation or condition that someone or something is in",
-      "note": "often follows the thing it describes: [身體狀況 san1 tai2 zong6 fong3](dbvhh3l4) \"physical condition\", [經濟狀況 ging1 zai3 zong6 fong3](1w1pfxst) \"financial situation\"",
-      "exampleSentences": [
-        {
-          "id": "f6g8guu0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272236"
-        },
-        {
-          "id": "0ejvkp8q",
-          "corpus": "cantohok",
-          "line": "0ejvkp8q"
-        }
-      ]
+      "word": "state"
     },
     {
       "id": "gkrnnhnm",
-      "word": "condition",
-      "meaning": "situation or condition that someone or something is in",
-      "note": "often follows the thing it describes: [身體狀況 san1 tai2 zong6 fong3](dbvhh3l4) \"physical condition\", [經濟狀況 ging1 zai3 zong6 fong3](1w1pfxst) \"financial situation\"",
-      "exampleSentences": [
-        {
-          "id": "bbsz7dyb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951424"
-        },
-        {
-          "id": "gk3gz1x0",
-          "corpus": "cantohok",
-          "line": "gk3gz1x0"
-        }
-      ]
+      "word": "condition"
     }
   ],
   "traditional": "狀況",
   "jyutping": "zong6 fong3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "often follows the thing it describes: [身體狀況 san1 tai2 zong6 fong3](dbvhh3l4) \"physical condition\", [經濟狀況 ging1 zai3 zong6 fong3](1w1pfxst) \"financial situation\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "f6g8guu0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272236"
+    },
+    {
+      "id": "0ejvkp8q",
+      "corpus": "cantohok",
+      "line": "0ejvkp8q"
+    },
+    {
+      "id": "bbsz7dyb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951424"
+    },
+    {
+      "id": "gk3gz1x0",
+      "corpus": "cantohok",
+      "line": "gk3gz1x0"
+    }
+  ]
 }

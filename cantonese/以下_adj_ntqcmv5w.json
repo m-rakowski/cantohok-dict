@@ -1,48 +1,48 @@
 {
   "id": "ntqcmv5w",
   "partOfSpeech": "adj",
+  "meaning": "listed below, about to be mentioned",
   "english": [
     {
       "id": "xvdllg5l",
-      "word": "following",
-      "meaning": "listed below, about to be mentioned",
-      "register": "written",
-      "note": "rather formal, for introducing a list. Goes before what is listed: 以下兩樣嘢 ji5 haa6 loeng5 joeng6 je5 \"the following two things\".",
-      "exampleSentences": [
-        {
-          "id": "5rseuglt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_36859134"
-        },
-        {
-          "id": "eg5cbqu1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902987"
-        },
-        {
-          "id": "5yzaacm0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40842808"
-        },
-        {
-          "id": "2s08lc4r",
-          "corpus": "cantohok",
-          "line": "lzx15cs9"
-        },
-        {
-          "id": "fhna5hgo",
-          "corpus": "cantohok",
-          "line": "fhna5hgo"
-        },
-        {
-          "id": "52fequjo",
-          "corpus": "hambaanglaang",
-          "line": "00196p#0051"
-        }
-      ]
+      "word": "following"
     }
   ],
   "traditional": "以下",
   "jyutping": "ji5 haa6",
-  "cantonesePartOfSpeech": "direction word"
+  "register": "written",
+  "note": "rather formal, for introducing a list. Goes before what is listed: 以下兩樣嘢 ji5 haa6 loeng5 joeng6 je5 \"the following two things\".",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "5rseuglt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_36859134"
+    },
+    {
+      "id": "eg5cbqu1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902987"
+    },
+    {
+      "id": "5yzaacm0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40842808"
+    },
+    {
+      "id": "2s08lc4r",
+      "corpus": "cantohok",
+      "line": "lzx15cs9"
+    },
+    {
+      "id": "fhna5hgo",
+      "corpus": "cantohok",
+      "line": "fhna5hgo"
+    },
+    {
+      "id": "52fequjo",
+      "corpus": "hambaanglaang",
+      "line": "00196p#0051"
+    }
+  ]
 }

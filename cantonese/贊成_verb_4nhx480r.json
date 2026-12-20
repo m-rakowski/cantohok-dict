@@ -1,70 +1,66 @@
 {
   "id": "4nhx480r",
   "partOfSpeech": "verb",
+  "meaning": "agree with and support (a plan or idea)",
   "english": [
     {
       "id": "ybnm60v5",
-      "word": "approve",
-      "meaning": "agree with and support (a plan or idea)",
-      "note": "eg. 我贊成 ngo5 zaan3 sing4 \"I'm for it\". Opposite: [唔贊成 m4 zaan3 sing4](62t072wm). For giving official permission see: 批准 pai1 zeon2",
-      "exampleSentences": [
-        {
-          "id": "ga0qv25s",
-          "corpus": "tatoeba",
-          "line": "478169"
-        },
-        {
-          "id": "xsa3neog",
-          "corpus": "cantohok",
-          "line": "xsa3neog"
-        },
-        {
-          "id": "pgc2fntz",
-          "corpus": "cantohok",
-          "line": "nbs8amq1"
-        },
-        {
-          "id": "2psm5a49",
-          "corpus": "cantohok",
-          "line": "dz287zcy"
-        }
-      ]
+      "word": "approve"
     },
     {
       "id": "8gdkrze2",
-      "word": "concur",
-      "meaning": "agree with and support (a plan or idea)",
-      "note": "eg. 我贊成 ngo5 zaan3 sing4 \"I'm for it\". Opposite: [唔贊成 m4 zaan3 sing4](62t072wm). For giving official permission see: 批准 pai1 zeon2",
-      "exampleSentences": [
-        {
-          "id": "tyarqown",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887844"
-        },
-        {
-          "id": "7laq63fk",
-          "corpus": "hkcancor",
-          "line": "8a1d72fa60d5fa0f"
-        },
-        {
-          "id": "g5exheej",
-          "corpus": "cantohok",
-          "line": "g5exheej"
-        },
-        {
-          "id": "9c8po3iv",
-          "corpus": "tatoeba",
-          "line": "661186"
-        },
-        {
-          "id": "08890x0o",
-          "corpus": "hambaanglaang",
-          "line": "00236#0005"
-        }
-      ]
+      "word": "concur"
     }
   ],
   "traditional": "贊成",
   "jyutping": "zaan3 sing4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 我贊成 ngo5 zaan3 sing4 \"I'm for it\". Opposite: [唔贊成 m4 zaan3 sing4](62t072wm). For giving official permission see: 批准 pai1 zeon2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ga0qv25s",
+      "corpus": "tatoeba",
+      "line": "478169"
+    },
+    {
+      "id": "xsa3neog",
+      "corpus": "cantohok",
+      "line": "xsa3neog"
+    },
+    {
+      "id": "pgc2fntz",
+      "corpus": "cantohok",
+      "line": "nbs8amq1"
+    },
+    {
+      "id": "2psm5a49",
+      "corpus": "cantohok",
+      "line": "dz287zcy"
+    },
+    {
+      "id": "tyarqown",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887844"
+    },
+    {
+      "id": "7laq63fk",
+      "corpus": "hkcancor",
+      "line": "8a1d72fa60d5fa0f"
+    },
+    {
+      "id": "g5exheej",
+      "corpus": "cantohok",
+      "line": "g5exheej"
+    },
+    {
+      "id": "9c8po3iv",
+      "corpus": "tatoeba",
+      "line": "661186"
+    },
+    {
+      "id": "08890x0o",
+      "corpus": "hambaanglaang",
+      "line": "00236#0005"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "x46090wg",
   "partOfSpeech": "adv",
+  "meaning": "quietly, without saying anything",
   "english": [
     {
       "id": "puhyom75",
-      "word": "tacitly",
-      "meaning": "quietly, without saying anything",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "t9cqfgor",
-          "corpus": "cantohok",
-          "line": "t9cqfgor"
-        }
-      ]
+      "word": "tacitly"
     },
     {
       "id": "p51n7q2e",
-      "word": "silently",
-      "meaning": "quietly, without saying anything",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "8dsv2isu",
-          "corpus": "cantohok",
-          "line": "8dsv2isu"
-        }
-      ]
+      "word": "silently"
     }
   ],
   "traditional": "默默咁",
   "jyutping": "mak6 mak6 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "t9cqfgor",
+      "corpus": "cantohok",
+      "line": "t9cqfgor"
+    },
+    {
+      "id": "8dsv2isu",
+      "corpus": "cantohok",
+      "line": "8dsv2isu"
+    }
+  ]
 }

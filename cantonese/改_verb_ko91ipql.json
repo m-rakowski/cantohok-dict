@@ -1,52 +1,52 @@
 {
   "id": "ko91ipql",
   "partOfSpeech": "verb",
+  "meaning": "fix mistakes by changing them",
   "english": [
     {
       "id": "30nzykmf",
-      "word": "correct",
-      "meaning": "fix mistakes by changing them",
-      "note": "the same word means \"change\". Eg. 幫我改 bong1 ngo5 goi2 \"correct it for me\"",
-      "exampleSentences": [
-        {
-          "id": "434ifxik",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300646"
-        },
-        {
-          "id": "vgrugfyx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37625068"
-        },
-        {
-          "id": "3ksq9vhn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39189915"
-        },
-        {
-          "id": "h6ckfwm5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882159"
-        },
-        {
-          "id": "x85g5k0w",
-          "corpus": "cantohok",
-          "line": "x85g5k0w"
-        },
-        {
-          "id": "pglvmwj6",
-          "corpus": "cantohok",
-          "line": "rb9m2ow5"
-        },
-        {
-          "id": "5fw035qv",
-          "corpus": "tatoeba",
-          "line": "774050"
-        }
-      ]
+      "word": "correct"
     }
   ],
   "traditional": "改",
   "jyutping": "goi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the same word means \"change\". Eg. 幫我改 bong1 ngo5 goi2 \"correct it for me\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "434ifxik",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300646"
+    },
+    {
+      "id": "vgrugfyx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37625068"
+    },
+    {
+      "id": "3ksq9vhn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39189915"
+    },
+    {
+      "id": "h6ckfwm5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882159"
+    },
+    {
+      "id": "x85g5k0w",
+      "corpus": "cantohok",
+      "line": "x85g5k0w"
+    },
+    {
+      "id": "pglvmwj6",
+      "corpus": "cantohok",
+      "line": "rb9m2ow5"
+    },
+    {
+      "id": "5fw035qv",
+      "corpus": "tatoeba",
+      "line": "774050"
+    }
+  ]
 }

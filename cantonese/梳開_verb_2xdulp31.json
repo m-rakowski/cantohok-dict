@@ -1,26 +1,26 @@
 {
   "id": "2xdulp31",
   "partOfSpeech": "verb",
+  "meaning": "to comb out tangles",
   "english": [
     {
       "id": "aphpw27w",
-      "word": "untangle",
-      "meaning": "to comb out tangles",
-      "exampleSentences": [
-        {
-          "id": "x3xn8zfj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071583"
-        },
-        {
-          "id": "gr71ec6d",
-          "corpus": "cantohok",
-          "line": "gr71ec6d"
-        }
-      ]
+      "word": "untangle"
     }
   ],
   "traditional": "梳開",
   "jyutping": "so1 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "x3xn8zfj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071583"
+    },
+    {
+      "id": "gr71ec6d",
+      "corpus": "cantohok",
+      "line": "gr71ec6d"
+    }
+  ]
 }

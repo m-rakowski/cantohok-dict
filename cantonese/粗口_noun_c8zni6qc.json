@@ -1,60 +1,56 @@
 {
   "id": "c8zni6qc",
   "partOfSpeech": "noun",
+  "meaning": "swear words, foul language",
   "english": [
     {
       "id": "olfna2kn",
-      "word": "curse",
-      "meaning": "swear words, foul language",
-      "note": "goes with [講 gong2](mflkr3jo): [講粗口 gong2 cou1 hau2](6urp9d1s) \"to swear\", eg. 唔好講粗口 m4 hou2 gong2 cou1 hau2 \"don't swear\"",
-      "exampleSentences": [
-        {
-          "id": "chxq7scg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40761105"
-        },
-        {
-          "id": "gale5kdb",
-          "corpus": "hkcancor",
-          "line": "7260ab070cf88be7"
-        },
-        {
-          "id": "dcni1cpe",
-          "corpus": "cantohok",
-          "line": "dcni1cpe"
-        },
-        {
-          "id": "xhzeyorl",
-          "corpus": "tatoeba",
-          "line": "5953333"
-        }
-      ]
+      "word": "curse"
     },
     {
       "id": "v6iqcc5p",
-      "word": "profanity",
-      "meaning": "swear words, foul language",
-      "note": "goes with [講 gong2](mflkr3jo): [講粗口 gong2 cou1 hau2](6urp9d1s) \"to swear\", eg. 唔好講粗口 m4 hou2 gong2 cou1 hau2 \"don't swear\"",
-      "exampleSentences": [
-        {
-          "id": "zs4vwm77",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759930"
-        },
-        {
-          "id": "agn4tty2",
-          "corpus": "cantohok",
-          "line": "agn4tty2"
-        },
-        {
-          "id": "9dc9nd3h",
-          "corpus": "wiktionary",
-          "line": "803b9aa536a7"
-        }
-      ]
+      "word": "profanity"
     }
   ],
   "traditional": "粗口",
   "jyutping": "cou1 hau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with [講 gong2](mflkr3jo): [講粗口 gong2 cou1 hau2](6urp9d1s) \"to swear\", eg. 唔好講粗口 m4 hou2 gong2 cou1 hau2 \"don't swear\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "chxq7scg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40761105"
+    },
+    {
+      "id": "gale5kdb",
+      "corpus": "hkcancor",
+      "line": "7260ab070cf88be7"
+    },
+    {
+      "id": "dcni1cpe",
+      "corpus": "cantohok",
+      "line": "dcni1cpe"
+    },
+    {
+      "id": "xhzeyorl",
+      "corpus": "tatoeba",
+      "line": "5953333"
+    },
+    {
+      "id": "zs4vwm77",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759930"
+    },
+    {
+      "id": "agn4tty2",
+      "corpus": "cantohok",
+      "line": "agn4tty2"
+    },
+    {
+      "id": "9dc9nd3h",
+      "corpus": "wiktionary",
+      "line": "803b9aa536a7"
+    }
+  ]
 }

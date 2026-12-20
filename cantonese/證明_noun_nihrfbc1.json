@@ -1,45 +1,41 @@
 {
   "id": "nihrfbc1",
   "partOfSpeech": "noun",
+  "meaning": "proof, confirmation; mathematical proof",
   "english": [
     {
       "id": "axriitk6",
-      "word": "confirmation",
-      "meaning": "proof, confirmation; mathematical proof",
-      "note": "a certificate, the paper that proves something, is [證明書 zing3 ming4 syu1](stg6c33g)",
-      "exampleSentences": [
-        {
-          "id": "m1011tbx",
-          "corpus": "hkcancor",
-          "line": "0677813f59972e43"
-        },
-        {
-          "id": "6bb37pj1",
-          "corpus": "cantohok",
-          "line": "6bb37pj1"
-        },
-        {
-          "id": "u5lfeef7",
-          "corpus": "cantohok",
-          "line": "puo2u39e"
-        }
-      ]
+      "word": "confirmation"
     },
     {
       "id": "8p7k7i17",
-      "word": "mathematical proof",
-      "meaning": "proof, confirmation; mathematical proof",
-      "note": "a certificate, the paper that proves something, is [證明書 zing3 ming4 syu1](stg6c33g)",
-      "exampleSentences": [
-        {
-          "id": "vygfbx8p",
-          "corpus": "cantohok",
-          "line": "vygfbx8p"
-        }
-      ]
+      "word": "mathematical proof"
     }
   ],
   "traditional": "證明",
   "jyutping": "zing3 ming4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a certificate, the paper that proves something, is [證明書 zing3 ming4 syu1](stg6c33g)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "m1011tbx",
+      "corpus": "hkcancor",
+      "line": "0677813f59972e43"
+    },
+    {
+      "id": "6bb37pj1",
+      "corpus": "cantohok",
+      "line": "6bb37pj1"
+    },
+    {
+      "id": "u5lfeef7",
+      "corpus": "cantohok",
+      "line": "puo2u39e"
+    },
+    {
+      "id": "vygfbx8p",
+      "corpus": "cantohok",
+      "line": "vygfbx8p"
+    }
+  ]
 }

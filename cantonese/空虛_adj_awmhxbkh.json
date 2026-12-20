@@ -1,31 +1,31 @@
 {
   "id": "awmhxbkh",
   "partOfSpeech": "adj",
+  "meaning": "feeling empty inside, unfulfilled",
   "english": [
     {
       "id": "200hz9fa",
-      "word": "empty",
-      "meaning": "feeling empty inside, unfulfilled",
-      "exampleSentences": [
-        {
-          "id": "yjjhsf4l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957234"
-        },
-        {
-          "id": "f5av6x14",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925094"
-        },
-        {
-          "id": "70m066b5",
-          "corpus": "cantohok",
-          "line": "70m066b5"
-        }
-      ]
+      "word": "empty"
     }
   ],
   "traditional": "空虛",
   "jyutping": "hung1 heoi1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "yjjhsf4l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957234"
+    },
+    {
+      "id": "f5av6x14",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925094"
+    },
+    {
+      "id": "70m066b5",
+      "corpus": "cantohok",
+      "line": "70m066b5"
+    }
+  ]
 }

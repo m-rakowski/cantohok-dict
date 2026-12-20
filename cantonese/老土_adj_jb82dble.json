@@ -1,55 +1,51 @@
 {
   "id": "jb82dble",
   "partOfSpeech": "adj",
+  "meaning": "outdated and uncool",
   "english": [
     {
       "id": "18c5dccw",
-      "word": "old-fashioned",
-      "meaning": "outdated and uncool",
-      "note": "mildly negative, for clothes, taste or ideas that seem behind the times",
-      "exampleSentences": [
-        {
-          "id": "66f0w3tl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283472"
-        },
-        {
-          "id": "3r41zsdy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31607728"
-        },
-        {
-          "id": "aeqblvnv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529538"
-        },
-        {
-          "id": "nlyjrzhs",
-          "corpus": "cantohok",
-          "line": "nlyjrzhs"
-        },
-        {
-          "id": "0ri62lf8",
-          "corpus": "cantohok",
-          "line": "0ri62lf8"
-        }
-      ]
+      "word": "old-fashioned"
     },
     {
       "id": "a8018t17",
-      "word": "unfashionable",
-      "meaning": "outdated and uncool",
-      "note": "mildly negative, for clothes, taste or ideas that seem behind the times",
-      "exampleSentences": [
-        {
-          "id": "mkrwj7du",
-          "corpus": "cantohok",
-          "line": "mkrwj7du"
-        }
-      ]
+      "word": "unfashionable"
     }
   ],
   "traditional": "老土",
   "jyutping": "lou5 tou2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "mildly negative, for clothes, taste or ideas that seem behind the times",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "66f0w3tl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283472"
+    },
+    {
+      "id": "3r41zsdy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31607728"
+    },
+    {
+      "id": "aeqblvnv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529538"
+    },
+    {
+      "id": "nlyjrzhs",
+      "corpus": "cantohok",
+      "line": "nlyjrzhs"
+    },
+    {
+      "id": "0ri62lf8",
+      "corpus": "cantohok",
+      "line": "0ri62lf8"
+    },
+    {
+      "id": "mkrwj7du",
+      "corpus": "cantohok",
+      "line": "mkrwj7du"
+    }
+  ]
 }

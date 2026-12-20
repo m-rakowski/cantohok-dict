@@ -1,37 +1,32 @@
 {
   "id": "nk38aqzm",
   "partOfSpeech": "noun",
+  "meaning": "logbook or journal, a dated record",
   "english": [
     {
       "id": "8mxf1x5n",
-      "word": "log",
-      "meaning": "logbook or journal, a dated record",
-      "register": "written",
-      "note": "written, eg. a ship's log, a work log or a computer log. For a personal diary, see: [日記 jat6 gei3](1cffe2gp)",
-      "exampleSentences": [
-        {
-          "id": "dhtj6uc7",
-          "corpus": "cantohok",
-          "line": "dhtj6uc7"
-        }
-      ]
+      "word": "log"
     },
     {
       "id": "jnevvl64",
-      "word": "journal",
-      "meaning": "logbook or journal, a dated record",
-      "register": "written",
-      "note": "written, eg. a ship's log, a work log or a computer log. For a personal diary, see: [日記 jat6 gei3](1cffe2gp)",
-      "exampleSentences": [
-        {
-          "id": "e68uciwu",
-          "corpus": "cantohok",
-          "line": "e68uciwu"
-        }
-      ]
+      "word": "journal"
     }
   ],
   "traditional": "日誌",
   "jyutping": "jat6 zi3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written, eg. a ship's log, a work log or a computer log. For a personal diary, see: [日記 jat6 gei3](1cffe2gp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dhtj6uc7",
+      "corpus": "cantohok",
+      "line": "dhtj6uc7"
+    },
+    {
+      "id": "e68uciwu",
+      "corpus": "cantohok",
+      "line": "e68uciwu"
+    }
+  ]
 }

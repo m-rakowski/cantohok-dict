@@ -1,52 +1,52 @@
 {
   "id": "0j08r94j",
   "partOfSpeech": "verb",
+  "meaning": "cook in lots of hot oil",
   "english": [
     {
       "id": "r9uzmwa4",
-      "word": "deep-fry",
-      "meaning": "cook in lots of hot oil",
-      "note": "eg. 炸雞 zaa3 gai1 \"fried chicken\". Careful: to pan-fry is [煎 zin1](i2803866) and to stir-fry is 炒 caau2",
-      "exampleSentences": [
-        {
-          "id": "i4risl08",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902032"
-        },
-        {
-          "id": "udexl2vl",
-          "corpus": "hkcancor",
-          "line": "7bdfaeecce5d8208"
-        },
-        {
-          "id": "5uwn6btl",
-          "corpus": "cantohok",
-          "line": "r6zn9ubd"
-        },
-        {
-          "id": "d1dpjzlh",
-          "corpus": "cantohok",
-          "line": "vmlgftm4"
-        },
-        {
-          "id": "frzss1cu",
-          "corpus": "cantohok",
-          "line": "3jgwzxsh"
-        },
-        {
-          "id": "05g2nrhn",
-          "corpus": "tatoeba",
-          "line": "5359803"
-        },
-        {
-          "id": "gq7x17m3",
-          "corpus": "cantohok",
-          "line": "c13zxv6r"
-        }
-      ]
+      "word": "deep-fry"
     }
   ],
   "traditional": "炸",
   "jyutping": "zaa3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 炸雞 zaa3 gai1 \"fried chicken\". Careful: to pan-fry is [煎 zin1](i2803866) and to stir-fry is 炒 caau2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "i4risl08",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902032"
+    },
+    {
+      "id": "udexl2vl",
+      "corpus": "hkcancor",
+      "line": "7bdfaeecce5d8208"
+    },
+    {
+      "id": "5uwn6btl",
+      "corpus": "cantohok",
+      "line": "r6zn9ubd"
+    },
+    {
+      "id": "d1dpjzlh",
+      "corpus": "cantohok",
+      "line": "vmlgftm4"
+    },
+    {
+      "id": "frzss1cu",
+      "corpus": "cantohok",
+      "line": "3jgwzxsh"
+    },
+    {
+      "id": "05g2nrhn",
+      "corpus": "tatoeba",
+      "line": "5359803"
+    },
+    {
+      "id": "gq7x17m3",
+      "corpus": "cantohok",
+      "line": "c13zxv6r"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "swq089r0",
   "partOfSpeech": "noun",
+  "meaning": "studio for recording sound",
   "english": [
     {
       "id": "ov2vzl65",
-      "word": "recording studio",
-      "meaning": "studio for recording sound",
-      "exampleSentences": [
-        {
-          "id": "zlapr5v4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219791"
-        },
-        {
-          "id": "i872i1gh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945637"
-        },
-        {
-          "id": "lago0ozt",
-          "corpus": "cantohok",
-          "line": "lago0ozt"
-        },
-        {
-          "id": "g7yeb0ib",
-          "corpus": "cantohok",
-          "line": "73jhaph6"
-        }
-      ]
+      "word": "recording studio"
     }
   ],
   "traditional": "錄音室",
   "jyutping": "luk6 jam1 sat1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zlapr5v4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219791"
+    },
+    {
+      "id": "i872i1gh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945637"
+    },
+    {
+      "id": "lago0ozt",
+      "corpus": "cantohok",
+      "line": "lago0ozt"
+    },
+    {
+      "id": "g7yeb0ib",
+      "corpus": "cantohok",
+      "line": "73jhaph6"
+    }
+  ]
 }

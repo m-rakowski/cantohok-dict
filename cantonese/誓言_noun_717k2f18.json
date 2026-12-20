@@ -1,36 +1,32 @@
 {
   "id": "717k2f18",
   "partOfSpeech": "noun",
+  "meaning": "solemn promise",
   "english": [
     {
       "id": "rh840fss",
-      "word": "oath",
-      "meaning": "solemn promise",
-      "note": "a noun; for the action \"to swear, to vow\", see: [發誓 faat3 sai6](o1geugra)",
-      "exampleSentences": [
-        {
-          "id": "gt58ob9p",
-          "corpus": "cantohok",
-          "line": "gt58ob9p"
-        }
-      ]
+      "word": "oath"
     },
     {
       "id": "mhcyromt",
-      "word": "vow",
-      "meaning": "solemn promise",
-      "register": "written",
-      "note": "a noun; for the action \"to swear, to vow\", see: [發誓 faat3 sai6](o1geugra)",
-      "exampleSentences": [
-        {
-          "id": "zmdqd877",
-          "corpus": "cantohok",
-          "line": "zmdqd877"
-        }
-      ]
+      "word": "vow"
     }
   ],
   "traditional": "誓言",
   "jyutping": "sai6 jin4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a noun; for the action \"to swear, to vow\", see: [發誓 faat3 sai6](o1geugra)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gt58ob9p",
+      "corpus": "cantohok",
+      "line": "gt58ob9p"
+    },
+    {
+      "id": "zmdqd877",
+      "corpus": "cantohok",
+      "line": "zmdqd877"
+    }
+  ]
 }

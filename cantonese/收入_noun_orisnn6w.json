@@ -1,72 +1,65 @@
 {
   "id": "orisnn6w",
   "partOfSpeech": "noun",
+  "meaning": "money coming in",
   "english": [
     {
       "id": "czsn0rah",
-      "word": "income",
-      "meaning": "money coming in",
-      "note": "for pay from a job, in speech usually [人工 jan4 gung1](7xo99b5x).",
-      "exampleSentences": [
-        {
-          "id": "ljd7c6r4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39281332"
-        },
-        {
-          "id": "8okmf7e8",
-          "corpus": "cantohok",
-          "line": "8okmf7e8"
-        },
-        {
-          "id": "o3loaefe",
-          "corpus": "cantohok",
-          "line": "gh0hc39h"
-        },
-        {
-          "id": "gbo8osus",
-          "corpus": "cantohok",
-          "line": "ashapvo8"
-        },
-        {
-          "id": "ovgdg5t9",
-          "corpus": "cantohok",
-          "line": "77aeu5a3"
-        },
-        {
-          "id": "ojt7zefb",
-          "corpus": "cantohok",
-          "line": "5cqpzb0x"
-        },
-        {
-          "id": "rz1l12t1",
-          "corpus": "cantohok",
-          "line": "28e3dtly"
-        }
-      ]
+      "word": "income"
     },
     {
       "id": "esbtgv1j",
-      "word": "revenue",
-      "meaning": "money coming in",
-      "note": "for pay from a job, in speech usually [人工 jan4 gung1](7xo99b5x).",
-      "exampleSentences": [
-        {
-          "id": "d3kagpkf",
-          "corpus": "cantohok",
-          "line": "d3kagpkf"
-        }
-      ]
+      "word": "revenue"
     },
     {
       "id": "8wd3h9w2",
-      "word": "earnings",
-      "meaning": "money coming in",
-      "note": "for pay from a job, in speech usually [人工 jan4 gung1](7xo99b5x).",
-      "exampleSentences": []
+      "word": "earnings"
     }
   ],
   "traditional": "收入",
   "jyutping": "sau1 jap6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for pay from a job, in speech usually [人工 jan4 gung1](7xo99b5x).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ljd7c6r4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39281332"
+    },
+    {
+      "id": "8okmf7e8",
+      "corpus": "cantohok",
+      "line": "8okmf7e8"
+    },
+    {
+      "id": "o3loaefe",
+      "corpus": "cantohok",
+      "line": "gh0hc39h"
+    },
+    {
+      "id": "gbo8osus",
+      "corpus": "cantohok",
+      "line": "ashapvo8"
+    },
+    {
+      "id": "ovgdg5t9",
+      "corpus": "cantohok",
+      "line": "77aeu5a3"
+    },
+    {
+      "id": "ojt7zefb",
+      "corpus": "cantohok",
+      "line": "5cqpzb0x"
+    },
+    {
+      "id": "rz1l12t1",
+      "corpus": "cantohok",
+      "line": "28e3dtly"
+    },
+    {
+      "id": "d3kagpkf",
+      "corpus": "cantohok",
+      "line": "d3kagpkf"
+    }
+  ]
 }

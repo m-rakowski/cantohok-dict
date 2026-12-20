@@ -1,27 +1,27 @@
 {
   "id": "6slgdtex",
   "partOfSpeech": "noun",
+  "meaning": "the left side",
   "english": [
     {
       "id": "kke53rxh",
-      "word": "left",
-      "meaning": "the left side",
-      "note": "eg. 喺左邊 hai2 zo2 bin1 \"on the left\". The owner or landmark goes first: 我左邊 ngo5 zo2 bin1 \"on my left\". Opposite: [右邊 jau6 bin1](fskmei8u).",
-      "exampleSentences": [
-        {
-          "id": "343ua4v5",
-          "corpus": "tatoeba",
-          "line": "840827"
-        },
-        {
-          "id": "yi286a6u",
-          "corpus": "cantohok",
-          "line": "yi286a6u"
-        }
-      ]
+      "word": "left"
     }
   ],
   "traditional": "左邊",
   "jyutping": "zo2 bin1",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "eg. 喺左邊 hai2 zo2 bin1 \"on the left\". The owner or landmark goes first: 我左邊 ngo5 zo2 bin1 \"on my left\". Opposite: [右邊 jau6 bin1](fskmei8u).",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "343ua4v5",
+      "corpus": "tatoeba",
+      "line": "840827"
+    },
+    {
+      "id": "yi286a6u",
+      "corpus": "cantohok",
+      "line": "yi286a6u"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "a8njswnz",
   "partOfSpeech": "adv",
+  "meaning": "at what time",
   "english": [
     {
       "id": "uz4pzx8g",
-      "word": "when",
-      "meaning": "at what time",
-      "register": "written",
-      "note": "written and formal; in speech, usually [幾時 gei2 si4](mivkrtgy)",
-      "exampleSentences": [
-        {
-          "id": "ywx0qnlf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37576727"
-        },
-        {
-          "id": "5m4d0mqa",
-          "corpus": "cantohok",
-          "line": "5m4d0mqa"
-        }
-      ]
+      "word": "when"
     }
   ],
   "traditional": "何時",
   "jyutping": "ho4 si4",
-  "cantonesePartOfSpeech": "time word"
+  "register": "written",
+  "note": "written and formal; in speech, usually [幾時 gei2 si4](mivkrtgy)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "ywx0qnlf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37576727"
+    },
+    {
+      "id": "5m4d0mqa",
+      "corpus": "cantohok",
+      "line": "5m4d0mqa"
+    }
+  ]
 }

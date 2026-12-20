@@ -1,28 +1,28 @@
 {
   "id": "ie2kffao",
   "partOfSpeech": "noun",
+  "meaning": "intention, what someone plans to do",
   "english": [
     {
       "id": "we51uho3",
-      "word": "intent",
-      "meaning": "intention, what someone plans to do",
-      "register": "written",
-      "note": "formal, mostly written",
-      "exampleSentences": [
-        {
-          "id": "xdy0et1f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885948"
-        },
-        {
-          "id": "5cf2k4qs",
-          "corpus": "cantohok",
-          "line": "5cf2k4qs"
-        }
-      ]
+      "word": "intent"
     }
   ],
   "traditional": "意圖",
   "jyutping": "ji3 tou4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, mostly written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xdy0et1f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885948"
+    },
+    {
+      "id": "5cf2k4qs",
+      "corpus": "cantohok",
+      "line": "5cf2k4qs"
+    }
+  ]
 }

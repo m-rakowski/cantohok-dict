@@ -1,36 +1,32 @@
 {
   "id": "nk4781yk",
   "partOfSpeech": "noun",
+  "meaning": "reading material, something to read",
   "english": [
     {
       "id": "lllklt3i",
-      "word": "reading",
-      "meaning": "reading material, something to read",
-      "register": "written",
-      "note": "written. Means the thing you read, such as a book or magazine, not the act of reading",
-      "exampleSentences": [
-        {
-          "id": "tu1yngjf",
-          "corpus": "cantohok",
-          "line": "tu1yngjf"
-        }
-      ]
+      "word": "reading"
     },
     {
       "id": "5fdsa3lu",
-      "word": "reading material",
-      "meaning": "reading material, something to read",
-      "note": "written. Means the thing you read, such as a book or magazine, not the act of reading",
-      "exampleSentences": [
-        {
-          "id": "lzys0rto",
-          "corpus": "cantohok",
-          "line": "lzys0rto"
-        }
-      ]
+      "word": "reading material"
     }
   ],
   "traditional": "讀物",
   "jyutping": "duk6 mat6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written. Means the thing you read, such as a book or magazine, not the act of reading",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tu1yngjf",
+      "corpus": "cantohok",
+      "line": "tu1yngjf"
+    },
+    {
+      "id": "lzys0rto",
+      "corpus": "cantohok",
+      "line": "lzys0rto"
+    }
+  ]
 }

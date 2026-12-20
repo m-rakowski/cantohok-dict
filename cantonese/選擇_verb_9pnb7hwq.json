@@ -1,52 +1,52 @@
 {
   "id": "9pnb7hwq",
   "partOfSpeech": "verb",
+  "meaning": "pick from options",
   "english": [
     {
       "id": "k12c2mct",
-      "word": "choose",
-      "meaning": "pick from options",
-      "note": "more formal than [揀 gaan2](24usmges), which is the usual word in everyday speech",
-      "exampleSentences": [
-        {
-          "id": "atocnxz1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31203794"
-        },
-        {
-          "id": "ms5qdpxv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852649"
-        },
-        {
-          "id": "vz22yv3e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37059245"
-        },
-        {
-          "id": "niye8r3n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39246118"
-        },
-        {
-          "id": "l6dakivv",
-          "corpus": "cantohok",
-          "line": "l6dakivv"
-        },
-        {
-          "id": "04lah4h9",
-          "corpus": "cantohok",
-          "line": "hyy0cqyj"
-        },
-        {
-          "id": "7izdxqe4",
-          "corpus": "cantohok",
-          "line": "1p4z069z"
-        }
-      ]
+      "word": "choose"
     }
   ],
   "traditional": "選擇",
   "jyutping": "syun2 zaak6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "more formal than [揀 gaan2](24usmges), which is the usual word in everyday speech",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "atocnxz1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31203794"
+    },
+    {
+      "id": "ms5qdpxv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852649"
+    },
+    {
+      "id": "vz22yv3e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37059245"
+    },
+    {
+      "id": "niye8r3n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39246118"
+    },
+    {
+      "id": "l6dakivv",
+      "corpus": "cantohok",
+      "line": "l6dakivv"
+    },
+    {
+      "id": "04lah4h9",
+      "corpus": "cantohok",
+      "line": "hyy0cqyj"
+    },
+    {
+      "id": "7izdxqe4",
+      "corpus": "cantohok",
+      "line": "1p4z069z"
+    }
+  ]
 }

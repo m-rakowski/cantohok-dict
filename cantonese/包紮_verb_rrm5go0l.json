@@ -1,32 +1,32 @@
 {
   "id": "rrm5go0l",
   "partOfSpeech": "verb",
+  "meaning": "to wrap a wound in a bandage",
   "english": [
     {
       "id": "s89g2yls",
-      "word": "bandage",
-      "meaning": "to wrap a wound in a bandage",
-      "note": "the action only; a bandage itself is [繃帶 bang1 daai3](13w9cb1k)",
-      "exampleSentences": [
-        {
-          "id": "a1q61vum",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40240245"
-        },
-        {
-          "id": "i8dbkx5p",
-          "corpus": "cantohok",
-          "line": "i8dbkx5p"
-        },
-        {
-          "id": "dnsdoukr",
-          "corpus": "cantohok",
-          "line": "dxwcvtd9"
-        }
-      ]
+      "word": "bandage"
     }
   ],
   "traditional": "包紮",
   "jyutping": "baau1 zaat3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the action only; a bandage itself is [繃帶 bang1 daai3](13w9cb1k)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "a1q61vum",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40240245"
+    },
+    {
+      "id": "i8dbkx5p",
+      "corpus": "cantohok",
+      "line": "i8dbkx5p"
+    },
+    {
+      "id": "dnsdoukr",
+      "corpus": "cantohok",
+      "line": "dxwcvtd9"
+    }
+  ]
 }

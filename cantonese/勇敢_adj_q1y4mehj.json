@@ -1,38 +1,35 @@
 {
   "id": "q1y4mehj",
   "partOfSpeech": "adj",
+  "meaning": "having courage",
   "english": [
     {
       "id": "gryt16o7",
-      "word": "brave",
-      "meaning": "having courage",
-      "exampleSentences": [
-        {
-          "id": "0rap2w1i",
-          "corpus": "cantohok",
-          "line": "0rap2w1i"
-        },
-        {
-          "id": "iplcjhoi",
-          "corpus": "hambaanglaang",
-          "line": "00248p#0011"
-        }
-      ]
+      "word": "brave"
     },
     {
       "id": "r6848ay4",
-      "word": "courageous",
-      "meaning": "having courage",
-      "exampleSentences": [
-        {
-          "id": "gbkklzwf",
-          "corpus": "cantohok",
-          "line": "gbkklzwf"
-        }
-      ]
+      "word": "courageous"
     }
   ],
   "traditional": "勇敢",
   "jyutping": "jung5 gam2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "0rap2w1i",
+      "corpus": "cantohok",
+      "line": "0rap2w1i"
+    },
+    {
+      "id": "iplcjhoi",
+      "corpus": "hambaanglaang",
+      "line": "00248p#0011"
+    },
+    {
+      "id": "gbkklzwf",
+      "corpus": "cantohok",
+      "line": "gbkklzwf"
+    }
+  ]
 }

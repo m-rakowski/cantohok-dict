@@ -1,65 +1,54 @@
 {
   "id": "fhadcrfb",
   "partOfSpeech": "verb",
+  "meaning": "to break or damage something",
   "english": [
     {
       "id": "lbnjkxza",
-      "word": "ruin",
-      "meaning": "to break or damage something",
-      "note": "the thing damaged goes after it: 我整壞咗你架車 ngo5 zing2 waai6 zo2 nei5 gaa3 ce1 \"I damaged your car\". Also for harming your health: 整壞身體 zing2 waai6 san1 tai2",
-      "exampleSentences": [
-        {
-          "id": "luoq0d1g",
-          "corpus": "cantohok",
-          "line": "luoq0d1g"
-        },
-        {
-          "id": "65nbcjh8",
-          "corpus": "cantohok",
-          "line": "o42vh627"
-        }
-      ]
+      "word": "ruin"
     },
     {
       "id": "hx9y019q",
-      "word": "damage",
-      "meaning": "to break or damage something",
-      "note": "the thing damaged goes after it: 我整壞咗你架車 ngo5 zing2 waai6 zo2 nei5 gaa3 ce1 \"I damaged your car\". Also for harming your health: 整壞身體 zing2 waai6 san1 tai2",
-      "exampleSentences": [
-        {
-          "id": "p3w2yg3b",
-          "corpus": "cantohok",
-          "line": "p3w2yg3b"
-        },
-        {
-          "id": "tm9vhae6",
-          "corpus": "tatoeba",
-          "line": "9547021"
-        }
-      ]
+      "word": "damage"
     },
     {
       "id": "9s1jl2xp",
-      "word": "spoil",
-      "meaning": "to break or damage something",
-      "note": "the thing damaged goes after it: 我整壞咗你架車 ngo5 zing2 waai6 zo2 nei5 gaa3 ce1 \"I damaged your car\". Also for harming your health: 整壞身體 zing2 waai6 san1 tai2",
-      "exampleSentences": []
+      "word": "spoil"
     },
     {
       "id": "uwg3t1pk",
-      "word": "harm",
-      "meaning": "to break or damage something",
-      "note": "the thing damaged goes after it: 我整壞咗你架車 ngo5 zing2 waai6 zo2 nei5 gaa3 ce1 \"I damaged your car\". Also for harming your health: 整壞身體 zing2 waai6 san1 tai2",
-      "exampleSentences": [
-        {
-          "id": "z0uj89t7",
-          "corpus": "tatoeba",
-          "line": "12112131"
-        }
-      ]
+      "word": "harm"
     }
   ],
   "traditional": "整壞",
   "jyutping": "zing2 waai6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the thing damaged goes after it: 我整壞咗你架車 ngo5 zing2 waai6 zo2 nei5 gaa3 ce1 \"I damaged your car\". Also for harming your health: 整壞身體 zing2 waai6 san1 tai2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "luoq0d1g",
+      "corpus": "cantohok",
+      "line": "luoq0d1g"
+    },
+    {
+      "id": "65nbcjh8",
+      "corpus": "cantohok",
+      "line": "o42vh627"
+    },
+    {
+      "id": "p3w2yg3b",
+      "corpus": "cantohok",
+      "line": "p3w2yg3b"
+    },
+    {
+      "id": "tm9vhae6",
+      "corpus": "tatoeba",
+      "line": "9547021"
+    },
+    {
+      "id": "z0uj89t7",
+      "corpus": "tatoeba",
+      "line": "12112131"
+    }
+  ]
 }

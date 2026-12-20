@@ -1,35 +1,31 @@
 {
   "id": "6g1rcxne",
   "partOfSpeech": "adv",
+  "meaning": "in a bright, radiant way",
   "english": [
     {
       "id": "0payeyz3",
-      "word": "brightly",
-      "meaning": "in a bright, radiant way",
-      "note": "goes before the verb, typically for smiling or shining",
-      "exampleSentences": [
-        {
-          "id": "gei5wmk4",
-          "corpus": "cantohok",
-          "line": "gei5wmk4"
-        }
-      ]
+      "word": "brightly"
     },
     {
       "id": "qabo1hsv",
-      "word": "radiantly",
-      "meaning": "in a bright, radiant way",
-      "note": "goes before the verb, typically for smiling or shining",
-      "exampleSentences": [
-        {
-          "id": "yj6fw7o3",
-          "corpus": "cantohok",
-          "line": "yj6fw7o3"
-        }
-      ]
+      "word": "radiantly"
     }
   ],
   "traditional": "燦爛咁",
   "jyutping": "caan3 laan6 gam2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, typically for smiling or shining",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "gei5wmk4",
+      "corpus": "cantohok",
+      "line": "gei5wmk4"
+    },
+    {
+      "id": "yj6fw7o3",
+      "corpus": "cantohok",
+      "line": "yj6fw7o3"
+    }
+  ]
 }

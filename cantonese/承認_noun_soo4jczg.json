@@ -1,31 +1,31 @@
 {
   "id": "soo4jczg",
   "partOfSpeech": "noun",
+  "meaning": "official acceptance of something as true or valid",
   "english": [
     {
       "id": "w3ts68gs",
-      "word": "recognition",
-      "meaning": "official acceptance of something as true or valid",
-      "exampleSentences": [
-        {
-          "id": "3muos881",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37603520"
-        },
-        {
-          "id": "8s0nlb8a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040893"
-        },
-        {
-          "id": "93l4st3h",
-          "corpus": "cantohok",
-          "line": "93l4st3h"
-        }
-      ]
+      "word": "recognition"
     }
   ],
   "traditional": "承認",
   "jyutping": "sing4 jing6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3muos881",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37603520"
+    },
+    {
+      "id": "8s0nlb8a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040893"
+    },
+    {
+      "id": "93l4st3h",
+      "corpus": "cantohok",
+      "line": "93l4st3h"
+    }
+  ]
 }

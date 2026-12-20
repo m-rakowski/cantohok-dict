@@ -1,32 +1,32 @@
 {
   "id": "7m9x1j09",
   "partOfSpeech": "phrase",
+  "meaning": "the 24th day of the month",
   "english": [
     {
       "id": "2o4f1dyi",
-      "word": "the 24th",
-      "meaning": "the 24th day of the month",
-      "note": "[廿 jaa6](lxe3wnmg) is the short spoken way to say \"twenty-\" in numbers like this. In a full date, the month comes before the day.",
-      "exampleSentences": [
-        {
-          "id": "2i40yahv",
-          "corpus": "hkcancor",
-          "line": "30e5e7c6f5c98b51"
-        },
-        {
-          "id": "fxgdxvki",
-          "corpus": "hkcancor",
-          "line": "1421032e66074da2"
-        },
-        {
-          "id": "nzk4ugw8",
-          "corpus": "hkcancor",
-          "line": "bbbdc6670cf1c1e7"
-        }
-      ]
+      "word": "the 24th"
     }
   ],
   "traditional": "廿四號",
   "jyutping": "jaa6 sei3 hou6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "[廿 jaa6](lxe3wnmg) is the short spoken way to say \"twenty-\" in numbers like this. In a full date, the month comes before the day.",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "2i40yahv",
+      "corpus": "hkcancor",
+      "line": "30e5e7c6f5c98b51"
+    },
+    {
+      "id": "fxgdxvki",
+      "corpus": "hkcancor",
+      "line": "1421032e66074da2"
+    },
+    {
+      "id": "nzk4ugw8",
+      "corpus": "hkcancor",
+      "line": "bbbdc6670cf1c1e7"
+    }
+  ]
 }

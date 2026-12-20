@@ -1,58 +1,50 @@
 {
   "id": "68177sff",
   "partOfSpeech": "adj",
+  "meaning": "honest and open about what you think or feel",
   "english": [
     {
       "id": "hy2ojbk0",
-      "word": "frank",
-      "meaning": "honest and open about what you think or feel",
-      "note": "[坦白講 taan2 baak6 gong2](gl59cdeu) means \"frankly, to be honest\"",
-      "exampleSentences": [
-        {
-          "id": "u550u1zr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156309"
-        },
-        {
-          "id": "wrvo1zu9",
-          "corpus": "cantohok",
-          "line": "wrvo1zu9"
-        },
-        {
-          "id": "q5v7h5k4",
-          "corpus": "cantohok",
-          "line": "uwdvwp47"
-        }
-      ]
+      "word": "frank"
     },
     {
       "id": "il337g9l",
-      "word": "candid",
-      "meaning": "honest and open about what you think or feel",
-      "note": "[坦白講 taan2 baak6 gong2](gl59cdeu) means \"frankly, to be honest\"",
-      "exampleSentences": [
-        {
-          "id": "erzp2pmz",
-          "corpus": "cantohok",
-          "line": "erzp2pmz"
-        }
-      ]
+      "word": "candid"
     },
     {
       "id": "0frjjj5b",
-      "word": "straightforward",
-      "meaning": "honest and open about what you think or feel",
-      "note": "[坦白講 taan2 baak6 gong2](gl59cdeu) means \"frankly, to be honest\"",
-      "exampleSentences": [
-        {
-          "id": "dh8mttkg",
-          "corpus": "cantohok",
-          "line": "dh8mttkg"
-        }
-      ]
+      "word": "straightforward"
     }
   ],
   "traditional": "坦白",
   "jyutping": "taan2 baak6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "[坦白講 taan2 baak6 gong2](gl59cdeu) means \"frankly, to be honest\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "u550u1zr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156309"
+    },
+    {
+      "id": "wrvo1zu9",
+      "corpus": "cantohok",
+      "line": "wrvo1zu9"
+    },
+    {
+      "id": "q5v7h5k4",
+      "corpus": "cantohok",
+      "line": "uwdvwp47"
+    },
+    {
+      "id": "erzp2pmz",
+      "corpus": "cantohok",
+      "line": "erzp2pmz"
+    },
+    {
+      "id": "dh8mttkg",
+      "corpus": "cantohok",
+      "line": "dh8mttkg"
+    }
+  ]
 }

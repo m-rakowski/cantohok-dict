@@ -1,65 +1,54 @@
 {
   "id": "rfmjn2x0",
   "partOfSpeech": "verb",
+  "meaning": "support with money",
   "english": [
     {
       "id": "2r8k03f8",
-      "word": "subsidize",
-      "meaning": "support with money",
-      "note": "eg. 個計劃係邊個資助㗎 go3 gai3 waak6 hai6 bin1 go3 zi1 zo6 gaa3 \"who's funding the project?\"",
-      "exampleSentences": [
-        {
-          "id": "6w1yxkqk",
-          "corpus": "cantohok",
-          "line": "6w1yxkqk"
-        }
-      ]
+      "word": "subsidize"
     },
     {
       "id": "suikrtvc",
-      "word": "fund",
-      "meaning": "support with money",
-      "note": "eg. 個計劃係邊個資助㗎 go3 gai3 waak6 hai6 bin1 go3 zi1 zo6 gaa3 \"who's funding the project?\"",
-      "exampleSentences": [
-        {
-          "id": "cs1sfi6v",
-          "corpus": "tatoeba",
-          "line": "6120134"
-        },
-        {
-          "id": "usxj3ixm",
-          "corpus": "cantohok",
-          "line": "usxj3ixm"
-        },
-        {
-          "id": "gol189ql",
-          "corpus": "cantohok",
-          "line": "w83plfyj"
-        }
-      ]
+      "word": "fund"
     },
     {
       "id": "cki6r9tn",
-      "word": "finance",
-      "meaning": "support with money",
-      "note": "eg. 個計劃係邊個資助㗎 go3 gai3 waak6 hai6 bin1 go3 zi1 zo6 gaa3 \"who's funding the project?\"",
-      "exampleSentences": []
+      "word": "finance"
     },
     {
       "id": "wcev83hu",
-      "word": "financially support",
-      "meaning": "support with money",
-      "note": "eg. 個計劃係邊個資助㗎 go3 gai3 waak6 hai6 bin1 go3 zi1 zo6 gaa3 \"who's funding the project?\"",
-      "exampleSentences": [
-        {
-          "id": "cdsghgp9",
-          "corpus": "cantohok",
-          "line": "cdsghgp9"
-        }
-      ]
+      "word": "financially support"
     }
   ],
   "traditional": "資助",
   "jyutping": "zi1 zo6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 個計劃係邊個資助㗎 go3 gai3 waak6 hai6 bin1 go3 zi1 zo6 gaa3 \"who's funding the project?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6w1yxkqk",
+      "corpus": "cantohok",
+      "line": "6w1yxkqk"
+    },
+    {
+      "id": "cs1sfi6v",
+      "corpus": "tatoeba",
+      "line": "6120134"
+    },
+    {
+      "id": "usxj3ixm",
+      "corpus": "cantohok",
+      "line": "usxj3ixm"
+    },
+    {
+      "id": "gol189ql",
+      "corpus": "cantohok",
+      "line": "w83plfyj"
+    },
+    {
+      "id": "cdsghgp9",
+      "corpus": "cantohok",
+      "line": "cdsghgp9"
+    }
+  ]
 }

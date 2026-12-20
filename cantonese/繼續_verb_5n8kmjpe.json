@@ -1,67 +1,60 @@
 {
   "id": "5n8kmjpe",
   "partOfSpeech": "verb",
+  "meaning": "carry on, or start again after a pause",
   "english": [
     {
       "id": "yo377fd6",
-      "word": "continue",
-      "meaning": "carry on, or start again after a pause",
-      "note": "can go right before another verb, for \"carry on doing\" something",
-      "exampleSentences": [
-        {
-          "id": "pi1jkbv9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990303"
-        },
-        {
-          "id": "eg03b09c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39289771"
-        },
-        {
-          "id": "ateob2f9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057114"
-        },
-        {
-          "id": "ydk9wsm3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040304"
-        },
-        {
-          "id": "f6q5yd1s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40844013"
-        },
-        {
-          "id": "yr7mdzv1",
-          "corpus": "cantohok",
-          "line": "yr7mdzv1"
-        }
-      ]
+      "word": "continue"
     },
     {
       "id": "1m6hr0ls",
-      "word": "proceed",
-      "meaning": "carry on, or start again after a pause",
-      "note": "can go right before another verb, for \"carry on doing\" something",
-      "exampleSentences": []
+      "word": "proceed"
     },
     {
       "id": "t2r1bti8",
-      "word": "resume",
-      "meaning": "carry on, or start again after a pause",
-      "note": "can go right before another verb, for \"carry on doing\" something",
-      "exampleSentences": [
-        {
-          "id": "zrntt7mg",
-          "corpus": "cantohok",
-          "line": "zrntt7mg"
-        }
-      ]
+      "word": "resume"
     }
   ],
   "traditional": "繼續",
   "jyutping": "gai3 zuk6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "can go right before another verb, for \"carry on doing\" something",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pi1jkbv9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990303"
+    },
+    {
+      "id": "eg03b09c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39289771"
+    },
+    {
+      "id": "ateob2f9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057114"
+    },
+    {
+      "id": "ydk9wsm3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040304"
+    },
+    {
+      "id": "f6q5yd1s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40844013"
+    },
+    {
+      "id": "yr7mdzv1",
+      "corpus": "cantohok",
+      "line": "yr7mdzv1"
+    },
+    {
+      "id": "zrntt7mg",
+      "corpus": "cantohok",
+      "line": "zrntt7mg"
+    }
+  ]
 }

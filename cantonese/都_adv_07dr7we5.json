@@ -1,55 +1,51 @@
 {
   "id": "07dr7we5",
   "partOfSpeech": "adv",
+  "meaning": "still, anyway, despite something",
   "english": [
     {
       "id": "uoa0tm56",
-      "word": "anyway",
-      "meaning": "still, anyway, despite something",
-      "note": "goes before the verb, after mentioning the thing that might have stopped it: 落雨我都去 lok6 jyu5 ngo5 dou1 heoi3 \"I'm still going even if it rains\"",
-      "exampleSentences": [
-        {
-          "id": "o10swi9f",
-          "corpus": "tatoeba",
-          "line": "389456"
-        },
-        {
-          "id": "1dh2kpkp",
-          "corpus": "tatoeba",
-          "line": "772435"
-        },
-        {
-          "id": "ez2vasge",
-          "corpus": "cantohok",
-          "line": "ez2vasge"
-        },
-        {
-          "id": "0hduvfgb",
-          "corpus": "cantohok",
-          "line": "zv1mvycw"
-        }
-      ]
+      "word": "anyway"
     },
     {
       "id": "rdtccc6f",
-      "word": "still",
-      "meaning": "still, anyway, despite something",
-      "note": "goes before the verb, after mentioning the thing that might have stopped it: 落雨我都去 lok6 jyu5 ngo5 dou1 heoi3 \"I'm still going even if it rains\"",
-      "exampleSentences": [
-        {
-          "id": "v1v8gush",
-          "corpus": "cantohok",
-          "line": "v1v8gush"
-        },
-        {
-          "id": "cr0395eh",
-          "corpus": "cantohok",
-          "line": "ktypamcb"
-        }
-      ]
+      "word": "still"
     }
   ],
   "traditional": "都",
   "jyutping": "dou1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, after mentioning the thing that might have stopped it: 落雨我都去 lok6 jyu5 ngo5 dou1 heoi3 \"I'm still going even if it rains\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "o10swi9f",
+      "corpus": "tatoeba",
+      "line": "389456"
+    },
+    {
+      "id": "1dh2kpkp",
+      "corpus": "tatoeba",
+      "line": "772435"
+    },
+    {
+      "id": "ez2vasge",
+      "corpus": "cantohok",
+      "line": "ez2vasge"
+    },
+    {
+      "id": "0hduvfgb",
+      "corpus": "cantohok",
+      "line": "zv1mvycw"
+    },
+    {
+      "id": "v1v8gush",
+      "corpus": "cantohok",
+      "line": "v1v8gush"
+    },
+    {
+      "id": "cr0395eh",
+      "corpus": "cantohok",
+      "line": "ktypamcb"
+    }
+  ]
 }

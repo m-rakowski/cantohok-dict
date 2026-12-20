@@ -1,82 +1,68 @@
 {
   "id": "r54em2dw",
   "partOfSpeech": "adv",
+  "meaning": "super, to a very high degree",
   "english": [
     {
       "id": "2x5dj3bv",
-      "word": "wildly",
-      "meaning": "super, to a very high degree",
-      "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
-      "exampleSentences": [
-        {
-          "id": "5ze7p6me",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40887720"
-        },
-        {
-          "id": "kdo9q1a4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957176"
-        }
-      ]
+      "word": "wildly"
     },
     {
       "id": "ourfnatv",
-      "word": "tremendously",
-      "meaning": "super, to a very high degree",
-      "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
-      "exampleSentences": [
-        {
-          "id": "wfarv5wh",
-          "corpus": "cantohok",
-          "line": "wfarv5wh"
-        }
-      ]
+      "word": "tremendously"
     },
     {
       "id": "3e6viow8",
-      "word": "extremely",
-      "meaning": "super, to a very high degree",
-      "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
-      "exampleSentences": [
-        {
-          "id": "mryrs3gc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38938848"
-        },
-        {
-          "id": "tsym8atj",
-          "corpus": "cantohok",
-          "line": "tsym8atj"
-        },
-        {
-          "id": "tt8yj6xd",
-          "corpus": "wiktionary",
-          "line": "013e771ea664"
-        },
-        {
-          "id": "ohui62yc",
-          "corpus": "wiktionary",
-          "line": "37f46d39af52"
-        }
-      ]
+      "word": "extremely"
     },
     {
       "id": "q8wb5dc0",
-      "word": "enormously",
-      "meaning": "super, to a very high degree",
-      "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
-      "exampleSentences": []
+      "word": "enormously"
     },
     {
       "id": "qu38bx2h",
-      "word": "immensely",
-      "meaning": "super, to a very high degree",
-      "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
-      "exampleSentences": []
+      "word": "immensely"
     }
   ],
   "traditional": "勁",
   "jyutping": "ging6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "casual and slangy. Goes before the word it strengthens: 勁煩 ging6 faan4 \"super annoying\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "5ze7p6me",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40887720"
+    },
+    {
+      "id": "kdo9q1a4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957176"
+    },
+    {
+      "id": "wfarv5wh",
+      "corpus": "cantohok",
+      "line": "wfarv5wh"
+    },
+    {
+      "id": "mryrs3gc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38938848"
+    },
+    {
+      "id": "tsym8atj",
+      "corpus": "cantohok",
+      "line": "tsym8atj"
+    },
+    {
+      "id": "tt8yj6xd",
+      "corpus": "wiktionary",
+      "line": "013e771ea664"
+    },
+    {
+      "id": "ohui62yc",
+      "corpus": "wiktionary",
+      "line": "37f46d39af52"
+    }
+  ]
 }

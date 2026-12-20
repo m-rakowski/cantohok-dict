@@ -1,81 +1,75 @@
 {
   "id": "twr1zm1c",
   "partOfSpeech": "noun",
+  "meaning": "speech or talk given to an audience",
   "english": [
     {
       "id": "bjhxl3vd",
-      "word": "formal talk",
-      "meaning": "speech or talk given to an audience",
-      "note": "\"give a speech\" is [做演講 zou6 jin2 gong2](p00c5mbo). A speech contest is 演講比賽 jin2 gong2 bei2 coi3",
-      "exampleSentences": []
+      "word": "formal talk"
     },
     {
       "id": "80dxnzq9",
-      "word": "presentation",
-      "meaning": "speech or talk given to an audience",
-      "note": "\"give a speech\" is [做演講 zou6 jin2 gong2](p00c5mbo). A speech contest is 演講比賽 jin2 gong2 bei2 coi3",
-      "exampleSentences": []
+      "word": "presentation"
     },
     {
       "id": "5davldns",
-      "word": "talk",
-      "meaning": "speech or talk given to an audience",
-      "note": "\"give a speech\" is [做演講 zou6 jin2 gong2](p00c5mbo). A speech contest is 演講比賽 jin2 gong2 bei2 coi3",
-      "exampleSentences": [
-        {
-          "id": "zde93jpr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212247"
-        },
-        {
-          "id": "89as66mb",
-          "corpus": "cantohok",
-          "line": "uwwonmju"
-        },
-        {
-          "id": "t7mklqql",
-          "corpus": "cantohok",
-          "line": "eelede1u"
-        },
-        {
-          "id": "ireyqerq",
-          "corpus": "cantohok",
-          "line": "ireyqerq"
-        },
-        {
-          "id": "h6aqse7n",
-          "corpus": "cantohok",
-          "line": "h6aqse7n"
-        },
-        {
-          "id": "5hm1jn9a",
-          "corpus": "tatoeba",
-          "line": "386296"
-        },
-        {
-          "id": "b54lw6q0",
-          "corpus": "cantohok",
-          "line": "zwvedc0r"
-        },
-        {
-          "id": "2c9bhsk2",
-          "corpus": "cantohok",
-          "line": "vj4lyn9j"
-        },
-        {
-          "id": "ccag3349",
-          "corpus": "cantohok",
-          "line": "3s9qr60h"
-        },
-        {
-          "id": "2ihd4yzz",
-          "corpus": "cantohok",
-          "line": "neilx3m9"
-        }
-      ]
+      "word": "talk"
     }
   ],
   "traditional": "演講",
   "jyutping": "jin2 gong2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"give a speech\" is [做演講 zou6 jin2 gong2](p00c5mbo). A speech contest is 演講比賽 jin2 gong2 bei2 coi3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zde93jpr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212247"
+    },
+    {
+      "id": "89as66mb",
+      "corpus": "cantohok",
+      "line": "uwwonmju"
+    },
+    {
+      "id": "t7mklqql",
+      "corpus": "cantohok",
+      "line": "eelede1u"
+    },
+    {
+      "id": "ireyqerq",
+      "corpus": "cantohok",
+      "line": "ireyqerq"
+    },
+    {
+      "id": "h6aqse7n",
+      "corpus": "cantohok",
+      "line": "h6aqse7n"
+    },
+    {
+      "id": "5hm1jn9a",
+      "corpus": "tatoeba",
+      "line": "386296"
+    },
+    {
+      "id": "b54lw6q0",
+      "corpus": "cantohok",
+      "line": "zwvedc0r"
+    },
+    {
+      "id": "2c9bhsk2",
+      "corpus": "cantohok",
+      "line": "vj4lyn9j"
+    },
+    {
+      "id": "ccag3349",
+      "corpus": "cantohok",
+      "line": "3s9qr60h"
+    },
+    {
+      "id": "2ihd4yzz",
+      "corpus": "cantohok",
+      "line": "neilx3m9"
+    }
+  ]
 }

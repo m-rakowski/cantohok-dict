@@ -1,68 +1,60 @@
 {
   "id": "wv7qax3f",
   "partOfSpeech": "noun",
+  "meaning": "help given to someone",
   "english": [
     {
       "id": "r10wp1cx",
-      "word": "help",
-      "meaning": "help given to someone",
-      "note": "also a verb, \"lend a hand\": 唔該幫幫手 m4 goi1 bong1 bong1 sau2 \"please give me a hand\". The same word can mean a helper or assistant",
-      "exampleSentences": [
-        {
-          "id": "i0w9ncnt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263479"
-        },
-        {
-          "id": "qnt4fi31",
-          "corpus": "tatoeba",
-          "line": "5360855"
-        },
-        {
-          "id": "3ruzmdy2",
-          "corpus": "cantohok",
-          "line": "3ruzmdy2"
-        },
-        {
-          "id": "q80m6qfm",
-          "corpus": "cantohok",
-          "line": "p0ccib8l"
-        },
-        {
-          "id": "6jaair0q",
-          "corpus": "tatoeba",
-          "line": "403773"
-        }
-      ]
+      "word": "help"
     },
     {
       "id": "zauq96bx",
-      "word": "assistance",
-      "meaning": "help given to someone",
-      "note": "also a verb, \"lend a hand\": 唔該幫幫手 m4 goi1 bong1 bong1 sau2 \"please give me a hand\". The same word can mean a helper or assistant",
-      "exampleSentences": [
-        {
-          "id": "57trfa9y",
-          "corpus": "cantohok",
-          "line": "57trfa9y"
-        }
-      ]
+      "word": "assistance"
     },
     {
       "id": "qzooanio",
-      "word": "aid",
-      "meaning": "help given to someone",
-      "note": "also a verb, \"lend a hand\": 唔該幫幫手 m4 goi1 bong1 bong1 sau2 \"please give me a hand\". The same word can mean a helper or assistant",
-      "exampleSentences": [
-        {
-          "id": "mphvvlml",
-          "corpus": "cantohok",
-          "line": "mphvvlml"
-        }
-      ]
+      "word": "aid"
     }
   ],
   "traditional": "幫手",
   "jyutping": "bong1 sau2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also a verb, \"lend a hand\": 唔該幫幫手 m4 goi1 bong1 bong1 sau2 \"please give me a hand\". The same word can mean a helper or assistant",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "i0w9ncnt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263479"
+    },
+    {
+      "id": "qnt4fi31",
+      "corpus": "tatoeba",
+      "line": "5360855"
+    },
+    {
+      "id": "3ruzmdy2",
+      "corpus": "cantohok",
+      "line": "3ruzmdy2"
+    },
+    {
+      "id": "q80m6qfm",
+      "corpus": "cantohok",
+      "line": "p0ccib8l"
+    },
+    {
+      "id": "6jaair0q",
+      "corpus": "tatoeba",
+      "line": "403773"
+    },
+    {
+      "id": "57trfa9y",
+      "corpus": "cantohok",
+      "line": "57trfa9y"
+    },
+    {
+      "id": "mphvvlml",
+      "corpus": "cantohok",
+      "line": "mphvvlml"
+    }
+  ]
 }

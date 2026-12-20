@@ -1,42 +1,42 @@
 {
   "id": "ruevgg5a",
   "partOfSpeech": "prep",
+  "meaning": "approximately, with a number or amount",
   "english": [
     {
       "id": "5xjcbip4",
-      "word": "about",
-      "meaning": "approximately, with a number or amount",
-      "note": "goes before the number or amount. 左右 zo2 jau6 also means \"about\" but goes after it",
-      "exampleSentences": [
-        {
-          "id": "lnwykojg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38957418"
-        },
-        {
-          "id": "st9iq29c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071522"
-        },
-        {
-          "id": "fk7ltiu1",
-          "corpus": "cantohok",
-          "line": "fk7ltiu1"
-        },
-        {
-          "id": "kcqgpapb",
-          "corpus": "cantohok",
-          "line": "sxngshou"
-        },
-        {
-          "id": "irbq15kg",
-          "corpus": "cantohok",
-          "line": "b2rvevam"
-        }
-      ]
+      "word": "about"
     }
   ],
   "traditional": "大概",
   "jyutping": "daai6 koi3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the number or amount. 左右 zo2 jau6 also means \"about\" but goes after it",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "lnwykojg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38957418"
+    },
+    {
+      "id": "st9iq29c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071522"
+    },
+    {
+      "id": "fk7ltiu1",
+      "corpus": "cantohok",
+      "line": "fk7ltiu1"
+    },
+    {
+      "id": "kcqgpapb",
+      "corpus": "cantohok",
+      "line": "sxngshou"
+    },
+    {
+      "id": "irbq15kg",
+      "corpus": "cantohok",
+      "line": "b2rvevam"
+    }
+  ]
 }

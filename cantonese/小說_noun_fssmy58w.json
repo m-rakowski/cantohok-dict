@@ -1,60 +1,56 @@
 {
   "id": "fssmy58w",
   "partOfSpeech": "noun",
+  "meaning": "a novel; story writing as a type of literature",
   "english": [
     {
       "id": "1gb5sp51",
-      "word": "novel",
-      "meaning": "a novel; story writing as a type of literature",
-      "note": "a novel is counted with [本 bun2](fc97k429) and you 睇 tai2 it: 我睇緊本小說 ngo5 tai2 gan2 bun2 siu2 syut3 \"I'm reading a novel\"",
-      "exampleSentences": [
-        {
-          "id": "k0ftvlrk",
-          "corpus": "tatoeba",
-          "line": "784411"
-        },
-        {
-          "id": "quv7na5i",
-          "corpus": "cantohok",
-          "line": "quv7na5i"
-        },
-        {
-          "id": "9skztg04",
-          "corpus": "cantohok",
-          "line": "ni65bt95"
-        },
-        {
-          "id": "y34d3dkm",
-          "corpus": "cantohok",
-          "line": "dmojirms"
-        }
-      ]
+      "word": "novel"
     },
     {
       "id": "0l1dilte",
-      "word": "fiction",
-      "meaning": "a novel; story writing as a type of literature",
-      "note": "a novel is counted with [本 bun2](fc97k429) and you 睇 tai2 it: 我睇緊本小說 ngo5 tai2 gan2 bun2 siu2 syut3 \"I'm reading a novel\"",
-      "exampleSentences": [
-        {
-          "id": "qtv6mvko",
-          "corpus": "cantohok",
-          "line": "qtv6mvko"
-        },
-        {
-          "id": "3dvclone",
-          "corpus": "cantohok",
-          "line": "86rg56uq"
-        },
-        {
-          "id": "mks7j80n",
-          "corpus": "cantohok",
-          "line": "v4fk02hs"
-        }
-      ]
+      "word": "fiction"
     }
   ],
   "traditional": "小說",
   "jyutping": "siu2 syut3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a novel is counted with [本 bun2](fc97k429) and you 睇 tai2 it: 我睇緊本小說 ngo5 tai2 gan2 bun2 siu2 syut3 \"I'm reading a novel\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "k0ftvlrk",
+      "corpus": "tatoeba",
+      "line": "784411"
+    },
+    {
+      "id": "quv7na5i",
+      "corpus": "cantohok",
+      "line": "quv7na5i"
+    },
+    {
+      "id": "9skztg04",
+      "corpus": "cantohok",
+      "line": "ni65bt95"
+    },
+    {
+      "id": "y34d3dkm",
+      "corpus": "cantohok",
+      "line": "dmojirms"
+    },
+    {
+      "id": "qtv6mvko",
+      "corpus": "cantohok",
+      "line": "qtv6mvko"
+    },
+    {
+      "id": "3dvclone",
+      "corpus": "cantohok",
+      "line": "86rg56uq"
+    },
+    {
+      "id": "mks7j80n",
+      "corpus": "cantohok",
+      "line": "v4fk02hs"
+    }
+  ]
 }

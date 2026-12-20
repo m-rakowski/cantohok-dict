@@ -1,45 +1,41 @@
 {
   "id": "xz87x82c",
   "partOfSpeech": "verb",
+  "meaning": "run into, meet by chance",
   "english": [
     {
       "id": "pyp2sj69",
-      "word": "encounter",
-      "meaning": "run into, meet by chance",
-      "note": "the person goes right after it: 我撞到佢 ngo5 zong6 dou2 keoi5 \"I ran into him\". Careful: for a planned meeting use 見面 gin3 min6",
-      "exampleSentences": [
-        {
-          "id": "9kfesp06",
-          "corpus": "cantohok",
-          "line": "9kfesp06"
-        }
-      ]
+      "word": "encounter"
     },
     {
       "id": "5ibgyogv",
-      "word": "meet",
-      "meaning": "run into, meet by chance",
-      "note": "the person goes right after it: 我撞到佢 ngo5 zong6 dou2 keoi5 \"I ran into him\". Careful: for a planned meeting use 見面 gin3 min6",
-      "exampleSentences": [
-        {
-          "id": "qz07qpmo",
-          "corpus": "tatoeba",
-          "line": "519874"
-        },
-        {
-          "id": "i6mvnhkt",
-          "corpus": "tatoeba",
-          "line": "423631"
-        },
-        {
-          "id": "axstpvzt",
-          "corpus": "cantohok",
-          "line": "b1wryg06"
-        }
-      ]
+      "word": "meet"
     }
   ],
   "traditional": "撞到",
   "jyutping": "zong6 dou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it: 我撞到佢 ngo5 zong6 dou2 keoi5 \"I ran into him\". Careful: for a planned meeting use 見面 gin3 min6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9kfesp06",
+      "corpus": "cantohok",
+      "line": "9kfesp06"
+    },
+    {
+      "id": "qz07qpmo",
+      "corpus": "tatoeba",
+      "line": "519874"
+    },
+    {
+      "id": "i6mvnhkt",
+      "corpus": "tatoeba",
+      "line": "423631"
+    },
+    {
+      "id": "axstpvzt",
+      "corpus": "cantohok",
+      "line": "b1wryg06"
+    }
+  ]
 }

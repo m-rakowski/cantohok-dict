@@ -1,37 +1,37 @@
 {
   "id": "qpzl8ob0",
   "partOfSpeech": "adj",
+  "meaning": "there in person, in attendance",
   "english": [
     {
       "id": "cvffwbf2",
-      "word": "present",
-      "meaning": "there in person, in attendance",
-      "note": "goes before the noun with 嘅: 在場嘅人 zoi6 coeng4 ge3 jan4 \"the people present\"",
-      "exampleSentences": [
-        {
-          "id": "gykp29yi",
-          "corpus": "cantohok",
-          "line": "gykp29yi"
-        },
-        {
-          "id": "ts216ma7",
-          "corpus": "tatoeba",
-          "line": "1985582"
-        },
-        {
-          "id": "2uvnkr16",
-          "corpus": "hambaanglaang",
-          "line": "00218#0023"
-        },
-        {
-          "id": "8kcy9wa8",
-          "corpus": "cantohok",
-          "line": "bs2iuh30"
-        }
-      ]
+      "word": "present"
     }
   ],
   "traditional": "在場",
   "jyutping": "zoi6 coeng4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the noun with 嘅: 在場嘅人 zoi6 coeng4 ge3 jan4 \"the people present\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gykp29yi",
+      "corpus": "cantohok",
+      "line": "gykp29yi"
+    },
+    {
+      "id": "ts216ma7",
+      "corpus": "tatoeba",
+      "line": "1985582"
+    },
+    {
+      "id": "2uvnkr16",
+      "corpus": "hambaanglaang",
+      "line": "00218#0023"
+    },
+    {
+      "id": "8kcy9wa8",
+      "corpus": "cantohok",
+      "line": "bs2iuh30"
+    }
+  ]
 }

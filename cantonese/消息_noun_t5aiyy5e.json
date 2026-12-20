@@ -1,65 +1,61 @@
 {
   "id": "t5aiyy5e",
   "partOfSpeech": "noun",
+  "meaning": "news or word about something",
   "english": [
     {
       "id": "j1744y7o",
-      "word": "news",
-      "meaning": "news or word about something",
-      "note": "for the news on TV or in the paper, use [新聞 san1 man4](zaw8u48k)",
-      "exampleSentences": [
-        {
-          "id": "oeq2g26l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32867279"
-        },
-        {
-          "id": "oj8ybv2j",
-          "corpus": "cantohok",
-          "line": "oj8ybv2j"
-        },
-        {
-          "id": "8j3cdzfg",
-          "corpus": "cantohok",
-          "line": "9l6jllay"
-        },
-        {
-          "id": "bcex8182",
-          "corpus": "cantohok",
-          "line": "fkb57enz"
-        },
-        {
-          "id": "jx645jha",
-          "corpus": "cantohok",
-          "line": "hh2yvpuf"
-        },
-        {
-          "id": "6n3ubp30",
-          "corpus": "cantohok",
-          "line": "k23k5zou"
-        },
-        {
-          "id": "5aryypty",
-          "corpus": "cantohok",
-          "line": "9jnbchu2"
-        }
-      ]
+      "word": "news"
     },
     {
       "id": "6q9gi8z6",
-      "word": "information",
-      "meaning": "news or word about something",
-      "note": "for the news on TV or in the paper, use [新聞 san1 man4](zaw8u48k)",
-      "exampleSentences": [
-        {
-          "id": "btqd9sr8",
-          "corpus": "cantohok",
-          "line": "btqd9sr8"
-        }
-      ]
+      "word": "information"
     }
   ],
   "traditional": "消息",
   "jyutping": "siu1 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for the news on TV or in the paper, use [新聞 san1 man4](zaw8u48k)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "oeq2g26l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32867279"
+    },
+    {
+      "id": "oj8ybv2j",
+      "corpus": "cantohok",
+      "line": "oj8ybv2j"
+    },
+    {
+      "id": "8j3cdzfg",
+      "corpus": "cantohok",
+      "line": "9l6jllay"
+    },
+    {
+      "id": "bcex8182",
+      "corpus": "cantohok",
+      "line": "fkb57enz"
+    },
+    {
+      "id": "jx645jha",
+      "corpus": "cantohok",
+      "line": "hh2yvpuf"
+    },
+    {
+      "id": "6n3ubp30",
+      "corpus": "cantohok",
+      "line": "k23k5zou"
+    },
+    {
+      "id": "5aryypty",
+      "corpus": "cantohok",
+      "line": "9jnbchu2"
+    },
+    {
+      "id": "btqd9sr8",
+      "corpus": "cantohok",
+      "line": "btqd9sr8"
+    }
+  ]
 }

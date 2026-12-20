@@ -1,48 +1,40 @@
 {
   "id": "fccb94zx",
   "partOfSpeech": "adj",
+  "meaning": "made by humans, not natural",
   "english": [
     {
       "id": "idvx2g1z",
-      "word": "artificial",
-      "meaning": "made by humans, not natural",
-      "note": "goes before the noun it describes",
-      "exampleSentences": [
-        {
-          "id": "16u3a31u",
-          "corpus": "cantohok",
-          "line": "16u3a31u"
-        }
-      ]
+      "word": "artificial"
     },
     {
       "id": "49rnzexn",
-      "word": "synthetic",
-      "meaning": "made by humans, not natural",
-      "note": "goes before the noun it describes",
-      "exampleSentences": [
-        {
-          "id": "9wx51fs8",
-          "corpus": "cantohok",
-          "line": "9wx51fs8"
-        }
-      ]
+      "word": "synthetic"
     },
     {
       "id": "uqlvrdmi",
-      "word": "man-made",
-      "meaning": "made by humans, not natural",
-      "note": "goes before the noun it describes",
-      "exampleSentences": [
-        {
-          "id": "49vhe6sy",
-          "corpus": "cantohok",
-          "line": "49vhe6sy"
-        }
-      ]
+      "word": "man-made"
     }
   ],
   "traditional": "人造",
   "jyutping": "jan4 zou6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun it describes",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "16u3a31u",
+      "corpus": "cantohok",
+      "line": "16u3a31u"
+    },
+    {
+      "id": "9wx51fs8",
+      "corpus": "cantohok",
+      "line": "9wx51fs8"
+    },
+    {
+      "id": "49vhe6sy",
+      "corpus": "cantohok",
+      "line": "49vhe6sy"
+    }
+  ]
 }

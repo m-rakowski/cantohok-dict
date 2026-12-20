@@ -1,44 +1,41 @@
 {
   "id": "ie4zquml",
   "partOfSpeech": "verb",
+  "meaning": "to go after a goal or ideal",
   "english": [
     {
       "id": "pfupajqi",
-      "word": "pursue",
-      "meaning": "to go after a goal or ideal",
-      "note": "for things like dreams or success. For physically chasing something, see: [追 zeoi1](7xrbito4)",
-      "exampleSentences": [
-        {
-          "id": "i0mh8p1r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32886529"
-        },
-        {
-          "id": "mivgg7en",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885083"
-        },
-        {
-          "id": "wcd5fox6",
-          "corpus": "cantohok",
-          "line": "wcd5fox6"
-        },
-        {
-          "id": "e43z3zjp",
-          "corpus": "cantohok",
-          "line": "knihbs3a"
-        }
-      ]
+      "word": "pursue"
     },
     {
       "id": "cww1ohjh",
-      "word": "strive for",
-      "meaning": "to go after a goal or ideal",
-      "note": "for things like dreams or success. For physically chasing something, see: [追 zeoi1](7xrbito4)",
-      "exampleSentences": []
+      "word": "strive for"
     }
   ],
   "traditional": "追求",
   "jyutping": "zeoi1 kau4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for things like dreams or success. For physically chasing something, see: [追 zeoi1](7xrbito4)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "i0mh8p1r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32886529"
+    },
+    {
+      "id": "mivgg7en",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885083"
+    },
+    {
+      "id": "wcd5fox6",
+      "corpus": "cantohok",
+      "line": "wcd5fox6"
+    },
+    {
+      "id": "e43z3zjp",
+      "corpus": "cantohok",
+      "line": "knihbs3a"
+    }
+  ]
 }

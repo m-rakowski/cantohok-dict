@@ -1,65 +1,61 @@
 {
   "id": "7qfafqg6",
   "partOfSpeech": "noun",
+  "meaning": "festival, a special day in the year",
   "english": [
     {
       "id": "snedh5ce",
-      "word": "festival",
-      "meaning": "festival, a special day in the year",
-      "note": "eg. Christmas: 聖誕節 sing3 daan3 zit3. Careful: for a holiday meaning time off or a vacation, see: [假期 gaa3 kei4](fhyuox3g)",
-      "exampleSentences": [
-        {
-          "id": "pgfrhfng",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32302184"
-        },
-        {
-          "id": "gmj8533k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887161"
-        },
-        {
-          "id": "m7h2r486",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40847064"
-        },
-        {
-          "id": "zg5i0ba6",
-          "corpus": "cantohok",
-          "line": "zg5i0ba6"
-        },
-        {
-          "id": "tw9fybmn",
-          "corpus": "cantohok",
-          "line": "tw9fybmn"
-        }
-      ]
+      "word": "festival"
     },
     {
       "id": "ydk2raug",
-      "word": "holiday",
-      "meaning": "festival, a special day in the year",
-      "note": "eg. Christmas: 聖誕節 sing3 daan3 zit3. Careful: for a holiday meaning time off or a vacation, see: [假期 gaa3 kei4](fhyuox3g)",
-      "exampleSentences": [
-        {
-          "id": "8de3lca8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40970903"
-        },
-        {
-          "id": "5di2f93e",
-          "corpus": "tatoeba",
-          "line": "5763176"
-        },
-        {
-          "id": "xy6phyv4",
-          "corpus": "cantohok",
-          "line": "xy6phyv4"
-        }
-      ]
+      "word": "holiday"
     }
   ],
   "traditional": "節日",
   "jyutping": "zit3 jat6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. Christmas: 聖誕節 sing3 daan3 zit3. Careful: for a holiday meaning time off or a vacation, see: [假期 gaa3 kei4](fhyuox3g)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pgfrhfng",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32302184"
+    },
+    {
+      "id": "gmj8533k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887161"
+    },
+    {
+      "id": "m7h2r486",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40847064"
+    },
+    {
+      "id": "zg5i0ba6",
+      "corpus": "cantohok",
+      "line": "zg5i0ba6"
+    },
+    {
+      "id": "tw9fybmn",
+      "corpus": "cantohok",
+      "line": "tw9fybmn"
+    },
+    {
+      "id": "8de3lca8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40970903"
+    },
+    {
+      "id": "5di2f93e",
+      "corpus": "tatoeba",
+      "line": "5763176"
+    },
+    {
+      "id": "xy6phyv4",
+      "corpus": "cantohok",
+      "line": "xy6phyv4"
+    }
+  ]
 }

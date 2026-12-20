@@ -1,26 +1,26 @@
 {
   "id": "cjujbn8v",
   "partOfSpeech": "noun",
+  "meaning": "earlier case used as an example or guide",
   "english": [
     {
       "id": "4yjzpwso",
-      "word": "precedent",
-      "meaning": "earlier case used as an example or guide",
-      "exampleSentences": [
-        {
-          "id": "wdn51k0i",
-          "corpus": "hkcancor",
-          "line": "84b248dd4062a5fd"
-        },
-        {
-          "id": "ysdwwfzb",
-          "corpus": "cantohok",
-          "line": "806exsis"
-        }
-      ]
+      "word": "precedent"
     }
   ],
   "traditional": "案例",
   "jyutping": "on3 lai6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wdn51k0i",
+      "corpus": "hkcancor",
+      "line": "84b248dd4062a5fd"
+    },
+    {
+      "id": "ysdwwfzb",
+      "corpus": "cantohok",
+      "line": "806exsis"
+    }
+  ]
 }

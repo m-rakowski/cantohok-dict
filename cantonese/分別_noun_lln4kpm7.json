@@ -1,75 +1,71 @@
 {
   "id": "lln4kpm7",
   "partOfSpeech": "noun",
+  "meaning": "what makes things differ",
   "english": [
     {
       "id": "szp3w1z8",
-      "word": "difference",
-      "meaning": "what makes things differ",
-      "note": "eg. 有咩分別 jau5 me1 fan1 bit6 \"what's the difference?\", 冇分別 mou5 fan1 bit6 \"there's no difference\"",
-      "exampleSentences": [
-        {
-          "id": "xq1kjvnk",
-          "corpus": "tatoeba",
-          "line": "7045412"
-        },
-        {
-          "id": "byhwm5ju",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907488"
-        },
-        {
-          "id": "9l3nxp6m",
-          "corpus": "hkcancor",
-          "line": "af095801e5e408c0"
-        },
-        {
-          "id": "8cvr5nro",
-          "corpus": "hkcancor",
-          "line": "03bfc7fa547a8544"
-        },
-        {
-          "id": "8bee5ktl",
-          "corpus": "cantohok",
-          "line": "8bee5ktl"
-        },
-        {
-          "id": "zmlzt9vk",
-          "corpus": "tatoeba",
-          "line": "402504"
-        },
-        {
-          "id": "y8mhlui3",
-          "corpus": "cantohok",
-          "line": "ib8bsyub"
-        },
-        {
-          "id": "yz4x27ng",
-          "corpus": "tatoeba",
-          "line": "433688"
-        },
-        {
-          "id": "zvjovp2k",
-          "corpus": "tatoeba",
-          "line": "780356"
-        }
-      ]
+      "word": "difference"
     },
     {
       "id": "fdkgvgin",
-      "word": "distinction",
-      "meaning": "what makes things differ",
-      "note": "eg. 有咩分別 jau5 me1 fan1 bit6 \"what's the difference?\", 冇分別 mou5 fan1 bit6 \"there's no difference\"",
-      "exampleSentences": [
-        {
-          "id": "9yy3btim",
-          "corpus": "cantohok",
-          "line": "9yy3btim"
-        }
-      ]
+      "word": "distinction"
     }
   ],
   "traditional": "分別",
   "jyutping": "fan1 bit6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 有咩分別 jau5 me1 fan1 bit6 \"what's the difference?\", 冇分別 mou5 fan1 bit6 \"there's no difference\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xq1kjvnk",
+      "corpus": "tatoeba",
+      "line": "7045412"
+    },
+    {
+      "id": "byhwm5ju",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907488"
+    },
+    {
+      "id": "9l3nxp6m",
+      "corpus": "hkcancor",
+      "line": "af095801e5e408c0"
+    },
+    {
+      "id": "8cvr5nro",
+      "corpus": "hkcancor",
+      "line": "03bfc7fa547a8544"
+    },
+    {
+      "id": "8bee5ktl",
+      "corpus": "cantohok",
+      "line": "8bee5ktl"
+    },
+    {
+      "id": "zmlzt9vk",
+      "corpus": "tatoeba",
+      "line": "402504"
+    },
+    {
+      "id": "y8mhlui3",
+      "corpus": "cantohok",
+      "line": "ib8bsyub"
+    },
+    {
+      "id": "yz4x27ng",
+      "corpus": "tatoeba",
+      "line": "433688"
+    },
+    {
+      "id": "zvjovp2k",
+      "corpus": "tatoeba",
+      "line": "780356"
+    },
+    {
+      "id": "9yy3btim",
+      "corpus": "cantohok",
+      "line": "9yy3btim"
+    }
+  ]
 }

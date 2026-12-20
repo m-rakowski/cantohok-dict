@@ -1,32 +1,32 @@
 {
   "id": "2lm2xha3",
   "partOfSpeech": "verb",
+  "meaning": "to let go of someone or something held",
   "english": [
     {
       "id": "1dmjkz8w",
-      "word": "release",
-      "meaning": "to let go of someone or something held",
-      "note": "who or what you let go of goes right after: 放開佢 fong3 hoi1 keoi5 \"let go of him\"",
-      "exampleSentences": [
-        {
-          "id": "mekj4ncl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31842228"
-        },
-        {
-          "id": "wudxzyiu",
-          "corpus": "cantohok",
-          "line": "wudxzyiu"
-        },
-        {
-          "id": "rliemron",
-          "corpus": "tatoeba",
-          "line": "5735127"
-        }
-      ]
+      "word": "release"
     }
   ],
   "traditional": "放開",
   "jyutping": "fong3 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "who or what you let go of goes right after: 放開佢 fong3 hoi1 keoi5 \"let go of him\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mekj4ncl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31842228"
+    },
+    {
+      "id": "wudxzyiu",
+      "corpus": "cantohok",
+      "line": "wudxzyiu"
+    },
+    {
+      "id": "rliemron",
+      "corpus": "tatoeba",
+      "line": "5735127"
+    }
+  ]
 }

@@ -136,21 +136,17 @@ test('a pointer to a missing line resolves to nothing, and the page names it', (
     traditional: '過',
     partOfSpeech: 'verb',
     jyutping: 'gwo3',
-    english: [
-      {
-        word: 'had',
-        meaning: 'past perfect auxiliary',
-        exampleSentences: [
-          { id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' },
-          { id: 'aaaaaaa4', corpus: 'tatoeba', line: '1' },
-        ],
-      },
+    meaning: 'past perfect auxiliary',
+    english: [{ word: 'had' }],
+    exampleSentences: [
+      { id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' },
+      { id: 'aaaaaaa4', corpus: 'tatoeba', line: '1' },
     ],
   }
   const { page: resolved, missing } = resolvePage(page, index())
   assert.deepEqual(missing, [{ id: 'aaaaaaa4', corpus: 'tatoeba', line: '1' }])
   assert.deepEqual(
-    resolved.english[0]!.exampleSentences.map(s => s.id),
+    resolved.exampleSentences.map(s => s.id),
     ['dma35t3g'],
   )
 })
@@ -165,7 +161,9 @@ const pageWith = (sentences: unknown[]): PageFile =>
     traditional: '過',
     partOfSpeech: 'verb',
     jyutping: 'gwo3',
-    english: [{ word: 'had', meaning: 'past perfect auxiliary', exampleSentences: sentences }],
+    meaning: 'past perfect auxiliary',
+    english: [{ word: 'had' }],
+    exampleSentences: sentences,
   }) as PageFile
 
 const LUNA_SENTENCE = {
@@ -389,14 +387,7 @@ test('a page stored in a checkout reads back as written, its new sentence a line
   assert.deepEqual(stored, pageWith([{ id: 'nnnnnnn3', corpus: 'cantohok', line: 'nnnnnnn3' }]))
   assert.deepEqual(readPageFile(root, 'cantonese/過_verb_ppppppp9.json'), {
     ...written,
-    english: [
-      {
-        ...written.english[0]!,
-        exampleSentences: [
-          { ...written.english[0]!.exampleSentences[0]!, source: { by: 'contributor', line: 'nnnnnnn3' } },
-        ],
-      },
-    ],
+    exampleSentences: [{ ...written.exampleSentences[0]!, source: { by: 'contributor', line: 'nnnnnnn3' } }],
   })
   assert.deepEqual(checkCorpus(root), [])
 })

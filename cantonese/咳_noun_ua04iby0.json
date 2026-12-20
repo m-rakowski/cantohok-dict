@@ -1,42 +1,42 @@
 {
   "id": "ua04iby0",
   "partOfSpeech": "noun",
+  "meaning": "a cough",
   "english": [
     {
       "id": "37z3bmbs",
-      "word": "cough",
-      "meaning": "a cough",
-      "note": "cough syrup is [咳藥水 kat1 joek6 seoi2](me51bjud)",
-      "exampleSentences": [
-        {
-          "id": "n59h2ihh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955508"
-        },
-        {
-          "id": "64zvqc1f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945254"
-        },
-        {
-          "id": "krh79sgf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40836853"
-        },
-        {
-          "id": "ls3tv8v3",
-          "corpus": "cantohok",
-          "line": "ls3tv8v3"
-        },
-        {
-          "id": "bahqqym7",
-          "corpus": "cantohok",
-          "line": "kkniuns1"
-        }
-      ]
+      "word": "cough"
     }
   ],
   "traditional": "咳",
   "jyutping": "kat1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "cough syrup is [咳藥水 kat1 joek6 seoi2](me51bjud)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "n59h2ihh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955508"
+    },
+    {
+      "id": "64zvqc1f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945254"
+    },
+    {
+      "id": "krh79sgf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40836853"
+    },
+    {
+      "id": "ls3tv8v3",
+      "corpus": "cantohok",
+      "line": "ls3tv8v3"
+    },
+    {
+      "id": "bahqqym7",
+      "corpus": "cantohok",
+      "line": "kkniuns1"
+    }
+  ]
 }

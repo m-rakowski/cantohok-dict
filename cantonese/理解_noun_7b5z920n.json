@@ -1,53 +1,50 @@
 {
   "id": "7b5z920n",
   "partOfSpeech": "noun",
+  "meaning": "grasp of what something means",
   "english": [
     {
       "id": "pze8434l",
-      "word": "comprehension",
-      "meaning": "grasp of what something means",
-      "exampleSentences": [
-        {
-          "id": "hxkguv4l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890596"
-        },
-        {
-          "id": "dj5jdj64",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38958894"
-        },
-        {
-          "id": "po1el89q",
-          "corpus": "cantohok",
-          "line": "po1el89q"
-        }
-      ]
+      "word": "comprehension"
     },
     {
       "id": "3ozz4q2p",
-      "word": "understanding",
-      "meaning": "grasp of what something means",
-      "exampleSentences": [
-        {
-          "id": "00cbs0mc",
-          "corpus": "cantohok",
-          "line": "00cbs0mc"
-        },
-        {
-          "id": "r4fbnfth",
-          "corpus": "cantohok",
-          "line": "r4fbnfth"
-        },
-        {
-          "id": "hc7zlgkv",
-          "corpus": "cantohok",
-          "line": "hc7zlgkv"
-        }
-      ]
+      "word": "understanding"
     }
   ],
   "traditional": "理解",
   "jyutping": "lei5 gaai2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hxkguv4l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890596"
+    },
+    {
+      "id": "dj5jdj64",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38958894"
+    },
+    {
+      "id": "po1el89q",
+      "corpus": "cantohok",
+      "line": "po1el89q"
+    },
+    {
+      "id": "00cbs0mc",
+      "corpus": "cantohok",
+      "line": "00cbs0mc"
+    },
+    {
+      "id": "r4fbnfth",
+      "corpus": "cantohok",
+      "line": "r4fbnfth"
+    },
+    {
+      "id": "hc7zlgkv",
+      "corpus": "cantohok",
+      "line": "hc7zlgkv"
+    }
+  ]
 }

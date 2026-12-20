@@ -1,58 +1,50 @@
 {
   "id": "u4628vzb",
   "partOfSpeech": "noun",
+  "meaning": "trip in a vehicle, as time or distance",
   "english": [
     {
       "id": "qf0t164n",
-      "word": "drive",
-      "meaning": "trip in a vehicle, as time or distance",
-      "note": "about how long or how far the trip is. For the act of driving see: [揸車 zaa1 ce1](xlki36fc)",
-      "exampleSentences": [
-        {
-          "id": "qcxa2053",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40731021"
-        },
-        {
-          "id": "7m929wpl",
-          "corpus": "cantohok",
-          "line": "7m929wpl"
-        },
-        {
-          "id": "qbn7pnr3",
-          "corpus": "cantohok",
-          "line": "qbn7pnr3"
-        }
-      ]
+      "word": "drive"
     },
     {
       "id": "ve49v3uv",
-      "word": "ride",
-      "meaning": "trip in a vehicle, as time or distance",
-      "note": "about how long or how far the trip is. For the act of driving see: [揸車 zaa1 ce1](xlki36fc)",
-      "exampleSentences": [
-        {
-          "id": "c9lbrdtn",
-          "corpus": "cantohok",
-          "line": "c9lbrdtn"
-        }
-      ]
+      "word": "ride"
     },
     {
       "id": "hoz0fu46",
-      "word": "journey",
-      "meaning": "trip in a vehicle, as time or distance",
-      "note": "about how long or how far the trip is. For the act of driving see: [揸車 zaa1 ce1](xlki36fc)",
-      "exampleSentences": [
-        {
-          "id": "ityivp66",
-          "corpus": "cantohok",
-          "line": "ityivp66"
-        }
-      ]
+      "word": "journey"
     }
   ],
   "traditional": "車程",
   "jyutping": "ce1 cing4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "about how long or how far the trip is. For the act of driving see: [揸車 zaa1 ce1](xlki36fc)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qcxa2053",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40731021"
+    },
+    {
+      "id": "7m929wpl",
+      "corpus": "cantohok",
+      "line": "7m929wpl"
+    },
+    {
+      "id": "qbn7pnr3",
+      "corpus": "cantohok",
+      "line": "qbn7pnr3"
+    },
+    {
+      "id": "c9lbrdtn",
+      "corpus": "cantohok",
+      "line": "c9lbrdtn"
+    },
+    {
+      "id": "ityivp66",
+      "corpus": "cantohok",
+      "line": "ityivp66"
+    }
+  ]
 }

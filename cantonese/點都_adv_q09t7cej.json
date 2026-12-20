@@ -1,60 +1,56 @@
 {
   "id": "q09t7cej",
   "partOfSpeech": "adv",
+  "meaning": "no matter what; one way or another",
   "english": [
     {
       "id": "k6yw7ahg",
-      "word": "somehow",
-      "meaning": "no matter what; one way or another",
-      "note": "goes before the verb: 我點都要去 ngo5 dim2 dou1 jiu3 heoi3 \"I'm going no matter what\". With 唔 m4 it means \"no way\": 我點都唔去 ngo5 dim2 dou1 m4 heoi3 \"there's no way I'm going\"",
-      "exampleSentences": [
-        {
-          "id": "zctmd8yo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31939617"
-        },
-        {
-          "id": "q4qp6plr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39924121"
-        },
-        {
-          "id": "9dxl2tae",
-          "corpus": "cantohok",
-          "line": "9dxl2tae"
-        },
-        {
-          "id": "1p1xfym4",
-          "corpus": "cantohok",
-          "line": "mhwgc7vg"
-        }
-      ]
+      "word": "somehow"
     },
     {
       "id": "n8d44xky",
-      "word": "regardless",
-      "meaning": "no matter what; one way or another",
-      "note": "goes before the verb: 我點都要去 ngo5 dim2 dou1 jiu3 heoi3 \"I'm going no matter what\". With 唔 m4 it means \"no way\": 我點都唔去 ngo5 dim2 dou1 m4 heoi3 \"there's no way I'm going\"",
-      "exampleSentences": [
-        {
-          "id": "acbi47q5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449272"
-        },
-        {
-          "id": "jimjrnb0",
-          "corpus": "cantohok",
-          "line": "jimjrnb0"
-        },
-        {
-          "id": "fp8jpzw7",
-          "corpus": "tatoeba",
-          "line": "523946"
-        }
-      ]
+      "word": "regardless"
     }
   ],
   "traditional": "點都",
   "jyutping": "dim2 dou1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 我點都要去 ngo5 dim2 dou1 jiu3 heoi3 \"I'm going no matter what\". With 唔 m4 it means \"no way\": 我點都唔去 ngo5 dim2 dou1 m4 heoi3 \"there's no way I'm going\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "zctmd8yo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31939617"
+    },
+    {
+      "id": "q4qp6plr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39924121"
+    },
+    {
+      "id": "9dxl2tae",
+      "corpus": "cantohok",
+      "line": "9dxl2tae"
+    },
+    {
+      "id": "1p1xfym4",
+      "corpus": "cantohok",
+      "line": "mhwgc7vg"
+    },
+    {
+      "id": "acbi47q5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449272"
+    },
+    {
+      "id": "jimjrnb0",
+      "corpus": "cantohok",
+      "line": "jimjrnb0"
+    },
+    {
+      "id": "fp8jpzw7",
+      "corpus": "tatoeba",
+      "line": "523946"
+    }
+  ]
 }

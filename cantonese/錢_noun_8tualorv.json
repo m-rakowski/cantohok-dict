@@ -1,76 +1,72 @@
 {
   "id": "8tualorv",
   "partOfSpeech": "noun",
+  "meaning": "means of exchange",
   "english": [
     {
       "id": "u07oub8z",
-      "word": "money",
-      "meaning": "means of exchange",
-      "note": "eg. 幾多錢 gei2 do1 cin2 \"how much?\", [冇錢 mou5 cin2](xvicjdd0) \"no money\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "bz8kyir9",
-          "corpus": "tatoeba",
-          "line": "403765"
-        },
-        {
-          "id": "bnygdn6d",
-          "corpus": "tatoeba",
-          "line": "1363609"
-        },
-        {
-          "id": "oyflod6n",
-          "corpus": "tatoeba",
-          "line": "5797621"
-        },
-        {
-          "id": "a2os8nqw",
-          "corpus": "tatoeba",
-          "line": "616306"
-        },
-        {
-          "id": "tkqfpf0f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38958887"
-        },
-        {
-          "id": "e2vwb9ku",
-          "corpus": "tatoeba",
-          "line": "457692"
-        },
-        {
-          "id": "7r7won5n",
-          "corpus": "hkcancor",
-          "line": "4e6674e574749e08"
-        },
-        {
-          "id": "llwr0irk",
-          "corpus": "cantohok",
-          "line": "llwr0irk"
-        },
-        {
-          "id": "c5rqncw7",
-          "corpus": "cantohok",
-          "line": "o2z1u61y"
-        }
-      ]
+      "word": "money"
     },
     {
       "id": "tw0dcr72",
-      "word": "cash",
-      "meaning": "means of exchange",
-      "note": "eg. 幾多錢 gei2 do1 cin2 \"how much?\", [冇錢 mou5 cin2](xvicjdd0) \"no money\"",
-      "exampleSentences": [
-        {
-          "id": "ugey15k9",
-          "corpus": "cantohok",
-          "line": "ugey15k9"
-        }
-      ]
+      "word": "cash"
     }
   ],
   "traditional": "錢",
   "jyutping": "cin2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 幾多錢 gei2 do1 cin2 \"how much?\", [冇錢 mou5 cin2](xvicjdd0) \"no money\"",
+  "cantonesePartOfSpeech": "noun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "bz8kyir9",
+      "corpus": "tatoeba",
+      "line": "403765"
+    },
+    {
+      "id": "bnygdn6d",
+      "corpus": "tatoeba",
+      "line": "1363609"
+    },
+    {
+      "id": "oyflod6n",
+      "corpus": "tatoeba",
+      "line": "5797621"
+    },
+    {
+      "id": "a2os8nqw",
+      "corpus": "tatoeba",
+      "line": "616306"
+    },
+    {
+      "id": "tkqfpf0f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38958887"
+    },
+    {
+      "id": "e2vwb9ku",
+      "corpus": "tatoeba",
+      "line": "457692"
+    },
+    {
+      "id": "7r7won5n",
+      "corpus": "hkcancor",
+      "line": "4e6674e574749e08"
+    },
+    {
+      "id": "llwr0irk",
+      "corpus": "cantohok",
+      "line": "llwr0irk"
+    },
+    {
+      "id": "c5rqncw7",
+      "corpus": "cantohok",
+      "line": "o2z1u61y"
+    },
+    {
+      "id": "ugey15k9",
+      "corpus": "cantohok",
+      "line": "ugey15k9"
+    }
+  ]
 }

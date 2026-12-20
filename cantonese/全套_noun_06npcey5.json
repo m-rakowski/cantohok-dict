@@ -1,26 +1,26 @@
 {
   "id": "06npcey5",
   "partOfSpeech": "noun",
+  "meaning": "complete set",
   "english": [
     {
       "id": "ofhnst6l",
-      "word": "full set",
-      "meaning": "complete set",
-      "exampleSentences": [
-        {
-          "id": "osbydk3h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916739"
-        },
-        {
-          "id": "ub86050f",
-          "corpus": "hkcancor",
-          "line": "3a0f7e97179539b0"
-        }
-      ]
+      "word": "full set"
     }
   ],
   "traditional": "全套",
   "jyutping": "cyun4 tou3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "osbydk3h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916739"
+    },
+    {
+      "id": "ub86050f",
+      "corpus": "hkcancor",
+      "line": "3a0f7e97179539b0"
+    }
+  ]
 }

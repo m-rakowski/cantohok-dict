@@ -1,33 +1,31 @@
 {
   "id": "gwxiekdu",
   "partOfSpeech": "noun",
+  "meaning": "person performing for an audience",
   "english": [
     {
       "id": "0urxlv12",
-      "word": "performer",
-      "meaning": "person performing for an audience",
-      "exampleSentences": [
-        {
-          "id": "w9eccbhb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843878"
-        },
-        {
-          "id": "zd4w5hj3",
-          "corpus": "cantohok",
-          "line": "zd4w5hj3"
-        }
-      ]
+      "word": "performer"
     },
     {
       "id": "dnv1z5c0",
-      "word": "entertainer",
-      "meaning": "person performing for an audience",
-      "register": "written",
-      "exampleSentences": []
+      "word": "entertainer"
     }
   ],
   "traditional": "表演者",
   "jyutping": "biu2 jin2 ze2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "w9eccbhb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843878"
+    },
+    {
+      "id": "zd4w5hj3",
+      "corpus": "cantohok",
+      "line": "zd4w5hj3"
+    }
+  ]
 }

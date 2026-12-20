@@ -1,27 +1,27 @@
 {
   "id": "e6wlza7z",
   "partOfSpeech": "adv",
+  "meaning": "how else, in what other way",
   "english": [
     {
       "id": "kgaqlcbz",
-      "word": "else",
-      "meaning": "how else, in what other way",
-      "note": "split in two: a word like 可以 ho2 ji5 \"can\" goes in the gap after 仲, and the verb comes after 點樣",
-      "exampleSentences": [
-        {
-          "id": "wsjbqcls",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39125330"
-        },
-        {
-          "id": "8c3l4vgv",
-          "corpus": "cantohok",
-          "line": "8c3l4vgv"
-        }
-      ]
+      "word": "else"
     }
   ],
   "traditional": "仲…點樣",
   "jyutping": "zung6 … dim2 joeng2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "split in two: a word like 可以 ho2 ji5 \"can\" goes in the gap after 仲, and the verb comes after 點樣",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "wsjbqcls",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39125330"
+    },
+    {
+      "id": "8c3l4vgv",
+      "corpus": "cantohok",
+      "line": "8c3l4vgv"
+    }
+  ]
 }

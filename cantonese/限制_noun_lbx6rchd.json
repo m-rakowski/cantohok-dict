@@ -1,76 +1,64 @@
 {
   "id": "lbx6rchd",
   "partOfSpeech": "noun",
+  "meaning": "limit or restriction on what is allowed or possible",
   "english": [
     {
       "id": "pt5vc7o8",
-      "word": "limit",
-      "meaning": "limit or restriction on what is allowed or possible",
-      "note": "for a maximum number or amount, see: [上限 soeng6 haan6](k25gmqno)",
-      "exampleSentences": [
-        {
-          "id": "12q5cs1a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35512760"
-        },
-        {
-          "id": "36p754nx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040146"
-        },
-        {
-          "id": "qelct9sw",
-          "corpus": "cantohok",
-          "line": "22w3el8t"
-        },
-        {
-          "id": "ufy344wk",
-          "corpus": "cantohok",
-          "line": "ufy344wk"
-        }
-      ]
+      "word": "limit"
     },
     {
       "id": "bcg8oi49",
-      "word": "limitation",
-      "meaning": "limit or restriction on what is allowed or possible",
-      "note": "for a maximum number or amount, see: [上限 soeng6 haan6](k25gmqno)",
-      "exampleSentences": [
-        {
-          "id": "72zosm8f",
-          "corpus": "cantohok",
-          "line": "72zosm8f"
-        }
-      ]
+      "word": "limitation"
     },
     {
       "id": "0eo5itnr",
-      "word": "restriction",
-      "meaning": "limit or restriction on what is allowed or possible",
-      "note": "for a maximum number or amount, see: [上限 soeng6 haan6](k25gmqno)",
-      "exampleSentences": [
-        {
-          "id": "voccutyp",
-          "corpus": "cantohok",
-          "line": "nchmsgl7"
-        }
-      ]
+      "word": "restriction"
     },
     {
       "id": "czwa9z7a",
-      "word": "constraint",
-      "meaning": "limit or restriction on what is allowed or possible",
-      "note": "for a maximum number or amount, see: [上限 soeng6 haan6](k25gmqno)",
-      "exampleSentences": [
-        {
-          "id": "352iqno2",
-          "corpus": "cantohok",
-          "line": "6rxpwsxw"
-        }
-      ]
+      "word": "constraint"
     }
   ],
   "traditional": "限制",
   "jyutping": "haan6 zai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a maximum number or amount, see: [上限 soeng6 haan6](k25gmqno)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "12q5cs1a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35512760"
+    },
+    {
+      "id": "36p754nx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040146"
+    },
+    {
+      "id": "qelct9sw",
+      "corpus": "cantohok",
+      "line": "22w3el8t"
+    },
+    {
+      "id": "ufy344wk",
+      "corpus": "cantohok",
+      "line": "ufy344wk"
+    },
+    {
+      "id": "72zosm8f",
+      "corpus": "cantohok",
+      "line": "72zosm8f"
+    },
+    {
+      "id": "voccutyp",
+      "corpus": "cantohok",
+      "line": "nchmsgl7"
+    },
+    {
+      "id": "352iqno2",
+      "corpus": "cantohok",
+      "line": "6rxpwsxw"
+    }
+  ]
 }

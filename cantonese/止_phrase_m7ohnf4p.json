@@ -1,32 +1,32 @@
 {
   "id": "m7ohnf4p",
   "partOfSpeech": "phrase",
+  "meaning": "more than, after words like 唔 or 點",
   "english": [
     {
       "id": "x674nlsu",
-      "word": "more than",
-      "meaning": "more than, after words like 唔 or 點",
-      "note": "not used alone in this sense: say [唔止 m4 zi2](9qvgky83) \"more than, not just\" or [點止 dim2 zi2](rqpjosq7) \"not only, far more than\"",
-      "exampleSentences": [
-        {
-          "id": "l7wm35q5",
-          "corpus": "hkcancor",
-          "line": "3e4d6e85f428537c"
-        },
-        {
-          "id": "dt0uf03o",
-          "corpus": "hkcancor",
-          "line": "053c5f3cf3bba4bf"
-        },
-        {
-          "id": "avyvzyfa",
-          "corpus": "hkcancor",
-          "line": "c5e61fd9647d156c"
-        }
-      ]
+      "word": "more than"
     }
   ],
   "traditional": "止",
   "jyutping": "zi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "not used alone in this sense: say [唔止 m4 zi2](9qvgky83) \"more than, not just\" or [點止 dim2 zi2](rqpjosq7) \"not only, far more than\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "l7wm35q5",
+      "corpus": "hkcancor",
+      "line": "3e4d6e85f428537c"
+    },
+    {
+      "id": "dt0uf03o",
+      "corpus": "hkcancor",
+      "line": "053c5f3cf3bba4bf"
+    },
+    {
+      "id": "avyvzyfa",
+      "corpus": "hkcancor",
+      "line": "c5e61fd9647d156c"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "ehmv9dpe",
   "partOfSpeech": "noun",
+  "meaning": "Cantonese barbecued pork",
   "english": [
     {
       "id": "nghplfl5",
-      "word": "char siu",
-      "meaning": "Cantonese barbecued pork",
-      "note": "also the filling in [叉燒包 caa1 siu1 baau1](c1eau2xd) \"barbecued pork bun\", a dim sum favourite",
-      "exampleSentences": [
-        {
-          "id": "tno6kr7x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834772"
-        },
-        {
-          "id": "tmuyr05j",
-          "corpus": "cantohok",
-          "line": "pk5039ed"
-        },
-        {
-          "id": "147uxohg",
-          "corpus": "cantohok",
-          "line": "siz6g6uh"
-        },
-        {
-          "id": "f3tnqjc2",
-          "corpus": "cantohok",
-          "line": "eli9oppi"
-        }
-      ]
+      "word": "char siu"
     },
     {
       "id": "09xup1eu",
-      "word": "barbecued pork",
-      "meaning": "Cantonese barbecued pork",
-      "note": "also the filling in [叉燒包 caa1 siu1 baau1](c1eau2xd) \"barbecued pork bun\", a dim sum favourite",
-      "exampleSentences": [
-        {
-          "id": "80tghxfc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896205"
-        },
-        {
-          "id": "s79ytp92",
-          "corpus": "cantohok",
-          "line": "ie6nfpg2"
-        }
-      ]
+      "word": "barbecued pork"
     }
   ],
   "traditional": "叉燒",
   "jyutping": "caa1 siu1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also the filling in [叉燒包 caa1 siu1 baau1](c1eau2xd) \"barbecued pork bun\", a dim sum favourite",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tno6kr7x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834772"
+    },
+    {
+      "id": "tmuyr05j",
+      "corpus": "cantohok",
+      "line": "pk5039ed"
+    },
+    {
+      "id": "147uxohg",
+      "corpus": "cantohok",
+      "line": "siz6g6uh"
+    },
+    {
+      "id": "f3tnqjc2",
+      "corpus": "cantohok",
+      "line": "eli9oppi"
+    },
+    {
+      "id": "80tghxfc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896205"
+    },
+    {
+      "id": "s79ytp92",
+      "corpus": "cantohok",
+      "line": "ie6nfpg2"
+    }
+  ]
 }

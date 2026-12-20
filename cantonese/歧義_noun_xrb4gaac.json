@@ -1,28 +1,28 @@
 {
   "id": "xrb4gaac",
   "partOfSpeech": "noun",
+  "meaning": "ambiguity, having more than one possible meaning",
   "english": [
     {
       "id": "tn7ppeaa",
-      "word": "ambiguity",
-      "meaning": "ambiguity, having more than one possible meaning",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "f78x1dg2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173167"
-        },
-        {
-          "id": "67ha0au3",
-          "corpus": "cantohok",
-          "line": "67ha0au3"
-        }
-      ]
+      "word": "ambiguity"
     }
   ],
   "traditional": "歧義",
   "jyutping": "kei4 ji6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "f78x1dg2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173167"
+    },
+    {
+      "id": "67ha0au3",
+      "corpus": "cantohok",
+      "line": "67ha0au3"
+    }
+  ]
 }

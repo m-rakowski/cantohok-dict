@@ -1,28 +1,28 @@
 {
   "id": "2zwqzhp6",
   "partOfSpeech": "verb",
+  "meaning": "to originate from",
   "english": [
     {
       "id": "bwpz1qre",
-      "word": "stem",
-      "meaning": "to originate from",
-      "register": "written",
-      "note": "written and formal. The source comes right after it",
-      "exampleSentences": [
-        {
-          "id": "1hoxcja0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113195"
-        },
-        {
-          "id": "u3t7kgbu",
-          "corpus": "cantohok",
-          "line": "u3t7kgbu"
-        }
-      ]
+      "word": "stem"
     }
   ],
   "traditional": "源於",
   "jyutping": "jyun4 jyu1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal. The source comes right after it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1hoxcja0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113195"
+    },
+    {
+      "id": "u3t7kgbu",
+      "corpus": "cantohok",
+      "line": "u3t7kgbu"
+    }
+  ]
 }

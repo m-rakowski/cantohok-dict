@@ -1,26 +1,26 @@
 {
   "id": "j2b42wx0",
   "partOfSpeech": "noun",
+  "meaning": "this life, the present lifetime",
   "english": [
     {
       "id": "4pducnvw",
-      "word": "this life",
-      "meaning": "this life, the present lifetime",
-      "exampleSentences": [
-        {
-          "id": "uhforyjm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40962582"
-        },
-        {
-          "id": "3c9vvwmk",
-          "corpus": "cantohok",
-          "line": "3c9vvwmk"
-        }
-      ]
+      "word": "this life"
     }
   ],
   "traditional": "今世",
   "jyutping": "gam1 sai3",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "uhforyjm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40962582"
+    },
+    {
+      "id": "3c9vvwmk",
+      "corpus": "cantohok",
+      "line": "3c9vvwmk"
+    }
+  ]
 }

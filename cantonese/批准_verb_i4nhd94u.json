@@ -1,60 +1,56 @@
 {
   "id": "i4nhd94u",
   "partOfSpeech": "verb",
+  "meaning": "to approve or permit, with authority",
   "english": [
     {
       "id": "dfxw8s7s",
-      "word": "approve",
-      "meaning": "to approve or permit, with authority",
-      "note": "sounds official: someone in charge gives the go-ahead. For everyday \"let someone do something\", 畀 bei2 is the casual word",
-      "exampleSentences": [
-        {
-          "id": "cva9gb48",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41065982"
-        },
-        {
-          "id": "ha05c38s",
-          "corpus": "cantohok",
-          "line": "ha05c38s"
-        },
-        {
-          "id": "rrvz9qjk",
-          "corpus": "cantohok",
-          "line": "hm9j6tbx"
-        },
-        {
-          "id": "q2xr8zh3",
-          "corpus": "cantohok",
-          "line": "runj4xjs"
-        },
-        {
-          "id": "kv5dw3ql",
-          "corpus": "cantohok",
-          "line": "pplmhbwf"
-        },
-        {
-          "id": "n1283v7l",
-          "corpus": "cantohok",
-          "line": "n1283v7l"
-        }
-      ]
+      "word": "approve"
     },
     {
       "id": "58vrjltj",
-      "word": "permit",
-      "meaning": "to approve or permit, with authority",
-      "note": "sounds official: someone in charge gives the go-ahead. For everyday \"let someone do something\", 畀 bei2 is the casual word",
-      "exampleSentences": [
-        {
-          "id": "3lbjpasy",
-          "corpus": "tatoeba",
-          "line": "5943348"
-        }
-      ]
+      "word": "permit"
     }
   ],
   "traditional": "批准",
   "jyutping": "pai1 zeon2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "sounds official: someone in charge gives the go-ahead. For everyday \"let someone do something\", 畀 bei2 is the casual word",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "cva9gb48",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41065982"
+    },
+    {
+      "id": "ha05c38s",
+      "corpus": "cantohok",
+      "line": "ha05c38s"
+    },
+    {
+      "id": "rrvz9qjk",
+      "corpus": "cantohok",
+      "line": "hm9j6tbx"
+    },
+    {
+      "id": "q2xr8zh3",
+      "corpus": "cantohok",
+      "line": "runj4xjs"
+    },
+    {
+      "id": "kv5dw3ql",
+      "corpus": "cantohok",
+      "line": "pplmhbwf"
+    },
+    {
+      "id": "n1283v7l",
+      "corpus": "cantohok",
+      "line": "n1283v7l"
+    },
+    {
+      "id": "3lbjpasy",
+      "corpus": "tatoeba",
+      "line": "5943348"
+    }
+  ]
 }

@@ -1,65 +1,54 @@
 {
   "id": "0ty75v9e",
   "partOfSpeech": "noun",
+  "meaning": "strong point of a person or thing",
   "english": [
     {
       "id": "azppbgvf",
-      "word": "good point",
-      "meaning": "strong point of a person or thing",
-      "note": "counted with [個 go3](me4zcwcy). Opposite: [缺點 kyut3 dim2](720th9ip) \"weak point\"",
-      "exampleSentences": [
-        {
-          "id": "enkmtmbc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173737"
-        },
-        {
-          "id": "ceqf5hl7",
-          "corpus": "cantohok",
-          "line": "aqo7x0zr"
-        },
-        {
-          "id": "ddshd5g7",
-          "corpus": "cantohok",
-          "line": "ddshd5g7"
-        }
-      ]
+      "word": "good point"
     },
     {
       "id": "5grcyeld",
-      "word": "merit",
-      "meaning": "strong point of a person or thing",
-      "note": "counted with [個 go3](me4zcwcy). Opposite: [缺點 kyut3 dim2](720th9ip) \"weak point\"",
-      "exampleSentences": [
-        {
-          "id": "z9z061g5",
-          "corpus": "cantohok",
-          "line": "z9z061g5"
-        }
-      ]
+      "word": "merit"
     },
     {
       "id": "71ql88jn",
-      "word": "advantage",
-      "meaning": "strong point of a person or thing",
-      "note": "counted with [個 go3](me4zcwcy). Opposite: [缺點 kyut3 dim2](720th9ip) \"weak point\"",
-      "exampleSentences": [
-        {
-          "id": "6bvomrej",
-          "corpus": "cantohok",
-          "line": "pb92p83q"
-        }
-      ]
+      "word": "advantage"
     },
     {
       "id": "xrblrbzf",
-      "word": "good quality",
-      "meaning": "strong point of a person or thing",
-      "note": "counted with [個 go3](me4zcwcy). Opposite: [缺點 kyut3 dim2](720th9ip) \"weak point\"",
-      "exampleSentences": []
+      "word": "good quality"
     }
   ],
   "traditional": "優點",
   "jyutping": "jau1 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Opposite: [缺點 kyut3 dim2](720th9ip) \"weak point\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "enkmtmbc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173737"
+    },
+    {
+      "id": "ceqf5hl7",
+      "corpus": "cantohok",
+      "line": "aqo7x0zr"
+    },
+    {
+      "id": "ddshd5g7",
+      "corpus": "cantohok",
+      "line": "ddshd5g7"
+    },
+    {
+      "id": "z9z061g5",
+      "corpus": "cantohok",
+      "line": "z9z061g5"
+    },
+    {
+      "id": "6bvomrej",
+      "corpus": "cantohok",
+      "line": "pb92p83q"
+    }
+  ]
 }

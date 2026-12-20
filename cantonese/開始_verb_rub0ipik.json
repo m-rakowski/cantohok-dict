@@ -1,74 +1,71 @@
 {
   "id": "rub0ipik",
   "partOfSpeech": "verb",
+  "meaning": "to begin, to start",
   "english": [
     {
       "id": "386qjxj2",
-      "word": "start",
-      "meaning": "to begin, to start",
-      "note": "an action can go right after it: 開始食 hoi1 ci2 sik6 \"start eating\". 幾時開始 gei2 si4 hoi1 ci2 \"when does it start?\". Careful: not for switching on a machine, which is 開 hoi1.",
-      "exampleSentences": [
-        {
-          "id": "r5j0sx8g",
-          "corpus": "tatoeba",
-          "line": "4544329"
-        },
-        {
-          "id": "6mze3l9y",
-          "corpus": "tatoeba",
-          "line": "6961895"
-        },
-        {
-          "id": "h0jfmw9p",
-          "corpus": "tatoeba",
-          "line": "840850"
-        },
-        {
-          "id": "ddfsx2ac",
-          "corpus": "tatoeba",
-          "line": "5942690"
-        },
-        {
-          "id": "2offr1ml",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956930"
-        },
-        {
-          "id": "3f8apdv6",
-          "corpus": "cantohok",
-          "line": "3f8apdv6"
-        },
-        {
-          "id": "5lj9362n",
-          "corpus": "tatoeba",
-          "line": "7987826"
-        },
-        {
-          "id": "hlxpuixd",
-          "corpus": "cantohok",
-          "line": "iougdhp8"
-        },
-        {
-          "id": "zvffew0f",
-          "corpus": "cantohok",
-          "line": "8frbqosj"
-        },
-        {
-          "id": "o23z2oep",
-          "corpus": "cantohok",
-          "line": "o23z2oep"
-        }
-      ]
+      "word": "start"
     },
     {
       "id": "28hvs4qn",
-      "word": "begin",
-      "meaning": "to begin, to start",
-      "note": "an action can go right after it: 開始食 hoi1 ci2 sik6 \"start eating\". 幾時開始 gei2 si4 hoi1 ci2 \"when does it start?\". Careful: not for switching on a machine, which is 開 hoi1.",
-      "exampleSentences": []
+      "word": "begin"
     }
   ],
   "traditional": "開始",
   "jyutping": "hoi1 ci2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "an action can go right after it: 開始食 hoi1 ci2 sik6 \"start eating\". 幾時開始 gei2 si4 hoi1 ci2 \"when does it start?\". Careful: not for switching on a machine, which is 開 hoi1.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r5j0sx8g",
+      "corpus": "tatoeba",
+      "line": "4544329"
+    },
+    {
+      "id": "6mze3l9y",
+      "corpus": "tatoeba",
+      "line": "6961895"
+    },
+    {
+      "id": "h0jfmw9p",
+      "corpus": "tatoeba",
+      "line": "840850"
+    },
+    {
+      "id": "ddfsx2ac",
+      "corpus": "tatoeba",
+      "line": "5942690"
+    },
+    {
+      "id": "2offr1ml",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956930"
+    },
+    {
+      "id": "3f8apdv6",
+      "corpus": "cantohok",
+      "line": "3f8apdv6"
+    },
+    {
+      "id": "5lj9362n",
+      "corpus": "tatoeba",
+      "line": "7987826"
+    },
+    {
+      "id": "hlxpuixd",
+      "corpus": "cantohok",
+      "line": "iougdhp8"
+    },
+    {
+      "id": "zvffew0f",
+      "corpus": "cantohok",
+      "line": "8frbqosj"
+    },
+    {
+      "id": "o23z2oep",
+      "corpus": "cantohok",
+      "line": "o23z2oep"
+    }
+  ]
 }

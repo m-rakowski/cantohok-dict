@@ -1,26 +1,26 @@
 {
   "id": "ckarbuyn",
   "partOfSpeech": "adj",
+  "meaning": "two-layered",
   "english": [
     {
       "id": "j230goxy",
-      "word": "double",
-      "meaning": "two-layered",
-      "exampleSentences": [
-        {
-          "id": "qw1grrat",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34041315"
-        },
-        {
-          "id": "w2zcqio7",
-          "corpus": "cantohok",
-          "line": "w2zcqio7"
-        }
-      ]
+      "word": "double"
     }
   ],
   "traditional": "雙層",
   "jyutping": "soeng1 cang4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "qw1grrat",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34041315"
+    },
+    {
+      "id": "w2zcqio7",
+      "corpus": "cantohok",
+      "line": "w2zcqio7"
+    }
+  ]
 }

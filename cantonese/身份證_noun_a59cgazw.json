@@ -1,45 +1,41 @@
 {
   "id": "a59cgazw",
   "partOfSpeech": "noun",
+  "meaning": "official identity card (ID)",
   "english": [
     {
       "id": "rbd3zczo",
-      "word": "identification",
-      "meaning": "official identity card (ID)",
-      "note": "counted with [張 zoeng1](i1s5dex0). Needed eg. at a bank, at a clinic, or when the police ask for ID",
-      "exampleSentences": [
-        {
-          "id": "iguh8zcj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955522"
-        },
-        {
-          "id": "xrxrit93",
-          "corpus": "cantohok",
-          "line": "xrxrit93"
-        }
-      ]
+      "word": "identification"
     },
     {
       "id": "vay6mhgh",
-      "word": "identity card",
-      "meaning": "official identity card (ID)",
-      "note": "counted with [張 zoeng1](i1s5dex0). Needed eg. at a bank, at a clinic, or when the police ask for ID",
-      "exampleSentences": [
-        {
-          "id": "go1udh5o",
-          "corpus": "cantohok",
-          "line": "go1udh5o"
-        },
-        {
-          "id": "yux8bwaj",
-          "corpus": "hambaanglaang",
-          "line": "00027#0020"
-        }
-      ]
+      "word": "identity card"
     }
   ],
   "traditional": "身份證",
   "jyutping": "san1 fan2 zing3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0). Needed eg. at a bank, at a clinic, or when the police ask for ID",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "iguh8zcj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955522"
+    },
+    {
+      "id": "xrxrit93",
+      "corpus": "cantohok",
+      "line": "xrxrit93"
+    },
+    {
+      "id": "go1udh5o",
+      "corpus": "cantohok",
+      "line": "go1udh5o"
+    },
+    {
+      "id": "yux8bwaj",
+      "corpus": "hambaanglaang",
+      "line": "00027#0020"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "dsvelkzi",
   "partOfSpeech": "noun",
+  "meaning": "person captured by an enemy, prisoner of war",
   "english": [
     {
       "id": "0s9orpea",
-      "word": "captive",
-      "meaning": "person captured by an enemy, prisoner of war",
-      "note": "for a prisoner in jail, use [囚犯 cau4 faan6](7ixahqi8)",
-      "exampleSentences": [
-        {
-          "id": "y46macv9",
-          "corpus": "cantohok",
-          "line": "y46macv9"
-        }
-      ]
+      "word": "captive"
     },
     {
       "id": "916fq09v",
-      "word": "prisoner",
-      "meaning": "person captured by an enemy, prisoner of war",
-      "note": "for a prisoner in jail, use [囚犯 cau4 faan6](7ixahqi8)",
-      "exampleSentences": [
-        {
-          "id": "ek6xqo7d",
-          "corpus": "cantohok",
-          "line": "ek6xqo7d"
-        }
-      ]
+      "word": "prisoner"
     }
   ],
   "traditional": "俘虜",
   "jyutping": "fu1 lou5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a prisoner in jail, use [囚犯 cau4 faan6](7ixahqi8)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y46macv9",
+      "corpus": "cantohok",
+      "line": "y46macv9"
+    },
+    {
+      "id": "ek6xqo7d",
+      "corpus": "cantohok",
+      "line": "ek6xqo7d"
+    }
+  ]
 }

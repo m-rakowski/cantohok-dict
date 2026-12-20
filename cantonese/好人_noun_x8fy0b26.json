@@ -1,75 +1,71 @@
 {
   "id": "x8fy0b26",
   "partOfSpeech": "noun",
+  "meaning": "kind or good person",
   "english": [
     {
       "id": "dd25kflw",
-      "word": "kind person",
-      "meaning": "kind or good person",
-      "note": "after 好 hou2 it works like \"kind\": 佢好好人 keoi5 hou2 hou2 jan4 \"he or she is really kind\"",
-      "exampleSentences": [
-        {
-          "id": "trpezftm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040171"
-        },
-        {
-          "id": "b0x97qoa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947665"
-        },
-        {
-          "id": "zn72aua6",
-          "corpus": "cantohok",
-          "line": "zn72aua6"
-        },
-        {
-          "id": "0ytxqdxn",
-          "corpus": "cantohok",
-          "line": "0ytxqdxn"
-        },
-        {
-          "id": "s2w3dur2",
-          "corpus": "cantohok",
-          "line": "om1rsz41"
-        },
-        {
-          "id": "rdfbiyxe",
-          "corpus": "cantohok",
-          "line": "4z90pmcx"
-        },
-        {
-          "id": "ocquyk54",
-          "corpus": "cantohok",
-          "line": "ohbbfw9e"
-        },
-        {
-          "id": "sgu7bqwf",
-          "corpus": "tatoeba",
-          "line": "546753"
-        },
-        {
-          "id": "ntjsv3k3",
-          "corpus": "tatoeba",
-          "line": "417789"
-        }
-      ]
+      "word": "kind person"
     },
     {
       "id": "xfsq4ovk",
-      "word": "good person",
-      "meaning": "kind or good person",
-      "note": "after 好 hou2 it works like \"kind\": 佢好好人 keoi5 hou2 hou2 jan4 \"he or she is really kind\"",
-      "exampleSentences": [
-        {
-          "id": "zerzdn21",
-          "corpus": "cantohok",
-          "line": "zerzdn21"
-        }
-      ]
+      "word": "good person"
     }
   ],
   "traditional": "好人",
   "jyutping": "hou2 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "after 好 hou2 it works like \"kind\": 佢好好人 keoi5 hou2 hou2 jan4 \"he or she is really kind\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "trpezftm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040171"
+    },
+    {
+      "id": "b0x97qoa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947665"
+    },
+    {
+      "id": "zn72aua6",
+      "corpus": "cantohok",
+      "line": "zn72aua6"
+    },
+    {
+      "id": "0ytxqdxn",
+      "corpus": "cantohok",
+      "line": "0ytxqdxn"
+    },
+    {
+      "id": "s2w3dur2",
+      "corpus": "cantohok",
+      "line": "om1rsz41"
+    },
+    {
+      "id": "rdfbiyxe",
+      "corpus": "cantohok",
+      "line": "4z90pmcx"
+    },
+    {
+      "id": "ocquyk54",
+      "corpus": "cantohok",
+      "line": "ohbbfw9e"
+    },
+    {
+      "id": "sgu7bqwf",
+      "corpus": "tatoeba",
+      "line": "546753"
+    },
+    {
+      "id": "ntjsv3k3",
+      "corpus": "tatoeba",
+      "line": "417789"
+    },
+    {
+      "id": "zerzdn21",
+      "corpus": "cantohok",
+      "line": "zerzdn21"
+    }
+  ]
 }

@@ -1,70 +1,59 @@
 {
   "id": "at28g22y",
   "partOfSpeech": "verb",
+  "meaning": "to make someone angry",
   "english": [
     {
       "id": "vwxit7kk",
-      "word": "irritate",
-      "meaning": "to make someone angry",
-      "note": "the person made angry goes after it: 激嬲咗佢 gik1 nau1 zo2 keoi5 \"made them angry\". To say someone is angry, use 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "pfy244wn",
-          "corpus": "cantohok",
-          "line": "pfy244wn"
-        }
-      ]
+      "word": "irritate"
     },
     {
       "id": "p713a5vi",
-      "word": "provoke",
-      "meaning": "to make someone angry",
-      "note": "the person made angry goes after it: 激嬲咗佢 gik1 nau1 zo2 keoi5 \"made them angry\". To say someone is angry, use 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "832drylb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800195"
-        },
-        {
-          "id": "38ljoyoz",
-          "corpus": "cantohok",
-          "line": "38ljoyoz"
-        }
-      ]
+      "word": "provoke"
     },
     {
       "id": "5fy6byhx",
-      "word": "annoy",
-      "meaning": "to make someone angry",
-      "note": "the person made angry goes after it: 激嬲咗佢 gik1 nau1 zo2 keoi5 \"made them angry\". To say someone is angry, use 嬲 nau1",
-      "exampleSentences": []
+      "word": "annoy"
     },
     {
       "id": "4oqy3s6g",
-      "word": "make angry",
-      "meaning": "to make someone angry",
-      "note": "the person made angry goes after it: 激嬲咗佢 gik1 nau1 zo2 keoi5 \"made them angry\". To say someone is angry, use 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "1usio5k8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973794"
-        },
-        {
-          "id": "rjy1jrom",
-          "corpus": "cantohok",
-          "line": "rjy1jrom"
-        },
-        {
-          "id": "inf5dzck",
-          "corpus": "hambaanglaang",
-          "line": "00151p#0016"
-        }
-      ]
+      "word": "make angry"
     }
   ],
   "traditional": "激嬲",
   "jyutping": "gik1 nau1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person made angry goes after it: 激嬲咗佢 gik1 nau1 zo2 keoi5 \"made them angry\". To say someone is angry, use 嬲 nau1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pfy244wn",
+      "corpus": "cantohok",
+      "line": "pfy244wn"
+    },
+    {
+      "id": "832drylb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800195"
+    },
+    {
+      "id": "38ljoyoz",
+      "corpus": "cantohok",
+      "line": "38ljoyoz"
+    },
+    {
+      "id": "1usio5k8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973794"
+    },
+    {
+      "id": "rjy1jrom",
+      "corpus": "cantohok",
+      "line": "rjy1jrom"
+    },
+    {
+      "id": "inf5dzck",
+      "corpus": "hambaanglaang",
+      "line": "00151p#0016"
+    }
+  ]
 }

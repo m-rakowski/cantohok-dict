@@ -1,40 +1,36 @@
 {
   "id": "5i9lbw09",
   "partOfSpeech": "noun",
+  "meaning": "physical object or item",
   "english": [
     {
       "id": "tolfdsh7",
-      "word": "article",
-      "meaning": "physical object or item",
-      "note": "more formal than 嘢 je5, which is what you usually say for \"thing\"",
-      "exampleSentences": [
-        {
-          "id": "6wec0648",
-          "corpus": "cantohok",
-          "line": "6wec0648"
-        }
-      ]
+      "word": "article"
     },
     {
       "id": "gsxtfn8y",
-      "word": "thing",
-      "meaning": "physical object or item",
-      "note": "more formal than 嘢 je5, which is what you usually say for \"thing\"",
-      "exampleSentences": [
-        {
-          "id": "b964ho5m",
-          "corpus": "cantohok",
-          "line": "b964ho5m"
-        },
-        {
-          "id": "q2iukp4g",
-          "corpus": "cantohok",
-          "line": "t203bfed"
-        }
-      ]
+      "word": "thing"
     }
   ],
   "traditional": "物件",
   "jyutping": "mat6 gin6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "more formal than 嘢 je5, which is what you usually say for \"thing\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6wec0648",
+      "corpus": "cantohok",
+      "line": "6wec0648"
+    },
+    {
+      "id": "b964ho5m",
+      "corpus": "cantohok",
+      "line": "b964ho5m"
+    },
+    {
+      "id": "q2iukp4g",
+      "corpus": "cantohok",
+      "line": "t203bfed"
+    }
+  ]
 }

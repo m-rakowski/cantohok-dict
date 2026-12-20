@@ -1,70 +1,66 @@
 {
   "id": "wjp2f6z6",
   "partOfSpeech": "noun",
+  "meaning": "message that informs people, notification",
   "english": [
     {
       "id": "lucuh2rx",
-      "word": "announcement",
-      "meaning": "message that informs people, notification",
-      "note": "收到通知 sau1 dou2 tung1 zi1 \"get a notice, be notified\". The same word is also the verb \"to inform\"",
-      "exampleSentences": [
-        {
-          "id": "uedn1gws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39129876"
-        },
-        {
-          "id": "k4brv6yn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061648"
-        },
-        {
-          "id": "6gipf5j7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955363"
-        },
-        {
-          "id": "gkkpix9b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529431"
-        },
-        {
-          "id": "oomlxlrk",
-          "corpus": "cantohok",
-          "line": "oomlxlrk"
-        },
-        {
-          "id": "ift042ql",
-          "corpus": "cantohok",
-          "line": "3uunljoi"
-        },
-        {
-          "id": "knirxh7a",
-          "corpus": "tatoeba",
-          "line": "787530"
-        },
-        {
-          "id": "g1kqsd77",
-          "corpus": "cantohok",
-          "line": "7so2vq6w"
-        }
-      ]
+      "word": "announcement"
     },
     {
       "id": "6ax9v70l",
-      "word": "notice",
-      "meaning": "message that informs people, notification",
-      "note": "收到通知 sau1 dou2 tung1 zi1 \"get a notice, be notified\". The same word is also the verb \"to inform\"",
-      "exampleSentences": [
-        {
-          "id": "iokjl9qw",
-          "corpus": "cantohok",
-          "line": "iokjl9qw"
-        }
-      ]
+      "word": "notice"
     }
   ],
   "traditional": "通知",
   "jyutping": "tung1 zi1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "收到通知 sau1 dou2 tung1 zi1 \"get a notice, be notified\". The same word is also the verb \"to inform\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uedn1gws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39129876"
+    },
+    {
+      "id": "k4brv6yn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061648"
+    },
+    {
+      "id": "6gipf5j7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955363"
+    },
+    {
+      "id": "gkkpix9b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529431"
+    },
+    {
+      "id": "oomlxlrk",
+      "corpus": "cantohok",
+      "line": "oomlxlrk"
+    },
+    {
+      "id": "ift042ql",
+      "corpus": "cantohok",
+      "line": "3uunljoi"
+    },
+    {
+      "id": "knirxh7a",
+      "corpus": "tatoeba",
+      "line": "787530"
+    },
+    {
+      "id": "g1kqsd77",
+      "corpus": "cantohok",
+      "line": "7so2vq6w"
+    },
+    {
+      "id": "iokjl9qw",
+      "corpus": "cantohok",
+      "line": "iokjl9qw"
+    }
+  ]
 }

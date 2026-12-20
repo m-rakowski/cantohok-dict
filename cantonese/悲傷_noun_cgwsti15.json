@@ -1,38 +1,38 @@
 {
   "id": "cgwsti15",
   "partOfSpeech": "noun",
+  "meaning": "sadness, sorrow",
   "english": [
     {
       "id": "9kblhy0v",
-      "word": "sadness",
-      "meaning": "sadness, sorrow",
-      "register": "written",
-      "note": "written and formal. In speech, people usually say [唔開心 m4 hoi1 sam1](l0w6e7bn) \"unhappy\"",
-      "exampleSentences": [
-        {
-          "id": "57luj9rj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822146"
-        },
-        {
-          "id": "7zvqwezw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888798"
-        },
-        {
-          "id": "3xvn4svd",
-          "corpus": "cantohok",
-          "line": "3xvn4svd"
-        },
-        {
-          "id": "548pglhr",
-          "corpus": "cantohok",
-          "line": "srwl01gl"
-        }
-      ]
+      "word": "sadness"
     }
   ],
   "traditional": "悲傷",
   "jyutping": "bei1 soeng1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. In speech, people usually say [唔開心 m4 hoi1 sam1](l0w6e7bn) \"unhappy\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "57luj9rj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822146"
+    },
+    {
+      "id": "7zvqwezw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888798"
+    },
+    {
+      "id": "3xvn4svd",
+      "corpus": "cantohok",
+      "line": "3xvn4svd"
+    },
+    {
+      "id": "548pglhr",
+      "corpus": "cantohok",
+      "line": "srwl01gl"
+    }
+  ]
 }

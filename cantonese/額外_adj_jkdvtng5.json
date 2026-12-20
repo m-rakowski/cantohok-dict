@@ -1,40 +1,36 @@
 {
   "id": "jkdvtng5",
   "partOfSpeech": "adj",
+  "meaning": "additional, on top of the usual",
   "english": [
     {
       "id": "4rbrvucu",
-      "word": "additional",
-      "meaning": "additional, on top of the usual",
-      "note": "goes before a noun, often as [額外嘅 ngaak6 ngoi6 ge3](cgp8ul5y)",
-      "exampleSentences": [
-        {
-          "id": "30c0fucy",
-          "corpus": "cantohok",
-          "line": "30c0fucy"
-        }
-      ]
+      "word": "additional"
     },
     {
       "id": "69pxsa03",
-      "word": "extra",
-      "meaning": "additional, on top of the usual",
-      "note": "goes before a noun, often as [額外嘅 ngaak6 ngoi6 ge3](cgp8ul5y)",
-      "exampleSentences": [
-        {
-          "id": "bgy2go3o",
-          "corpus": "cantohok",
-          "line": "bgy2go3o"
-        },
-        {
-          "id": "klu6s743",
-          "corpus": "cantohok",
-          "line": "dl0nw3m6"
-        }
-      ]
+      "word": "extra"
     }
   ],
   "traditional": "額外",
   "jyutping": "ngaak6 ngoi6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before a noun, often as [額外嘅 ngaak6 ngoi6 ge3](cgp8ul5y)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "30c0fucy",
+      "corpus": "cantohok",
+      "line": "30c0fucy"
+    },
+    {
+      "id": "bgy2go3o",
+      "corpus": "cantohok",
+      "line": "bgy2go3o"
+    },
+    {
+      "id": "klu6s743",
+      "corpus": "cantohok",
+      "line": "dl0nw3m6"
+    }
+  ]
 }

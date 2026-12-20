@@ -1,21 +1,21 @@
 {
   "id": "pjck1r6v",
   "partOfSpeech": "phrase",
+  "meaning": "asking who someone is, eg. a caller",
   "english": [
     {
       "id": "gpc5u1hf",
-      "word": "who is it",
-      "meaning": "asking who someone is, eg. a caller",
-      "exampleSentences": [
-        {
-          "id": "l2ot4w3p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40730907"
-        }
-      ]
+      "word": "who is it"
     }
   ],
   "traditional": "阿邊個",
   "jyutping": "aa3 bin1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "l2ot4w3p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40730907"
+    }
+  ]
 }

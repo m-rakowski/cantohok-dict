@@ -1,45 +1,41 @@
 {
   "id": "sxj2wl1o",
   "partOfSpeech": "noun",
+  "meaning": "the outside, outer side",
   "english": [
     {
       "id": "xlmm7x18",
-      "word": "outside",
-      "meaning": "the outside, outer side",
-      "note": "in speech, also [出面 ceot1 min6](5j3bev79). Opposite: [入面 jap6 min6](no3egnyw) \"inside\"",
-      "exampleSentences": [
-        {
-          "id": "bqe94mhz",
-          "corpus": "cantohok",
-          "line": "bqe94mhz"
-        },
-        {
-          "id": "31w4c1wz",
-          "corpus": "cantohok",
-          "line": "shprurit"
-        },
-        {
-          "id": "pah7bgu1",
-          "corpus": "cantohok",
-          "line": "6dy67dyo"
-        }
-      ]
+      "word": "outside"
     },
     {
       "id": "tahr6cae",
-      "word": "exterior",
-      "meaning": "the outside, outer side",
-      "note": "in speech, also [出面 ceot1 min6](5j3bev79). Opposite: [入面 jap6 min6](no3egnyw) \"inside\"",
-      "exampleSentences": [
-        {
-          "id": "y9ol9zeo",
-          "corpus": "cantohok",
-          "line": "y9ol9zeo"
-        }
-      ]
+      "word": "exterior"
     }
   ],
   "traditional": "外面",
   "jyutping": "ngoi6 min6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "in speech, also [出面 ceot1 min6](5j3bev79). Opposite: [入面 jap6 min6](no3egnyw) \"inside\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "bqe94mhz",
+      "corpus": "cantohok",
+      "line": "bqe94mhz"
+    },
+    {
+      "id": "31w4c1wz",
+      "corpus": "cantohok",
+      "line": "shprurit"
+    },
+    {
+      "id": "pah7bgu1",
+      "corpus": "cantohok",
+      "line": "6dy67dyo"
+    },
+    {
+      "id": "y9ol9zeo",
+      "corpus": "cantohok",
+      "line": "y9ol9zeo"
+    }
+  ]
 }

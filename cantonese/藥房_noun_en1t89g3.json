@@ -1,52 +1,45 @@
 {
   "id": "en1t89g3",
   "partOfSpeech": "noun",
+  "meaning": "shop that sells or dispenses medicine",
   "english": [
     {
       "id": "3sw0kzkr",
-      "word": "drugstore",
-      "meaning": "shop that sells or dispenses medicine",
-      "note": "counted with [間 gaan1](3e6cwqp4)",
-      "exampleSentences": [
-        {
-          "id": "5oj18ujq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066494"
-        },
-        {
-          "id": "f2wgohn1",
-          "corpus": "cantohok",
-          "line": "f2wgohn1"
-        },
-        {
-          "id": "yotb6mlo",
-          "corpus": "cantohok",
-          "line": "yotb6mlo"
-        }
-      ]
+      "word": "drugstore"
     },
     {
       "id": "1ioiop16",
-      "word": "pharmacy",
-      "meaning": "shop that sells or dispenses medicine",
-      "note": "counted with [間 gaan1](3e6cwqp4)",
-      "exampleSentences": [
-        {
-          "id": "zw512dme",
-          "corpus": "cantohok",
-          "line": "zw512dme"
-        }
-      ]
+      "word": "pharmacy"
     },
     {
       "id": "rw8w7dk3",
-      "word": "dispensary",
-      "meaning": "shop that sells or dispenses medicine",
-      "note": "counted with [間 gaan1](3e6cwqp4)",
-      "exampleSentences": []
+      "word": "dispensary"
     }
   ],
   "traditional": "藥房",
   "jyutping": "joek6 fong4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [間 gaan1](3e6cwqp4)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5oj18ujq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066494"
+    },
+    {
+      "id": "f2wgohn1",
+      "corpus": "cantohok",
+      "line": "f2wgohn1"
+    },
+    {
+      "id": "yotb6mlo",
+      "corpus": "cantohok",
+      "line": "yotb6mlo"
+    },
+    {
+      "id": "zw512dme",
+      "corpus": "cantohok",
+      "line": "zw512dme"
+    }
+  ]
 }

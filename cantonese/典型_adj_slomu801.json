@@ -1,45 +1,39 @@
 {
   "id": "slomu801",
   "partOfSpeech": "adj",
+  "meaning": "typical, a textbook example of its kind",
   "english": [
     {
       "id": "4h1kg9m2",
-      "word": "characteristic",
-      "meaning": "typical, a textbook example of its kind",
-      "exampleSentences": [
-        {
-          "id": "d7eiandd",
-          "corpus": "cantohok",
-          "line": "d7eiandd"
-        }
-      ]
+      "word": "characteristic"
     },
     {
       "id": "83lk1tk4",
-      "word": "classic",
-      "meaning": "typical, a textbook example of its kind",
-      "exampleSentences": [
-        {
-          "id": "oychlb8g",
-          "corpus": "cantohok",
-          "line": "oychlb8g"
-        }
-      ]
+      "word": "classic"
     },
     {
       "id": "ze1uihhf",
-      "word": "typical",
-      "meaning": "typical, a textbook example of its kind",
-      "exampleSentences": [
-        {
-          "id": "sksgrc2m",
-          "corpus": "cantohok",
-          "line": "sksgrc2m"
-        }
-      ]
+      "word": "typical"
     }
   ],
   "traditional": "典型",
   "jyutping": "din2 jing4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "d7eiandd",
+      "corpus": "cantohok",
+      "line": "d7eiandd"
+    },
+    {
+      "id": "oychlb8g",
+      "corpus": "cantohok",
+      "line": "oychlb8g"
+    },
+    {
+      "id": "sksgrc2m",
+      "corpus": "cantohok",
+      "line": "sksgrc2m"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "i6v0jkzz",
   "partOfSpeech": "noun",
+  "meaning": "word-of-mouth reputation",
   "english": [
     {
       "id": "dobo66rs",
-      "word": "reputation",
-      "meaning": "word-of-mouth reputation",
-      "note": "what people say about how good something is, eg. a restaurant, a film, a product",
-      "exampleSentences": [
-        {
-          "id": "sudnhua2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011128"
-        },
-        {
-          "id": "dn80aqwe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40962815"
-        },
-        {
-          "id": "vue080xq",
-          "corpus": "hkcancor",
-          "line": "9b76131acd7806fe"
-        },
-        {
-          "id": "69ivegxs",
-          "corpus": "cantohok",
-          "line": "69ivegxs"
-        }
-      ]
+      "word": "reputation"
     }
   ],
   "traditional": "口碑",
   "jyutping": "hau2 bei1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "what people say about how good something is, eg. a restaurant, a film, a product",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sudnhua2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011128"
+    },
+    {
+      "id": "dn80aqwe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40962815"
+    },
+    {
+      "id": "vue080xq",
+      "corpus": "hkcancor",
+      "line": "9b76131acd7806fe"
+    },
+    {
+      "id": "69ivegxs",
+      "corpus": "cantohok",
+      "line": "69ivegxs"
+    }
+  ]
 }

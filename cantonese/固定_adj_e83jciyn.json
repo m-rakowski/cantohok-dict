@@ -1,40 +1,36 @@
 {
   "id": "e83jciyn",
   "partOfSpeech": "adj",
+  "meaning": "set and unchanging; regular",
   "english": [
     {
       "id": "y2apdhx5",
-      "word": "fixed",
-      "meaning": "set and unchanging; regular",
-      "note": "also \"stable, steady\", of things like a job or income",
-      "exampleSentences": [
-        {
-          "id": "dy8nn6hf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173064"
-        },
-        {
-          "id": "2zv8qwtn",
-          "corpus": "cantohok",
-          "line": "2zv8qwtn"
-        }
-      ]
+      "word": "fixed"
     },
     {
       "id": "bbqwffrr",
-      "word": "regular",
-      "meaning": "set and unchanging; regular",
-      "note": "also \"stable, steady\", of things like a job or income",
-      "exampleSentences": [
-        {
-          "id": "aestw1jm",
-          "corpus": "cantohok",
-          "line": "aestw1jm"
-        }
-      ]
+      "word": "regular"
     }
   ],
   "traditional": "固定",
   "jyutping": "gu3 ding6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also \"stable, steady\", of things like a job or income",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "dy8nn6hf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173064"
+    },
+    {
+      "id": "2zv8qwtn",
+      "corpus": "cantohok",
+      "line": "2zv8qwtn"
+    },
+    {
+      "id": "aestw1jm",
+      "corpus": "cantohok",
+      "line": "aestw1jm"
+    }
+  ]
 }

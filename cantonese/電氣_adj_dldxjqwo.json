@@ -1,36 +1,32 @@
 {
   "id": "dldxjqwo",
   "partOfSpeech": "adj",
+  "meaning": "electrical, relating to electricity",
   "english": [
     {
       "id": "1bmob6fv",
-      "word": "electrical",
-      "meaning": "electrical, relating to electricity",
-      "note": "for something powered by electricity, see: [電動 din6 dung6](nvw8vb6j)",
-      "exampleSentences": [
-        {
-          "id": "ltigajrg",
-          "corpus": "cantohok",
-          "line": "ltigajrg"
-        }
-      ]
+      "word": "electrical"
     },
     {
       "id": "gdhs2vi2",
-      "word": "electric",
-      "meaning": "electrical, relating to electricity",
-      "register": "written",
-      "note": "for something powered by electricity, see: [電動 din6 dung6](nvw8vb6j)",
-      "exampleSentences": [
-        {
-          "id": "yiy7kz9o",
-          "corpus": "cantohok",
-          "line": "yiy7kz9o"
-        }
-      ]
+      "word": "electric"
     }
   ],
   "traditional": "電氣",
   "jyutping": "din6 hei3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "for something powered by electricity, see: [電動 din6 dung6](nvw8vb6j)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "ltigajrg",
+      "corpus": "cantohok",
+      "line": "ltigajrg"
+    },
+    {
+      "id": "yiy7kz9o",
+      "corpus": "cantohok",
+      "line": "yiy7kz9o"
+    }
+  ]
 }

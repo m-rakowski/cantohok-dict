@@ -1,31 +1,31 @@
 {
   "id": "u7kvp11f",
   "partOfSpeech": "noun",
+  "meaning": "wild animals",
   "english": [
     {
       "id": "5hl9zodh",
-      "word": "wildlife",
-      "meaning": "wild animals",
-      "exampleSentences": [
-        {
-          "id": "ve2mc6m5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223670"
-        },
-        {
-          "id": "9rwzw6mw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504896"
-        },
-        {
-          "id": "o0joqhmr",
-          "corpus": "cantohok",
-          "line": "o0joqhmr"
-        }
-      ]
+      "word": "wildlife"
     }
   ],
   "traditional": "野生動物",
   "jyutping": "je5 sang1 dung6 mat6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ve2mc6m5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223670"
+    },
+    {
+      "id": "9rwzw6mw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504896"
+    },
+    {
+      "id": "o0joqhmr",
+      "corpus": "cantohok",
+      "line": "o0joqhmr"
+    }
+  ]
 }

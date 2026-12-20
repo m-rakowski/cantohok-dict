@@ -1,52 +1,52 @@
 {
   "id": "4m49tock",
   "partOfSpeech": "verb",
+  "meaning": "prepare food, do the cooking",
   "english": [
     {
       "id": "ma61p9b6",
-      "word": "cook",
-      "meaning": "prepare food, do the cooking",
-      "note": "eg. 佢煮嘢食好叻 keoi5 zyu2 je5 sik6 hou2 lek1 \"she's a good cook\". To cook a particular thing, use [煮 zyu2](pzmcw4zn) with it: 煮飯 zyu2 faan6 \"cook rice, make a meal\"",
-      "exampleSentences": [
-        {
-          "id": "klaappz7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32303073"
-        },
-        {
-          "id": "ndb9y3ug",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32351657"
-        },
-        {
-          "id": "jmqb6sd8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885520"
-        },
-        {
-          "id": "ytxobgct",
-          "corpus": "cantohok",
-          "line": "ytxobgct"
-        },
-        {
-          "id": "fp10oru9",
-          "corpus": "cantohok",
-          "line": "e526c14o"
-        },
-        {
-          "id": "a22nqbck",
-          "corpus": "tatoeba",
-          "line": "665022"
-        },
-        {
-          "id": "k37d4kh9",
-          "corpus": "tatoeba",
-          "line": "389955"
-        }
-      ]
+      "word": "cook"
     }
   ],
   "traditional": "煮嘢食",
   "jyutping": "zyu2 je5 sik6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 佢煮嘢食好叻 keoi5 zyu2 je5 sik6 hou2 lek1 \"she's a good cook\". To cook a particular thing, use [煮 zyu2](pzmcw4zn) with it: 煮飯 zyu2 faan6 \"cook rice, make a meal\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "klaappz7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32303073"
+    },
+    {
+      "id": "ndb9y3ug",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32351657"
+    },
+    {
+      "id": "jmqb6sd8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885520"
+    },
+    {
+      "id": "ytxobgct",
+      "corpus": "cantohok",
+      "line": "ytxobgct"
+    },
+    {
+      "id": "fp10oru9",
+      "corpus": "cantohok",
+      "line": "e526c14o"
+    },
+    {
+      "id": "a22nqbck",
+      "corpus": "tatoeba",
+      "line": "665022"
+    },
+    {
+      "id": "k37d4kh9",
+      "corpus": "tatoeba",
+      "line": "389955"
+    }
+  ]
 }

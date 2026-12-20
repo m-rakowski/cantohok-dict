@@ -1,47 +1,47 @@
 {
   "id": "vkpxzdbf",
   "partOfSpeech": "adv",
+  "meaning": "not A but B, B instead",
   "english": [
     {
       "id": "03bd15du",
-      "word": "instead",
-      "meaning": "not A but B, B instead",
-      "note": "唔係 goes before what is wrong, 而係 before what is right: 唔係今日，而係聽日 m4 hai6 gam1 jat6, ji4 hai6 ting1 jat6 \"not today, but tomorrow\"",
-      "exampleSentences": [
-        {
-          "id": "onxi3dsn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144623"
-        },
-        {
-          "id": "djgzde1x",
-          "corpus": "cantohok",
-          "line": "djgzde1x"
-        },
-        {
-          "id": "b188uex6",
-          "corpus": "cantohok",
-          "line": "uwlndl5n"
-        },
-        {
-          "id": "dghmjxw8",
-          "corpus": "tatoeba",
-          "line": "6475170"
-        },
-        {
-          "id": "lgcfwh0i",
-          "corpus": "cantohok",
-          "line": "izx9qlfu"
-        },
-        {
-          "id": "poy28du8",
-          "corpus": "hambaanglaang",
-          "line": "00142p#0018"
-        }
-      ]
+      "word": "instead"
     }
   ],
   "traditional": "唔係…而係",
   "jyutping": "m4 hai6 … ji4 hai6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "唔係 goes before what is wrong, 而係 before what is right: 唔係今日，而係聽日 m4 hai6 gam1 jat6, ji4 hai6 ting1 jat6 \"not today, but tomorrow\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "onxi3dsn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144623"
+    },
+    {
+      "id": "djgzde1x",
+      "corpus": "cantohok",
+      "line": "djgzde1x"
+    },
+    {
+      "id": "b188uex6",
+      "corpus": "cantohok",
+      "line": "uwlndl5n"
+    },
+    {
+      "id": "dghmjxw8",
+      "corpus": "tatoeba",
+      "line": "6475170"
+    },
+    {
+      "id": "lgcfwh0i",
+      "corpus": "cantohok",
+      "line": "izx9qlfu"
+    },
+    {
+      "id": "poy28du8",
+      "corpus": "hambaanglaang",
+      "line": "00142p#0018"
+    }
+  ]
 }

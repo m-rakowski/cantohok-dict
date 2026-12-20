@@ -1,40 +1,36 @@
 {
   "id": "rg6hs6lz",
   "partOfSpeech": "noun",
+  "meaning": "lasting emotional effect of a bad experience",
   "english": [
     {
       "id": "2exxysji",
-      "word": "trauma",
-      "meaning": "lasting emotional effect of a bad experience",
-      "note": "literally \"shadow\"",
-      "exampleSentences": [
-        {
-          "id": "8358nb7v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955262"
-        },
-        {
-          "id": "elfbhrip",
-          "corpus": "cantohok",
-          "line": "elfbhrip"
-        }
-      ]
+      "word": "trauma"
     },
     {
       "id": "oql2u5z4",
-      "word": "emotional scar",
-      "meaning": "lasting emotional effect of a bad experience",
-      "note": "literally \"shadow\"",
-      "exampleSentences": [
-        {
-          "id": "bsjqzprn",
-          "corpus": "cantohok",
-          "line": "bsjqzprn"
-        }
-      ]
+      "word": "emotional scar"
     }
   ],
   "traditional": "陰影",
   "jyutping": "jam1 jing2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "literally \"shadow\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8358nb7v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955262"
+    },
+    {
+      "id": "elfbhrip",
+      "corpus": "cantohok",
+      "line": "elfbhrip"
+    },
+    {
+      "id": "bsjqzprn",
+      "corpus": "cantohok",
+      "line": "bsjqzprn"
+    }
+  ]
 }

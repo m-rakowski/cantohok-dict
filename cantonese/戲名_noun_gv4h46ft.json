@@ -1,26 +1,26 @@
 {
   "id": "gv4h46ft",
   "partOfSpeech": "noun",
+  "meaning": "name of a film",
   "english": [
     {
       "id": "msqpqqst",
-      "word": "film title",
-      "meaning": "name of a film",
-      "exampleSentences": [
-        {
-          "id": "496pjt4a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142557"
-        },
-        {
-          "id": "lmi2eryb",
-          "corpus": "hkcancor",
-          "line": "084168612e42b727"
-        }
-      ]
+      "word": "film title"
     }
   ],
   "traditional": "戲名",
   "jyutping": "hei3 meng2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "496pjt4a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142557"
+    },
+    {
+      "id": "lmi2eryb",
+      "corpus": "hkcancor",
+      "line": "084168612e42b727"
+    }
+  ]
 }

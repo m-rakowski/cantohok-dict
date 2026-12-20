@@ -1,45 +1,39 @@
 {
   "id": "a09ps3xy",
   "partOfSpeech": "noun",
+  "meaning": "pastime, something done for amusement",
   "english": [
     {
       "id": "pjyjdfhb",
-      "word": "diversion",
-      "meaning": "pastime, something done for amusement",
-      "exampleSentences": [
-        {
-          "id": "grfjmuzk",
-          "corpus": "cantohok",
-          "line": "grfjmuzk"
-        }
-      ]
+      "word": "diversion"
     },
     {
       "id": "b1b2qasg",
-      "word": "amusement",
-      "meaning": "pastime, something done for amusement",
-      "exampleSentences": [
-        {
-          "id": "bej004vl",
-          "corpus": "cantohok",
-          "line": "bej004vl"
-        }
-      ]
+      "word": "amusement"
     },
     {
       "id": "db8l7lvk",
-      "word": "pastime",
-      "meaning": "pastime, something done for amusement",
-      "exampleSentences": [
-        {
-          "id": "v4fk02hs",
-          "corpus": "cantohok",
-          "line": "v4fk02hs"
-        }
-      ]
+      "word": "pastime"
     }
   ],
   "traditional": "消遣",
   "jyutping": "siu1 hin2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "grfjmuzk",
+      "corpus": "cantohok",
+      "line": "grfjmuzk"
+    },
+    {
+      "id": "bej004vl",
+      "corpus": "cantohok",
+      "line": "bej004vl"
+    },
+    {
+      "id": "v4fk02hs",
+      "corpus": "cantohok",
+      "line": "v4fk02hs"
+    }
+  ]
 }

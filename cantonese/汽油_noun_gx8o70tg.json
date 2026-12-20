@@ -1,40 +1,36 @@
 {
   "id": "gx8o70tg",
   "partOfSpeech": "noun",
+  "meaning": "petrol, gasoline for vehicles",
   "english": [
     {
       "id": "iyshbj2q",
-      "word": "petrol",
-      "meaning": "petrol, gasoline for vehicles",
-      "note": "in speech, often [電油 din6 jau4](ghw7v2jq)",
-      "exampleSentences": [
-        {
-          "id": "9ghkdlez",
-          "corpus": "cantohok",
-          "line": "9ghkdlez"
-        },
-        {
-          "id": "wu4nd2eq",
-          "corpus": "cantohok",
-          "line": "nba1v9j0"
-        }
-      ]
+      "word": "petrol"
     },
     {
       "id": "jlsara2o",
-      "word": "gas",
-      "meaning": "petrol, gasoline for vehicles",
-      "note": "in speech, often [電油 din6 jau4](ghw7v2jq)",
-      "exampleSentences": [
-        {
-          "id": "jrm2man0",
-          "corpus": "cantohok",
-          "line": "jrm2man0"
-        }
-      ]
+      "word": "gas"
     }
   ],
   "traditional": "汽油",
   "jyutping": "hei3 jau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in speech, often [電油 din6 jau4](ghw7v2jq)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9ghkdlez",
+      "corpus": "cantohok",
+      "line": "9ghkdlez"
+    },
+    {
+      "id": "wu4nd2eq",
+      "corpus": "cantohok",
+      "line": "nba1v9j0"
+    },
+    {
+      "id": "jrm2man0",
+      "corpus": "cantohok",
+      "line": "jrm2man0"
+    }
+  ]
 }

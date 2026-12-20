@@ -1,44 +1,41 @@
 {
   "id": "xw5x7e83",
   "partOfSpeech": "verb",
+  "meaning": "to insist, firmly hold to a view or demand",
   "english": [
     {
       "id": "ax3fnevz",
-      "word": "insist",
-      "meaning": "to insist, firmly hold to a view or demand",
-      "note": "often as [堅持要 gin1 ci4 jiu3](f23nvkba) before an action: 我堅持要畀錢 ngo5 gin1 ci4 jiu3 bei2 cin2 \"I insist on paying\"",
-      "exampleSentences": [
-        {
-          "id": "d5dngldo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061964"
-        },
-        {
-          "id": "m25xqzrl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40804010"
-        },
-        {
-          "id": "6prosio6",
-          "corpus": "cantohok",
-          "line": "6prosio6"
-        },
-        {
-          "id": "s9iy2f0g",
-          "corpus": "tatoeba",
-          "line": "2075242"
-        }
-      ]
+      "word": "insist"
     },
     {
       "id": "1tnf7jyk",
-      "word": "insist on",
-      "meaning": "to insist, firmly hold to a view or demand",
-      "note": "often as [堅持要 gin1 ci4 jiu3](f23nvkba) before an action: 我堅持要畀錢 ngo5 gin1 ci4 jiu3 bei2 cin2 \"I insist on paying\"",
-      "exampleSentences": []
+      "word": "insist on"
     }
   ],
   "traditional": "堅持",
   "jyutping": "gin1 ci4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often as [堅持要 gin1 ci4 jiu3](f23nvkba) before an action: 我堅持要畀錢 ngo5 gin1 ci4 jiu3 bei2 cin2 \"I insist on paying\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "d5dngldo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061964"
+    },
+    {
+      "id": "m25xqzrl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40804010"
+    },
+    {
+      "id": "6prosio6",
+      "corpus": "cantohok",
+      "line": "6prosio6"
+    },
+    {
+      "id": "s9iy2f0g",
+      "corpus": "tatoeba",
+      "line": "2075242"
+    }
+  ]
 }

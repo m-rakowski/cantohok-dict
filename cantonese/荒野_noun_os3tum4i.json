@@ -1,36 +1,32 @@
 {
   "id": "os3tum4i",
   "partOfSpeech": "noun",
+  "meaning": "wild, uncultivated land",
   "english": [
     {
       "id": "jekwzlnh",
-      "word": "wilderness",
-      "meaning": "wild, uncultivated land",
-      "register": "written",
-      "note": "mostly a written word.",
-      "exampleSentences": [
-        {
-          "id": "ygenbm2f",
-          "corpus": "cantohok",
-          "line": "ygenbm2f"
-        }
-      ]
+      "word": "wilderness"
     },
     {
       "id": "aau2d7e0",
-      "word": "wasteland",
-      "meaning": "wild, uncultivated land",
-      "note": "mostly a written word.",
-      "exampleSentences": [
-        {
-          "id": "wd3qd1j6",
-          "corpus": "cantohok",
-          "line": "wd3qd1j6"
-        }
-      ]
+      "word": "wasteland"
     }
   ],
   "traditional": "荒野",
   "jyutping": "fong1 je5",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "mostly a written word.",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ygenbm2f",
+      "corpus": "cantohok",
+      "line": "ygenbm2f"
+    },
+    {
+      "id": "wd3qd1j6",
+      "corpus": "cantohok",
+      "line": "wd3qd1j6"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "mnaamhbz",
   "partOfSpeech": "adv",
+  "meaning": "in all cases, without exception",
   "english": [
     {
       "id": "tz3g9k4v",
-      "word": "without exception",
-      "meaning": "in all cases, without exception",
-      "register": "written",
-      "note": "written and formal; goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "8ijis249",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886029"
-        },
-        {
-          "id": "z9xbq1zk",
-          "corpus": "cantohok",
-          "line": "z9xbq1zk"
-        }
-      ]
+      "word": "without exception"
     }
   ],
   "traditional": "一概",
   "jyutping": "jat1 koi3",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "written and formal; goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "8ijis249",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886029"
+    },
+    {
+      "id": "z9xbq1zk",
+      "corpus": "cantohok",
+      "line": "z9xbq1zk"
+    }
+  ]
 }

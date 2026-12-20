@@ -1,42 +1,42 @@
 {
   "id": "fmieg7fa",
   "partOfSpeech": "verb",
+  "meaning": "to tell someone, to let someone know",
   "english": [
     {
       "id": "cm60dnrn",
-      "word": "inform",
-      "meaning": "to tell someone, to let someone know",
-      "note": "the person told goes between 話畀 waa6 bei2 and 知 zi1: 話畀我知 waa6 bei2 ngo5 zi1 \"tell me\". What you tell them comes after: 佢話畀我知… keoi5 waa6 bei2 ngo5 zi1 \"they told me that…\"",
-      "exampleSentences": [
-        {
-          "id": "3s2b66jc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126471"
-        },
-        {
-          "id": "25a3zifc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902590"
-        },
-        {
-          "id": "uemuqjxr",
-          "corpus": "cantohok",
-          "line": "hcagwdvb"
-        },
-        {
-          "id": "5bc798sr",
-          "corpus": "cantohok",
-          "line": "5bc798sr"
-        },
-        {
-          "id": "86vcr1yp",
-          "corpus": "tatoeba",
-          "line": "6479856"
-        }
-      ]
+      "word": "inform"
     }
   ],
   "traditional": "話畀…知",
   "jyutping": "waa6 bei2 … zi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person told goes between 話畀 waa6 bei2 and 知 zi1: 話畀我知 waa6 bei2 ngo5 zi1 \"tell me\". What you tell them comes after: 佢話畀我知… keoi5 waa6 bei2 ngo5 zi1 \"they told me that…\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3s2b66jc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126471"
+    },
+    {
+      "id": "25a3zifc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902590"
+    },
+    {
+      "id": "uemuqjxr",
+      "corpus": "cantohok",
+      "line": "hcagwdvb"
+    },
+    {
+      "id": "5bc798sr",
+      "corpus": "cantohok",
+      "line": "5bc798sr"
+    },
+    {
+      "id": "86vcr1yp",
+      "corpus": "tatoeba",
+      "line": "6479856"
+    }
+  ]
 }

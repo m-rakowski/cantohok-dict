@@ -1,37 +1,37 @@
 {
   "id": "jgoxaow7",
   "partOfSpeech": "noun",
+  "meaning": "a couple, meaning two or three",
   "english": [
     {
       "id": "fkgxoktm",
-      "word": "couple",
-      "meaning": "a couple, meaning two or three",
-      "note": "個 go3 is the classifier, so nouns that take a different classifier need that one in its place. For exactly two see [兩個 loeng5 go3](jrzj6say)",
-      "exampleSentences": [
-        {
-          "id": "tudy8cpp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37612854"
-        },
-        {
-          "id": "kwgp84e8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41000052"
-        },
-        {
-          "id": "rwtes2oq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070508"
-        },
-        {
-          "id": "t6ewsak4",
-          "corpus": "cantohok",
-          "line": "t6ewsak4"
-        }
-      ]
+      "word": "couple"
     }
   ],
   "traditional": "兩三個",
   "jyutping": "loeng5 saam1 go3",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "個 go3 is the classifier, so nouns that take a different classifier need that one in its place. For exactly two see [兩個 loeng5 go3](jrzj6say)",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "tudy8cpp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37612854"
+    },
+    {
+      "id": "kwgp84e8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41000052"
+    },
+    {
+      "id": "rwtes2oq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070508"
+    },
+    {
+      "id": "t6ewsak4",
+      "corpus": "cantohok",
+      "line": "t6ewsak4"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "znza7wux",
   "partOfSpeech": "noun",
+  "meaning": "news bulletin",
   "english": [
     {
       "id": "yttcu5k0",
-      "word": "bulletin",
-      "meaning": "news bulletin",
-      "exampleSentences": [
-        {
-          "id": "0eoz8lf8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41059112"
-        },
-        {
-          "id": "ibc1g876",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40867195"
-        },
-        {
-          "id": "tztnh79v",
-          "corpus": "cantohok",
-          "line": "tztnh79v"
-        },
-        {
-          "id": "d528dg4u",
-          "corpus": "cantohok",
-          "line": "y1iud79g"
-        }
-      ]
+      "word": "bulletin"
     }
   ],
   "traditional": "新聞報道",
   "jyutping": "san1 man4 bou3 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0eoz8lf8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41059112"
+    },
+    {
+      "id": "ibc1g876",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40867195"
+    },
+    {
+      "id": "tztnh79v",
+      "corpus": "cantohok",
+      "line": "tztnh79v"
+    },
+    {
+      "id": "d528dg4u",
+      "corpus": "cantohok",
+      "line": "y1iud79g"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "ydygm955",
   "partOfSpeech": "phrase",
+  "meaning": "more or less, mostly done",
   "english": [
     {
       "id": "r1dxdw09",
-      "word": "more or less",
-      "meaning": "more or less, mostly done",
-      "note": "often follows a verb + 得 to say something is nearly finished: 做得七七八八 zou6 dak1 cat1 cat1 baat3 baat3 \"mostly done\"",
-      "exampleSentences": [
-        {
-          "id": "uai6xb0r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32332155"
-        },
-        {
-          "id": "gi5wlaqn",
-          "corpus": "hambaanglaang",
-          "line": "00227p#0033"
-        }
-      ]
+      "word": "more or less"
     }
   ],
   "traditional": "七七八八",
   "jyutping": "cat1 cat1 baat3 baat3",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "often follows a verb + 得 to say something is nearly finished: 做得七七八八 zou6 dak1 cat1 cat1 baat3 baat3 \"mostly done\"",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "uai6xb0r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32332155"
+    },
+    {
+      "id": "gi5wlaqn",
+      "corpus": "hambaanglaang",
+      "line": "00227p#0033"
+    }
+  ]
 }

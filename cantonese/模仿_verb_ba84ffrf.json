@@ -1,55 +1,51 @@
 {
   "id": "ba84ffrf",
   "partOfSpeech": "verb",
+  "meaning": "imitate, copy how someone does something",
   "english": [
     {
       "id": "5m9dhfe7",
-      "word": "imitate",
-      "meaning": "imitate, copy how someone does something",
-      "note": "for making a copy of a file or an object, see [複製 fuk1 zai3](z62fyox5)",
-      "exampleSentences": [
-        {
-          "id": "n1ndvdmi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38901701"
-        },
-        {
-          "id": "fdr0i448",
-          "corpus": "cantohok",
-          "line": "fdr0i448"
-        },
-        {
-          "id": "7ku7pswr",
-          "corpus": "cantohok",
-          "line": "7ku7pswr"
-        },
-        {
-          "id": "sakwpped",
-          "corpus": "cantohok",
-          "line": "9g1k8ozr"
-        },
-        {
-          "id": "dttyhhri",
-          "corpus": "cantohok",
-          "line": "8tdu99kc"
-        }
-      ]
+      "word": "imitate"
     },
     {
       "id": "a79bqxtq",
-      "word": "copy",
-      "meaning": "imitate, copy how someone does something",
-      "note": "for making a copy of a file or an object, see [複製 fuk1 zai3](z62fyox5)",
-      "exampleSentences": [
-        {
-          "id": "794h4f4s",
-          "corpus": "cantohok",
-          "line": "794h4f4s"
-        }
-      ]
+      "word": "copy"
     }
   ],
   "traditional": "模仿",
   "jyutping": "mou4 fong2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for making a copy of a file or an object, see [複製 fuk1 zai3](z62fyox5)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "n1ndvdmi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38901701"
+    },
+    {
+      "id": "fdr0i448",
+      "corpus": "cantohok",
+      "line": "fdr0i448"
+    },
+    {
+      "id": "7ku7pswr",
+      "corpus": "cantohok",
+      "line": "7ku7pswr"
+    },
+    {
+      "id": "sakwpped",
+      "corpus": "cantohok",
+      "line": "9g1k8ozr"
+    },
+    {
+      "id": "dttyhhri",
+      "corpus": "cantohok",
+      "line": "8tdu99kc"
+    },
+    {
+      "id": "794h4f4s",
+      "corpus": "cantohok",
+      "line": "794h4f4s"
+    }
+  ]
 }

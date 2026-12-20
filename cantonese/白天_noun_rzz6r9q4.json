@@ -1,27 +1,27 @@
 {
   "id": "rzz6r9q4",
   "partOfSpeech": "noun",
+  "meaning": "daytime, the hours when it is light",
   "english": [
     {
       "id": "mr3c71ox",
-      "word": "daytime",
-      "meaning": "daytime, the hours when it is light",
-      "note": "written style; in speech, usually 日頭 jat6 tau4",
-      "exampleSentences": [
-        {
-          "id": "ua3xxkaj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111362"
-        },
-        {
-          "id": "jfdln1bl",
-          "corpus": "cantohok",
-          "line": "g5lnr0lr"
-        }
-      ]
+      "word": "daytime"
     }
   ],
   "traditional": "白天",
   "jyutping": "baak6 tin1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "written style; in speech, usually 日頭 jat6 tau4",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "ua3xxkaj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111362"
+    },
+    {
+      "id": "jfdln1bl",
+      "corpus": "cantohok",
+      "line": "g5lnr0lr"
+    }
+  ]
 }

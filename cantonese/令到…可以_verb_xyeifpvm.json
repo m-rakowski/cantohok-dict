@@ -1,27 +1,27 @@
 {
   "id": "xyeifpvm",
   "partOfSpeech": "verb",
+  "meaning": "to make someone able to",
   "english": [
     {
       "id": "6zp1s2f9",
-      "word": "enable",
-      "meaning": "to make someone able to",
-      "note": "split around the person or thing: it goes after 令到, and the action it can now do goes after 可以",
-      "exampleSentences": [
-        {
-          "id": "rw2g4g5u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39223566"
-        },
-        {
-          "id": "jwvab91x",
-          "corpus": "cantohok",
-          "line": "jwvab91x"
-        }
-      ]
+      "word": "enable"
     }
   ],
   "traditional": "令到…可以",
   "jyutping": "ling6 dou3 … ho2 ji5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "split around the person or thing: it goes after 令到, and the action it can now do goes after 可以",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "rw2g4g5u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39223566"
+    },
+    {
+      "id": "jwvab91x",
+      "corpus": "cantohok",
+      "line": "jwvab91x"
+    }
+  ]
 }

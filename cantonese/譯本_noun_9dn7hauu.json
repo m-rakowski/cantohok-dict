@@ -1,31 +1,31 @@
 {
   "id": "9dn7hauu",
   "partOfSpeech": "noun",
+  "meaning": "translated version of a text",
   "english": [
     {
       "id": "o9lryhle",
-      "word": "rendering",
-      "meaning": "translated version of a text",
-      "exampleSentences": [
-        {
-          "id": "g3re8ths",
-          "corpus": "hkcancor",
-          "line": "a68d469dfd5ff132"
-        },
-        {
-          "id": "ono6zfsb",
-          "corpus": "hkcancor",
-          "line": "0a0b689632833711"
-        },
-        {
-          "id": "346m15xs",
-          "corpus": "cantohok",
-          "line": "346m15xs"
-        }
-      ]
+      "word": "rendering"
     }
   ],
   "traditional": "譯本",
   "jyutping": "jik6 bun2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "g3re8ths",
+      "corpus": "hkcancor",
+      "line": "a68d469dfd5ff132"
+    },
+    {
+      "id": "ono6zfsb",
+      "corpus": "hkcancor",
+      "line": "0a0b689632833711"
+    },
+    {
+      "id": "346m15xs",
+      "corpus": "cantohok",
+      "line": "346m15xs"
+    }
+  ]
 }

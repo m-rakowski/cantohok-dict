@@ -1,41 +1,37 @@
 {
   "id": "b27k702h",
   "partOfSpeech": "noun",
+  "meaning": "hobby; liking for something",
   "english": [
     {
       "id": "1hyaa2w7",
-      "word": "fondness",
-      "meaning": "hobby; liking for something",
-      "note": "written style; in speech, usually 興趣 hing3 ceoi3. Here 好 is read hou3, not [好 hou2](ux04i44v) \"good\"",
-      "exampleSentences": [
-        {
-          "id": "igw2zsfl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843538"
-        },
-        {
-          "id": "2zm95aav",
-          "corpus": "cantohok",
-          "line": "2zm95aav"
-        }
-      ]
+      "word": "fondness"
     },
     {
       "id": "ag0up9vm",
-      "word": "hobby",
-      "meaning": "hobby; liking for something",
-      "register": "written",
-      "note": "written style; in speech, usually 興趣 hing3 ceoi3. Here 好 is read hou3, not [好 hou2](ux04i44v) \"good\"",
-      "exampleSentences": [
-        {
-          "id": "5d8xzcwd",
-          "corpus": "cantohok",
-          "line": "5d8xzcwd"
-        }
-      ]
+      "word": "hobby"
     }
   ],
   "traditional": "愛好",
   "jyutping": "oi3 hou3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written style; in speech, usually 興趣 hing3 ceoi3. Here 好 is read hou3, not [好 hou2](ux04i44v) \"good\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "igw2zsfl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843538"
+    },
+    {
+      "id": "2zm95aav",
+      "corpus": "cantohok",
+      "line": "2zm95aav"
+    },
+    {
+      "id": "5d8xzcwd",
+      "corpus": "cantohok",
+      "line": "5d8xzcwd"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "vwsyiyq0",
   "partOfSpeech": "noun",
+  "meaning": "casual greeting borrowed from English",
   "english": [
     {
       "id": "d21rp0iv",
-      "word": "hello",
-      "meaning": "casual greeting borrowed from English",
-      "register": "slang",
-      "note": "slang, for informal hellos. To answer the phone see: [喂 wai2](fs4jwwos)",
-      "exampleSentences": [
-        {
-          "id": "q4j5mup9",
-          "corpus": "tatoeba",
-          "line": "466373"
-        },
-        {
-          "id": "7psddscx",
-          "corpus": "cantohok",
-          "line": "7psddscx"
-        }
-      ]
+      "word": "hello"
     }
   ],
   "traditional": "哈佬",
   "jyutping": "haa1 lou2",
-  "cantonesePartOfSpeech": "interjection"
+  "register": "slang",
+  "note": "slang, for informal hellos. To answer the phone see: [喂 wai2](fs4jwwos)",
+  "cantonesePartOfSpeech": "interjection",
+  "exampleSentences": [
+    {
+      "id": "q4j5mup9",
+      "corpus": "tatoeba",
+      "line": "466373"
+    },
+    {
+      "id": "7psddscx",
+      "corpus": "cantohok",
+      "line": "7psddscx"
+    }
+  ]
 }

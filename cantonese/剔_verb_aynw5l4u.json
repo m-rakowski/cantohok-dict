@@ -1,32 +1,32 @@
 {
   "id": "aynw5l4u",
   "partOfSpeech": "verb",
+  "meaning": "to tick, mark with a ✓",
   "english": [
     {
       "id": "buko7kum",
-      "word": "check",
-      "meaning": "to tick, mark with a ✓",
-      "note": "the tick mark itself is [剔號 tik1 hou6](udspqdp0)",
-      "exampleSentences": [
-        {
-          "id": "3hwv5ntn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011261"
-        },
-        {
-          "id": "nep0ss16",
-          "corpus": "cantohok",
-          "line": "nep0ss16"
-        },
-        {
-          "id": "iwqbwxhq",
-          "corpus": "cantohok",
-          "line": "r52nploy"
-        }
-      ]
+      "word": "check"
     }
   ],
   "traditional": "剔",
   "jyutping": "tik1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the tick mark itself is [剔號 tik1 hou6](udspqdp0)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3hwv5ntn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011261"
+    },
+    {
+      "id": "nep0ss16",
+      "corpus": "cantohok",
+      "line": "nep0ss16"
+    },
+    {
+      "id": "iwqbwxhq",
+      "corpus": "cantohok",
+      "line": "r52nploy"
+    }
+  ]
 }

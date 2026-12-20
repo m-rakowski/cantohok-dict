@@ -1,60 +1,56 @@
 {
   "id": "lf62s6bh",
   "partOfSpeech": "adv",
+  "meaning": "at one time in the past",
   "english": [
     {
       "id": "xopk8np2",
-      "word": "formerly",
-      "meaning": "at one time in the past",
-      "note": "goes before the verb: 曾經有一條橋 cang4 ging1 jau5 jat1 tiu4 kiu4 \"there used to be a bridge\". Careful: \"once\" meaning one time is [一次 jat1 ci3](hg0hdb4n)",
-      "exampleSentences": [
-        {
-          "id": "bas22s0j",
-          "corpus": "tatoeba",
-          "line": "6116859"
-        },
-        {
-          "id": "dth306cz",
-          "corpus": "cantohok",
-          "line": "dth306cz"
-        },
-        {
-          "id": "7v5vqbv5",
-          "corpus": "tatoeba",
-          "line": "4826759"
-        }
-      ]
+      "word": "formerly"
     },
     {
       "id": "chc2szlx",
-      "word": "once",
-      "meaning": "at one time in the past",
-      "note": "goes before the verb: 曾經有一條橋 cang4 ging1 jau5 jat1 tiu4 kiu4 \"there used to be a bridge\". Careful: \"once\" meaning one time is [一次 jat1 ci3](hg0hdb4n)",
-      "exampleSentences": [
-        {
-          "id": "441nucqs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113943"
-        },
-        {
-          "id": "jalfngtq",
-          "corpus": "hkcancor",
-          "line": "28790df58223f7ce"
-        },
-        {
-          "id": "en57yjyx",
-          "corpus": "cantohok",
-          "line": "en57yjyx"
-        },
-        {
-          "id": "53nowm7b",
-          "corpus": "hambaanglaang",
-          "line": "00243#0000"
-        }
-      ]
+      "word": "once"
     }
   ],
   "traditional": "曾經",
   "jyutping": "cang4 ging1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 曾經有一條橋 cang4 ging1 jau5 jat1 tiu4 kiu4 \"there used to be a bridge\". Careful: \"once\" meaning one time is [一次 jat1 ci3](hg0hdb4n)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "bas22s0j",
+      "corpus": "tatoeba",
+      "line": "6116859"
+    },
+    {
+      "id": "dth306cz",
+      "corpus": "cantohok",
+      "line": "dth306cz"
+    },
+    {
+      "id": "7v5vqbv5",
+      "corpus": "tatoeba",
+      "line": "4826759"
+    },
+    {
+      "id": "441nucqs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113943"
+    },
+    {
+      "id": "jalfngtq",
+      "corpus": "hkcancor",
+      "line": "28790df58223f7ce"
+    },
+    {
+      "id": "en57yjyx",
+      "corpus": "cantohok",
+      "line": "en57yjyx"
+    },
+    {
+      "id": "53nowm7b",
+      "corpus": "hambaanglaang",
+      "line": "00243#0000"
+    }
+  ]
 }

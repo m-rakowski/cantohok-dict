@@ -1,33 +1,30 @@
 {
   "id": "t7ot6uhz",
   "partOfSpeech": "adj",
+  "meaning": "gory, full of blood and violence",
   "english": [
     {
       "id": "vn2jl0by",
-      "word": "gory",
-      "meaning": "gory, full of blood and violence",
-      "exampleSentences": [
-        {
-          "id": "u3wzff7o",
-          "corpus": "cantohok",
-          "line": "u3wzff7o"
-        }
-      ]
+      "word": "gory"
     },
     {
       "id": "sw2qnsk1",
-      "word": "bloody",
-      "meaning": "gory, full of blood and violence",
-      "exampleSentences": [
-        {
-          "id": "ddkjljef",
-          "corpus": "cantohok",
-          "line": "ddkjljef"
-        }
-      ]
+      "word": "bloody"
     }
   ],
   "traditional": "血腥",
   "jyutping": "hyut3 seng1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "u3wzff7o",
+      "corpus": "cantohok",
+      "line": "u3wzff7o"
+    },
+    {
+      "id": "ddkjljef",
+      "corpus": "cantohok",
+      "line": "ddkjljef"
+    }
+  ]
 }

@@ -1,36 +1,32 @@
 {
   "id": "pmro052q",
   "partOfSpeech": "noun",
+  "meaning": "a change for the worse",
   "english": [
     {
       "id": "of6cc16s",
-      "word": "decline",
-      "meaning": "a change for the worse",
-      "note": "formal, leaning towards written language",
-      "exampleSentences": [
-        {
-          "id": "l2a8x6y9",
-          "corpus": "cantohok",
-          "line": "l2a8x6y9"
-        }
-      ]
+      "word": "decline"
     },
     {
       "id": "r96zf0re",
-      "word": "deterioration",
-      "meaning": "a change for the worse",
-      "register": "written",
-      "note": "formal, leaning towards written language",
-      "exampleSentences": [
-        {
-          "id": "i9x85pe0",
-          "corpus": "cantohok",
-          "line": "i9x85pe0"
-        }
-      ]
+      "word": "deterioration"
     }
   ],
   "traditional": "惡化",
   "jyutping": "ok3 faa3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "formal, leaning towards written language",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "l2a8x6y9",
+      "corpus": "cantohok",
+      "line": "l2a8x6y9"
+    },
+    {
+      "id": "i9x85pe0",
+      "corpus": "cantohok",
+      "line": "i9x85pe0"
+    }
+  ]
 }

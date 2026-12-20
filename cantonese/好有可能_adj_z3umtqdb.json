@@ -1,45 +1,41 @@
 {
   "id": "z3umtqdb",
   "partOfSpeech": "adj",
+  "meaning": "very likely, probable",
   "english": [
     {
       "id": "mj8own3i",
-      "word": "likely",
-      "meaning": "very likely, probable",
-      "note": "goes after the subject and before the verb, often with [會 wui5](z0uz4yzt): 佢好有可能會嚟 keoi5 hou2 jau5 ho2 nang4 wui5 lai4 \"he will very likely come\"",
-      "exampleSentences": [
-        {
-          "id": "y6v7p5so",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085805"
-        },
-        {
-          "id": "g5gwfnc1",
-          "corpus": "cantohok",
-          "line": "g5gwfnc1"
-        },
-        {
-          "id": "sq7du0ft",
-          "corpus": "tatoeba",
-          "line": "661186"
-        }
-      ]
+      "word": "likely"
     },
     {
       "id": "b7ad5ifz",
-      "word": "probable",
-      "meaning": "very likely, probable",
-      "note": "goes after the subject and before the verb, often with [會 wui5](z0uz4yzt): 佢好有可能會嚟 keoi5 hou2 jau5 ho2 nang4 wui5 lai4 \"he will very likely come\"",
-      "exampleSentences": [
-        {
-          "id": "bm1tcym9",
-          "corpus": "cantohok",
-          "line": "bm1tcym9"
-        }
-      ]
+      "word": "probable"
     }
   ],
   "traditional": "好有可能",
   "jyutping": "hou2 jau5 ho2 nang4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes after the subject and before the verb, often with [會 wui5](z0uz4yzt): 佢好有可能會嚟 keoi5 hou2 jau5 ho2 nang4 wui5 lai4 \"he will very likely come\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "y6v7p5so",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085805"
+    },
+    {
+      "id": "g5gwfnc1",
+      "corpus": "cantohok",
+      "line": "g5gwfnc1"
+    },
+    {
+      "id": "sq7du0ft",
+      "corpus": "tatoeba",
+      "line": "661186"
+    },
+    {
+      "id": "bm1tcym9",
+      "corpus": "cantohok",
+      "line": "bm1tcym9"
+    }
+  ]
 }

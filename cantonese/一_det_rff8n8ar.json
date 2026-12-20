@@ -1,57 +1,57 @@
 {
   "id": "rff8n8ar",
   "partOfSpeech": "det",
+  "meaning": "\"a\" meaning one, as in \"a hundred\" or \"a thousand\"",
   "english": [
     {
       "id": "5ms80yww",
-      "word": "a",
-      "meaning": "\"a\" meaning one, as in \"a hundred\" or \"a thousand\"",
-      "note": "goes before a number unit or classifier, eg. 一百 jat1 baak3 \"a hundred\", 一個人 jat1 go3 jan4 \"a person\". Careful: 一萬 jat1 maan6 is \"ten thousand\"",
-      "exampleSentences": [
-        {
-          "id": "czqkrr9l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154988"
-        },
-        {
-          "id": "1toxmtxo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822153"
-        },
-        {
-          "id": "3xidgvi2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32967825"
-        },
-        {
-          "id": "9u2n7hyr",
-          "corpus": "hkcancor",
-          "line": "7cb2139c9c0e35cd"
-        },
-        {
-          "id": "mkatfme3",
-          "corpus": "hkcancor",
-          "line": "73a3c60e17e57670"
-        },
-        {
-          "id": "0y3m03vc",
-          "corpus": "cantohok",
-          "line": "0y3m03vc"
-        },
-        {
-          "id": "edm3ca83",
-          "corpus": "tatoeba",
-          "line": "4826773"
-        },
-        {
-          "id": "i64zm5eb",
-          "corpus": "cantohok",
-          "line": "x74k5eax"
-        }
-      ]
+      "word": "a"
     }
   ],
   "traditional": "一",
   "jyutping": "jat1",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "goes before a number unit or classifier, eg. 一百 jat1 baak3 \"a hundred\", 一個人 jat1 go3 jan4 \"a person\". Careful: 一萬 jat1 maan6 is \"ten thousand\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "czqkrr9l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154988"
+    },
+    {
+      "id": "1toxmtxo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822153"
+    },
+    {
+      "id": "3xidgvi2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32967825"
+    },
+    {
+      "id": "9u2n7hyr",
+      "corpus": "hkcancor",
+      "line": "7cb2139c9c0e35cd"
+    },
+    {
+      "id": "mkatfme3",
+      "corpus": "hkcancor",
+      "line": "73a3c60e17e57670"
+    },
+    {
+      "id": "0y3m03vc",
+      "corpus": "cantohok",
+      "line": "0y3m03vc"
+    },
+    {
+      "id": "edm3ca83",
+      "corpus": "tatoeba",
+      "line": "4826773"
+    },
+    {
+      "id": "i64zm5eb",
+      "corpus": "cantohok",
+      "line": "x74k5eax"
+    }
+  ]
 }

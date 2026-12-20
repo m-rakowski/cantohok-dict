@@ -1,31 +1,31 @@
 {
   "id": "7lzl7i4e",
   "partOfSpeech": "verb",
+  "meaning": "to state clearly, especially in advance",
   "english": [
     {
       "id": "w6nvw6tj",
-      "word": "declare",
-      "meaning": "to state clearly, especially in advance",
-      "exampleSentences": [
-        {
-          "id": "9xd0bjvg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40692644"
-        },
-        {
-          "id": "u64sx3du",
-          "corpus": "hkcancor",
-          "line": "b9d8763942252b02"
-        },
-        {
-          "id": "lhmcwkzh",
-          "corpus": "cantohok",
-          "line": "qjs7fxyg"
-        }
-      ]
+      "word": "declare"
     }
   ],
   "traditional": "話明",
   "jyutping": "waa6 ming4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9xd0bjvg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40692644"
+    },
+    {
+      "id": "u64sx3du",
+      "corpus": "hkcancor",
+      "line": "b9d8763942252b02"
+    },
+    {
+      "id": "lhmcwkzh",
+      "corpus": "cantohok",
+      "line": "qjs7fxyg"
+    }
+  ]
 }

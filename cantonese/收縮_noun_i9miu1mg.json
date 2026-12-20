@@ -1,31 +1,31 @@
 {
   "id": "i9miu1mg",
   "partOfSpeech": "noun",
+  "meaning": "shrinkage, getting smaller in size",
   "english": [
     {
       "id": "fbpf82a8",
-      "word": "shrinkage",
-      "meaning": "shrinkage, getting smaller in size",
-      "exampleSentences": [
-        {
-          "id": "jhz13gpy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300820"
-        },
-        {
-          "id": "9zggub2h",
-          "corpus": "cantohok",
-          "line": "9zggub2h"
-        },
-        {
-          "id": "5qp0qzoe",
-          "corpus": "cantohok",
-          "line": "6i76wnz5"
-        }
-      ]
+      "word": "shrinkage"
     }
   ],
   "traditional": "收縮",
   "jyutping": "sau1 suk1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jhz13gpy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300820"
+    },
+    {
+      "id": "9zggub2h",
+      "corpus": "cantohok",
+      "line": "9zggub2h"
+    },
+    {
+      "id": "5qp0qzoe",
+      "corpus": "cantohok",
+      "line": "6i76wnz5"
+    }
+  ]
 }

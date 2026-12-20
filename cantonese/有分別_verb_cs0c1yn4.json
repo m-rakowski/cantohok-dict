@@ -1,27 +1,27 @@
 {
   "id": "cs0c1yn4",
   "partOfSpeech": "verb",
+  "meaning": "to differ, to be different",
   "english": [
     {
       "id": "llz9dpao",
-      "word": "vary",
-      "meaning": "to differ, to be different",
-      "note": "literally \"have a difference\": 有 jau5 \"have\" plus [分別 fan1 bit6](lln4kpm7) \"difference\"",
-      "exampleSentences": [
-        {
-          "id": "mvbn9646",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41060647"
-        },
-        {
-          "id": "rvpsqphv",
-          "corpus": "cantohok",
-          "line": "rvpsqphv"
-        }
-      ]
+      "word": "vary"
     }
   ],
   "traditional": "有分別",
   "jyutping": "jau5 fan1 bit6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "literally \"have a difference\": 有 jau5 \"have\" plus [分別 fan1 bit6](lln4kpm7) \"difference\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mvbn9646",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41060647"
+    },
+    {
+      "id": "rvpsqphv",
+      "corpus": "cantohok",
+      "line": "rvpsqphv"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "drb6isks",
   "partOfSpeech": "prep",
+  "meaning": "behind in progress or ranking, lagging",
   "english": [
     {
       "id": "n592trxg",
-      "word": "behind",
-      "meaning": "behind in progress or ranking, lagging",
-      "note": "Careful: for where something is, \"behind\" is 後面 hau6 min6",
-      "exampleSentences": [
-        {
-          "id": "ig6um7bv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990749"
-        },
-        {
-          "id": "zgau8hvx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40809586"
-        },
-        {
-          "id": "rsjcmu55",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32967533"
-        },
-        {
-          "id": "nxo45y4q",
-          "corpus": "cantohok",
-          "line": "nxo45y4q"
-        },
-        {
-          "id": "4jjcua44",
-          "corpus": "cantohok",
-          "line": "8hy00laq"
-        }
-      ]
+      "word": "behind"
     }
   ],
   "traditional": "落後",
   "jyutping": "lok6 hau6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for where something is, \"behind\" is 後面 hau6 min6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ig6um7bv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990749"
+    },
+    {
+      "id": "zgau8hvx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40809586"
+    },
+    {
+      "id": "rsjcmu55",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32967533"
+    },
+    {
+      "id": "nxo45y4q",
+      "corpus": "cantohok",
+      "line": "nxo45y4q"
+    },
+    {
+      "id": "4jjcua44",
+      "corpus": "cantohok",
+      "line": "8hy00laq"
+    }
+  ]
 }

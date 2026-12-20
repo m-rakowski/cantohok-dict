@@ -1,69 +1,66 @@
 {
   "id": "scvf3uwf",
   "partOfSpeech": "verb",
+  "meaning": "show that something is true",
   "english": [
     {
       "id": "hfrhzrl0",
-      "word": "prove",
-      "meaning": "show that something is true",
-      "note": "Careful: to demonstrate how to do something is 示範 si6 faan6",
-      "exampleSentences": [
-        {
-          "id": "oiarrqlg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39503750"
-        },
-        {
-          "id": "qvx1pmoc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957531"
-        },
-        {
-          "id": "4toag5u1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209017"
-        },
-        {
-          "id": "eq6wku94",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999620"
-        },
-        {
-          "id": "foha8qlq",
-          "corpus": "tatoeba",
-          "line": "6120121"
-        },
-        {
-          "id": "0w0wy95h",
-          "corpus": "cantohok",
-          "line": "ccoinm30"
-        },
-        {
-          "id": "t9tskmg9",
-          "corpus": "cantohok",
-          "line": "qnatasiy"
-        },
-        {
-          "id": "1gs93in4",
-          "corpus": "tatoeba",
-          "line": "6318064"
-        },
-        {
-          "id": "y3ksxg7q",
-          "corpus": "cantohok",
-          "line": "y3ksxg7q"
-        }
-      ]
+      "word": "prove"
     },
     {
       "id": "j65ce488",
-      "word": "demonstrate",
-      "meaning": "show that something is true",
-      "note": "Careful: to demonstrate how to do something is 示範 si6 faan6",
-      "exampleSentences": []
+      "word": "demonstrate"
     }
   ],
   "traditional": "證明",
   "jyutping": "zing3 ming4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: to demonstrate how to do something is 示範 si6 faan6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "oiarrqlg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39503750"
+    },
+    {
+      "id": "qvx1pmoc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957531"
+    },
+    {
+      "id": "4toag5u1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209017"
+    },
+    {
+      "id": "eq6wku94",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999620"
+    },
+    {
+      "id": "foha8qlq",
+      "corpus": "tatoeba",
+      "line": "6120121"
+    },
+    {
+      "id": "0w0wy95h",
+      "corpus": "cantohok",
+      "line": "ccoinm30"
+    },
+    {
+      "id": "t9tskmg9",
+      "corpus": "cantohok",
+      "line": "qnatasiy"
+    },
+    {
+      "id": "1gs93in4",
+      "corpus": "tatoeba",
+      "line": "6318064"
+    },
+    {
+      "id": "y3ksxg7q",
+      "corpus": "cantohok",
+      "line": "y3ksxg7q"
+    }
+  ]
 }

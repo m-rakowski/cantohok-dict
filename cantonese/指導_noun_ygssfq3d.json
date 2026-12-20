@@ -1,43 +1,40 @@
 {
   "id": "ygssfq3d",
   "partOfSpeech": "noun",
+  "meaning": "instruction or advice from someone who knows more",
   "english": [
     {
       "id": "atyj7k3m",
-      "word": "coaching",
-      "meaning": "instruction or advice from someone who knows more",
-      "exampleSentences": [
-        {
-          "id": "00ndn5t3",
-          "corpus": "cantohok",
-          "line": "00ndn5t3"
-        }
-      ]
+      "word": "coaching"
     },
     {
       "id": "8pge9stx",
-      "word": "guidance",
-      "meaning": "instruction or advice from someone who knows more",
-      "exampleSentences": [
-        {
-          "id": "iovpyaiy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31744972"
-        },
-        {
-          "id": "z1g2ckut",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39241067"
-        },
-        {
-          "id": "dcrpwaxd",
-          "corpus": "cantohok",
-          "line": "dcrpwaxd"
-        }
-      ]
+      "word": "guidance"
     }
   ],
   "traditional": "指導",
   "jyutping": "zi2 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "00ndn5t3",
+      "corpus": "cantohok",
+      "line": "00ndn5t3"
+    },
+    {
+      "id": "iovpyaiy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31744972"
+    },
+    {
+      "id": "z1g2ckut",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39241067"
+    },
+    {
+      "id": "dcrpwaxd",
+      "corpus": "cantohok",
+      "line": "dcrpwaxd"
+    }
+  ]
 }

@@ -1,50 +1,43 @@
 {
   "id": "jwskxjp0",
   "partOfSpeech": "adj",
+  "meaning": "high-class, of premium quality",
   "english": [
     {
       "id": "eainfq7k",
-      "word": "select",
-      "meaning": "high-class, of premium quality",
-      "exampleSentences": [
-        {
-          "id": "1wox9yrt",
-          "corpus": "cantohok",
-          "line": "1wox9yrt"
-        }
-      ]
+      "word": "select"
     },
     {
       "id": "enjeuf0d",
-      "word": "high-end",
-      "meaning": "high-class, of premium quality",
-      "exampleSentences": []
+      "word": "high-end"
     },
     {
       "id": "z3garff4",
-      "word": "upscale",
-      "meaning": "high-class, of premium quality",
-      "exampleSentences": []
+      "word": "upscale"
     },
     {
       "id": "te3wcgvh",
-      "word": "fancy",
-      "meaning": "high-class, of premium quality",
-      "exampleSentences": [
-        {
-          "id": "4dlq8o8y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852625"
-        },
-        {
-          "id": "toy6h8hq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39117929"
-        }
-      ]
+      "word": "fancy"
     }
   ],
   "traditional": "高級",
   "jyutping": "gou1 kap1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "1wox9yrt",
+      "corpus": "cantohok",
+      "line": "1wox9yrt"
+    },
+    {
+      "id": "4dlq8o8y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852625"
+    },
+    {
+      "id": "toy6h8hq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39117929"
+    }
+  ]
 }

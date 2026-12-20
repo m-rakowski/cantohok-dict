@@ -1,44 +1,41 @@
 {
   "id": "2sk0otwc",
   "partOfSpeech": "noun",
+  "meaning": "table of data in rows and columns",
   "english": [
     {
       "id": "hmoov8r9",
-      "word": "table",
-      "meaning": "table of data in rows and columns",
-      "note": "also the word for a form you fill in",
-      "exampleSentences": [
-        {
-          "id": "i14syzii",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575745"
-        },
-        {
-          "id": "se6qowac",
-          "corpus": "cantohok",
-          "line": "se6qowac"
-        },
-        {
-          "id": "bn23yqka",
-          "corpus": "cantohok",
-          "line": "tc244dn0"
-        },
-        {
-          "id": "l9ona0aw",
-          "corpus": "cantohok",
-          "line": "hph0gskx"
-        }
-      ]
+      "word": "table"
     },
     {
       "id": "suamswlu",
-      "word": "data table",
-      "meaning": "table of data in rows and columns",
-      "note": "also the word for a form you fill in",
-      "exampleSentences": []
+      "word": "data table"
     }
   ],
   "traditional": "表格",
   "jyutping": "biu2 gaak3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also the word for a form you fill in",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "i14syzii",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575745"
+    },
+    {
+      "id": "se6qowac",
+      "corpus": "cantohok",
+      "line": "se6qowac"
+    },
+    {
+      "id": "bn23yqka",
+      "corpus": "cantohok",
+      "line": "tc244dn0"
+    },
+    {
+      "id": "l9ona0aw",
+      "corpus": "cantohok",
+      "line": "hph0gskx"
+    }
+  ]
 }

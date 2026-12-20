@@ -1,26 +1,26 @@
 {
   "id": "evgd0qs0",
   "partOfSpeech": "noun",
+  "meaning": "implied meaning",
   "english": [
     {
       "id": "j6x2etov",
-      "word": "connotation",
-      "meaning": "implied meaning",
-      "exampleSentences": [
-        {
-          "id": "61mdhz68",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39260351"
-        },
-        {
-          "id": "99edkg51",
-          "corpus": "cantohok",
-          "line": "99edkg51"
-        }
-      ]
+      "word": "connotation"
     }
   ],
   "traditional": "含意",
   "jyutping": "ham4 ji3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "61mdhz68",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39260351"
+    },
+    {
+      "id": "99edkg51",
+      "corpus": "cantohok",
+      "line": "99edkg51"
+    }
+  ]
 }

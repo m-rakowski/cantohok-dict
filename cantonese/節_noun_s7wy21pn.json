@@ -1,26 +1,26 @@
 {
   "id": "s7wy21pn",
   "partOfSpeech": "noun",
+  "meaning": "a verse of a song or scripture",
   "english": [
     {
       "id": "65w0vbjp",
-      "word": "verse",
-      "meaning": "a verse of a song or scripture",
-      "exampleSentences": [
-        {
-          "id": "qe34w9bb",
-          "corpus": "hkcancor",
-          "line": "1c64d6a36034b221"
-        },
-        {
-          "id": "o4xec0mb",
-          "corpus": "cantohok",
-          "line": "o4xec0mb"
-        }
-      ]
+      "word": "verse"
     }
   ],
   "traditional": "節",
   "jyutping": "zit3",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "qe34w9bb",
+      "corpus": "hkcancor",
+      "line": "1c64d6a36034b221"
+    },
+    {
+      "id": "o4xec0mb",
+      "corpus": "cantohok",
+      "line": "o4xec0mb"
+    }
+  ]
 }

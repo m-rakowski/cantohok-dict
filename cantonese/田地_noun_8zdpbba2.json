@@ -1,33 +1,30 @@
 {
   "id": "8zdpbba2",
   "partOfSpeech": "noun",
+  "meaning": "farm fields, land for growing crops",
   "english": [
     {
       "id": "lu0obzxe",
-      "word": "field",
-      "meaning": "farm fields, land for growing crops",
-      "exampleSentences": [
-        {
-          "id": "gxz6yzjt",
-          "corpus": "cantohok",
-          "line": "gxz6yzjt"
-        }
-      ]
+      "word": "field"
     },
     {
       "id": "y43n7hk8",
-      "word": "farmland",
-      "meaning": "farm fields, land for growing crops",
-      "exampleSentences": [
-        {
-          "id": "wsjr2gue",
-          "corpus": "cantohok",
-          "line": "wsjr2gue"
-        }
-      ]
+      "word": "farmland"
     }
   ],
   "traditional": "田地",
   "jyutping": "tin4 dei6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gxz6yzjt",
+      "corpus": "cantohok",
+      "line": "gxz6yzjt"
+    },
+    {
+      "id": "wsjr2gue",
+      "corpus": "cantohok",
+      "line": "wsjr2gue"
+    }
+  ]
 }

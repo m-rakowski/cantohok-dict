@@ -1,32 +1,32 @@
 {
   "id": "5ofh2fn9",
   "partOfSpeech": "noun",
+  "meaning": "the place your family comes from",
   "english": [
     {
       "id": "g159c4bn",
-      "word": "hometown",
-      "meaning": "the place your family comes from",
-      "note": "in speech, often [鄉下 hoeng1 haa2](johsw7ay)",
-      "exampleSentences": [
-        {
-          "id": "mnm72akl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39280738"
-        },
-        {
-          "id": "0mtnd4h8",
-          "corpus": "cantohok",
-          "line": "0mtnd4h8"
-        },
-        {
-          "id": "wnmvk1f6",
-          "corpus": "cantohok",
-          "line": "wnmvk1f6"
-        }
-      ]
+      "word": "hometown"
     }
   ],
   "traditional": "家鄉",
   "jyutping": "gaa1 hoeng1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in speech, often [鄉下 hoeng1 haa2](johsw7ay)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mnm72akl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39280738"
+    },
+    {
+      "id": "0mtnd4h8",
+      "corpus": "cantohok",
+      "line": "0mtnd4h8"
+    },
+    {
+      "id": "wnmvk1f6",
+      "corpus": "cantohok",
+      "line": "wnmvk1f6"
+    }
+  ]
 }

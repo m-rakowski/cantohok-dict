@@ -1,45 +1,41 @@
 {
   "id": "025ts7n4",
   "partOfSpeech": "verb",
+  "meaning": "let someone off, without punishing or harming them",
   "english": [
     {
       "id": "msk7e62x",
-      "word": "spare",
-      "meaning": "let someone off, without punishing or harming them",
-      "note": "the person goes right after it: 放過我 fong3 gwo3 ngo5 \"let me off\"",
-      "exampleSentences": [
-        {
-          "id": "rogl2mac",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31606344"
-        },
-        {
-          "id": "o95vik2o",
-          "corpus": "cantohok",
-          "line": "o95vik2o"
-        },
-        {
-          "id": "6oty29g3",
-          "corpus": "wiktionary",
-          "line": "c12eab65f26a"
-        }
-      ]
+      "word": "spare"
     },
     {
       "id": "sco4yp5e",
-      "word": "pardon",
-      "meaning": "let someone off, without punishing or harming them",
-      "note": "the person goes right after it: 放過我 fong3 gwo3 ngo5 \"let me off\"",
-      "exampleSentences": [
-        {
-          "id": "1654w61h",
-          "corpus": "cantohok",
-          "line": "1654w61h"
-        }
-      ]
+      "word": "pardon"
     }
   ],
   "traditional": "放過",
   "jyutping": "fong3 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it: 放過我 fong3 gwo3 ngo5 \"let me off\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rogl2mac",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31606344"
+    },
+    {
+      "id": "o95vik2o",
+      "corpus": "cantohok",
+      "line": "o95vik2o"
+    },
+    {
+      "id": "6oty29g3",
+      "corpus": "wiktionary",
+      "line": "c12eab65f26a"
+    },
+    {
+      "id": "1654w61h",
+      "corpus": "cantohok",
+      "line": "1654w61h"
+    }
+  ]
 }

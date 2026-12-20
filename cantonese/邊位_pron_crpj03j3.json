@@ -1,47 +1,47 @@
 {
   "id": "crpj03j3",
   "partOfSpeech": "pron",
+  "meaning": "polite question word for \"who\"",
   "english": [
     {
       "id": "ijgzhvhd",
-      "word": "who",
-      "meaning": "polite question word for \"who\"",
-      "note": "more polite than [邊個 bin1 go3](d1df5msm), eg. asking who's calling on the phone, or speaking to a customer",
-      "exampleSentences": [
-        {
-          "id": "410d94mz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39361911"
-        },
-        {
-          "id": "qs5bi6x4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998759"
-        },
-        {
-          "id": "w3q13nuz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40650041"
-        },
-        {
-          "id": "krkhm427",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37119239"
-        },
-        {
-          "id": "3j8owbgh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434080"
-        },
-        {
-          "id": "myif0s8q",
-          "corpus": "cantohok",
-          "line": "myif0s8q"
-        }
-      ]
+      "word": "who"
     }
   ],
   "traditional": "邊位",
   "jyutping": "bin1 wai2",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "more polite than [邊個 bin1 go3](d1df5msm), eg. asking who's calling on the phone, or speaking to a customer",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "410d94mz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39361911"
+    },
+    {
+      "id": "qs5bi6x4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998759"
+    },
+    {
+      "id": "w3q13nuz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40650041"
+    },
+    {
+      "id": "krkhm427",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37119239"
+    },
+    {
+      "id": "3j8owbgh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434080"
+    },
+    {
+      "id": "myif0s8q",
+      "corpus": "cantohok",
+      "line": "myif0s8q"
+    }
+  ]
 }

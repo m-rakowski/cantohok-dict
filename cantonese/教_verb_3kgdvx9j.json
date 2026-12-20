@@ -1,76 +1,70 @@
 {
   "id": "3kgdvx9j",
   "partOfSpeech": "verb",
+  "meaning": "to teach someone a subject or skill",
   "english": [
     {
       "id": "f6g0xynt",
-      "word": "teach",
-      "meaning": "to teach someone a subject or skill",
-      "note": "the person comes right after it, then what you teach: 教我法文 gaau3 ngo5 faat3 man2 \"teach me French\". Careful: \"to learn\" is [學 hok6](qemipzo3)",
-      "exampleSentences": [
-        {
-          "id": "czbcr8c8",
-          "corpus": "tatoeba",
-          "line": "9536282"
-        },
-        {
-          "id": "4hkonb6y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955475"
-        },
-        {
-          "id": "656cmr6p",
-          "corpus": "cantohok",
-          "line": "656cmr6p"
-        },
-        {
-          "id": "48274ntp",
-          "corpus": "tatoeba",
-          "line": "443090"
-        },
-        {
-          "id": "aqcsdsf4",
-          "corpus": "tatoeba",
-          "line": "4320287"
-        },
-        {
-          "id": "7pl45682",
-          "corpus": "tatoeba",
-          "line": "390954"
-        },
-        {
-          "id": "mgcpm2od",
-          "corpus": "cantohok",
-          "line": "d406a8zp"
-        },
-        {
-          "id": "xvkmorxd",
-          "corpus": "tatoeba",
-          "line": "6103488"
-        },
-        {
-          "id": "lxkfu7a8",
-          "corpus": "tatoeba",
-          "line": "984916"
-        }
-      ]
+      "word": "teach"
     },
     {
       "id": "d050bjqd",
-      "word": "instruct",
-      "meaning": "to teach someone a subject or skill",
-      "note": "the person comes right after it, then what you teach: 教我法文 gaau3 ngo5 faat3 man2 \"teach me French\". Careful: \"to learn\" is [學 hok6](qemipzo3)",
-      "exampleSentences": []
+      "word": "instruct"
     },
     {
       "id": "kq177dgh",
-      "word": "educate",
-      "meaning": "to teach someone a subject or skill",
-      "note": "the person comes right after it, then what you teach: 教我法文 gaau3 ngo5 faat3 man2 \"teach me French\". Careful: \"to learn\" is [學 hok6](qemipzo3)",
-      "exampleSentences": []
+      "word": "educate"
     }
   ],
   "traditional": "教",
   "jyutping": "gaau3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person comes right after it, then what you teach: 教我法文 gaau3 ngo5 faat3 man2 \"teach me French\". Careful: \"to learn\" is [學 hok6](qemipzo3)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "czbcr8c8",
+      "corpus": "tatoeba",
+      "line": "9536282"
+    },
+    {
+      "id": "4hkonb6y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955475"
+    },
+    {
+      "id": "656cmr6p",
+      "corpus": "cantohok",
+      "line": "656cmr6p"
+    },
+    {
+      "id": "48274ntp",
+      "corpus": "tatoeba",
+      "line": "443090"
+    },
+    {
+      "id": "aqcsdsf4",
+      "corpus": "tatoeba",
+      "line": "4320287"
+    },
+    {
+      "id": "7pl45682",
+      "corpus": "tatoeba",
+      "line": "390954"
+    },
+    {
+      "id": "mgcpm2od",
+      "corpus": "cantohok",
+      "line": "d406a8zp"
+    },
+    {
+      "id": "xvkmorxd",
+      "corpus": "tatoeba",
+      "line": "6103488"
+    },
+    {
+      "id": "lxkfu7a8",
+      "corpus": "tatoeba",
+      "line": "984916"
+    }
+  ]
 }

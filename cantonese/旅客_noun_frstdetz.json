@@ -1,64 +1,61 @@
 {
   "id": "frstdetz",
   "partOfSpeech": "noun",
+  "meaning": "traveller or tourist; passenger on a journey",
   "english": [
     {
       "id": "vufsphdu",
-      "word": "passenger",
-      "meaning": "traveller or tourist; passenger on a journey",
-      "note": "heard in announcements: 各位旅客 gok3 wai2 leoi5 haak3 \"dear passengers\". For a passenger on any vehicle, see: [乘客 sing4 haak3](c9d0fabf)",
-      "exampleSentences": [
-        {
-          "id": "sdc8ldb7",
-          "corpus": "tatoeba",
-          "line": "759700"
-        },
-        {
-          "id": "oagt8g06",
-          "corpus": "cantohok",
-          "line": "oagt8g06"
-        },
-        {
-          "id": "0sgmpvdf",
-          "corpus": "hambaanglaang",
-          "line": "00284p#0031"
-        },
-        {
-          "id": "th1kgver",
-          "corpus": "cantohok",
-          "line": "k1mfi0w5"
-        },
-        {
-          "id": "di7hfsmx",
-          "corpus": "cantohok",
-          "line": "gb077nfb"
-        },
-        {
-          "id": "fsih2hib",
-          "corpus": "cantohok",
-          "line": "54xbbd0j"
-        },
-        {
-          "id": "9qqq55dq",
-          "corpus": "cantohok",
-          "line": "lkl2mvm4"
-        },
-        {
-          "id": "rrow4z37",
-          "corpus": "cantohok",
-          "line": "jjihg296"
-        }
-      ]
+      "word": "passenger"
     },
     {
       "id": "1a57euog",
-      "word": "traveler",
-      "meaning": "traveller or tourist; passenger on a journey",
-      "note": "heard in announcements: 各位旅客 gok3 wai2 leoi5 haak3 \"dear passengers\". For a passenger on any vehicle, see: [乘客 sing4 haak3](c9d0fabf)",
-      "exampleSentences": []
+      "word": "traveler"
     }
   ],
   "traditional": "旅客",
   "jyutping": "leoi5 haak3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "heard in announcements: 各位旅客 gok3 wai2 leoi5 haak3 \"dear passengers\". For a passenger on any vehicle, see: [乘客 sing4 haak3](c9d0fabf)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sdc8ldb7",
+      "corpus": "tatoeba",
+      "line": "759700"
+    },
+    {
+      "id": "oagt8g06",
+      "corpus": "cantohok",
+      "line": "oagt8g06"
+    },
+    {
+      "id": "0sgmpvdf",
+      "corpus": "hambaanglaang",
+      "line": "00284p#0031"
+    },
+    {
+      "id": "th1kgver",
+      "corpus": "cantohok",
+      "line": "k1mfi0w5"
+    },
+    {
+      "id": "di7hfsmx",
+      "corpus": "cantohok",
+      "line": "gb077nfb"
+    },
+    {
+      "id": "fsih2hib",
+      "corpus": "cantohok",
+      "line": "54xbbd0j"
+    },
+    {
+      "id": "9qqq55dq",
+      "corpus": "cantohok",
+      "line": "lkl2mvm4"
+    },
+    {
+      "id": "rrow4z37",
+      "corpus": "cantohok",
+      "line": "jjihg296"
+    }
+  ]
 }

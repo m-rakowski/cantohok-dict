@@ -1,65 +1,61 @@
 {
   "id": "enwsu512",
   "partOfSpeech": "noun",
+  "meaning": "style of food from a country or region",
   "english": [
     {
       "id": "8coxqb9w",
-      "word": "cuisine",
-      "meaning": "style of food from a country or region",
-      "note": "goes after the place name: 中國菜 zung1 gwok3 coi3 \"Chinese food\", 韓國菜 hon4 gwok3 coi3 \"Korean food\". 食 sik6 is \"eat\": 我成日食印度菜 ngo5 seng4 jat6 sik6 jan3 dou6 coi3 \"I eat Indian food all the time\"",
-      "exampleSentences": [
-        {
-          "id": "yx5rg4ee",
-          "corpus": "cantohok",
-          "line": "yx5rg4ee"
-        }
-      ]
+      "word": "cuisine"
     },
     {
       "id": "lixdtv34",
-      "word": "cooking",
-      "meaning": "style of food from a country or region",
-      "note": "goes after the place name: 中國菜 zung1 gwok3 coi3 \"Chinese food\", 韓國菜 hon4 gwok3 coi3 \"Korean food\". 食 sik6 is \"eat\": 我成日食印度菜 ngo5 seng4 jat6 sik6 jan3 dou6 coi3 \"I eat Indian food all the time\"",
-      "exampleSentences": [
-        {
-          "id": "wm0eeawg",
-          "corpus": "tatoeba",
-          "line": "762034"
-        },
-        {
-          "id": "va2bvw2y",
-          "corpus": "cantohok",
-          "line": "hhnyq341"
-        },
-        {
-          "id": "k07fftad",
-          "corpus": "cantohok",
-          "line": "k07fftad"
-        },
-        {
-          "id": "quce43ba",
-          "corpus": "cantohok",
-          "line": "mz4k9hnj"
-        },
-        {
-          "id": "lgaxjffx",
-          "corpus": "tatoeba",
-          "line": "427000"
-        },
-        {
-          "id": "oyqyycii",
-          "corpus": "cantohok",
-          "line": "6mksdwio"
-        },
-        {
-          "id": "ibav1qya",
-          "corpus": "hambaanglaang",
-          "line": "00223p#0030"
-        }
-      ]
+      "word": "cooking"
     }
   ],
   "traditional": "菜",
   "jyutping": "coi3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes after the place name: 中國菜 zung1 gwok3 coi3 \"Chinese food\", 韓國菜 hon4 gwok3 coi3 \"Korean food\". 食 sik6 is \"eat\": 我成日食印度菜 ngo5 seng4 jat6 sik6 jan3 dou6 coi3 \"I eat Indian food all the time\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yx5rg4ee",
+      "corpus": "cantohok",
+      "line": "yx5rg4ee"
+    },
+    {
+      "id": "wm0eeawg",
+      "corpus": "tatoeba",
+      "line": "762034"
+    },
+    {
+      "id": "va2bvw2y",
+      "corpus": "cantohok",
+      "line": "hhnyq341"
+    },
+    {
+      "id": "k07fftad",
+      "corpus": "cantohok",
+      "line": "k07fftad"
+    },
+    {
+      "id": "quce43ba",
+      "corpus": "cantohok",
+      "line": "mz4k9hnj"
+    },
+    {
+      "id": "lgaxjffx",
+      "corpus": "tatoeba",
+      "line": "427000"
+    },
+    {
+      "id": "oyqyycii",
+      "corpus": "cantohok",
+      "line": "6mksdwio"
+    },
+    {
+      "id": "ibav1qya",
+      "corpus": "hambaanglaang",
+      "line": "00223p#0030"
+    }
+  ]
 }

@@ -1,45 +1,41 @@
 {
   "id": "287esou4",
   "partOfSpeech": "verb",
+  "meaning": "to leave someone puzzled and lost",
   "english": [
     {
       "id": "chg782wz",
-      "word": "confuse",
-      "meaning": "to leave someone puzzled and lost",
-      "note": "the confused person goes in the gap, right after 搞到. [一頭霧水 jat1 tau4 mou6 seoi2](onbwvlj7) is literally \"a head full of fog and water\"",
-      "exampleSentences": [
-        {
-          "id": "rzlzhcup",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222961"
-        },
-        {
-          "id": "51z5evah",
-          "corpus": "cantohok",
-          "line": "51z5evah"
-        },
-        {
-          "id": "76iuyk94",
-          "corpus": "cantohok",
-          "line": "3i2a48fa"
-        }
-      ]
+      "word": "confuse"
     },
     {
       "id": "31pjoqkj",
-      "word": "bewilder",
-      "meaning": "to leave someone puzzled and lost",
-      "note": "the confused person goes in the gap, right after 搞到. [一頭霧水 jat1 tau4 mou6 seoi2](onbwvlj7) is literally \"a head full of fog and water\"",
-      "exampleSentences": [
-        {
-          "id": "hm0g92v6",
-          "corpus": "cantohok",
-          "line": "hm0g92v6"
-        }
-      ]
+      "word": "bewilder"
     }
   ],
   "traditional": "搞到…一頭霧水",
   "jyutping": "gaau2 dou3 … jat1 tau4 mou6 seoi2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the confused person goes in the gap, right after 搞到. [一頭霧水 jat1 tau4 mou6 seoi2](onbwvlj7) is literally \"a head full of fog and water\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "rzlzhcup",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222961"
+    },
+    {
+      "id": "51z5evah",
+      "corpus": "cantohok",
+      "line": "51z5evah"
+    },
+    {
+      "id": "76iuyk94",
+      "corpus": "cantohok",
+      "line": "3i2a48fa"
+    },
+    {
+      "id": "hm0g92v6",
+      "corpus": "cantohok",
+      "line": "hm0g92v6"
+    }
+  ]
 }

@@ -1,45 +1,41 @@
 {
   "id": "0gnqkgee",
   "partOfSpeech": "noun",
+  "meaning": "isolation or quarantine to stop disease spreading",
   "english": [
     {
       "id": "mi8ucjk8",
-      "word": "isolation",
-      "meaning": "isolation or quarantine to stop disease spreading",
-      "note": "in everyday speech, 隔離 gaak3 lei4 also means \"next to\" or \"next door\"",
-      "exampleSentences": [
-        {
-          "id": "0nimsu1w",
-          "corpus": "cantohok",
-          "line": "0nimsu1w"
-        },
-        {
-          "id": "iqijl38o",
-          "corpus": "cantohok",
-          "line": "9jys9kph"
-        }
-      ]
+      "word": "isolation"
     },
     {
       "id": "axd4gbpi",
-      "word": "quarantine",
-      "meaning": "isolation or quarantine to stop disease spreading",
-      "note": "in everyday speech, 隔離 gaak3 lei4 also means \"next to\" or \"next door\"",
-      "exampleSentences": [
-        {
-          "id": "b7g7dy0n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41060694"
-        },
-        {
-          "id": "bk6pyayw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058231"
-        }
-      ]
+      "word": "quarantine"
     }
   ],
   "traditional": "隔離",
   "jyutping": "gaak3 lei4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in everyday speech, 隔離 gaak3 lei4 also means \"next to\" or \"next door\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0nimsu1w",
+      "corpus": "cantohok",
+      "line": "0nimsu1w"
+    },
+    {
+      "id": "iqijl38o",
+      "corpus": "cantohok",
+      "line": "9jys9kph"
+    },
+    {
+      "id": "b7g7dy0n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41060694"
+    },
+    {
+      "id": "bk6pyayw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058231"
+    }
+  ]
 }

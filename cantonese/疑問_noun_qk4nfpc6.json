@@ -1,48 +1,40 @@
 {
   "id": "qk4nfpc6",
   "partOfSpeech": "noun",
+  "meaning": "a doubt or unresolved question",
   "english": [
     {
       "id": "wlcsl8iw",
-      "word": "uncertainty",
-      "meaning": "a doubt or unresolved question",
-      "note": "for something you are unsure about. An ordinary question, eg. on a test, or a problem is 問題 man6 tai4",
-      "exampleSentences": [
-        {
-          "id": "0s2fvz1p",
-          "corpus": "cantohok",
-          "line": "0s2fvz1p"
-        }
-      ]
+      "word": "uncertainty"
     },
     {
       "id": "86pvdpoc",
-      "word": "question",
-      "meaning": "a doubt or unresolved question",
-      "note": "for something you are unsure about. An ordinary question, eg. on a test, or a problem is 問題 man6 tai4",
-      "exampleSentences": [
-        {
-          "id": "hkpqc3gb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31372010"
-        }
-      ]
+      "word": "question"
     },
     {
       "id": "b339p703",
-      "word": "doubt",
-      "meaning": "a doubt or unresolved question",
-      "note": "for something you are unsure about. An ordinary question, eg. on a test, or a problem is 問題 man6 tai4",
-      "exampleSentences": [
-        {
-          "id": "9v4uxubv",
-          "corpus": "cantohok",
-          "line": "9v4uxubv"
-        }
-      ]
+      "word": "doubt"
     }
   ],
   "traditional": "疑問",
   "jyutping": "ji4 man6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for something you are unsure about. An ordinary question, eg. on a test, or a problem is 問題 man6 tai4",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0s2fvz1p",
+      "corpus": "cantohok",
+      "line": "0s2fvz1p"
+    },
+    {
+      "id": "hkpqc3gb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31372010"
+    },
+    {
+      "id": "9v4uxubv",
+      "corpus": "cantohok",
+      "line": "9v4uxubv"
+    }
+  ]
 }

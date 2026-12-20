@@ -1,60 +1,56 @@
 {
   "id": "4fj6bddm",
   "partOfSpeech": "noun",
+  "meaning": "the using of something",
   "english": [
     {
       "id": "y6hkefsh",
-      "word": "usage",
-      "meaning": "the using of something",
-      "note": "fairly formal; in speech, usually just the verb 用 jung6",
-      "exampleSentences": [
-        {
-          "id": "jex6eiya",
-          "corpus": "cantohok",
-          "line": "jex6eiya"
-        }
-      ]
+      "word": "usage"
     },
     {
       "id": "7ha6qe24",
-      "word": "use",
-      "meaning": "the using of something",
-      "note": "fairly formal; in speech, usually just the verb 用 jung6",
-      "exampleSentences": [
-        {
-          "id": "25wtiwkw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206409"
-        },
-        {
-          "id": "tsym176t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155250"
-        },
-        {
-          "id": "tra9qcgu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173006"
-        },
-        {
-          "id": "r6j4la5y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38940441"
-        },
-        {
-          "id": "5oyj1ety",
-          "corpus": "cantohok",
-          "line": "ua7u1mwh"
-        },
-        {
-          "id": "r9fo0uao",
-          "corpus": "cantohok",
-          "line": "r9fo0uao"
-        }
-      ]
+      "word": "use"
     }
   ],
   "traditional": "使用",
   "jyutping": "si2 jung6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "fairly formal; in speech, usually just the verb 用 jung6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jex6eiya",
+      "corpus": "cantohok",
+      "line": "jex6eiya"
+    },
+    {
+      "id": "25wtiwkw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206409"
+    },
+    {
+      "id": "tsym176t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155250"
+    },
+    {
+      "id": "tra9qcgu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173006"
+    },
+    {
+      "id": "r6j4la5y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38940441"
+    },
+    {
+      "id": "5oyj1ety",
+      "corpus": "cantohok",
+      "line": "ua7u1mwh"
+    },
+    {
+      "id": "r9fo0uao",
+      "corpus": "cantohok",
+      "line": "r9fo0uao"
+    }
+  ]
 }

@@ -1,46 +1,40 @@
 {
   "id": "iz5e53pz",
   "partOfSpeech": "noun",
+  "meaning": "stress on a syllable or word in speech",
   "english": [
     {
       "id": "anp8ccpu",
-      "word": "emphasis",
-      "meaning": "stress on a syllable or word in speech",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "y41wg1xn",
-          "corpus": "cantohok",
-          "line": "y41wg1xn"
-        }
-      ]
+      "word": "emphasis"
     },
     {
       "id": "7vuxfa1l",
-      "word": "word stress",
-      "meaning": "stress on a syllable or word in speech",
-      "exampleSentences": [
-        {
-          "id": "uaeokl8b",
-          "corpus": "cantohok",
-          "line": "uaeokl8b"
-        }
-      ]
+      "word": "word stress"
     },
     {
       "id": "eta44u1h",
-      "word": "stress",
-      "meaning": "stress on a syllable or word in speech",
-      "exampleSentences": [
-        {
-          "id": "5v5mx433",
-          "corpus": "cantohok",
-          "line": "5v5mx433"
-        }
-      ]
+      "word": "stress"
     }
   ],
   "traditional": "重音",
   "jyutping": "cung5 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y41wg1xn",
+      "corpus": "cantohok",
+      "line": "y41wg1xn"
+    },
+    {
+      "id": "uaeokl8b",
+      "corpus": "cantohok",
+      "line": "uaeokl8b"
+    },
+    {
+      "id": "5v5mx433",
+      "corpus": "cantohok",
+      "line": "5v5mx433"
+    }
+  ]
 }

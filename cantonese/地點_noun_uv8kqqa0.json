@@ -1,55 +1,51 @@
 {
   "id": "uv8kqqa0",
   "partOfSpeech": "noun",
+  "meaning": "the location for an event or activity",
   "english": [
     {
       "id": "ld2l0zyi",
-      "word": "site",
-      "meaning": "the location for an event or activity",
-      "note": "eg. 集合地點 zaap6 hap6 dei6 dim2 \"meeting point\" for a tour or school outing. For \"a place\" in general, see: [地方 dei6 fong1](9s5yzw0u).",
-      "exampleSentences": [
-        {
-          "id": "52auuluc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759777"
-        },
-        {
-          "id": "2o7b2yyn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106013"
-        },
-        {
-          "id": "gfzn3nsj",
-          "corpus": "tatoeba",
-          "line": "6082284"
-        },
-        {
-          "id": "qhsxlznj",
-          "corpus": "cantohok",
-          "line": "uwn2d7ub"
-        },
-        {
-          "id": "lpx082sy",
-          "corpus": "cantohok",
-          "line": "lpx082sy"
-        }
-      ]
+      "word": "site"
     },
     {
       "id": "2vpupoou",
-      "word": "venue",
-      "meaning": "the location for an event or activity",
-      "note": "eg. 集合地點 zaap6 hap6 dei6 dim2 \"meeting point\" for a tour or school outing. For \"a place\" in general, see: [地方 dei6 fong1](9s5yzw0u).",
-      "exampleSentences": [
-        {
-          "id": "0mhqahvf",
-          "corpus": "cantohok",
-          "line": "0mhqahvf"
-        }
-      ]
+      "word": "venue"
     }
   ],
   "traditional": "地點",
   "jyutping": "dei6 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 集合地點 zaap6 hap6 dei6 dim2 \"meeting point\" for a tour or school outing. For \"a place\" in general, see: [地方 dei6 fong1](9s5yzw0u).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "52auuluc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759777"
+    },
+    {
+      "id": "2o7b2yyn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106013"
+    },
+    {
+      "id": "gfzn3nsj",
+      "corpus": "tatoeba",
+      "line": "6082284"
+    },
+    {
+      "id": "qhsxlznj",
+      "corpus": "cantohok",
+      "line": "uwn2d7ub"
+    },
+    {
+      "id": "lpx082sy",
+      "corpus": "cantohok",
+      "line": "lpx082sy"
+    },
+    {
+      "id": "0mhqahvf",
+      "corpus": "cantohok",
+      "line": "0mhqahvf"
+    }
+  ]
 }

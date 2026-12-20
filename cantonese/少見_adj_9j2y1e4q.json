@@ -1,33 +1,30 @@
 {
   "id": "9j2y1e4q",
   "partOfSpeech": "adj",
+  "meaning": "not often seen or found",
   "english": [
     {
       "id": "iasikbol",
-      "word": "rare",
-      "meaning": "not often seen or found",
-      "exampleSentences": [
-        {
-          "id": "8dhtz9dn",
-          "corpus": "cantohok",
-          "line": "8dhtz9dn"
-        }
-      ]
+      "word": "rare"
     },
     {
       "id": "rhnhctyn",
-      "word": "uncommon",
-      "meaning": "not often seen or found",
-      "exampleSentences": [
-        {
-          "id": "057xrm8s",
-          "corpus": "cantohok",
-          "line": "057xrm8s"
-        }
-      ]
+      "word": "uncommon"
     }
   ],
   "traditional": "少見",
   "jyutping": "siu2 gin3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "8dhtz9dn",
+      "corpus": "cantohok",
+      "line": "8dhtz9dn"
+    },
+    {
+      "id": "057xrm8s",
+      "corpus": "cantohok",
+      "line": "057xrm8s"
+    }
+  ]
 }

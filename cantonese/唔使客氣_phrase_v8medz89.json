@@ -1,47 +1,47 @@
 {
   "id": "v8medz89",
   "partOfSpeech": "phrase",
+  "meaning": "polite reply to thanks",
   "english": [
     {
       "id": "o3xyr3q3",
-      "word": "you're welcome",
-      "meaning": "polite reply to thanks",
-      "note": "literally \"no need to be polite\". Say it when someone thanks you, eg. for a gift, a favor or a meal you paid for",
-      "exampleSentences": [
-        {
-          "id": "wbrjcxql",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40730967"
-        },
-        {
-          "id": "yqhkgko9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396372"
-        },
-        {
-          "id": "nb46cb3e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38935209"
-        },
-        {
-          "id": "3c37tfts",
-          "corpus": "tatoeba",
-          "line": "1531870"
-        },
-        {
-          "id": "aipkrlk9",
-          "corpus": "hambaanglaang",
-          "line": "00045#0066"
-        },
-        {
-          "id": "y1my2h8d",
-          "corpus": "hambaanglaang",
-          "line": "00003#0035"
-        }
-      ]
+      "word": "you're welcome"
     }
   ],
   "traditional": "唔使客氣",
   "jyutping": "m4 sai2 haak3 hei3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "literally \"no need to be polite\". Say it when someone thanks you, eg. for a gift, a favor or a meal you paid for",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "wbrjcxql",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40730967"
+    },
+    {
+      "id": "yqhkgko9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396372"
+    },
+    {
+      "id": "nb46cb3e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38935209"
+    },
+    {
+      "id": "3c37tfts",
+      "corpus": "tatoeba",
+      "line": "1531870"
+    },
+    {
+      "id": "aipkrlk9",
+      "corpus": "hambaanglaang",
+      "line": "00045#0066"
+    },
+    {
+      "id": "y1my2h8d",
+      "corpus": "hambaanglaang",
+      "line": "00003#0035"
+    }
+  ]
 }

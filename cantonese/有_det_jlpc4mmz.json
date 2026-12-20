@@ -1,52 +1,52 @@
 {
   "id": "jlpc4mmz",
   "partOfSpeech": "det",
+  "meaning": "a certain, unspecified (person or thing)",
   "english": [
     {
       "id": "jcy1ti3y",
-      "word": "some",
-      "meaning": "a certain, unspecified (person or thing)",
-      "note": "brings in someone or something new, often at the start of a sentence: 有人 jau5 jan4 \"someone\", 有隻雀仔 jau5 zek3 zoek3 zai2 \"there's a bird\". With a classifier, as in 有個婆婆 jau5 go3 po4 po2 \"an old woman\", it works like \"a\".",
-      "exampleSentences": [
-        {
-          "id": "ok49bsrr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180361"
-        },
-        {
-          "id": "jzsfk2bd",
-          "corpus": "cantohok",
-          "line": "jzsfk2bd"
-        },
-        {
-          "id": "lpt1slgh",
-          "corpus": "hkcancor",
-          "line": "8a1a0b06e90d496e"
-        },
-        {
-          "id": "n7a5vifa",
-          "corpus": "tatoeba",
-          "line": "5733472"
-        },
-        {
-          "id": "9tcrfeoc",
-          "corpus": "hambaanglaang",
-          "line": "00110p#0002"
-        },
-        {
-          "id": "s0ssue8p",
-          "corpus": "hambaanglaang",
-          "line": "00260#0019"
-        },
-        {
-          "id": "c4oahv4b",
-          "corpus": "hambaanglaang",
-          "line": "00262p#0017"
-        }
-      ]
+      "word": "some"
     }
   ],
   "traditional": "有",
   "jyutping": "jau5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "brings in someone or something new, often at the start of a sentence: 有人 jau5 jan4 \"someone\", 有隻雀仔 jau5 zek3 zoek3 zai2 \"there's a bird\". With a classifier, as in 有個婆婆 jau5 go3 po4 po2 \"an old woman\", it works like \"a\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ok49bsrr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180361"
+    },
+    {
+      "id": "jzsfk2bd",
+      "corpus": "cantohok",
+      "line": "jzsfk2bd"
+    },
+    {
+      "id": "lpt1slgh",
+      "corpus": "hkcancor",
+      "line": "8a1a0b06e90d496e"
+    },
+    {
+      "id": "n7a5vifa",
+      "corpus": "tatoeba",
+      "line": "5733472"
+    },
+    {
+      "id": "9tcrfeoc",
+      "corpus": "hambaanglaang",
+      "line": "00110p#0002"
+    },
+    {
+      "id": "s0ssue8p",
+      "corpus": "hambaanglaang",
+      "line": "00260#0019"
+    },
+    {
+      "id": "c4oahv4b",
+      "corpus": "hambaanglaang",
+      "line": "00262p#0017"
+    }
+  ]
 }

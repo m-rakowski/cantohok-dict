@@ -1,26 +1,26 @@
 {
   "id": "iwtg1w0n",
   "partOfSpeech": "noun",
+  "meaning": "computer process running out of sight",
   "english": [
     {
       "id": "n0un2kpa",
-      "word": "background process",
-      "meaning": "computer process running out of sight",
-      "exampleSentences": [
-        {
-          "id": "laqccfnj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881183"
-        },
-        {
-          "id": "yswg06jb",
-          "corpus": "cantohok",
-          "line": "yswg06jb"
-        }
-      ]
+      "word": "background process"
     }
   ],
   "traditional": "後台",
   "jyutping": "hau6 toi4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "laqccfnj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881183"
+    },
+    {
+      "id": "yswg06jb",
+      "corpus": "cantohok",
+      "line": "yswg06jb"
+    }
+  ]
 }

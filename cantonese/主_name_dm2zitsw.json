@@ -1,26 +1,26 @@
 {
   "id": "dm2zitsw",
   "partOfSpeech": "name",
+  "meaning": "the Lord, God in Christian use",
   "english": [
     {
       "id": "s3nbdh4t",
-      "word": "Lord",
-      "meaning": "the Lord, God in Christian use",
-      "exampleSentences": [
-        {
-          "id": "1vatykkw",
-          "corpus": "cantohok",
-          "line": "uda1swym"
-        },
-        {
-          "id": "eh6rd5xi",
-          "corpus": "tatoeba",
-          "line": "1069481"
-        }
-      ]
+      "word": "Lord"
     }
   ],
   "traditional": "主",
   "jyutping": "zyu2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1vatykkw",
+      "corpus": "cantohok",
+      "line": "uda1swym"
+    },
+    {
+      "id": "eh6rd5xi",
+      "corpus": "tatoeba",
+      "line": "1069481"
+    }
+  ]
 }

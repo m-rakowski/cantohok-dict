@@ -1,35 +1,31 @@
 {
   "id": "80euvzze",
   "partOfSpeech": "adv",
+  "meaning": "in a formal or official way",
   "english": [
     {
       "id": "c945ep92",
-      "word": "formally",
-      "meaning": "in a formal or official way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "uifoyfdq",
-          "corpus": "cantohok",
-          "line": "uifoyfdq"
-        }
-      ]
+      "word": "formally"
     },
     {
       "id": "t7hx57wl",
-      "word": "officially",
-      "meaning": "in a formal or official way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "vx8mhe6l",
-          "corpus": "cantohok",
-          "line": "vx8mhe6l"
-        }
-      ]
+      "word": "officially"
     }
   ],
   "traditional": "正式咁",
   "jyutping": "zing3 sik1 gam2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "uifoyfdq",
+      "corpus": "cantohok",
+      "line": "uifoyfdq"
+    },
+    {
+      "id": "vx8mhe6l",
+      "corpus": "cantohok",
+      "line": "vx8mhe6l"
+    }
+  ]
 }

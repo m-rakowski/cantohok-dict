@@ -1,45 +1,41 @@
 {
   "id": "exon2lxt",
   "partOfSpeech": "adj",
+  "meaning": "continuing for a long time",
   "english": [
     {
       "id": "8x4jbpjr",
-      "word": "lasting",
-      "meaning": "continuing for a long time",
-      "note": "eg. of friendships and relationships. Opposite: [唔長久 m4 coeng4 gau2](3sm9la0y)",
-      "exampleSentences": [
-        {
-          "id": "kl9lrj1a",
-          "corpus": "cantohok",
-          "line": "kl9lrj1a"
-        },
-        {
-          "id": "0i2uqx8c",
-          "corpus": "cantohok",
-          "line": "dywoz0c4"
-        },
-        {
-          "id": "ltnk4fbe",
-          "corpus": "tatoeba",
-          "line": "5794912"
-        }
-      ]
+      "word": "lasting"
     },
     {
       "id": "m7soq8dk",
-      "word": "enduring",
-      "meaning": "continuing for a long time",
-      "note": "eg. of friendships and relationships. Opposite: [唔長久 m4 coeng4 gau2](3sm9la0y)",
-      "exampleSentences": [
-        {
-          "id": "unx2jd5x",
-          "corpus": "cantohok",
-          "line": "unx2jd5x"
-        }
-      ]
+      "word": "enduring"
     }
   ],
   "traditional": "長久",
   "jyutping": "coeng4 gau2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. of friendships and relationships. Opposite: [唔長久 m4 coeng4 gau2](3sm9la0y)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "kl9lrj1a",
+      "corpus": "cantohok",
+      "line": "kl9lrj1a"
+    },
+    {
+      "id": "0i2uqx8c",
+      "corpus": "cantohok",
+      "line": "dywoz0c4"
+    },
+    {
+      "id": "ltnk4fbe",
+      "corpus": "tatoeba",
+      "line": "5794912"
+    },
+    {
+      "id": "unx2jd5x",
+      "corpus": "cantohok",
+      "line": "unx2jd5x"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "wwnmplfu",
   "partOfSpeech": "noun",
+  "meaning": "short written message on a slip of paper",
   "english": [
     {
       "id": "5dlxcugw",
-      "word": "note",
-      "meaning": "short written message on a slip of paper",
-      "note": "counted with [張 zoeng1](i1s5dex0)",
-      "exampleSentences": [
-        {
-          "id": "lpvzueol",
-          "corpus": "cantohok",
-          "line": "lpvzueol"
-        },
-        {
-          "id": "1x5rcmwo",
-          "corpus": "hambaanglaang",
-          "line": "00060#0003"
-        }
-      ]
+      "word": "note"
     }
   ],
   "traditional": "字條",
   "jyutping": "zi6 tiu4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lpvzueol",
+      "corpus": "cantohok",
+      "line": "lpvzueol"
+    },
+    {
+      "id": "1x5rcmwo",
+      "corpus": "hambaanglaang",
+      "line": "00060#0003"
+    }
+  ]
 }

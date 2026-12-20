@@ -1,27 +1,27 @@
 {
   "id": "lkakojxv",
   "partOfSpeech": "noun",
+  "meaning": "female restaurant server",
   "english": [
     {
       "id": "78bh3cyl",
-      "word": "waitress",
-      "meaning": "female restaurant server",
-      "note": "[侍應 si6 jing3](dl9z2lz4) alone covers both waiter and waitress. Add 女 only when it matters that the server is a woman",
-      "exampleSentences": [
-        {
-          "id": "3e0uwlzw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041567"
-        },
-        {
-          "id": "ogcgueyv",
-          "corpus": "cantohok",
-          "line": "ogcgueyv"
-        }
-      ]
+      "word": "waitress"
     }
   ],
   "traditional": "女侍應",
   "jyutping": "neoi5 si6 jing3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "[侍應 si6 jing3](dl9z2lz4) alone covers both waiter and waitress. Add 女 only when it matters that the server is a woman",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3e0uwlzw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041567"
+    },
+    {
+      "id": "ogcgueyv",
+      "corpus": "cantohok",
+      "line": "ogcgueyv"
+    }
+  ]
 }

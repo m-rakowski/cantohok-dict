@@ -1,26 +1,26 @@
 {
   "id": "mh1ypuzw",
   "partOfSpeech": "adj",
+  "meaning": "audio, relating to sound",
   "english": [
     {
       "id": "65jxlqg2",
-      "word": "audio",
-      "meaning": "audio, relating to sound",
-      "exampleSentences": [
-        {
-          "id": "wectux8h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624627"
-        },
-        {
-          "id": "xa4fzn6b",
-          "corpus": "cantohok",
-          "line": "xa4fzn6b"
-        }
-      ]
+      "word": "audio"
     }
   ],
   "traditional": "聲音",
   "jyutping": "sing1 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wectux8h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624627"
+    },
+    {
+      "id": "xa4fzn6b",
+      "corpus": "cantohok",
+      "line": "xa4fzn6b"
+    }
+  ]
 }

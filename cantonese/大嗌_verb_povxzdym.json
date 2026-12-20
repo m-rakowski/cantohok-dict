@@ -1,37 +1,37 @@
 {
   "id": "povxzdym",
   "partOfSpeech": "verb",
+  "meaning": "shout very loudly",
   "english": [
     {
       "id": "8qa24igd",
-      "word": "yell",
-      "meaning": "shout very loudly",
-      "note": "colloquial. Also shorter [嗌 aai3](q86ogd18)",
-      "exampleSentences": [
-        {
-          "id": "x5olaw69",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925394"
-        },
-        {
-          "id": "rqr388gh",
-          "corpus": "cantohok",
-          "line": "sby5bwyu"
-        },
-        {
-          "id": "l7ves03z",
-          "corpus": "cantohok",
-          "line": "l7ves03z"
-        },
-        {
-          "id": "nunx05qm",
-          "corpus": "cantohok",
-          "line": "abagz7gl"
-        }
-      ]
+      "word": "yell"
     }
   ],
   "traditional": "大嗌",
   "jyutping": "daai6 aai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "colloquial. Also shorter [嗌 aai3](q86ogd18)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "x5olaw69",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925394"
+    },
+    {
+      "id": "rqr388gh",
+      "corpus": "cantohok",
+      "line": "sby5bwyu"
+    },
+    {
+      "id": "l7ves03z",
+      "corpus": "cantohok",
+      "line": "l7ves03z"
+    },
+    {
+      "id": "nunx05qm",
+      "corpus": "cantohok",
+      "line": "abagz7gl"
+    }
+  ]
 }

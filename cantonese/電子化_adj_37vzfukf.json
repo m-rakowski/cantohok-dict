@@ -1,26 +1,26 @@
 {
   "id": "37vzfukf",
   "partOfSpeech": "adj",
+  "meaning": "paperless, gone electronic",
   "english": [
     {
       "id": "9p7ytj2u",
-      "word": "paperless",
-      "meaning": "paperless, gone electronic",
-      "exampleSentences": [
-        {
-          "id": "nvg7inyl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31213390"
-        },
-        {
-          "id": "atx62vcx",
-          "corpus": "cantohok",
-          "line": "atx62vcx"
-        }
-      ]
+      "word": "paperless"
     }
   ],
   "traditional": "電子化",
   "jyutping": "din6 zi2 faa3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nvg7inyl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31213390"
+    },
+    {
+      "id": "atx62vcx",
+      "corpus": "cantohok",
+      "line": "atx62vcx"
+    }
+  ]
 }

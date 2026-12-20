@@ -1,57 +1,50 @@
 {
   "id": "9f89yoip",
   "partOfSpeech": "noun",
+  "meaning": "danger, a hazard or risk of harm",
   "english": [
     {
       "id": "87xwduir",
-      "word": "danger",
-      "meaning": "danger, a hazard or risk of harm",
-      "note": "有危險 jau5 ngai4 him2 means \"be in danger\". Also means \"dangerous\": 好危險 hou2 ngai4 him2 \"very dangerous\". For risk in business or money, use [風險 fung1 him2](bhz9slod)",
-      "exampleSentences": [
-        {
-          "id": "u4ojrsj8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011174"
-        },
-        {
-          "id": "owyd53s7",
-          "corpus": "cantohok",
-          "line": "owyd53s7"
-        },
-        {
-          "id": "xg7fa39r",
-          "corpus": "hambaanglaang",
-          "line": "00279p#0036"
-        },
-        {
-          "id": "qa4xmgzk",
-          "corpus": "cantohok",
-          "line": "yy0epr8q"
-        }
-      ]
+      "word": "danger"
     },
     {
       "id": "5jcmz5lb",
-      "word": "hazard",
-      "meaning": "danger, a hazard or risk of harm",
-      "note": "有危險 jau5 ngai4 him2 means \"be in danger\". Also means \"dangerous\": 好危險 hou2 ngai4 him2 \"very dangerous\". For risk in business or money, use [風險 fung1 him2](bhz9slod)",
-      "exampleSentences": []
+      "word": "hazard"
     },
     {
       "id": "oumgls01",
-      "word": "risk",
-      "meaning": "danger, a hazard or risk of harm",
-      "note": "有危險 jau5 ngai4 him2 means \"be in danger\". Also means \"dangerous\": 好危險 hou2 ngai4 him2 \"very dangerous\". For risk in business or money, use [風險 fung1 him2](bhz9slod)",
-      "exampleSentences": [
-        {
-          "id": "zq0azxld",
-          "corpus": "cantohok",
-          "line": "sdy0fl7q"
-        }
-      ]
+      "word": "risk"
     }
   ],
   "traditional": "危險",
   "jyutping": "ngai4 him2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "有危險 jau5 ngai4 him2 means \"be in danger\". Also means \"dangerous\": 好危險 hou2 ngai4 him2 \"very dangerous\". For risk in business or money, use [風險 fung1 him2](bhz9slod)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "u4ojrsj8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011174"
+    },
+    {
+      "id": "owyd53s7",
+      "corpus": "cantohok",
+      "line": "owyd53s7"
+    },
+    {
+      "id": "xg7fa39r",
+      "corpus": "hambaanglaang",
+      "line": "00279p#0036"
+    },
+    {
+      "id": "qa4xmgzk",
+      "corpus": "cantohok",
+      "line": "yy0epr8q"
+    },
+    {
+      "id": "zq0azxld",
+      "corpus": "cantohok",
+      "line": "sdy0fl7q"
+    }
+  ]
 }

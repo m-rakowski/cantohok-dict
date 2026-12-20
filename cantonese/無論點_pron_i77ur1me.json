@@ -1,27 +1,27 @@
 {
   "id": "i77ur1me",
   "partOfSpeech": "pron",
+  "meaning": "no matter what, no matter how",
   "english": [
     {
       "id": "prupf2h0",
-      "word": "whatever",
-      "meaning": "no matter what, no matter how",
-      "note": "usually followed by 都 dou1 before the verb: 我無論點都要去 ngo5 mou4 leon6 dim2 dou1 jiu3 heoi3 \"I have to go no matter what\"",
-      "exampleSentences": [
-        {
-          "id": "dymwcynz",
-          "corpus": "cantohok",
-          "line": "dymwcynz"
-        },
-        {
-          "id": "0btwk9cf",
-          "corpus": "tatoeba",
-          "line": "577458"
-        }
-      ]
+      "word": "whatever"
     }
   ],
   "traditional": "無論點",
   "jyutping": "mou4 leon6 dim2",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "usually followed by 都 dou1 before the verb: 我無論點都要去 ngo5 mou4 leon6 dim2 dou1 jiu3 heoi3 \"I have to go no matter what\"",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "dymwcynz",
+      "corpus": "cantohok",
+      "line": "dymwcynz"
+    },
+    {
+      "id": "0btwk9cf",
+      "corpus": "tatoeba",
+      "line": "577458"
+    }
+  ]
 }

@@ -1,62 +1,55 @@
 {
   "id": "cggzndei",
   "partOfSpeech": "noun",
+  "meaning": "what happens or comes out in the end",
   "english": [
     {
       "id": "gya3err0",
-      "word": "result",
-      "meaning": "what happens or comes out in the end",
-      "note": "also starts a sentence to say how things turned out: 結果我冇去 git3 gwo2 ngo5 mou5 heoi3 \"in the end I didn't go\". For bad consequences, see: [後果 hau6 gwo2](smszspbi)",
-      "exampleSentences": [
-        {
-          "id": "ob85vi88",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807614"
-        },
-        {
-          "id": "l3oeia2n",
-          "corpus": "cantohok",
-          "line": "l3oeia2n"
-        },
-        {
-          "id": "7qshcbne",
-          "corpus": "cantohok",
-          "line": "e6ghogva"
-        }
-      ]
+      "word": "result"
     },
     {
       "id": "0wpmpkif",
-      "word": "consequence",
-      "meaning": "what happens or comes out in the end",
-      "note": "also starts a sentence to say how things turned out: 結果我冇去 git3 gwo2 ngo5 mou5 heoi3 \"in the end I didn't go\". For bad consequences, see: [後果 hau6 gwo2](smszspbi)",
-      "exampleSentences": [
-        {
-          "id": "xvb3x6pr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057684"
-        },
-        {
-          "id": "2iijsu9o",
-          "corpus": "cantohok",
-          "line": "grmv8z3d"
-        },
-        {
-          "id": "a9g2m1ni",
-          "corpus": "hambaanglaang",
-          "line": "00058#0002"
-        }
-      ]
+      "word": "consequence"
     },
     {
       "id": "jbcgdzr6",
-      "word": "outcome",
-      "meaning": "what happens or comes out in the end",
-      "note": "also starts a sentence to say how things turned out: 結果我冇去 git3 gwo2 ngo5 mou5 heoi3 \"in the end I didn't go\". For bad consequences, see: [後果 hau6 gwo2](smszspbi)",
-      "exampleSentences": []
+      "word": "outcome"
     }
   ],
   "traditional": "結果",
   "jyutping": "git3 gwo2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also starts a sentence to say how things turned out: 結果我冇去 git3 gwo2 ngo5 mou5 heoi3 \"in the end I didn't go\". For bad consequences, see: [後果 hau6 gwo2](smszspbi)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ob85vi88",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807614"
+    },
+    {
+      "id": "l3oeia2n",
+      "corpus": "cantohok",
+      "line": "l3oeia2n"
+    },
+    {
+      "id": "7qshcbne",
+      "corpus": "cantohok",
+      "line": "e6ghogva"
+    },
+    {
+      "id": "xvb3x6pr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057684"
+    },
+    {
+      "id": "2iijsu9o",
+      "corpus": "cantohok",
+      "line": "grmv8z3d"
+    },
+    {
+      "id": "a9g2m1ni",
+      "corpus": "hambaanglaang",
+      "line": "00058#0002"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "pu3errfl",
   "partOfSpeech": "noun",
+  "meaning": "dignity, standing in others' eyes",
   "english": [
     {
       "id": "7x2inbue",
-      "word": "face",
-      "meaning": "dignity, standing in others' eyes",
-      "note": "Careful: not the face on your head, which is 面 min6. Common phrases: 畀面子 bei2 min6 zi2 \"show someone respect\", 冇面子 mou5 min6 zi2 \"lose face\".",
-      "exampleSentences": [
-        {
-          "id": "tmt0xldq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283476"
-        },
-        {
-          "id": "09a43nl7",
-          "corpus": "cantohok",
-          "line": "09a43nl7"
-        },
-        {
-          "id": "buhgu0o3",
-          "corpus": "hambaanglaang",
-          "line": "00164p#0025"
-        }
-      ]
+      "word": "face"
     }
   ],
   "traditional": "面子",
   "jyutping": "min6 zi2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: not the face on your head, which is 面 min6. Common phrases: 畀面子 bei2 min6 zi2 \"show someone respect\", 冇面子 mou5 min6 zi2 \"lose face\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tmt0xldq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283476"
+    },
+    {
+      "id": "09a43nl7",
+      "corpus": "cantohok",
+      "line": "09a43nl7"
+    },
+    {
+      "id": "buhgu0o3",
+      "corpus": "hambaanglaang",
+      "line": "00164p#0025"
+    }
+  ]
 }

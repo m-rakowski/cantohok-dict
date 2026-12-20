@@ -1,50 +1,46 @@
 {
   "id": "9hzvqn4v",
   "partOfSpeech": "pron",
+  "meaning": "his or her home",
   "english": [
     {
       "id": "gbkvzery",
-      "word": "her home",
-      "meaning": "his or her home",
-      "note": "佢 keoi5 is both \"he\" and \"she\". The place goes right after 去 heoi3, no \"to\": 去佢屋企 heoi3 keoi5 uk1 kei2 \"go to his or her home\"",
-      "exampleSentences": [
-        {
-          "id": "q4a47e0q",
-          "corpus": "cantohok",
-          "line": "q4a47e0q"
-        }
-      ]
+      "word": "her home"
     },
     {
       "id": "43j5kfgc",
-      "word": "his home",
-      "meaning": "his or her home",
-      "note": "佢 keoi5 is both \"he\" and \"she\". The place goes right after 去 heoi3, no \"to\": 去佢屋企 heoi3 keoi5 uk1 kei2 \"go to his or her home\"",
-      "exampleSentences": [
-        {
-          "id": "tecmkn0r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449375"
-        },
-        {
-          "id": "u6ml68v5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39258361"
-        },
-        {
-          "id": "pqyj1p4v",
-          "corpus": "cantohok",
-          "line": "pqyj1p4v"
-        },
-        {
-          "id": "h2it1tjb",
-          "corpus": "tatoeba",
-          "line": "678865"
-        }
-      ]
+      "word": "his home"
     }
   ],
   "traditional": "佢屋企",
   "jyutping": "keoi5 uk1 kei2",
-  "cantonesePartOfSpeech": "place word"
+  "note": "佢 keoi5 is both \"he\" and \"she\". The place goes right after 去 heoi3, no \"to\": 去佢屋企 heoi3 keoi5 uk1 kei2 \"go to his or her home\"",
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "q4a47e0q",
+      "corpus": "cantohok",
+      "line": "q4a47e0q"
+    },
+    {
+      "id": "tecmkn0r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449375"
+    },
+    {
+      "id": "u6ml68v5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39258361"
+    },
+    {
+      "id": "pqyj1p4v",
+      "corpus": "cantohok",
+      "line": "pqyj1p4v"
+    },
+    {
+      "id": "h2it1tjb",
+      "corpus": "tatoeba",
+      "line": "678865"
+    }
+  ]
 }

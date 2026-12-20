@@ -1,31 +1,31 @@
 {
   "id": "bs88bkhw",
   "partOfSpeech": "adj",
+  "meaning": "built into the thing itself",
   "english": [
     {
       "id": "g2mtunwu",
-      "word": "built-in",
-      "meaning": "built into the thing itself",
-      "exampleSentences": [
-        {
-          "id": "f7odveme",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32443803"
-        },
-        {
-          "id": "rg9vm6lf",
-          "corpus": "cantohok",
-          "line": "rg9vm6lf"
-        },
-        {
-          "id": "sk81q9xe",
-          "corpus": "cantohok",
-          "line": "ljdmerr2"
-        }
-      ]
+      "word": "built-in"
     }
   ],
   "traditional": "內置",
   "jyutping": "noi6 zi3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "f7odveme",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32443803"
+    },
+    {
+      "id": "rg9vm6lf",
+      "corpus": "cantohok",
+      "line": "rg9vm6lf"
+    },
+    {
+      "id": "sk81q9xe",
+      "corpus": "cantohok",
+      "line": "ljdmerr2"
+    }
+  ]
 }

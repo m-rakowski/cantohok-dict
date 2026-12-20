@@ -1,50 +1,46 @@
 {
   "id": "mgszhasb",
   "partOfSpeech": "noun",
+  "meaning": "scented liquid worn on the body",
   "english": [
     {
       "id": "mgxfbcif",
-      "word": "perfume",
-      "meaning": "scented liquid worn on the body",
-      "note": "a bottle of it is counted with [樽 zeon1](qra5xk5v). To spray it on is [噴 pan3](59f6f6ag).",
-      "exampleSentences": [
-        {
-          "id": "s8fndeos",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807767"
-        },
-        {
-          "id": "zhyhydoj",
-          "corpus": "cantohok",
-          "line": "zhyhydoj"
-        },
-        {
-          "id": "k8k81ocx",
-          "corpus": "cantohok",
-          "line": "qbohy6ym"
-        },
-        {
-          "id": "dmpfens4",
-          "corpus": "cantohok",
-          "line": "21ddo49v"
-        }
-      ]
+      "word": "perfume"
     },
     {
       "id": "9flwoztl",
-      "word": "fragrance",
-      "meaning": "scented liquid worn on the body",
-      "note": "a bottle of it is counted with [樽 zeon1](qra5xk5v). To spray it on is [噴 pan3](59f6f6ag).",
-      "exampleSentences": [
-        {
-          "id": "zn9pp7dr",
-          "corpus": "cantohok",
-          "line": "zn9pp7dr"
-        }
-      ]
+      "word": "fragrance"
     }
   ],
   "traditional": "香水",
   "jyutping": "hoeng1 seoi2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a bottle of it is counted with [樽 zeon1](qra5xk5v). To spray it on is [噴 pan3](59f6f6ag).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "s8fndeos",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807767"
+    },
+    {
+      "id": "zhyhydoj",
+      "corpus": "cantohok",
+      "line": "zhyhydoj"
+    },
+    {
+      "id": "k8k81ocx",
+      "corpus": "cantohok",
+      "line": "qbohy6ym"
+    },
+    {
+      "id": "dmpfens4",
+      "corpus": "cantohok",
+      "line": "21ddo49v"
+    },
+    {
+      "id": "zn9pp7dr",
+      "corpus": "cantohok",
+      "line": "zn9pp7dr"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "1nn2vhn0",
   "partOfSpeech": "verb",
+  "meaning": "stop something bad from happening",
   "english": [
     {
       "id": "0xrt44q5",
-      "word": "prevent",
-      "meaning": "stop something bad from happening",
-      "exampleSentences": [
-        {
-          "id": "pzwzs2ur",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886560"
-        },
-        {
-          "id": "4hnf1yi2",
-          "corpus": "cantohok",
-          "line": "4hnf1yi2"
-        },
-        {
-          "id": "fci34jut",
-          "corpus": "cantohok",
-          "line": "j7m985z6"
-        }
-      ]
+      "word": "prevent"
     }
   ],
   "traditional": "防止",
   "jyutping": "fong4 zi2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pzwzs2ur",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886560"
+    },
+    {
+      "id": "4hnf1yi2",
+      "corpus": "cantohok",
+      "line": "4hnf1yi2"
+    },
+    {
+      "id": "fci34jut",
+      "corpus": "cantohok",
+      "line": "j7m985z6"
+    }
+  ]
 }

@@ -1,94 +1,86 @@
 {
   "id": "lbj6jhi0",
   "partOfSpeech": "adv",
+  "meaning": "at the present time",
   "english": [
     {
       "id": "ij1aay8g",
-      "word": "now",
-      "meaning": "at the present time",
-      "note": "goes before the verb: 我而家返屋企 ngo5 ji4 gaa1 faan1 uk1 kei2 \"I'm going home now\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "2dcfnfuq",
-          "corpus": "tatoeba",
-          "line": "459760"
-        },
-        {
-          "id": "3hxruw0j",
-          "corpus": "tatoeba",
-          "line": "5735083"
-        },
-        {
-          "id": "64c0alpv",
-          "corpus": "tatoeba",
-          "line": "590093"
-        },
-        {
-          "id": "m3ll650m",
-          "corpus": "tatoeba",
-          "line": "1241883"
-        },
-        {
-          "id": "np87ttv0",
-          "corpus": "tatoeba",
-          "line": "5738677"
-        },
-        {
-          "id": "zeyafiaq",
-          "corpus": "cantohok",
-          "line": "zeyafiaq"
-        },
-        {
-          "id": "lc9sqz86",
-          "corpus": "cantohok",
-          "line": "qh4zn9zj"
-        },
-        {
-          "id": "t73ml2ea",
-          "corpus": "wiktionary",
-          "line": "d32bd6bb51e0"
-        },
-        {
-          "id": "i7yd8r6j",
-          "corpus": "wiktionary",
-          "line": "92676d76c043"
-        }
-      ]
+      "word": "now"
     },
     {
       "id": "u1u0ru5o",
-      "word": "currently",
-      "meaning": "at the present time",
-      "note": "goes before the verb: 我而家返屋企 ngo5 ji4 gaa1 faan1 uk1 kei2 \"I'm going home now\"",
-      "exampleSentences": [
-        {
-          "id": "434j0s2w",
-          "corpus": "tatoeba",
-          "line": "6475100"
-        },
-        {
-          "id": "oq24iem8",
-          "corpus": "cantohok",
-          "line": "oq24iem8"
-        }
-      ]
+      "word": "currently"
     },
     {
       "id": "718z12ri",
-      "word": "right now",
-      "meaning": "at the present time",
-      "note": "goes before the verb: 我而家返屋企 ngo5 ji4 gaa1 faan1 uk1 kei2 \"I'm going home now\"",
-      "exampleSentences": [
-        {
-          "id": "vl09b2d6",
-          "corpus": "cantohok",
-          "line": "vl09b2d6"
-        }
-      ]
+      "word": "right now"
     }
   ],
   "traditional": "而家",
   "jyutping": "ji4 gaa1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before the verb: 我而家返屋企 ngo5 ji4 gaa1 faan1 uk1 kei2 \"I'm going home now\"",
+  "cantonesePartOfSpeech": "time word",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "2dcfnfuq",
+      "corpus": "tatoeba",
+      "line": "459760"
+    },
+    {
+      "id": "3hxruw0j",
+      "corpus": "tatoeba",
+      "line": "5735083"
+    },
+    {
+      "id": "64c0alpv",
+      "corpus": "tatoeba",
+      "line": "590093"
+    },
+    {
+      "id": "m3ll650m",
+      "corpus": "tatoeba",
+      "line": "1241883"
+    },
+    {
+      "id": "np87ttv0",
+      "corpus": "tatoeba",
+      "line": "5738677"
+    },
+    {
+      "id": "zeyafiaq",
+      "corpus": "cantohok",
+      "line": "zeyafiaq"
+    },
+    {
+      "id": "lc9sqz86",
+      "corpus": "cantohok",
+      "line": "qh4zn9zj"
+    },
+    {
+      "id": "t73ml2ea",
+      "corpus": "wiktionary",
+      "line": "d32bd6bb51e0"
+    },
+    {
+      "id": "i7yd8r6j",
+      "corpus": "wiktionary",
+      "line": "92676d76c043"
+    },
+    {
+      "id": "434j0s2w",
+      "corpus": "tatoeba",
+      "line": "6475100"
+    },
+    {
+      "id": "oq24iem8",
+      "corpus": "cantohok",
+      "line": "oq24iem8"
+    },
+    {
+      "id": "vl09b2d6",
+      "corpus": "cantohok",
+      "line": "vl09b2d6"
+    }
+  ]
 }

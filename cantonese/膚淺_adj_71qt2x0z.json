@@ -1,35 +1,31 @@
 {
   "id": "71qt2x0z",
   "partOfSpeech": "adj",
+  "meaning": "lacking depth, of a person or an idea",
   "english": [
     {
       "id": "mzxeisqp",
-      "word": "superficial",
-      "meaning": "lacking depth, of a person or an idea",
-      "note": "for shallow water, see: 淺 cin2",
-      "exampleSentences": [
-        {
-          "id": "wlmbftcu",
-          "corpus": "cantohok",
-          "line": "wlmbftcu"
-        }
-      ]
+      "word": "superficial"
     },
     {
       "id": "e1zxaogc",
-      "word": "shallow",
-      "meaning": "lacking depth, of a person or an idea",
-      "note": "for shallow water, see: 淺 cin2",
-      "exampleSentences": [
-        {
-          "id": "zpoc907q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156408"
-        }
-      ]
+      "word": "shallow"
     }
   ],
   "traditional": "膚淺",
   "jyutping": "fu1 cin2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for shallow water, see: 淺 cin2",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "wlmbftcu",
+      "corpus": "cantohok",
+      "line": "wlmbftcu"
+    },
+    {
+      "id": "zpoc907q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156408"
+    }
+  ]
 }

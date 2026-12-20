@@ -1,60 +1,56 @@
 {
   "id": "m9tg0xx1",
   "partOfSpeech": "noun",
+  "meaning": "sightseer visiting a place",
   "english": [
     {
       "id": "11mczy70",
-      "word": "tourist",
-      "meaning": "sightseer visiting a place",
-      "note": "counted with [個 go3](me4zcwcy). Careful: a guest visiting your home is a 客人 haak3 jan4",
-      "exampleSentences": [
-        {
-          "id": "gmhvrgad",
-          "corpus": "tatoeba",
-          "line": "5360940"
-        },
-        {
-          "id": "fdfso132",
-          "corpus": "tatoeba",
-          "line": "5794867"
-        },
-        {
-          "id": "irmy402v",
-          "corpus": "cantohok",
-          "line": "irmy402v"
-        },
-        {
-          "id": "rcy6t67v",
-          "corpus": "cantohok",
-          "line": "gpdh03go"
-        },
-        {
-          "id": "06fosg12",
-          "corpus": "cantohok",
-          "line": "0swzdkpp"
-        },
-        {
-          "id": "si1qlnnu",
-          "corpus": "cantohok",
-          "line": "27vy7ioz"
-        }
-      ]
+      "word": "tourist"
     },
     {
       "id": "4f1876wa",
-      "word": "visitor",
-      "meaning": "sightseer visiting a place",
-      "note": "counted with [個 go3](me4zcwcy). Careful: a guest visiting your home is a 客人 haak3 jan4",
-      "exampleSentences": [
-        {
-          "id": "cp50mhlm",
-          "corpus": "cantohok",
-          "line": "cp50mhlm"
-        }
-      ]
+      "word": "visitor"
     }
   ],
   "traditional": "遊客",
   "jyutping": "jau4 haak3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Careful: a guest visiting your home is a 客人 haak3 jan4",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gmhvrgad",
+      "corpus": "tatoeba",
+      "line": "5360940"
+    },
+    {
+      "id": "fdfso132",
+      "corpus": "tatoeba",
+      "line": "5794867"
+    },
+    {
+      "id": "irmy402v",
+      "corpus": "cantohok",
+      "line": "irmy402v"
+    },
+    {
+      "id": "rcy6t67v",
+      "corpus": "cantohok",
+      "line": "gpdh03go"
+    },
+    {
+      "id": "06fosg12",
+      "corpus": "cantohok",
+      "line": "0swzdkpp"
+    },
+    {
+      "id": "si1qlnnu",
+      "corpus": "cantohok",
+      "line": "27vy7ioz"
+    },
+    {
+      "id": "cp50mhlm",
+      "corpus": "cantohok",
+      "line": "cp50mhlm"
+    }
+  ]
 }

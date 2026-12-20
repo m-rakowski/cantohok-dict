@@ -1,36 +1,36 @@
 {
   "id": "vorlvpk4",
   "partOfSpeech": "noun",
+  "meaning": "sign of an illness",
   "english": [
     {
       "id": "20csfvpw",
-      "word": "symptom",
-      "meaning": "sign of an illness",
-      "exampleSentences": [
-        {
-          "id": "ovga67ih",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31866050"
-        },
-        {
-          "id": "0ii20l2a",
-          "corpus": "cantohok",
-          "line": "0ii20l2a"
-        },
-        {
-          "id": "9yt0s1cx",
-          "corpus": "cantohok",
-          "line": "sd730d3s"
-        },
-        {
-          "id": "yae8uwr8",
-          "corpus": "cantohok",
-          "line": "ejzhtc54"
-        }
-      ]
+      "word": "symptom"
     }
   ],
   "traditional": "症狀",
   "jyutping": "zing3 zong6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ovga67ih",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31866050"
+    },
+    {
+      "id": "0ii20l2a",
+      "corpus": "cantohok",
+      "line": "0ii20l2a"
+    },
+    {
+      "id": "9yt0s1cx",
+      "corpus": "cantohok",
+      "line": "sd730d3s"
+    },
+    {
+      "id": "yae8uwr8",
+      "corpus": "cantohok",
+      "line": "ejzhtc54"
+    }
+  ]
 }

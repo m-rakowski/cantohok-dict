@@ -1,40 +1,37 @@
 {
   "id": "av9qivfk",
   "partOfSpeech": "adj",
+  "meaning": "too hard to believe",
   "english": [
     {
       "id": "wol3yeuy",
-      "word": "incredible",
-      "meaning": "too hard to believe",
-      "register": "written",
-      "note": "rather formal. As a casual \"that's unbelievable!\", you can say 誇張 kwaa1 zoeng1",
-      "exampleSentences": [
-        {
-          "id": "bepqdpqk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434430"
-        },
-        {
-          "id": "d6bsmkys",
-          "corpus": "cantohok",
-          "line": "d6bsmkys"
-        },
-        {
-          "id": "i5mhvxz3",
-          "corpus": "cantohok",
-          "line": "i5mhvxz3"
-        }
-      ]
+      "word": "incredible"
     },
     {
       "id": "ykxwkugb",
-      "word": "unbelievable",
-      "meaning": "too hard to believe",
-      "note": "rather formal. As a casual \"that's unbelievable!\", you can say 誇張 kwaa1 zoeng1",
-      "exampleSentences": []
+      "word": "unbelievable"
     }
   ],
   "traditional": "難以置信",
   "jyutping": "naan4 ji5 zi3 seon3",
-  "cantonesePartOfSpeech": "idiom"
+  "register": "written",
+  "note": "rather formal. As a casual \"that's unbelievable!\", you can say 誇張 kwaa1 zoeng1",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "bepqdpqk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434430"
+    },
+    {
+      "id": "d6bsmkys",
+      "corpus": "cantohok",
+      "line": "d6bsmkys"
+    },
+    {
+      "id": "i5mhvxz3",
+      "corpus": "cantohok",
+      "line": "i5mhvxz3"
+    }
+  ]
 }

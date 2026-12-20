@@ -1,31 +1,31 @@
 {
   "id": "fbhhm72q",
   "partOfSpeech": "noun",
+  "meaning": "how well liked and followed someone or something is",
   "english": [
     {
       "id": "dhmz847p",
-      "word": "popularity",
-      "meaning": "how well liked and followed someone or something is",
-      "exampleSentences": [
-        {
-          "id": "9mz8r9gf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40900860"
-        },
-        {
-          "id": "9s1s7mp6",
-          "corpus": "cantohok",
-          "line": "9s1s7mp6"
-        },
-        {
-          "id": "e35opty8",
-          "corpus": "cantohok",
-          "line": "k3khylo7"
-        }
-      ]
+      "word": "popularity"
     }
   ],
   "traditional": "人氣",
   "jyutping": "jan4 hei3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9mz8r9gf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40900860"
+    },
+    {
+      "id": "9s1s7mp6",
+      "corpus": "cantohok",
+      "line": "9s1s7mp6"
+    },
+    {
+      "id": "e35opty8",
+      "corpus": "cantohok",
+      "line": "k3khylo7"
+    }
+  ]
 }

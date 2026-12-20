@@ -1,36 +1,32 @@
 {
   "id": "fxu4qmzs",
   "partOfSpeech": "noun",
+  "meaning": "old-style tavern or pub",
   "english": [
     {
       "id": "68yo1nry",
-      "word": "saloon",
-      "meaning": "old-style tavern or pub",
-      "note": "for a modern bar, the usual word is [酒吧 zau2 baa1](pm8uytyy)",
-      "exampleSentences": [
-        {
-          "id": "qa20wq2g",
-          "corpus": "cantohok",
-          "line": "qa20wq2g"
-        }
-      ]
+      "word": "saloon"
     },
     {
       "id": "7wkoukhq",
-      "word": "pub",
-      "meaning": "old-style tavern or pub",
-      "register": "written",
-      "note": "for a modern bar, the usual word is [酒吧 zau2 baa1](pm8uytyy)",
-      "exampleSentences": [
-        {
-          "id": "50n159ow",
-          "corpus": "cantohok",
-          "line": "50n159ow"
-        }
-      ]
+      "word": "pub"
     }
   ],
   "traditional": "酒館",
   "jyutping": "zau2 gun2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "for a modern bar, the usual word is [酒吧 zau2 baa1](pm8uytyy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qa20wq2g",
+      "corpus": "cantohok",
+      "line": "qa20wq2g"
+    },
+    {
+      "id": "50n159ow",
+      "corpus": "cantohok",
+      "line": "50n159ow"
+    }
+  ]
 }

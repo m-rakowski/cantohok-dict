@@ -1,42 +1,40 @@
 {
   "id": "6s39lp2h",
   "partOfSpeech": "noun",
+  "meaning": "area of study, work or activity",
   "english": [
     {
       "id": "j6xgwc08",
-      "word": "field",
-      "meaning": "area of study, work or activity",
-      "exampleSentences": [
-        {
-          "id": "ul2me26n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39183432"
-        },
-        {
-          "id": "23r72umv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085835"
-        },
-        {
-          "id": "f9rnxl3i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925082"
-        },
-        {
-          "id": "3rnxpi0a",
-          "corpus": "cantohok",
-          "line": "3rnxpi0a"
-        }
-      ]
+      "word": "field"
     },
     {
       "id": "7x3s2ft9",
-      "word": "domain",
-      "meaning": "area of study, work or activity",
-      "exampleSentences": []
+      "word": "domain"
     }
   ],
   "traditional": "領域",
   "jyutping": "ling5 wik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ul2me26n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39183432"
+    },
+    {
+      "id": "23r72umv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085835"
+    },
+    {
+      "id": "f9rnxl3i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925082"
+    },
+    {
+      "id": "3rnxpi0a",
+      "corpus": "cantohok",
+      "line": "3rnxpi0a"
+    }
+  ]
 }

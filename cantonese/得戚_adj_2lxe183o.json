@@ -1,36 +1,32 @@
 {
   "id": "2lxe183o",
   "partOfSpeech": "adj",
+  "meaning": "smug, gloating over a success",
   "english": [
     {
       "id": "8etwooty",
-      "word": "exultant",
-      "meaning": "smug, gloating over a success",
-      "register": "slang",
-      "note": "slang, usually a complaint about someone who is showing off how pleased they are, eg. after winning",
-      "exampleSentences": [
-        {
-          "id": "7i2uk2bm",
-          "corpus": "cantohok",
-          "line": "7i2uk2bm"
-        }
-      ]
+      "word": "exultant"
     },
     {
       "id": "tuwimucx",
-      "word": "smug",
-      "meaning": "smug, gloating over a success",
-      "note": "slang, usually a complaint about someone who is showing off how pleased they are, eg. after winning",
-      "exampleSentences": [
-        {
-          "id": "eywrlcsv",
-          "corpus": "cantohok",
-          "line": "eywrlcsv"
-        }
-      ]
+      "word": "smug"
     }
   ],
   "traditional": "得戚",
   "jyutping": "dak1 cik1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, usually a complaint about someone who is showing off how pleased they are, eg. after winning",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "7i2uk2bm",
+      "corpus": "cantohok",
+      "line": "7i2uk2bm"
+    },
+    {
+      "id": "eywrlcsv",
+      "corpus": "cantohok",
+      "line": "eywrlcsv"
+    }
+  ]
 }

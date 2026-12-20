@@ -1,45 +1,41 @@
 {
   "id": "pifr0t05",
   "partOfSpeech": "noun",
+  "meaning": "livelihood, the means to support yourself",
   "english": [
     {
       "id": "k913um0c",
-      "word": "subsistence",
-      "meaning": "livelihood, the means to support yourself",
-      "note": "common phrase: 維持生計 wai4 ci4 sang1 gai3 \"make ends meet\"",
-      "exampleSentences": [
-        {
-          "id": "6y9dhvlz",
-          "corpus": "cantohok",
-          "line": "6y9dhvlz"
-        }
-      ]
+      "word": "subsistence"
     },
     {
       "id": "ezewh1np",
-      "word": "living",
-      "meaning": "livelihood, the means to support yourself",
-      "note": "common phrase: 維持生計 wai4 ci4 sang1 gai3 \"make ends meet\"",
-      "exampleSentences": [
-        {
-          "id": "g70t2zce",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882895"
-        },
-        {
-          "id": "ohrisd7u",
-          "corpus": "cantohok",
-          "line": "ohrisd7u"
-        },
-        {
-          "id": "972eimhc",
-          "corpus": "hambaanglaang",
-          "line": "00169#0019"
-        }
-      ]
+      "word": "living"
     }
   ],
   "traditional": "生計",
   "jyutping": "sang1 gai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "common phrase: 維持生計 wai4 ci4 sang1 gai3 \"make ends meet\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6y9dhvlz",
+      "corpus": "cantohok",
+      "line": "6y9dhvlz"
+    },
+    {
+      "id": "g70t2zce",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882895"
+    },
+    {
+      "id": "ohrisd7u",
+      "corpus": "cantohok",
+      "line": "ohrisd7u"
+    },
+    {
+      "id": "972eimhc",
+      "corpus": "hambaanglaang",
+      "line": "00169#0019"
+    }
+  ]
 }

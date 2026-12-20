@@ -1,35 +1,31 @@
 {
   "id": "o23liqxi",
   "partOfSpeech": "noun",
+  "meaning": "pond or pool of water",
   "english": [
     {
       "id": "bnqol9v1",
-      "word": "pond",
-      "meaning": "pond or pool of water",
-      "note": "a swimming pool is [游水池 jau4 seoi2 ci4](d16d2n8n)",
-      "exampleSentences": [
-        {
-          "id": "uoody16d",
-          "corpus": "cantohok",
-          "line": "uoody16d"
-        }
-      ]
+      "word": "pond"
     },
     {
       "id": "iael0r68",
-      "word": "pool",
-      "meaning": "pond or pool of water",
-      "note": "a swimming pool is [游水池 jau4 seoi2 ci4](d16d2n8n)",
-      "exampleSentences": [
-        {
-          "id": "38tf9eud",
-          "corpus": "cantohok",
-          "line": "38tf9eud"
-        }
-      ]
+      "word": "pool"
     }
   ],
   "traditional": "水池",
   "jyutping": "seoi2 ci4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a swimming pool is [游水池 jau4 seoi2 ci4](d16d2n8n)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uoody16d",
+      "corpus": "cantohok",
+      "line": "uoody16d"
+    },
+    {
+      "id": "38tf9eud",
+      "corpus": "cantohok",
+      "line": "38tf9eud"
+    }
+  ]
 }

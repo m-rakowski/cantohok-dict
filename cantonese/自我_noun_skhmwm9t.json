@@ -1,35 +1,31 @@
 {
   "id": "skhmwm9t",
   "partOfSpeech": "noun",
+  "meaning": "the self; ego",
   "english": [
     {
       "id": "l732q13h",
-      "word": "ego",
-      "meaning": "the self; ego",
-      "note": "for everyday \"myself\" or \"yourself\", use [自己 zi6 gei2](zqpkjq74)",
-      "exampleSentences": [
-        {
-          "id": "ib8mkv4j",
-          "corpus": "cantohok",
-          "line": "ib8mkv4j"
-        }
-      ]
+      "word": "ego"
     },
     {
       "id": "necgsrgt",
-      "word": "self",
-      "meaning": "the self; ego",
-      "note": "for everyday \"myself\" or \"yourself\", use [自己 zi6 gei2](zqpkjq74)",
-      "exampleSentences": [
-        {
-          "id": "jmaok2oh",
-          "corpus": "hkcancor",
-          "line": "d155c1574326bccc"
-        }
-      ]
+      "word": "self"
     }
   ],
   "traditional": "自我",
   "jyutping": "zi6 ngo5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for everyday \"myself\" or \"yourself\", use [自己 zi6 gei2](zqpkjq74)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ib8mkv4j",
+      "corpus": "cantohok",
+      "line": "ib8mkv4j"
+    },
+    {
+      "id": "jmaok2oh",
+      "corpus": "hkcancor",
+      "line": "d155c1574326bccc"
+    }
+  ]
 }

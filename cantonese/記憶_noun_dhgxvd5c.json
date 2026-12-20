@@ -1,51 +1,45 @@
 {
   "id": "dhgxvd5c",
   "partOfSpeech": "noun",
+  "meaning": "memory, something remembered",
   "english": [
     {
       "id": "z8kdzfef",
-      "word": "recall",
-      "meaning": "memory, something remembered",
-      "note": "for having a good or bad memory, the word is [記性 gei3 sing3](zuemto2d). \"to remember\" is [記得 gei3 dak1](9uzv8w1j)",
-      "exampleSentences": []
+      "word": "recall"
     },
     {
       "id": "yj9dkv2o",
-      "word": "memory",
-      "meaning": "memory, something remembered",
-      "note": "for having a good or bad memory, the word is [記性 gei3 sing3](zuemto2d). \"to remember\" is [記得 gei3 dak1](9uzv8w1j)",
-      "exampleSentences": [
-        {
-          "id": "xw0y1g0f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32352764"
-        },
-        {
-          "id": "sqn3zy6k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212142"
-        },
-        {
-          "id": "30ucpatp",
-          "corpus": "cantohok",
-          "line": "30ucpatp"
-        },
-        {
-          "id": "bmbjm4f4",
-          "corpus": "cantohok",
-          "line": "7sk6u09y"
-        }
-      ]
+      "word": "memory"
     },
     {
       "id": "hq8z4pqu",
-      "word": "recollection",
-      "meaning": "memory, something remembered",
-      "note": "for having a good or bad memory, the word is [記性 gei3 sing3](zuemto2d). \"to remember\" is [記得 gei3 dak1](9uzv8w1j)",
-      "exampleSentences": []
+      "word": "recollection"
     }
   ],
   "traditional": "記憶",
   "jyutping": "gei3 jik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for having a good or bad memory, the word is [記性 gei3 sing3](zuemto2d). \"to remember\" is [記得 gei3 dak1](9uzv8w1j)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xw0y1g0f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32352764"
+    },
+    {
+      "id": "sqn3zy6k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212142"
+    },
+    {
+      "id": "30ucpatp",
+      "corpus": "cantohok",
+      "line": "30ucpatp"
+    },
+    {
+      "id": "bmbjm4f4",
+      "corpus": "cantohok",
+      "line": "7sk6u09y"
+    }
+  ]
 }

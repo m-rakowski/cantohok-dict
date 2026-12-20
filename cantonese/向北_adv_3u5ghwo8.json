@@ -1,35 +1,31 @@
 {
   "id": "3u5ghwo8",
   "partOfSpeech": "adv",
+  "meaning": "towards the north",
   "english": [
     {
       "id": "a615ko1z",
-      "word": "north",
-      "meaning": "towards the north",
-      "note": "goes before a verb of movement. \"North\" by itself is 北 bak1",
-      "exampleSentences": [
-        {
-          "id": "dvxjt8vb",
-          "corpus": "cantohok",
-          "line": "dvxjt8vb"
-        }
-      ]
+      "word": "north"
     },
     {
       "id": "nxms1sml",
-      "word": "northward",
-      "meaning": "towards the north",
-      "note": "goes before a verb of movement. \"North\" by itself is 北 bak1",
-      "exampleSentences": [
-        {
-          "id": "um4jkvcq",
-          "corpus": "cantohok",
-          "line": "um4jkvcq"
-        }
-      ]
+      "word": "northward"
     }
   ],
   "traditional": "向北",
   "jyutping": "hoeng3 bak1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before a verb of movement. \"North\" by itself is 北 bak1",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "dvxjt8vb",
+      "corpus": "cantohok",
+      "line": "dvxjt8vb"
+    },
+    {
+      "id": "um4jkvcq",
+      "corpus": "cantohok",
+      "line": "um4jkvcq"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "gujyvepl",
   "partOfSpeech": "verb",
+  "meaning": "to make something damp or wet",
   "english": [
     {
       "id": "7vvq2uja",
-      "word": "dampen",
-      "meaning": "to make something damp or wet",
-      "exampleSentences": [
-        {
-          "id": "vqjztoru",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999210"
-        },
-        {
-          "id": "wgwmejpc",
-          "corpus": "cantohok",
-          "line": "wgwmejpc"
-        },
-        {
-          "id": "ndpe8eq3",
-          "corpus": "cantohok",
-          "line": "dul7svr7"
-        }
-      ]
+      "word": "dampen"
     }
   ],
   "traditional": "整濕",
   "jyutping": "zing2 sap1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vqjztoru",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999210"
+    },
+    {
+      "id": "wgwmejpc",
+      "corpus": "cantohok",
+      "line": "wgwmejpc"
+    },
+    {
+      "id": "ndpe8eq3",
+      "corpus": "cantohok",
+      "line": "dul7svr7"
+    }
+  ]
 }

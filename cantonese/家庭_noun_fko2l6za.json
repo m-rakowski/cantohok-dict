@@ -1,47 +1,47 @@
 {
   "id": "fko2l6za",
   "partOfSpeech": "noun",
+  "meaning": "family as a home unit",
   "english": [
     {
       "id": "ohgr274h",
-      "word": "household",
-      "meaning": "family as a home unit",
-      "note": "counted with [個 go3](me4zcwcy). In speech, the people in your family are usually [屋企人 uk1 kei2 jan4](rlyxkqsu)",
-      "exampleSentences": [
-        {
-          "id": "wfykn2ek",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37050623"
-        },
-        {
-          "id": "ddr5nhet",
-          "corpus": "cantohok",
-          "line": "ddr5nhet"
-        },
-        {
-          "id": "7ol6hki4",
-          "corpus": "cantohok",
-          "line": "ecz1kpyq"
-        },
-        {
-          "id": "6p7i1jk2",
-          "corpus": "cantohok",
-          "line": "dus26h7k"
-        },
-        {
-          "id": "ii8quicz",
-          "corpus": "cantohok",
-          "line": "9i7z7d6x"
-        },
-        {
-          "id": "6971zutm",
-          "corpus": "cantohok",
-          "line": "yep4cez2"
-        }
-      ]
+      "word": "household"
     }
   ],
   "traditional": "家庭",
   "jyutping": "gaa1 ting4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). In speech, the people in your family are usually [屋企人 uk1 kei2 jan4](rlyxkqsu)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wfykn2ek",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37050623"
+    },
+    {
+      "id": "ddr5nhet",
+      "corpus": "cantohok",
+      "line": "ddr5nhet"
+    },
+    {
+      "id": "7ol6hki4",
+      "corpus": "cantohok",
+      "line": "ecz1kpyq"
+    },
+    {
+      "id": "6p7i1jk2",
+      "corpus": "cantohok",
+      "line": "dus26h7k"
+    },
+    {
+      "id": "ii8quicz",
+      "corpus": "cantohok",
+      "line": "9i7z7d6x"
+    },
+    {
+      "id": "6971zutm",
+      "corpus": "cantohok",
+      "line": "yep4cez2"
+    }
+  ]
 }

@@ -1,40 +1,36 @@
 {
   "id": "yixjmd2y",
   "partOfSpeech": "adj",
+  "meaning": "innocent and uncomplicated, naive",
   "english": [
     {
       "id": "u7u13ncm",
-      "word": "naive",
-      "meaning": "innocent and uncomplicated, naive",
-      "note": "Careful: for \"simple\" meaning easy or not complicated, as with a question or a task, say 簡單 gaan2 daan1",
-      "exampleSentences": [
-        {
-          "id": "tn1rgp6k",
-          "corpus": "cantohok",
-          "line": "tn1rgp6k"
-        }
-      ]
+      "word": "naive"
     },
     {
       "id": "3rsmketk",
-      "word": "simple",
-      "meaning": "innocent and uncomplicated, naive",
-      "note": "Careful: for \"simple\" meaning easy or not complicated, as with a question or a task, say 簡單 gaan2 daan1",
-      "exampleSentences": [
-        {
-          "id": "ixrywq5m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999564"
-        },
-        {
-          "id": "z0g5cglu",
-          "corpus": "cantohok",
-          "line": "z0g5cglu"
-        }
-      ]
+      "word": "simple"
     }
   ],
   "traditional": "單純",
   "jyutping": "daan1 seon4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "Careful: for \"simple\" meaning easy or not complicated, as with a question or a task, say 簡單 gaan2 daan1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "tn1rgp6k",
+      "corpus": "cantohok",
+      "line": "tn1rgp6k"
+    },
+    {
+      "id": "ixrywq5m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999564"
+    },
+    {
+      "id": "z0g5cglu",
+      "corpus": "cantohok",
+      "line": "z0g5cglu"
+    }
+  ]
 }

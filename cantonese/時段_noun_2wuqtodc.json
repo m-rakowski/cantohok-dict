@@ -1,40 +1,36 @@
 {
   "id": "2wuqtodc",
   "partOfSpeech": "noun",
+  "meaning": "a set period of time; time slot",
   "english": [
     {
       "id": "gpaxm2h4",
-      "word": "session",
-      "meaning": "a set period of time; time slot",
-      "note": "eg. 繁忙時段 faan4 mong4 si4 dyun6 \"rush hour, peak period\"",
-      "exampleSentences": [
-        {
-          "id": "b827o8uf",
-          "corpus": "cantohok",
-          "line": "b827o8uf"
-        }
-      ]
+      "word": "session"
     },
     {
       "id": "zh0es7w9",
-      "word": "slot",
-      "meaning": "a set period of time; time slot",
-      "note": "eg. 繁忙時段 faan4 mong4 si4 dyun6 \"rush hour, peak period\"",
-      "exampleSentences": [
-        {
-          "id": "rmgfgxbn",
-          "corpus": "cantohok",
-          "line": "rmgfgxbn"
-        },
-        {
-          "id": "uvt1z7n8",
-          "corpus": "tatoeba",
-          "line": "413247"
-        }
-      ]
+      "word": "slot"
     }
   ],
   "traditional": "時段",
   "jyutping": "si4 dyun6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 繁忙時段 faan4 mong4 si4 dyun6 \"rush hour, peak period\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "b827o8uf",
+      "corpus": "cantohok",
+      "line": "b827o8uf"
+    },
+    {
+      "id": "rmgfgxbn",
+      "corpus": "cantohok",
+      "line": "rmgfgxbn"
+    },
+    {
+      "id": "uvt1z7n8",
+      "corpus": "tatoeba",
+      "line": "413247"
+    }
+  ]
 }

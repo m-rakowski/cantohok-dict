@@ -1,32 +1,32 @@
 {
   "id": "hnvxn6t2",
   "partOfSpeech": "verb",
+  "meaning": "to bring something to someone",
   "english": [
     {
       "id": "tnalcw3w",
-      "word": "bring",
-      "meaning": "to bring something to someone",
-      "note": "the thing goes in the gap and the person after 畀: 帶本書畀我 daai3 bun2 syu1 bei2 ngo5 \"bring me the book\"",
-      "exampleSentences": [
-        {
-          "id": "sfzir2lh",
-          "corpus": "cantohok",
-          "line": "sfzir2lh"
-        },
-        {
-          "id": "va7mjmhq",
-          "corpus": "cantohok",
-          "line": "rmmrqdln"
-        },
-        {
-          "id": "5a52lw3r",
-          "corpus": "hambaanglaang",
-          "line": "00162p#0004"
-        }
-      ]
+      "word": "bring"
     }
   ],
   "traditional": "帶…畀",
   "jyutping": "daai3 … bei2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing goes in the gap and the person after 畀: 帶本書畀我 daai3 bun2 syu1 bei2 ngo5 \"bring me the book\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "sfzir2lh",
+      "corpus": "cantohok",
+      "line": "sfzir2lh"
+    },
+    {
+      "id": "va7mjmhq",
+      "corpus": "cantohok",
+      "line": "rmmrqdln"
+    },
+    {
+      "id": "5a52lw3r",
+      "corpus": "hambaanglaang",
+      "line": "00162p#0004"
+    }
+  ]
 }

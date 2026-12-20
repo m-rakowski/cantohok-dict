@@ -1,38 +1,35 @@
 {
   "id": "14ottqw6",
   "partOfSpeech": "noun",
+  "meaning": "violin player",
   "english": [
     {
       "id": "8erjt3g9",
-      "word": "fiddler",
-      "meaning": "violin player",
-      "exampleSentences": [
-        {
-          "id": "lf1wwgpb",
-          "corpus": "cantohok",
-          "line": "lf1wwgpb"
-        }
-      ]
+      "word": "fiddler"
     },
     {
       "id": "25btn0oe",
-      "word": "violinist",
-      "meaning": "violin player",
-      "exampleSentences": [
-        {
-          "id": "sy9tixto",
-          "corpus": "cantohok",
-          "line": "eerdrcjp"
-        },
-        {
-          "id": "h8rxc5md",
-          "corpus": "cantohok",
-          "line": "h8rxc5md"
-        }
-      ]
+      "word": "violinist"
     }
   ],
   "traditional": "小提琴手",
   "jyutping": "siu2 tai4 kam4 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lf1wwgpb",
+      "corpus": "cantohok",
+      "line": "lf1wwgpb"
+    },
+    {
+      "id": "sy9tixto",
+      "corpus": "cantohok",
+      "line": "eerdrcjp"
+    },
+    {
+      "id": "h8rxc5md",
+      "corpus": "cantohok",
+      "line": "h8rxc5md"
+    }
+  ]
 }

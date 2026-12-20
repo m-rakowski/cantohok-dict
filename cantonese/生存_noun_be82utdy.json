@@ -1,31 +1,31 @@
 {
   "id": "be82utdy",
   "partOfSpeech": "noun",
+  "meaning": "staying alive",
   "english": [
     {
       "id": "q7zkqf8w",
-      "word": "survival",
-      "meaning": "staying alive",
-      "exampleSentences": [
-        {
-          "id": "us9ls36p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272328"
-        },
-        {
-          "id": "uzzqjy45",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919328"
-        },
-        {
-          "id": "ad4newwr",
-          "corpus": "cantohok",
-          "line": "ad4newwr"
-        }
-      ]
+      "word": "survival"
     }
   ],
   "traditional": "生存",
   "jyutping": "sang1 cyun4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "us9ls36p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272328"
+    },
+    {
+      "id": "uzzqjy45",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919328"
+    },
+    {
+      "id": "ad4newwr",
+      "corpus": "cantohok",
+      "line": "ad4newwr"
+    }
+  ]
 }

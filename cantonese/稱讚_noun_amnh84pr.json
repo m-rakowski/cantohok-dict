@@ -1,38 +1,35 @@
 {
   "id": "amnh84pr",
   "partOfSpeech": "noun",
+  "meaning": "praise, a compliment",
   "english": [
     {
       "id": "ppou6awf",
-      "word": "compliment",
-      "meaning": "praise, a compliment",
-      "exampleSentences": [
-        {
-          "id": "cyrs589u",
-          "corpus": "cantohok",
-          "line": "cyrs589u"
-        }
-      ]
+      "word": "compliment"
     },
     {
       "id": "fw7hdsj8",
-      "word": "praise",
-      "meaning": "praise, a compliment",
-      "exampleSentences": [
-        {
-          "id": "u2ws838b",
-          "corpus": "cantohok",
-          "line": "u2ws838b"
-        },
-        {
-          "id": "0l1nr88t",
-          "corpus": "cantohok",
-          "line": "9u77telx"
-        }
-      ]
+      "word": "praise"
     }
   ],
   "traditional": "稱讚",
   "jyutping": "cing1 zaan3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cyrs589u",
+      "corpus": "cantohok",
+      "line": "cyrs589u"
+    },
+    {
+      "id": "u2ws838b",
+      "corpus": "cantohok",
+      "line": "u2ws838b"
+    },
+    {
+      "id": "0l1nr88t",
+      "corpus": "cantohok",
+      "line": "9u77telx"
+    }
+  ]
 }

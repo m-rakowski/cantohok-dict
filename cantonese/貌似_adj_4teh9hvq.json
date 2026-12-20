@@ -1,28 +1,28 @@
 {
   "id": "4teh9hvq",
   "partOfSpeech": "adj",
+  "meaning": "seeming, but not necessarily real",
   "english": [
     {
       "id": "1yn8hp14",
-      "word": "apparent",
-      "meaning": "seeming, but not necessarily real",
-      "register": "written",
-      "note": "written and formal; in speech, usually 好似 hou2 ci5",
-      "exampleSentences": [
-        {
-          "id": "jeu64c1r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205992"
-        },
-        {
-          "id": "dsw1oy4y",
-          "corpus": "cantohok",
-          "line": "dsw1oy4y"
-        }
-      ]
+      "word": "apparent"
     }
   ],
   "traditional": "貌似",
   "jyutping": "maau6 ci5",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal; in speech, usually 好似 hou2 ci5",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jeu64c1r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205992"
+    },
+    {
+      "id": "dsw1oy4y",
+      "corpus": "cantohok",
+      "line": "dsw1oy4y"
+    }
+  ]
 }

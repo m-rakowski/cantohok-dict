@@ -1,65 +1,61 @@
 {
   "id": "y5j5w3k9",
   "partOfSpeech": "noun",
+  "meaning": "university thesis; academic paper",
   "english": [
     {
       "id": "o0cfe2eg",
-      "word": "thesis",
-      "meaning": "university thesis; academic paper",
-      "note": "counted with [篇 pin1](a3evmh9p) or [份 fan6](p53pvwtf): 我篇論文 ngo5 pin1 leon6 man4 \"my paper\". To hand it in is 交論文 gaau1 leon6 man4",
-      "exampleSentences": [
-        {
-          "id": "c576q30g",
-          "corpus": "tatoeba",
-          "line": "5949221"
-        },
-        {
-          "id": "82i38b31",
-          "corpus": "cantohok",
-          "line": "82i38b31"
-        },
-        {
-          "id": "cjydy0p3",
-          "corpus": "tatoeba",
-          "line": "7988288"
-        },
-        {
-          "id": "kq6z8puq",
-          "corpus": "tatoeba",
-          "line": "6106580"
-        }
-      ]
+      "word": "thesis"
     },
     {
       "id": "qzwjpk5h",
-      "word": "paper",
-      "meaning": "university thesis; academic paper",
-      "note": "counted with [篇 pin1](a3evmh9p) or [份 fan6](p53pvwtf): 我篇論文 ngo5 pin1 leon6 man4 \"my paper\". To hand it in is 交論文 gaau1 leon6 man4",
-      "exampleSentences": [
-        {
-          "id": "2jzlci43",
-          "corpus": "cantohok",
-          "line": "2jzlci43"
-        },
-        {
-          "id": "iwy0ml2t",
-          "corpus": "cantohok",
-          "line": "wjq68aon"
-        },
-        {
-          "id": "wp05jy3m",
-          "corpus": "cantohok",
-          "line": "2hiwd29c"
-        },
-        {
-          "id": "bhw0f9ut",
-          "corpus": "cantohok",
-          "line": "ne4sk6qx"
-        }
-      ]
+      "word": "paper"
     }
   ],
   "traditional": "論文",
   "jyutping": "leon6 man4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [篇 pin1](a3evmh9p) or [份 fan6](p53pvwtf): 我篇論文 ngo5 pin1 leon6 man4 \"my paper\". To hand it in is 交論文 gaau1 leon6 man4",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c576q30g",
+      "corpus": "tatoeba",
+      "line": "5949221"
+    },
+    {
+      "id": "82i38b31",
+      "corpus": "cantohok",
+      "line": "82i38b31"
+    },
+    {
+      "id": "cjydy0p3",
+      "corpus": "tatoeba",
+      "line": "7988288"
+    },
+    {
+      "id": "kq6z8puq",
+      "corpus": "tatoeba",
+      "line": "6106580"
+    },
+    {
+      "id": "2jzlci43",
+      "corpus": "cantohok",
+      "line": "2jzlci43"
+    },
+    {
+      "id": "iwy0ml2t",
+      "corpus": "cantohok",
+      "line": "wjq68aon"
+    },
+    {
+      "id": "wp05jy3m",
+      "corpus": "cantohok",
+      "line": "2hiwd29c"
+    },
+    {
+      "id": "bhw0f9ut",
+      "corpus": "cantohok",
+      "line": "ne4sk6qx"
+    }
+  ]
 }

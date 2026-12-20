@@ -1,65 +1,61 @@
 {
   "id": "o1udi58x",
   "partOfSpeech": "noun",
+  "meaning": "connection between people or things",
   "english": [
     {
       "id": "fl38bm0j",
-      "word": "relationship",
-      "meaning": "connection between people or things",
-      "note": "related: [有關係 jau5 gwaan1 hai6](d272u74t) \"to be connected\", [冇關係 mou5 gwaan1 hai6](paqsy6er) \"unrelated\".",
-      "exampleSentences": [
-        {
-          "id": "91dvvh7w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807705"
-        },
-        {
-          "id": "cajhl9za",
-          "corpus": "hkcancor",
-          "line": "493c027938e5f294"
-        },
-        {
-          "id": "qqmbpzgx",
-          "corpus": "hkcancor",
-          "line": "576b821826490d8a"
-        },
-        {
-          "id": "gcdqip42",
-          "corpus": "cantohok",
-          "line": "gcdqip42"
-        },
-        {
-          "id": "yt5t3g2h",
-          "corpus": "cantohok",
-          "line": "ceyueotd"
-        },
-        {
-          "id": "6fb9m81g",
-          "corpus": "cantohok",
-          "line": "2qnvqk8d"
-        }
-      ]
+      "word": "relationship"
     },
     {
       "id": "e7jevg6m",
-      "word": "relation",
-      "meaning": "connection between people or things",
-      "note": "related: [有關係 jau5 gwaan1 hai6](d272u74t) \"to be connected\", [冇關係 mou5 gwaan1 hai6](paqsy6er) \"unrelated\".",
-      "exampleSentences": [
-        {
-          "id": "r5e93kry",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35519829"
-        },
-        {
-          "id": "emmkcry2",
-          "corpus": "cantohok",
-          "line": "vchdv9wq"
-        }
-      ]
+      "word": "relation"
     }
   ],
   "traditional": "關係",
   "jyutping": "gwaan1 hai6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "related: [有關係 jau5 gwaan1 hai6](d272u74t) \"to be connected\", [冇關係 mou5 gwaan1 hai6](paqsy6er) \"unrelated\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "91dvvh7w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807705"
+    },
+    {
+      "id": "cajhl9za",
+      "corpus": "hkcancor",
+      "line": "493c027938e5f294"
+    },
+    {
+      "id": "qqmbpzgx",
+      "corpus": "hkcancor",
+      "line": "576b821826490d8a"
+    },
+    {
+      "id": "gcdqip42",
+      "corpus": "cantohok",
+      "line": "gcdqip42"
+    },
+    {
+      "id": "yt5t3g2h",
+      "corpus": "cantohok",
+      "line": "ceyueotd"
+    },
+    {
+      "id": "6fb9m81g",
+      "corpus": "cantohok",
+      "line": "2qnvqk8d"
+    },
+    {
+      "id": "r5e93kry",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35519829"
+    },
+    {
+      "id": "emmkcry2",
+      "corpus": "cantohok",
+      "line": "vchdv9wq"
+    }
+  ]
 }

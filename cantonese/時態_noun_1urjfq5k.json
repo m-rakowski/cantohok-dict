@@ -1,31 +1,31 @@
 {
   "id": "1urjfq5k",
   "partOfSpeech": "noun",
+  "meaning": "grammatical tense",
   "english": [
     {
       "id": "o5hz7roa",
-      "word": "tense",
-      "meaning": "grammatical tense",
-      "exampleSentences": [
-        {
-          "id": "xo2plwh1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40865335"
-        },
-        {
-          "id": "uf3q9wmu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069886"
-        },
-        {
-          "id": "lkks2j4e",
-          "corpus": "cantohok",
-          "line": "lkks2j4e"
-        }
-      ]
+      "word": "tense"
     }
   ],
   "traditional": "時態",
   "jyutping": "si4 taai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xo2plwh1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40865335"
+    },
+    {
+      "id": "uf3q9wmu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069886"
+    },
+    {
+      "id": "lkks2j4e",
+      "corpus": "cantohok",
+      "line": "lkks2j4e"
+    }
+  ]
 }

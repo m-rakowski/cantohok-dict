@@ -1,33 +1,30 @@
 {
   "id": "eozanbey",
   "partOfSpeech": "adv",
+  "meaning": "upwards, toward the sky",
   "english": [
     {
       "id": "rgd7n2tw",
-      "word": "skyward",
-      "meaning": "upwards, toward the sky",
-      "exampleSentences": [
-        {
-          "id": "u377uwyg",
-          "corpus": "cantohok",
-          "line": "u377uwyg"
-        }
-      ]
+      "word": "skyward"
     },
     {
       "id": "xpplmqlg",
-      "word": "up",
-      "meaning": "upwards, toward the sky",
-      "exampleSentences": [
-        {
-          "id": "sf44qclr",
-          "corpus": "cantohok",
-          "line": "sf44qclr"
-        }
-      ]
+      "word": "up"
     }
   ],
   "traditional": "向上",
   "jyutping": "hoeng3 soeng6",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "u377uwyg",
+      "corpus": "cantohok",
+      "line": "u377uwyg"
+    },
+    {
+      "id": "sf44qclr",
+      "corpus": "cantohok",
+      "line": "sf44qclr"
+    }
+  ]
 }

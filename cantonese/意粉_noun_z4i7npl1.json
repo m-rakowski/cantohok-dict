@@ -1,50 +1,46 @@
 {
   "id": "z4i7npl1",
   "partOfSpeech": "noun",
+  "meaning": "pasta, especially spaghetti",
   "english": [
     {
       "id": "z33qufrl",
-      "word": "pasta",
-      "meaning": "pasta, especially spaghetti",
-      "note": "seen on menus, eg. 肉醬意粉 juk6 zoeng3 ji3 fan2 \"spaghetti bolognese\"",
-      "exampleSentences": [
-        {
-          "id": "0qt2bxbl",
-          "corpus": "cantohok",
-          "line": "0qt2bxbl"
-        },
-        {
-          "id": "6q0nqdbe",
-          "corpus": "cantohok",
-          "line": "2rgr4pad"
-        }
-      ]
+      "word": "pasta"
     },
     {
       "id": "yv45q8w8",
-      "word": "spaghetti",
-      "meaning": "pasta, especially spaghetti",
-      "note": "seen on menus, eg. 肉醬意粉 juk6 zoeng3 ji3 fan2 \"spaghetti bolognese\"",
-      "exampleSentences": [
-        {
-          "id": "y3fw7z2p",
-          "corpus": "tatoeba",
-          "line": "5949257"
-        },
-        {
-          "id": "dl4zdb7r",
-          "corpus": "cantohok",
-          "line": "dl4zdb7r"
-        },
-        {
-          "id": "1275s4e9",
-          "corpus": "wiktionary",
-          "line": "5cb7fd4bfa89"
-        }
-      ]
+      "word": "spaghetti"
     }
   ],
   "traditional": "意粉",
   "jyutping": "ji3 fan2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "seen on menus, eg. 肉醬意粉 juk6 zoeng3 ji3 fan2 \"spaghetti bolognese\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0qt2bxbl",
+      "corpus": "cantohok",
+      "line": "0qt2bxbl"
+    },
+    {
+      "id": "6q0nqdbe",
+      "corpus": "cantohok",
+      "line": "2rgr4pad"
+    },
+    {
+      "id": "y3fw7z2p",
+      "corpus": "tatoeba",
+      "line": "5949257"
+    },
+    {
+      "id": "dl4zdb7r",
+      "corpus": "cantohok",
+      "line": "dl4zdb7r"
+    },
+    {
+      "id": "1275s4e9",
+      "corpus": "wiktionary",
+      "line": "5cb7fd4bfa89"
+    }
+  ]
 }

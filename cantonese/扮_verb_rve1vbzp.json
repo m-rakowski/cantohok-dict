@@ -1,50 +1,46 @@
 {
   "id": "rve1vbzp",
   "partOfSpeech": "verb",
+  "meaning": "dress up as or pretend to be",
   "english": [
     {
       "id": "to1q8s6i",
-      "word": "disguise",
-      "meaning": "dress up as or pretend to be",
-      "note": "the role goes right after it: 扮差佬 baan6 caai1 lou2 \"pretend to be a cop\". Related: [扮嘢 baan6 je5](f3i55t0v) \"put on an act\".",
-      "exampleSentences": [
-        {
-          "id": "ef6z4okn",
-          "corpus": "cantohok",
-          "line": "0vlyw4sr"
-        },
-        {
-          "id": "9zuym4ll",
-          "corpus": "cantohok",
-          "line": "9zuym4ll"
-        }
-      ]
+      "word": "disguise"
     },
     {
       "id": "u3t6ck5h",
-      "word": "impersonate",
-      "meaning": "dress up as or pretend to be",
-      "note": "the role goes right after it: 扮差佬 baan6 caai1 lou2 \"pretend to be a cop\". Related: [扮嘢 baan6 je5](f3i55t0v) \"put on an act\".",
-      "exampleSentences": [
-        {
-          "id": "6hnsijrd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957594"
-        },
-        {
-          "id": "6xe0yhmp",
-          "corpus": "tatoeba",
-          "line": "12085092"
-        },
-        {
-          "id": "l9t474kb",
-          "corpus": "cantohok",
-          "line": "l9t474kb"
-        }
-      ]
+      "word": "impersonate"
     }
   ],
   "traditional": "扮",
   "jyutping": "baan6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the role goes right after it: 扮差佬 baan6 caai1 lou2 \"pretend to be a cop\". Related: [扮嘢 baan6 je5](f3i55t0v) \"put on an act\".",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ef6z4okn",
+      "corpus": "cantohok",
+      "line": "0vlyw4sr"
+    },
+    {
+      "id": "9zuym4ll",
+      "corpus": "cantohok",
+      "line": "9zuym4ll"
+    },
+    {
+      "id": "6hnsijrd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957594"
+    },
+    {
+      "id": "6xe0yhmp",
+      "corpus": "tatoeba",
+      "line": "12085092"
+    },
+    {
+      "id": "l9t474kb",
+      "corpus": "cantohok",
+      "line": "l9t474kb"
+    }
+  ]
 }

@@ -8,15 +8,16 @@
 // - Every Cantonese page file (cantonese/<traditional>_<partOfSpeech>_<id>.json, or
 //   cantonese/<traditional>_<id>.json for a page with no English word)
 //   must be valid JSON and match schema/page.schema.json: at least one
-//   English word, no "boxes" key, and no meaning, note or register of the
-//   page's own (each English entry carries its own).
+//   English word, no "boxes" key, one "meaning" and one "exampleSentences"
+//   list for the page (and optionally one "note", "register" and "checked"),
+//   and no text of an English entry's own.
 // - A page's "partOfSpeech" must be null (no English word) or one of 13 values: noun, verb, adj
 //   (adjective), adv (adverb), prep (preposition), pron (pronoun), det
 //   (determiner), conj (conjunction), num (number), name (a proper noun),
 //   intj (interjection), phrase, postp (postposition). It is the English word's
 //   type, so it is null exactly when no English entry has a word: a word English
-//   has no word for (the sentence-final particle 啊) is a page whose entries have
-//   "word": null and a "meaning" saying what it does.
+//   has no word for (the sentence-final particle 啊) is a page whose one entry has
+//   "word": null and whose "meaning" says what it does.
 // - A page may say what kind of word it is in Cantonese, "cantonesePartOfSpeech",
 //   one of the names in the schema (noun, time word, measure word,
 //   sentence-final particle...). Its "partOfSpeech" stays the English word's.
@@ -32,16 +33,16 @@
 // - No two pages may share an "id".
 // - A page has one reading, in its "jyutping", compared exactly as stored, and
 //   one sense. Two pages may not have the same characters, part of speech,
-//   reading, and English words with the same meanings (in any order); they
+//   reading, English words (in any order) and meaning; they
 //   would be the same page twice. A second sense of the same word is a second
 //   page file.
 // - pages-by-id.json (the link lookup) is required once any page file
 //   exists, and must match schema/pages-by-id.schema.json. Every value must
 //   be an existing page id; every page id must map to itself.
-// - The note and example rules below also apply on a page (an English
-//   entry's note is judged against that entry's word and meaning).
-// - A page lists its English words as entries ({ "word": ..., "meaning": ...,
-//   and optionally "id", "note", "register" }). No two entries may share an "id",
+// - The note and example rules below apply to a page's note and sentences (the
+//   note is judged against the page's words together and its meaning).
+// - A page lists its English words as entries ({ "word": ..., and optionally
+//   "id" }). No two entries may share an "id",
 //   no entry id may equal a page id, and every entry id must be a key in
 //   pages-by-id.json that maps to the page holding the entry.
 // - frequency.json and aliases.json must exist.
@@ -181,13 +182,12 @@ function checkSentenceIds(pages: CheckedPage[], errors: string[]): void {
   const firstSeen = new Map<string, string>()
   for (const page of pages) {
     if (!page.file) continue
-    for (const entry of page.file.english)
-      for (const sentence of entry.exampleSentences) {
-        if (sentence.id === undefined) continue
-        const earlier = firstSeen.get(sentence.id)
-        if (earlier === undefined) firstSeen.set(sentence.id, page.path)
-        else errors.push(`${page.path}: example sentence id "${sentence.id}" is already used in ${earlier}`)
-      }
+    for (const sentence of page.file.exampleSentences) {
+      if (sentence.id === undefined) continue
+      const earlier = firstSeen.get(sentence.id)
+      if (earlier === undefined) firstSeen.set(sentence.id, page.path)
+      else errors.push(`${page.path}: example sentence id "${sentence.id}" is already used in ${earlier}`)
+    }
   }
 }
 
@@ -310,14 +310,13 @@ function checkPageReadings(pages: CheckedPage[], errors: string[]): void {
   const firstPath = new Map<string, string>()
   for (const { path, file } of pages) {
     if (!file) continue
-    const senses = file.english
-      .map(entry => (entry.word === null ? entry.meaning : `${entry.word}: ${entry.meaning}`))
-      .sort()
-    const key = JSON.stringify([file.traditional, file.partOfSpeech, file.jyutping, senses])
+    const words = file.english.flatMap(entry => (entry.word === null ? [] : [entry.word])).sort()
+    const senses = [`${words.join(', ')}${words.length ? ': ' : ''}${file.meaning}`]
+    const key = JSON.stringify([file.traditional, file.partOfSpeech, file.jyutping, words, file.meaning])
     const earlier = firstPath.get(key)
     if (earlier)
       errors.push(
-        `${path}: same word, part of speech, reading, English words and meanings (${[file.traditional, file.partOfSpeech, file.jyutping].filter(part => part !== null).join(' ')} ${senses.join(' · ')}) as ${earlier}`,
+        `${path}: same word, part of speech, reading, English words and meaning (${[file.traditional, file.partOfSpeech, file.jyutping].filter(part => part !== null).join(' ')} ${senses.join(' · ')}) as ${earlier}`,
       )
     else firstPath.set(key, path)
   }
@@ -410,7 +409,7 @@ function checkMeaningShare(pages: CheckedPage[], frequency: FrequencyFile, error
     for (const entry of file.english) {
       const row = entry.id === undefined ? undefined : frequency.rows[entry.id]
       if (row === undefined || entry.word === null) continue
-      const key = `"${entry.word}" (${file.partOfSpeech} · ${entry.meaning})`
+      const key = `"${entry.word}" (${file.partOfSpeech} · ${file.meaning})`
       byMeaning.set(key, [...(byMeaning.get(key) ?? []), { meaningShare: row.meaningShare, path }])
     }
   }
@@ -498,27 +497,24 @@ function checkSyllables(root: string, pages: CheckedPage[], errors: string[]): v
   for (const { path, file } of pages) {
     if (!file) continue
     report(path, 'reading', file.jyutping, file.traditional)
-    for (const entry of file.english)
-      for (const sentence of entry.exampleSentences)
-        report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
+    for (const sentence of file.exampleSentences)
+      report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
   }
 }
 
 function checkPageShownText(pages: CheckedPage[], errors: string[]): void {
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
-    for (const entry of file.english) {
-      if (entry.note !== undefined)
-        for (const problem of noteProblems(notePlainText(entry.note), entry.word ?? '', entry.meaning))
-          errors.push(`${path}: English entry "${entry.word ?? entry.meaning}" ${problem}`)
-      entry.exampleSentences.forEach((example, exampleIndex) => {
-        const letters = placeholderLetters(example.english)
-        if (letters.length)
-          errors.push(
-            `${path}: English entry "${entry.word ?? entry.meaning}" sentence ${exampleIndex + 1} english has a placeholder letter (${letters.join(', ')})`,
-          )
-      })
-    }
+    // The page's words together are the note's term: "slice" is fine where any of them, or the meaning, is about slices.
+    const words = file.english.flatMap(entry => (entry.word === null ? [] : [entry.word])).join(' ')
+    if (file.note !== undefined)
+      for (const problem of noteProblems(notePlainText(file.note), words, file.meaning))
+        errors.push(`${path}: ${problem}`)
+    file.exampleSentences.forEach((example, exampleIndex) => {
+      const letters = placeholderLetters(example.english)
+      if (letters.length)
+        errors.push(`${path}: sentence ${exampleIndex + 1} english has a placeholder letter (${letters.join(', ')})`)
+    })
   }
 }
 
@@ -530,17 +526,15 @@ function checkNoteLinks(pages: CheckedPage[], errors: string[]): void {
   const byId = new Map(pages.flatMap(({ file }) => (file ? [[file.id, file] as const] : [])))
   for (const { path, valid, file } of pages) {
     if (!valid || !file) continue
-    for (const entry of file.english) {
-      if (entry.note === undefined) continue
-      const where = `${path}: English entry "${entry.word ?? entry.meaning}" note`
-      for (const { code } of brokenNoteLinkCode(entry.note)) errors.push(`${where} has broken link code near "${code}"`)
-      for (const link of noteLinks(entry.note)) {
-        const target = byId.get(link.pageId)
-        if (link.pageId === file.id) errors.push(`${where} links its own page`)
-        else if (!target) errors.push(`${where} links a page that does not exist: ${link.pageId}`)
-        else if (!link.label.startsWith(target.traditional))
-          errors.push(`${where} link "${link.label}" does not start with its page's characters (${target.traditional})`)
-      }
+    if (file.note === undefined) continue
+    const where = `${path}: note`
+    for (const { code } of brokenNoteLinkCode(file.note)) errors.push(`${where} has broken link code near "${code}"`)
+    for (const link of noteLinks(file.note)) {
+      const target = byId.get(link.pageId)
+      if (link.pageId === file.id) errors.push(`${where} links its own page`)
+      else if (!target) errors.push(`${where} links a page that does not exist: ${link.pageId}`)
+      else if (!link.label.startsWith(target.traditional))
+        errors.push(`${where} link "${link.label}" does not start with its page's characters (${target.traditional})`)
     }
   }
 }

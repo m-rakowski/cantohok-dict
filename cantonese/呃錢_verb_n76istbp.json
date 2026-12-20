@@ -1,31 +1,31 @@
 {
   "id": "n76istbp",
   "partOfSpeech": "verb",
+  "meaning": "cheat someone out of money",
   "english": [
     {
       "id": "n7gwwqml",
-      "word": "swindle",
-      "meaning": "cheat someone out of money",
-      "exampleSentences": [
-        {
-          "id": "5fm7v978",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066064"
-        },
-        {
-          "id": "bi6o6sal",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035893"
-        },
-        {
-          "id": "1dbcbvi0",
-          "corpus": "cantohok",
-          "line": "1dbcbvi0"
-        }
-      ]
+      "word": "swindle"
     }
   ],
   "traditional": "呃錢",
   "jyutping": "ngaak1 cin2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5fm7v978",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066064"
+    },
+    {
+      "id": "bi6o6sal",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035893"
+    },
+    {
+      "id": "1dbcbvi0",
+      "corpus": "cantohok",
+      "line": "1dbcbvi0"
+    }
+  ]
 }

@@ -1,47 +1,45 @@
 {
   "id": "eesz4w65",
   "partOfSpeech": "noun",
+  "meaning": "abstract idea",
   "english": [
     {
       "id": "8gatr5ir",
-      "word": "concept",
-      "meaning": "abstract idea",
-      "exampleSentences": [
-        {
-          "id": "hnwh6ig0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41026632"
-        },
-        {
-          "id": "v6th7h58",
-          "corpus": "cantohok",
-          "line": "v6th7h58"
-        },
-        {
-          "id": "qz79pk4h",
-          "corpus": "cantohok",
-          "line": "kw4plxvd"
-        },
-        {
-          "id": "uzwhn45f",
-          "corpus": "cantohok",
-          "line": "e05l20ai"
-        },
-        {
-          "id": "lxbxlpdg",
-          "corpus": "tatoeba",
-          "line": "7032019"
-        }
-      ]
+      "word": "concept"
     },
     {
       "id": "t9qfx6wk",
-      "word": "notion",
-      "meaning": "abstract idea",
-      "exampleSentences": []
+      "word": "notion"
     }
   ],
   "traditional": "概念",
   "jyutping": "koi3 nim6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hnwh6ig0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41026632"
+    },
+    {
+      "id": "v6th7h58",
+      "corpus": "cantohok",
+      "line": "v6th7h58"
+    },
+    {
+      "id": "qz79pk4h",
+      "corpus": "cantohok",
+      "line": "kw4plxvd"
+    },
+    {
+      "id": "uzwhn45f",
+      "corpus": "cantohok",
+      "line": "e05l20ai"
+    },
+    {
+      "id": "lxbxlpdg",
+      "corpus": "tatoeba",
+      "line": "7032019"
+    }
+  ]
 }

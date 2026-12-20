@@ -1,75 +1,71 @@
 {
   "id": "zc6pk581",
   "partOfSpeech": "verb",
+  "meaning": "to answer or reply",
   "english": [
     {
       "id": "l4hhc8fg",
-      "word": "answer",
-      "meaning": "to answer or reply",
-      "note": "the person goes right after it, no \"to\": 答佢 daap3 keoi5 \"answer him\". Careful: answering the phone is [聽電話 teng1 din6 waa2](ak13lurk).",
-      "exampleSentences": [
-        {
-          "id": "vz1uedmo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357431"
-        },
-        {
-          "id": "oc35cg0f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38889738"
-        },
-        {
-          "id": "kwpykgh9",
-          "corpus": "tatoeba",
-          "line": "393206"
-        },
-        {
-          "id": "o8i47160",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919250"
-        },
-        {
-          "id": "tujxgj98",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32768191"
-        },
-        {
-          "id": "wfsoolu2",
-          "corpus": "tatoeba",
-          "line": "1892675"
-        },
-        {
-          "id": "rfxx8f03",
-          "corpus": "tatoeba",
-          "line": "364929"
-        },
-        {
-          "id": "kuyf8kun",
-          "corpus": "tatoeba",
-          "line": "12056883"
-        },
-        {
-          "id": "u4jcbv1j",
-          "corpus": "cantohok",
-          "line": "mkb8e82u"
-        }
-      ]
+      "word": "answer"
     },
     {
       "id": "ue1wg55b",
-      "word": "respond",
-      "meaning": "to answer or reply",
-      "note": "the person goes right after it, no \"to\": 答佢 daap3 keoi5 \"answer him\". Careful: answering the phone is [聽電話 teng1 din6 waa2](ak13lurk).",
-      "exampleSentences": [
-        {
-          "id": "gc3f1vvl",
-          "corpus": "hambaanglaang",
-          "line": "00008#0012"
-        }
-      ]
+      "word": "respond"
     }
   ],
   "traditional": "答",
   "jyutping": "daap3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it, no \"to\": 答佢 daap3 keoi5 \"answer him\". Careful: answering the phone is [聽電話 teng1 din6 waa2](ak13lurk).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vz1uedmo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357431"
+    },
+    {
+      "id": "oc35cg0f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38889738"
+    },
+    {
+      "id": "kwpykgh9",
+      "corpus": "tatoeba",
+      "line": "393206"
+    },
+    {
+      "id": "o8i47160",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919250"
+    },
+    {
+      "id": "tujxgj98",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32768191"
+    },
+    {
+      "id": "wfsoolu2",
+      "corpus": "tatoeba",
+      "line": "1892675"
+    },
+    {
+      "id": "rfxx8f03",
+      "corpus": "tatoeba",
+      "line": "364929"
+    },
+    {
+      "id": "kuyf8kun",
+      "corpus": "tatoeba",
+      "line": "12056883"
+    },
+    {
+      "id": "u4jcbv1j",
+      "corpus": "cantohok",
+      "line": "mkb8e82u"
+    },
+    {
+      "id": "gc3f1vvl",
+      "corpus": "hambaanglaang",
+      "line": "00008#0012"
+    }
+  ]
 }

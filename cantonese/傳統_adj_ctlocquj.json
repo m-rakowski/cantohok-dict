@@ -1,55 +1,51 @@
 {
   "id": "ctlocquj",
   "partOfSpeech": "adj",
+  "meaning": "following tradition or long-standing custom",
   "english": [
     {
       "id": "vh69131z",
-      "word": "traditional",
-      "meaning": "following tradition or long-standing custom",
-      "note": "goes before a noun: 傳統食物 cyun4 tung2 sik6 mat6 \"traditional food\", or after 好 hou2: 我屋企好傳統 ngo5 uk1 kei2 hou2 cyun4 tung2 \"my family is very traditional\". Careful: traditional Chinese characters are 繁體字 faan4 tai2 zi6",
-      "exampleSentences": [
-        {
-          "id": "2g5p8lxo",
-          "corpus": "cantohok",
-          "line": "2g5p8lxo"
-        },
-        {
-          "id": "4zzsyvyr",
-          "corpus": "tatoeba",
-          "line": "7999921"
-        },
-        {
-          "id": "98qmuv73",
-          "corpus": "cantohok",
-          "line": "yxhvmd9a"
-        },
-        {
-          "id": "2efdi78s",
-          "corpus": "cantohok",
-          "line": "9klinoqg"
-        },
-        {
-          "id": "his81c9r",
-          "corpus": "cantohok",
-          "line": "ht0zrv51"
-        }
-      ]
+      "word": "traditional"
     },
     {
       "id": "jfi0lovl",
-      "word": "conventional",
-      "meaning": "following tradition or long-standing custom",
-      "note": "goes before a noun: 傳統食物 cyun4 tung2 sik6 mat6 \"traditional food\", or after 好 hou2: 我屋企好傳統 ngo5 uk1 kei2 hou2 cyun4 tung2 \"my family is very traditional\". Careful: traditional Chinese characters are 繁體字 faan4 tai2 zi6",
-      "exampleSentences": [
-        {
-          "id": "euv65829",
-          "corpus": "cantohok",
-          "line": "euv65829"
-        }
-      ]
+      "word": "conventional"
     }
   ],
   "traditional": "傳統",
   "jyutping": "cyun4 tung2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before a noun: 傳統食物 cyun4 tung2 sik6 mat6 \"traditional food\", or after 好 hou2: 我屋企好傳統 ngo5 uk1 kei2 hou2 cyun4 tung2 \"my family is very traditional\". Careful: traditional Chinese characters are 繁體字 faan4 tai2 zi6",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "2g5p8lxo",
+      "corpus": "cantohok",
+      "line": "2g5p8lxo"
+    },
+    {
+      "id": "4zzsyvyr",
+      "corpus": "tatoeba",
+      "line": "7999921"
+    },
+    {
+      "id": "98qmuv73",
+      "corpus": "cantohok",
+      "line": "yxhvmd9a"
+    },
+    {
+      "id": "2efdi78s",
+      "corpus": "cantohok",
+      "line": "9klinoqg"
+    },
+    {
+      "id": "his81c9r",
+      "corpus": "cantohok",
+      "line": "ht0zrv51"
+    },
+    {
+      "id": "euv65829",
+      "corpus": "cantohok",
+      "line": "euv65829"
+    }
+  ]
 }

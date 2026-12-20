@@ -1,35 +1,31 @@
 {
   "id": "kn7qcfwl",
   "partOfSpeech": "noun",
+  "meaning": "a shout or yell",
   "english": [
     {
       "id": "vw5yv31t",
-      "word": "shout",
-      "meaning": "a shout or yell",
-      "note": "Careful: in everyday speech, the verb [喊 haam3](r0r8af8t) usually means \"to cry, weep\". For \"to shout\", use 叫 giu3",
-      "exampleSentences": [
-        {
-          "id": "fg19hhk5",
-          "corpus": "cantohok",
-          "line": "fg19hhk5"
-        }
-      ]
+      "word": "shout"
     },
     {
       "id": "1d3z2clp",
-      "word": "cry",
-      "meaning": "a shout or yell",
-      "note": "Careful: in everyday speech, the verb [喊 haam3](r0r8af8t) usually means \"to cry, weep\". For \"to shout\", use 叫 giu3",
-      "exampleSentences": [
-        {
-          "id": "jzm7hvoh",
-          "corpus": "cantohok",
-          "line": "jzm7hvoh"
-        }
-      ]
+      "word": "cry"
     }
   ],
   "traditional": "喊",
   "jyutping": "haam3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: in everyday speech, the verb [喊 haam3](r0r8af8t) usually means \"to cry, weep\". For \"to shout\", use 叫 giu3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fg19hhk5",
+      "corpus": "cantohok",
+      "line": "fg19hhk5"
+    },
+    {
+      "id": "jzm7hvoh",
+      "corpus": "cantohok",
+      "line": "jzm7hvoh"
+    }
+  ]
 }

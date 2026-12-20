@@ -1,75 +1,71 @@
 {
   "id": "31iex15a",
   "partOfSpeech": "verb",
+  "meaning": "accept as true; have trust or confidence in",
   "english": [
     {
       "id": "yf8w93g3",
-      "word": "believe",
-      "meaning": "accept as true; have trust or confidence in",
-      "note": "a person or a whole sentence can go right after it: 我相信佢 ngo5 soeng1 seon3 keoi5 \"I believe him\". Shorter: 信 seon3",
-      "exampleSentences": [
-        {
-          "id": "eqjj9iua",
-          "corpus": "tatoeba",
-          "line": "5774662"
-        },
-        {
-          "id": "vl5rlnlt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37566620"
-        },
-        {
-          "id": "510z8dbc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39484381"
-        },
-        {
-          "id": "c99wlnzs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37067553"
-        },
-        {
-          "id": "j6qrnmpj",
-          "corpus": "cantohok",
-          "line": "j6qrnmpj"
-        },
-        {
-          "id": "xj4a1v4o",
-          "corpus": "tatoeba",
-          "line": "1472802"
-        },
-        {
-          "id": "40vnfjzt",
-          "corpus": "tatoeba",
-          "line": "6107131"
-        }
-      ]
+      "word": "believe"
     },
     {
       "id": "p5woxiqu",
-      "word": "trust",
-      "meaning": "accept as true; have trust or confidence in",
-      "note": "a person or a whole sentence can go right after it: 我相信佢 ngo5 soeng1 seon3 keoi5 \"I believe him\". Shorter: 信 seon3",
-      "exampleSentences": [
-        {
-          "id": "l6oqku26",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145280"
-        },
-        {
-          "id": "01dlq0ix",
-          "corpus": "cantohok",
-          "line": "01dlq0ix"
-        },
-        {
-          "id": "d5iq6efp",
-          "corpus": "hambaanglaang",
-          "line": "00206#0045"
-        }
-      ]
+      "word": "trust"
     }
   ],
   "traditional": "相信",
   "jyutping": "soeng1 seon3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a person or a whole sentence can go right after it: 我相信佢 ngo5 soeng1 seon3 keoi5 \"I believe him\". Shorter: 信 seon3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "eqjj9iua",
+      "corpus": "tatoeba",
+      "line": "5774662"
+    },
+    {
+      "id": "vl5rlnlt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37566620"
+    },
+    {
+      "id": "510z8dbc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39484381"
+    },
+    {
+      "id": "c99wlnzs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37067553"
+    },
+    {
+      "id": "j6qrnmpj",
+      "corpus": "cantohok",
+      "line": "j6qrnmpj"
+    },
+    {
+      "id": "xj4a1v4o",
+      "corpus": "tatoeba",
+      "line": "1472802"
+    },
+    {
+      "id": "40vnfjzt",
+      "corpus": "tatoeba",
+      "line": "6107131"
+    },
+    {
+      "id": "l6oqku26",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145280"
+    },
+    {
+      "id": "01dlq0ix",
+      "corpus": "cantohok",
+      "line": "01dlq0ix"
+    },
+    {
+      "id": "d5iq6efp",
+      "corpus": "hambaanglaang",
+      "line": "00206#0045"
+    }
+  ]
 }

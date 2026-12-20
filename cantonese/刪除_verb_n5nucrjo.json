@@ -1,65 +1,61 @@
 {
   "id": "n5nucrjo",
   "partOfSpeech": "verb",
+  "meaning": "erase text, files or data",
   "english": [
     {
       "id": "exlh1siu",
-      "word": "delete",
-      "meaning": "erase text, files or data",
-      "note": "in speech, often just 刪 saan1",
-      "exampleSentences": [
-        {
-          "id": "mepfcxoc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887741"
-        },
-        {
-          "id": "02pi3lvy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37573870"
-        },
-        {
-          "id": "fo7yamro",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37121201"
-        },
-        {
-          "id": "xebmoti9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272434"
-        },
-        {
-          "id": "we30j3wo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32352764"
-        },
-        {
-          "id": "t309di2u",
-          "corpus": "cantohok",
-          "line": "t309di2u"
-        },
-        {
-          "id": "4v7t3szi",
-          "corpus": "cantohok",
-          "line": "xecue0xy"
-        }
-      ]
+      "word": "delete"
     },
     {
       "id": "j1m60fgp",
-      "word": "remove",
-      "meaning": "erase text, files or data",
-      "note": "in speech, often just 刪 saan1",
-      "exampleSentences": [
-        {
-          "id": "hmfoc8t0",
-          "corpus": "cantohok",
-          "line": "hmfoc8t0"
-        }
-      ]
+      "word": "remove"
     }
   ],
   "traditional": "刪除",
   "jyutping": "saan1 ceoi4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "in speech, often just 刪 saan1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mepfcxoc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887741"
+    },
+    {
+      "id": "02pi3lvy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37573870"
+    },
+    {
+      "id": "fo7yamro",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37121201"
+    },
+    {
+      "id": "xebmoti9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272434"
+    },
+    {
+      "id": "we30j3wo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32352764"
+    },
+    {
+      "id": "t309di2u",
+      "corpus": "cantohok",
+      "line": "t309di2u"
+    },
+    {
+      "id": "4v7t3szi",
+      "corpus": "cantohok",
+      "line": "xecue0xy"
+    },
+    {
+      "id": "hmfoc8t0",
+      "corpus": "cantohok",
+      "line": "hmfoc8t0"
+    }
+  ]
 }

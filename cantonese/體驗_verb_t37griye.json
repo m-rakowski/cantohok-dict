@@ -1,48 +1,45 @@
 {
   "id": "t37griye",
   "partOfSpeech": "verb",
+  "meaning": "to experience something first-hand",
   "english": [
     {
       "id": "h1qf616f",
-      "word": "experience",
-      "meaning": "to experience something first-hand",
-      "exampleSentences": [
-        {
-          "id": "hjnaybws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010978"
-        },
-        {
-          "id": "gu8xzdd0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624269"
-        },
-        {
-          "id": "1qj8e4x5",
-          "corpus": "cantohok",
-          "line": "1qj8e4x5"
-        },
-        {
-          "id": "5wxx7gxb",
-          "corpus": "cantohok",
-          "line": "h2zjn9ls"
-        }
-      ]
+      "word": "experience"
     },
     {
       "id": "xxofr1r3",
-      "word": "experience first-hand",
-      "meaning": "to experience something first-hand",
-      "exampleSentences": [
-        {
-          "id": "4boucbv8",
-          "corpus": "cantohok",
-          "line": "4boucbv8"
-        }
-      ]
+      "word": "experience first-hand"
     }
   ],
   "traditional": "體驗",
   "jyutping": "tai2 jim6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hjnaybws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010978"
+    },
+    {
+      "id": "gu8xzdd0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624269"
+    },
+    {
+      "id": "1qj8e4x5",
+      "corpus": "cantohok",
+      "line": "1qj8e4x5"
+    },
+    {
+      "id": "5wxx7gxb",
+      "corpus": "cantohok",
+      "line": "h2zjn9ls"
+    },
+    {
+      "id": "4boucbv8",
+      "corpus": "cantohok",
+      "line": "4boucbv8"
+    }
+  ]
 }

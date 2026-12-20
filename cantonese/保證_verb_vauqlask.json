@@ -1,64 +1,56 @@
 {
   "id": "vauqlask",
   "partOfSpeech": "verb",
+  "meaning": "to guarantee, give your firm word",
   "english": [
     {
       "id": "7aoua0m6",
-      "word": "guarantee",
-      "meaning": "to guarantee, give your firm word",
-      "note": "goes before the whole thing you promise: 我保證我會準時 ngo5 bou2 zing3 ngo5 wui5 zeon2 si4 \"I promise I'll be on time\". For agreeing to do what someone asks, see: [應承 jing1 sing4](bdmsenbu)",
-      "exampleSentences": [
-        {
-          "id": "8l4mzq2y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39281348"
-        },
-        {
-          "id": "7evnl3f6",
-          "corpus": "cantohok",
-          "line": "7evnl3f6"
-        }
-      ]
+      "word": "guarantee"
     },
     {
       "id": "rkomjadx",
-      "word": "assure",
-      "meaning": "to guarantee, give your firm word",
-      "note": "goes before the whole thing you promise: 我保證我會準時 ngo5 bou2 zing3 ngo5 wui5 zeon2 si4 \"I promise I'll be on time\". For agreeing to do what someone asks, see: [應承 jing1 sing4](bdmsenbu)",
-      "exampleSentences": [
-        {
-          "id": "3nb9n9wt",
-          "corpus": "cantohok",
-          "line": "s7e7p342"
-        }
-      ]
+      "word": "assure"
     },
     {
       "id": "19v8x22b",
-      "word": "promise",
-      "meaning": "to guarantee, give your firm word",
-      "note": "goes before the whole thing you promise: 我保證我會準時 ngo5 bou2 zing3 ngo5 wui5 zeon2 si4 \"I promise I'll be on time\". For agreeing to do what someone asks, see: [應承 jing1 sing4](bdmsenbu)",
-      "exampleSentences": [
-        {
-          "id": "tp2boihs",
-          "corpus": "tatoeba",
-          "line": "1401787"
-        },
-        {
-          "id": "oih3chbg",
-          "corpus": "tatoeba",
-          "line": "6487562"
-        },
-        {
-          "id": "8no6kz3t",
-          "corpus": "tatoeba",
-          "line": "616219"
-        }
-      ]
+      "word": "promise"
     }
   ],
   "traditional": "保證",
   "jyutping": "bou2 zing3",
+  "note": "goes before the whole thing you promise: 我保證我會準時 ngo5 bou2 zing3 ngo5 wui5 zeon2 si4 \"I promise I'll be on time\". For agreeing to do what someone asks, see: [應承 jing1 sing4](bdmsenbu)",
   "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8l4mzq2y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39281348"
+    },
+    {
+      "id": "7evnl3f6",
+      "corpus": "cantohok",
+      "line": "7evnl3f6"
+    },
+    {
+      "id": "3nb9n9wt",
+      "corpus": "cantohok",
+      "line": "s7e7p342"
+    },
+    {
+      "id": "tp2boihs",
+      "corpus": "tatoeba",
+      "line": "1401787"
+    },
+    {
+      "id": "oih3chbg",
+      "corpus": "tatoeba",
+      "line": "6487562"
+    },
+    {
+      "id": "8no6kz3t",
+      "corpus": "tatoeba",
+      "line": "616219"
+    }
+  ],
   "variants": ["保証"]
 }

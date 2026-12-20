@@ -1,43 +1,40 @@
 {
   "id": "y2xggnx4",
   "partOfSpeech": "verb",
+  "meaning": "to surround or close in around",
   "english": [
     {
       "id": "02vxvcz5",
-      "word": "enclose",
-      "meaning": "to surround or close in around",
-      "exampleSentences": [
-        {
-          "id": "0kz4ipfv",
-          "corpus": "cantohok",
-          "line": "0kz4ipfv"
-        },
-        {
-          "id": "ky2rj0li",
-          "corpus": "cantohok",
-          "line": "gbjcfylg"
-        }
-      ]
+      "word": "enclose"
     },
     {
       "id": "gsrk88bo",
-      "word": "surround",
-      "meaning": "to surround or close in around",
-      "exampleSentences": [
-        {
-          "id": "9z06siv3",
-          "corpus": "cantohok",
-          "line": "9z06siv3"
-        },
-        {
-          "id": "0929y1sr",
-          "corpus": "cantohok",
-          "line": "6dljwn0r"
-        }
-      ]
+      "word": "surround"
     }
   ],
   "traditional": "圍住",
   "jyutping": "wai4 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0kz4ipfv",
+      "corpus": "cantohok",
+      "line": "0kz4ipfv"
+    },
+    {
+      "id": "ky2rj0li",
+      "corpus": "cantohok",
+      "line": "gbjcfylg"
+    },
+    {
+      "id": "9z06siv3",
+      "corpus": "cantohok",
+      "line": "9z06siv3"
+    },
+    {
+      "id": "0929y1sr",
+      "corpus": "cantohok",
+      "line": "6dljwn0r"
+    }
+  ]
 }

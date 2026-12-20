@@ -1,32 +1,32 @@
 {
   "id": "fi1wfdos",
   "partOfSpeech": "verb",
+  "meaning": "die of hunger",
   "english": [
     {
       "id": "fgf6azhl",
-      "word": "starve",
-      "meaning": "die of hunger",
-      "note": "also used to exaggerate, as in [餓死喇 ngo6 sei2 laa3](a3xa3j3n) \"I'm starving\", eg. when a meal is late",
-      "exampleSentences": [
-        {
-          "id": "wdlx4dz6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31196910"
-        },
-        {
-          "id": "3c0zohn5",
-          "corpus": "cantohok",
-          "line": "3c0zohn5"
-        },
-        {
-          "id": "28snkkwr",
-          "corpus": "tatoeba",
-          "line": "851660"
-        }
-      ]
+      "word": "starve"
     }
   ],
   "traditional": "餓死",
   "jyutping": "ngo6 sei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also used to exaggerate, as in [餓死喇 ngo6 sei2 laa3](a3xa3j3n) \"I'm starving\", eg. when a meal is late",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "wdlx4dz6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31196910"
+    },
+    {
+      "id": "3c0zohn5",
+      "corpus": "cantohok",
+      "line": "3c0zohn5"
+    },
+    {
+      "id": "28snkkwr",
+      "corpus": "tatoeba",
+      "line": "851660"
+    }
+  ]
 }

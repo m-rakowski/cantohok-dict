@@ -1,73 +1,66 @@
 {
   "id": "a61h4vss",
   "partOfSpeech": "verb",
+  "meaning": "possess, own",
   "english": [
     {
       "id": "mgmdhmf5",
-      "word": "have",
-      "meaning": "possess, own",
-      "note": "possession, availability, family relationships, contents, scheduled classes, illnesses, and having children",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "9bfcrlkk",
-          "corpus": "tatoeba",
-          "line": "6486909"
-        },
-        {
-          "id": "r6jqfyv0",
-          "corpus": "tatoeba",
-          "line": "7832976"
-        },
-        {
-          "id": "n36y4200",
-          "corpus": "tatoeba",
-          "line": "6108466"
-        },
-        {
-          "id": "i7nt9trl",
-          "corpus": "tatoeba",
-          "line": "10645907"
-        },
-        {
-          "id": "g14fhdww",
-          "corpus": "tatoeba",
-          "line": "422969"
-        },
-        {
-          "id": "m5ypthl8",
-          "corpus": "tatoeba",
-          "line": "5730007"
-        },
-        {
-          "id": "ebzadfm2",
-          "corpus": "tatoeba",
-          "line": "385509"
-        }
-      ]
+      "word": "have"
     },
     {
       "id": "a829xr3e",
-      "word": "own",
-      "meaning": "possess, own",
-      "note": "possession, availability, family relationships, contents, scheduled classes, illnesses, and having children",
-      "exampleSentences": [
-        {
-          "id": "o815jbjw",
-          "corpus": "cantohok",
-          "line": "o815jbjw"
-        }
-      ]
+      "word": "own"
     },
     {
       "id": "jr204b3x",
-      "word": "possess",
-      "meaning": "possess, own",
-      "note": "possession, availability, family relationships, contents, scheduled classes, illnesses, and having children",
-      "exampleSentences": []
+      "word": "possess"
     }
   ],
   "traditional": "有",
   "jyutping": "jau5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "possession, availability, family relationships, contents, scheduled classes, illnesses, and having children",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "9bfcrlkk",
+      "corpus": "tatoeba",
+      "line": "6486909"
+    },
+    {
+      "id": "r6jqfyv0",
+      "corpus": "tatoeba",
+      "line": "7832976"
+    },
+    {
+      "id": "n36y4200",
+      "corpus": "tatoeba",
+      "line": "6108466"
+    },
+    {
+      "id": "i7nt9trl",
+      "corpus": "tatoeba",
+      "line": "10645907"
+    },
+    {
+      "id": "g14fhdww",
+      "corpus": "tatoeba",
+      "line": "422969"
+    },
+    {
+      "id": "m5ypthl8",
+      "corpus": "tatoeba",
+      "line": "5730007"
+    },
+    {
+      "id": "ebzadfm2",
+      "corpus": "tatoeba",
+      "line": "385509"
+    },
+    {
+      "id": "o815jbjw",
+      "corpus": "cantohok",
+      "line": "o815jbjw"
+    }
+  ]
 }

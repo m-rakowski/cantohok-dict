@@ -1,27 +1,27 @@
 {
   "id": "5io03kx7",
   "partOfSpeech": "noun",
+  "meaning": "film made in Hong Kong",
   "english": [
     {
       "id": "4dmkltqb",
-      "word": "Hong Kong film",
-      "meaning": "film made in Hong Kong",
-      "note": "counted with [齣 ceot1](i3lq479e)",
-      "exampleSentences": [
-        {
-          "id": "34uo1zvg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40891356"
-        },
-        {
-          "id": "hy5gmsjo",
-          "corpus": "hkcancor",
-          "line": "2f6d35f06dbeb14f"
-        }
-      ]
+      "word": "Hong Kong film"
     }
   ],
   "traditional": "港產片",
   "jyutping": "gong2 caan2 pin2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [齣 ceot1](i3lq479e)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "34uo1zvg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40891356"
+    },
+    {
+      "id": "hy5gmsjo",
+      "corpus": "hkcancor",
+      "line": "2f6d35f06dbeb14f"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "8bcxp6rd",
   "partOfSpeech": "adj",
+  "meaning": "meeting the rules or requirements",
   "english": [
     {
       "id": "ufpezaqv",
-      "word": "valid",
-      "meaning": "meeting the rules or requirements",
-      "exampleSentences": [
-        {
-          "id": "qfmcntkf",
-          "corpus": "cantohok",
-          "line": "qfmcntkf"
-        }
-      ]
+      "word": "valid"
     },
     {
       "id": "y9qumlhf",
-      "word": "compliant",
-      "meaning": "meeting the rules or requirements",
-      "exampleSentences": [
-        {
-          "id": "jqros4yz",
-          "corpus": "cantohok",
-          "line": "jqros4yz"
-        }
-      ]
+      "word": "compliant"
     }
   ],
   "traditional": "符合規定",
   "jyutping": "fu4 hap6 kwai1 ding6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qfmcntkf",
+      "corpus": "cantohok",
+      "line": "qfmcntkf"
+    },
+    {
+      "id": "jqros4yz",
+      "corpus": "cantohok",
+      "line": "jqros4yz"
+    }
+  ]
 }

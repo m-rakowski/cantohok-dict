@@ -1,35 +1,31 @@
 {
   "id": "kskzpiwd",
   "partOfSpeech": "adv",
+  "meaning": "in a calm, quiet way",
   "english": [
     {
       "id": "xtscciro",
-      "word": "peacefully",
-      "meaning": "in a calm, quiet way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "tq13ru8j",
-          "corpus": "cantohok",
-          "line": "tq13ru8j"
-        }
-      ]
+      "word": "peacefully"
     },
     {
       "id": "ma48m7hk",
-      "word": "placidly",
-      "meaning": "in a calm, quiet way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "l2se90md",
-          "corpus": "cantohok",
-          "line": "l2se90md"
-        }
-      ]
+      "word": "placidly"
     }
   ],
   "traditional": "平靜咁",
   "jyutping": "ping4 zing6 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "tq13ru8j",
+      "corpus": "cantohok",
+      "line": "tq13ru8j"
+    },
+    {
+      "id": "l2se90md",
+      "corpus": "cantohok",
+      "line": "l2se90md"
+    }
+  ]
 }

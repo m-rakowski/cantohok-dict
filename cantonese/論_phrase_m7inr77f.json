@@ -1,27 +1,27 @@
 {
   "id": "m7inr77f",
   "partOfSpeech": "phrase",
+  "meaning": "when it comes to, judging by",
   "english": [
     {
       "id": "gs3dhxqf",
-      "word": "in terms of",
-      "meaning": "when it comes to, judging by",
-      "note": "goes before the quality or topic that things are being judged on",
-      "exampleSentences": [
-        {
-          "id": "emm0usbs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39016762"
-        },
-        {
-          "id": "9mmo7o92",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180659"
-        }
-      ]
+      "word": "in terms of"
     }
   ],
   "traditional": "論",
   "jyutping": "leon6",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes before the quality or topic that things are being judged on",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "emm0usbs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39016762"
+    },
+    {
+      "id": "9mmo7o92",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180659"
+    }
+  ]
 }

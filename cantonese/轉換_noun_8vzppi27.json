@@ -1,48 +1,45 @@
 {
   "id": "8vzppi27",
   "partOfSpeech": "noun",
+  "meaning": "conversion, a switch from one form to another",
   "english": [
     {
       "id": "ts5mprb4",
-      "word": "conversion",
-      "meaning": "conversion, a switch from one form to another",
-      "exampleSentences": [
-        {
-          "id": "r6qlc3qy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35517079"
-        },
-        {
-          "id": "g88uqrvf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31944906"
-        },
-        {
-          "id": "ik33rg9q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206235"
-        },
-        {
-          "id": "1wb0q53w",
-          "corpus": "cantohok",
-          "line": "1wb0q53w"
-        }
-      ]
+      "word": "conversion"
     },
     {
       "id": "h2irjgo7",
-      "word": "transformation",
-      "meaning": "conversion, a switch from one form to another",
-      "exampleSentences": [
-        {
-          "id": "drmstes4",
-          "corpus": "cantohok",
-          "line": "drmstes4"
-        }
-      ]
+      "word": "transformation"
     }
   ],
   "traditional": "轉換",
   "jyutping": "zyun2 wun6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r6qlc3qy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35517079"
+    },
+    {
+      "id": "g88uqrvf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31944906"
+    },
+    {
+      "id": "ik33rg9q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206235"
+    },
+    {
+      "id": "1wb0q53w",
+      "corpus": "cantohok",
+      "line": "1wb0q53w"
+    },
+    {
+      "id": "drmstes4",
+      "corpus": "cantohok",
+      "line": "drmstes4"
+    }
+  ]
 }

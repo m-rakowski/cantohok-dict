@@ -1,32 +1,32 @@
 {
   "id": "l51hyg7n",
   "partOfSpeech": "phrase",
+  "meaning": "in one's hands right now",
   "english": [
     {
       "id": "6vsuinhx",
-      "word": "on hand",
-      "meaning": "in one's hands right now",
-      "note": "add 嘅 before a noun: 手頭上嘅嘢 sau2 tau4 soeng6 ge3 je5 \"the things you have in hand\", such as the work you are busy with",
-      "exampleSentences": [
-        {
-          "id": "sn5d10o0",
-          "corpus": "hkcancor",
-          "line": "c9e4b2674dc6302d"
-        },
-        {
-          "id": "8ifpamu3",
-          "corpus": "cantohok",
-          "line": "mex8owja"
-        },
-        {
-          "id": "ccz72d1y",
-          "corpus": "hambaanglaang",
-          "line": "00274#0000"
-        }
-      ]
+      "word": "on hand"
     }
   ],
   "traditional": "手頭上",
   "jyutping": "sau2 tau4 soeng6",
-  "cantonesePartOfSpeech": "place word"
+  "note": "add 嘅 before a noun: 手頭上嘅嘢 sau2 tau4 soeng6 ge3 je5 \"the things you have in hand\", such as the work you are busy with",
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "sn5d10o0",
+      "corpus": "hkcancor",
+      "line": "c9e4b2674dc6302d"
+    },
+    {
+      "id": "8ifpamu3",
+      "corpus": "cantohok",
+      "line": "mex8owja"
+    },
+    {
+      "id": "ccz72d1y",
+      "corpus": "hambaanglaang",
+      "line": "00274#0000"
+    }
+  ]
 }

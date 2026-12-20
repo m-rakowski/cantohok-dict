@@ -1,37 +1,37 @@
 {
   "id": "laabqmc9",
   "partOfSpeech": "verb",
+  "meaning": "to collect money, take payment",
   "english": [
     {
       "id": "g5fxaodh",
-      "word": "collect",
-      "meaning": "to collect money, take payment",
-      "note": "only for money, eg. a cashier or a driver taking payment, someone collecting a fee",
-      "exampleSentences": [
-        {
-          "id": "931humf5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912927"
-        },
-        {
-          "id": "v7udk4o6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924805"
-        },
-        {
-          "id": "sau1itfo",
-          "corpus": "cantohok",
-          "line": "sau1itfo"
-        },
-        {
-          "id": "lyixhf0f",
-          "corpus": "cantohok",
-          "line": "2jdz01tk"
-        }
-      ]
+      "word": "collect"
     }
   ],
   "traditional": "收錢",
   "jyutping": "sau1 cin2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "only for money, eg. a cashier or a driver taking payment, someone collecting a fee",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "931humf5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912927"
+    },
+    {
+      "id": "v7udk4o6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924805"
+    },
+    {
+      "id": "sau1itfo",
+      "corpus": "cantohok",
+      "line": "sau1itfo"
+    },
+    {
+      "id": "lyixhf0f",
+      "corpus": "cantohok",
+      "line": "2jdz01tk"
+    }
+  ]
 }

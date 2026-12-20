@@ -1,33 +1,30 @@
 {
   "id": "0gjbtprv",
   "partOfSpeech": "noun",
+  "meaning": "public transport such as buses and trains",
   "english": [
     {
       "id": "9djj6bk6",
-      "word": "transit",
-      "meaning": "public transport such as buses and trains",
-      "exampleSentences": [
-        {
-          "id": "83hu95if",
-          "corpus": "cantohok",
-          "line": "83hu95if"
-        }
-      ]
+      "word": "transit"
     },
     {
       "id": "jkp3ivrw",
-      "word": "public transport",
-      "meaning": "public transport such as buses and trains",
-      "exampleSentences": [
-        {
-          "id": "i9kj3yu5",
-          "corpus": "cantohok",
-          "line": "i9kj3yu5"
-        }
-      ]
+      "word": "public transport"
     }
   ],
   "traditional": "公共交通工具",
   "jyutping": "gung1 gung6 gaau1 tung1 gung1 geoi6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "83hu95if",
+      "corpus": "cantohok",
+      "line": "83hu95if"
+    },
+    {
+      "id": "i9kj3yu5",
+      "corpus": "cantohok",
+      "line": "i9kj3yu5"
+    }
+  ]
 }

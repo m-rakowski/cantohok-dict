@@ -1,36 +1,32 @@
 {
   "id": "46ccspwc",
   "partOfSpeech": "noun",
+  "meaning": "looking back on the past",
   "english": [
     {
       "id": "ojruggah",
-      "word": "retrospect",
-      "meaning": "looking back on the past",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "y8cxxa4p",
-          "corpus": "cantohok",
-          "line": "y8cxxa4p"
-        }
-      ]
+      "word": "retrospect"
     },
     {
       "id": "j4zv6fyx",
-      "word": "retrospection",
-      "meaning": "looking back on the past",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "6ceqtuz3",
-          "corpus": "cantohok",
-          "line": "6ceqtuz3"
-        }
-      ]
+      "word": "retrospection"
     }
   ],
   "traditional": "回顧",
   "jyutping": "wui4 gu3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "y8cxxa4p",
+      "corpus": "cantohok",
+      "line": "y8cxxa4p"
+    },
+    {
+      "id": "6ceqtuz3",
+      "corpus": "cantohok",
+      "line": "6ceqtuz3"
+    }
+  ]
 }

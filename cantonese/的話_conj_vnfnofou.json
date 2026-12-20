@@ -1,22 +1,22 @@
 {
   "id": "vnfnofou",
   "partOfSpeech": "conj",
+  "meaning": "\"if\", placed after the condition",
   "english": [
     {
       "id": "zco7711w",
-      "word": "if",
-      "meaning": "\"if\", placed after the condition",
-      "note": "goes at the end of the \"if\" part, not the start, and can pair with [如果 jyu4 gwo2](jns0hjya) at the start. In speech, usually [嘅話 ge3 waa2](eq2bbe46)",
-      "exampleSentences": [
-        {
-          "id": "ptp8itha",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834863"
-        }
-      ]
+      "word": "if"
     }
   ],
   "traditional": "的話",
   "jyutping": "dik1 waa6",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes at the end of the \"if\" part, not the start, and can pair with [如果 jyu4 gwo2](jns0hjya) at the start. In speech, usually [嘅話 ge3 waa2](eq2bbe46)",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "ptp8itha",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834863"
+    }
+  ]
 }

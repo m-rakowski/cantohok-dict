@@ -1,33 +1,30 @@
 {
   "id": "9w4todaw",
   "partOfSpeech": "adj",
+  "meaning": "adjoining, joined to each other",
   "english": [
     {
       "id": "ctji49d8",
-      "word": "adjoining",
-      "meaning": "adjoining, joined to each other",
-      "exampleSentences": [
-        {
-          "id": "2a5aiin7",
-          "corpus": "cantohok",
-          "line": "2a5aiin7"
-        }
-      ]
+      "word": "adjoining"
     },
     {
       "id": "ne99t4eb",
-      "word": "attached",
-      "meaning": "adjoining, joined to each other",
-      "exampleSentences": [
-        {
-          "id": "t7owihnv",
-          "corpus": "cantohok",
-          "line": "t7owihnv"
-        }
-      ]
+      "word": "attached"
     }
   ],
   "traditional": "相連",
   "jyutping": "soeng1 lin4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2a5aiin7",
+      "corpus": "cantohok",
+      "line": "2a5aiin7"
+    },
+    {
+      "id": "t7owihnv",
+      "corpus": "cantohok",
+      "line": "t7owihnv"
+    }
+  ]
 }

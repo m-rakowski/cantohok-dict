@@ -1,68 +1,60 @@
 {
   "id": "8g9jffwm",
   "partOfSpeech": "verb",
+  "meaning": "change into something else",
   "english": [
     {
       "id": "boddyh06",
-      "word": "become",
-      "meaning": "change into something else",
-      "note": "what it changes into goes right after it. Also said [變做 bin3 zou6](btq0vw2x).",
-      "exampleSentences": [
-        {
-          "id": "2i9e1sa5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40799916"
-        },
-        {
-          "id": "aaqerzjx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223622"
-        },
-        {
-          "id": "m5e4g0ws",
-          "corpus": "cantohok",
-          "line": "jp33sxuf"
-        },
-        {
-          "id": "nwegzl5j",
-          "corpus": "cantohok",
-          "line": "1bsrpxym"
-        },
-        {
-          "id": "r3cryjbb",
-          "corpus": "cantohok",
-          "line": "r3cryjbb"
-        }
-      ]
+      "word": "become"
     },
     {
       "id": "z1zfaibg",
-      "word": "transform",
-      "meaning": "change into something else",
-      "note": "what it changes into goes right after it. Also said [變做 bin3 zou6](btq0vw2x).",
-      "exampleSentences": [
-        {
-          "id": "hyd1ibnw",
-          "corpus": "cantohok",
-          "line": "hyd1ibnw"
-        }
-      ]
+      "word": "transform"
     },
     {
       "id": "fhkgcleo",
-      "word": "turn into",
-      "meaning": "change into something else",
-      "note": "what it changes into goes right after it. Also said [變做 bin3 zou6](btq0vw2x).",
-      "exampleSentences": [
-        {
-          "id": "0nff1oht",
-          "corpus": "cantohok",
-          "line": "0nff1oht"
-        }
-      ]
+      "word": "turn into"
     }
   ],
   "traditional": "變成",
   "jyutping": "bin3 sing4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what it changes into goes right after it. Also said [變做 bin3 zou6](btq0vw2x).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2i9e1sa5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40799916"
+    },
+    {
+      "id": "aaqerzjx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223622"
+    },
+    {
+      "id": "m5e4g0ws",
+      "corpus": "cantohok",
+      "line": "jp33sxuf"
+    },
+    {
+      "id": "nwegzl5j",
+      "corpus": "cantohok",
+      "line": "1bsrpxym"
+    },
+    {
+      "id": "r3cryjbb",
+      "corpus": "cantohok",
+      "line": "r3cryjbb"
+    },
+    {
+      "id": "hyd1ibnw",
+      "corpus": "cantohok",
+      "line": "hyd1ibnw"
+    },
+    {
+      "id": "0nff1oht",
+      "corpus": "cantohok",
+      "line": "0nff1oht"
+    }
+  ]
 }

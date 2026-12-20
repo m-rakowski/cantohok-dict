@@ -1,65 +1,61 @@
 {
   "id": "ufxjs91j",
   "partOfSpeech": "adv",
+  "meaning": "maybe, possibly",
   "english": [
     {
       "id": "hofvjxgk",
-      "word": "perhaps",
-      "meaning": "maybe, possibly",
-      "note": "goes before the verb or at the start of the sentence. Also means \"or\", but in a question asking someone to choose, use 定係 ding6 hai6",
-      "exampleSentences": [
-        {
-          "id": "08ts599e",
-          "corpus": "cantohok",
-          "line": "08ts599e"
-        }
-      ]
+      "word": "perhaps"
     },
     {
       "id": "vy3aah6w",
-      "word": "maybe",
-      "meaning": "maybe, possibly",
-      "note": "goes before the verb or at the start of the sentence. Also means \"or\", but in a question asking someone to choose, use 定係 ding6 hai6",
-      "exampleSentences": [
-        {
-          "id": "x6mukkcy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41060526"
-        },
-        {
-          "id": "ggvvcunh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155881"
-        },
-        {
-          "id": "lxm62l1y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912926"
-        },
-        {
-          "id": "efhmk3av",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38928708"
-        },
-        {
-          "id": "k91dkyi5",
-          "corpus": "hkcancor",
-          "line": "853470329703154f"
-        },
-        {
-          "id": "57c09303",
-          "corpus": "hkcancor",
-          "line": "feab6cfb09908480"
-        },
-        {
-          "id": "dgd2vb7x",
-          "corpus": "cantohok",
-          "line": "dgd2vb7x"
-        }
-      ]
+      "word": "maybe"
     }
   ],
   "traditional": "或者",
   "jyutping": "waak6 ze2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb or at the start of the sentence. Also means \"or\", but in a question asking someone to choose, use 定係 ding6 hai6",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "08ts599e",
+      "corpus": "cantohok",
+      "line": "08ts599e"
+    },
+    {
+      "id": "x6mukkcy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41060526"
+    },
+    {
+      "id": "ggvvcunh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155881"
+    },
+    {
+      "id": "lxm62l1y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912926"
+    },
+    {
+      "id": "efhmk3av",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38928708"
+    },
+    {
+      "id": "k91dkyi5",
+      "corpus": "hkcancor",
+      "line": "853470329703154f"
+    },
+    {
+      "id": "57c09303",
+      "corpus": "hkcancor",
+      "line": "feab6cfb09908480"
+    },
+    {
+      "id": "dgd2vb7x",
+      "corpus": "cantohok",
+      "line": "dgd2vb7x"
+    }
+  ]
 }

@@ -1,43 +1,40 @@
 {
   "id": "igdedkyc",
   "partOfSpeech": "verb",
+  "meaning": "protest or demonstrate in public",
   "english": [
     {
       "id": "7tdl2bai",
-      "word": "protest",
-      "meaning": "protest or demonstrate in public",
-      "exampleSentences": [
-        {
-          "id": "p5jqlv3o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923607"
-        },
-        {
-          "id": "x2i2tgr1",
-          "corpus": "cantohok",
-          "line": "x2i2tgr1"
-        }
-      ]
+      "word": "protest"
     },
     {
       "id": "aihse7xp",
-      "word": "demonstrate",
-      "meaning": "protest or demonstrate in public",
-      "exampleSentences": [
-        {
-          "id": "73j1mpkq",
-          "corpus": "cantohok",
-          "line": "73j1mpkq"
-        },
-        {
-          "id": "i7zrhru2",
-          "corpus": "cantohok",
-          "line": "9xt0r8qy"
-        }
-      ]
+      "word": "demonstrate"
     }
   ],
   "traditional": "示威",
   "jyutping": "si6 wai1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "p5jqlv3o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923607"
+    },
+    {
+      "id": "x2i2tgr1",
+      "corpus": "cantohok",
+      "line": "x2i2tgr1"
+    },
+    {
+      "id": "73j1mpkq",
+      "corpus": "cantohok",
+      "line": "73j1mpkq"
+    },
+    {
+      "id": "i7zrhru2",
+      "corpus": "cantohok",
+      "line": "9xt0r8qy"
+    }
+  ]
 }

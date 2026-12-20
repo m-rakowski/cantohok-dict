@@ -1,40 +1,36 @@
 {
   "id": "b4ukyzzo",
   "partOfSpeech": "noun",
+  "meaning": "cash machine",
   "english": [
     {
       "id": "q9xhhck3",
-      "word": "cashpoint",
-      "meaning": "cash machine",
-      "note": "counted with [部 bou6](q0nhtyxl). Also called [撳錢機 gam6 cin2 gei1](3cwgpy3f), a more casual word",
-      "exampleSentences": [
-        {
-          "id": "p1gwd715",
-          "corpus": "cantohok",
-          "line": "p1gwd715"
-        },
-        {
-          "id": "n1qaukyr",
-          "corpus": "cantohok",
-          "line": "owutocms"
-        }
-      ]
+      "word": "cashpoint"
     },
     {
       "id": "nzrb1oq5",
-      "word": "ATM",
-      "meaning": "cash machine",
-      "note": "counted with [部 bou6](q0nhtyxl). Also called [撳錢機 gam6 cin2 gei1](3cwgpy3f), a more casual word",
-      "exampleSentences": [
-        {
-          "id": "zpxep83t",
-          "corpus": "cantohok",
-          "line": "zpxep83t"
-        }
-      ]
+      "word": "ATM"
     }
   ],
   "traditional": "提款機",
   "jyutping": "tai4 fun2 gei1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [部 bou6](q0nhtyxl). Also called [撳錢機 gam6 cin2 gei1](3cwgpy3f), a more casual word",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "p1gwd715",
+      "corpus": "cantohok",
+      "line": "p1gwd715"
+    },
+    {
+      "id": "n1qaukyr",
+      "corpus": "cantohok",
+      "line": "owutocms"
+    },
+    {
+      "id": "zpxep83t",
+      "corpus": "cantohok",
+      "line": "zpxep83t"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "qxk6eo9i",
   "partOfSpeech": "noun",
+  "meaning": "things matching up by chance",
   "english": [
     {
       "id": "py8fngqx",
-      "word": "coincidence",
-      "meaning": "things matching up by chance",
-      "exampleSentences": [
-        {
-          "id": "h9940j64",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890701"
-        },
-        {
-          "id": "pc1uvmy1",
-          "corpus": "cantohok",
-          "line": "pc1uvmy1"
-        },
-        {
-          "id": "khl9weea",
-          "corpus": "tatoeba",
-          "line": "12276058"
-        }
-      ]
+      "word": "coincidence"
     }
   ],
   "traditional": "巧合",
   "jyutping": "haau2 hap6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h9940j64",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890701"
+    },
+    {
+      "id": "pc1uvmy1",
+      "corpus": "cantohok",
+      "line": "pc1uvmy1"
+    },
+    {
+      "id": "khl9weea",
+      "corpus": "tatoeba",
+      "line": "12276058"
+    }
+  ]
 }

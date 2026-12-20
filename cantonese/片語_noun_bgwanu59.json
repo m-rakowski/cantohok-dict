@@ -1,33 +1,33 @@
 {
   "id": "bgwanu59",
   "partOfSpeech": "noun",
+  "meaning": "group of words, as a grammar term",
   "english": [
     {
       "id": "k7wf4fnj",
-      "word": "phrase",
-      "meaning": "group of words, as a grammar term",
-      "register": "written",
-      "note": "written, used when talking about grammar. For a way of saying something, see: 講法 gong2 faat3",
-      "exampleSentences": [
-        {
-          "id": "p3v78teq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956632"
-        },
-        {
-          "id": "rf0dw73w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956306"
-        },
-        {
-          "id": "y9lo6eac",
-          "corpus": "cantohok",
-          "line": "y9lo6eac"
-        }
-      ]
+      "word": "phrase"
     }
   ],
   "traditional": "片語",
   "jyutping": "pin3 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written, used when talking about grammar. For a way of saying something, see: 講法 gong2 faat3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "p3v78teq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956632"
+    },
+    {
+      "id": "rf0dw73w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956306"
+    },
+    {
+      "id": "y9lo6eac",
+      "corpus": "cantohok",
+      "line": "y9lo6eac"
+    }
+  ]
 }

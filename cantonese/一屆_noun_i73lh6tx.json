@@ -1,31 +1,31 @@
 {
   "id": "i73lh6tx",
   "partOfSpeech": "noun",
+  "meaning": "one year's group of graduates",
   "english": [
     {
       "id": "m787xdhh",
-      "word": "graduating class",
-      "meaning": "one year's group of graduates",
-      "exampleSentences": [
-        {
-          "id": "29dul0wb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40653581"
-        },
-        {
-          "id": "kopbcu7z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011541"
-        },
-        {
-          "id": "dn8pt89i",
-          "corpus": "cantohok",
-          "line": "dn8pt89i"
-        }
-      ]
+      "word": "graduating class"
     }
   ],
   "traditional": "一屆",
   "jyutping": "jat1 gaai3",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "29dul0wb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40653581"
+    },
+    {
+      "id": "kopbcu7z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011541"
+    },
+    {
+      "id": "dn8pt89i",
+      "corpus": "cantohok",
+      "line": "dn8pt89i"
+    }
+  ]
 }

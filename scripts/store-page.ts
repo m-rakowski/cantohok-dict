@@ -25,5 +25,6 @@ if (import.meta.main) {
     process.exit(2)
   }
   storePages(process.cwd(), paths)
-  for (const path of paths) console.log(`stored ${path}: ${readPageFile(process.cwd(), path).english.length} entries`)
+  for (const path of paths)
+    console.log(`stored ${path}: ${readPageFile(process.cwd(), path).exampleSentences.length} sentences`)
 }

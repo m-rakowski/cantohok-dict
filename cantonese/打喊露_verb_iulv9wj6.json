@@ -1,32 +1,32 @@
 {
   "id": "iulv9wj6",
   "partOfSpeech": "verb",
+  "meaning": "to yawn",
   "english": [
     {
       "id": "eifx6i9b",
-      "word": "yawn",
-      "meaning": "to yawn",
-      "note": "slang, used in speech: 我成日打喊露 ngo5 sing4 jat6 daa2 haam3 lou6 \"I keep yawning\"",
-      "exampleSentences": [
-        {
-          "id": "3tkn6ix6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057793"
-        },
-        {
-          "id": "v17d8ldv",
-          "corpus": "cantohok",
-          "line": "v17d8ldv"
-        },
-        {
-          "id": "rng54wkj",
-          "corpus": "tatoeba",
-          "line": "546627"
-        }
-      ]
+      "word": "yawn"
     }
   ],
   "traditional": "打喊露",
   "jyutping": "daa2 haam3 lou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "slang, used in speech: 我成日打喊露 ngo5 sing4 jat6 daa2 haam3 lou6 \"I keep yawning\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3tkn6ix6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057793"
+    },
+    {
+      "id": "v17d8ldv",
+      "corpus": "cantohok",
+      "line": "v17d8ldv"
+    },
+    {
+      "id": "rng54wkj",
+      "corpus": "tatoeba",
+      "line": "546627"
+    }
+  ]
 }

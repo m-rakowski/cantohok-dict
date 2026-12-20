@@ -1,65 +1,61 @@
 {
   "id": "kiabebzo",
   "partOfSpeech": "noun",
+  "meaning": "time you have or spend; length of time",
   "english": [
     {
       "id": "v4w205ni",
-      "word": "time",
-      "meaning": "time you have or spend; length of time",
-      "note": "eg. 我冇時間 ngo5 mou5 si4 gaan3 \"I don't have time\". Careful: asking the clock time uses [幾點 gei2 dim2](02hauiy9), and \"one time, two times\" uses [次 ci3](4mlq60o8).",
-      "exampleSentences": [
-        {
-          "id": "9z0iepfl",
-          "corpus": "tatoeba",
-          "line": "4676007"
-        },
-        {
-          "id": "cf2uenvn",
-          "corpus": "tatoeba",
-          "line": "4646266"
-        },
-        {
-          "id": "f17yy3as",
-          "corpus": "tatoeba",
-          "line": "3364508"
-        },
-        {
-          "id": "u6kx5ks4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883253"
-        },
-        {
-          "id": "fa2qvpc5",
-          "corpus": "cantohok",
-          "line": "fa2qvpc5"
-        },
-        {
-          "id": "wh3fxf64",
-          "corpus": "tatoeba",
-          "line": "12278576"
-        },
-        {
-          "id": "1o8c8mxc",
-          "corpus": "cantohok",
-          "line": "k60ryepn"
-        }
-      ]
+      "word": "time"
     },
     {
       "id": "rlrl2zph",
-      "word": "duration",
-      "meaning": "time you have or spend; length of time",
-      "note": "eg. 我冇時間 ngo5 mou5 si4 gaan3 \"I don't have time\". Careful: asking the clock time uses [幾點 gei2 dim2](02hauiy9), and \"one time, two times\" uses [次 ci3](4mlq60o8).",
-      "exampleSentences": [
-        {
-          "id": "gxsasec8",
-          "corpus": "cantohok",
-          "line": "gxsasec8"
-        }
-      ]
+      "word": "duration"
     }
   ],
   "traditional": "時間",
   "jyutping": "si4 gaan3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 我冇時間 ngo5 mou5 si4 gaan3 \"I don't have time\". Careful: asking the clock time uses [幾點 gei2 dim2](02hauiy9), and \"one time, two times\" uses [次 ci3](4mlq60o8).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9z0iepfl",
+      "corpus": "tatoeba",
+      "line": "4676007"
+    },
+    {
+      "id": "cf2uenvn",
+      "corpus": "tatoeba",
+      "line": "4646266"
+    },
+    {
+      "id": "f17yy3as",
+      "corpus": "tatoeba",
+      "line": "3364508"
+    },
+    {
+      "id": "u6kx5ks4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883253"
+    },
+    {
+      "id": "fa2qvpc5",
+      "corpus": "cantohok",
+      "line": "fa2qvpc5"
+    },
+    {
+      "id": "wh3fxf64",
+      "corpus": "tatoeba",
+      "line": "12278576"
+    },
+    {
+      "id": "1o8c8mxc",
+      "corpus": "cantohok",
+      "line": "k60ryepn"
+    },
+    {
+      "id": "gxsasec8",
+      "corpus": "cantohok",
+      "line": "gxsasec8"
+    }
+  ]
 }

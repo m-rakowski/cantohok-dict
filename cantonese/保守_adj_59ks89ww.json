@@ -1,31 +1,31 @@
 {
   "id": "59ks89ww",
   "partOfSpeech": "adj",
+  "meaning": "traditional, resisting change",
   "english": [
     {
       "id": "ney1kxd7",
-      "word": "conservative",
-      "meaning": "traditional, resisting change",
-      "exampleSentences": [
-        {
-          "id": "9a7l2i91",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882971"
-        },
-        {
-          "id": "ccu6k0r0",
-          "corpus": "cantohok",
-          "line": "ccu6k0r0"
-        },
-        {
-          "id": "z9j6uyvm",
-          "corpus": "cantohok",
-          "line": "4rvih6nz"
-        }
-      ]
+      "word": "conservative"
     }
   ],
   "traditional": "保守",
   "jyutping": "bou2 sau2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9a7l2i91",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882971"
+    },
+    {
+      "id": "ccu6k0r0",
+      "corpus": "cantohok",
+      "line": "ccu6k0r0"
+    },
+    {
+      "id": "z9j6uyvm",
+      "corpus": "cantohok",
+      "line": "4rvih6nz"
+    }
+  ]
 }

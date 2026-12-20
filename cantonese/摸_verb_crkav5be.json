@@ -1,55 +1,51 @@
 {
   "id": "crkav5be",
   "partOfSpeech": "verb",
+  "meaning": "to touch or feel with the hand",
   "english": [
     {
       "id": "gdnii000",
-      "word": "touch",
-      "meaning": "to touch or feel with the hand",
-      "note": "摸上手 mo2 soeng5 sau2 is how something feels to the touch: 摸上手好滑 mo2 soeng5 sau2 hou2 waat6 \"it feels smooth\". Careful: for feeling an emotion or having an opinion, see [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "ioemw9v4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070301"
-        },
-        {
-          "id": "0r14juhs",
-          "corpus": "cantohok",
-          "line": "0r14juhs"
-        },
-        {
-          "id": "y5gsv1m7",
-          "corpus": "cantohok",
-          "line": "yizpxl3i"
-        },
-        {
-          "id": "egc79yyw",
-          "corpus": "hambaanglaang",
-          "line": "00114p#0018"
-        }
-      ]
+      "word": "touch"
     },
     {
       "id": "hmdtodnt",
-      "word": "feel",
-      "meaning": "to touch or feel with the hand",
-      "note": "摸上手 mo2 soeng5 sau2 is how something feels to the touch: 摸上手好滑 mo2 soeng5 sau2 hou2 waat6 \"it feels smooth\". Careful: for feeling an emotion or having an opinion, see [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "8r6ofr5p",
-          "corpus": "tatoeba",
-          "line": "530792"
-        },
-        {
-          "id": "pmpi71a8",
-          "corpus": "tatoeba",
-          "line": "616901"
-        }
-      ]
+      "word": "feel"
     }
   ],
   "traditional": "摸",
   "jyutping": "mo2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "摸上手 mo2 soeng5 sau2 is how something feels to the touch: 摸上手好滑 mo2 soeng5 sau2 hou2 waat6 \"it feels smooth\". Careful: for feeling an emotion or having an opinion, see [覺得 gok3 dak1](vomtrmqa)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ioemw9v4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070301"
+    },
+    {
+      "id": "0r14juhs",
+      "corpus": "cantohok",
+      "line": "0r14juhs"
+    },
+    {
+      "id": "y5gsv1m7",
+      "corpus": "cantohok",
+      "line": "yizpxl3i"
+    },
+    {
+      "id": "egc79yyw",
+      "corpus": "hambaanglaang",
+      "line": "00114p#0018"
+    },
+    {
+      "id": "8r6ofr5p",
+      "corpus": "tatoeba",
+      "line": "530792"
+    },
+    {
+      "id": "pmpi71a8",
+      "corpus": "tatoeba",
+      "line": "616901"
+    }
+  ]
 }

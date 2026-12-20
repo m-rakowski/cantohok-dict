@@ -1,42 +1,42 @@
 {
   "id": "rhsmawmi",
   "partOfSpeech": "noun",
+  "meaning": "continent",
   "english": [
     {
       "id": "v1evk1aj",
-      "word": "continent",
-      "meaning": "continent",
-      "note": "mostly seen in names: 亞洲 aa3 zau1 \"Asia\", 歐洲 au1 zau1 \"Europe\", 澳洲 ou3 zau1 \"Australia\". For \"a continent\" in general, you can say 大洲 daai6 zau1",
-      "exampleSentences": [
-        {
-          "id": "avryox2t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37058264"
-        },
-        {
-          "id": "1wawnpwg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39281597"
-        },
-        {
-          "id": "l7liuesi",
-          "corpus": "hkcancor",
-          "line": "2ded4125da588607"
-        },
-        {
-          "id": "7a7ogjaw",
-          "corpus": "cantohok",
-          "line": "7a7ogjaw"
-        },
-        {
-          "id": "y8fi04ad",
-          "corpus": "tatoeba",
-          "line": "1068784"
-        }
-      ]
+      "word": "continent"
     }
   ],
   "traditional": "洲",
   "jyutping": "zau1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "mostly seen in names: 亞洲 aa3 zau1 \"Asia\", 歐洲 au1 zau1 \"Europe\", 澳洲 ou3 zau1 \"Australia\". For \"a continent\" in general, you can say 大洲 daai6 zau1",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "avryox2t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37058264"
+    },
+    {
+      "id": "1wawnpwg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39281597"
+    },
+    {
+      "id": "l7liuesi",
+      "corpus": "hkcancor",
+      "line": "2ded4125da588607"
+    },
+    {
+      "id": "7a7ogjaw",
+      "corpus": "cantohok",
+      "line": "7a7ogjaw"
+    },
+    {
+      "id": "y8fi04ad",
+      "corpus": "tatoeba",
+      "line": "1068784"
+    }
+  ]
 }

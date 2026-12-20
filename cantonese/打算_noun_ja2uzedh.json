@@ -1,50 +1,46 @@
 {
   "id": "ja2uzedh",
   "partOfSpeech": "noun",
+  "meaning": "what someone intends to do",
   "english": [
     {
       "id": "wc8djkve",
-      "word": "intention",
-      "meaning": "what someone intends to do",
-      "note": "also a verb, \"intend to\", placed before another verb. For a plan worked out in detail or a scheme, see: 計劃 gai3 waak6",
-      "exampleSentences": [
-        {
-          "id": "do9qubei",
-          "corpus": "hkcancor",
-          "line": "feab6cfb09908480"
-        },
-        {
-          "id": "4cj22c05",
-          "corpus": "hkcancor",
-          "line": "f923ef2ab748646d"
-        },
-        {
-          "id": "03sep2iy",
-          "corpus": "cantohok",
-          "line": "03sep2iy"
-        },
-        {
-          "id": "7y9u0g0a",
-          "corpus": "cantohok",
-          "line": "7cwaw6h6"
-        }
-      ]
+      "word": "intention"
     },
     {
       "id": "o96qgead",
-      "word": "plan",
-      "meaning": "what someone intends to do",
-      "note": "also a verb, \"intend to\", placed before another verb. For a plan worked out in detail or a scheme, see: 計劃 gai3 waak6",
-      "exampleSentences": [
-        {
-          "id": "4dbs2nas",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33805889"
-        }
-      ]
+      "word": "plan"
     }
   ],
   "traditional": "打算",
   "jyutping": "daa2 syun3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also a verb, \"intend to\", placed before another verb. For a plan worked out in detail or a scheme, see: 計劃 gai3 waak6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "do9qubei",
+      "corpus": "hkcancor",
+      "line": "feab6cfb09908480"
+    },
+    {
+      "id": "4cj22c05",
+      "corpus": "hkcancor",
+      "line": "f923ef2ab748646d"
+    },
+    {
+      "id": "03sep2iy",
+      "corpus": "cantohok",
+      "line": "03sep2iy"
+    },
+    {
+      "id": "7y9u0g0a",
+      "corpus": "cantohok",
+      "line": "7cwaw6h6"
+    },
+    {
+      "id": "4dbs2nas",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33805889"
+    }
+  ]
 }

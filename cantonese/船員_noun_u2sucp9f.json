@@ -1,32 +1,30 @@
 {
   "id": "u2sucp9f",
   "partOfSpeech": "noun",
+  "meaning": "ship's crew, crew member",
   "english": [
     {
       "id": "haypxnww",
-      "word": "crew",
-      "meaning": "ship's crew, crew member",
-      "exampleSentences": [
-        {
-          "id": "p1if1xi2",
-          "corpus": "cantohok",
-          "line": "p1if1xi2"
-        },
-        {
-          "id": "nh3hgzec",
-          "corpus": "cantohok",
-          "line": "oa88o0f7"
-        }
-      ]
+      "word": "crew"
     },
     {
       "id": "fg58lfto",
-      "word": "ship's crew",
-      "meaning": "ship's crew, crew member",
-      "exampleSentences": []
+      "word": "ship's crew"
     }
   ],
   "traditional": "船員",
   "jyutping": "syun4 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "p1if1xi2",
+      "corpus": "cantohok",
+      "line": "p1if1xi2"
+    },
+    {
+      "id": "nh3hgzec",
+      "corpus": "cantohok",
+      "line": "oa88o0f7"
+    }
+  ]
 }

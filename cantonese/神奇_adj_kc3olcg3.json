@@ -1,62 +1,55 @@
 {
   "id": "kc3olcg3",
   "partOfSpeech": "adj",
+  "meaning": "magical, amazingly wondrous",
   "english": [
     {
       "id": "pxefvld0",
-      "word": "magic",
-      "meaning": "magical, amazingly wondrous",
-      "note": "can react to surprising news: 咁神奇 gam3 san4 kei4 \"that amazing?\"",
-      "exampleSentences": []
+      "word": "magic"
     },
     {
       "id": "olim342m",
-      "word": "magical",
-      "meaning": "magical, amazingly wondrous",
-      "note": "can react to surprising news: 咁神奇 gam3 san4 kei4 \"that amazing?\"",
-      "exampleSentences": [
-        {
-          "id": "7sa9ac8w",
-          "corpus": "cantohok",
-          "line": "7sa9ac8w"
-        }
-      ]
+      "word": "magical"
     },
     {
       "id": "giz3djxl",
-      "word": "amazing",
-      "meaning": "magical, amazingly wondrous",
-      "note": "can react to surprising news: 咁神奇 gam3 san4 kei4 \"that amazing?\"",
-      "exampleSentences": [
-        {
-          "id": "y09ytmew",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40706507"
-        },
-        {
-          "id": "gerzfcek",
-          "corpus": "cantohok",
-          "line": "rf579z7f"
-        },
-        {
-          "id": "wntg4xx4",
-          "corpus": "cantohok",
-          "line": "wntg4xx4"
-        },
-        {
-          "id": "ikg2bzgd",
-          "corpus": "hambaanglaang",
-          "line": "00188p#0022"
-        },
-        {
-          "id": "ok3h66s2",
-          "corpus": "hambaanglaang",
-          "line": "00249p#0004"
-        }
-      ]
+      "word": "amazing"
     }
   ],
   "traditional": "神奇",
   "jyutping": "san4 kei4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "can react to surprising news: 咁神奇 gam3 san4 kei4 \"that amazing?\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "7sa9ac8w",
+      "corpus": "cantohok",
+      "line": "7sa9ac8w"
+    },
+    {
+      "id": "y09ytmew",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40706507"
+    },
+    {
+      "id": "gerzfcek",
+      "corpus": "cantohok",
+      "line": "rf579z7f"
+    },
+    {
+      "id": "wntg4xx4",
+      "corpus": "cantohok",
+      "line": "wntg4xx4"
+    },
+    {
+      "id": "ikg2bzgd",
+      "corpus": "hambaanglaang",
+      "line": "00188p#0022"
+    },
+    {
+      "id": "ok3h66s2",
+      "corpus": "hambaanglaang",
+      "line": "00249p#0004"
+    }
+  ]
 }

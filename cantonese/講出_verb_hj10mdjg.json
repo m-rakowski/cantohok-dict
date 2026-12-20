@@ -1,60 +1,56 @@
 {
   "id": "hj10mdjg",
   "partOfSpeech": "verb",
+  "meaning": "to say out loud, put into words",
   "english": [
     {
       "id": "yr0wuu57",
-      "word": "voice",
-      "meaning": "to say out loud, put into words",
-      "note": "what is said goes right after it. With nothing after it, see: [講出嚟 gong2 ceot1 lei4](ub8qxjvw)",
-      "exampleSentences": [
-        {
-          "id": "r57vdhmd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197496"
-        },
-        {
-          "id": "maffu83f",
-          "corpus": "cantohok",
-          "line": "maffu83f"
-        },
-        {
-          "id": "uvvqjtl3",
-          "corpus": "cantohok",
-          "line": "yhw7ao6n"
-        }
-      ]
+      "word": "voice"
     },
     {
       "id": "wnpyn4oa",
-      "word": "utter",
-      "meaning": "to say out loud, put into words",
-      "note": "what is said goes right after it. With nothing after it, see: [講出嚟 gong2 ceot1 lei4](ub8qxjvw)",
-      "exampleSentences": [
-        {
-          "id": "vvgb3l0p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957862"
-        },
-        {
-          "id": "i9f153tf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38939801"
-        },
-        {
-          "id": "wca6s5bi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31836432"
-        },
-        {
-          "id": "1uwyt6ef",
-          "corpus": "cantohok",
-          "line": "1uwyt6ef"
-        }
-      ]
+      "word": "utter"
     }
   ],
   "traditional": "講出",
   "jyutping": "gong2 ceot1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what is said goes right after it. With nothing after it, see: [講出嚟 gong2 ceot1 lei4](ub8qxjvw)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r57vdhmd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197496"
+    },
+    {
+      "id": "maffu83f",
+      "corpus": "cantohok",
+      "line": "maffu83f"
+    },
+    {
+      "id": "uvvqjtl3",
+      "corpus": "cantohok",
+      "line": "yhw7ao6n"
+    },
+    {
+      "id": "vvgb3l0p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957862"
+    },
+    {
+      "id": "i9f153tf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38939801"
+    },
+    {
+      "id": "wca6s5bi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31836432"
+    },
+    {
+      "id": "1uwyt6ef",
+      "corpus": "cantohok",
+      "line": "1uwyt6ef"
+    }
+  ]
 }

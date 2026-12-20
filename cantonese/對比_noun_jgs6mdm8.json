@@ -1,43 +1,40 @@
 {
   "id": "jgs6mdm8",
   "partOfSpeech": "noun",
+  "meaning": "contrast, a comparison showing differences",
   "english": [
     {
       "id": "4ust82nu",
-      "word": "contrast",
-      "meaning": "contrast, a comparison showing differences",
-      "exampleSentences": [
-        {
-          "id": "h7ae2wc0",
-          "corpus": "cantohok",
-          "line": "h7ae2wc0"
-        },
-        {
-          "id": "b3ixzspt",
-          "corpus": "cantohok",
-          "line": "b3ixzspt"
-        }
-      ]
+      "word": "contrast"
     },
     {
       "id": "xk5088l0",
-      "word": "comparison",
-      "meaning": "contrast, a comparison showing differences",
-      "exampleSentences": [
-        {
-          "id": "zpybd5q1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35518554"
-        },
-        {
-          "id": "b7615ryp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120549"
-        }
-      ]
+      "word": "comparison"
     }
   ],
   "traditional": "對比",
   "jyutping": "deoi3 bei2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h7ae2wc0",
+      "corpus": "cantohok",
+      "line": "h7ae2wc0"
+    },
+    {
+      "id": "b3ixzspt",
+      "corpus": "cantohok",
+      "line": "b3ixzspt"
+    },
+    {
+      "id": "zpybd5q1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35518554"
+    },
+    {
+      "id": "b7615ryp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120549"
+    }
+  ]
 }

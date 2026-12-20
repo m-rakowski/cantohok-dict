@@ -1,42 +1,37 @@
 {
   "id": "cycisbqf",
   "partOfSpeech": "noun",
+  "meaning": "silence, stillness",
   "english": [
     {
       "id": "et6506vd",
-      "word": "quiet",
-      "meaning": "silence, stillness",
-      "register": "written",
-      "note": "written and literary. In speech, to say something is quiet, use [靜 zing6](1psiai9e)",
-      "exampleSentences": [
-        {
-          "id": "usvqkrvu",
-          "corpus": "cantohok",
-          "line": "usvqkrvu"
-        },
-        {
-          "id": "jsk1dgyb",
-          "corpus": "cantohok",
-          "line": "6xbsdjd2"
-        }
-      ]
+      "word": "quiet"
     },
     {
       "id": "671wdpdq",
-      "word": "silence",
-      "meaning": "silence, stillness",
-      "register": "written",
-      "note": "written and literary. In speech, to say something is quiet, use [靜 zing6](1psiai9e)",
-      "exampleSentences": [
-        {
-          "id": "ijnpabt8",
-          "corpus": "cantohok",
-          "line": "ijnpabt8"
-        }
-      ]
+      "word": "silence"
     }
   ],
   "traditional": "寂靜",
   "jyutping": "zik6 zing6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and literary. In speech, to say something is quiet, use [靜 zing6](1psiai9e)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "usvqkrvu",
+      "corpus": "cantohok",
+      "line": "usvqkrvu"
+    },
+    {
+      "id": "jsk1dgyb",
+      "corpus": "cantohok",
+      "line": "6xbsdjd2"
+    },
+    {
+      "id": "ijnpabt8",
+      "corpus": "cantohok",
+      "line": "ijnpabt8"
+    }
+  ]
 }

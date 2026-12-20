@@ -1,31 +1,31 @@
 {
   "id": "5xe92pxf",
   "partOfSpeech": "noun",
+  "meaning": "permit that lets you through",
   "english": [
     {
       "id": "8jose7o3",
-      "word": "pass",
-      "meaning": "permit that lets you through",
-      "exampleSentences": [
-        {
-          "id": "2mysgiv8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38971606"
-        },
-        {
-          "id": "5bceave9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40829877"
-        },
-        {
-          "id": "4gvpcoo5",
-          "corpus": "cantohok",
-          "line": "4gvpcoo5"
-        }
-      ]
+      "word": "pass"
     }
   ],
   "traditional": "通行證",
   "jyutping": "tung1 hang4 zing3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2mysgiv8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38971606"
+    },
+    {
+      "id": "5bceave9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40829877"
+    },
+    {
+      "id": "4gvpcoo5",
+      "corpus": "cantohok",
+      "line": "4gvpcoo5"
+    }
+  ]
 }

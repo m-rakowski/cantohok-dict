@@ -1,73 +1,65 @@
 {
   "id": "jbkrsn7g",
   "partOfSpeech": "verb",
+  "meaning": "make something different; revise or fix",
   "english": [
     {
       "id": "lp1n1xi6",
-      "word": "change",
-      "meaning": "make something different; revise or fix",
-      "note": "for changing details of something, eg. a time, a plan, your homework: 改時間 goi2 si4 gaan3 \"change the time\". Also for dropping a bad habit. Careful: to swap one thing for another, like clothes or money, use 換 wun6",
-      "exampleSentences": [
-        {
-          "id": "wxsnwz09",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33344822"
-        },
-        {
-          "id": "of1eg8i9",
-          "corpus": "tatoeba",
-          "line": "7996126"
-        },
-        {
-          "id": "hyus8y8x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496138"
-        },
-        {
-          "id": "sbad2jna",
-          "corpus": "cantohok",
-          "line": "sbad2jna"
-        },
-        {
-          "id": "96p34ts3",
-          "corpus": "cantohok",
-          "line": "p6ud4o0j"
-        },
-        {
-          "id": "ire2qucu",
-          "corpus": "cantohok",
-          "line": "gp43wy3n"
-        }
-      ]
+      "word": "change"
     },
     {
       "id": "zxj67xhn",
-      "word": "alter",
-      "meaning": "make something different; revise or fix",
-      "note": "for changing details of something, eg. a time, a plan, your homework: 改時間 goi2 si4 gaan3 \"change the time\". Also for dropping a bad habit. Careful: to swap one thing for another, like clothes or money, use 換 wun6",
-      "exampleSentences": [
-        {
-          "id": "vqt440x8",
-          "corpus": "cantohok",
-          "line": "vqt440x8"
-        }
-      ]
+      "word": "alter"
     },
     {
       "id": "3bdcwzg2",
-      "word": "modify",
-      "meaning": "make something different; revise or fix",
-      "note": "for changing details of something, eg. a time, a plan, your homework: 改時間 goi2 si4 gaan3 \"change the time\". Also for dropping a bad habit. Careful: to swap one thing for another, like clothes or money, use 換 wun6",
-      "exampleSentences": [
-        {
-          "id": "of1xog3q",
-          "corpus": "cantohok",
-          "line": "of1xog3q"
-        }
-      ]
+      "word": "modify"
     }
   ],
   "traditional": "改",
   "jyutping": "goi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for changing details of something, eg. a time, a plan, your homework: 改時間 goi2 si4 gaan3 \"change the time\". Also for dropping a bad habit. Careful: to swap one thing for another, like clothes or money, use 換 wun6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "wxsnwz09",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33344822"
+    },
+    {
+      "id": "of1eg8i9",
+      "corpus": "tatoeba",
+      "line": "7996126"
+    },
+    {
+      "id": "hyus8y8x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496138"
+    },
+    {
+      "id": "sbad2jna",
+      "corpus": "cantohok",
+      "line": "sbad2jna"
+    },
+    {
+      "id": "96p34ts3",
+      "corpus": "cantohok",
+      "line": "p6ud4o0j"
+    },
+    {
+      "id": "ire2qucu",
+      "corpus": "cantohok",
+      "line": "gp43wy3n"
+    },
+    {
+      "id": "vqt440x8",
+      "corpus": "cantohok",
+      "line": "vqt440x8"
+    },
+    {
+      "id": "of1xog3q",
+      "corpus": "cantohok",
+      "line": "of1xog3q"
+    }
+  ]
 }

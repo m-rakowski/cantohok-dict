@@ -1,31 +1,31 @@
 {
   "id": "2r5yai8b",
   "partOfSpeech": "noun",
+  "meaning": "a love story",
   "english": [
     {
       "id": "s252zwys",
-      "word": "romance",
-      "meaning": "a love story",
-      "exampleSentences": [
-        {
-          "id": "wcjpubnp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999316"
-        },
-        {
-          "id": "u3a6cnld",
-          "corpus": "cantohok",
-          "line": "u3a6cnld"
-        },
-        {
-          "id": "28hkhu6f",
-          "corpus": "cantohok",
-          "line": "pk14gm3n"
-        }
-      ]
+      "word": "romance"
     }
   ],
   "traditional": "愛情故事",
   "jyutping": "oi3 cing4 gu3 si6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wcjpubnp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999316"
+    },
+    {
+      "id": "u3a6cnld",
+      "corpus": "cantohok",
+      "line": "u3a6cnld"
+    },
+    {
+      "id": "28hkhu6f",
+      "corpus": "cantohok",
+      "line": "pk14gm3n"
+    }
+  ]
 }

@@ -1,62 +1,55 @@
 {
   "id": "tlxg9kk3",
   "partOfSpeech": "verb",
+  "meaning": "talk something over until it is settled",
   "english": [
     {
       "id": "zigyodrg",
-      "word": "bargain",
-      "meaning": "talk something over until it is settled",
-      "note": "the 掂 dim6 part means \"sorted\": the talking ends in a deal or solution. For haggling over a price see: [講價 gong2 gaa3](pn3b6x0p)",
-      "exampleSentences": []
+      "word": "bargain"
     },
     {
       "id": "ri07p3dn",
-      "word": "negotiate",
-      "meaning": "talk something over until it is settled",
-      "note": "the 掂 dim6 part means \"sorted\": the talking ends in a deal or solution. For haggling over a price see: [講價 gong2 gaa3](pn3b6x0p)",
-      "exampleSentences": [
-        {
-          "id": "2t4gd89m",
-          "corpus": "cantohok",
-          "line": "2t4gd89m"
-        },
-        {
-          "id": "t2t1wf66",
-          "corpus": "cantohok",
-          "line": "wz5te5mi"
-        }
-      ]
+      "word": "negotiate"
     },
     {
       "id": "2pdm6twl",
-      "word": "resolve",
-      "meaning": "talk something over until it is settled",
-      "note": "the 掂 dim6 part means \"sorted\": the talking ends in a deal or solution. For haggling over a price see: [講價 gong2 gaa3](pn3b6x0p)",
-      "exampleSentences": [
-        {
-          "id": "walbc5dq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564877"
-        },
-        {
-          "id": "lud60ewo",
-          "corpus": "cantohok",
-          "line": "5mq7hamm"
-        },
-        {
-          "id": "g51etj1z",
-          "corpus": "cantohok",
-          "line": "g51etj1z"
-        },
-        {
-          "id": "atr9gjzw",
-          "corpus": "cantohok",
-          "line": "1exh1cwp"
-        }
-      ]
+      "word": "resolve"
     }
   ],
   "traditional": "傾掂",
   "jyutping": "king1 dim6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the 掂 dim6 part means \"sorted\": the talking ends in a deal or solution. For haggling over a price see: [講價 gong2 gaa3](pn3b6x0p)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2t4gd89m",
+      "corpus": "cantohok",
+      "line": "2t4gd89m"
+    },
+    {
+      "id": "t2t1wf66",
+      "corpus": "cantohok",
+      "line": "wz5te5mi"
+    },
+    {
+      "id": "walbc5dq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564877"
+    },
+    {
+      "id": "lud60ewo",
+      "corpus": "cantohok",
+      "line": "5mq7hamm"
+    },
+    {
+      "id": "g51etj1z",
+      "corpus": "cantohok",
+      "line": "g51etj1z"
+    },
+    {
+      "id": "atr9gjzw",
+      "corpus": "cantohok",
+      "line": "1exh1cwp"
+    }
+  ]
 }

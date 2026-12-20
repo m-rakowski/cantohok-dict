@@ -1,62 +1,62 @@
 {
   "id": "cshbp0wu",
   "partOfSpeech": "adj",
+  "meaning": "part-time (work)",
   "english": [
     {
       "id": "j72ioxa1",
-      "word": "part-time",
-      "meaning": "part-time (work)",
-      "note": "opposite: [全職 cyun4 zik1](w32r0at6) \"full-time\"",
-      "exampleSentences": [
-        {
-          "id": "ro0v7q5r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120551"
-        },
-        {
-          "id": "770f7c16",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33348488"
-        },
-        {
-          "id": "8bsx3h9l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39210380"
-        },
-        {
-          "id": "80em8x0x",
-          "corpus": "cantohok",
-          "line": "80em8x0x"
-        },
-        {
-          "id": "tn07x9hl",
-          "corpus": "cantohok",
-          "line": "2h91g2bo"
-        },
-        {
-          "id": "h1b4ee8a",
-          "corpus": "cantohok",
-          "line": "png0esxf"
-        },
-        {
-          "id": "c99xm39c",
-          "corpus": "cantohok",
-          "line": "6xmtf19x"
-        },
-        {
-          "id": "orevb8eg",
-          "corpus": "cantohok",
-          "line": "7kqtf7oq"
-        },
-        {
-          "id": "u78lakzh",
-          "corpus": "cantohok",
-          "line": "tat4162y"
-        }
-      ]
+      "word": "part-time"
     }
   ],
   "traditional": "兼職",
   "jyutping": "gim1 zik1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "opposite: [全職 cyun4 zik1](w32r0at6) \"full-time\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ro0v7q5r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120551"
+    },
+    {
+      "id": "770f7c16",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33348488"
+    },
+    {
+      "id": "8bsx3h9l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39210380"
+    },
+    {
+      "id": "80em8x0x",
+      "corpus": "cantohok",
+      "line": "80em8x0x"
+    },
+    {
+      "id": "tn07x9hl",
+      "corpus": "cantohok",
+      "line": "2h91g2bo"
+    },
+    {
+      "id": "h1b4ee8a",
+      "corpus": "cantohok",
+      "line": "png0esxf"
+    },
+    {
+      "id": "c99xm39c",
+      "corpus": "cantohok",
+      "line": "6xmtf19x"
+    },
+    {
+      "id": "orevb8eg",
+      "corpus": "cantohok",
+      "line": "7kqtf7oq"
+    },
+    {
+      "id": "u78lakzh",
+      "corpus": "cantohok",
+      "line": "tat4162y"
+    }
+  ]
 }

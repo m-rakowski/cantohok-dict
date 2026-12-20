@@ -1,51 +1,51 @@
 {
   "id": "htbhlwme",
   "partOfSpeech": "noun",
+  "meaning": "headcount",
   "english": [
     {
       "id": "g4ao8zgs",
-      "word": "number of people",
-      "meaning": "headcount",
-      "exampleSentences": [
-        {
-          "id": "rskcb0nc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759932"
-        },
-        {
-          "id": "5lp5c3uj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886048"
-        },
-        {
-          "id": "qdheayij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32967825"
-        },
-        {
-          "id": "wwto30u1",
-          "corpus": "cantohok",
-          "line": "549nnzup"
-        },
-        {
-          "id": "wyphy0sq",
-          "corpus": "cantohok",
-          "line": "22ril0ge"
-        },
-        {
-          "id": "c9g9nh8j",
-          "corpus": "cantohok",
-          "line": "54xbbd0j"
-        },
-        {
-          "id": "qutm6u68",
-          "corpus": "cantohok",
-          "line": "cpl5d3np"
-        }
-      ]
+      "word": "number of people"
     }
   ],
   "traditional": "人數",
   "jyutping": "jan4 sou3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rskcb0nc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759932"
+    },
+    {
+      "id": "5lp5c3uj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886048"
+    },
+    {
+      "id": "qdheayij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32967825"
+    },
+    {
+      "id": "wwto30u1",
+      "corpus": "cantohok",
+      "line": "549nnzup"
+    },
+    {
+      "id": "wyphy0sq",
+      "corpus": "cantohok",
+      "line": "22ril0ge"
+    },
+    {
+      "id": "c9g9nh8j",
+      "corpus": "cantohok",
+      "line": "54xbbd0j"
+    },
+    {
+      "id": "qutm6u68",
+      "corpus": "cantohok",
+      "line": "cpl5d3np"
+    }
+  ]
 }

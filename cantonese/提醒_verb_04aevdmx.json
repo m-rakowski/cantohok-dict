@@ -1,67 +1,60 @@
 {
   "id": "04aevdmx",
   "partOfSpeech": "verb",
+  "meaning": "remind; alert or warn",
   "english": [
     {
       "id": "c2ktfkzi",
-      "word": "remind",
-      "meaning": "remind; alert or warn",
-      "note": "the person being reminded goes right after it, followed by what they need to remember. The noun \"reminder\" is also [提醒 tai4 sing2](ogq26jm3)",
-      "exampleSentences": [
-        {
-          "id": "327z9otw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999841"
-        },
-        {
-          "id": "ostah3m9",
-          "corpus": "cantohok",
-          "line": "ostah3m9"
-        },
-        {
-          "id": "yfaynzch",
-          "corpus": "cantohok",
-          "line": "78l5cam9"
-        },
-        {
-          "id": "ii5c6u12",
-          "corpus": "cantohok",
-          "line": "0ffhsmwh"
-        },
-        {
-          "id": "qt6ga7qd",
-          "corpus": "cantohok",
-          "line": "ychgyk1s"
-        },
-        {
-          "id": "j0b4lawi",
-          "corpus": "cantohok",
-          "line": "dm21ar9o"
-        }
-      ]
+      "word": "remind"
     },
     {
       "id": "pvfj8k9i",
-      "word": "alert",
-      "meaning": "remind; alert or warn",
-      "note": "the person being reminded goes right after it, followed by what they need to remember. The noun \"reminder\" is also [提醒 tai4 sing2](ogq26jm3)",
-      "exampleSentences": []
+      "word": "alert"
     },
     {
       "id": "z4lbbbq8",
-      "word": "jog someone's memory",
-      "meaning": "remind; alert or warn",
-      "note": "the person being reminded goes right after it, followed by what they need to remember. The noun \"reminder\" is also [提醒 tai4 sing2](ogq26jm3)",
-      "exampleSentences": [
-        {
-          "id": "n1zpsejr",
-          "corpus": "cantohok",
-          "line": "n1zpsejr"
-        }
-      ]
+      "word": "jog someone's memory"
     }
   ],
   "traditional": "提醒",
   "jyutping": "tai4 sing2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person being reminded goes right after it, followed by what they need to remember. The noun \"reminder\" is also [提醒 tai4 sing2](ogq26jm3)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "327z9otw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999841"
+    },
+    {
+      "id": "ostah3m9",
+      "corpus": "cantohok",
+      "line": "ostah3m9"
+    },
+    {
+      "id": "yfaynzch",
+      "corpus": "cantohok",
+      "line": "78l5cam9"
+    },
+    {
+      "id": "ii5c6u12",
+      "corpus": "cantohok",
+      "line": "0ffhsmwh"
+    },
+    {
+      "id": "qt6ga7qd",
+      "corpus": "cantohok",
+      "line": "ychgyk1s"
+    },
+    {
+      "id": "j0b4lawi",
+      "corpus": "cantohok",
+      "line": "dm21ar9o"
+    },
+    {
+      "id": "n1zpsejr",
+      "corpus": "cantohok",
+      "line": "n1zpsejr"
+    }
+  ]
 }

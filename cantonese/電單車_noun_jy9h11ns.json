@@ -1,45 +1,41 @@
 {
   "id": "jy9h11ns",
   "partOfSpeech": "noun",
+  "meaning": "motorbike",
   "english": [
     {
       "id": "xxynrtxl",
-      "word": "motorcycle",
-      "meaning": "motorbike",
-      "note": "goes with 揸 zaa1: 揸電單車 zaa1 din6 daan1 ce1 \"ride a motorbike\". Careful: [單車 daan1 ce1](mwovt3oq) without 電 is a bicycle",
-      "exampleSentences": [
-        {
-          "id": "2nvnkdf0",
-          "corpus": "tatoeba",
-          "line": "484169"
-        },
-        {
-          "id": "tt7v5k30",
-          "corpus": "cantohok",
-          "line": "tt7v5k30"
-        },
-        {
-          "id": "qgg72457",
-          "corpus": "cantohok",
-          "line": "qgg72457"
-        }
-      ]
+      "word": "motorcycle"
     },
     {
       "id": "jcdzspnh",
-      "word": "motorbike",
-      "meaning": "motorbike",
-      "note": "goes with 揸 zaa1: 揸電單車 zaa1 din6 daan1 ce1 \"ride a motorbike\". Careful: [單車 daan1 ce1](mwovt3oq) without 電 is a bicycle",
-      "exampleSentences": [
-        {
-          "id": "v7hn9o60",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907639"
-        }
-      ]
+      "word": "motorbike"
     }
   ],
   "traditional": "電單車",
   "jyutping": "din6 daan1 ce1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with 揸 zaa1: 揸電單車 zaa1 din6 daan1 ce1 \"ride a motorbike\". Careful: [單車 daan1 ce1](mwovt3oq) without 電 is a bicycle",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2nvnkdf0",
+      "corpus": "tatoeba",
+      "line": "484169"
+    },
+    {
+      "id": "tt7v5k30",
+      "corpus": "cantohok",
+      "line": "tt7v5k30"
+    },
+    {
+      "id": "qgg72457",
+      "corpus": "cantohok",
+      "line": "qgg72457"
+    },
+    {
+      "id": "v7hn9o60",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907639"
+    }
+  ]
 }

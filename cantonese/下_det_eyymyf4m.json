@@ -1,52 +1,52 @@
 {
   "id": "eyymyf4m",
   "partOfSpeech": "det",
+  "meaning": "next (week, month)",
   "english": [
     {
       "id": "61o3s6hy",
-      "word": "next",
-      "meaning": "next (week, month)",
-      "note": "goes before the classifier, as in \"next week\" or \"next month\". The opposite, \"last\", is [上 soeng6](bp41hp2d). For \"next year\" see: [下年 haa6 nin2](f0u6pgvi), which takes no classifier",
-      "exampleSentences": [
-        {
-          "id": "woql1apm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902350"
-        },
-        {
-          "id": "egd1xa6z",
-          "corpus": "cantohok",
-          "line": "16jli0wd"
-        },
-        {
-          "id": "pvk3l82x",
-          "corpus": "cantohok",
-          "line": "vthm7q29"
-        },
-        {
-          "id": "hlp5r4u7",
-          "corpus": "cantohok",
-          "line": "rp4weed1"
-        },
-        {
-          "id": "5tl4jwh0",
-          "corpus": "cantohok",
-          "line": "5sto3iuv"
-        },
-        {
-          "id": "t5wxjlvr",
-          "corpus": "cantohok",
-          "line": "pme8i1d6"
-        },
-        {
-          "id": "q7auarmt",
-          "corpus": "cantohok",
-          "line": "318rqtc7"
-        }
-      ]
+      "word": "next"
     }
   ],
   "traditional": "下",
   "jyutping": "haa6",
-  "cantonesePartOfSpeech": "prefix"
+  "note": "goes before the classifier, as in \"next week\" or \"next month\". The opposite, \"last\", is [上 soeng6](bp41hp2d). For \"next year\" see: [下年 haa6 nin2](f0u6pgvi), which takes no classifier",
+  "cantonesePartOfSpeech": "prefix",
+  "exampleSentences": [
+    {
+      "id": "woql1apm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902350"
+    },
+    {
+      "id": "egd1xa6z",
+      "corpus": "cantohok",
+      "line": "16jli0wd"
+    },
+    {
+      "id": "pvk3l82x",
+      "corpus": "cantohok",
+      "line": "vthm7q29"
+    },
+    {
+      "id": "hlp5r4u7",
+      "corpus": "cantohok",
+      "line": "rp4weed1"
+    },
+    {
+      "id": "5tl4jwh0",
+      "corpus": "cantohok",
+      "line": "5sto3iuv"
+    },
+    {
+      "id": "t5wxjlvr",
+      "corpus": "cantohok",
+      "line": "pme8i1d6"
+    },
+    {
+      "id": "q7auarmt",
+      "corpus": "cantohok",
+      "line": "318rqtc7"
+    }
+  ]
 }

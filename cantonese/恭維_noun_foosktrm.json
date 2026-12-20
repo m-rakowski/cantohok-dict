@@ -1,35 +1,31 @@
 {
   "id": "foosktrm",
   "partOfSpeech": "noun",
+  "meaning": "compliment, often a flattering one",
   "english": [
     {
       "id": "zk5z2vw2",
-      "word": "compliment",
-      "meaning": "compliment, often a flattering one",
-      "note": "for plain praise, see: 稱讚 cing1 zaan3",
-      "exampleSentences": [
-        {
-          "id": "kf5sc2f5",
-          "corpus": "cantohok",
-          "line": "kf5sc2f5"
-        }
-      ]
+      "word": "compliment"
     },
     {
       "id": "e3xzmz6f",
-      "word": "flattery",
-      "meaning": "compliment, often a flattering one",
-      "note": "for plain praise, see: 稱讚 cing1 zaan3",
-      "exampleSentences": [
-        {
-          "id": "cugvrtmx",
-          "corpus": "cantohok",
-          "line": "cugvrtmx"
-        }
-      ]
+      "word": "flattery"
     }
   ],
   "traditional": "恭維",
   "jyutping": "gung1 wai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for plain praise, see: 稱讚 cing1 zaan3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kf5sc2f5",
+      "corpus": "cantohok",
+      "line": "kf5sc2f5"
+    },
+    {
+      "id": "cugvrtmx",
+      "corpus": "cantohok",
+      "line": "cugvrtmx"
+    }
+  ]
 }

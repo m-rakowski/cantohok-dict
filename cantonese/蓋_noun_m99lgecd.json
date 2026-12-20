@@ -1,53 +1,50 @@
 {
   "id": "m99lgecd",
   "partOfSpeech": "noun",
+  "meaning": "lid or top of a container",
   "english": [
     {
       "id": "iuh4kr6t",
-      "word": "lid",
-      "meaning": "lid or top of a container",
-      "exampleSentences": [
-        {
-          "id": "xwaozecg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126356"
-        },
-        {
-          "id": "c4vg2rq0",
-          "corpus": "cantohok",
-          "line": "c4vg2rq0"
-        },
-        {
-          "id": "geroeri7",
-          "corpus": "cantohok",
-          "line": "zs7wo8pw"
-        },
-        {
-          "id": "4yfavnco",
-          "corpus": "cantohok",
-          "line": "8j9yz2xb"
-        }
-      ]
+      "word": "lid"
     },
     {
       "id": "qlu4z0on",
-      "word": "cover",
-      "meaning": "lid or top of a container",
-      "exampleSentences": [
-        {
-          "id": "962iwuap",
-          "corpus": "cantohok",
-          "line": "962iwuap"
-        },
-        {
-          "id": "0kn02k53",
-          "corpus": "cantohok",
-          "line": "7ujs7p1i"
-        }
-      ]
+      "word": "cover"
     }
   ],
   "traditional": "蓋",
   "jyutping": "goi3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xwaozecg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126356"
+    },
+    {
+      "id": "c4vg2rq0",
+      "corpus": "cantohok",
+      "line": "c4vg2rq0"
+    },
+    {
+      "id": "geroeri7",
+      "corpus": "cantohok",
+      "line": "zs7wo8pw"
+    },
+    {
+      "id": "4yfavnco",
+      "corpus": "cantohok",
+      "line": "8j9yz2xb"
+    },
+    {
+      "id": "962iwuap",
+      "corpus": "cantohok",
+      "line": "962iwuap"
+    },
+    {
+      "id": "0kn02k53",
+      "corpus": "cantohok",
+      "line": "7ujs7p1i"
+    }
+  ]
 }

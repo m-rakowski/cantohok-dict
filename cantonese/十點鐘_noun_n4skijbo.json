@@ -1,27 +1,27 @@
 {
   "id": "n4skijbo",
   "partOfSpeech": "noun",
+  "meaning": "ten o'clock, the time of day",
   "english": [
     {
       "id": "6wfnf2ju",
-      "word": "ten o'clock",
-      "meaning": "ten o'clock, the time of day",
-      "note": "often shortened to 十點 sap6 dim2. Careful: \"ten hours\" is 十個鐘 sap6 go3 zung1",
-      "exampleSentences": [
-        {
-          "id": "0ay28bg7",
-          "corpus": "cantohok",
-          "line": "kyb4ybtn"
-        },
-        {
-          "id": "1vmlv4et",
-          "corpus": "hambaanglaang",
-          "line": "00008#0005"
-        }
-      ]
+      "word": "ten o'clock"
     }
   ],
   "traditional": "十點鐘",
   "jyutping": "sap6 dim2 zung1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "often shortened to 十點 sap6 dim2. Careful: \"ten hours\" is 十個鐘 sap6 go3 zung1",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "0ay28bg7",
+      "corpus": "cantohok",
+      "line": "kyb4ybtn"
+    },
+    {
+      "id": "1vmlv4et",
+      "corpus": "hambaanglaang",
+      "line": "00008#0005"
+    }
+  ]
 }

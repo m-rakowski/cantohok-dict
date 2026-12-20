@@ -1,36 +1,36 @@
 {
   "id": "a9b14wpp",
   "partOfSpeech": "noun",
+  "meaning": "surveillance, monitoring",
   "english": [
     {
       "id": "xnfj3pik",
-      "word": "surveillance",
-      "meaning": "surveillance, monitoring",
-      "exampleSentences": [
-        {
-          "id": "x6xcs9mn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762977"
-        },
-        {
-          "id": "8rdryuqd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209643"
-        },
-        {
-          "id": "iwc5ukma",
-          "corpus": "cantohok",
-          "line": "iwc5ukma"
-        },
-        {
-          "id": "jdh26rqs",
-          "corpus": "cantohok",
-          "line": "418sb2tm"
-        }
-      ]
+      "word": "surveillance"
     }
   ],
   "traditional": "監控",
   "jyutping": "gaam1 hung3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "x6xcs9mn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762977"
+    },
+    {
+      "id": "8rdryuqd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209643"
+    },
+    {
+      "id": "iwc5ukma",
+      "corpus": "cantohok",
+      "line": "iwc5ukma"
+    },
+    {
+      "id": "jdh26rqs",
+      "corpus": "cantohok",
+      "line": "418sb2tm"
+    }
+  ]
 }

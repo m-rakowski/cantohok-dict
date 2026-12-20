@@ -1,50 +1,46 @@
 {
   "id": "a659al1f",
   "partOfSpeech": "verb",
+  "meaning": "to answer, respond",
   "english": [
     {
       "id": "ewifmmoh",
-      "word": "reply",
-      "meaning": "to answer, respond",
-      "note": "a bit more careful than plain [答 daap3](zc6pk581). For replying to a message, see [覆 fuk1](9t5h0v0n)",
-      "exampleSentences": [
-        {
-          "id": "svzc7l8j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32314502"
-        },
-        {
-          "id": "ybbfxwfu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39235602"
-        },
-        {
-          "id": "pg9dnzpu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39192851"
-        },
-        {
-          "id": "2w0iqpik",
-          "corpus": "cantohok",
-          "line": "2w0iqpik"
-        }
-      ]
+      "word": "reply"
     },
     {
       "id": "sssepm9g",
-      "word": "answer",
-      "meaning": "to answer, respond",
-      "note": "a bit more careful than plain [答 daap3](zc6pk581). For replying to a message, see [覆 fuk1](9t5h0v0n)",
-      "exampleSentences": [
-        {
-          "id": "dcieylu3",
-          "corpus": "cantohok",
-          "line": "dcieylu3"
-        }
-      ]
+      "word": "answer"
     }
   ],
   "traditional": "回答",
   "jyutping": "wui4 daap3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a bit more careful than plain [答 daap3](zc6pk581). For replying to a message, see [覆 fuk1](9t5h0v0n)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "svzc7l8j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32314502"
+    },
+    {
+      "id": "ybbfxwfu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39235602"
+    },
+    {
+      "id": "pg9dnzpu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39192851"
+    },
+    {
+      "id": "2w0iqpik",
+      "corpus": "cantohok",
+      "line": "2w0iqpik"
+    },
+    {
+      "id": "dcieylu3",
+      "corpus": "cantohok",
+      "line": "dcieylu3"
+    }
+  ]
 }

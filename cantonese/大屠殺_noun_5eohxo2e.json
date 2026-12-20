@@ -1,45 +1,39 @@
 {
   "id": "5eohxo2e",
   "partOfSpeech": "noun",
+  "meaning": "mass killing of many people",
   "english": [
     {
       "id": "q7guixzz",
-      "word": "holocaust",
-      "meaning": "mass killing of many people",
-      "exampleSentences": [
-        {
-          "id": "iqtobl19",
-          "corpus": "cantohok",
-          "line": "iqtobl19"
-        }
-      ]
+      "word": "holocaust"
     },
     {
       "id": "eo8qd1bp",
-      "word": "massacre",
-      "meaning": "mass killing of many people",
-      "exampleSentences": [
-        {
-          "id": "tszlc7x1",
-          "corpus": "cantohok",
-          "line": "tszlc7x1"
-        }
-      ]
+      "word": "massacre"
     },
     {
       "id": "8t03ejxh",
-      "word": "slaughter",
-      "meaning": "mass killing of many people",
-      "exampleSentences": [
-        {
-          "id": "d4f5hmy9",
-          "corpus": "cantohok",
-          "line": "d4f5hmy9"
-        }
-      ]
+      "word": "slaughter"
     }
   ],
   "traditional": "大屠殺",
   "jyutping": "daai6 tou4 saat3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "iqtobl19",
+      "corpus": "cantohok",
+      "line": "iqtobl19"
+    },
+    {
+      "id": "tszlc7x1",
+      "corpus": "cantohok",
+      "line": "tszlc7x1"
+    },
+    {
+      "id": "d4f5hmy9",
+      "corpus": "cantohok",
+      "line": "d4f5hmy9"
+    }
+  ]
 }

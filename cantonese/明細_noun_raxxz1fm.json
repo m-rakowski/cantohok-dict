@@ -1,26 +1,26 @@
 {
   "id": "raxxz1fm",
   "partOfSpeech": "noun",
+  "meaning": "itemized details, eg. of costs",
   "english": [
     {
       "id": "5zxtpgnw",
-      "word": "breakdown",
-      "meaning": "itemized details, eg. of costs",
-      "exampleSentences": [
-        {
-          "id": "xzpauup3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39107279"
-        },
-        {
-          "id": "nksqqow1",
-          "corpus": "cantohok",
-          "line": "nksqqow1"
-        }
-      ]
+      "word": "breakdown"
     }
   ],
   "traditional": "明細",
   "jyutping": "ming4 sai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xzpauup3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39107279"
+    },
+    {
+      "id": "nksqqow1",
+      "corpus": "cantohok",
+      "line": "nksqqow1"
+    }
+  ]
 }

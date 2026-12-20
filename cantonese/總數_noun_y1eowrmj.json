@@ -1,44 +1,39 @@
 {
   "id": "y1eowrmj",
   "partOfSpeech": "noun",
+  "meaning": "total number or amount",
   "english": [
     {
       "id": "r5xm4ur8",
-      "word": "sum",
-      "meaning": "total number or amount",
-      "exampleSentences": [
-        {
-          "id": "c0yns509",
-          "corpus": "cantohok",
-          "line": "c0yns509"
-        }
-      ]
+      "word": "sum"
     },
     {
       "id": "mgx65ig6",
-      "word": "total",
-      "meaning": "total number or amount",
-      "exampleSentences": [
-        {
-          "id": "5tlthw3q",
-          "corpus": "cantohok",
-          "line": "qbks3mlk"
-        },
-        {
-          "id": "kagr8ars",
-          "corpus": "cantohok",
-          "line": "kagr8ars"
-        }
-      ]
+      "word": "total"
     },
     {
       "id": "0rsf0wt4",
-      "word": "total number",
-      "meaning": "total number or amount",
-      "exampleSentences": []
+      "word": "total number"
     }
   ],
   "traditional": "總數",
   "jyutping": "zung2 sou3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c0yns509",
+      "corpus": "cantohok",
+      "line": "c0yns509"
+    },
+    {
+      "id": "5tlthw3q",
+      "corpus": "cantohok",
+      "line": "qbks3mlk"
+    },
+    {
+      "id": "kagr8ars",
+      "corpus": "cantohok",
+      "line": "kagr8ars"
+    }
+  ]
 }

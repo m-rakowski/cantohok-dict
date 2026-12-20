@@ -1,50 +1,46 @@
 {
   "id": "2c17muy4",
   "partOfSpeech": "adj",
+  "meaning": "without any limit",
   "english": [
     {
       "id": "4jlnrgzi",
-      "word": "unlimited",
-      "meaning": "without any limit",
-      "note": "eg. 無限上網 mou4 haan6 soeng5 mong5 \"unlimited internet\" on a phone plan.",
-      "exampleSentences": [
-        {
-          "id": "2nswvzxm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34960454"
-        },
-        {
-          "id": "tag9dmjg",
-          "corpus": "tatoeba",
-          "line": "5221231"
-        },
-        {
-          "id": "bq7eml94",
-          "corpus": "cantohok",
-          "line": "pup95d18"
-        },
-        {
-          "id": "zg93j6qp",
-          "corpus": "cantohok",
-          "line": "zg93j6qp"
-        }
-      ]
+      "word": "unlimited"
     },
     {
       "id": "glz8iqh8",
-      "word": "limitless",
-      "meaning": "without any limit",
-      "note": "eg. 無限上網 mou4 haan6 soeng5 mong5 \"unlimited internet\" on a phone plan.",
-      "exampleSentences": [
-        {
-          "id": "j4qu7vvy",
-          "corpus": "cantohok",
-          "line": "j4qu7vvy"
-        }
-      ]
+      "word": "limitless"
     }
   ],
   "traditional": "無限",
   "jyutping": "mou4 haan6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "eg. 無限上網 mou4 haan6 soeng5 mong5 \"unlimited internet\" on a phone plan.",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "2nswvzxm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34960454"
+    },
+    {
+      "id": "tag9dmjg",
+      "corpus": "tatoeba",
+      "line": "5221231"
+    },
+    {
+      "id": "bq7eml94",
+      "corpus": "cantohok",
+      "line": "pup95d18"
+    },
+    {
+      "id": "zg93j6qp",
+      "corpus": "cantohok",
+      "line": "zg93j6qp"
+    },
+    {
+      "id": "j4qu7vvy",
+      "corpus": "cantohok",
+      "line": "j4qu7vvy"
+    }
+  ]
 }

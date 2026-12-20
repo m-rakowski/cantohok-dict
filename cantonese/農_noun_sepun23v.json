@@ -1,27 +1,27 @@
 {
   "id": "sepun23v",
   "partOfSpeech": "noun",
+  "meaning": "farmer, as a word ending",
   "english": [
     {
       "id": "33nyet3v",
-      "word": "farmer",
-      "meaning": "farmer, as a word ending",
-      "note": "used at the end of a word, eg. 雞農 gai1 nung4 \"chicken farmer\". For \"a farmer\" on its own, say [農夫 nung4 fu1](5zkx6gsq)",
-      "exampleSentences": [
-        {
-          "id": "1qnw1qyu",
-          "corpus": "hkcancor",
-          "line": "4b41c39d88dcd88b"
-        },
-        {
-          "id": "jqo3qw7f",
-          "corpus": "cantohok",
-          "line": "d30fv3c0"
-        }
-      ]
+      "word": "farmer"
     }
   ],
   "traditional": "農",
   "jyutping": "nung4",
-  "cantonesePartOfSpeech": "suffix"
+  "note": "used at the end of a word, eg. 雞農 gai1 nung4 \"chicken farmer\". For \"a farmer\" on its own, say [農夫 nung4 fu1](5zkx6gsq)",
+  "cantonesePartOfSpeech": "suffix",
+  "exampleSentences": [
+    {
+      "id": "1qnw1qyu",
+      "corpus": "hkcancor",
+      "line": "4b41c39d88dcd88b"
+    },
+    {
+      "id": "jqo3qw7f",
+      "corpus": "cantohok",
+      "line": "d30fv3c0"
+    }
+  ]
 }

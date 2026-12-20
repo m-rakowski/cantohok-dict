@@ -1,40 +1,36 @@
 {
   "id": "nxczwgxi",
   "partOfSpeech": "verb",
+  "meaning": "to stop or bring to an end (an action or process)",
   "english": [
     {
       "id": "pif42m4y",
-      "word": "cease",
-      "meaning": "to stop or bring to an end (an action or process)",
-      "note": "a more formal word, as in announcements. In speech, often just [停 ting4](2kp35qfq)",
-      "exampleSentences": [
-        {
-          "id": "4rolnjgu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38911675"
-        },
-        {
-          "id": "d3o5q6je",
-          "corpus": "cantohok",
-          "line": "d3o5q6je"
-        }
-      ]
+      "word": "cease"
     },
     {
       "id": "fhu4l24q",
-      "word": "stop",
-      "meaning": "to stop or bring to an end (an action or process)",
-      "note": "a more formal word, as in announcements. In speech, often just [停 ting4](2kp35qfq)",
-      "exampleSentences": [
-        {
-          "id": "vuo2y7gt",
-          "corpus": "cantohok",
-          "line": "vuo2y7gt"
-        }
-      ]
+      "word": "stop"
     }
   ],
   "traditional": "停止",
   "jyutping": "ting4 zi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "a more formal word, as in announcements. In speech, often just [停 ting4](2kp35qfq)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4rolnjgu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38911675"
+    },
+    {
+      "id": "d3o5q6je",
+      "corpus": "cantohok",
+      "line": "d3o5q6je"
+    },
+    {
+      "id": "vuo2y7gt",
+      "corpus": "cantohok",
+      "line": "vuo2y7gt"
+    }
+  ]
 }

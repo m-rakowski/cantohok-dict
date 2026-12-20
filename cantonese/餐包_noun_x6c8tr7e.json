@@ -1,35 +1,31 @@
 {
   "id": "x6c8tr7e",
   "partOfSpeech": "noun",
+  "meaning": "small bread roll, dinner roll",
   "english": [
     {
       "id": "y4ska25i",
-      "word": "roll",
-      "meaning": "small bread roll, dinner roll",
-      "note": "counted with [個 go3](me4zcwcy). Often comes with soup or a set meal, eg. in a Hong Kong café",
-      "exampleSentences": [
-        {
-          "id": "r2sqgeb8",
-          "corpus": "cantohok",
-          "line": "r2sqgeb8"
-        }
-      ]
+      "word": "roll"
     },
     {
       "id": "ccwwi6cx",
-      "word": "bun",
-      "meaning": "small bread roll, dinner roll",
-      "note": "counted with [個 go3](me4zcwcy). Often comes with soup or a set meal, eg. in a Hong Kong café",
-      "exampleSentences": [
-        {
-          "id": "kercxber",
-          "corpus": "cantohok",
-          "line": "kercxber"
-        }
-      ]
+      "word": "bun"
     }
   ],
   "traditional": "餐包",
   "jyutping": "caan1 baau1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Often comes with soup or a set meal, eg. in a Hong Kong café",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r2sqgeb8",
+      "corpus": "cantohok",
+      "line": "r2sqgeb8"
+    },
+    {
+      "id": "kercxber",
+      "corpus": "cantohok",
+      "line": "kercxber"
+    }
+  ]
 }

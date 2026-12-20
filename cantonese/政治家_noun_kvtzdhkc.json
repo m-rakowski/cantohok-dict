@@ -1,36 +1,32 @@
 {
   "id": "kvtzdhkc",
   "partOfSpeech": "noun",
+  "meaning": "statesman, respected political figure",
   "english": [
     {
       "id": "5xm6z2az",
-      "word": "statesman",
-      "meaning": "statesman, respected political figure",
-      "note": "a respectful, rather formal word. [政客 zing3 haak3](ivmtx58x) is often used for a politician in a bad sense",
-      "exampleSentences": [
-        {
-          "id": "pf731xbg",
-          "corpus": "cantohok",
-          "line": "pf731xbg"
-        }
-      ]
+      "word": "statesman"
     },
     {
       "id": "mgc7jhwb",
-      "word": "politician",
-      "meaning": "statesman, respected political figure",
-      "register": "written",
-      "note": "a respectful, rather formal word. [政客 zing3 haak3](ivmtx58x) is often used for a politician in a bad sense",
-      "exampleSentences": [
-        {
-          "id": "tu3d3lai",
-          "corpus": "cantohok",
-          "line": "tu3d3lai"
-        }
-      ]
+      "word": "politician"
     }
   ],
   "traditional": "政治家",
   "jyutping": "zing3 zi6 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a respectful, rather formal word. [政客 zing3 haak3](ivmtx58x) is often used for a politician in a bad sense",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pf731xbg",
+      "corpus": "cantohok",
+      "line": "pf731xbg"
+    },
+    {
+      "id": "tu3d3lai",
+      "corpus": "cantohok",
+      "line": "tu3d3lai"
+    }
+  ]
 }

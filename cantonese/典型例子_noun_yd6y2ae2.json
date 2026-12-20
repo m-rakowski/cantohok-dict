@@ -1,33 +1,30 @@
 {
   "id": "yd6y2ae2",
   "partOfSpeech": "noun",
+  "meaning": "typical example, a classic case",
   "english": [
     {
       "id": "f5i6rifn",
-      "word": "archetype",
-      "meaning": "typical example, a classic case",
-      "exampleSentences": [
-        {
-          "id": "im81mn3x",
-          "corpus": "cantohok",
-          "line": "im81mn3x"
-        }
-      ]
+      "word": "archetype"
     },
     {
       "id": "u64f5xdj",
-      "word": "typical example",
-      "meaning": "typical example, a classic case",
-      "exampleSentences": [
-        {
-          "id": "ihqdqzt3",
-          "corpus": "cantohok",
-          "line": "ihqdqzt3"
-        }
-      ]
+      "word": "typical example"
     }
   ],
   "traditional": "典型例子",
   "jyutping": "din2 jing4 lai6 zi2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "im81mn3x",
+      "corpus": "cantohok",
+      "line": "im81mn3x"
+    },
+    {
+      "id": "ihqdqzt3",
+      "corpus": "cantohok",
+      "line": "ihqdqzt3"
+    }
+  ]
 }

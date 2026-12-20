@@ -1,39 +1,36 @@
 {
   "id": "rjwzuykn",
   "partOfSpeech": "noun",
+  "meaning": "a string of things one after another",
   "english": [
     {
       "id": "g06kbcki",
-      "word": "series",
-      "meaning": "a string of things one after another",
-      "note": "goes before the noun, often with events or problems",
-      "exampleSentences": [
-        {
-          "id": "vpiug8ye",
-          "corpus": "cantohok",
-          "line": "vpiug8ye"
-        },
-        {
-          "id": "zdnfawyv",
-          "corpus": "cantohok",
-          "line": "ob4jaub4"
-        },
-        {
-          "id": "ychlgczm",
-          "corpus": "cantohok",
-          "line": "ifzi0b4q"
-        }
-      ]
+      "word": "series"
     },
     {
       "id": "abass1gx",
-      "word": "succession",
-      "meaning": "a string of things one after another",
-      "note": "goes before the noun, often with events or problems",
-      "exampleSentences": []
+      "word": "succession"
     }
   ],
   "traditional": "一連串",
   "jyutping": "jat1 lin4 cyun3",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes before the noun, often with events or problems",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "vpiug8ye",
+      "corpus": "cantohok",
+      "line": "vpiug8ye"
+    },
+    {
+      "id": "zdnfawyv",
+      "corpus": "cantohok",
+      "line": "ob4jaub4"
+    },
+    {
+      "id": "ychlgczm",
+      "corpus": "cantohok",
+      "line": "ifzi0b4q"
+    }
+  ]
 }

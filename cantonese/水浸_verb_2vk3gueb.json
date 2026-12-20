@@ -1,49 +1,46 @@
 {
   "id": "2vk3gueb",
   "partOfSpeech": "verb",
+  "meaning": "to flood, be flooded with water",
   "english": [
     {
       "id": "l22rojff",
-      "word": "flood",
-      "meaning": "to flood, be flooded with water",
-      "note": "eg. 落大雨水浸 lok6 daai6 jyu5 seoi2 zam3 \"flooding because of heavy rain\"",
-      "exampleSentences": [
-        {
-          "id": "wk2vnwjr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699193"
-        },
-        {
-          "id": "jku3nf9t",
-          "corpus": "cantohok",
-          "line": "c00qtgnl"
-        },
-        {
-          "id": "cas0uwjq",
-          "corpus": "hambaanglaang",
-          "line": "00251p#0011"
-        },
-        {
-          "id": "emmqh5ax",
-          "corpus": "cantohok",
-          "line": "c0j25fo2"
-        },
-        {
-          "id": "s319c91i",
-          "corpus": "cantohok",
-          "line": "9exqa4gp"
-        }
-      ]
+      "word": "flood"
     },
     {
       "id": "avt110ji",
-      "word": "be flooded",
-      "meaning": "to flood, be flooded with water",
-      "note": "eg. 落大雨水浸 lok6 daai6 jyu5 seoi2 zam3 \"flooding because of heavy rain\"",
-      "exampleSentences": []
+      "word": "be flooded"
     }
   ],
   "traditional": "水浸",
   "jyutping": "seoi2 zam3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 落大雨水浸 lok6 daai6 jyu5 seoi2 zam3 \"flooding because of heavy rain\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "wk2vnwjr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699193"
+    },
+    {
+      "id": "jku3nf9t",
+      "corpus": "cantohok",
+      "line": "c00qtgnl"
+    },
+    {
+      "id": "cas0uwjq",
+      "corpus": "hambaanglaang",
+      "line": "00251p#0011"
+    },
+    {
+      "id": "emmqh5ax",
+      "corpus": "cantohok",
+      "line": "c0j25fo2"
+    },
+    {
+      "id": "s319c91i",
+      "corpus": "cantohok",
+      "line": "9exqa4gp"
+    }
+  ]
 }

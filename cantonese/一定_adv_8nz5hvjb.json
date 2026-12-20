@@ -1,86 +1,73 @@
 {
   "id": "8nz5hvjb",
   "partOfSpeech": "adv",
+  "meaning": "for sure, without doubt",
   "english": [
     {
       "id": "rf89rh6p",
-      "word": "certainly",
-      "meaning": "for sure, without doubt",
-      "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
-      "exampleSentences": [
-        {
-          "id": "8qbr1ie4",
-          "corpus": "cantohok",
-          "line": "8qbr1ie4"
-        }
-      ]
+      "word": "certainly"
     },
     {
       "id": "k15qd65z",
-      "word": "definitely",
-      "meaning": "for sure, without doubt",
-      "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
-      "exampleSentences": [
-        {
-          "id": "n2voks2c",
-          "corpus": "cantohok",
-          "line": "y7fj8n79"
-        },
-        {
-          "id": "kzb61ohf",
-          "corpus": "hambaanglaang",
-          "line": "00206#0045"
-        },
-        {
-          "id": "drruf1ef",
-          "corpus": "hambaanglaang",
-          "line": "00155p#0006"
-        },
-        {
-          "id": "2ufvf29a",
-          "corpus": "hambaanglaang",
-          "line": "00167p#0049"
-        },
-        {
-          "id": "iubiw3k7",
-          "corpus": "cantohok",
-          "line": "ez8jqbfn"
-        },
-        {
-          "id": "h50j0ins",
-          "corpus": "hambaanglaang",
-          "line": "00024#0012"
-        },
-        {
-          "id": "rzztvesm",
-          "corpus": "cantohok",
-          "line": "pwfmehkl"
-        }
-      ]
+      "word": "definitely"
     },
     {
       "id": "6s4c59uk",
-      "word": "surely",
-      "meaning": "for sure, without doubt",
-      "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
-      "exampleSentences": []
+      "word": "surely"
     },
     {
       "id": "00f9xtij",
-      "word": "necessarily",
-      "meaning": "for sure, without doubt",
-      "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
-      "exampleSentences": []
+      "word": "necessarily"
     },
     {
       "id": "7nuv9kiw",
-      "word": "undoubtedly",
-      "meaning": "for sure, without doubt",
-      "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
-      "exampleSentences": []
+      "word": "undoubtedly"
     }
   ],
   "traditional": "一定",
   "jyutping": "jat1 ding6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 我一定去 ngo5 jat1 ding6 heoi3 \"I'll definitely go\". \"Not necessarily\" is [唔一定 m4 jat1 ding6](fm1ilzlw).",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "8qbr1ie4",
+      "corpus": "cantohok",
+      "line": "8qbr1ie4"
+    },
+    {
+      "id": "n2voks2c",
+      "corpus": "cantohok",
+      "line": "y7fj8n79"
+    },
+    {
+      "id": "kzb61ohf",
+      "corpus": "hambaanglaang",
+      "line": "00206#0045"
+    },
+    {
+      "id": "drruf1ef",
+      "corpus": "hambaanglaang",
+      "line": "00155p#0006"
+    },
+    {
+      "id": "2ufvf29a",
+      "corpus": "hambaanglaang",
+      "line": "00167p#0049"
+    },
+    {
+      "id": "iubiw3k7",
+      "corpus": "cantohok",
+      "line": "ez8jqbfn"
+    },
+    {
+      "id": "h50j0ins",
+      "corpus": "hambaanglaang",
+      "line": "00024#0012"
+    },
+    {
+      "id": "rzztvesm",
+      "corpus": "cantohok",
+      "line": "pwfmehkl"
+    }
+  ]
 }

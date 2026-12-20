@@ -1,28 +1,28 @@
 {
   "id": "rwxlozg3",
   "partOfSpeech": "prep",
+  "meaning": "named after someone or something",
   "english": [
     {
       "id": "vnnjdy5u",
-      "word": "after",
-      "meaning": "named after someone or something",
-      "register": "written",
-      "note": "written and formal. The name goes between 以 and 命名: 以李家誠命名 ji5 lei5 gaa1 sing4 ming6 ming4 \"named after Li Ka Shing\"",
-      "exampleSentences": [
-        {
-          "id": "jsq666xq",
-          "corpus": "cantohok",
-          "line": "jsq666xq"
-        },
-        {
-          "id": "1ovmvltk",
-          "corpus": "hambaanglaang",
-          "line": "00208#0012"
-        }
-      ]
+      "word": "after"
     }
   ],
   "traditional": "以…命名",
   "jyutping": "ji5 … ming6 ming4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "register": "written",
+  "note": "written and formal. The name goes between 以 and 命名: 以李家誠命名 ji5 lei5 gaa1 sing4 ming6 ming4 \"named after Li Ka Shing\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "jsq666xq",
+      "corpus": "cantohok",
+      "line": "jsq666xq"
+    },
+    {
+      "id": "1ovmvltk",
+      "corpus": "hambaanglaang",
+      "line": "00208#0012"
+    }
+  ]
 }

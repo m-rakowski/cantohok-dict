@@ -144,9 +144,8 @@ function pruneNoteLinks(
   const counts = new Map<string, number>()
   for (const { path, page } of pages) {
     let text = readFileSync(join(root, path), 'utf8')
-    for (const entry of page.english) {
-      if (entry.note === undefined) continue
-      const note = rewriteNoteLinks(entry.note, link => {
+    if (page.note !== undefined) {
+      const note = rewriteNoteLinks(page.note, link => {
         if (!removedPageIds.has(link.pageId)) return link.pageId
         // Never onto the note's own page: a merge's replacing page may be the one that linked the removed one.
         const opens =
@@ -155,7 +154,7 @@ function pruneNoteLinks(
         counts.set(key, (counts.get(key) ?? 0) + 1)
         return opens
       })
-      if (note !== entry.note) text = text.replace(JSON.stringify(entry.note), JSON.stringify(note))
+      if (note !== page.note) text = text.replace(JSON.stringify(page.note), JSON.stringify(note))
     }
     if (text === readFileSync(join(root, path), 'utf8')) continue
     beforeWrite(path)

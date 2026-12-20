@@ -1,74 +1,71 @@
 {
   "id": "32nh589d",
   "partOfSpeech": "noun",
+  "meaning": "formal meeting or conference",
   "english": [
     {
       "id": "a0c6oz5n",
-      "word": "conference",
-      "meaning": "formal meeting or conference",
-      "note": "counted with [個 go3](me4zcwcy). To say \"have a meeting\", use [開會 hoi1 wui2](rdc646u1)",
-      "exampleSentences": [
-        {
-          "id": "gyghtd6c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38913410"
-        },
-        {
-          "id": "gcwvep8j",
-          "corpus": "cantohok",
-          "line": "fhuzgmrr"
-        },
-        {
-          "id": "3hk0wed8",
-          "corpus": "tatoeba",
-          "line": "12107596"
-        },
-        {
-          "id": "yjsby1yh",
-          "corpus": "tatoeba",
-          "line": "12065346"
-        },
-        {
-          "id": "rd008idc",
-          "corpus": "cantohok",
-          "line": "lc3l91b3"
-        },
-        {
-          "id": "96jh1v9c",
-          "corpus": "cantohok",
-          "line": "9wzl1ia5"
-        },
-        {
-          "id": "ow4chroz",
-          "corpus": "cantohok",
-          "line": "4u1xwtl0"
-        },
-        {
-          "id": "gkna5ykr",
-          "corpus": "cantohok",
-          "line": "yfvbl3ol"
-        },
-        {
-          "id": "2cd6d8ez",
-          "corpus": "cantohok",
-          "line": "i569g55m"
-        },
-        {
-          "id": "yrz5m6q3",
-          "corpus": "cantohok",
-          "line": "yrz5m6q3"
-        }
-      ]
+      "word": "conference"
     },
     {
       "id": "v3h9hkkg",
-      "word": "formal discussion",
-      "meaning": "formal meeting or conference",
-      "note": "counted with [個 go3](me4zcwcy). To say \"have a meeting\", use [開會 hoi1 wui2](rdc646u1)",
-      "exampleSentences": []
+      "word": "formal discussion"
     }
   ],
   "traditional": "會議",
   "jyutping": "wui6 ji5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). To say \"have a meeting\", use [開會 hoi1 wui2](rdc646u1)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gyghtd6c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38913410"
+    },
+    {
+      "id": "gcwvep8j",
+      "corpus": "cantohok",
+      "line": "fhuzgmrr"
+    },
+    {
+      "id": "3hk0wed8",
+      "corpus": "tatoeba",
+      "line": "12107596"
+    },
+    {
+      "id": "yjsby1yh",
+      "corpus": "tatoeba",
+      "line": "12065346"
+    },
+    {
+      "id": "rd008idc",
+      "corpus": "cantohok",
+      "line": "lc3l91b3"
+    },
+    {
+      "id": "96jh1v9c",
+      "corpus": "cantohok",
+      "line": "9wzl1ia5"
+    },
+    {
+      "id": "ow4chroz",
+      "corpus": "cantohok",
+      "line": "4u1xwtl0"
+    },
+    {
+      "id": "gkna5ykr",
+      "corpus": "cantohok",
+      "line": "yfvbl3ol"
+    },
+    {
+      "id": "2cd6d8ez",
+      "corpus": "cantohok",
+      "line": "i569g55m"
+    },
+    {
+      "id": "yrz5m6q3",
+      "corpus": "cantohok",
+      "line": "yrz5m6q3"
+    }
+  ]
 }

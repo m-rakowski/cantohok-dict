@@ -1,59 +1,56 @@
 {
   "id": "jebh0oft",
   "partOfSpeech": "verb",
+  "meaning": "to indicate, show (signs, evidence or a screen)",
   "english": [
     {
       "id": "k0pwunjp",
-      "word": "indicate",
-      "meaning": "to indicate, show (signs, evidence or a screen)",
-      "note": "Careful: for showing someone a thing, use [畀…睇 bei2 … tai2](ntf4qjig)",
-      "exampleSentences": [
-        {
-          "id": "c7vsc8kk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886233"
-        },
-        {
-          "id": "sd730d3s",
-          "corpus": "cantohok",
-          "line": "sd730d3s"
-        },
-        {
-          "id": "k0sv3mld",
-          "corpus": "cantohok",
-          "line": "n5sr8dpa"
-        },
-        {
-          "id": "5n610wwm",
-          "corpus": "cantohok",
-          "line": "9yfglzyz"
-        },
-        {
-          "id": "mrx7nhif",
-          "corpus": "cantohok",
-          "line": "mg4bf2uh"
-        },
-        {
-          "id": "o99hpm0q",
-          "corpus": "cantohok",
-          "line": "smhs7748"
-        },
-        {
-          "id": "5yammapd",
-          "corpus": "cantohok",
-          "line": "gxb2gcak"
-        }
-      ]
+      "word": "indicate"
     },
     {
       "id": "mc2d2039",
-      "word": "show",
-      "meaning": "to indicate, show (signs, evidence or a screen)",
-      "note": "Careful: for showing someone a thing, use [畀…睇 bei2 … tai2](ntf4qjig)",
-      "exampleSentences": []
+      "word": "show"
     }
   ],
   "traditional": "顯示",
   "jyutping": "hin2 si6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for showing someone a thing, use [畀…睇 bei2 … tai2](ntf4qjig)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "c7vsc8kk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886233"
+    },
+    {
+      "id": "sd730d3s",
+      "corpus": "cantohok",
+      "line": "sd730d3s"
+    },
+    {
+      "id": "k0sv3mld",
+      "corpus": "cantohok",
+      "line": "n5sr8dpa"
+    },
+    {
+      "id": "5n610wwm",
+      "corpus": "cantohok",
+      "line": "9yfglzyz"
+    },
+    {
+      "id": "mrx7nhif",
+      "corpus": "cantohok",
+      "line": "mg4bf2uh"
+    },
+    {
+      "id": "o99hpm0q",
+      "corpus": "cantohok",
+      "line": "smhs7748"
+    },
+    {
+      "id": "5yammapd",
+      "corpus": "cantohok",
+      "line": "gxb2gcak"
+    }
+  ]
 }

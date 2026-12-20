@@ -1,42 +1,42 @@
 {
   "id": "wi1gttu9",
   "partOfSpeech": "det",
+  "meaning": "such (a), so … before a noun",
   "english": [
     {
       "id": "zfo3rtih",
-      "word": "such",
-      "meaning": "such (a), so … before a noun",
-      "note": "the describing word goes in the gap, and the noun comes after 嘅 ge3",
-      "exampleSentences": [
-        {
-          "id": "xyjnu0qu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209011"
-        },
-        {
-          "id": "fbul67xe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39258351"
-        },
-        {
-          "id": "pgaychbk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948826"
-        },
-        {
-          "id": "jpl0kn45",
-          "corpus": "cantohok",
-          "line": "jpl0kn45"
-        },
-        {
-          "id": "ebgkt3ec",
-          "corpus": "cantohok",
-          "line": "f3nkmblv"
-        }
-      ]
+      "word": "such"
     }
   ],
   "traditional": "咁…嘅",
   "jyutping": "gam2 … ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the describing word goes in the gap, and the noun comes after 嘅 ge3",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "xyjnu0qu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209011"
+    },
+    {
+      "id": "fbul67xe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39258351"
+    },
+    {
+      "id": "pgaychbk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948826"
+    },
+    {
+      "id": "jpl0kn45",
+      "corpus": "cantohok",
+      "line": "jpl0kn45"
+    },
+    {
+      "id": "ebgkt3ec",
+      "corpus": "cantohok",
+      "line": "f3nkmblv"
+    }
+  ]
 }

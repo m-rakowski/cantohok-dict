@@ -1,83 +1,75 @@
 {
   "id": "d12imcih",
   "partOfSpeech": "adv",
+  "meaning": "not often, hardly ever",
   "english": [
     {
       "id": "3frz21jd",
-      "word": "hardly",
-      "meaning": "not often, hardly ever",
-      "note": "goes before the verb, with no extra 唔: 我好少食肉 ngo5 hou2 siu2 sik6 juk6 \"I rarely eat meat\"",
-      "exampleSentences": [
-        {
-          "id": "1n337qq0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085856"
-        },
-        {
-          "id": "1ocasdon",
-          "corpus": "cantohok",
-          "line": "1ocasdon"
-        }
-      ]
+      "word": "hardly"
     },
     {
       "id": "y9i700bx",
-      "word": "rarely",
-      "meaning": "not often, hardly ever",
-      "note": "goes before the verb, with no extra 唔: 我好少食肉 ngo5 hou2 siu2 sik6 juk6 \"I rarely eat meat\"",
-      "exampleSentences": [
-        {
-          "id": "2t9xwcmk",
-          "corpus": "tatoeba",
-          "line": "5795773"
-        },
-        {
-          "id": "h0m5y95m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39129461"
-        },
-        {
-          "id": "dw0lc3cd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396500"
-        },
-        {
-          "id": "o7hif898",
-          "corpus": "cantohok",
-          "line": "o7hif898"
-        },
-        {
-          "id": "43muujq2",
-          "corpus": "hambaanglaang",
-          "line": "00024#0001"
-        },
-        {
-          "id": "7gxev1di",
-          "corpus": "tatoeba",
-          "line": "428638"
-        },
-        {
-          "id": "6jg5w9lg",
-          "corpus": "tatoeba",
-          "line": "5794996"
-        }
-      ]
+      "word": "rarely"
     },
     {
       "id": "cv8vffwy",
-      "word": "seldom",
-      "meaning": "not often, hardly ever",
-      "note": "goes before the verb, with no extra 唔: 我好少食肉 ngo5 hou2 siu2 sik6 juk6 \"I rarely eat meat\"",
-      "exampleSentences": [
-        {
-          "id": "z32a798a",
-          "corpus": "tatoeba",
-          "line": "3463030"
-        }
-      ]
+      "word": "seldom"
     }
   ],
   "traditional": "好少",
   "jyutping": "hou2 siu2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, with no extra 唔: 我好少食肉 ngo5 hou2 siu2 sik6 juk6 \"I rarely eat meat\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "1n337qq0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085856"
+    },
+    {
+      "id": "1ocasdon",
+      "corpus": "cantohok",
+      "line": "1ocasdon"
+    },
+    {
+      "id": "2t9xwcmk",
+      "corpus": "tatoeba",
+      "line": "5795773"
+    },
+    {
+      "id": "h0m5y95m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39129461"
+    },
+    {
+      "id": "dw0lc3cd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396500"
+    },
+    {
+      "id": "o7hif898",
+      "corpus": "cantohok",
+      "line": "o7hif898"
+    },
+    {
+      "id": "43muujq2",
+      "corpus": "hambaanglaang",
+      "line": "00024#0001"
+    },
+    {
+      "id": "7gxev1di",
+      "corpus": "tatoeba",
+      "line": "428638"
+    },
+    {
+      "id": "6jg5w9lg",
+      "corpus": "tatoeba",
+      "line": "5794996"
+    },
+    {
+      "id": "z32a798a",
+      "corpus": "tatoeba",
+      "line": "3463030"
+    }
+  ]
 }

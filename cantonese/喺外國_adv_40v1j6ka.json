@@ -1,50 +1,46 @@
 {
   "id": "40v1j6ka",
   "partOfSpeech": "adv",
+  "meaning": "in a foreign country",
   "english": [
     {
       "id": "kfqa9mne",
-      "word": "abroad",
-      "meaning": "in a foreign country",
-      "note": "goes before the verb: 我喺外國讀書 ngo5 hai2 ngoi6 gwok3 duk6 syu1 \"I study abroad\"",
-      "exampleSentences": [
-        {
-          "id": "8fprb0sf",
-          "corpus": "tatoeba",
-          "line": "410815"
-        },
-        {
-          "id": "si6ama1f",
-          "corpus": "cantohok",
-          "line": "5u4vgs0x"
-        },
-        {
-          "id": "3xlr5c03",
-          "corpus": "cantohok",
-          "line": "3xlr5c03"
-        },
-        {
-          "id": "epyuqtbk",
-          "corpus": "tatoeba",
-          "line": "5733462"
-        }
-      ]
+      "word": "abroad"
     },
     {
       "id": "swwhw1o9",
-      "word": "overseas",
-      "meaning": "in a foreign country",
-      "note": "goes before the verb: 我喺外國讀書 ngo5 hai2 ngoi6 gwok3 duk6 syu1 \"I study abroad\"",
-      "exampleSentences": [
-        {
-          "id": "n3dxkmkg",
-          "corpus": "cantohok",
-          "line": "n3dxkmkg"
-        }
-      ]
+      "word": "overseas"
     }
   ],
   "traditional": "喺外國",
   "jyutping": "hai2 ngoi6 gwok3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb: 我喺外國讀書 ngo5 hai2 ngoi6 gwok3 duk6 syu1 \"I study abroad\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "8fprb0sf",
+      "corpus": "tatoeba",
+      "line": "410815"
+    },
+    {
+      "id": "si6ama1f",
+      "corpus": "cantohok",
+      "line": "5u4vgs0x"
+    },
+    {
+      "id": "3xlr5c03",
+      "corpus": "cantohok",
+      "line": "3xlr5c03"
+    },
+    {
+      "id": "epyuqtbk",
+      "corpus": "tatoeba",
+      "line": "5733462"
+    },
+    {
+      "id": "n3dxkmkg",
+      "corpus": "cantohok",
+      "line": "n3dxkmkg"
+    }
+  ]
 }

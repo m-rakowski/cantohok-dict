@@ -1,83 +1,75 @@
 {
   "id": "92d9lkc6",
   "partOfSpeech": "verb",
+  "meaning": "to draw or paint a picture",
   "english": [
     {
       "id": "6ihyiafy",
-      "word": "depict",
-      "meaning": "to draw or paint a picture",
-      "note": "as a verb usually said waak6, as in 畫畫 waak6 waa2 \"draw a picture\"; waa2 on its own is mostly the noun \"picture\". Careful: to paint a wall is 油 jau4",
-      "exampleSentences": [
-        {
-          "id": "52lpipv3",
-          "corpus": "cantohok",
-          "line": "52lpipv3"
-        }
-      ]
+      "word": "depict"
     },
     {
       "id": "tzg880n4",
-      "word": "draw",
-      "meaning": "to draw or paint a picture",
-      "note": "as a verb usually said waak6, as in 畫畫 waak6 waa2 \"draw a picture\"; waa2 on its own is mostly the noun \"picture\". Careful: to paint a wall is 油 jau4",
-      "exampleSentences": [
-        {
-          "id": "ewseymno",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37563427"
-        },
-        {
-          "id": "kyu9kure",
-          "corpus": "cantohok",
-          "line": "kyu9kure"
-        },
-        {
-          "id": "yqe2suoo",
-          "corpus": "cantohok",
-          "line": "08yaozw0"
-        },
-        {
-          "id": "hoqyxgyv",
-          "corpus": "cantohok",
-          "line": "4otwwprh"
-        },
-        {
-          "id": "brob7kbz",
-          "corpus": "cantohok",
-          "line": "jvsotrht"
-        },
-        {
-          "id": "439at5pp",
-          "corpus": "cantohok",
-          "line": "muqdl3ml"
-        }
-      ]
+      "word": "draw"
     },
     {
       "id": "starrzqo",
-      "word": "paint",
-      "meaning": "to draw or paint a picture",
-      "note": "as a verb usually said waak6, as in 畫畫 waak6 waa2 \"draw a picture\"; waa2 on its own is mostly the noun \"picture\". Careful: to paint a wall is 油 jau4",
-      "exampleSentences": [
-        {
-          "id": "abmauyxu",
-          "corpus": "cantohok",
-          "line": "abmauyxu"
-        },
-        {
-          "id": "yesb3mia",
-          "corpus": "cantohok",
-          "line": "9iwp8ob1"
-        },
-        {
-          "id": "tju6sodt",
-          "corpus": "cantohok",
-          "line": "a9252mhd"
-        }
-      ]
+      "word": "paint"
     }
   ],
   "traditional": "畫",
   "jyutping": "waa2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "as a verb usually said waak6, as in 畫畫 waak6 waa2 \"draw a picture\"; waa2 on its own is mostly the noun \"picture\". Careful: to paint a wall is 油 jau4",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "52lpipv3",
+      "corpus": "cantohok",
+      "line": "52lpipv3"
+    },
+    {
+      "id": "ewseymno",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37563427"
+    },
+    {
+      "id": "kyu9kure",
+      "corpus": "cantohok",
+      "line": "kyu9kure"
+    },
+    {
+      "id": "yqe2suoo",
+      "corpus": "cantohok",
+      "line": "08yaozw0"
+    },
+    {
+      "id": "hoqyxgyv",
+      "corpus": "cantohok",
+      "line": "4otwwprh"
+    },
+    {
+      "id": "brob7kbz",
+      "corpus": "cantohok",
+      "line": "jvsotrht"
+    },
+    {
+      "id": "439at5pp",
+      "corpus": "cantohok",
+      "line": "muqdl3ml"
+    },
+    {
+      "id": "abmauyxu",
+      "corpus": "cantohok",
+      "line": "abmauyxu"
+    },
+    {
+      "id": "yesb3mia",
+      "corpus": "cantohok",
+      "line": "9iwp8ob1"
+    },
+    {
+      "id": "tju6sodt",
+      "corpus": "cantohok",
+      "line": "a9252mhd"
+    }
+  ]
 }

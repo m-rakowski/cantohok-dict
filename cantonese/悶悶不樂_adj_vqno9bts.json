@@ -1,48 +1,40 @@
 {
   "id": "vqno9bts",
   "partOfSpeech": "adj",
+  "meaning": "down and unhappy (a person's mood)",
   "english": [
     {
       "id": "56feghgk",
-      "word": "gloomy",
-      "meaning": "down and unhappy (a person's mood)",
-      "note": "describes a person, not dark weather or a dim room. A plainer everyday word is [唔開心 m4 hoi1 sam1](l0w6e7bn)",
-      "exampleSentences": [
-        {
-          "id": "uqo8tvb9",
-          "corpus": "cantohok",
-          "line": "uqo8tvb9"
-        }
-      ]
+      "word": "gloomy"
     },
     {
       "id": "lqw4gydr",
-      "word": "melancholy",
-      "meaning": "down and unhappy (a person's mood)",
-      "note": "describes a person, not dark weather or a dim room. A plainer everyday word is [唔開心 m4 hoi1 sam1](l0w6e7bn)",
-      "exampleSentences": [
-        {
-          "id": "oryeo0fk",
-          "corpus": "cantohok",
-          "line": "oryeo0fk"
-        }
-      ]
+      "word": "melancholy"
     },
     {
       "id": "o7kv4jfd",
-      "word": "glum",
-      "meaning": "down and unhappy (a person's mood)",
-      "note": "describes a person, not dark weather or a dim room. A plainer everyday word is [唔開心 m4 hoi1 sam1](l0w6e7bn)",
-      "exampleSentences": [
-        {
-          "id": "qsl8m46p",
-          "corpus": "cantohok",
-          "line": "qsl8m46p"
-        }
-      ]
+      "word": "glum"
     }
   ],
   "traditional": "悶悶不樂",
   "jyutping": "mun6 mun6 bat1 lok6",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "describes a person, not dark weather or a dim room. A plainer everyday word is [唔開心 m4 hoi1 sam1](l0w6e7bn)",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "uqo8tvb9",
+      "corpus": "cantohok",
+      "line": "uqo8tvb9"
+    },
+    {
+      "id": "oryeo0fk",
+      "corpus": "cantohok",
+      "line": "oryeo0fk"
+    },
+    {
+      "id": "qsl8m46p",
+      "corpus": "cantohok",
+      "line": "qsl8m46p"
+    }
+  ]
 }

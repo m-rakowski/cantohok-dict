@@ -1,45 +1,41 @@
 {
   "id": "agv5bjlk",
   "partOfSpeech": "adv",
+  "meaning": "only just, with difficulty",
   "english": [
     {
       "id": "vmqjgpaj",
-      "word": "barely",
-      "meaning": "only just, with difficulty",
-      "note": "goes before the verb: 勉強合格 min5 koeng5 hap6 gaak3 \"barely pass\". Careful: for \"narrowly\" in the sense of almost but not quite, use [差啲 caa1 di1](zh83z4n1)",
-      "exampleSentences": [
-        {
-          "id": "s0eqapg6",
-          "corpus": "cantohok",
-          "line": "s0eqapg6"
-        },
-        {
-          "id": "gljr6mez",
-          "corpus": "tatoeba",
-          "line": "426743"
-        },
-        {
-          "id": "f5lrxgqr",
-          "corpus": "cantohok",
-          "line": "f5lrxgqr"
-        }
-      ]
+      "word": "barely"
     },
     {
       "id": "vzsxkt9e",
-      "word": "narrowly",
-      "meaning": "only just, with difficulty",
-      "note": "goes before the verb: 勉強合格 min5 koeng5 hap6 gaak3 \"barely pass\". Careful: for \"narrowly\" in the sense of almost but not quite, use [差啲 caa1 di1](zh83z4n1)",
-      "exampleSentences": [
-        {
-          "id": "rhi4ypej",
-          "corpus": "cantohok",
-          "line": "rhi4ypej"
-        }
-      ]
+      "word": "narrowly"
     }
   ],
   "traditional": "勉強",
   "jyutping": "min5 koeng5",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 勉強合格 min5 koeng5 hap6 gaak3 \"barely pass\". Careful: for \"narrowly\" in the sense of almost but not quite, use [差啲 caa1 di1](zh83z4n1)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "s0eqapg6",
+      "corpus": "cantohok",
+      "line": "s0eqapg6"
+    },
+    {
+      "id": "gljr6mez",
+      "corpus": "tatoeba",
+      "line": "426743"
+    },
+    {
+      "id": "f5lrxgqr",
+      "corpus": "cantohok",
+      "line": "f5lrxgqr"
+    },
+    {
+      "id": "rhi4ypej",
+      "corpus": "cantohok",
+      "line": "rhi4ypej"
+    }
+  ]
 }

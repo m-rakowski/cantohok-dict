@@ -1,22 +1,22 @@
 {
   "id": "3jaovg1f",
   "partOfSpeech": "adv",
+  "meaning": "excessively, more than is good",
   "english": [
     {
       "id": "msymwemv",
-      "word": "too",
-      "meaning": "excessively, more than is good",
-      "note": "goes after the adjective, unlike [太 taai3](m7ysm57g), which goes before it",
-      "exampleSentences": [
-        {
-          "id": "mtxkgbdn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141309"
-        }
-      ]
+      "word": "too"
     }
   ],
   "traditional": "過頭",
   "jyutping": "gwo3 tau4",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes after the adjective, unlike [太 taai3](m7ysm57g), which goes before it",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "mtxkgbdn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141309"
+    }
+  ]
 }

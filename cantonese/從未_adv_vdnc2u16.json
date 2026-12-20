@@ -1,28 +1,28 @@
 {
   "id": "vdnc2u16",
   "partOfSpeech": "adv",
+  "meaning": "never before, not once up to now",
   "english": [
     {
       "id": "p7h1k6fc",
-      "word": "never",
-      "meaning": "never before, not once up to now",
-      "register": "written",
-      "note": "written and formal, goes before the verb. In speech, usually [未 mei6](bp8wl3to), with 過 gwo3 after the verb",
-      "exampleSentences": [
-        {
-          "id": "dutywc18",
-          "corpus": "cantohok",
-          "line": "dutywc18"
-        },
-        {
-          "id": "ald8xrhq",
-          "corpus": "cantohok",
-          "line": "w4drm7pn"
-        }
-      ]
+      "word": "never"
     }
   ],
   "traditional": "從未",
   "jyutping": "cung4 mei6",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "written and formal, goes before the verb. In speech, usually [未 mei6](bp8wl3to), with 過 gwo3 after the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "dutywc18",
+      "corpus": "cantohok",
+      "line": "dutywc18"
+    },
+    {
+      "id": "ald8xrhq",
+      "corpus": "cantohok",
+      "line": "w4drm7pn"
+    }
+  ]
 }

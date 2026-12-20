@@ -1,32 +1,32 @@
 {
   "id": "tbnwpgwt",
   "partOfSpeech": "noun",
+  "meaning": "the time 5:30",
   "english": [
     {
       "id": "apmq4x5y",
-      "word": "half past five",
-      "meaning": "the time 5:30",
-      "note": "the \"half\" comes after the hour, literally \"five o'clock, half\"",
-      "exampleSentences": [
-        {
-          "id": "ivdshh65",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916539"
-        },
-        {
-          "id": "u4vf0ihy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042494"
-        },
-        {
-          "id": "lebylloo",
-          "corpus": "hkcancor",
-          "line": "07f9ce470487db84"
-        }
-      ]
+      "word": "half past five"
     }
   ],
   "traditional": "五點半",
   "jyutping": "ng5 dim2 bun3",
-  "cantonesePartOfSpeech": "time word"
+  "note": "the \"half\" comes after the hour, literally \"five o'clock, half\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "ivdshh65",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916539"
+    },
+    {
+      "id": "u4vf0ihy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042494"
+    },
+    {
+      "id": "lebylloo",
+      "corpus": "hkcancor",
+      "line": "07f9ce470487db84"
+    }
+  ]
 }

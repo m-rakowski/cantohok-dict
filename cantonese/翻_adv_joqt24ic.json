@@ -1,37 +1,37 @@
 {
   "id": "joqt24ic",
   "partOfSpeech": "adv",
+  "meaning": "back or over, after a verb",
   "english": [
     {
       "id": "sqf71cxb",
-      "word": "back",
-      "meaning": "back or over, after a verb",
-      "note": "goes right after the verb. Also often written [返 faan1](oqgwuu4s).",
-      "exampleSentences": [
-        {
-          "id": "vpnv53lh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924268"
-        },
-        {
-          "id": "h7zoonm5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31372286"
-        },
-        {
-          "id": "20kp2crd",
-          "corpus": "cantohok",
-          "line": "a7bwgbia"
-        },
-        {
-          "id": "jdd2c7w0",
-          "corpus": "cantohok",
-          "line": "ygcu7z75"
-        }
-      ]
+      "word": "back"
     }
   ],
   "traditional": "翻",
   "jyutping": "faan1",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes right after the verb. Also often written [返 faan1](oqgwuu4s).",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "vpnv53lh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924268"
+    },
+    {
+      "id": "h7zoonm5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31372286"
+    },
+    {
+      "id": "20kp2crd",
+      "corpus": "cantohok",
+      "line": "a7bwgbia"
+    },
+    {
+      "id": "jdd2c7w0",
+      "corpus": "cantohok",
+      "line": "ygcu7z75"
+    }
+  ]
 }

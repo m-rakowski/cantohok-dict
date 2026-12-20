@@ -1,58 +1,50 @@
 {
   "id": "p3ys89v6",
   "partOfSpeech": "adj",
+  "meaning": "not good enough, not working",
   "english": [
     {
       "id": "2t1js72a",
-      "word": "inadequate",
-      "meaning": "not good enough, not working",
-      "note": "casual, spoken. The opposite is 掂 dim6",
-      "exampleSentences": [
-        {
-          "id": "jfk6rog0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126363"
-        }
-      ]
+      "word": "inadequate"
     },
     {
       "id": "eu7wnzw8",
-      "word": "ineffective",
-      "meaning": "not good enough, not working",
-      "note": "casual, spoken. The opposite is 掂 dim6",
-      "exampleSentences": [
-        {
-          "id": "rv9g9nw9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37113333"
-        },
-        {
-          "id": "v25yv9qk",
-          "corpus": "cantohok",
-          "line": "v25yv9qk"
-        }
-      ]
+      "word": "ineffective"
     },
     {
       "id": "ahirea41",
-      "word": "unsatisfactory",
-      "meaning": "not good enough, not working",
-      "note": "casual, spoken. The opposite is 掂 dim6",
-      "exampleSentences": [
-        {
-          "id": "sa694e3p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173136"
-        },
-        {
-          "id": "l6nazny8",
-          "corpus": "cantohok",
-          "line": "l6nazny8"
-        }
-      ]
+      "word": "unsatisfactory"
     }
   ],
   "traditional": "唔掂",
   "jyutping": "m4 dim6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "casual, spoken. The opposite is 掂 dim6",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "jfk6rog0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126363"
+    },
+    {
+      "id": "rv9g9nw9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37113333"
+    },
+    {
+      "id": "v25yv9qk",
+      "corpus": "cantohok",
+      "line": "v25yv9qk"
+    },
+    {
+      "id": "sa694e3p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173136"
+    },
+    {
+      "id": "l6nazny8",
+      "corpus": "cantohok",
+      "line": "l6nazny8"
+    }
+  ]
 }

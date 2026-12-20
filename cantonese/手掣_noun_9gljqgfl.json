@@ -1,26 +1,26 @@
 {
   "id": "9gljqgfl",
   "partOfSpeech": "noun",
+  "meaning": "hand-held game controller",
   "english": [
     {
       "id": "18p83ck3",
-      "word": "controller",
-      "meaning": "hand-held game controller",
-      "exampleSentences": [
-        {
-          "id": "tr2kygit",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40808929"
-        },
-        {
-          "id": "me8cu4z5",
-          "corpus": "hkcancor",
-          "line": "107d13b7ec34c925"
-        }
-      ]
+      "word": "controller"
     }
   ],
   "traditional": "手掣",
   "jyutping": "sau2 zai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tr2kygit",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40808929"
+    },
+    {
+      "id": "me8cu4z5",
+      "corpus": "hkcancor",
+      "line": "107d13b7ec34c925"
+    }
+  ]
 }

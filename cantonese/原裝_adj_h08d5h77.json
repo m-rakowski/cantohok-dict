@@ -1,26 +1,26 @@
 {
   "id": "h08d5h77",
   "partOfSpeech": "adj",
+  "meaning": "original from the maker, not a copy",
   "english": [
     {
       "id": "gf7e0vcl",
-      "word": "genuine",
-      "meaning": "original from the maker, not a copy",
-      "exampleSentences": [
-        {
-          "id": "h38sx7kl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33344818"
-        },
-        {
-          "id": "us9igpf4",
-          "corpus": "hkcancor",
-          "line": "52b1ce8259811f8a"
-        }
-      ]
+      "word": "genuine"
     }
   ],
   "traditional": "原裝",
   "jyutping": "jyun4 zong1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "h38sx7kl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33344818"
+    },
+    {
+      "id": "us9igpf4",
+      "corpus": "hkcancor",
+      "line": "52b1ce8259811f8a"
+    }
+  ]
 }

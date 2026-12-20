@@ -1,32 +1,32 @@
 {
   "id": "9a5b9zby",
   "partOfSpeech": "verb",
+  "meaning": "to chase someone for money owed",
   "english": [
     {
       "id": "zrmmq8r9",
-      "word": "demand payment",
-      "meaning": "to chase someone for money owed",
-      "note": "spoken word, for collecting a debt or overdue payment",
-      "exampleSentences": [
-        {
-          "id": "ornivsp9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272436"
-        },
-        {
-          "id": "awh951zb",
-          "corpus": "cantohok",
-          "line": "awh951zb"
-        },
-        {
-          "id": "ztoww1zb",
-          "corpus": "cantohok",
-          "line": "6sr8pr11"
-        }
-      ]
+      "word": "demand payment"
     }
   ],
   "traditional": "追數",
   "jyutping": "zeoi1 sou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "spoken word, for collecting a debt or overdue payment",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ornivsp9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272436"
+    },
+    {
+      "id": "awh951zb",
+      "corpus": "cantohok",
+      "line": "awh951zb"
+    },
+    {
+      "id": "ztoww1zb",
+      "corpus": "cantohok",
+      "line": "6sr8pr11"
+    }
+  ]
 }

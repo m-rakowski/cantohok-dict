@@ -1,61 +1,55 @@
 {
   "id": "1k4m6pnf",
   "partOfSpeech": "noun",
+  "meaning": "physical substance or matter",
   "english": [
     {
       "id": "32ezxxua",
-      "word": "substance",
-      "meaning": "physical substance or matter",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "ag6bd87r",
-          "corpus": "cantohok",
-          "line": "ag6bd87r"
-        },
-        {
-          "id": "9x84zcv2",
-          "corpus": "tatoeba",
-          "line": "410561"
-        },
-        {
-          "id": "gbidyuq8",
-          "corpus": "cantohok",
-          "line": "7nwkfr3n"
-        }
-      ]
+      "word": "substance"
     },
     {
       "id": "8xe0c2d4",
-      "word": "matter",
-      "meaning": "physical substance or matter",
-      "exampleSentences": [
-        {
-          "id": "yeca6d9u",
-          "corpus": "cantohok",
-          "line": "yeca6d9u"
-        }
-      ]
+      "word": "matter"
     },
     {
       "id": "77h9tm41",
-      "word": "material",
-      "meaning": "physical substance or matter",
-      "exampleSentences": [
-        {
-          "id": "0urw5bo9",
-          "corpus": "cantohok",
-          "line": "1glrdmmt"
-        },
-        {
-          "id": "hthc87tv",
-          "corpus": "cantohok",
-          "line": "hthc87tv"
-        }
-      ]
+      "word": "material"
     }
   ],
   "traditional": "物質",
   "jyutping": "mat6 zat1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ag6bd87r",
+      "corpus": "cantohok",
+      "line": "ag6bd87r"
+    },
+    {
+      "id": "9x84zcv2",
+      "corpus": "tatoeba",
+      "line": "410561"
+    },
+    {
+      "id": "gbidyuq8",
+      "corpus": "cantohok",
+      "line": "7nwkfr3n"
+    },
+    {
+      "id": "yeca6d9u",
+      "corpus": "cantohok",
+      "line": "yeca6d9u"
+    },
+    {
+      "id": "0urw5bo9",
+      "corpus": "cantohok",
+      "line": "1glrdmmt"
+    },
+    {
+      "id": "hthc87tv",
+      "corpus": "cantohok",
+      "line": "hthc87tv"
+    }
+  ]
 }

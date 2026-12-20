@@ -1,33 +1,30 @@
 {
   "id": "skzez8j2",
   "partOfSpeech": "verb",
+  "meaning": "to signify or show a meaning",
   "english": [
     {
       "id": "gtzil0n6",
-      "word": "denote",
-      "meaning": "to signify or show a meaning",
-      "exampleSentences": [
-        {
-          "id": "yszcmbxw",
-          "corpus": "cantohok",
-          "line": "yszcmbxw"
-        }
-      ]
+      "word": "denote"
     },
     {
       "id": "u39l2vos",
-      "word": "indicate",
-      "meaning": "to signify or show a meaning",
-      "exampleSentences": [
-        {
-          "id": "otebkwqw",
-          "corpus": "cantohok",
-          "line": "otebkwqw"
-        }
-      ]
+      "word": "indicate"
     }
   ],
   "traditional": "表示",
   "jyutping": "biu2 si6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "yszcmbxw",
+      "corpus": "cantohok",
+      "line": "yszcmbxw"
+    },
+    {
+      "id": "otebkwqw",
+      "corpus": "cantohok",
+      "line": "otebkwqw"
+    }
+  ]
 }

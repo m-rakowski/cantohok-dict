@@ -1,41 +1,41 @@
 {
   "id": "lee594cb",
   "partOfSpeech": "noun",
+  "meaning": "how a word or character is read",
   "english": [
     {
       "id": "whyqxwvv",
-      "word": "pronunciation",
-      "meaning": "how a word or character is read",
-      "exampleSentences": [
-        {
-          "id": "kdhwqupc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106001"
-        },
-        {
-          "id": "hr96dj9v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32443762"
-        },
-        {
-          "id": "oxeqvhim",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529242"
-        },
-        {
-          "id": "8sn6hyj2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865932"
-        },
-        {
-          "id": "1hg2s3p0",
-          "corpus": "cantohok",
-          "line": "1hg2s3p0"
-        }
-      ]
+      "word": "pronunciation"
     }
   ],
   "traditional": "讀音",
   "jyutping": "duk6 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kdhwqupc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106001"
+    },
+    {
+      "id": "hr96dj9v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32443762"
+    },
+    {
+      "id": "oxeqvhim",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529242"
+    },
+    {
+      "id": "8sn6hyj2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865932"
+    },
+    {
+      "id": "1hg2s3p0",
+      "corpus": "cantohok",
+      "line": "1hg2s3p0"
+    }
+  ]
 }

@@ -1,53 +1,44 @@
 {
   "id": "e68gnp16",
   "partOfSpeech": "noun",
+  "meaning": "road junction, where roads meet or turn off",
   "english": [
     {
       "id": "en77m97w",
-      "word": "turning",
-      "meaning": "road junction, where roads meet or turn off",
-      "note": "handy for giving directions, eg. telling a taxi driver where to turn or stop. A four-way crossroads is [十字路口 sap6 zi6 lou6 hau2](azk6q8od).",
-      "exampleSentences": []
+      "word": "turning"
     },
     {
       "id": "kkjoq8kl",
-      "word": "crossing",
-      "meaning": "road junction, where roads meet or turn off",
-      "note": "handy for giving directions, eg. telling a taxi driver where to turn or stop. A four-way crossroads is [十字路口 sap6 zi6 lou6 hau2](azk6q8od).",
-      "exampleSentences": []
+      "word": "crossing"
     },
     {
       "id": "0kzuimjt",
-      "word": "intersection",
-      "meaning": "road junction, where roads meet or turn off",
-      "note": "handy for giving directions, eg. telling a taxi driver where to turn or stop. A four-way crossroads is [十字路口 sap6 zi6 lou6 hau2](azk6q8od).",
-      "exampleSentences": [
-        {
-          "id": "xcncebzk",
-          "corpus": "cantohok",
-          "line": "xcncebzk"
-        },
-        {
-          "id": "aqmldjaf",
-          "corpus": "cantohok",
-          "line": "cqfgt708"
-        },
-        {
-          "id": "fgmlqez2",
-          "corpus": "cantohok",
-          "line": "8jgdmoov"
-        }
-      ]
+      "word": "intersection"
     },
     {
       "id": "pgxpdc3f",
-      "word": "crossroads",
-      "meaning": "road junction, where roads meet or turn off",
-      "note": "handy for giving directions, eg. telling a taxi driver where to turn or stop. A four-way crossroads is [十字路口 sap6 zi6 lou6 hau2](azk6q8od).",
-      "exampleSentences": []
+      "word": "crossroads"
     }
   ],
   "traditional": "路口",
   "jyutping": "lou6 hau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "handy for giving directions, eg. telling a taxi driver where to turn or stop. A four-way crossroads is [十字路口 sap6 zi6 lou6 hau2](azk6q8od).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xcncebzk",
+      "corpus": "cantohok",
+      "line": "xcncebzk"
+    },
+    {
+      "id": "aqmldjaf",
+      "corpus": "cantohok",
+      "line": "cqfgt708"
+    },
+    {
+      "id": "fgmlqez2",
+      "corpus": "cantohok",
+      "line": "8jgdmoov"
+    }
+  ]
 }

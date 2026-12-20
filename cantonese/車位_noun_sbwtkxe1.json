@@ -1,44 +1,41 @@
 {
   "id": "sbwtkxe1",
   "partOfSpeech": "noun",
+  "meaning": "a space to park a vehicle",
   "english": [
     {
       "id": "4rlxfluo",
-      "word": "parking",
-      "meaning": "a space to park a vehicle",
-      "note": "counted with [個 go3](me4zcwcy). \"to park\" is [泊車 paak3 ce1](eu3n7cf9)",
-      "exampleSentences": [
-        {
-          "id": "7pufrz1k",
-          "corpus": "hkcancor",
-          "line": "5b8a280715280ece"
-        },
-        {
-          "id": "w3rtzysc",
-          "corpus": "cantohok",
-          "line": "w3rtzysc"
-        },
-        {
-          "id": "h2568km5",
-          "corpus": "cantohok",
-          "line": "h2568km5"
-        },
-        {
-          "id": "u7dhq2cn",
-          "corpus": "cantohok",
-          "line": "lcjnaa1l"
-        }
-      ]
+      "word": "parking"
     },
     {
       "id": "uhf6pufv",
-      "word": "parking space",
-      "meaning": "a space to park a vehicle",
-      "note": "counted with [個 go3](me4zcwcy). \"to park\" is [泊車 paak3 ce1](eu3n7cf9)",
-      "exampleSentences": []
+      "word": "parking space"
     }
   ],
   "traditional": "車位",
   "jyutping": "ce1 wai2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). \"to park\" is [泊車 paak3 ce1](eu3n7cf9)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7pufrz1k",
+      "corpus": "hkcancor",
+      "line": "5b8a280715280ece"
+    },
+    {
+      "id": "w3rtzysc",
+      "corpus": "cantohok",
+      "line": "w3rtzysc"
+    },
+    {
+      "id": "h2568km5",
+      "corpus": "cantohok",
+      "line": "h2568km5"
+    },
+    {
+      "id": "u7dhq2cn",
+      "corpus": "cantohok",
+      "line": "lcjnaa1l"
+    }
+  ]
 }

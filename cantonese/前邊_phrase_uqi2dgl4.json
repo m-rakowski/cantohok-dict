@@ -1,26 +1,26 @@
 {
   "id": "uqi2dgl4",
   "partOfSpeech": "phrase",
+  "meaning": "at the front, ahead",
   "english": [
     {
       "id": "7r0hodvm",
-      "word": "in front",
-      "meaning": "at the front, ahead",
-      "exampleSentences": [
-        {
-          "id": "f6zsdwys",
-          "corpus": "hkcancor",
-          "line": "eb01c9f390ee86ce"
-        },
-        {
-          "id": "stvjjk3d",
-          "corpus": "hkcancor",
-          "line": "b23744a56e50399f"
-        }
-      ]
+      "word": "in front"
     }
   ],
   "traditional": "前邊",
   "jyutping": "cin4 bin6",
-  "cantonesePartOfSpeech": "direction word"
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "f6zsdwys",
+      "corpus": "hkcancor",
+      "line": "eb01c9f390ee86ce"
+    },
+    {
+      "id": "stvjjk3d",
+      "corpus": "hkcancor",
+      "line": "b23744a56e50399f"
+    }
+  ]
 }

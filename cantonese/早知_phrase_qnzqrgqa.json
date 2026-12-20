@@ -1,37 +1,37 @@
 {
   "id": "qnzqrgqa",
   "partOfSpeech": "phrase",
+  "meaning": "if only I had known, said with regret",
   "english": [
     {
       "id": "flfwm3v5",
-      "word": "if I had known",
-      "meaning": "if only I had known, said with regret",
-      "note": "starts the sentence, often with 就 zau6 after it: 早知就唔嚟啦 zou2 zi1 zau6 m4 lai4 laa1 \"I wouldn't have come if I'd known\"",
-      "exampleSentences": [
-        {
-          "id": "ti1ktcgf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120269"
-        },
-        {
-          "id": "x1i2a0lv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155311"
-        },
-        {
-          "id": "rbxfl8ge",
-          "corpus": "tatoeba",
-          "line": "2864415"
-        },
-        {
-          "id": "60e04pcg",
-          "corpus": "tatoeba",
-          "line": "12099578"
-        }
-      ]
+      "word": "if I had known"
     }
   ],
   "traditional": "早知",
   "jyutping": "zou2 zi1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "starts the sentence, often with 就 zau6 after it: 早知就唔嚟啦 zou2 zi1 zau6 m4 lai4 laa1 \"I wouldn't have come if I'd known\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ti1ktcgf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120269"
+    },
+    {
+      "id": "x1i2a0lv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155311"
+    },
+    {
+      "id": "rbxfl8ge",
+      "corpus": "tatoeba",
+      "line": "2864415"
+    },
+    {
+      "id": "60e04pcg",
+      "corpus": "tatoeba",
+      "line": "12099578"
+    }
+  ]
 }

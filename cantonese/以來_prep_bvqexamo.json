@@ -1,27 +1,27 @@
 {
   "id": "bvqexamo",
   "partOfSpeech": "prep",
+  "meaning": "since, from a past time until now",
   "english": [
     {
       "id": "t4ibkfwo",
-      "word": "since",
-      "meaning": "since, from a past time until now",
-      "note": "Careful: goes after the starting point, not before it like English \"since\". Also in [一路以來 jat1 lou6 ji5 lai4](4l0pc5b4) \"all along\"",
-      "exampleSentences": [
-        {
-          "id": "iua57gqq",
-          "corpus": "hkcancor",
-          "line": "65f6ae0bb12c7814"
-        },
-        {
-          "id": "wm49g31h",
-          "corpus": "hkcancor",
-          "line": "7608cd6e8b49a6f7"
-        }
-      ]
+      "word": "since"
     }
   ],
   "traditional": "以來",
   "jyutping": "ji5 lai4",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "Careful: goes after the starting point, not before it like English \"since\". Also in [一路以來 jat1 lou6 ji5 lai4](4l0pc5b4) \"all along\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "iua57gqq",
+      "corpus": "hkcancor",
+      "line": "65f6ae0bb12c7814"
+    },
+    {
+      "id": "wm49g31h",
+      "corpus": "hkcancor",
+      "line": "7608cd6e8b49a6f7"
+    }
+  ]
 }

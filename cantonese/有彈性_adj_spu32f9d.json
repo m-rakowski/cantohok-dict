@@ -1,38 +1,35 @@
 {
   "id": "spu32f9d",
   "partOfSpeech": "adj",
+  "meaning": "stretchy, elastic; flexible",
   "english": [
     {
       "id": "afygqaut",
-      "word": "flexible",
-      "meaning": "stretchy, elastic; flexible",
-      "exampleSentences": [
-        {
-          "id": "rkdqzdpv",
-          "corpus": "cantohok",
-          "line": "rkdqzdpv"
-        },
-        {
-          "id": "yd1k41rn",
-          "corpus": "cantohok",
-          "line": "hx94anco"
-        }
-      ]
+      "word": "flexible"
     },
     {
       "id": "aaj4e61c",
-      "word": "elastic",
-      "meaning": "stretchy, elastic; flexible",
-      "exampleSentences": [
-        {
-          "id": "tk1t7xr1",
-          "corpus": "cantohok",
-          "line": "q9y0nacc"
-        }
-      ]
+      "word": "elastic"
     }
   ],
   "traditional": "有彈性",
   "jyutping": "jau5 daan6 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "rkdqzdpv",
+      "corpus": "cantohok",
+      "line": "rkdqzdpv"
+    },
+    {
+      "id": "yd1k41rn",
+      "corpus": "cantohok",
+      "line": "hx94anco"
+    },
+    {
+      "id": "tk1t7xr1",
+      "corpus": "cantohok",
+      "line": "q9y0nacc"
+    }
+  ]
 }

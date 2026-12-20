@@ -1,37 +1,37 @@
 {
   "id": "43cd094i",
   "partOfSpeech": "adj",
+  "meaning": "done by people, not by machine",
   "english": [
     {
       "id": "7lqhhhkf",
-      "word": "manual",
-      "meaning": "done by people, not by machine",
-      "note": "\"by hand\" is [用人手 jung6 jan4 sau2](9dtfz6f6)",
-      "exampleSentences": [
-        {
-          "id": "hglr1bn2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945282"
-        },
-        {
-          "id": "3wwd7wj3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924792"
-        },
-        {
-          "id": "8hjvthzj",
-          "corpus": "cantohok",
-          "line": "8hjvthzj"
-        },
-        {
-          "id": "eq9so1v9",
-          "corpus": "cantohok",
-          "line": "u9psfq6p"
-        }
-      ]
+      "word": "manual"
     }
   ],
   "traditional": "人手",
   "jyutping": "jan4 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"by hand\" is [用人手 jung6 jan4 sau2](9dtfz6f6)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hglr1bn2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945282"
+    },
+    {
+      "id": "3wwd7wj3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924792"
+    },
+    {
+      "id": "8hjvthzj",
+      "corpus": "cantohok",
+      "line": "8hjvthzj"
+    },
+    {
+      "id": "eq9so1v9",
+      "corpus": "cantohok",
+      "line": "u9psfq6p"
+    }
+  ]
 }

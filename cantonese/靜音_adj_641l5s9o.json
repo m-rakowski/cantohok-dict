@@ -1,32 +1,32 @@
 {
   "id": "641l5s9o",
   "partOfSpeech": "adj",
+  "meaning": "with the sound switched off",
   "english": [
     {
       "id": "0he0u705",
-      "word": "muted",
-      "meaning": "with the sound switched off",
-      "note": "for a phone or other device on silent or mute",
-      "exampleSentences": [
-        {
-          "id": "v1jq339j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38875304"
-        },
-        {
-          "id": "kb9r96dx",
-          "corpus": "cantohok",
-          "line": "kb9r96dx"
-        },
-        {
-          "id": "lc7m960v",
-          "corpus": "cantohok",
-          "line": "focj8pew"
-        }
-      ]
+      "word": "muted"
     }
   ],
   "traditional": "靜音",
   "jyutping": "zing6 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a phone or other device on silent or mute",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v1jq339j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38875304"
+    },
+    {
+      "id": "kb9r96dx",
+      "corpus": "cantohok",
+      "line": "kb9r96dx"
+    },
+    {
+      "id": "lc7m960v",
+      "corpus": "cantohok",
+      "line": "focj8pew"
+    }
+  ]
 }

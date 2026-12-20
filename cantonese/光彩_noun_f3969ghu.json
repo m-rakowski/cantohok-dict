@@ -1,36 +1,32 @@
 {
   "id": "f3969ghu",
   "partOfSpeech": "noun",
+  "meaning": "dazzling brilliance, splendor",
   "english": [
     {
       "id": "z6xujzjo",
-      "word": "dazzle",
-      "meaning": "dazzling brilliance, splendor",
-      "register": "written",
-      "note": "written",
-      "exampleSentences": [
-        {
-          "id": "ans24peh",
-          "corpus": "cantohok",
-          "line": "ans24peh"
-        }
-      ]
+      "word": "dazzle"
     },
     {
       "id": "3hujfvnb",
-      "word": "splendor",
-      "meaning": "dazzling brilliance, splendor",
-      "note": "written",
-      "exampleSentences": [
-        {
-          "id": "sb1lydx7",
-          "corpus": "cantohok",
-          "line": "sb1lydx7"
-        }
-      ]
+      "word": "splendor"
     }
   ],
   "traditional": "光彩",
   "jyutping": "gwong1 coi2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ans24peh",
+      "corpus": "cantohok",
+      "line": "ans24peh"
+    },
+    {
+      "id": "sb1lydx7",
+      "corpus": "cantohok",
+      "line": "sb1lydx7"
+    }
+  ]
 }

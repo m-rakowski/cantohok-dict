@@ -1,40 +1,36 @@
 {
   "id": "k25gmqno",
   "partOfSpeech": "noun",
+  "meaning": "upper limit, the most allowed",
   "english": [
     {
       "id": "snnit3q4",
-      "word": "maximum",
-      "meaning": "upper limit, the most allowed",
-      "note": "opposite: 下限 haa6 haan6 \"lower limit\"",
-      "exampleSentences": [
-        {
-          "id": "l8iuqxwp",
-          "corpus": "cantohok",
-          "line": "l8iuqxwp"
-        }
-      ]
+      "word": "maximum"
     },
     {
       "id": "hdyiqq3e",
-      "word": "limit",
-      "meaning": "upper limit, the most allowed",
-      "note": "opposite: 下限 haa6 haan6 \"lower limit\"",
-      "exampleSentences": [
-        {
-          "id": "x2ar3q87",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141090"
-        },
-        {
-          "id": "xfx7zs7t",
-          "corpus": "cantohok",
-          "line": "xfx7zs7t"
-        }
-      ]
+      "word": "limit"
     }
   ],
   "traditional": "上限",
   "jyutping": "soeng6 haan6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "opposite: 下限 haa6 haan6 \"lower limit\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "l8iuqxwp",
+      "corpus": "cantohok",
+      "line": "l8iuqxwp"
+    },
+    {
+      "id": "x2ar3q87",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141090"
+    },
+    {
+      "id": "xfx7zs7t",
+      "corpus": "cantohok",
+      "line": "xfx7zs7t"
+    }
+  ]
 }

@@ -1,37 +1,32 @@
 {
   "id": "171gjzh9",
   "partOfSpeech": "noun",
+  "meaning": "short account of the main points",
   "english": [
     {
       "id": "qzeze5me",
-      "word": "summary",
-      "meaning": "short account of the main points",
-      "register": "written",
-      "note": "written and formal, eg. for documents, reports and articles",
-      "exampleSentences": [
-        {
-          "id": "e8krgftm",
-          "corpus": "cantohok",
-          "line": "e8krgftm"
-        }
-      ]
+      "word": "summary"
     },
     {
       "id": "0zufkh9y",
-      "word": "synopsis",
-      "meaning": "short account of the main points",
-      "register": "written",
-      "note": "written and formal, eg. for documents, reports and articles",
-      "exampleSentences": [
-        {
-          "id": "az0ibfd6",
-          "corpus": "cantohok",
-          "line": "az0ibfd6"
-        }
-      ]
+      "word": "synopsis"
     }
   ],
   "traditional": "摘要",
   "jyutping": "zaak6 jiu3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal, eg. for documents, reports and articles",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "e8krgftm",
+      "corpus": "cantohok",
+      "line": "e8krgftm"
+    },
+    {
+      "id": "az0ibfd6",
+      "corpus": "cantohok",
+      "line": "az0ibfd6"
+    }
+  ]
 }

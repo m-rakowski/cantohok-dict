@@ -1,47 +1,45 @@
 {
   "id": "ykb9lh4x",
   "partOfSpeech": "adj",
+  "meaning": "confusing, difficult to understand",
   "english": [
     {
       "id": "amm24lcy",
-      "word": "confusing",
-      "meaning": "confusing, difficult to understand",
-      "exampleSentences": [
-        {
-          "id": "3g5668zb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011074"
-        },
-        {
-          "id": "evc4tyjn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890707"
-        },
-        {
-          "id": "bgob1ch4",
-          "corpus": "cantohok",
-          "line": "bgob1ch4"
-        },
-        {
-          "id": "5t28cet3",
-          "corpus": "cantohok",
-          "line": "5t28cet3"
-        },
-        {
-          "id": "ebv9h21t",
-          "corpus": "cantohok",
-          "line": "4cnu7n32"
-        }
-      ]
+      "word": "confusing"
     },
     {
       "id": "3e5n703q",
-      "word": "hard to understand",
-      "meaning": "confusing, difficult to understand",
-      "exampleSentences": []
+      "word": "hard to understand"
     }
   ],
   "traditional": "難明",
   "jyutping": "naan4 ming4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "3g5668zb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011074"
+    },
+    {
+      "id": "evc4tyjn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890707"
+    },
+    {
+      "id": "bgob1ch4",
+      "corpus": "cantohok",
+      "line": "bgob1ch4"
+    },
+    {
+      "id": "5t28cet3",
+      "corpus": "cantohok",
+      "line": "5t28cet3"
+    },
+    {
+      "id": "ebv9h21t",
+      "corpus": "cantohok",
+      "line": "4cnu7n32"
+    }
+  ]
 }

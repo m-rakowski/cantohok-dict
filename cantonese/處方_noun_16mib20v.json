@@ -1,36 +1,36 @@
 {
   "id": "16mib20v",
   "partOfSpeech": "noun",
+  "meaning": "medical prescription",
   "english": [
     {
       "id": "e7wi4mox",
-      "word": "prescription",
-      "meaning": "medical prescription",
-      "exampleSentences": [
-        {
-          "id": "5igbmeo4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750060"
-        },
-        {
-          "id": "0bhx0a99",
-          "corpus": "cantohok",
-          "line": "0bhx0a99"
-        },
-        {
-          "id": "qutbc0x3",
-          "corpus": "cantohok",
-          "line": "zw512dme"
-        },
-        {
-          "id": "cf64f3wy",
-          "corpus": "cantohok",
-          "line": "3t8mzunw"
-        }
-      ]
+      "word": "prescription"
     }
   ],
   "traditional": "處方",
   "jyutping": "cyu2 fong1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5igbmeo4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750060"
+    },
+    {
+      "id": "0bhx0a99",
+      "corpus": "cantohok",
+      "line": "0bhx0a99"
+    },
+    {
+      "id": "qutbc0x3",
+      "corpus": "cantohok",
+      "line": "zw512dme"
+    },
+    {
+      "id": "cf64f3wy",
+      "corpus": "cantohok",
+      "line": "3t8mzunw"
+    }
+  ]
 }

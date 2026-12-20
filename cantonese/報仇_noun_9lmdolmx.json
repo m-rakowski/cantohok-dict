@@ -1,37 +1,37 @@
 {
   "id": "9lmdolmx",
   "partOfSpeech": "noun",
+  "meaning": "paying someone back for a wrong",
   "english": [
     {
       "id": "4nqoehou",
-      "word": "revenge",
-      "meaning": "paying someone back for a wrong",
-      "note": "also works as a verb: 我唔會報仇 ngo5 m4 wui5 bou3 sau4 \"I won't take revenge\"",
-      "exampleSentences": [
-        {
-          "id": "srqv1zu7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40240269"
-        },
-        {
-          "id": "ntztatao",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298476"
-        },
-        {
-          "id": "euye6i39",
-          "corpus": "cantohok",
-          "line": "euye6i39"
-        },
-        {
-          "id": "sifiwfdl",
-          "corpus": "hambaanglaang",
-          "line": "00212#0034"
-        }
-      ]
+      "word": "revenge"
     }
   ],
   "traditional": "報仇",
   "jyutping": "bou3 sau4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also works as a verb: 我唔會報仇 ngo5 m4 wui5 bou3 sau4 \"I won't take revenge\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "srqv1zu7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40240269"
+    },
+    {
+      "id": "ntztatao",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298476"
+    },
+    {
+      "id": "euye6i39",
+      "corpus": "cantohok",
+      "line": "euye6i39"
+    },
+    {
+      "id": "sifiwfdl",
+      "corpus": "hambaanglaang",
+      "line": "00212#0034"
+    }
+  ]
 }

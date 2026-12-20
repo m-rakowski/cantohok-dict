@@ -1,55 +1,52 @@
 {
   "id": "05kazzp5",
   "partOfSpeech": "conj",
+  "meaning": "although; however",
   "english": [
     {
       "id": "25v6u6pc",
-      "word": "but",
-      "meaning": "although; however",
-      "note": "starts the second half: \"…, 但係 daan6 hai6…\". shorter: [但 daan6](jk593h6u)",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "jpcbxz2r",
-          "corpus": "tatoeba",
-          "line": "422969"
-        },
-        {
-          "id": "8zipogyw",
-          "corpus": "tatoeba",
-          "line": "4544330"
-        },
-        {
-          "id": "ix9s67fk",
-          "corpus": "cantohok",
-          "line": "ix9s67fk"
-        },
-        {
-          "id": "wmvxnmcn",
-          "corpus": "tatoeba",
-          "line": "4544235"
-        },
-        {
-          "id": "amt0485e",
-          "corpus": "tatoeba",
-          "line": "6480887"
-        },
-        {
-          "id": "6h4i5uvf",
-          "corpus": "tatoeba",
-          "line": "638980"
-        }
-      ]
+      "word": "but"
     },
     {
       "id": "6mrfhv12",
-      "word": "yet",
-      "meaning": "although; however",
-      "note": "starts the second half: \"…, 但係 daan6 hai6…\". shorter: [但 daan6](jk593h6u)",
-      "exampleSentences": []
+      "word": "yet"
     }
   ],
   "traditional": "但係",
   "jyutping": "daan6 hai6",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "starts the second half: \"…, 但係 daan6 hai6…\". shorter: [但 daan6](jk593h6u)",
+  "cantonesePartOfSpeech": "conjunction",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "jpcbxz2r",
+      "corpus": "tatoeba",
+      "line": "422969"
+    },
+    {
+      "id": "8zipogyw",
+      "corpus": "tatoeba",
+      "line": "4544330"
+    },
+    {
+      "id": "ix9s67fk",
+      "corpus": "cantohok",
+      "line": "ix9s67fk"
+    },
+    {
+      "id": "wmvxnmcn",
+      "corpus": "tatoeba",
+      "line": "4544235"
+    },
+    {
+      "id": "amt0485e",
+      "corpus": "tatoeba",
+      "line": "6480887"
+    },
+    {
+      "id": "6h4i5uvf",
+      "corpus": "tatoeba",
+      "line": "638980"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "ain66h9e",
   "partOfSpeech": "verb",
+  "meaning": "conclude by reasoning from evidence",
   "english": [
     {
       "id": "uoxe3yeg",
-      "word": "deduce",
-      "meaning": "conclude by reasoning from evidence",
-      "exampleSentences": [
-        {
-          "id": "6xajmgo1",
-          "corpus": "cantohok",
-          "line": "6xajmgo1"
-        }
-      ]
+      "word": "deduce"
     },
     {
       "id": "cuob05wv",
-      "word": "infer",
-      "meaning": "conclude by reasoning from evidence",
-      "exampleSentences": [
-        {
-          "id": "rgpqlydh",
-          "corpus": "cantohok",
-          "line": "sa10371q"
-        }
-      ]
+      "word": "infer"
     }
   ],
   "traditional": "推斷",
   "jyutping": "teoi1 dyun3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6xajmgo1",
+      "corpus": "cantohok",
+      "line": "6xajmgo1"
+    },
+    {
+      "id": "rgpqlydh",
+      "corpus": "cantohok",
+      "line": "sa10371q"
+    }
+  ]
 }

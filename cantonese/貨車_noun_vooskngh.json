@@ -1,65 +1,61 @@
 {
   "id": "vooskngh",
   "partOfSpeech": "noun",
+  "meaning": "road vehicle for carrying goods",
   "english": [
     {
       "id": "1paabb25",
-      "word": "truck",
-      "meaning": "road vehicle for carrying goods",
-      "note": "counted with [部 bou6](q0nhtyxl) or [架 gaa3](kqplj34l): 部貨車 bou6 fo3 ce1 \"the truck\". A van is [客貨車 haak3 fo3 ce1](ddi4efc5).",
-      "exampleSentences": [
-        {
-          "id": "necifwui",
-          "corpus": "hambaanglaang",
-          "line": "00119p#0009"
-        },
-        {
-          "id": "53xgw1y5",
-          "corpus": "cantohok",
-          "line": "klv0f420"
-        },
-        {
-          "id": "maf7nyy1",
-          "corpus": "cantohok",
-          "line": "maf7nyy1"
-        },
-        {
-          "id": "4oz361my",
-          "corpus": "cantohok",
-          "line": "ear3x3mq"
-        },
-        {
-          "id": "bd759hra",
-          "corpus": "cantohok",
-          "line": "6yn9v1m4"
-        },
-        {
-          "id": "kp0ktosj",
-          "corpus": "cantohok",
-          "line": "grcv2df9"
-        }
-      ]
+      "word": "truck"
     },
     {
       "id": "o69z11en",
-      "word": "lorry",
-      "meaning": "road vehicle for carrying goods",
-      "note": "counted with [部 bou6](q0nhtyxl) or [架 gaa3](kqplj34l): 部貨車 bou6 fo3 ce1 \"the truck\". A van is [客貨車 haak3 fo3 ce1](ddi4efc5).",
-      "exampleSentences": [
-        {
-          "id": "w1yghxzp",
-          "corpus": "cantohok",
-          "line": "w1yghxzp"
-        },
-        {
-          "id": "njl6t928",
-          "corpus": "cantohok",
-          "line": "hsjx7sjt"
-        }
-      ]
+      "word": "lorry"
     }
   ],
   "traditional": "貨車",
   "jyutping": "fo3 ce1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [部 bou6](q0nhtyxl) or [架 gaa3](kqplj34l): 部貨車 bou6 fo3 ce1 \"the truck\". A van is [客貨車 haak3 fo3 ce1](ddi4efc5).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "necifwui",
+      "corpus": "hambaanglaang",
+      "line": "00119p#0009"
+    },
+    {
+      "id": "53xgw1y5",
+      "corpus": "cantohok",
+      "line": "klv0f420"
+    },
+    {
+      "id": "maf7nyy1",
+      "corpus": "cantohok",
+      "line": "maf7nyy1"
+    },
+    {
+      "id": "4oz361my",
+      "corpus": "cantohok",
+      "line": "ear3x3mq"
+    },
+    {
+      "id": "bd759hra",
+      "corpus": "cantohok",
+      "line": "6yn9v1m4"
+    },
+    {
+      "id": "kp0ktosj",
+      "corpus": "cantohok",
+      "line": "grcv2df9"
+    },
+    {
+      "id": "w1yghxzp",
+      "corpus": "cantohok",
+      "line": "w1yghxzp"
+    },
+    {
+      "id": "njl6t928",
+      "corpus": "cantohok",
+      "line": "hsjx7sjt"
+    }
+  ]
 }

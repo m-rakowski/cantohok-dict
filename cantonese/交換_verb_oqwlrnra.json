@@ -1,57 +1,50 @@
 {
   "id": "oqwlrnra",
   "partOfSpeech": "verb",
+  "meaning": "to give one thing and get another in return",
   "english": [
     {
       "id": "l6i2aai2",
-      "word": "swap",
-      "meaning": "to give one thing and get another in return",
-      "note": "the shorter [換 wun6](ydmudsdx) also covers changing or switching something",
-      "exampleSentences": [
-        {
-          "id": "mgqkta3p",
-          "corpus": "cantohok",
-          "line": "8hyhdurg"
-        },
-        {
-          "id": "mthwbsxj",
-          "corpus": "cantohok",
-          "line": "mthwbsxj"
-        }
-      ]
+      "word": "swap"
     },
     {
       "id": "3osmaxki",
-      "word": "exchange",
-      "meaning": "to give one thing and get another in return",
-      "note": "the shorter [換 wun6](ydmudsdx) also covers changing or switching something",
-      "exampleSentences": [
-        {
-          "id": "bib9irjl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807974"
-        },
-        {
-          "id": "liyg9rfp",
-          "corpus": "cantohok",
-          "line": "liyg9rfp"
-        },
-        {
-          "id": "095cx9m8",
-          "corpus": "cantohok",
-          "line": "64a07muj"
-        }
-      ]
+      "word": "exchange"
     },
     {
       "id": "m69i9x2h",
-      "word": "trade",
-      "meaning": "to give one thing and get another in return",
-      "note": "the shorter [換 wun6](ydmudsdx) also covers changing or switching something",
-      "exampleSentences": []
+      "word": "trade"
     }
   ],
   "traditional": "交換",
   "jyutping": "gaau1 wun6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the shorter [換 wun6](ydmudsdx) also covers changing or switching something",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mgqkta3p",
+      "corpus": "cantohok",
+      "line": "8hyhdurg"
+    },
+    {
+      "id": "mthwbsxj",
+      "corpus": "cantohok",
+      "line": "mthwbsxj"
+    },
+    {
+      "id": "bib9irjl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807974"
+    },
+    {
+      "id": "liyg9rfp",
+      "corpus": "cantohok",
+      "line": "liyg9rfp"
+    },
+    {
+      "id": "095cx9m8",
+      "corpus": "cantohok",
+      "line": "64a07muj"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "ba7oaivj",
   "partOfSpeech": "verb",
+  "meaning": "have enough money to buy",
   "english": [
     {
       "id": "mzd3d8cj",
-      "word": "afford",
-      "meaning": "have enough money to buy",
-      "note": "\"can't afford\" puts 唔 m4 in the middle, replacing 得: 我買唔起 ngo5 maai5 m4 hei2 \"I can't afford it\"",
-      "exampleSentences": [
-        {
-          "id": "mrjcrbun",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40240226"
-        },
-        {
-          "id": "p2b288v6",
-          "corpus": "cantohok",
-          "line": "p2b288v6"
-        },
-        {
-          "id": "onjlqn2r",
-          "corpus": "tatoeba",
-          "line": "390353"
-        },
-        {
-          "id": "98bdidt1",
-          "corpus": "tatoeba",
-          "line": "387612"
-        },
-        {
-          "id": "djmto0eh",
-          "corpus": "cantohok",
-          "line": "kdj58a1m"
-        }
-      ]
+      "word": "afford"
     }
   ],
   "traditional": "買得起",
   "jyutping": "maai5 dak1 hei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "\"can't afford\" puts 唔 m4 in the middle, replacing 得: 我買唔起 ngo5 maai5 m4 hei2 \"I can't afford it\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mrjcrbun",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40240226"
+    },
+    {
+      "id": "p2b288v6",
+      "corpus": "cantohok",
+      "line": "p2b288v6"
+    },
+    {
+      "id": "onjlqn2r",
+      "corpus": "tatoeba",
+      "line": "390353"
+    },
+    {
+      "id": "98bdidt1",
+      "corpus": "tatoeba",
+      "line": "387612"
+    },
+    {
+      "id": "djmto0eh",
+      "corpus": "cantohok",
+      "line": "kdj58a1m"
+    }
+  ]
 }

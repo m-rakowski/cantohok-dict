@@ -1,32 +1,32 @@
 {
   "id": "pj77mwkz",
   "partOfSpeech": "noun",
+  "meaning": "the activity of singing songs",
   "english": [
     {
       "id": "aygjqxp7",
-      "word": "singing",
-      "meaning": "the activity of singing songs",
-      "note": "also the verb \"sing\": 我鍾意唱歌 ngo5 zung1 ji3 coeng3 go1 \"I like singing\". At karaoke it's 唱K coeng3 kei1",
-      "exampleSentences": [
-        {
-          "id": "7w4n3xhg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949960"
-        },
-        {
-          "id": "p0t7nfgk",
-          "corpus": "cantohok",
-          "line": "p0t7nfgk"
-        },
-        {
-          "id": "lgm27ds2",
-          "corpus": "tatoeba",
-          "line": "12276060"
-        }
-      ]
+      "word": "singing"
     }
   ],
   "traditional": "唱歌",
   "jyutping": "coeng3 go1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also the verb \"sing\": 我鍾意唱歌 ngo5 zung1 ji3 coeng3 go1 \"I like singing\". At karaoke it's 唱K coeng3 kei1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7w4n3xhg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949960"
+    },
+    {
+      "id": "p0t7nfgk",
+      "corpus": "cantohok",
+      "line": "p0t7nfgk"
+    },
+    {
+      "id": "lgm27ds2",
+      "corpus": "tatoeba",
+      "line": "12276060"
+    }
+  ]
 }

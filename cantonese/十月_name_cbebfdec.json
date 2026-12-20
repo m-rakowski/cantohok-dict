@@ -1,47 +1,47 @@
 {
   "id": "cbebfdec",
   "partOfSpeech": "name",
+  "meaning": "tenth month of the year",
   "english": [
     {
       "id": "x8kjz6qr",
-      "word": "October",
-      "meaning": "tenth month of the year",
-      "note": "in dates the month comes before the day: 十月二十號 sap6 jyut6 ji6 sap6 hou6 \"October 20th\"",
-      "exampleSentences": [
-        {
-          "id": "5449e9tf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39210338"
-        },
-        {
-          "id": "1tb0frbd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38913410"
-        },
-        {
-          "id": "7byjfkek",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155192"
-        },
-        {
-          "id": "jls00fz1",
-          "corpus": "cantohok",
-          "line": "jls00fz1"
-        },
-        {
-          "id": "ilg6jqfn",
-          "corpus": "tatoeba",
-          "line": "9536285"
-        },
-        {
-          "id": "9j3zyu7u",
-          "corpus": "hkcancor",
-          "line": "a96620123d740ceb"
-        }
-      ]
+      "word": "October"
     }
   ],
   "traditional": "十月",
   "jyutping": "sap6 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "in dates the month comes before the day: 十月二十號 sap6 jyut6 ji6 sap6 hou6 \"October 20th\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "5449e9tf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39210338"
+    },
+    {
+      "id": "1tb0frbd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38913410"
+    },
+    {
+      "id": "7byjfkek",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155192"
+    },
+    {
+      "id": "jls00fz1",
+      "corpus": "cantohok",
+      "line": "jls00fz1"
+    },
+    {
+      "id": "ilg6jqfn",
+      "corpus": "tatoeba",
+      "line": "9536285"
+    },
+    {
+      "id": "9j3zyu7u",
+      "corpus": "hkcancor",
+      "line": "a96620123d740ceb"
+    }
+  ]
 }

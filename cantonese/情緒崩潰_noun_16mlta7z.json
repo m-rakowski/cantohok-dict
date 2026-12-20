@@ -1,26 +1,26 @@
 {
   "id": "16mlta7z",
   "partOfSpeech": "noun",
+  "meaning": "emotional breakdown",
   "english": [
     {
       "id": "4ng7co7h",
-      "word": "emotional breakdown",
-      "meaning": "emotional breakdown",
-      "exampleSentences": [
-        {
-          "id": "b10ywtx8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843711"
-        },
-        {
-          "id": "do336ngy",
-          "corpus": "cantohok",
-          "line": "do336ngy"
-        }
-      ]
+      "word": "emotional breakdown"
     }
   ],
   "traditional": "情緒崩潰",
   "jyutping": "cing4 seoi5 bang1 kui2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "b10ywtx8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843711"
+    },
+    {
+      "id": "do336ngy",
+      "corpus": "cantohok",
+      "line": "do336ngy"
+    }
+  ]
 }

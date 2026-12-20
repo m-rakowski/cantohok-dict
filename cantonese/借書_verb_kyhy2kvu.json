@@ -1,26 +1,26 @@
 {
   "id": "kyhy2kvu",
   "partOfSpeech": "verb",
+  "meaning": "borrow a book",
   "english": [
     {
       "id": "sc00cega",
-      "word": "borrow a book",
-      "meaning": "borrow a book",
-      "exampleSentences": [
-        {
-          "id": "ov1g82b9",
-          "corpus": "hkcancor",
-          "line": "990a733abc07a562"
-        },
-        {
-          "id": "m03ajjbw",
-          "corpus": "tatoeba",
-          "line": "4646200"
-        }
-      ]
+      "word": "borrow a book"
     }
   ],
   "traditional": "借書",
   "jyutping": "ze3 syu1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ov1g82b9",
+      "corpus": "hkcancor",
+      "line": "990a733abc07a562"
+    },
+    {
+      "id": "m03ajjbw",
+      "corpus": "tatoeba",
+      "line": "4646200"
+    }
+  ]
 }

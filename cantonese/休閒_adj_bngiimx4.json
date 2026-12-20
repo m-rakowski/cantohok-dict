@@ -1,26 +1,26 @@
 {
   "id": "bngiimx4",
   "partOfSpeech": "adj",
+  "meaning": "informal, relaxed (clothes, style)",
   "english": [
     {
       "id": "88oxptzq",
-      "word": "casual",
-      "meaning": "informal, relaxed (clothes, style)",
-      "exampleSentences": [
-        {
-          "id": "na8ek50p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807463"
-        },
-        {
-          "id": "040248s6",
-          "corpus": "cantohok",
-          "line": "040248s6"
-        }
-      ]
+      "word": "casual"
     }
   ],
   "traditional": "休閒",
   "jyutping": "jau1 haan4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "na8ek50p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807463"
+    },
+    {
+      "id": "040248s6",
+      "corpus": "cantohok",
+      "line": "040248s6"
+    }
+  ]
 }

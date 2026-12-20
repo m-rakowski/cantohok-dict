@@ -1,57 +1,50 @@
 {
   "id": "fifuzzbf",
   "partOfSpeech": "adj",
+  "meaning": "of no use, value or effect",
   "english": [
     {
       "id": "zozrnn5e",
-      "word": "useless",
-      "meaning": "of no use, value or effect",
-      "note": "opposite: [有用 jau5 jung6](dcq5g70l) \"useful\". Calling a person 冇用 is a harsh put-down",
-      "exampleSentences": [
-        {
-          "id": "7lefdvf9",
-          "corpus": "cantohok",
-          "line": "7lefdvf9"
-        },
-        {
-          "id": "3h8rzs8j",
-          "corpus": "cantohok",
-          "line": "o2z1u61y"
-        },
-        {
-          "id": "8qyuasle",
-          "corpus": "cantohok",
-          "line": "0n4vuctp"
-        }
-      ]
+      "word": "useless"
     },
     {
       "id": "6097xf3m",
-      "word": "worthless",
-      "meaning": "of no use, value or effect",
-      "note": "opposite: [有用 jau5 jung6](dcq5g70l) \"useful\". Calling a person 冇用 is a harsh put-down",
-      "exampleSentences": [
-        {
-          "id": "48g9gjxz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40921581"
-        },
-        {
-          "id": "ip9ppqo0",
-          "corpus": "cantohok",
-          "line": "ip9ppqo0"
-        }
-      ]
+      "word": "worthless"
     },
     {
       "id": "8sccljfa",
-      "word": "ineffective",
-      "meaning": "of no use, value or effect",
-      "note": "opposite: [有用 jau5 jung6](dcq5g70l) \"useful\". Calling a person 冇用 is a harsh put-down",
-      "exampleSentences": []
+      "word": "ineffective"
     }
   ],
   "traditional": "冇用",
   "jyutping": "mou5 jung6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [有用 jau5 jung6](dcq5g70l) \"useful\". Calling a person 冇用 is a harsh put-down",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "7lefdvf9",
+      "corpus": "cantohok",
+      "line": "7lefdvf9"
+    },
+    {
+      "id": "3h8rzs8j",
+      "corpus": "cantohok",
+      "line": "o2z1u61y"
+    },
+    {
+      "id": "8qyuasle",
+      "corpus": "cantohok",
+      "line": "0n4vuctp"
+    },
+    {
+      "id": "48g9gjxz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40921581"
+    },
+    {
+      "id": "ip9ppqo0",
+      "corpus": "cantohok",
+      "line": "ip9ppqo0"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "ywoq88k9",
   "partOfSpeech": "noun",
+  "meaning": "repeating sequence",
   "english": [
     {
       "id": "gk4a1318",
-      "word": "cycle",
-      "meaning": "repeating sequence",
-      "exampleSentences": [
-        {
-          "id": "35vsr858",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113934"
-        },
-        {
-          "id": "oykbfotl",
-          "corpus": "cantohok",
-          "line": "oykbfotl"
-        },
-        {
-          "id": "u856bjd8",
-          "corpus": "cantohok",
-          "line": "qjjdwaa8"
-        }
-      ]
+      "word": "cycle"
     }
   ],
   "traditional": "循環",
   "jyutping": "ceon4 waan4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "35vsr858",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113934"
+    },
+    {
+      "id": "oykbfotl",
+      "corpus": "cantohok",
+      "line": "oykbfotl"
+    },
+    {
+      "id": "u856bjd8",
+      "corpus": "cantohok",
+      "line": "qjjdwaa8"
+    }
+  ]
 }

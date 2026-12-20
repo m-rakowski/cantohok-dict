@@ -1,36 +1,36 @@
 {
   "id": "j5fstwfh",
   "partOfSpeech": "adj",
+  "meaning": "moderate, not extreme",
   "english": [
     {
       "id": "rtgzwopt",
-      "word": "temperate",
-      "meaning": "moderate, not extreme",
-      "exampleSentences": [
-        {
-          "id": "z01880cu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32768193"
-        },
-        {
-          "id": "hdow39tz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120666"
-        },
-        {
-          "id": "blaz38kn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126326"
-        },
-        {
-          "id": "v8ew48sy",
-          "corpus": "cantohok",
-          "line": "v8ew48sy"
-        }
-      ]
+      "word": "temperate"
     }
   ],
   "traditional": "適中",
   "jyutping": "sik1 zung1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "z01880cu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32768193"
+    },
+    {
+      "id": "hdow39tz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120666"
+    },
+    {
+      "id": "blaz38kn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126326"
+    },
+    {
+      "id": "v8ew48sy",
+      "corpus": "cantohok",
+      "line": "v8ew48sy"
+    }
+  ]
 }

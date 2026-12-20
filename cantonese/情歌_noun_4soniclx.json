@@ -1,36 +1,36 @@
 {
   "id": "4soniclx",
   "partOfSpeech": "noun",
+  "meaning": "love song",
   "english": [
     {
       "id": "4xx7mj8j",
-      "word": "ballad",
-      "meaning": "love song",
-      "exampleSentences": [
-        {
-          "id": "elp47zja",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765870"
-        },
-        {
-          "id": "dz5momxc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40893245"
-        },
-        {
-          "id": "1sb9nkw0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39318708"
-        },
-        {
-          "id": "i95odd30",
-          "corpus": "cantohok",
-          "line": "i95odd30"
-        }
-      ]
+      "word": "ballad"
     }
   ],
   "traditional": "情歌",
   "jyutping": "cing4 go1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "elp47zja",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765870"
+    },
+    {
+      "id": "dz5momxc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40893245"
+    },
+    {
+      "id": "1sb9nkw0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39318708"
+    },
+    {
+      "id": "i95odd30",
+      "corpus": "cantohok",
+      "line": "i95odd30"
+    }
+  ]
 }

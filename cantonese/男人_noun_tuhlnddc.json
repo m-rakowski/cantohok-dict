@@ -1,50 +1,46 @@
 {
   "id": "tuhlnddc",
   "partOfSpeech": "noun",
+  "meaning": "adult man; adult male",
   "english": [
     {
       "id": "8l9grqr4",
-      "word": "man",
-      "meaning": "adult man; adult male",
-      "note": "counted with [個 go3](me4zcwcy): 一個男人 jat1 go3 naam4 jan4 \"a man\". For a boy or a young guy, say [男仔 naam4 zai2](3r8la0ut)",
-      "exampleSentences": [
-        {
-          "id": "2ric2zfg",
-          "corpus": "cantohok",
-          "line": "2ric2zfg"
-        },
-        {
-          "id": "ps1pg3qs",
-          "corpus": "tatoeba",
-          "line": "1572669"
-        },
-        {
-          "id": "8icdyp10",
-          "corpus": "cantohok",
-          "line": "ak8c47x3"
-        },
-        {
-          "id": "j8zb57uz",
-          "corpus": "cantohok",
-          "line": "kg2p53kf"
-        }
-      ]
+      "word": "man"
     },
     {
       "id": "1oni3l69",
-      "word": "male",
-      "meaning": "adult man; adult male",
-      "note": "counted with [個 go3](me4zcwcy): 一個男人 jat1 go3 naam4 jan4 \"a man\". For a boy or a young guy, say [男仔 naam4 zai2](3r8la0ut)",
-      "exampleSentences": [
-        {
-          "id": "629grbq7",
-          "corpus": "cantohok",
-          "line": "629grbq7"
-        }
-      ]
+      "word": "male"
     }
   ],
   "traditional": "男人",
   "jyutping": "naam4 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy): 一個男人 jat1 go3 naam4 jan4 \"a man\". For a boy or a young guy, say [男仔 naam4 zai2](3r8la0ut)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2ric2zfg",
+      "corpus": "cantohok",
+      "line": "2ric2zfg"
+    },
+    {
+      "id": "ps1pg3qs",
+      "corpus": "tatoeba",
+      "line": "1572669"
+    },
+    {
+      "id": "8icdyp10",
+      "corpus": "cantohok",
+      "line": "ak8c47x3"
+    },
+    {
+      "id": "j8zb57uz",
+      "corpus": "cantohok",
+      "line": "kg2p53kf"
+    },
+    {
+      "id": "629grbq7",
+      "corpus": "cantohok",
+      "line": "629grbq7"
+    }
+  ]
 }

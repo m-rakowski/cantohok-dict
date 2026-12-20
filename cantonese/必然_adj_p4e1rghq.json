@@ -1,42 +1,37 @@
 {
   "id": "p4e1rghq",
   "partOfSpeech": "adj",
+  "meaning": "inevitable, bound to happen",
   "english": [
     {
       "id": "zsuqhug7",
-      "word": "sure",
-      "meaning": "inevitable, bound to happen",
-      "register": "written",
-      "note": "written and formal; in speech, usually [肯定 hang2 ding6](uqg1p5iz)",
-      "exampleSentences": [
-        {
-          "id": "zu3sp7nk",
-          "corpus": "cantohok",
-          "line": "zu3sp7nk"
-        }
-      ]
+      "word": "sure"
     },
     {
       "id": "w2rc3ota",
-      "word": "certain",
-      "meaning": "inevitable, bound to happen",
-      "register": "written",
-      "note": "written and formal; in speech, usually [肯定 hang2 ding6](uqg1p5iz)",
-      "exampleSentences": [
-        {
-          "id": "zqoflypi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37121210"
-        },
-        {
-          "id": "qv83qwu0",
-          "corpus": "cantohok",
-          "line": "qv83qwu0"
-        }
-      ]
+      "word": "certain"
     }
   ],
   "traditional": "必然",
   "jyutping": "bit1 jin4",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal; in speech, usually [肯定 hang2 ding6](uqg1p5iz)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "zu3sp7nk",
+      "corpus": "cantohok",
+      "line": "zu3sp7nk"
+    },
+    {
+      "id": "zqoflypi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37121210"
+    },
+    {
+      "id": "qv83qwu0",
+      "corpus": "cantohok",
+      "line": "qv83qwu0"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "bjct59bh",
   "partOfSpeech": "noun",
+  "meaning": "feeling of aversion",
   "english": [
     {
       "id": "q2qou1g5",
-      "word": "dislike",
-      "meaning": "feeling of aversion",
-      "exampleSentences": [
-        {
-          "id": "0xg9xnsw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999244"
-        },
-        {
-          "id": "ybmxzgul",
-          "corpus": "cantohok",
-          "line": "ybmxzgul"
-        },
-        {
-          "id": "762uxr98",
-          "corpus": "cantohok",
-          "line": "g0eal7th"
-        }
-      ]
+      "word": "dislike"
     }
   ],
   "traditional": "反感",
   "jyutping": "faan2 gam2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0xg9xnsw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999244"
+    },
+    {
+      "id": "ybmxzgul",
+      "corpus": "cantohok",
+      "line": "ybmxzgul"
+    },
+    {
+      "id": "762uxr98",
+      "corpus": "cantohok",
+      "line": "g0eal7th"
+    }
+  ]
 }

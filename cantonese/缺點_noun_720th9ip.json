@@ -1,66 +1,54 @@
 {
   "id": "720th9ip",
   "partOfSpeech": "noun",
+  "meaning": "shortcoming, weak side of a person or thing",
   "english": [
     {
       "id": "3c0li9xv",
-      "word": "disadvantage",
-      "meaning": "shortcoming, weak side of a person or thing",
-      "note": "opposite: [優點 jau1 dim2](0ty75v9e) \"strong point\"",
-      "exampleSentences": [
-        {
-          "id": "y1xf02v9",
-          "corpus": "cantohok",
-          "line": "y1xf02v9"
-        }
-      ]
+      "word": "disadvantage"
     },
     {
       "id": "o4r0xevh",
-      "word": "drawback",
-      "meaning": "shortcoming, weak side of a person or thing",
-      "note": "opposite: [優點 jau1 dim2](0ty75v9e) \"strong point\"",
-      "exampleSentences": [
-        {
-          "id": "i4fkug4y",
-          "corpus": "cantohok",
-          "line": "i4fkug4y"
-        }
-      ]
+      "word": "drawback"
     },
     {
       "id": "0m6nhrbo",
-      "word": "fault",
-      "meaning": "shortcoming, weak side of a person or thing",
-      "note": "opposite: [優點 jau1 dim2](0ty75v9e) \"strong point\"",
-      "exampleSentences": [
-        {
-          "id": "jwjhs56d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40766037"
-        },
-        {
-          "id": "7ugo283g",
-          "corpus": "cantohok",
-          "line": "7ugo283g"
-        }
-      ]
+      "word": "fault"
     },
     {
       "id": "1cg8dcr6",
-      "word": "weakness",
-      "meaning": "shortcoming, weak side of a person or thing",
-      "note": "opposite: [優點 jau1 dim2](0ty75v9e) \"strong point\"",
-      "exampleSentences": [
-        {
-          "id": "a1l9lfyp",
-          "corpus": "cantohok",
-          "line": "a1l9lfyp"
-        }
-      ]
+      "word": "weakness"
     }
   ],
   "traditional": "缺點",
   "jyutping": "kyut3 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "opposite: [優點 jau1 dim2](0ty75v9e) \"strong point\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y1xf02v9",
+      "corpus": "cantohok",
+      "line": "y1xf02v9"
+    },
+    {
+      "id": "i4fkug4y",
+      "corpus": "cantohok",
+      "line": "i4fkug4y"
+    },
+    {
+      "id": "jwjhs56d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40766037"
+    },
+    {
+      "id": "7ugo283g",
+      "corpus": "cantohok",
+      "line": "7ugo283g"
+    },
+    {
+      "id": "a1l9lfyp",
+      "corpus": "cantohok",
+      "line": "a1l9lfyp"
+    }
+  ]
 }

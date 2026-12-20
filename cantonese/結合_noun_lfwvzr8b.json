@@ -1,36 +1,32 @@
 {
   "id": "lfwvzr8b",
   "partOfSpeech": "noun",
+  "meaning": "joining or combining of things",
   "english": [
     {
       "id": "ae3ddiyo",
-      "word": "conjunction",
-      "meaning": "joining or combining of things",
-      "register": "written",
-      "note": "formal, mostly for writing",
-      "exampleSentences": [
-        {
-          "id": "h1pgd003",
-          "corpus": "cantohok",
-          "line": "h1pgd003"
-        }
-      ]
+      "word": "conjunction"
     },
     {
       "id": "rrswlm82",
-      "word": "union",
-      "meaning": "joining or combining of things",
-      "note": "formal, mostly for writing",
-      "exampleSentences": [
-        {
-          "id": "r25t07l5",
-          "corpus": "cantohok",
-          "line": "r25t07l5"
-        }
-      ]
+      "word": "union"
     }
   ],
   "traditional": "結合",
   "jyutping": "git3 hap6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, mostly for writing",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h1pgd003",
+      "corpus": "cantohok",
+      "line": "h1pgd003"
+    },
+    {
+      "id": "r25t07l5",
+      "corpus": "cantohok",
+      "line": "r25t07l5"
+    }
+  ]
 }

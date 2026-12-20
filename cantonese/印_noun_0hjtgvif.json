@@ -1,40 +1,36 @@
 {
   "id": "0hjtgvif",
   "partOfSpeech": "noun",
+  "meaning": "mark or imprint left on a surface",
   "english": [
     {
       "id": "uylf5jt4",
-      "word": "print",
-      "meaning": "mark or imprint left on a surface",
-      "note": "Careful: not a postage stamp, which is [郵票 jau4 piu3](gttlhty7)",
-      "exampleSentences": [
-        {
-          "id": "qhkpql1r",
-          "corpus": "cantohok",
-          "line": "qhkpql1r"
-        },
-        {
-          "id": "ryivovzc",
-          "corpus": "cantohok",
-          "line": "qo9qle0q"
-        }
-      ]
+      "word": "print"
     },
     {
       "id": "sv20zd3u",
-      "word": "stamp",
-      "meaning": "mark or imprint left on a surface",
-      "note": "Careful: not a postage stamp, which is [郵票 jau4 piu3](gttlhty7)",
-      "exampleSentences": [
-        {
-          "id": "t9jz8s5u",
-          "corpus": "cantohok",
-          "line": "t9jz8s5u"
-        }
-      ]
+      "word": "stamp"
     }
   ],
   "traditional": "印",
   "jyutping": "jan3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: not a postage stamp, which is [郵票 jau4 piu3](gttlhty7)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qhkpql1r",
+      "corpus": "cantohok",
+      "line": "qhkpql1r"
+    },
+    {
+      "id": "ryivovzc",
+      "corpus": "cantohok",
+      "line": "qo9qle0q"
+    },
+    {
+      "id": "t9jz8s5u",
+      "corpus": "cantohok",
+      "line": "t9jz8s5u"
+    }
+  ]
 }

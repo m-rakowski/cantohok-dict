@@ -1,66 +1,60 @@
 {
   "id": "7nhwojlb",
   "partOfSpeech": "noun",
+  "meaning": "a share or portion",
   "english": [
     {
       "id": "ay4jihfg",
-      "word": "share",
-      "meaning": "a share or portion",
-      "note": "also the classifier for a serving of food, a newspaper, a report, a contract or a job. For a section of a whole, see [部分 bou6 fan6](s2f5rtux)",
-      "exampleSentences": [
-        {
-          "id": "flv622bc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575849"
-        },
-        {
-          "id": "uc65cwax",
-          "corpus": "cantohok",
-          "line": "uc65cwax"
-        },
-        {
-          "id": "7elybwu8",
-          "corpus": "cantohok",
-          "line": "2v8nq4j4"
-        },
-        {
-          "id": "yf0gzpiu",
-          "corpus": "cantohok",
-          "line": "mcw9prpo"
-        },
-        {
-          "id": "45wg8k0l",
-          "corpus": "cantohok",
-          "line": "er9dzgwy"
-        },
-        {
-          "id": "1u970b9s",
-          "corpus": "cantohok",
-          "line": "uf1dccvr"
-        },
-        {
-          "id": "9vatl2qk",
-          "corpus": "cantohok",
-          "line": "dwtgbiyw"
-        }
-      ]
+      "word": "share"
     },
     {
       "id": "bm7zqq01",
-      "word": "part",
-      "meaning": "a share or portion",
-      "note": "also the classifier for a serving of food, a newspaper, a report, a contract or a job. For a section of a whole, see [部分 bou6 fan6](s2f5rtux)",
-      "exampleSentences": []
+      "word": "part"
     },
     {
       "id": "r0y7f9p9",
-      "word": "portion",
-      "meaning": "a share or portion",
-      "note": "also the classifier for a serving of food, a newspaper, a report, a contract or a job. For a section of a whole, see [部分 bou6 fan6](s2f5rtux)",
-      "exampleSentences": []
+      "word": "portion"
     }
   ],
   "traditional": "份",
   "jyutping": "fan6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "also the classifier for a serving of food, a newspaper, a report, a contract or a job. For a section of a whole, see [部分 bou6 fan6](s2f5rtux)",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "flv622bc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575849"
+    },
+    {
+      "id": "uc65cwax",
+      "corpus": "cantohok",
+      "line": "uc65cwax"
+    },
+    {
+      "id": "7elybwu8",
+      "corpus": "cantohok",
+      "line": "2v8nq4j4"
+    },
+    {
+      "id": "yf0gzpiu",
+      "corpus": "cantohok",
+      "line": "mcw9prpo"
+    },
+    {
+      "id": "45wg8k0l",
+      "corpus": "cantohok",
+      "line": "er9dzgwy"
+    },
+    {
+      "id": "1u970b9s",
+      "corpus": "cantohok",
+      "line": "uf1dccvr"
+    },
+    {
+      "id": "9vatl2qk",
+      "corpus": "cantohok",
+      "line": "dwtgbiyw"
+    }
+  ]
 }

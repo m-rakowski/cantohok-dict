@@ -34,14 +34,8 @@ test('collectTakenIds: page ids, English entry ids, sentence ids and pages-by-id
       partOfSpeech: 'noun',
       jyutping: 'dik1 si2',
       meaning: 'taxi',
-      english: [
-        {
-          id: 'aaaaaaa1',
-          word: 'cab',
-          exampleSentences: [{ id: 'sssssss1', english: 'e', traditional: 't', jyutping: 'j' }],
-        },
-        { word: 'taxi', exampleSentences: [] },
-      ],
+      english: [{ id: 'aaaaaaa1', word: 'cab' }, { word: 'taxi' }],
+      exampleSentences: [{ id: 'sssssss1', english: 'e', traditional: 't', jyutping: 'j' }],
     }),
     'pages-by-id.json': JSON.stringify({ aaaaaaa1: 'cccccccc', cccccccc: 'cccccccc', dddddddd: 'cccccccc' }),
   })

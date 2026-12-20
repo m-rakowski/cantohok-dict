@@ -1,37 +1,37 @@
 {
   "id": "w19r1cmd",
   "partOfSpeech": "noun",
+  "meaning": "the sound of someone speaking",
   "english": [
     {
       "id": "r5pi9oi4",
-      "word": "voice",
-      "meaning": "the sound of someone speaking",
-      "note": "also used for sound in general, not only a person's voice",
-      "exampleSentences": [
-        {
-          "id": "pkkz7mvz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39129854"
-        },
-        {
-          "id": "jh3p1b1h",
-          "corpus": "cantohok",
-          "line": "jh3p1b1h"
-        },
-        {
-          "id": "zu4azt42",
-          "corpus": "cantohok",
-          "line": "v1wja0ui"
-        },
-        {
-          "id": "wm1bxpo4",
-          "corpus": "cantohok",
-          "line": "kz6ur374"
-        }
-      ]
+      "word": "voice"
     }
   ],
   "traditional": "聲音",
   "jyutping": "sing1 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also used for sound in general, not only a person's voice",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pkkz7mvz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39129854"
+    },
+    {
+      "id": "jh3p1b1h",
+      "corpus": "cantohok",
+      "line": "jh3p1b1h"
+    },
+    {
+      "id": "zu4azt42",
+      "corpus": "cantohok",
+      "line": "v1wja0ui"
+    },
+    {
+      "id": "wm1bxpo4",
+      "corpus": "cantohok",
+      "line": "kz6ur374"
+    }
+  ]
 }

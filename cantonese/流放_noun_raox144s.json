@@ -1,33 +1,33 @@
 {
   "id": "raox144s",
   "partOfSpeech": "noun",
+  "meaning": "banishment, being sent into exile as punishment",
   "english": [
     {
       "id": "4exsht6i",
-      "word": "banishment",
-      "meaning": "banishment, being sent into exile as punishment",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "8bvyeaq5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38874117"
-        },
-        {
-          "id": "mkiloks8",
-          "corpus": "cantohok",
-          "line": "mkiloks8"
-        },
-        {
-          "id": "uxbe2l58",
-          "corpus": "hambaanglaang",
-          "line": "00220#0008"
-        }
-      ]
+      "word": "banishment"
     }
   ],
   "traditional": "流放",
   "jyutping": "lau4 fong3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8bvyeaq5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38874117"
+    },
+    {
+      "id": "mkiloks8",
+      "corpus": "cantohok",
+      "line": "mkiloks8"
+    },
+    {
+      "id": "uxbe2l58",
+      "corpus": "hambaanglaang",
+      "line": "00220#0008"
+    }
+  ]
 }

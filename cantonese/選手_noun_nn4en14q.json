@@ -1,45 +1,41 @@
 {
   "id": "nn4en14q",
   "partOfSpeech": "noun",
+  "meaning": "player or contestant in a competition",
   "english": [
     {
       "id": "osk1giha",
-      "word": "athlete",
-      "meaning": "player or contestant in a competition",
-      "note": "someone taking part in a contest. An athlete in general is [運動員 wan6 dung6 jyun4](erry8g2h)",
-      "exampleSentences": [
-        {
-          "id": "payv127t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834863"
-        },
-        {
-          "id": "gwl1xawj",
-          "corpus": "cantohok",
-          "line": "gwl1xawj"
-        }
-      ]
+      "word": "athlete"
     },
     {
       "id": "miekpm9w",
-      "word": "competitor",
-      "meaning": "player or contestant in a competition",
-      "note": "someone taking part in a contest. An athlete in general is [運動員 wan6 dung6 jyun4](erry8g2h)",
-      "exampleSentences": [
-        {
-          "id": "ajxdd848",
-          "corpus": "cantohok",
-          "line": "12kus4k9"
-        },
-        {
-          "id": "d9aeg193",
-          "corpus": "cantohok",
-          "line": "yomsv1hc"
-        }
-      ]
+      "word": "competitor"
     }
   ],
   "traditional": "選手",
   "jyutping": "syun2 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "someone taking part in a contest. An athlete in general is [運動員 wan6 dung6 jyun4](erry8g2h)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "payv127t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834863"
+    },
+    {
+      "id": "gwl1xawj",
+      "corpus": "cantohok",
+      "line": "gwl1xawj"
+    },
+    {
+      "id": "ajxdd848",
+      "corpus": "cantohok",
+      "line": "12kus4k9"
+    },
+    {
+      "id": "d9aeg193",
+      "corpus": "cantohok",
+      "line": "yomsv1hc"
+    }
+  ]
 }

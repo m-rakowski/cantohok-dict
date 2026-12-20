@@ -1,27 +1,27 @@
 {
   "id": "bqdwxyi1",
   "partOfSpeech": "phrase",
+  "meaning": "passed on from one person or place to another",
   "english": [
     {
       "id": "g8dvgg3c",
-      "word": "passed from … to",
-      "meaning": "passed on from one person or place to another",
-      "note": "the starting point goes after 由 jau4, the end point after 傳到",
-      "exampleSentences": [
-        {
-          "id": "bsbfn4rp",
-          "corpus": "cantohok",
-          "line": "bsbfn4rp"
-        },
-        {
-          "id": "x15pwgmr",
-          "corpus": "cantohok",
-          "line": "0l32c6us"
-        }
-      ]
+      "word": "passed from … to"
     }
   ],
   "traditional": "由…傳到",
   "jyutping": "jau4 … cyun4 dou3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the starting point goes after 由 jau4, the end point after 傳到",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "bsbfn4rp",
+      "corpus": "cantohok",
+      "line": "bsbfn4rp"
+    },
+    {
+      "id": "x15pwgmr",
+      "corpus": "cantohok",
+      "line": "0l32c6us"
+    }
+  ]
 }

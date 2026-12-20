@@ -1,26 +1,26 @@
 {
   "id": "gjcd3ti7",
   "partOfSpeech": "phrase",
+  "meaning": "in the past, formerly",
   "english": [
     {
       "id": "5m2vk071",
-      "word": "in the past",
-      "meaning": "in the past, formerly",
-      "exampleSentences": [
-        {
-          "id": "hpahb7si",
-          "corpus": "hkcancor",
-          "line": "4eab2355997bb4ab"
-        },
-        {
-          "id": "9j4kv2xi",
-          "corpus": "hkcancor",
-          "line": "f0bdb26c96464667"
-        }
-      ]
+      "word": "in the past"
     }
   ],
   "traditional": "以往",
   "jyutping": "ji5 wong5",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "hpahb7si",
+      "corpus": "hkcancor",
+      "line": "4eab2355997bb4ab"
+    },
+    {
+      "id": "9j4kv2xi",
+      "corpus": "hkcancor",
+      "line": "f0bdb26c96464667"
+    }
+  ]
 }

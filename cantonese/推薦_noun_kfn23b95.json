@@ -1,35 +1,31 @@
 {
   "id": "kfn23b95",
   "partOfSpeech": "noun",
+  "meaning": "recommendation or endorsement",
   "english": [
     {
       "id": "jyg5top3",
-      "word": "commendation",
-      "meaning": "recommendation or endorsement",
-      "note": "a recommendation letter is [推薦信 teoi1 zin3 seon3](m8sssh68)",
-      "exampleSentences": [
-        {
-          "id": "iit6a7gf",
-          "corpus": "cantohok",
-          "line": "iit6a7gf"
-        }
-      ]
+      "word": "commendation"
     },
     {
       "id": "budt9pw8",
-      "word": "recommendation",
-      "meaning": "recommendation or endorsement",
-      "note": "a recommendation letter is [推薦信 teoi1 zin3 seon3](m8sssh68)",
-      "exampleSentences": [
-        {
-          "id": "5n96p200",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263271"
-        }
-      ]
+      "word": "recommendation"
     }
   ],
   "traditional": "推薦",
   "jyutping": "teoi1 zin3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a recommendation letter is [推薦信 teoi1 zin3 seon3](m8sssh68)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "iit6a7gf",
+      "corpus": "cantohok",
+      "line": "iit6a7gf"
+    },
+    {
+      "id": "5n96p200",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263271"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "swvfzh2w",
   "partOfSpeech": "noun",
+  "meaning": "the particular year something dates from",
   "english": [
     {
       "id": "tnrikjzm",
-      "word": "year",
-      "meaning": "the particular year something dates from",
-      "note": "not the word for counting years, which is [年 nin4](xaos2ry8). \"This year\" is [今年 gam1 nin2](eazm7sgw).",
-      "exampleSentences": [
-        {
-          "id": "frlncc9m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40974352"
-        },
-        {
-          "id": "09hkv7le",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069683"
-        },
-        {
-          "id": "zg3obf7b",
-          "corpus": "cantohok",
-          "line": "7h3anyeb"
-        }
-      ]
+      "word": "year"
     }
   ],
   "traditional": "年份",
   "jyutping": "nin4 fan6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "not the word for counting years, which is [年 nin4](xaos2ry8). \"This year\" is [今年 gam1 nin2](eazm7sgw).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "frlncc9m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40974352"
+    },
+    {
+      "id": "09hkv7le",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069683"
+    },
+    {
+      "id": "zg3obf7b",
+      "corpus": "cantohok",
+      "line": "7h3anyeb"
+    }
+  ]
 }

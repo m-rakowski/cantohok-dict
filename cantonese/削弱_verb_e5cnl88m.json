@@ -1,37 +1,32 @@
 {
   "id": "e5cnl88m",
   "partOfSpeech": "verb",
+  "meaning": "make less strong or effective",
   "english": [
     {
       "id": "kvyndytk",
-      "word": "impair",
-      "meaning": "make less strong or effective",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "goaobubu",
-          "corpus": "cantohok",
-          "line": "goaobubu"
-        }
-      ]
+      "word": "impair"
     },
     {
       "id": "gaepjqb8",
-      "word": "weaken",
-      "meaning": "make less strong or effective",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "m4l26i44",
-          "corpus": "cantohok",
-          "line": "m4l26i44"
-        }
-      ]
+      "word": "weaken"
     }
   ],
   "traditional": "削弱",
   "jyutping": "soek3 joek6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "goaobubu",
+      "corpus": "cantohok",
+      "line": "goaobubu"
+    },
+    {
+      "id": "m4l26i44",
+      "corpus": "cantohok",
+      "line": "m4l26i44"
+    }
+  ]
 }

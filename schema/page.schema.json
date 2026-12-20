@@ -28,30 +28,9 @@
         "word": {
           "pattern": "\\S",
           "type": ["string", "null"]
-        },
-        "meaning": {
-          "$ref": "#/$defs/nonEmptyString"
-        },
-        "register": {
-          "description": "Only when the word needs a warning: written (read, not said: people say another word), vulgar (swearing, crude, slurs), slang (casual street talk). An ordinary word has none.",
-          "enum": ["written", "vulgar", "slang"]
-        },
-        "note": {
-          "$ref": "#/$defs/nonEmptyString",
-          "description": "Short context in plain words. A word it names may be a link to its page: [字 jyutping](pageId), the words starting with that page's traditional (CONTRIBUTING.md)."
-        },
-        "checked": {
-          "const": true,
-          "description": "A person has checked this word's meaning and note (on cantohok.com: Yes on the word, or an approved edit). Absent: written by AI and not checked yet."
-        },
-        "exampleSentences": {
-          "items": {
-            "$ref": "#/$defs/example"
-          },
-          "type": "array"
         }
       },
-      "required": ["word", "meaning", "exampleSentences"],
+      "required": ["word"],
       "type": "object"
     },
     "nonEmptyString": {
@@ -85,6 +64,10 @@
         null
       ]
     },
+    "meaning": {
+      "$ref": "#/$defs/nonEmptyString",
+      "description": "What the word means on this page, in plain words. One for the page: its English words name the same sense."
+    },
     "english": {
       "items": {
         "$ref": "#/$defs/englishEntry"
@@ -97,6 +80,14 @@
     },
     "jyutping": {
       "$ref": "#/$defs/nonEmptyString"
+    },
+    "register": {
+      "description": "Only when the word needs a warning: written (read, not said: people say another word), vulgar (swearing, crude, slurs), slang (casual street talk). An ordinary word has none.",
+      "enum": ["written", "vulgar", "slang"]
+    },
+    "note": {
+      "$ref": "#/$defs/nonEmptyString",
+      "description": "Short context in plain words, for the whole page. A word it names may be a link to its page: [字 jyutping](pageId), the words starting with that page's traditional (CONTRIBUTING.md)."
     },
     "basedOn": {
       "description": "The open dictionary the page was first written from: its text was copied and then edited, so the page credits it (CC-Canto, CC-CEDICT, Wiktionary; all CC BY-SA, see CREDITS.md). Kept however much the page changes later.",
@@ -130,6 +121,17 @@
         "name"
       ]
     },
+    "checked": {
+      "const": true,
+      "description": "A person has checked this page's meaning and note (on cantohok.com: Yes on the page, or an approved edit). Absent: written by AI and not checked yet."
+    },
+    "exampleSentences": {
+      "description": "The sentences the page shows, in order. May be empty.",
+      "items": {
+        "$ref": "#/$defs/example"
+      },
+      "type": "array"
+    },
     "variants": {
       "items": {
         "pattern": "^\\S(?:.*\\S)?$",
@@ -140,6 +142,6 @@
       "uniqueItems": true
     }
   },
-  "required": ["id", "traditional", "partOfSpeech", "jyutping", "english"],
+  "required": ["id", "traditional", "partOfSpeech", "jyutping", "english", "meaning", "exampleSentences"],
   "type": "object"
 }

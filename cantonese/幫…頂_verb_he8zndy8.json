@@ -1,32 +1,32 @@
 {
   "id": "he8zndy8",
   "partOfSpeech": "verb",
+  "meaning": "to take over someone's duty for them",
   "english": [
     {
       "id": "u6yfy4bt",
-      "word": "relieve",
-      "meaning": "to take over someone's duty for them",
-      "note": "the person you're relieving goes between 幫 bong1 and 頂 ding2, eg. for a work shift or a post",
-      "exampleSentences": [
-        {
-          "id": "balql7di",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38941356"
-        },
-        {
-          "id": "sqsl6ur3",
-          "corpus": "cantohok",
-          "line": "sqsl6ur3"
-        },
-        {
-          "id": "37uk5z5g",
-          "corpus": "cantohok",
-          "line": "2aqdvory"
-        }
-      ]
+      "word": "relieve"
     }
   ],
   "traditional": "幫…頂",
   "jyutping": "bong1 … ding2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person you're relieving goes between 幫 bong1 and 頂 ding2, eg. for a work shift or a post",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "balql7di",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38941356"
+    },
+    {
+      "id": "sqsl6ur3",
+      "corpus": "cantohok",
+      "line": "sqsl6ur3"
+    },
+    {
+      "id": "37uk5z5g",
+      "corpus": "cantohok",
+      "line": "2aqdvory"
+    }
+  ]
 }

@@ -1,90 +1,79 @@
 {
   "id": "9jlshvcx",
   "partOfSpeech": "verb",
+  "meaning": "to send by post or courier",
   "english": [
     {
       "id": "0peu2xpa",
-      "word": "send",
-      "meaning": "to send by post or courier",
-      "note": "the thing goes first, then 俾 bei2 and the person: 寄封信俾我 gei3 fung1 seon3 bei2 ngo5 \"mail me a letter\".",
-      "exampleSentences": [
-        {
-          "id": "toy8qt5j",
-          "corpus": "tatoeba",
-          "line": "4675927"
-        },
-        {
-          "id": "doxxa780",
-          "corpus": "cantohok",
-          "line": "doxxa780"
-        },
-        {
-          "id": "5rif0gk1",
-          "corpus": "cantohok",
-          "line": "5ua8ne52"
-        },
-        {
-          "id": "0x3bwvqw",
-          "corpus": "cantohok",
-          "line": "0sefzizj"
-        },
-        {
-          "id": "t0mzdgts",
-          "corpus": "tatoeba",
-          "line": "7066674"
-        },
-        {
-          "id": "4iuth21r",
-          "corpus": "cantohok",
-          "line": "2ignk9h4"
-        }
-      ]
+      "word": "send"
     },
     {
       "id": "yv0csnfp",
-      "word": "mail",
-      "meaning": "to send by post or courier",
-      "note": "the thing goes first, then 俾 bei2 and the person: 寄封信俾我 gei3 fung1 seon3 bei2 ngo5 \"mail me a letter\".",
-      "exampleSentences": [
-        {
-          "id": "be7wh302",
-          "corpus": "cantohok",
-          "line": "bqbn8pod"
-        },
-        {
-          "id": "5aplttus",
-          "corpus": "cantohok",
-          "line": "1spyxfwt"
-        }
-      ]
+      "word": "mail"
     },
     {
       "id": "volv5ytg",
-      "word": "post",
-      "meaning": "to send by post or courier",
-      "note": "the thing goes first, then 俾 bei2 and the person: 寄封信俾我 gei3 fung1 seon3 bei2 ngo5 \"mail me a letter\".",
-      "exampleSentences": []
+      "word": "post"
     },
     {
       "id": "i54vkbg5",
-      "word": "ship",
-      "meaning": "to send by post or courier",
-      "note": "the thing goes first, then 俾 bei2 and the person: 寄封信俾我 gei3 fung1 seon3 bei2 ngo5 \"mail me a letter\".",
-      "exampleSentences": [
-        {
-          "id": "ugs26wf5",
-          "corpus": "cantohok",
-          "line": "ugs26wf5"
-        },
-        {
-          "id": "68ush7y3",
-          "corpus": "cantohok",
-          "line": "k00ka55z"
-        }
-      ]
+      "word": "ship"
     }
   ],
   "traditional": "寄",
   "jyutping": "gei3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the thing goes first, then 俾 bei2 and the person: 寄封信俾我 gei3 fung1 seon3 bei2 ngo5 \"mail me a letter\".",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "toy8qt5j",
+      "corpus": "tatoeba",
+      "line": "4675927"
+    },
+    {
+      "id": "doxxa780",
+      "corpus": "cantohok",
+      "line": "doxxa780"
+    },
+    {
+      "id": "5rif0gk1",
+      "corpus": "cantohok",
+      "line": "5ua8ne52"
+    },
+    {
+      "id": "0x3bwvqw",
+      "corpus": "cantohok",
+      "line": "0sefzizj"
+    },
+    {
+      "id": "t0mzdgts",
+      "corpus": "tatoeba",
+      "line": "7066674"
+    },
+    {
+      "id": "4iuth21r",
+      "corpus": "cantohok",
+      "line": "2ignk9h4"
+    },
+    {
+      "id": "be7wh302",
+      "corpus": "cantohok",
+      "line": "bqbn8pod"
+    },
+    {
+      "id": "5aplttus",
+      "corpus": "cantohok",
+      "line": "1spyxfwt"
+    },
+    {
+      "id": "ugs26wf5",
+      "corpus": "cantohok",
+      "line": "ugs26wf5"
+    },
+    {
+      "id": "68ush7y3",
+      "corpus": "cantohok",
+      "line": "k00ka55z"
+    }
+  ]
 }

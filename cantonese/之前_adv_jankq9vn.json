@@ -1,73 +1,66 @@
 {
   "id": "jankq9vn",
   "partOfSpeech": "adv",
+  "meaning": "previously",
   "english": [
     {
       "id": "nkoumgan",
-      "word": "before",
-      "meaning": "previously",
-      "note": "Careful: it goes after the time, \"before six\" is 六點之前 luk6 dim2 zi1 cin4",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "ivecbhsh",
-          "corpus": "tatoeba",
-          "line": "5795805"
-        },
-        {
-          "id": "uuhi1xta",
-          "corpus": "cantohok",
-          "line": "uuhi1xta"
-        },
-        {
-          "id": "kpep5e9a",
-          "corpus": "tatoeba",
-          "line": "616141"
-        }
-      ]
+      "word": "before"
     },
     {
       "id": "lqk9kdgz",
-      "word": "previously",
-      "meaning": "previously",
-      "note": "Careful: it goes after the time, \"before six\" is 六點之前 luk6 dim2 zi1 cin4",
-      "exampleSentences": [
-        {
-          "id": "7epag21b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925035"
-        },
-        {
-          "id": "waytd9cq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180333"
-        },
-        {
-          "id": "b3x1h7no",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671415"
-        },
-        {
-          "id": "w8uznulg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141010"
-        },
-        {
-          "id": "oqay6e7u",
-          "corpus": "cantohok",
-          "line": "oqay6e7u"
-        }
-      ]
+      "word": "previously"
     },
     {
       "id": "rwzpw87u",
-      "word": "beforehand",
-      "meaning": "previously",
-      "note": "Careful: it goes after the time, \"before six\" is 六點之前 luk6 dim2 zi1 cin4",
-      "exampleSentences": []
+      "word": "beforehand"
     }
   ],
   "traditional": "之前",
   "jyutping": "zi1 cin4",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "Careful: it goes after the time, \"before six\" is 六點之前 luk6 dim2 zi1 cin4",
+  "cantonesePartOfSpeech": "direction word",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "ivecbhsh",
+      "corpus": "tatoeba",
+      "line": "5795805"
+    },
+    {
+      "id": "uuhi1xta",
+      "corpus": "cantohok",
+      "line": "uuhi1xta"
+    },
+    {
+      "id": "kpep5e9a",
+      "corpus": "tatoeba",
+      "line": "616141"
+    },
+    {
+      "id": "7epag21b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925035"
+    },
+    {
+      "id": "waytd9cq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180333"
+    },
+    {
+      "id": "b3x1h7no",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671415"
+    },
+    {
+      "id": "w8uznulg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141010"
+    },
+    {
+      "id": "oqay6e7u",
+      "corpus": "cantohok",
+      "line": "oqay6e7u"
+    }
+  ]
 }

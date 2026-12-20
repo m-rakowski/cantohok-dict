@@ -1,49 +1,41 @@
 {
   "id": "d67uf7su",
   "partOfSpeech": "verb",
+  "meaning": "to shine with a flickering light",
   "english": [
     {
       "id": "vlf8emp6",
-      "word": "shimmer",
-      "meaning": "to shine with a flickering light",
-      "note": "more written than everyday speech",
-      "exampleSentences": [
-        {
-          "id": "ktcxzdvp",
-          "corpus": "cantohok",
-          "line": "ktcxzdvp"
-        }
-      ]
+      "word": "shimmer"
     },
     {
       "id": "z3d38xis",
-      "word": "glint",
-      "meaning": "to shine with a flickering light",
-      "note": "more written than everyday speech",
-      "exampleSentences": [
-        {
-          "id": "0nrlgd6e",
-          "corpus": "cantohok",
-          "line": "0nrlgd6e"
-        }
-      ]
+      "word": "glint"
     },
     {
       "id": "cqj07z9u",
-      "word": "twinkle",
-      "meaning": "to shine with a flickering light",
-      "register": "written",
-      "note": "more written than everyday speech",
-      "exampleSentences": [
-        {
-          "id": "pby04vxq",
-          "corpus": "cantohok",
-          "line": "pby04vxq"
-        }
-      ]
+      "word": "twinkle"
     }
   ],
   "traditional": "閃爍",
   "jyutping": "sim2 soek3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "more written than everyday speech",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ktcxzdvp",
+      "corpus": "cantohok",
+      "line": "ktcxzdvp"
+    },
+    {
+      "id": "0nrlgd6e",
+      "corpus": "cantohok",
+      "line": "0nrlgd6e"
+    },
+    {
+      "id": "pby04vxq",
+      "corpus": "cantohok",
+      "line": "pby04vxq"
+    }
+  ]
 }

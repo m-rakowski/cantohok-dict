@@ -1,32 +1,32 @@
 {
   "id": "octbdz3j",
   "partOfSpeech": "prep",
+  "meaning": "inside, within",
   "english": [
     {
       "id": "ejvblyc9",
-      "word": "inside",
-      "meaning": "inside, within",
-      "note": "goes after the place or container, the reverse of English \"inside the …\". Similar in meaning: [入面 jap6 min6](xm7ca55q)",
-      "exampleSentences": [
-        {
-          "id": "kwk5tayc",
-          "corpus": "hkcancor",
-          "line": "3c161dcaa48cd8cb"
-        },
-        {
-          "id": "gi6xujlw",
-          "corpus": "hkcancor",
-          "line": "6d1c8456ae1bde21"
-        },
-        {
-          "id": "88xpoy3x",
-          "corpus": "hkcancor",
-          "line": "ad235146ec5ed635"
-        }
-      ]
+      "word": "inside"
     }
   ],
   "traditional": "裏邊",
   "jyutping": "leoi5 bin6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the place or container, the reverse of English \"inside the …\". Similar in meaning: [入面 jap6 min6](xm7ca55q)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "kwk5tayc",
+      "corpus": "hkcancor",
+      "line": "3c161dcaa48cd8cb"
+    },
+    {
+      "id": "gi6xujlw",
+      "corpus": "hkcancor",
+      "line": "6d1c8456ae1bde21"
+    },
+    {
+      "id": "88xpoy3x",
+      "corpus": "hkcancor",
+      "line": "ad235146ec5ed635"
+    }
+  ]
 }

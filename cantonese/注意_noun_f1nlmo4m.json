@@ -1,65 +1,61 @@
 {
   "id": "f1nlmo4m",
   "partOfSpeech": "noun",
+  "meaning": "attention; care against danger",
   "english": [
     {
       "id": "oihoxqth",
-      "word": "caution",
-      "meaning": "attention; care against danger",
-      "note": "very common as a verb too, \"pay attention, watch out\", eg. a teacher in class, a warning sign",
-      "exampleSentences": [
-        {
-          "id": "ofa9omxf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33090722"
-        },
-        {
-          "id": "yb38hif7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929648"
-        },
-        {
-          "id": "sgz0g9ii",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071580"
-        },
-        {
-          "id": "e0xgj6dp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272129"
-        },
-        {
-          "id": "yjxaacg2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38957394"
-        },
-        {
-          "id": "kw33s6wv",
-          "corpus": "cantohok",
-          "line": "kw33s6wv"
-        }
-      ]
+      "word": "caution"
     },
     {
       "id": "e4uw92jg",
-      "word": "attention",
-      "meaning": "attention; care against danger",
-      "note": "very common as a verb too, \"pay attention, watch out\", eg. a teacher in class, a warning sign",
-      "exampleSentences": [
-        {
-          "id": "7slk34vv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39464897"
-        },
-        {
-          "id": "2dj0m0z3",
-          "corpus": "cantohok",
-          "line": "2dj0m0z3"
-        }
-      ]
+      "word": "attention"
     }
   ],
   "traditional": "注意",
   "jyutping": "zyu3 ji3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "very common as a verb too, \"pay attention, watch out\", eg. a teacher in class, a warning sign",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ofa9omxf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33090722"
+    },
+    {
+      "id": "yb38hif7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929648"
+    },
+    {
+      "id": "sgz0g9ii",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071580"
+    },
+    {
+      "id": "e0xgj6dp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272129"
+    },
+    {
+      "id": "yjxaacg2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38957394"
+    },
+    {
+      "id": "kw33s6wv",
+      "corpus": "cantohok",
+      "line": "kw33s6wv"
+    },
+    {
+      "id": "7slk34vv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39464897"
+    },
+    {
+      "id": "2dj0m0z3",
+      "corpus": "cantohok",
+      "line": "2dj0m0z3"
+    }
+  ]
 }

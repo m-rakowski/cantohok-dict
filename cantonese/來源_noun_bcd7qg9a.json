@@ -1,73 +1,70 @@
 {
   "id": "bcd7qg9a",
   "partOfSpeech": "noun",
+  "meaning": "where something comes from",
   "english": [
     {
       "id": "8hs8y7jq",
-      "word": "source",
-      "meaning": "where something comes from",
-      "exampleSentences": [
-        {
-          "id": "fcs1im2e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834440"
-        },
-        {
-          "id": "3c9pb3y8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38903405"
-        },
-        {
-          "id": "vvpi9ewu",
-          "corpus": "cantohok",
-          "line": "vvpi9ewu"
-        },
-        {
-          "id": "z0iw3duh",
-          "corpus": "cantohok",
-          "line": "19t0laan"
-        },
-        {
-          "id": "ciw756b4",
-          "corpus": "cantohok",
-          "line": "fs3hrqj9"
-        },
-        {
-          "id": "6g0b8du7",
-          "corpus": "cantohok",
-          "line": "bgxpfze4"
-        },
-        {
-          "id": "84uvstfr",
-          "corpus": "cantohok",
-          "line": "2xdl8c1f"
-        }
-      ]
+      "word": "source"
     },
     {
       "id": "4mph9i8r",
-      "word": "origin",
-      "meaning": "where something comes from",
-      "exampleSentences": [
-        {
-          "id": "0yqh594c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31209265"
-        },
-        {
-          "id": "tt9ew9au",
-          "corpus": "cantohok",
-          "line": "tt9ew9au"
-        },
-        {
-          "id": "6u4zgsvr",
-          "corpus": "cantohok",
-          "line": "ddbt7ytd"
-        }
-      ]
+      "word": "origin"
     }
   ],
   "traditional": "來源",
   "jyutping": "loi4 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fcs1im2e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834440"
+    },
+    {
+      "id": "3c9pb3y8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38903405"
+    },
+    {
+      "id": "vvpi9ewu",
+      "corpus": "cantohok",
+      "line": "vvpi9ewu"
+    },
+    {
+      "id": "z0iw3duh",
+      "corpus": "cantohok",
+      "line": "19t0laan"
+    },
+    {
+      "id": "ciw756b4",
+      "corpus": "cantohok",
+      "line": "fs3hrqj9"
+    },
+    {
+      "id": "6g0b8du7",
+      "corpus": "cantohok",
+      "line": "bgxpfze4"
+    },
+    {
+      "id": "84uvstfr",
+      "corpus": "cantohok",
+      "line": "2xdl8c1f"
+    },
+    {
+      "id": "0yqh594c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31209265"
+    },
+    {
+      "id": "tt9ew9au",
+      "corpus": "cantohok",
+      "line": "tt9ew9au"
+    },
+    {
+      "id": "6u4zgsvr",
+      "corpus": "cantohok",
+      "line": "ddbt7ytd"
+    }
+  ]
 }

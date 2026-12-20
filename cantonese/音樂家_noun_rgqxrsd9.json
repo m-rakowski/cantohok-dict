@@ -1,31 +1,31 @@
 {
   "id": "rgqxrsd9",
   "partOfSpeech": "noun",
+  "meaning": "musician",
   "english": [
     {
       "id": "fnhsdirn",
-      "word": "musician",
-      "meaning": "musician",
-      "exampleSentences": [
-        {
-          "id": "wxvjtt1b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39009163"
-        },
-        {
-          "id": "58qk6i8n",
-          "corpus": "cantohok",
-          "line": "58qk6i8n"
-        },
-        {
-          "id": "xstpa4ai",
-          "corpus": "tatoeba",
-          "line": "389933"
-        }
-      ]
+      "word": "musician"
     }
   ],
   "traditional": "音樂家",
   "jyutping": "jam1 ngok6 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wxvjtt1b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39009163"
+    },
+    {
+      "id": "58qk6i8n",
+      "corpus": "cantohok",
+      "line": "58qk6i8n"
+    },
+    {
+      "id": "xstpa4ai",
+      "corpus": "tatoeba",
+      "line": "389933"
+    }
+  ]
 }

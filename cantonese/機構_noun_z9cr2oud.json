@@ -1,67 +1,60 @@
 {
   "id": "z9cr2oud",
   "partOfSpeech": "noun",
+  "meaning": "an established organization or agency",
   "english": [
     {
       "id": "igq403aq",
-      "word": "institution",
-      "meaning": "an established organization or agency",
-      "note": "a charity is a [慈善機構 ci4 sin6 gei1 kau3](vbfh0iq4)",
-      "exampleSentences": [
-        {
-          "id": "ohsuol8d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34358920"
-        },
-        {
-          "id": "flvidl12",
-          "corpus": "cantohok",
-          "line": "usxj3ixm"
-        },
-        {
-          "id": "t14gchaq",
-          "corpus": "cantohok",
-          "line": "t14gchaq"
-        },
-        {
-          "id": "s4h0fzbm",
-          "corpus": "cantohok",
-          "line": "rnuubfj0"
-        },
-        {
-          "id": "yz1nriyw",
-          "corpus": "cantohok",
-          "line": "303md4ht"
-        },
-        {
-          "id": "cdew5br7",
-          "corpus": "cantohok",
-          "line": "ecp3vhyp"
-        }
-      ]
+      "word": "institution"
     },
     {
       "id": "rf0ih2ju",
-      "word": "agency",
-      "meaning": "an established organization or agency",
-      "note": "a charity is a [慈善機構 ci4 sin6 gei1 kau3](vbfh0iq4)",
-      "exampleSentences": [
-        {
-          "id": "pplmhbwf",
-          "corpus": "cantohok",
-          "line": "pplmhbwf"
-        }
-      ]
+      "word": "agency"
     },
     {
       "id": "l5wzqt03",
-      "word": "organization",
-      "meaning": "an established organization or agency",
-      "note": "a charity is a [慈善機構 ci4 sin6 gei1 kau3](vbfh0iq4)",
-      "exampleSentences": []
+      "word": "organization"
     }
   ],
   "traditional": "機構",
   "jyutping": "gei1 kau3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a charity is a [慈善機構 ci4 sin6 gei1 kau3](vbfh0iq4)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ohsuol8d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34358920"
+    },
+    {
+      "id": "flvidl12",
+      "corpus": "cantohok",
+      "line": "usxj3ixm"
+    },
+    {
+      "id": "t14gchaq",
+      "corpus": "cantohok",
+      "line": "t14gchaq"
+    },
+    {
+      "id": "s4h0fzbm",
+      "corpus": "cantohok",
+      "line": "rnuubfj0"
+    },
+    {
+      "id": "yz1nriyw",
+      "corpus": "cantohok",
+      "line": "303md4ht"
+    },
+    {
+      "id": "cdew5br7",
+      "corpus": "cantohok",
+      "line": "ecp3vhyp"
+    },
+    {
+      "id": "pplmhbwf",
+      "corpus": "cantohok",
+      "line": "pplmhbwf"
+    }
+  ]
 }

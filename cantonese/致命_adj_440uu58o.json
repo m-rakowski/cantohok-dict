@@ -1,33 +1,30 @@
 {
   "id": "440uu58o",
   "partOfSpeech": "adj",
+  "meaning": "causing death",
   "english": [
     {
       "id": "umzlq4jh",
-      "word": "deadly",
-      "meaning": "causing death",
-      "exampleSentences": [
-        {
-          "id": "mqmet19q",
-          "corpus": "cantohok",
-          "line": "mqmet19q"
-        }
-      ]
+      "word": "deadly"
     },
     {
       "id": "vckaz9f0",
-      "word": "fatal",
-      "meaning": "causing death",
-      "exampleSentences": [
-        {
-          "id": "cjodtuf7",
-          "corpus": "cantohok",
-          "line": "cjodtuf7"
-        }
-      ]
+      "word": "fatal"
     }
   ],
   "traditional": "致命",
   "jyutping": "zi3 ming6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "mqmet19q",
+      "corpus": "cantohok",
+      "line": "mqmet19q"
+    },
+    {
+      "id": "cjodtuf7",
+      "corpus": "cantohok",
+      "line": "cjodtuf7"
+    }
+  ]
 }

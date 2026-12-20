@@ -1,27 +1,27 @@
 {
   "id": "w73s1z4j",
   "partOfSpeech": "noun",
+  "meaning": "paper book for writing notes",
   "english": [
     {
       "id": "gf7lzidb",
-      "word": "notebook",
-      "meaning": "paper book for writing notes",
-      "note": "counted with [本 bun2](fc97k429). Careful: not a notebook computer, which is [手提電腦 sau2 tai4 din6 nou5](hbfjvxm7)",
-      "exampleSentences": [
-        {
-          "id": "aze847cw",
-          "corpus": "cantohok",
-          "line": "aze847cw"
-        },
-        {
-          "id": "hjueojtv",
-          "corpus": "tatoeba",
-          "line": "406512"
-        }
-      ]
+      "word": "notebook"
     }
   ],
   "traditional": "筆記簿",
   "jyutping": "bat1 gei3 bou2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [本 bun2](fc97k429). Careful: not a notebook computer, which is [手提電腦 sau2 tai4 din6 nou5](hbfjvxm7)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "aze847cw",
+      "corpus": "cantohok",
+      "line": "aze847cw"
+    },
+    {
+      "id": "hjueojtv",
+      "corpus": "tatoeba",
+      "line": "406512"
+    }
+  ]
 }

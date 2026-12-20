@@ -1,31 +1,31 @@
 {
   "id": "wm15o87o",
   "partOfSpeech": "adj",
+  "meaning": "forming part of a series",
   "english": [
     {
       "id": "fdzepnik",
-      "word": "serial",
-      "meaning": "forming part of a series",
-      "exampleSentences": [
-        {
-          "id": "yklso51k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37558014"
-        },
-        {
-          "id": "sp83hpwi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956263"
-        },
-        {
-          "id": "yfcec9b9",
-          "corpus": "cantohok",
-          "line": "yfcec9b9"
-        }
-      ]
+      "word": "serial"
     }
   ],
   "traditional": "系列",
   "jyutping": "hai6 lit6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yklso51k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37558014"
+    },
+    {
+      "id": "sp83hpwi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956263"
+    },
+    {
+      "id": "yfcec9b9",
+      "corpus": "cantohok",
+      "line": "yfcec9b9"
+    }
+  ]
 }

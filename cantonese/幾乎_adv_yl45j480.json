@@ -1,44 +1,41 @@
 {
   "id": "yl45j480",
   "partOfSpeech": "adv",
+  "meaning": "very nearly",
   "english": [
     {
       "id": "u4iwk4ni",
-      "word": "almost",
-      "meaning": "very nearly",
-      "note": "goes before what it describes: 幾乎日日 gei1 fu4 jat6 jat6 \"almost every day\". In casual speech [差唔多 caa1 m4 do1](rtmr1o83) is also common.",
-      "exampleSentences": [
-        {
-          "id": "9u44zrlg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38870839"
-        },
-        {
-          "id": "05q3ocul",
-          "corpus": "cantohok",
-          "line": "05q3ocul"
-        },
-        {
-          "id": "4a7xad7l",
-          "corpus": "cantohok",
-          "line": "4a7xad7l"
-        },
-        {
-          "id": "nqomex59",
-          "corpus": "tatoeba",
-          "line": "12112173"
-        }
-      ]
+      "word": "almost"
     },
     {
       "id": "07kneek9",
-      "word": "virtually",
-      "meaning": "very nearly",
-      "note": "goes before what it describes: 幾乎日日 gei1 fu4 jat6 jat6 \"almost every day\". In casual speech [差唔多 caa1 m4 do1](rtmr1o83) is also common.",
-      "exampleSentences": []
+      "word": "virtually"
     }
   ],
   "traditional": "幾乎",
   "jyutping": "gei1 fu4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before what it describes: 幾乎日日 gei1 fu4 jat6 jat6 \"almost every day\". In casual speech [差唔多 caa1 m4 do1](rtmr1o83) is also common.",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "9u44zrlg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38870839"
+    },
+    {
+      "id": "05q3ocul",
+      "corpus": "cantohok",
+      "line": "05q3ocul"
+    },
+    {
+      "id": "4a7xad7l",
+      "corpus": "cantohok",
+      "line": "4a7xad7l"
+    },
+    {
+      "id": "nqomex59",
+      "corpus": "tatoeba",
+      "line": "12112173"
+    }
+  ]
 }

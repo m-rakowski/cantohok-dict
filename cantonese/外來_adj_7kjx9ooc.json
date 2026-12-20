@@ -1,58 +1,50 @@
 {
   "id": "7kjx9ooc",
   "partOfSpeech": "adj",
+  "meaning": "coming from outside, not native",
   "english": [
     {
       "id": "406zb3hy",
-      "word": "outside",
-      "meaning": "coming from outside, not native",
-      "note": "as in [外來物種 ngoi6 loi4 mat6 zung2](jsf6hbz3) \"exotic species\"",
-      "exampleSentences": [
-        {
-          "id": "bkdo592x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39199364"
-        },
-        {
-          "id": "8h5dz4y7",
-          "corpus": "cantohok",
-          "line": "uhhwnj1z"
-        },
-        {
-          "id": "92ngy1zl",
-          "corpus": "cantohok",
-          "line": "92ngy1zl"
-        }
-      ]
+      "word": "outside"
     },
     {
       "id": "aecwgi45",
-      "word": "external",
-      "meaning": "coming from outside, not native",
-      "note": "as in [外來物種 ngoi6 loi4 mat6 zung2](jsf6hbz3) \"exotic species\"",
-      "exampleSentences": [
-        {
-          "id": "kc0islf6",
-          "corpus": "cantohok",
-          "line": "kc0islf6"
-        }
-      ]
+      "word": "external"
     },
     {
       "id": "m5gvitsy",
-      "word": "foreign",
-      "meaning": "coming from outside, not native",
-      "note": "as in [外來物種 ngoi6 loi4 mat6 zung2](jsf6hbz3) \"exotic species\"",
-      "exampleSentences": [
-        {
-          "id": "x2yypj3i",
-          "corpus": "cantohok",
-          "line": "x2yypj3i"
-        }
-      ]
+      "word": "foreign"
     }
   ],
   "traditional": "外來",
   "jyutping": "ngoi6 loi4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "as in [外來物種 ngoi6 loi4 mat6 zung2](jsf6hbz3) \"exotic species\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "bkdo592x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39199364"
+    },
+    {
+      "id": "8h5dz4y7",
+      "corpus": "cantohok",
+      "line": "uhhwnj1z"
+    },
+    {
+      "id": "92ngy1zl",
+      "corpus": "cantohok",
+      "line": "92ngy1zl"
+    },
+    {
+      "id": "kc0islf6",
+      "corpus": "cantohok",
+      "line": "kc0islf6"
+    },
+    {
+      "id": "x2yypj3i",
+      "corpus": "cantohok",
+      "line": "x2yypj3i"
+    }
+  ]
 }

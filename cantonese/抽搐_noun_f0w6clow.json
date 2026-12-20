@@ -1,26 +1,26 @@
 {
   "id": "f0w6clow",
   "partOfSpeech": "noun",
+  "meaning": "involuntary muscle jerk or spasm",
   "english": [
     {
       "id": "4m0mt8pq",
-      "word": "twitch",
-      "meaning": "involuntary muscle jerk or spasm",
-      "exampleSentences": [
-        {
-          "id": "zvbwvc08",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925451"
-        },
-        {
-          "id": "p901dbt7",
-          "corpus": "cantohok",
-          "line": "p901dbt7"
-        }
-      ]
+      "word": "twitch"
     }
   ],
   "traditional": "抽搐",
   "jyutping": "cau1 cuk1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zvbwvc08",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925451"
+    },
+    {
+      "id": "p901dbt7",
+      "corpus": "cantohok",
+      "line": "p901dbt7"
+    }
+  ]
 }

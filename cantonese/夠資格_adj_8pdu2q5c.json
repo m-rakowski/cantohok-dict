@@ -1,38 +1,35 @@
 {
   "id": "8pdu2q5c",
   "partOfSpeech": "adj",
+  "meaning": "meeting the requirements",
   "english": [
     {
       "id": "xi6vhg1m",
-      "word": "eligible",
-      "meaning": "meeting the requirements",
-      "exampleSentences": [
-        {
-          "id": "sl9v8yfr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889055"
-        },
-        {
-          "id": "1bjtgdqq",
-          "corpus": "cantohok",
-          "line": "1bjtgdqq"
-        }
-      ]
+      "word": "eligible"
     },
     {
       "id": "3c0l3jj2",
-      "word": "qualified",
-      "meaning": "meeting the requirements",
-      "exampleSentences": [
-        {
-          "id": "gpn2bcml",
-          "corpus": "cantohok",
-          "line": "gpn2bcml"
-        }
-      ]
+      "word": "qualified"
     }
   ],
   "traditional": "夠資格",
   "jyutping": "gau3 zi1 gaak3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "sl9v8yfr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889055"
+    },
+    {
+      "id": "1bjtgdqq",
+      "corpus": "cantohok",
+      "line": "1bjtgdqq"
+    },
+    {
+      "id": "gpn2bcml",
+      "corpus": "cantohok",
+      "line": "gpn2bcml"
+    }
+  ]
 }

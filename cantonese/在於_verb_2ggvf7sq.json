@@ -1,32 +1,32 @@
 {
   "id": "2ggvf7sq",
   "partOfSpeech": "verb",
+  "meaning": "to lie in, to consist in (a reason, problem or key point)",
   "english": [
     {
       "id": "7dejo29e",
-      "word": "lie in",
-      "meaning": "to lie in, to consist in (a reason, problem or key point)",
-      "note": "rather formal. The thing it lies in comes right after it",
-      "exampleSentences": [
-        {
-          "id": "bdjtdo0m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40969104"
-        },
-        {
-          "id": "7z3yuiev",
-          "corpus": "hkcancor",
-          "line": "5cfeecfa3c4a5528"
-        },
-        {
-          "id": "kujfgfub",
-          "corpus": "cantohok",
-          "line": "cpztb1ak"
-        }
-      ]
+      "word": "lie in"
     }
   ],
   "traditional": "在於",
   "jyutping": "zoi6 jyu1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "rather formal. The thing it lies in comes right after it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "bdjtdo0m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40969104"
+    },
+    {
+      "id": "7z3yuiev",
+      "corpus": "hkcancor",
+      "line": "5cfeecfa3c4a5528"
+    },
+    {
+      "id": "kujfgfub",
+      "corpus": "cantohok",
+      "line": "cpztb1ak"
+    }
+  ]
 }

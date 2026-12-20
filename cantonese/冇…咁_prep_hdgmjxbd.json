@@ -1,67 +1,67 @@
 {
   "id": "hdgmjxbd",
   "partOfSpeech": "prep",
+  "meaning": "not as … as",
   "english": [
     {
       "id": "t9kbwojj",
-      "word": "as",
-      "meaning": "not as … as",
-      "note": "pattern: A 冇 B 咁 + adjective: 我冇你咁叻 ngo5 mou5 nei5 gam3 lek1 \"I'm not as smart as you\". For \"more than\", put 過 gwo3 after the adjective instead",
-      "exampleSentences": [
-        {
-          "id": "eoniunhr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886082"
-        },
-        {
-          "id": "fim7zsqf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38918167"
-        },
-        {
-          "id": "fnmugrcn",
-          "corpus": "cantohok",
-          "line": "fnmugrcn"
-        },
-        {
-          "id": "q7efv34u",
-          "corpus": "tatoeba",
-          "line": "9955480"
-        },
-        {
-          "id": "wszy4z80",
-          "corpus": "tatoeba",
-          "line": "2067334"
-        },
-        {
-          "id": "uxp6kwhk",
-          "corpus": "cantohok",
-          "line": "e9dvfuw8"
-        },
-        {
-          "id": "5im4j0fo",
-          "corpus": "cantohok",
-          "line": "m8d36y3s"
-        },
-        {
-          "id": "dec5isao",
-          "corpus": "tatoeba",
-          "line": "1899459"
-        },
-        {
-          "id": "bdg2nppl",
-          "corpus": "tatoeba",
-          "line": "5729985"
-        },
-        {
-          "id": "nmbqql19",
-          "corpus": "cantohok",
-          "line": "hqx9sa5h"
-        }
-      ]
+      "word": "as"
     }
   ],
   "traditional": "冇…咁",
   "jyutping": "mou5 … gam3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "pattern: A 冇 B 咁 + adjective: 我冇你咁叻 ngo5 mou5 nei5 gam3 lek1 \"I'm not as smart as you\". For \"more than\", put 過 gwo3 after the adjective instead",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "eoniunhr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886082"
+    },
+    {
+      "id": "fim7zsqf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38918167"
+    },
+    {
+      "id": "fnmugrcn",
+      "corpus": "cantohok",
+      "line": "fnmugrcn"
+    },
+    {
+      "id": "q7efv34u",
+      "corpus": "tatoeba",
+      "line": "9955480"
+    },
+    {
+      "id": "wszy4z80",
+      "corpus": "tatoeba",
+      "line": "2067334"
+    },
+    {
+      "id": "uxp6kwhk",
+      "corpus": "cantohok",
+      "line": "e9dvfuw8"
+    },
+    {
+      "id": "5im4j0fo",
+      "corpus": "cantohok",
+      "line": "m8d36y3s"
+    },
+    {
+      "id": "dec5isao",
+      "corpus": "tatoeba",
+      "line": "1899459"
+    },
+    {
+      "id": "bdg2nppl",
+      "corpus": "tatoeba",
+      "line": "5729985"
+    },
+    {
+      "id": "nmbqql19",
+      "corpus": "cantohok",
+      "line": "hqx9sa5h"
+    }
+  ]
 }

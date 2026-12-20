@@ -1,60 +1,56 @@
 {
   "id": "slgux61p",
   "partOfSpeech": "noun",
+  "meaning": "family name",
   "english": [
     {
       "id": "8fiqtlz7",
-      "word": "surname",
-      "meaning": "family name",
-      "note": "also works like \"to have the surname\", with no 係 hai6: 我姓王 ngo5 sing3 wong4 \"my last name is Wong\". To ask politely: 你貴姓呀 nei5 gwai3 sing3 aa3 \"what's your surname?\"",
-      "exampleSentences": [
-        {
-          "id": "5jwroki0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32410765"
-        },
-        {
-          "id": "ar20nmk8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886384"
-        },
-        {
-          "id": "8wrejnr8",
-          "corpus": "cantohok",
-          "line": "8wrejnr8"
-        },
-        {
-          "id": "z4a380gd",
-          "corpus": "tatoeba",
-          "line": "4540731"
-        }
-      ]
+      "word": "surname"
     },
     {
       "id": "guboo5jk",
-      "word": "last name",
-      "meaning": "family name",
-      "note": "also works like \"to have the surname\", with no 係 hai6: 我姓王 ngo5 sing3 wong4 \"my last name is Wong\". To ask politely: 你貴姓呀 nei5 gwai3 sing3 aa3 \"what's your surname?\"",
-      "exampleSentences": [
-        {
-          "id": "3zv1f1ow",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496108"
-        },
-        {
-          "id": "avsrhkzc",
-          "corpus": "cantohok",
-          "line": "avsrhkzc"
-        },
-        {
-          "id": "ztcvqmdf",
-          "corpus": "cantohok",
-          "line": "n0eukr5e"
-        }
-      ]
+      "word": "last name"
     }
   ],
   "traditional": "姓",
   "jyutping": "sing3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also works like \"to have the surname\", with no 係 hai6: 我姓王 ngo5 sing3 wong4 \"my last name is Wong\". To ask politely: 你貴姓呀 nei5 gwai3 sing3 aa3 \"what's your surname?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5jwroki0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32410765"
+    },
+    {
+      "id": "ar20nmk8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886384"
+    },
+    {
+      "id": "8wrejnr8",
+      "corpus": "cantohok",
+      "line": "8wrejnr8"
+    },
+    {
+      "id": "z4a380gd",
+      "corpus": "tatoeba",
+      "line": "4540731"
+    },
+    {
+      "id": "3zv1f1ow",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496108"
+    },
+    {
+      "id": "avsrhkzc",
+      "corpus": "cantohok",
+      "line": "avsrhkzc"
+    },
+    {
+      "id": "ztcvqmdf",
+      "corpus": "cantohok",
+      "line": "n0eukr5e"
+    }
+  ]
 }

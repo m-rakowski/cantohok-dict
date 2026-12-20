@@ -1,27 +1,27 @@
 {
   "id": "e8mfjcsc",
   "partOfSpeech": "noun",
+  "meaning": "covering layer, as in image editing",
   "english": [
     {
       "id": "1fxy7r16",
-      "word": "mask",
-      "meaning": "covering layer, as in image editing",
-      "note": "technical word. A face mask for health is a [口罩 hau2 zaau3](hma1qn5r), and a costume mask is a [面具 min6 geoi6](59nunatp)",
-      "exampleSentences": [
-        {
-          "id": "0n0gn39k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886171"
-        },
-        {
-          "id": "tbajzkzh",
-          "corpus": "cantohok",
-          "line": "tbajzkzh"
-        }
-      ]
+      "word": "mask"
     }
   ],
   "traditional": "遮罩",
   "jyutping": "ze1 zaau3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "technical word. A face mask for health is a [口罩 hau2 zaau3](hma1qn5r), and a costume mask is a [面具 min6 geoi6](59nunatp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0n0gn39k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886171"
+    },
+    {
+      "id": "tbajzkzh",
+      "corpus": "cantohok",
+      "line": "tbajzkzh"
+    }
+  ]
 }

@@ -1,75 +1,71 @@
 {
   "id": "r40zeypm",
   "partOfSpeech": "noun",
+  "meaning": "alcoholic drinks in general, including wine",
   "english": [
     {
       "id": "60gkhtdq",
-      "word": "alcohol",
-      "meaning": "alcoholic drinks in general, including wine",
-      "note": "goes with [飲 jam2](vpu43paj) \"drink\": 飲酒 jam2 zau2 \"drink alcohol\". For a particular kind: [紅酒 hung4 zau2](lemmbr53) \"red wine\", [啤酒 be1 zau2](5akj8n3a) \"beer\". A glass is counted with [杯 bui1](g0q5n149).",
-      "exampleSentences": [
-        {
-          "id": "akekocxk",
-          "corpus": "tatoeba",
-          "line": "5355306"
-        },
-        {
-          "id": "w2v94xtg",
-          "corpus": "tatoeba",
-          "line": "433887"
-        },
-        {
-          "id": "zo8c92x8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38937661"
-        },
-        {
-          "id": "vwfs1ro4",
-          "corpus": "cantohok",
-          "line": "vwfs1ro4"
-        },
-        {
-          "id": "rgjqzpqc",
-          "corpus": "cantohok",
-          "line": "2c1bipv8"
-        },
-        {
-          "id": "nmvawpj1",
-          "corpus": "cantohok",
-          "line": "wb6zor3t"
-        },
-        {
-          "id": "86180yae",
-          "corpus": "cantohok",
-          "line": "gq99or8a"
-        },
-        {
-          "id": "hs0ejjai",
-          "corpus": "cantohok",
-          "line": "6s8ohkpk"
-        },
-        {
-          "id": "wxn3s5wr",
-          "corpus": "cantohok",
-          "line": "wxn3s5wr"
-        }
-      ]
+      "word": "alcohol"
     },
     {
       "id": "ge2cp35r",
-      "word": "wine",
-      "meaning": "alcoholic drinks in general, including wine",
-      "note": "goes with [飲 jam2](vpu43paj) \"drink\": 飲酒 jam2 zau2 \"drink alcohol\". For a particular kind: [紅酒 hung4 zau2](lemmbr53) \"red wine\", [啤酒 be1 zau2](5akj8n3a) \"beer\". A glass is counted with [杯 bui1](g0q5n149).",
-      "exampleSentences": [
-        {
-          "id": "3efgg1nb",
-          "corpus": "cantohok",
-          "line": "3efgg1nb"
-        }
-      ]
+      "word": "wine"
     }
   ],
   "traditional": "酒",
   "jyutping": "zau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with [飲 jam2](vpu43paj) \"drink\": 飲酒 jam2 zau2 \"drink alcohol\". For a particular kind: [紅酒 hung4 zau2](lemmbr53) \"red wine\", [啤酒 be1 zau2](5akj8n3a) \"beer\". A glass is counted with [杯 bui1](g0q5n149).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "akekocxk",
+      "corpus": "tatoeba",
+      "line": "5355306"
+    },
+    {
+      "id": "w2v94xtg",
+      "corpus": "tatoeba",
+      "line": "433887"
+    },
+    {
+      "id": "zo8c92x8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38937661"
+    },
+    {
+      "id": "vwfs1ro4",
+      "corpus": "cantohok",
+      "line": "vwfs1ro4"
+    },
+    {
+      "id": "rgjqzpqc",
+      "corpus": "cantohok",
+      "line": "2c1bipv8"
+    },
+    {
+      "id": "nmvawpj1",
+      "corpus": "cantohok",
+      "line": "wb6zor3t"
+    },
+    {
+      "id": "86180yae",
+      "corpus": "cantohok",
+      "line": "gq99or8a"
+    },
+    {
+      "id": "hs0ejjai",
+      "corpus": "cantohok",
+      "line": "6s8ohkpk"
+    },
+    {
+      "id": "wxn3s5wr",
+      "corpus": "cantohok",
+      "line": "wxn3s5wr"
+    },
+    {
+      "id": "3efgg1nb",
+      "corpus": "cantohok",
+      "line": "3efgg1nb"
+    }
+  ]
 }

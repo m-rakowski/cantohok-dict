@@ -1,33 +1,30 @@
 {
   "id": "6v0k13rn",
   "partOfSpeech": "noun",
+  "meaning": "how alike things are",
   "english": [
     {
       "id": "p23sgq1q",
-      "word": "likeness",
-      "meaning": "how alike things are",
-      "exampleSentences": [
-        {
-          "id": "apuqbskw",
-          "corpus": "cantohok",
-          "line": "apuqbskw"
-        }
-      ]
+      "word": "likeness"
     },
     {
       "id": "zadjrwv1",
-      "word": "similarity",
-      "meaning": "how alike things are",
-      "exampleSentences": [
-        {
-          "id": "04yo7369",
-          "corpus": "cantohok",
-          "line": "04yo7369"
-        }
-      ]
+      "word": "similarity"
     }
   ],
   "traditional": "相似度",
   "jyutping": "soeng1 ci5 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "apuqbskw",
+      "corpus": "cantohok",
+      "line": "apuqbskw"
+    },
+    {
+      "id": "04yo7369",
+      "corpus": "cantohok",
+      "line": "04yo7369"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "qenpkla4",
   "partOfSpeech": "adj",
+  "meaning": "of the near future",
   "english": [
     {
       "id": "igsq1shh",
-      "word": "near-term",
-      "meaning": "of the near future",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "fl7p078t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228079"
-        },
-        {
-          "id": "0ln9cvu7",
-          "corpus": "cantohok",
-          "line": "0ln9cvu7"
-        }
-      ]
+      "word": "near-term"
     }
   ],
   "traditional": "近期",
   "jyutping": "gan6 kei4",
-  "cantonesePartOfSpeech": "time word"
+  "register": "written",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "fl7p078t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228079"
+    },
+    {
+      "id": "0ln9cvu7",
+      "corpus": "cantohok",
+      "line": "0ln9cvu7"
+    }
+  ]
 }

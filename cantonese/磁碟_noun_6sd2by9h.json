@@ -1,26 +1,26 @@
 {
   "id": "6sd2by9h",
   "partOfSpeech": "noun",
+  "meaning": "computer disk",
   "english": [
     {
       "id": "w6j3pz8j",
-      "word": "disk",
-      "meaning": "computer disk",
-      "exampleSentences": [
-        {
-          "id": "3ktsvz8p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887252"
-        },
-        {
-          "id": "erju5g9t",
-          "corpus": "hkcancor",
-          "line": "a79b438414a339d7"
-        }
-      ]
+      "word": "disk"
     }
   ],
   "traditional": "磁碟",
   "jyutping": "ci4 dip2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3ktsvz8p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887252"
+    },
+    {
+      "id": "erju5g9t",
+      "corpus": "hkcancor",
+      "line": "a79b438414a339d7"
+    }
+  ]
 }

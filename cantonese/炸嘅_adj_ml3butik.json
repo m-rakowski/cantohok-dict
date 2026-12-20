@@ -1,27 +1,27 @@
 {
   "id": "ml3butik",
   "partOfSpeech": "adj",
+  "meaning": "deep-fried",
   "english": [
     {
       "id": "vp094pii",
-      "word": "fried",
-      "meaning": "deep-fried",
-      "note": "from [炸 zaa3](0j08r94j) \"deep-fry\". Careful: for pan-fried see [煎 zin1](i2803866), for stir-fried see 炒 caau2",
-      "exampleSentences": [
-        {
-          "id": "ycg4shjz",
-          "corpus": "cantohok",
-          "line": "ycg4shjz"
-        },
-        {
-          "id": "yr6jb06v",
-          "corpus": "cantohok",
-          "line": "7a4af50z"
-        }
-      ]
+      "word": "fried"
     }
   ],
   "traditional": "炸嘅",
   "jyutping": "zaa3 ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "from [炸 zaa3](0j08r94j) \"deep-fry\". Careful: for pan-fried see [煎 zin1](i2803866), for stir-fried see 炒 caau2",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ycg4shjz",
+      "corpus": "cantohok",
+      "line": "ycg4shjz"
+    },
+    {
+      "id": "yr6jb06v",
+      "corpus": "cantohok",
+      "line": "7a4af50z"
+    }
+  ]
 }

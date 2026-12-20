@@ -1,27 +1,27 @@
 {
   "id": "b8dembbb",
   "partOfSpeech": "verb",
+  "meaning": "to suit or match (a need, a theme)",
   "english": [
     {
       "id": "21ihsi7h",
-      "word": "fit",
-      "meaning": "to suit or match (a need, a theme)",
-      "note": "Careful: about matching a need or a theme, not about clothes being the right size",
-      "exampleSentences": [
-        {
-          "id": "4bbg36mj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40891142"
-        },
-        {
-          "id": "bb7k26wo",
-          "corpus": "hkcancor",
-          "line": "084168612e42b727"
-        }
-      ]
+      "word": "fit"
     }
   ],
   "traditional": "切合",
   "jyutping": "cit3 hap6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: about matching a need or a theme, not about clothes being the right size",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4bbg36mj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40891142"
+    },
+    {
+      "id": "bb7k26wo",
+      "corpus": "hkcancor",
+      "line": "084168612e42b727"
+    }
+  ]
 }

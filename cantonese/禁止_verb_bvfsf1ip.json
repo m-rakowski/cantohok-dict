@@ -1,58 +1,50 @@
 {
   "id": "bvfsf1ip",
   "partOfSpeech": "verb",
+  "meaning": "to officially forbid or ban",
   "english": [
     {
       "id": "504xbcs1",
-      "word": "prohibit",
-      "meaning": "to officially forbid or ban",
-      "note": "formal, the word for rules and signs. In speech, usually [唔准 m4 zeon2](rvhsud53)",
-      "exampleSentences": [
-        {
-          "id": "pmjw6912",
-          "corpus": "cantohok",
-          "line": "pmjw6912"
-        },
-        {
-          "id": "po8cu9wm",
-          "corpus": "cantohok",
-          "line": "d8rcffl7"
-        }
-      ]
+      "word": "prohibit"
     },
     {
       "id": "mc1hhuiu",
-      "word": "ban",
-      "meaning": "to officially forbid or ban",
-      "note": "formal, the word for rules and signs. In speech, usually [唔准 m4 zeon2](rvhsud53)",
-      "exampleSentences": [
-        {
-          "id": "tq5o3gbi",
-          "corpus": "cantohok",
-          "line": "tq5o3gbi"
-        },
-        {
-          "id": "6b2k4w1h",
-          "corpus": "cantohok",
-          "line": "ib58ueh1"
-        }
-      ]
+      "word": "ban"
     },
     {
       "id": "ggrngmju",
-      "word": "forbid",
-      "meaning": "to officially forbid or ban",
-      "note": "formal, the word for rules and signs. In speech, usually [唔准 m4 zeon2](rvhsud53)",
-      "exampleSentences": [
-        {
-          "id": "cx3tkqy8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916736"
-        }
-      ]
+      "word": "forbid"
     }
   ],
   "traditional": "禁止",
   "jyutping": "gam3 zi2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "formal, the word for rules and signs. In speech, usually [唔准 m4 zeon2](rvhsud53)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pmjw6912",
+      "corpus": "cantohok",
+      "line": "pmjw6912"
+    },
+    {
+      "id": "po8cu9wm",
+      "corpus": "cantohok",
+      "line": "d8rcffl7"
+    },
+    {
+      "id": "tq5o3gbi",
+      "corpus": "cantohok",
+      "line": "tq5o3gbi"
+    },
+    {
+      "id": "6b2k4w1h",
+      "corpus": "cantohok",
+      "line": "ib58ueh1"
+    },
+    {
+      "id": "cx3tkqy8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916736"
+    }
+  ]
 }

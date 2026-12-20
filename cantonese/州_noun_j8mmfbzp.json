@@ -1,32 +1,32 @@
 {
   "id": "j8mmfbzp",
   "partOfSpeech": "noun",
+  "meaning": "state within a country, as in the US",
   "english": [
     {
       "id": "ngpgxt16",
-      "word": "state",
-      "meaning": "state within a country, as in the US",
-      "note": "comes at the end of state names, eg. 加州 gaa1 zau1 \"California\"",
-      "exampleSentences": [
-        {
-          "id": "wqz6wlwx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144663"
-        },
-        {
-          "id": "iw3whbba",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263420"
-        },
-        {
-          "id": "x3hfxfcv",
-          "corpus": "cantohok",
-          "line": "x3hfxfcv"
-        }
-      ]
+      "word": "state"
     }
   ],
   "traditional": "州",
   "jyutping": "zau1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "comes at the end of state names, eg. 加州 gaa1 zau1 \"California\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wqz6wlwx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144663"
+    },
+    {
+      "id": "iw3whbba",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263420"
+    },
+    {
+      "id": "x3hfxfcv",
+      "corpus": "cantohok",
+      "line": "x3hfxfcv"
+    }
+  ]
 }

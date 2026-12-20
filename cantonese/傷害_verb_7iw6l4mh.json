@@ -1,85 +1,74 @@
 {
   "id": "7iw6l4mh",
   "partOfSpeech": "verb",
+  "meaning": "to harm or injure someone, in body or feelings",
   "english": [
     {
       "id": "tn8pr62o",
-      "word": "harm",
-      "meaning": "to harm or injure someone, in body or feelings",
-      "note": "the person goes right after: 唔好傷害佢 m4 hou2 soeng1 hoi6 keoi5 \"don't hurt him\". Careful: for a body part that hurts, use 痛 tung3.",
-      "exampleSentences": [
-        {
-          "id": "jm5670nd",
-          "corpus": "tatoeba",
-          "line": "6005136"
-        },
-        {
-          "id": "z1n1dspd",
-          "corpus": "tatoeba",
-          "line": "5795823"
-        },
-        {
-          "id": "wpw0dj0k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106457"
-        },
-        {
-          "id": "15hvnn87",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896301"
-        },
-        {
-          "id": "yffwcl6x",
-          "corpus": "tatoeba",
-          "line": "471467"
-        },
-        {
-          "id": "w1rw8rt8",
-          "corpus": "cantohok",
-          "line": "pia5gnlu"
-        },
-        {
-          "id": "t8ggl6ue",
-          "corpus": "cantohok",
-          "line": "8tytpaj8"
-        }
-      ]
+      "word": "harm"
     },
     {
       "id": "v1gj5tn4",
-      "word": "hurt someone's feelings",
-      "meaning": "to harm or injure someone, in body or feelings",
-      "note": "the person goes right after: 唔好傷害佢 m4 hou2 soeng1 hoi6 keoi5 \"don't hurt him\". Careful: for a body part that hurts, use 痛 tung3.",
-      "exampleSentences": [
-        {
-          "id": "qj52hhes",
-          "corpus": "cantohok",
-          "line": "qj52hhes"
-        }
-      ]
+      "word": "hurt someone's feelings"
     },
     {
       "id": "19rqktcb",
-      "word": "hurt",
-      "meaning": "to harm or injure someone, in body or feelings",
-      "note": "the person goes right after: 唔好傷害佢 m4 hou2 soeng1 hoi6 keoi5 \"don't hurt him\". Careful: for a body part that hurts, use 痛 tung3.",
-      "exampleSentences": []
+      "word": "hurt"
     },
     {
       "id": "sibznz3m",
-      "word": "injure",
-      "meaning": "to harm or injure someone, in body or feelings",
-      "note": "the person goes right after: 唔好傷害佢 m4 hou2 soeng1 hoi6 keoi5 \"don't hurt him\". Careful: for a body part that hurts, use 痛 tung3.",
-      "exampleSentences": [
-        {
-          "id": "mvnw88ad",
-          "corpus": "cantohok",
-          "line": "mvnw88ad"
-        }
-      ]
+      "word": "injure"
     }
   ],
   "traditional": "傷害",
   "jyutping": "soeng1 hoi6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after: 唔好傷害佢 m4 hou2 soeng1 hoi6 keoi5 \"don't hurt him\". Careful: for a body part that hurts, use 痛 tung3.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jm5670nd",
+      "corpus": "tatoeba",
+      "line": "6005136"
+    },
+    {
+      "id": "z1n1dspd",
+      "corpus": "tatoeba",
+      "line": "5795823"
+    },
+    {
+      "id": "wpw0dj0k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106457"
+    },
+    {
+      "id": "15hvnn87",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896301"
+    },
+    {
+      "id": "yffwcl6x",
+      "corpus": "tatoeba",
+      "line": "471467"
+    },
+    {
+      "id": "w1rw8rt8",
+      "corpus": "cantohok",
+      "line": "pia5gnlu"
+    },
+    {
+      "id": "t8ggl6ue",
+      "corpus": "cantohok",
+      "line": "8tytpaj8"
+    },
+    {
+      "id": "qj52hhes",
+      "corpus": "cantohok",
+      "line": "qj52hhes"
+    },
+    {
+      "id": "mvnw88ad",
+      "corpus": "cantohok",
+      "line": "mvnw88ad"
+    }
+  ]
 }

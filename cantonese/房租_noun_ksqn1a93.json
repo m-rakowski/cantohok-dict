@@ -1,37 +1,37 @@
 {
   "id": "ksqn1a93",
   "partOfSpeech": "noun",
+  "meaning": "money paid to rent a home or room",
   "english": [
     {
       "id": "gn6wnz51",
-      "word": "rent",
-      "meaning": "money paid to rent a home or room",
-      "note": "the verb \"to rent\" is 租 zou1",
-      "exampleSentences": [
-        {
-          "id": "qjcnx44s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32447487"
-        },
-        {
-          "id": "mrph3b4m",
-          "corpus": "cantohok",
-          "line": "91aggvpg"
-        },
-        {
-          "id": "u4sziqf3",
-          "corpus": "cantohok",
-          "line": "h9hflsso"
-        },
-        {
-          "id": "ual2ayia",
-          "corpus": "cantohok",
-          "line": "lrbp6mxg"
-        }
-      ]
+      "word": "rent"
     }
   ],
   "traditional": "房租",
   "jyutping": "fong4 zou1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the verb \"to rent\" is 租 zou1",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qjcnx44s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32447487"
+    },
+    {
+      "id": "mrph3b4m",
+      "corpus": "cantohok",
+      "line": "91aggvpg"
+    },
+    {
+      "id": "u4sziqf3",
+      "corpus": "cantohok",
+      "line": "h9hflsso"
+    },
+    {
+      "id": "ual2ayia",
+      "corpus": "cantohok",
+      "line": "lrbp6mxg"
+    }
+  ]
 }

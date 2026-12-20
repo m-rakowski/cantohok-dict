@@ -1,64 +1,61 @@
 {
   "id": "0mw4phgt",
   "partOfSpeech": "verb",
+  "meaning": "to praise someone",
   "english": [
     {
       "id": "aqsrslmt",
-      "word": "praise",
-      "meaning": "to praise someone",
-      "note": "the person goes right after it, then what they're praised for: 媽媽讚我乖 maa4 maa1 zaan3 ngo5 gwaai1 \"mum praised me for being good\". A longer word is [稱讚 cing1 zaan3](0qyguxy7)",
-      "exampleSentences": [
-        {
-          "id": "qxx4ap4w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759827"
-        },
-        {
-          "id": "urou3a8r",
-          "corpus": "tatoeba",
-          "line": "1560879"
-        },
-        {
-          "id": "wfvrauje",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38939498"
-        },
-        {
-          "id": "k1314na2",
-          "corpus": "cantohok",
-          "line": "k1314na2"
-        },
-        {
-          "id": "mrxkbaix",
-          "corpus": "hambaanglaang",
-          "line": "00125p#0010"
-        },
-        {
-          "id": "35b5u5ar",
-          "corpus": "tatoeba",
-          "line": "660568"
-        },
-        {
-          "id": "132av4y3",
-          "corpus": "cantohok",
-          "line": "vp3ex1sq"
-        },
-        {
-          "id": "pxvxe4w0",
-          "corpus": "hambaanglaang",
-          "line": "00285p#0041"
-        }
-      ]
+      "word": "praise"
     },
     {
       "id": "aqs389ag",
-      "word": "commend",
-      "meaning": "to praise someone",
-      "note": "the person goes right after it, then what they're praised for: 媽媽讚我乖 maa4 maa1 zaan3 ngo5 gwaai1 \"mum praised me for being good\". A longer word is [稱讚 cing1 zaan3](0qyguxy7)",
-      "exampleSentences": []
+      "word": "commend"
     }
   ],
   "traditional": "讚",
   "jyutping": "zaan3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it, then what they're praised for: 媽媽讚我乖 maa4 maa1 zaan3 ngo5 gwaai1 \"mum praised me for being good\". A longer word is [稱讚 cing1 zaan3](0qyguxy7)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qxx4ap4w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759827"
+    },
+    {
+      "id": "urou3a8r",
+      "corpus": "tatoeba",
+      "line": "1560879"
+    },
+    {
+      "id": "wfvrauje",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38939498"
+    },
+    {
+      "id": "k1314na2",
+      "corpus": "cantohok",
+      "line": "k1314na2"
+    },
+    {
+      "id": "mrxkbaix",
+      "corpus": "hambaanglaang",
+      "line": "00125p#0010"
+    },
+    {
+      "id": "35b5u5ar",
+      "corpus": "tatoeba",
+      "line": "660568"
+    },
+    {
+      "id": "132av4y3",
+      "corpus": "cantohok",
+      "line": "vp3ex1sq"
+    },
+    {
+      "id": "pxvxe4w0",
+      "corpus": "hambaanglaang",
+      "line": "00285p#0041"
+    }
+  ]
 }

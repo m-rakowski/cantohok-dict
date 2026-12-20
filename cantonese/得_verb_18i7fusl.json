@@ -1,70 +1,66 @@
 {
   "id": "18i7fusl",
   "partOfSpeech": "verb",
+  "meaning": "be OK or possible; be enough",
   "english": [
     {
       "id": "s6s718iw",
-      "word": "can",
-      "meaning": "be OK or possible; be enough",
-      "note": "stands alone or follows the verb: 得唔得呀 dak1 m4 dak1 aa3 \"is that OK?\", 得喇 dak1 laa3 \"that's enough\". Careful: before a verb, \"can\" is 可以 ho2 ji5, and \"know how to\" is 識 sik1",
-      "exampleSentences": [
-        {
-          "id": "mjmo4mp4",
-          "corpus": "tatoeba",
-          "line": "7988297"
-        },
-        {
-          "id": "gs6var3x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762961"
-        },
-        {
-          "id": "5kvq6ovd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39503364"
-        },
-        {
-          "id": "v2ru7gwh",
-          "corpus": "hkcancor",
-          "line": "b7ca325238b7ce0c"
-        },
-        {
-          "id": "bby9q2gs",
-          "corpus": "cantohok",
-          "line": "bby9q2gs"
-        },
-        {
-          "id": "xsqzwxcr",
-          "corpus": "cantohok",
-          "line": "bdm4999f"
-        },
-        {
-          "id": "zmp1wewf",
-          "corpus": "hkcancor",
-          "line": "d0cfef874061c9a4"
-        },
-        {
-          "id": "mx3y2mgr",
-          "corpus": "wiktionary",
-          "line": "a363bbab5bec"
-        }
-      ]
+      "word": "can"
     },
     {
       "id": "hhwjeba5",
-      "word": "be enough",
-      "meaning": "be OK or possible; be enough",
-      "note": "stands alone or follows the verb: 得唔得呀 dak1 m4 dak1 aa3 \"is that OK?\", 得喇 dak1 laa3 \"that's enough\". Careful: before a verb, \"can\" is 可以 ho2 ji5, and \"know how to\" is 識 sik1",
-      "exampleSentences": [
-        {
-          "id": "gied05oq",
-          "corpus": "tatoeba",
-          "line": "1470539"
-        }
-      ]
+      "word": "be enough"
     }
   ],
   "traditional": "得",
   "jyutping": "dak1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "stands alone or follows the verb: 得唔得呀 dak1 m4 dak1 aa3 \"is that OK?\", 得喇 dak1 laa3 \"that's enough\". Careful: before a verb, \"can\" is 可以 ho2 ji5, and \"know how to\" is 識 sik1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mjmo4mp4",
+      "corpus": "tatoeba",
+      "line": "7988297"
+    },
+    {
+      "id": "gs6var3x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762961"
+    },
+    {
+      "id": "5kvq6ovd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39503364"
+    },
+    {
+      "id": "v2ru7gwh",
+      "corpus": "hkcancor",
+      "line": "b7ca325238b7ce0c"
+    },
+    {
+      "id": "bby9q2gs",
+      "corpus": "cantohok",
+      "line": "bby9q2gs"
+    },
+    {
+      "id": "xsqzwxcr",
+      "corpus": "cantohok",
+      "line": "bdm4999f"
+    },
+    {
+      "id": "zmp1wewf",
+      "corpus": "hkcancor",
+      "line": "d0cfef874061c9a4"
+    },
+    {
+      "id": "mx3y2mgr",
+      "corpus": "wiktionary",
+      "line": "a363bbab5bec"
+    },
+    {
+      "id": "gied05oq",
+      "corpus": "tatoeba",
+      "line": "1470539"
+    }
+  ]
 }

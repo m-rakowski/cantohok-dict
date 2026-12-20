@@ -1,45 +1,41 @@
 {
   "id": "f1mz8izw",
   "partOfSpeech": "verb",
+  "meaning": "to fill or spread all through, as a smell or feeling does",
   "english": [
     {
       "id": "sdth2no5",
-      "word": "permeate",
-      "meaning": "to fill or spread all through, as a smell or feeling does",
-      "note": "for filling up a container, use [裝滿 zong1 mun5](9eiarvs0)",
-      "exampleSentences": [
-        {
-          "id": "kmd5ouks",
-          "corpus": "cantohok",
-          "line": "kmd5ouks"
-        }
-      ]
+      "word": "permeate"
     },
     {
       "id": "gbyqgjq5",
-      "word": "fill",
-      "meaning": "to fill or spread all through, as a smell or feeling does",
-      "note": "for filling up a container, use [裝滿 zong1 mun5](9eiarvs0)",
-      "exampleSentences": [
-        {
-          "id": "xvz6b9cz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923536"
-        },
-        {
-          "id": "b7fqcse3",
-          "corpus": "cantohok",
-          "line": "b7fqcse3"
-        },
-        {
-          "id": "3285r8an",
-          "corpus": "cantohok",
-          "line": "i8vqhp2b"
-        }
-      ]
+      "word": "fill"
     }
   ],
   "traditional": "充滿",
   "jyutping": "cung1 mun5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for filling up a container, use [裝滿 zong1 mun5](9eiarvs0)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kmd5ouks",
+      "corpus": "cantohok",
+      "line": "kmd5ouks"
+    },
+    {
+      "id": "xvz6b9cz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923536"
+    },
+    {
+      "id": "b7fqcse3",
+      "corpus": "cantohok",
+      "line": "b7fqcse3"
+    },
+    {
+      "id": "3285r8an",
+      "corpus": "cantohok",
+      "line": "i8vqhp2b"
+    }
+  ]
 }

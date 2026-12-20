@@ -1,26 +1,26 @@
 {
   "id": "8wt90sue",
   "partOfSpeech": "noun",
+  "meaning": "language as a school subject",
   "english": [
     {
       "id": "j10vt4cm",
-      "word": "language studies",
-      "meaning": "language as a school subject",
-      "exampleSentences": [
-        {
-          "id": "a9glnr32",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35514288"
-        },
-        {
-          "id": "e094abb1",
-          "corpus": "hkcancor",
-          "line": "e3971e0d590cc6d4"
-        }
-      ]
+      "word": "language studies"
     }
   ],
   "traditional": "語文",
   "jyutping": "jyu5 man4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "a9glnr32",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35514288"
+    },
+    {
+      "id": "e094abb1",
+      "corpus": "hkcancor",
+      "line": "e3971e0d590cc6d4"
+    }
+  ]
 }

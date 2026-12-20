@@ -1,37 +1,37 @@
 {
   "id": "k7dlqwil",
   "partOfSpeech": "adv",
+  "meaning": "the day after today",
   "english": [
     {
       "id": "4xgu5tv5",
-      "word": "tomorrow",
-      "meaning": "the day after today",
-      "note": "written and formal; in speech, usually [聽日 ting1 jat6](1d6ceb5t)",
-      "exampleSentences": [
-        {
-          "id": "sot9k9ba",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34041269"
-        },
-        {
-          "id": "qrw9dzzu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925393"
-        },
-        {
-          "id": "g5ne75jq",
-          "corpus": "cantohok",
-          "line": "g5ne75jq"
-        },
-        {
-          "id": "y6x2gatn",
-          "corpus": "cantohok",
-          "line": "ggb33gpz"
-        }
-      ]
+      "word": "tomorrow"
     }
   ],
   "traditional": "明天",
   "jyutping": "ming4 tin1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "written and formal; in speech, usually [聽日 ting1 jat6](1d6ceb5t)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "sot9k9ba",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34041269"
+    },
+    {
+      "id": "qrw9dzzu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925393"
+    },
+    {
+      "id": "g5ne75jq",
+      "corpus": "cantohok",
+      "line": "g5ne75jq"
+    },
+    {
+      "id": "y6x2gatn",
+      "corpus": "cantohok",
+      "line": "ggb33gpz"
+    }
+  ]
 }

@@ -1,62 +1,60 @@
 {
   "id": "cqaqhbim",
   "partOfSpeech": "noun",
+  "meaning": "explanation or interpretation of something",
   "english": [
     {
       "id": "xa0e1lyl",
-      "word": "explanation",
-      "meaning": "explanation or interpretation of something",
-      "exampleSentences": [
-        {
-          "id": "rwdor6rq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40887697"
-        },
-        {
-          "id": "ezewfbtc",
-          "corpus": "cantohok",
-          "line": "ezewfbtc"
-        },
-        {
-          "id": "gdzkhsgy",
-          "corpus": "cantohok",
-          "line": "m2s2reou"
-        },
-        {
-          "id": "yuq012v8",
-          "corpus": "cantohok",
-          "line": "y1n7bpgb"
-        },
-        {
-          "id": "6iowcupk",
-          "corpus": "cantohok",
-          "line": "6154dqp6"
-        },
-        {
-          "id": "oxm0p7m3",
-          "corpus": "cantohok",
-          "line": "uk9nius6"
-        },
-        {
-          "id": "n0mz3bk2",
-          "corpus": "cantohok",
-          "line": "brtciim7"
-        },
-        {
-          "id": "6rz65by5",
-          "corpus": "cantohok",
-          "line": "f24jr3ns"
-        }
-      ]
+      "word": "explanation"
     },
     {
       "id": "br171rgy",
-      "word": "interpretation",
-      "meaning": "explanation or interpretation of something",
-      "exampleSentences": []
+      "word": "interpretation"
     }
   ],
   "traditional": "解釋",
   "jyutping": "gaai2 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rwdor6rq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40887697"
+    },
+    {
+      "id": "ezewfbtc",
+      "corpus": "cantohok",
+      "line": "ezewfbtc"
+    },
+    {
+      "id": "gdzkhsgy",
+      "corpus": "cantohok",
+      "line": "m2s2reou"
+    },
+    {
+      "id": "yuq012v8",
+      "corpus": "cantohok",
+      "line": "y1n7bpgb"
+    },
+    {
+      "id": "6iowcupk",
+      "corpus": "cantohok",
+      "line": "6154dqp6"
+    },
+    {
+      "id": "oxm0p7m3",
+      "corpus": "cantohok",
+      "line": "uk9nius6"
+    },
+    {
+      "id": "n0mz3bk2",
+      "corpus": "cantohok",
+      "line": "brtciim7"
+    },
+    {
+      "id": "6rz65by5",
+      "corpus": "cantohok",
+      "line": "f24jr3ns"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "voywrplg",
   "partOfSpeech": "det",
+  "meaning": "only a few",
   "english": [
     {
       "id": "kn102kgc",
-      "word": "few",
-      "meaning": "only a few",
-      "note": "stresses how little there is, like \"only\". A classifier follows it, as in [得幾個 dak1 gei2 go3](qy8vf984)",
-      "exampleSentences": [
-        {
-          "id": "u1td5a23",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035998"
-        },
-        {
-          "id": "993lm951",
-          "corpus": "cantohok",
-          "line": "993lm951"
-        }
-      ]
+      "word": "few"
     }
   ],
   "traditional": "得幾",
   "jyutping": "dak1 gei2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "stresses how little there is, like \"only\". A classifier follows it, as in [得幾個 dak1 gei2 go3](qy8vf984)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "u1td5a23",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035998"
+    },
+    {
+      "id": "993lm951",
+      "corpus": "cantohok",
+      "line": "993lm951"
+    }
+  ]
 }

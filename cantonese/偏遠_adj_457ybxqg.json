@@ -1,32 +1,32 @@
 {
   "id": "457ybxqg",
   "partOfSpeech": "adj",
+  "meaning": "out-of-the-way, far from populated areas",
   "english": [
     {
       "id": "vs8ajkze",
-      "word": "remote",
-      "meaning": "out-of-the-way, far from populated areas",
-      "note": "for places. For plain \"far\", use [遠 jyun5](0h0vw095).",
-      "exampleSentences": [
-        {
-          "id": "k9t1he6f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282280"
-        },
-        {
-          "id": "yre6vc8v",
-          "corpus": "cantohok",
-          "line": "yre6vc8v"
-        },
-        {
-          "id": "clngi33e",
-          "corpus": "cantohok",
-          "line": "mszk7v66"
-        }
-      ]
+      "word": "remote"
     }
   ],
   "traditional": "偏遠",
   "jyutping": "pin1 jyun5",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for places. For plain \"far\", use [遠 jyun5](0h0vw095).",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "k9t1he6f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282280"
+    },
+    {
+      "id": "yre6vc8v",
+      "corpus": "cantohok",
+      "line": "yre6vc8v"
+    },
+    {
+      "id": "clngi33e",
+      "corpus": "cantohok",
+      "line": "mszk7v66"
+    }
+  ]
 }

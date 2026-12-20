@@ -1,50 +1,46 @@
 {
   "id": "lf6or71c",
   "partOfSpeech": "prep",
+  "meaning": "on the outer side of a place",
   "english": [
     {
       "id": "77geaegp",
-      "word": "outside",
-      "meaning": "on the outer side of a place",
-      "note": "the place goes in the middle: 喺課室出面 hai2 fo3 sat1 ceot1 min6 \"outside the classroom\"",
-      "exampleSentences": [
-        {
-          "id": "ar3nemm9",
-          "corpus": "cantohok",
-          "line": "ar3nemm9"
-        },
-        {
-          "id": "y2ifjrg1",
-          "corpus": "hambaanglaang",
-          "line": "00045#0055"
-        },
-        {
-          "id": "qlx1bkuf",
-          "corpus": "cantohok",
-          "line": "zaci9qbj"
-        },
-        {
-          "id": "a4bjbt81",
-          "corpus": "hambaanglaang",
-          "line": "00230p#0001"
-        }
-      ]
+      "word": "outside"
     },
     {
       "id": "b7pqfjkw",
-      "word": "outside of",
-      "meaning": "on the outer side of a place",
-      "note": "the place goes in the middle: 喺課室出面 hai2 fo3 sat1 ceot1 min6 \"outside the classroom\"",
-      "exampleSentences": [
-        {
-          "id": "syrhidje",
-          "corpus": "cantohok",
-          "line": "syrhidje"
-        }
-      ]
+      "word": "outside of"
     }
   ],
   "traditional": "喺…出面",
   "jyutping": "hai2 … ceot1 min6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the place goes in the middle: 喺課室出面 hai2 fo3 sat1 ceot1 min6 \"outside the classroom\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ar3nemm9",
+      "corpus": "cantohok",
+      "line": "ar3nemm9"
+    },
+    {
+      "id": "y2ifjrg1",
+      "corpus": "hambaanglaang",
+      "line": "00045#0055"
+    },
+    {
+      "id": "qlx1bkuf",
+      "corpus": "cantohok",
+      "line": "zaci9qbj"
+    },
+    {
+      "id": "a4bjbt81",
+      "corpus": "hambaanglaang",
+      "line": "00230p#0001"
+    },
+    {
+      "id": "syrhidje",
+      "corpus": "cantohok",
+      "line": "syrhidje"
+    }
+  ]
 }

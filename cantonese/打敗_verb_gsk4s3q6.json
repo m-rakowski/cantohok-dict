@@ -1,40 +1,36 @@
 {
   "id": "gsk4s3q6",
   "partOfSpeech": "verb",
+  "meaning": "to defeat an opponent",
   "english": [
     {
       "id": "6qbyo4gn",
-      "word": "defeat",
-      "meaning": "to defeat an opponent",
-      "note": "the person or team beaten goes right after it. See also: [贏 jeng4](al4250ui) \"win\"",
-      "exampleSentences": [
-        {
-          "id": "zbj66lyq",
-          "corpus": "cantohok",
-          "line": "zbj66lyq"
-        },
-        {
-          "id": "9ywrr2et",
-          "corpus": "cantohok",
-          "line": "scr0ueow"
-        }
-      ]
+      "word": "defeat"
     },
     {
       "id": "myg73ptc",
-      "word": "beat",
-      "meaning": "to defeat an opponent",
-      "note": "the person or team beaten goes right after it. See also: [贏 jeng4](al4250ui) \"win\"",
-      "exampleSentences": [
-        {
-          "id": "rh9qymhs",
-          "corpus": "cantohok",
-          "line": "rh9qymhs"
-        }
-      ]
+      "word": "beat"
     }
   ],
   "traditional": "打敗",
   "jyutping": "daa2 baai6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person or team beaten goes right after it. See also: [贏 jeng4](al4250ui) \"win\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zbj66lyq",
+      "corpus": "cantohok",
+      "line": "zbj66lyq"
+    },
+    {
+      "id": "9ywrr2et",
+      "corpus": "cantohok",
+      "line": "scr0ueow"
+    },
+    {
+      "id": "rh9qymhs",
+      "corpus": "cantohok",
+      "line": "rh9qymhs"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "2vwbqbuy",
   "partOfSpeech": "adj",
+  "meaning": "incumbent, currently holding the post",
   "english": [
     {
       "id": "ny0fy75d",
-      "word": "incumbent",
-      "meaning": "incumbent, currently holding the post",
-      "exampleSentences": [
-        {
-          "id": "kd0fbm10",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955499"
-        },
-        {
-          "id": "faf0g5lr",
-          "corpus": "cantohok",
-          "line": "faf0g5lr"
-        }
-      ]
+      "word": "incumbent"
     }
   ],
   "traditional": "現任",
   "jyutping": "jin6 jam6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "kd0fbm10",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955499"
+    },
+    {
+      "id": "faf0g5lr",
+      "corpus": "cantohok",
+      "line": "faf0g5lr"
+    }
+  ]
 }

@@ -1,47 +1,40 @@
 {
   "id": "i2ptyv04",
   "partOfSpeech": "verb",
+  "meaning": "to protest, to object strongly",
   "english": [
     {
       "id": "e8bkotsu",
-      "word": "remonstrate",
-      "meaning": "to protest, to object strongly",
-      "note": "for simply opposing or being against something, see: 反對 faan2 deoi3",
-      "exampleSentences": []
+      "word": "remonstrate"
     },
     {
       "id": "8hbjjmyw",
-      "word": "protest",
-      "meaning": "to protest, to object strongly",
-      "note": "for simply opposing or being against something, see: 反對 faan2 deoi3",
-      "exampleSentences": [
-        {
-          "id": "l5c7ntix",
-          "corpus": "tatoeba",
-          "line": "12059900"
-        },
-        {
-          "id": "wl0urgcp",
-          "corpus": "cantohok",
-          "line": "wl0urgcp"
-        }
-      ]
+      "word": "protest"
     },
     {
       "id": "pqszlfsl",
-      "word": "object",
-      "meaning": "to protest, to object strongly",
-      "note": "for simply opposing or being against something, see: 反對 faan2 deoi3",
-      "exampleSentences": [
-        {
-          "id": "3g6xa1o6",
-          "corpus": "cantohok",
-          "line": "3g6xa1o6"
-        }
-      ]
+      "word": "object"
     }
   ],
   "traditional": "抗議",
   "jyutping": "kong3 ji5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for simply opposing or being against something, see: 反對 faan2 deoi3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "l5c7ntix",
+      "corpus": "tatoeba",
+      "line": "12059900"
+    },
+    {
+      "id": "wl0urgcp",
+      "corpus": "cantohok",
+      "line": "wl0urgcp"
+    },
+    {
+      "id": "3g6xa1o6",
+      "corpus": "cantohok",
+      "line": "3g6xa1o6"
+    }
+  ]
 }

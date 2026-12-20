@@ -1,42 +1,42 @@
 {
   "id": "buv0wpnt",
   "partOfSpeech": "adj",
+  "meaning": "able to be seen",
   "english": [
     {
       "id": "sgki5ur7",
-      "word": "visible",
-      "meaning": "able to be seen",
-      "note": "opposite: 睇唔見 tai2 m4 gin3 \"can't see\"",
-      "exampleSentences": [
-        {
-          "id": "z6fkat3r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172496"
-        },
-        {
-          "id": "yo72x67i",
-          "corpus": "cantohok",
-          "line": "yo72x67i"
-        },
-        {
-          "id": "e3ksn3rz",
-          "corpus": "cantohok",
-          "line": "289pzdz7"
-        },
-        {
-          "id": "v31kk4bg",
-          "corpus": "cantohok",
-          "line": "2h59kngq"
-        },
-        {
-          "id": "iqi6npmd",
-          "corpus": "cantohok",
-          "line": "14oil225"
-        }
-      ]
+      "word": "visible"
     }
   ],
   "traditional": "睇得見",
   "jyutping": "tai2 dak1 gin3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "opposite: 睇唔見 tai2 m4 gin3 \"can't see\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "z6fkat3r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172496"
+    },
+    {
+      "id": "yo72x67i",
+      "corpus": "cantohok",
+      "line": "yo72x67i"
+    },
+    {
+      "id": "e3ksn3rz",
+      "corpus": "cantohok",
+      "line": "289pzdz7"
+    },
+    {
+      "id": "v31kk4bg",
+      "corpus": "cantohok",
+      "line": "2h59kngq"
+    },
+    {
+      "id": "iqi6npmd",
+      "corpus": "cantohok",
+      "line": "14oil225"
+    }
+  ]
 }

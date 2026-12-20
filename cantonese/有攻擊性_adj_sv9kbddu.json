@@ -1,33 +1,30 @@
 {
   "id": "sv9kbddu",
   "partOfSpeech": "adj",
+  "meaning": "hostile, likely to attack",
   "english": [
     {
       "id": "mhdg1q65",
-      "word": "aggressive",
-      "meaning": "hostile, likely to attack",
-      "exampleSentences": [
-        {
-          "id": "bah1o17l",
-          "corpus": "cantohok",
-          "line": "bah1o17l"
-        }
-      ]
+      "word": "aggressive"
     },
     {
       "id": "jz24irru",
-      "word": "hostile",
-      "meaning": "hostile, likely to attack",
-      "exampleSentences": [
-        {
-          "id": "ezxhry3l",
-          "corpus": "cantohok",
-          "line": "ezxhry3l"
-        }
-      ]
+      "word": "hostile"
     }
   ],
   "traditional": "有攻擊性",
   "jyutping": "jau5 gung1 gik1 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bah1o17l",
+      "corpus": "cantohok",
+      "line": "bah1o17l"
+    },
+    {
+      "id": "ezxhry3l",
+      "corpus": "cantohok",
+      "line": "ezxhry3l"
+    }
+  ]
 }

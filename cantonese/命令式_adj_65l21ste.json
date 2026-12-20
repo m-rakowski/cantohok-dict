@@ -1,23 +1,23 @@
 {
   "id": "65l21ste",
   "partOfSpeech": "adj",
+  "meaning": "imperative, worded as a command",
   "english": [
     {
       "id": "cep230kh",
-      "word": "imperative",
-      "meaning": "imperative, worded as a command",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "683tb26q",
-          "corpus": "cantohok",
-          "line": "683tb26q"
-        }
-      ]
+      "word": "imperative"
     }
   ],
   "traditional": "命令式",
   "jyutping": "ming6 ling6 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "683tb26q",
+      "corpus": "cantohok",
+      "line": "683tb26q"
+    }
+  ]
 }

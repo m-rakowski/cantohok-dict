@@ -1,77 +1,70 @@
 {
   "id": "f4hpw843",
   "partOfSpeech": "verb",
+  "meaning": "to put or set something somewhere",
   "english": [
     {
       "id": "yncakcdr",
-      "word": "set",
-      "meaning": "to put or set something somewhere",
-      "note": "the place can follow with 喺: 擺喺呢度 baai2 hai2 ni1 dou6 \"put it here\". Also [擺低 baai2 dai1](kj7k03qq) \"put down\". Close to [放 fong3](joh9c3sr).",
-      "exampleSentences": [
-        {
-          "id": "68v84q3o",
-          "corpus": "cantohok",
-          "line": "68v84q3o"
-        },
-        {
-          "id": "y3ztkccj",
-          "corpus": "wiktionary",
-          "line": "50f4c7d25cb5"
-        }
-      ]
+      "word": "set"
     },
     {
       "id": "8u7vwy1y",
-      "word": "put",
-      "meaning": "to put or set something somewhere",
-      "note": "the place can follow with 喺: 擺喺呢度 baai2 hai2 ni1 dou6 \"put it here\". Also [擺低 baai2 dai1](kj7k03qq) \"put down\". Close to [放 fong3](joh9c3sr).",
-      "exampleSentences": [
-        {
-          "id": "p3vqbpo4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40143389"
-        },
-        {
-          "id": "boqmp4ic",
-          "corpus": "cantohok",
-          "line": "492klx4k"
-        },
-        {
-          "id": "s47tyf35",
-          "corpus": "cantohok",
-          "line": "uc65cwax"
-        },
-        {
-          "id": "wmlrp2m5",
-          "corpus": "cantohok",
-          "line": "wmlrp2m5"
-        },
-        {
-          "id": "id8gsfd8",
-          "corpus": "cantohok",
-          "line": "f6w7pdjv"
-        },
-        {
-          "id": "6b2l4859",
-          "corpus": "cantohok",
-          "line": "de6xfg76"
-        },
-        {
-          "id": "cd320ei0",
-          "corpus": "tatoeba",
-          "line": "5777484"
-        }
-      ]
+      "word": "put"
     },
     {
       "id": "54hrptoa",
-      "word": "place",
-      "meaning": "to put or set something somewhere",
-      "note": "the place can follow with 喺: 擺喺呢度 baai2 hai2 ni1 dou6 \"put it here\". Also [擺低 baai2 dai1](kj7k03qq) \"put down\". Close to [放 fong3](joh9c3sr).",
-      "exampleSentences": []
+      "word": "place"
     }
   ],
   "traditional": "擺",
   "jyutping": "baai2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the place can follow with 喺: 擺喺呢度 baai2 hai2 ni1 dou6 \"put it here\". Also [擺低 baai2 dai1](kj7k03qq) \"put down\". Close to [放 fong3](joh9c3sr).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "68v84q3o",
+      "corpus": "cantohok",
+      "line": "68v84q3o"
+    },
+    {
+      "id": "y3ztkccj",
+      "corpus": "wiktionary",
+      "line": "50f4c7d25cb5"
+    },
+    {
+      "id": "p3vqbpo4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40143389"
+    },
+    {
+      "id": "boqmp4ic",
+      "corpus": "cantohok",
+      "line": "492klx4k"
+    },
+    {
+      "id": "s47tyf35",
+      "corpus": "cantohok",
+      "line": "uc65cwax"
+    },
+    {
+      "id": "wmlrp2m5",
+      "corpus": "cantohok",
+      "line": "wmlrp2m5"
+    },
+    {
+      "id": "id8gsfd8",
+      "corpus": "cantohok",
+      "line": "f6w7pdjv"
+    },
+    {
+      "id": "6b2l4859",
+      "corpus": "cantohok",
+      "line": "de6xfg76"
+    },
+    {
+      "id": "cd320ei0",
+      "corpus": "tatoeba",
+      "line": "5777484"
+    }
+  ]
 }

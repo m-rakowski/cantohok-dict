@@ -1,37 +1,32 @@
 {
   "id": "y128warl",
   "partOfSpeech": "verb",
+  "meaning": "make up lies or stories",
   "english": [
     {
       "id": "eiutuelw",
-      "word": "fabricate",
-      "meaning": "make up lies or stories",
-      "register": "slang",
-      "note": "slang, for something someone has simply invented, such as an excuse or a story",
-      "exampleSentences": [
-        {
-          "id": "et7xxnkn",
-          "corpus": "cantohok",
-          "line": "et7xxnkn"
-        }
-      ]
+      "word": "fabricate"
     },
     {
       "id": "ha2ahgan",
-      "word": "make up lies",
-      "meaning": "make up lies or stories",
-      "register": "slang",
-      "note": "slang, for something someone has simply invented, such as an excuse or a story",
-      "exampleSentences": [
-        {
-          "id": "417zxvtg",
-          "corpus": "cantohok",
-          "line": "417zxvtg"
-        }
-      ]
+      "word": "make up lies"
     }
   ],
   "traditional": "老作",
   "jyutping": "lou5 zok3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang, for something someone has simply invented, such as an excuse or a story",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "et7xxnkn",
+      "corpus": "cantohok",
+      "line": "et7xxnkn"
+    },
+    {
+      "id": "417zxvtg",
+      "corpus": "cantohok",
+      "line": "417zxvtg"
+    }
+  ]
 }

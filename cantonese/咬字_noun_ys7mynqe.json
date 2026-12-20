@@ -1,26 +1,26 @@
 {
   "id": "ys7mynqe",
   "partOfSpeech": "noun",
+  "meaning": "clarity of pronunciation",
   "english": [
     {
       "id": "sx5iu291",
-      "word": "articulation",
-      "meaning": "clarity of pronunciation",
-      "exampleSentences": [
-        {
-          "id": "254ceydg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624396"
-        },
-        {
-          "id": "xktpu59i",
-          "corpus": "cantohok",
-          "line": "xktpu59i"
-        }
-      ]
+      "word": "articulation"
     }
   ],
   "traditional": "咬字",
   "jyutping": "ngaau5 zi6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "254ceydg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624396"
+    },
+    {
+      "id": "xktpu59i",
+      "corpus": "cantohok",
+      "line": "xktpu59i"
+    }
+  ]
 }

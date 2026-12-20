@@ -1,42 +1,42 @@
 {
   "id": "63276u2y",
   "partOfSpeech": "noun",
+  "meaning": "the Mandarin Chinese language",
   "english": [
     {
       "id": "6ilqtnra",
-      "word": "Mandarin",
-      "meaning": "the Mandarin Chinese language",
-      "note": "in Hong Kong speech, [普通話 pou2 tung1 waa2](6v7kw30e) is the more usual name for the spoken language",
-      "exampleSentences": [
-        {
-          "id": "idi7i89r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113165"
-        },
-        {
-          "id": "qdtkijag",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085875"
-        },
-        {
-          "id": "kmpg1ihp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33176140"
-        },
-        {
-          "id": "jwojfzns",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32421761"
-        },
-        {
-          "id": "u0xuwemk",
-          "corpus": "hkcancor",
-          "line": "583b59ea70c855dc"
-        }
-      ]
+      "word": "Mandarin"
     }
   ],
   "traditional": "國語",
   "jyutping": "gwok3 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in Hong Kong speech, [普通話 pou2 tung1 waa2](6v7kw30e) is the more usual name for the spoken language",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "idi7i89r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113165"
+    },
+    {
+      "id": "qdtkijag",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085875"
+    },
+    {
+      "id": "kmpg1ihp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33176140"
+    },
+    {
+      "id": "jwojfzns",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32421761"
+    },
+    {
+      "id": "u0xuwemk",
+      "corpus": "hkcancor",
+      "line": "583b59ea70c855dc"
+    }
+  ]
 }

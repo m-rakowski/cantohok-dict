@@ -1,37 +1,37 @@
 {
   "id": "8nmk8ue5",
   "partOfSpeech": "noun",
+  "meaning": "a flow or rush of liquid or air",
   "english": [
     {
       "id": "iy0evfs3",
-      "word": "stream",
-      "meaning": "a flow or rush of liquid or air",
-      "note": "goes right before the thing that is flowing, like a measure word",
-      "exampleSentences": [
-        {
-          "id": "vpdmomv6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800050"
-        },
-        {
-          "id": "v7esg326",
-          "corpus": "cantohok",
-          "line": "v7esg326"
-        },
-        {
-          "id": "zy478a4b",
-          "corpus": "cantohok",
-          "line": "ut9zucux"
-        },
-        {
-          "id": "4c0hxci1",
-          "corpus": "cantohok",
-          "line": "7wapcn62"
-        }
-      ]
+      "word": "stream"
     }
   ],
   "traditional": "一股",
   "jyutping": "jat1 gu2",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes right before the thing that is flowing, like a measure word",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "vpdmomv6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800050"
+    },
+    {
+      "id": "v7esg326",
+      "corpus": "cantohok",
+      "line": "v7esg326"
+    },
+    {
+      "id": "zy478a4b",
+      "corpus": "cantohok",
+      "line": "ut9zucux"
+    },
+    {
+      "id": "4c0hxci1",
+      "corpus": "cantohok",
+      "line": "7wapcn62"
+    }
+  ]
 }

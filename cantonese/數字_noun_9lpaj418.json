@@ -1,70 +1,66 @@
 {
   "id": "9lpaj418",
   "partOfSpeech": "noun",
+  "meaning": "numeral or numerical amount",
   "english": [
     {
       "id": "qvwy5m7r",
-      "word": "number",
-      "meaning": "numeral or numerical amount",
-      "note": "Careful: for a phone number, say [電話號碼 din6 waa2 hou6 maa5](l2c4qocs)",
-      "exampleSentences": [
-        {
-          "id": "xppomkj3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38891174"
-        },
-        {
-          "id": "dw266vyi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172848"
-        },
-        {
-          "id": "i1law9vy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172505"
-        },
-        {
-          "id": "upvxbhdx",
-          "corpus": "cantohok",
-          "line": "upvxbhdx"
-        }
-      ]
+      "word": "number"
     },
     {
       "id": "zr6vy83i",
-      "word": "figure",
-      "meaning": "numeral or numerical amount",
-      "note": "Careful: for a phone number, say [電話號碼 din6 waa2 hou6 maa5](l2c4qocs)",
-      "exampleSentences": [
-        {
-          "id": "rbnqz16a",
-          "corpus": "cantohok",
-          "line": "rbnqz16a"
-        },
-        {
-          "id": "q50eyjdt",
-          "corpus": "cantohok",
-          "line": "vndwrmj0"
-        },
-        {
-          "id": "2xih1pzv",
-          "corpus": "cantohok",
-          "line": "5hn1gytn"
-        },
-        {
-          "id": "52spf4vv",
-          "corpus": "cantohok",
-          "line": "qfvqk5ne"
-        },
-        {
-          "id": "wt55i58u",
-          "corpus": "cantohok",
-          "line": "tsc7qxdy"
-        }
-      ]
+      "word": "figure"
     }
   ],
   "traditional": "數字",
   "jyutping": "sou3 zi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: for a phone number, say [電話號碼 din6 waa2 hou6 maa5](l2c4qocs)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xppomkj3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38891174"
+    },
+    {
+      "id": "dw266vyi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172848"
+    },
+    {
+      "id": "i1law9vy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172505"
+    },
+    {
+      "id": "upvxbhdx",
+      "corpus": "cantohok",
+      "line": "upvxbhdx"
+    },
+    {
+      "id": "rbnqz16a",
+      "corpus": "cantohok",
+      "line": "rbnqz16a"
+    },
+    {
+      "id": "q50eyjdt",
+      "corpus": "cantohok",
+      "line": "vndwrmj0"
+    },
+    {
+      "id": "2xih1pzv",
+      "corpus": "cantohok",
+      "line": "5hn1gytn"
+    },
+    {
+      "id": "52spf4vv",
+      "corpus": "cantohok",
+      "line": "qfvqk5ne"
+    },
+    {
+      "id": "wt55i58u",
+      "corpus": "cantohok",
+      "line": "tsc7qxdy"
+    }
+  ]
 }

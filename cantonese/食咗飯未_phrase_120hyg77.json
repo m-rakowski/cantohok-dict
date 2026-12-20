@@ -1,62 +1,62 @@
 {
   "id": "120hyg77",
   "partOfSpeech": "phrase",
+  "meaning": "friendly greeting asking if you've eaten",
   "english": [
     {
       "id": "uh1wp33u",
-      "word": "have you eaten",
-      "meaning": "friendly greeting asking if you've eaten",
-      "note": "often just a \"how are you\", not an invitation, eg. seeing a neighbor or coworker around mealtime. Answer 食咗喇 sik6 zo2 laa3 \"I've eaten\" or 未呀 mei6 aa3 \"not yet\".",
-      "exampleSentences": [
-        {
-          "id": "kw2az02d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111228"
-        },
-        {
-          "id": "qll91tbg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957893"
-        },
-        {
-          "id": "g4h1ah9r",
-          "corpus": "cantohok",
-          "line": "773vy3gj"
-        },
-        {
-          "id": "obnpg01s",
-          "corpus": "cantohok",
-          "line": "i1o75ncf"
-        },
-        {
-          "id": "nngk58h5",
-          "corpus": "cantohok",
-          "line": "0injuhbq"
-        },
-        {
-          "id": "3q3hsdah",
-          "corpus": "cantohok",
-          "line": "c85t6c34"
-        },
-        {
-          "id": "xvhzanai",
-          "corpus": "cantohok",
-          "line": "ls5we0wk"
-        },
-        {
-          "id": "v0boi31j",
-          "corpus": "tatoeba",
-          "line": "382315"
-        },
-        {
-          "id": "dudebsgl",
-          "corpus": "cantohok",
-          "line": "kvr91mfh"
-        }
-      ]
+      "word": "have you eaten"
     }
   ],
   "traditional": "食咗飯未",
   "jyutping": "sik6 zo2 faan6 mei6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "often just a \"how are you\", not an invitation, eg. seeing a neighbor or coworker around mealtime. Answer 食咗喇 sik6 zo2 laa3 \"I've eaten\" or 未呀 mei6 aa3 \"not yet\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "kw2az02d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111228"
+    },
+    {
+      "id": "qll91tbg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957893"
+    },
+    {
+      "id": "g4h1ah9r",
+      "corpus": "cantohok",
+      "line": "773vy3gj"
+    },
+    {
+      "id": "obnpg01s",
+      "corpus": "cantohok",
+      "line": "i1o75ncf"
+    },
+    {
+      "id": "nngk58h5",
+      "corpus": "cantohok",
+      "line": "0injuhbq"
+    },
+    {
+      "id": "3q3hsdah",
+      "corpus": "cantohok",
+      "line": "c85t6c34"
+    },
+    {
+      "id": "xvhzanai",
+      "corpus": "cantohok",
+      "line": "ls5we0wk"
+    },
+    {
+      "id": "v0boi31j",
+      "corpus": "tatoeba",
+      "line": "382315"
+    },
+    {
+      "id": "dudebsgl",
+      "corpus": "cantohok",
+      "line": "kvr91mfh"
+    }
+  ]
 }

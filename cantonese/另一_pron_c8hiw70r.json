@@ -1,47 +1,47 @@
 {
   "id": "c8hiw70r",
   "partOfSpeech": "pron",
+  "meaning": "the other one, a different one",
   "english": [
     {
       "id": "xjqmfpe1",
-      "word": "another",
-      "meaning": "the other one, a different one",
-      "note": "usually followed by a classifier, as in [另一個 ling6 jat1 go3](icpen2kz) \"another one, the other one\"",
-      "exampleSentences": [
-        {
-          "id": "8guclun4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041647"
-        },
-        {
-          "id": "aidha3n3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750437"
-        },
-        {
-          "id": "030lza2n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865837"
-        },
-        {
-          "id": "mlvfcxza",
-          "corpus": "cantohok",
-          "line": "mlvfcxza"
-        },
-        {
-          "id": "k1aoyd2r",
-          "corpus": "cantohok",
-          "line": "vic4mn4s"
-        },
-        {
-          "id": "2mivklpp",
-          "corpus": "hambaanglaang",
-          "line": "00236#0011"
-        }
-      ]
+      "word": "another"
     }
   ],
   "traditional": "另一",
   "jyutping": "ling6 jat1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "usually followed by a classifier, as in [另一個 ling6 jat1 go3](icpen2kz) \"another one, the other one\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "8guclun4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041647"
+    },
+    {
+      "id": "aidha3n3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750437"
+    },
+    {
+      "id": "030lza2n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865837"
+    },
+    {
+      "id": "mlvfcxza",
+      "corpus": "cantohok",
+      "line": "mlvfcxza"
+    },
+    {
+      "id": "k1aoyd2r",
+      "corpus": "cantohok",
+      "line": "vic4mn4s"
+    },
+    {
+      "id": "2mivklpp",
+      "corpus": "hambaanglaang",
+      "line": "00236#0011"
+    }
+  ]
 }

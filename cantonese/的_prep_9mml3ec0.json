@@ -1,37 +1,37 @@
 {
   "id": "9mml3ec0",
   "partOfSpeech": "prep",
+  "meaning": "possessive marker like \"'s\", in written Chinese",
   "english": [
     {
       "id": "fab9yzuo",
-      "word": "of",
-      "meaning": "possessive marker like \"'s\", in written Chinese",
-      "note": "written; in speech, say [嘅 ge3](bmn4nnez): 我嘅爸爸 ngo5 ge3 baa4 baa1 \"my dad\". You will hear the sound dik1 in [的士 dik1 si2](ezm9e7p3) \"taxi\".",
-      "exampleSentences": [
-        {
-          "id": "d0f89rhc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40969039"
-        },
-        {
-          "id": "57a59zr3",
-          "corpus": "hambaanglaang",
-          "line": "00282#0000"
-        },
-        {
-          "id": "fjf1kj8q",
-          "corpus": "hambaanglaang",
-          "line": "00282#0052"
-        },
-        {
-          "id": "wu0jwubv",
-          "corpus": "hambaanglaang",
-          "line": "00282#0027"
-        }
-      ]
+      "word": "of"
     }
   ],
   "traditional": "的",
   "jyutping": "dik1",
-  "cantonesePartOfSpeech": "particle"
+  "note": "written; in speech, say [嘅 ge3](bmn4nnez): 我嘅爸爸 ngo5 ge3 baa4 baa1 \"my dad\". You will hear the sound dik1 in [的士 dik1 si2](ezm9e7p3) \"taxi\".",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "d0f89rhc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40969039"
+    },
+    {
+      "id": "57a59zr3",
+      "corpus": "hambaanglaang",
+      "line": "00282#0000"
+    },
+    {
+      "id": "fjf1kj8q",
+      "corpus": "hambaanglaang",
+      "line": "00282#0052"
+    },
+    {
+      "id": "wu0jwubv",
+      "corpus": "hambaanglaang",
+      "line": "00282#0027"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "v8eo26y5",
   "partOfSpeech": "adv",
+  "meaning": "anyway, in short",
   "english": [
     {
       "id": "y741goj5",
-      "word": "anyhow",
-      "meaning": "anyway, in short",
-      "note": "goes at the start of a sentence, to wrap up or cut to the main point after giving details",
-      "exampleSentences": [
-        {
-          "id": "ye22wair",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40717387"
-        },
-        {
-          "id": "qc4mm2tr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910120"
-        },
-        {
-          "id": "7ijglzqo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32306064"
-        },
-        {
-          "id": "9xkvfyzf",
-          "corpus": "cantohok",
-          "line": "9xkvfyzf"
-        }
-      ]
+      "word": "anyhow"
     }
   ],
   "traditional": "總之",
   "jyutping": "zung2 zi1",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes at the start of a sentence, to wrap up or cut to the main point after giving details",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "ye22wair",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40717387"
+    },
+    {
+      "id": "qc4mm2tr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910120"
+    },
+    {
+      "id": "7ijglzqo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32306064"
+    },
+    {
+      "id": "9xkvfyzf",
+      "corpus": "cantohok",
+      "line": "9xkvfyzf"
+    }
+  ]
 }

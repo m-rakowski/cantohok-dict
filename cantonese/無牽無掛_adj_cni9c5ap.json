@@ -1,36 +1,32 @@
 {
   "id": "cni9c5ap",
   "partOfSpeech": "adj",
+  "meaning": "carefree, with no ties or worries",
   "english": [
     {
       "id": "f0msez8q",
-      "word": "unencumbered",
-      "meaning": "carefree, with no ties or worries",
-      "note": "a written-style four-character set phrase",
-      "exampleSentences": [
-        {
-          "id": "jc6n4kya",
-          "corpus": "cantohok",
-          "line": "jc6n4kya"
-        }
-      ]
+      "word": "unencumbered"
     },
     {
       "id": "q540bcjm",
-      "word": "carefree",
-      "meaning": "carefree, with no ties or worries",
-      "register": "written",
-      "note": "a written-style four-character set phrase",
-      "exampleSentences": [
-        {
-          "id": "mi46bexj",
-          "corpus": "cantohok",
-          "line": "mi46bexj"
-        }
-      ]
+      "word": "carefree"
     }
   ],
   "traditional": "無牽無掛",
   "jyutping": "mou4 hin1 mou4 gwaa3",
-  "cantonesePartOfSpeech": "idiom"
+  "register": "written",
+  "note": "a written-style four-character set phrase",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "jc6n4kya",
+      "corpus": "cantohok",
+      "line": "jc6n4kya"
+    },
+    {
+      "id": "mi46bexj",
+      "corpus": "cantohok",
+      "line": "mi46bexj"
+    }
+  ]
 }

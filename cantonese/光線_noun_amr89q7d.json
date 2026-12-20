@@ -1,50 +1,46 @@
 {
   "id": "amr89q7d",
   "partOfSpeech": "noun",
+  "meaning": "ray or beam of light",
   "english": [
     {
       "id": "pgt0mp7z",
-      "word": "ray",
-      "meaning": "ray or beam of light",
-      "note": "also light in general: 光線會吸引昆蟲 gwong1 sin3 wui5 kap1 jan5 kwan1 cung4 \"light attracts bugs\"",
-      "exampleSentences": [
-        {
-          "id": "mlxwizmh",
-          "corpus": "cantohok",
-          "line": "mlxwizmh"
-        },
-        {
-          "id": "k0zqpp73",
-          "corpus": "cantohok",
-          "line": "cwbhxu15"
-        },
-        {
-          "id": "qozcb5pv",
-          "corpus": "cantohok",
-          "line": "wapyv1dl"
-        },
-        {
-          "id": "yluzzhpt",
-          "corpus": "tatoeba",
-          "line": "5738678"
-        }
-      ]
+      "word": "ray"
     },
     {
       "id": "b0nckph1",
-      "word": "beam",
-      "meaning": "ray or beam of light",
-      "note": "also light in general: 光線會吸引昆蟲 gwong1 sin3 wui5 kap1 jan5 kwan1 cung4 \"light attracts bugs\"",
-      "exampleSentences": [
-        {
-          "id": "wqbdxz5b",
-          "corpus": "cantohok",
-          "line": "wqbdxz5b"
-        }
-      ]
+      "word": "beam"
     }
   ],
   "traditional": "光線",
   "jyutping": "gwong1 sin3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also light in general: 光線會吸引昆蟲 gwong1 sin3 wui5 kap1 jan5 kwan1 cung4 \"light attracts bugs\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mlxwizmh",
+      "corpus": "cantohok",
+      "line": "mlxwizmh"
+    },
+    {
+      "id": "k0zqpp73",
+      "corpus": "cantohok",
+      "line": "cwbhxu15"
+    },
+    {
+      "id": "qozcb5pv",
+      "corpus": "cantohok",
+      "line": "wapyv1dl"
+    },
+    {
+      "id": "yluzzhpt",
+      "corpus": "tatoeba",
+      "line": "5738678"
+    },
+    {
+      "id": "wqbdxz5b",
+      "corpus": "cantohok",
+      "line": "wqbdxz5b"
+    }
+  ]
 }

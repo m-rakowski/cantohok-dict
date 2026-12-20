@@ -1,40 +1,36 @@
 {
   "id": "jmrmswx8",
   "partOfSpeech": "noun",
+  "meaning": "feces, poo",
   "english": [
     {
       "id": "0rb3l9jn",
-      "word": "stool",
-      "meaning": "feces, poo",
-      "note": "blunt word, also used for animal mess: 狗屎 gau2 si2 \"dog poop\"",
-      "exampleSentences": [
-        {
-          "id": "jzznu4z4",
-          "corpus": "cantohok",
-          "line": "jzznu4z4"
-        }
-      ]
+      "word": "stool"
     },
     {
       "id": "f8yrre8f",
-      "word": "excrement",
-      "meaning": "feces, poo",
-      "note": "blunt word, also used for animal mess: 狗屎 gau2 si2 \"dog poop\"",
-      "exampleSentences": [
-        {
-          "id": "7gfb46a2",
-          "corpus": "tatoeba",
-          "line": "5359846"
-        },
-        {
-          "id": "5l7aj0h2",
-          "corpus": "cantohok",
-          "line": "5l7aj0h2"
-        }
-      ]
+      "word": "excrement"
     }
   ],
   "traditional": "屎",
   "jyutping": "si2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "blunt word, also used for animal mess: 狗屎 gau2 si2 \"dog poop\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jzznu4z4",
+      "corpus": "cantohok",
+      "line": "jzznu4z4"
+    },
+    {
+      "id": "7gfb46a2",
+      "corpus": "tatoeba",
+      "line": "5359846"
+    },
+    {
+      "id": "5l7aj0h2",
+      "corpus": "cantohok",
+      "line": "5l7aj0h2"
+    }
+  ]
 }

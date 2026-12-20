@@ -1,49 +1,46 @@
 {
   "id": "u53xxlkd",
   "partOfSpeech": "verb",
+  "meaning": "keep from being damaged, spoiled or lost",
   "english": [
     {
       "id": "he0hjcv9",
-      "word": "conserve",
-      "meaning": "keep from being damaged, spoiled or lost",
-      "exampleSentences": [
-        {
-          "id": "pfq5xvid",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575775"
-        },
-        {
-          "id": "v9inwgij",
-          "corpus": "cantohok",
-          "line": "v53ss63e"
-        },
-        {
-          "id": "ofnne31q",
-          "corpus": "cantohok",
-          "line": "ofnne31q"
-        },
-        {
-          "id": "c4t6w0jl",
-          "corpus": "cantohok",
-          "line": "i74nkt7o"
-        }
-      ]
+      "word": "conserve"
     },
     {
       "id": "sanfdo3m",
-      "word": "preserve",
-      "meaning": "keep from being damaged, spoiled or lost",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "14o2banz",
-          "corpus": "cantohok",
-          "line": "14o2banz"
-        }
-      ]
+      "word": "preserve"
     }
   ],
   "traditional": "保存",
   "jyutping": "bou2 cyun4",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pfq5xvid",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575775"
+    },
+    {
+      "id": "v9inwgij",
+      "corpus": "cantohok",
+      "line": "v53ss63e"
+    },
+    {
+      "id": "ofnne31q",
+      "corpus": "cantohok",
+      "line": "ofnne31q"
+    },
+    {
+      "id": "c4t6w0jl",
+      "corpus": "cantohok",
+      "line": "i74nkt7o"
+    },
+    {
+      "id": "14o2banz",
+      "corpus": "cantohok",
+      "line": "14o2banz"
+    }
+  ]
 }

@@ -1,53 +1,45 @@
 {
   "id": "f3odjqhs",
   "partOfSpeech": "noun",
+  "meaning": "donation of money",
   "english": [
     {
       "id": "b7gy2dka",
-      "word": "contribution",
-      "meaning": "donation of money",
-      "note": "money only. The same word is also the verb \"donate money\"",
-      "exampleSentences": [
-        {
-          "id": "htil7fhg",
-          "corpus": "cantohok",
-          "line": "htil7fhg"
-        }
-      ]
+      "word": "contribution"
     },
     {
       "id": "sa1wki8y",
-      "word": "donation",
-      "meaning": "donation of money",
-      "note": "money only. The same word is also the verb \"donate money\"",
-      "exampleSentences": [
-        {
-          "id": "k1jpmox5",
-          "corpus": "cantohok",
-          "line": "k1jpmox5"
-        },
-        {
-          "id": "7vh38q9l",
-          "corpus": "cantohok",
-          "line": "303md4ht"
-        }
-      ]
+      "word": "donation"
     },
     {
       "id": "mrpjw4vm",
-      "word": "charitable donation",
-      "meaning": "donation of money",
-      "note": "money only. The same word is also the verb \"donate money\"",
-      "exampleSentences": [
-        {
-          "id": "l708nkl9",
-          "corpus": "cantohok",
-          "line": "l708nkl9"
-        }
-      ]
+      "word": "charitable donation"
     }
   ],
   "traditional": "捐款",
   "jyutping": "gyun1 fun2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "money only. The same word is also the verb \"donate money\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "htil7fhg",
+      "corpus": "cantohok",
+      "line": "htil7fhg"
+    },
+    {
+      "id": "k1jpmox5",
+      "corpus": "cantohok",
+      "line": "k1jpmox5"
+    },
+    {
+      "id": "7vh38q9l",
+      "corpus": "cantohok",
+      "line": "303md4ht"
+    },
+    {
+      "id": "l708nkl9",
+      "corpus": "cantohok",
+      "line": "l708nkl9"
+    }
+  ]
 }

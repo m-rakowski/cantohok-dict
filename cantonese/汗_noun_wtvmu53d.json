@@ -1,59 +1,56 @@
 {
   "id": "wtvmu53d",
   "partOfSpeech": "noun",
+  "meaning": "sweat from the skin",
   "english": [
     {
       "id": "v37h91v6",
-      "word": "sweat",
-      "meaning": "sweat from the skin",
-      "note": "the noun. \"to sweat\" is 出汗 ceot1 hon6",
-      "exampleSentences": [
-        {
-          "id": "mv6k78o6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957555"
-        },
-        {
-          "id": "m2xtcsqa",
-          "corpus": "cantohok",
-          "line": "m2xtcsqa"
-        },
-        {
-          "id": "jxn3rhv8",
-          "corpus": "cantohok",
-          "line": "zrkrl7qm"
-        },
-        {
-          "id": "blt8fqm0",
-          "corpus": "cantohok",
-          "line": "95b4b4br"
-        },
-        {
-          "id": "37vz28ho",
-          "corpus": "cantohok",
-          "line": "w0kb25eq"
-        },
-        {
-          "id": "97k43a4q",
-          "corpus": "cantohok",
-          "line": "200qbjy5"
-        },
-        {
-          "id": "rl5gg3bs",
-          "corpus": "cantohok",
-          "line": "rihhp3pb"
-        }
-      ]
+      "word": "sweat"
     },
     {
       "id": "po8mabd4",
-      "word": "perspiration",
-      "meaning": "sweat from the skin",
-      "note": "the noun. \"to sweat\" is 出汗 ceot1 hon6",
-      "exampleSentences": []
+      "word": "perspiration"
     }
   ],
   "traditional": "汗",
   "jyutping": "hon6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the noun. \"to sweat\" is 出汗 ceot1 hon6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mv6k78o6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957555"
+    },
+    {
+      "id": "m2xtcsqa",
+      "corpus": "cantohok",
+      "line": "m2xtcsqa"
+    },
+    {
+      "id": "jxn3rhv8",
+      "corpus": "cantohok",
+      "line": "zrkrl7qm"
+    },
+    {
+      "id": "blt8fqm0",
+      "corpus": "cantohok",
+      "line": "95b4b4br"
+    },
+    {
+      "id": "37vz28ho",
+      "corpus": "cantohok",
+      "line": "w0kb25eq"
+    },
+    {
+      "id": "97k43a4q",
+      "corpus": "cantohok",
+      "line": "200qbjy5"
+    },
+    {
+      "id": "rl5gg3bs",
+      "corpus": "cantohok",
+      "line": "rihhp3pb"
+    }
+  ]
 }

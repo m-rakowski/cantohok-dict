@@ -1,28 +1,28 @@
 {
   "id": "dj93hmou",
   "partOfSpeech": "noun",
+  "meaning": "a court's written judgment",
   "english": [
     {
       "id": "y27nzjj1",
-      "word": "sentence",
-      "meaning": "a court's written judgment",
-      "register": "written",
-      "note": "written, legal term. Careful: a sentence of words is [句子 geoi3 zi2](z0bp5u84)",
-      "exampleSentences": [
-        {
-          "id": "5ylbbfgl",
-          "corpus": "cantohok",
-          "line": "5ylbbfgl"
-        },
-        {
-          "id": "sq6rmx6o",
-          "corpus": "cantohok",
-          "line": "gopzvm5w"
-        }
-      ]
+      "word": "sentence"
     }
   ],
   "traditional": "判詞",
   "jyutping": "pun3 ci4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written, legal term. Careful: a sentence of words is [句子 geoi3 zi2](z0bp5u84)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5ylbbfgl",
+      "corpus": "cantohok",
+      "line": "5ylbbfgl"
+    },
+    {
+      "id": "sq6rmx6o",
+      "corpus": "cantohok",
+      "line": "gopzvm5w"
+    }
+  ]
 }

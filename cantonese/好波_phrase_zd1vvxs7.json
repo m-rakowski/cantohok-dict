@@ -1,27 +1,27 @@
 {
   "id": "zd1vvxs7",
   "partOfSpeech": "phrase",
+  "meaning": "skilled at playing football",
   "english": [
     {
       "id": "00c1xpzt",
-      "word": "good at football",
-      "meaning": "skilled at playing football",
-      "note": "波 bo1 is \"ball\", and playing football is [踢波 tek3 bo1](wtu7tbo9)",
-      "exampleSentences": [
-        {
-          "id": "eu64p5zy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035868"
-        },
-        {
-          "id": "ugsuu6l9",
-          "corpus": "hkcancor",
-          "line": "263d5ab60d5d02ca"
-        }
-      ]
+      "word": "good at football"
     }
   ],
   "traditional": "好波",
   "jyutping": "hou2 bo1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "波 bo1 is \"ball\", and playing football is [踢波 tek3 bo1](wtu7tbo9)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "eu64p5zy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035868"
+    },
+    {
+      "id": "ugsuu6l9",
+      "corpus": "hkcancor",
+      "line": "263d5ab60d5d02ca"
+    }
+  ]
 }

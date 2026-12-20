@@ -1,50 +1,46 @@
 {
   "id": "sbu3541y",
   "partOfSpeech": "verb",
+  "meaning": "to cause a result, often an unwanted one",
   "english": [
     {
       "id": "z9g7d2g8",
-      "word": "cause",
-      "meaning": "to cause a result, often an unwanted one",
-      "note": "used in speech. The cause comes first, then 搞到, who is affected and what happens: 我粒聲唔出，搞到佢好嬲 ngo5 nap1 seng1 m4 ceot1, gaau2 dou3 keoi5 hou2 nau1 \"I said nothing, which made her angry\"",
-      "exampleSentences": [
-        {
-          "id": "kd40v7k0",
-          "corpus": "tatoeba",
-          "line": "4465828"
-        },
-        {
-          "id": "gc7npakl",
-          "corpus": "cantohok",
-          "line": "gc7npakl"
-        }
-      ]
+      "word": "cause"
     },
     {
       "id": "tv8eroft",
-      "word": "make",
-      "meaning": "to cause a result, often an unwanted one",
-      "note": "used in speech. The cause comes first, then 搞到, who is affected and what happens: 我粒聲唔出，搞到佢好嬲 ngo5 nap1 seng1 m4 ceot1, gaau2 dou3 keoi5 hou2 nau1 \"I said nothing, which made her angry\"",
-      "exampleSentences": [
-        {
-          "id": "w6e4s4cz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39103247"
-        },
-        {
-          "id": "19qkhutt",
-          "corpus": "cantohok",
-          "line": "19qkhutt"
-        },
-        {
-          "id": "eb6ciqh3",
-          "corpus": "tatoeba",
-          "line": "1553768"
-        }
-      ]
+      "word": "make"
     }
   ],
   "traditional": "搞到",
   "jyutping": "gaau2 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "used in speech. The cause comes first, then 搞到, who is affected and what happens: 我粒聲唔出，搞到佢好嬲 ngo5 nap1 seng1 m4 ceot1, gaau2 dou3 keoi5 hou2 nau1 \"I said nothing, which made her angry\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kd40v7k0",
+      "corpus": "tatoeba",
+      "line": "4465828"
+    },
+    {
+      "id": "gc7npakl",
+      "corpus": "cantohok",
+      "line": "gc7npakl"
+    },
+    {
+      "id": "w6e4s4cz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39103247"
+    },
+    {
+      "id": "19qkhutt",
+      "corpus": "cantohok",
+      "line": "19qkhutt"
+    },
+    {
+      "id": "eb6ciqh3",
+      "corpus": "tatoeba",
+      "line": "1553768"
+    }
+  ]
 }

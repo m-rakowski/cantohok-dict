@@ -1,75 +1,71 @@
 {
   "id": "xkxll96h",
   "partOfSpeech": "verb",
+  "meaning": "to seem, to look (a certain way)",
   "english": [
     {
       "id": "x1g2oo05",
-      "word": "seem",
-      "meaning": "to seem, to look (a certain way)",
-      "note": "goes before what something seems like: 我好似發燒 ngo5 hou2 ci5 faat3 siu1 \"I seem to have a fever\", 你好似好攰 nei5 hou2 ci5 hou2 gui6 \"you look tired\". Careful: for looking at something see: 睇 tai2",
-      "exampleSentences": [
-        {
-          "id": "des7ojiy",
-          "corpus": "tatoeba",
-          "line": "7009344"
-        },
-        {
-          "id": "uph7jcs0",
-          "corpus": "tatoeba",
-          "line": "4544275"
-        },
-        {
-          "id": "qoh9lgks",
-          "corpus": "tatoeba",
-          "line": "385590"
-        },
-        {
-          "id": "0tfdbncp",
-          "corpus": "tatoeba",
-          "line": "616306"
-        },
-        {
-          "id": "oqjp3tj7",
-          "corpus": "hkcancor",
-          "line": "fff40c4e7451e016"
-        }
-      ]
+      "word": "seem"
     },
     {
       "id": "vnvfujni",
-      "word": "look",
-      "meaning": "to seem, to look (a certain way)",
-      "note": "goes before what something seems like: 我好似發燒 ngo5 hou2 ci5 faat3 siu1 \"I seem to have a fever\", 你好似好攰 nei5 hou2 ci5 hou2 gui6 \"you look tired\". Careful: for looking at something see: 睇 tai2",
-      "exampleSentences": [
-        {
-          "id": "j4mv6c4u",
-          "corpus": "tatoeba",
-          "line": "1401767"
-        },
-        {
-          "id": "1lxeoc3f",
-          "corpus": "tatoeba",
-          "line": "5355323"
-        },
-        {
-          "id": "n1q4bj43",
-          "corpus": "cantohok",
-          "line": "n1q4bj43"
-        },
-        {
-          "id": "h28gpom5",
-          "corpus": "cantohok",
-          "line": "fsbaggzu"
-        },
-        {
-          "id": "0i5555kd",
-          "corpus": "tatoeba",
-          "line": "1068947"
-        }
-      ]
+      "word": "look"
     }
   ],
   "traditional": "好似",
   "jyutping": "hou2 ci5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before what something seems like: 我好似發燒 ngo5 hou2 ci5 faat3 siu1 \"I seem to have a fever\", 你好似好攰 nei5 hou2 ci5 hou2 gui6 \"you look tired\". Careful: for looking at something see: 睇 tai2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "des7ojiy",
+      "corpus": "tatoeba",
+      "line": "7009344"
+    },
+    {
+      "id": "uph7jcs0",
+      "corpus": "tatoeba",
+      "line": "4544275"
+    },
+    {
+      "id": "qoh9lgks",
+      "corpus": "tatoeba",
+      "line": "385590"
+    },
+    {
+      "id": "0tfdbncp",
+      "corpus": "tatoeba",
+      "line": "616306"
+    },
+    {
+      "id": "oqjp3tj7",
+      "corpus": "hkcancor",
+      "line": "fff40c4e7451e016"
+    },
+    {
+      "id": "j4mv6c4u",
+      "corpus": "tatoeba",
+      "line": "1401767"
+    },
+    {
+      "id": "1lxeoc3f",
+      "corpus": "tatoeba",
+      "line": "5355323"
+    },
+    {
+      "id": "n1q4bj43",
+      "corpus": "cantohok",
+      "line": "n1q4bj43"
+    },
+    {
+      "id": "h28gpom5",
+      "corpus": "cantohok",
+      "line": "fsbaggzu"
+    },
+    {
+      "id": "0i5555kd",
+      "corpus": "tatoeba",
+      "line": "1068947"
+    }
+  ]
 }

@@ -1,39 +1,36 @@
 {
   "id": "o1geugra",
   "partOfSpeech": "verb",
+  "meaning": "take an oath, solemnly promise",
   "english": [
     {
       "id": "73v0gv5v",
-      "word": "swear",
-      "meaning": "take an oath, solemnly promise",
-      "note": "Careful: not for using bad words, that is [講粗口 gong2 cou1 hau2](6urp9d1s)",
-      "exampleSentences": [
-        {
-          "id": "gvfdf39z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32448591"
-        },
-        {
-          "id": "v2q80bp4",
-          "corpus": "cantohok",
-          "line": "v2q80bp4"
-        },
-        {
-          "id": "nuv05g0c",
-          "corpus": "cantohok",
-          "line": "9i7z7d6x"
-        }
-      ]
+      "word": "swear"
     },
     {
       "id": "t0aqo38m",
-      "word": "vow",
-      "meaning": "take an oath, solemnly promise",
-      "note": "Careful: not for using bad words, that is [講粗口 gong2 cou1 hau2](6urp9d1s)",
-      "exampleSentences": []
+      "word": "vow"
     }
   ],
   "traditional": "發誓",
   "jyutping": "faat3 sai6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: not for using bad words, that is [講粗口 gong2 cou1 hau2](6urp9d1s)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gvfdf39z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32448591"
+    },
+    {
+      "id": "v2q80bp4",
+      "corpus": "cantohok",
+      "line": "v2q80bp4"
+    },
+    {
+      "id": "nuv05g0c",
+      "corpus": "cantohok",
+      "line": "9i7z7d6x"
+    }
+  ]
 }

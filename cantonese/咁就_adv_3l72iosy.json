@@ -1,42 +1,35 @@
 {
   "id": "3l72iosy",
   "partOfSpeech": "adv",
+  "meaning": "so then, in that case",
   "english": [
     {
       "id": "zzu19mda",
-      "word": "accordingly",
-      "meaning": "so then, in that case",
-      "note": "starts the part of the sentence that gives the result or next step. To say \"therefore\" when giving a reason, see: 所以 so2 ji5",
-      "exampleSentences": []
+      "word": "accordingly"
     },
     {
       "id": "ojmp297n",
-      "word": "therefore",
-      "meaning": "so then, in that case",
-      "note": "starts the part of the sentence that gives the result or next step. To say \"therefore\" when giving a reason, see: 所以 so2 ji5",
-      "exampleSentences": [
-        {
-          "id": "g4fkvzjw",
-          "corpus": "cantohok",
-          "line": "g4fkvzjw"
-        }
-      ]
+      "word": "therefore"
     },
     {
       "id": "9y1ztcqy",
-      "word": "then",
-      "meaning": "so then, in that case",
-      "note": "starts the part of the sentence that gives the result or next step. To say \"therefore\" when giving a reason, see: 所以 so2 ji5",
-      "exampleSentences": [
-        {
-          "id": "5oav7kxh",
-          "corpus": "cantohok",
-          "line": "5oav7kxh"
-        }
-      ]
+      "word": "then"
     }
   ],
   "traditional": "咁就",
   "jyutping": "gam2 zau6",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "starts the part of the sentence that gives the result or next step. To say \"therefore\" when giving a reason, see: 所以 so2 ji5",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "g4fkvzjw",
+      "corpus": "cantohok",
+      "line": "g4fkvzjw"
+    },
+    {
+      "id": "5oav7kxh",
+      "corpus": "cantohok",
+      "line": "5oav7kxh"
+    }
+  ]
 }

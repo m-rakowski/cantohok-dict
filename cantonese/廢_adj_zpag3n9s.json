@@ -1,51 +1,47 @@
 {
   "id": "zpag3n9s",
   "partOfSpeech": "adj",
+  "meaning": "useless, good-for-nothing; lame",
   "english": [
     {
       "id": "oqcqv1d4",
-      "word": "lame",
-      "meaning": "useless, good-for-nothing; lame",
-      "register": "slang",
-      "note": "slang, and insulting when said about a person. See also: [廢柴 fai3 caai4](rvnntzsi) \"good-for-nothing\", [冇用 mou5 jung6](fifuzzbf) \"useless\"",
-      "exampleSentences": []
+      "word": "lame"
     },
     {
       "id": "tlo702ck",
-      "word": "useless",
-      "meaning": "useless, good-for-nothing; lame",
-      "register": "slang",
-      "note": "slang, and insulting when said about a person. See also: [廢柴 fai3 caai4](rvnntzsi) \"good-for-nothing\", [冇用 mou5 jung6](fifuzzbf) \"useless\"",
-      "exampleSentences": [
-        {
-          "id": "5zfunp1h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057224"
-        },
-        {
-          "id": "wmio2cov",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40887661"
-        },
-        {
-          "id": "urhehe7p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919248"
-        },
-        {
-          "id": "h9h0wahf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888545"
-        },
-        {
-          "id": "nff7bdn8",
-          "corpus": "cantohok",
-          "line": "nff7bdn8"
-        }
-      ]
+      "word": "useless"
     }
   ],
   "traditional": "廢",
   "jyutping": "fai3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, and insulting when said about a person. See also: [廢柴 fai3 caai4](rvnntzsi) \"good-for-nothing\", [冇用 mou5 jung6](fifuzzbf) \"useless\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "5zfunp1h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057224"
+    },
+    {
+      "id": "wmio2cov",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40887661"
+    },
+    {
+      "id": "urhehe7p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919248"
+    },
+    {
+      "id": "h9h0wahf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888545"
+    },
+    {
+      "id": "nff7bdn8",
+      "corpus": "cantohok",
+      "line": "nff7bdn8"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "yn6ikg3x",
   "partOfSpeech": "det",
+  "meaning": "whichever, no matter which one",
   "english": [
     {
       "id": "7s3yrvvb",
-      "word": "whichever",
-      "meaning": "whichever, no matter which one",
-      "note": "goes before a classifier, not straight before the noun. See the pattern [無論邊…都 mou4 leon6 bin1 … dou1](2x7b4dyc) \"no matter which\".",
-      "exampleSentences": [
-        {
-          "id": "mqmuh5tm",
-          "corpus": "cantohok",
-          "line": "mqmuh5tm"
-        },
-        {
-          "id": "6f4ujt1c",
-          "corpus": "cantohok",
-          "line": "853o5ggt"
-        },
-        {
-          "id": "i2clr3ue",
-          "corpus": "cantohok",
-          "line": "2xashujw"
-        }
-      ]
+      "word": "whichever"
     }
   ],
   "traditional": "邊",
   "jyutping": "bin1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before a classifier, not straight before the noun. See the pattern [無論邊…都 mou4 leon6 bin1 … dou1](2x7b4dyc) \"no matter which\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "mqmuh5tm",
+      "corpus": "cantohok",
+      "line": "mqmuh5tm"
+    },
+    {
+      "id": "6f4ujt1c",
+      "corpus": "cantohok",
+      "line": "853o5ggt"
+    },
+    {
+      "id": "i2clr3ue",
+      "corpus": "cantohok",
+      "line": "2xashujw"
+    }
+  ]
 }

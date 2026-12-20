@@ -1,48 +1,45 @@
 {
   "id": "a9at0kv2",
   "partOfSpeech": "noun",
+  "meaning": "person taking part in a competition",
   "english": [
     {
       "id": "w1uvzlbo",
-      "word": "entrant",
-      "meaning": "person taking part in a competition",
-      "exampleSentences": [
-        {
-          "id": "w2wi1gfh",
-          "corpus": "cantohok",
-          "line": "w2wi1gfh"
-        }
-      ]
+      "word": "entrant"
     },
     {
       "id": "gk6oxo1c",
-      "word": "competitor",
-      "meaning": "person taking part in a competition",
-      "exampleSentences": [
-        {
-          "id": "16fn2c7i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085785"
-        },
-        {
-          "id": "24pkgq0i",
-          "corpus": "cantohok",
-          "line": "24pkgq0i"
-        },
-        {
-          "id": "j5sb13dr",
-          "corpus": "cantohok",
-          "line": "rs5m56r5"
-        },
-        {
-          "id": "g02cfkcv",
-          "corpus": "cantohok",
-          "line": "72zosm8f"
-        }
-      ]
+      "word": "competitor"
     }
   ],
   "traditional": "參賽者",
   "jyutping": "caam1 coi3 ze2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "w2wi1gfh",
+      "corpus": "cantohok",
+      "line": "w2wi1gfh"
+    },
+    {
+      "id": "16fn2c7i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085785"
+    },
+    {
+      "id": "24pkgq0i",
+      "corpus": "cantohok",
+      "line": "24pkgq0i"
+    },
+    {
+      "id": "j5sb13dr",
+      "corpus": "cantohok",
+      "line": "rs5m56r5"
+    },
+    {
+      "id": "g02cfkcv",
+      "corpus": "cantohok",
+      "line": "72zosm8f"
+    }
+  ]
 }

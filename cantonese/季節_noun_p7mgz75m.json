@@ -1,32 +1,32 @@
 {
   "id": "p7mgz75m",
   "partOfSpeech": "noun",
+  "meaning": "season of the year",
   "english": [
     {
       "id": "bi68dfp8",
-      "word": "season",
-      "meaning": "season of the year",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "xz8tx38g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33373611"
-        },
-        {
-          "id": "kd8kw34r",
-          "corpus": "cantohok",
-          "line": "kd8kw34r"
-        },
-        {
-          "id": "rlw0o6lb",
-          "corpus": "cantohok",
-          "line": "rwa04580"
-        }
-      ]
+      "word": "season"
     }
   ],
   "traditional": "季節",
   "jyutping": "gwai3 zit3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xz8tx38g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33373611"
+    },
+    {
+      "id": "kd8kw34r",
+      "corpus": "cantohok",
+      "line": "kd8kw34r"
+    },
+    {
+      "id": "rlw0o6lb",
+      "corpus": "cantohok",
+      "line": "rwa04580"
+    }
+  ]
 }

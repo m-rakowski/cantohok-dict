@@ -1,48 +1,45 @@
 {
   "id": "v5r4t1mo",
   "partOfSpeech": "noun",
+  "meaning": "background of a person, event or picture; context",
   "english": [
     {
       "id": "7b689lky",
-      "word": "background",
-      "meaning": "background of a person, event or picture; context",
-      "exampleSentences": [
-        {
-          "id": "dqvt0320",
-          "corpus": "cantohok",
-          "line": "dqvt0320"
-        },
-        {
-          "id": "dns6dliu",
-          "corpus": "cantohok",
-          "line": "2ur507dm"
-        },
-        {
-          "id": "q1ogbokg",
-          "corpus": "cantohok",
-          "line": "cpd3sobg"
-        }
-      ]
+      "word": "background"
     },
     {
       "id": "5mmvtwld",
-      "word": "context",
-      "meaning": "background of a person, event or picture; context",
-      "exampleSentences": [
-        {
-          "id": "7ndz4vsq",
-          "corpus": "cantohok",
-          "line": "7ndz4vsq"
-        },
-        {
-          "id": "9xwob8po",
-          "corpus": "cantohok",
-          "line": "ih93nnfm"
-        }
-      ]
+      "word": "context"
     }
   ],
   "traditional": "背景",
   "jyutping": "bui3 ging2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dqvt0320",
+      "corpus": "cantohok",
+      "line": "dqvt0320"
+    },
+    {
+      "id": "dns6dliu",
+      "corpus": "cantohok",
+      "line": "2ur507dm"
+    },
+    {
+      "id": "q1ogbokg",
+      "corpus": "cantohok",
+      "line": "cpd3sobg"
+    },
+    {
+      "id": "7ndz4vsq",
+      "corpus": "cantohok",
+      "line": "7ndz4vsq"
+    },
+    {
+      "id": "9xwob8po",
+      "corpus": "cantohok",
+      "line": "ih93nnfm"
+    }
+  ]
 }

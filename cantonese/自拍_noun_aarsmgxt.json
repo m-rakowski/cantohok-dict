@@ -1,32 +1,32 @@
 {
   "id": "aarsmgxt",
   "partOfSpeech": "noun",
+  "meaning": "photo you take of yourself",
   "english": [
     {
       "id": "suv5z9ud",
-      "word": "selfie",
-      "meaning": "photo you take of yourself",
-      "note": "counted with [張 zoeng1](i1s5dex0). The same word also works as a verb, \"take a selfie\"",
-      "exampleSentences": [
-        {
-          "id": "95f20p1e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180490"
-        },
-        {
-          "id": "bymxo2ih",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924865"
-        },
-        {
-          "id": "f90i6dq5",
-          "corpus": "cantohok",
-          "line": "bjz87m56"
-        }
-      ]
+      "word": "selfie"
     }
   ],
   "traditional": "自拍",
   "jyutping": "zi6 paak3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0). The same word also works as a verb, \"take a selfie\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "95f20p1e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180490"
+    },
+    {
+      "id": "bymxo2ih",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924865"
+    },
+    {
+      "id": "f90i6dq5",
+      "corpus": "cantohok",
+      "line": "bjz87m56"
+    }
+  ]
 }

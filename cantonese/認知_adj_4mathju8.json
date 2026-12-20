@@ -1,26 +1,26 @@
 {
   "id": "4mathju8",
   "partOfSpeech": "adj",
+  "meaning": "relating to thinking and knowing",
   "english": [
     {
       "id": "5rw6e3dh",
-      "word": "cognitive",
-      "meaning": "relating to thinking and knowing",
-      "exampleSentences": [
-        {
-          "id": "jhob7zxu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206890"
-        },
-        {
-          "id": "6ouqaa18",
-          "corpus": "cantohok",
-          "line": "6ouqaa18"
-        }
-      ]
+      "word": "cognitive"
     }
   ],
   "traditional": "認知",
   "jyutping": "jing6 zi1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "jhob7zxu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206890"
+    },
+    {
+      "id": "6ouqaa18",
+      "corpus": "cantohok",
+      "line": "6ouqaa18"
+    }
+  ]
 }

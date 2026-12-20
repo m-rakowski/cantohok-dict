@@ -1,43 +1,40 @@
 {
   "id": "8at2g54w",
   "partOfSpeech": "noun",
+  "meaning": "how much or how many there is",
   "english": [
     {
       "id": "ae8l7hp1",
-      "word": "quantity",
-      "meaning": "how much or how many there is",
-      "exampleSentences": [
-        {
-          "id": "rx8eqwic",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40797620"
-        },
-        {
-          "id": "6bq8lg82",
-          "corpus": "cantohok",
-          "line": "6bq8lg82"
-        },
-        {
-          "id": "7i9dt51i",
-          "corpus": "cantohok",
-          "line": "05xgi9ib"
-        }
-      ]
+      "word": "quantity"
     },
     {
       "id": "lf95r9gv",
-      "word": "amount",
-      "meaning": "how much or how many there is",
-      "exampleSentences": [
-        {
-          "id": "sq42xmlr",
-          "corpus": "cantohok",
-          "line": "sq42xmlr"
-        }
-      ]
+      "word": "amount"
     }
   ],
   "traditional": "數量",
   "jyutping": "sou3 loeng6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rx8eqwic",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40797620"
+    },
+    {
+      "id": "6bq8lg82",
+      "corpus": "cantohok",
+      "line": "6bq8lg82"
+    },
+    {
+      "id": "7i9dt51i",
+      "corpus": "cantohok",
+      "line": "05xgi9ib"
+    },
+    {
+      "id": "sq42xmlr",
+      "corpus": "cantohok",
+      "line": "sq42xmlr"
+    }
+  ]
 }

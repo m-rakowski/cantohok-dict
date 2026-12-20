@@ -1,42 +1,42 @@
 {
   "id": "qqrz5o3b",
   "partOfSpeech": "name",
+  "meaning": "ninth month of the year",
   "english": [
     {
       "id": "e2240qx8",
-      "word": "September",
-      "meaning": "ninth month of the year",
-      "note": "months are a number plus [月 jyut6](7oqgo4au). Careful: with 個 go3 it counts months: 九個月 gau2 go3 jyut6 \"nine months\"",
-      "exampleSentences": [
-        {
-          "id": "qc5fhl0b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957578"
-        },
-        {
-          "id": "2qagi83e",
-          "corpus": "hkcancor",
-          "line": "930ebbe56c67a75b"
-        },
-        {
-          "id": "tt0xzm1d",
-          "corpus": "hkcancor",
-          "line": "81b79a987650f117"
-        },
-        {
-          "id": "svfieshh",
-          "corpus": "cantohok",
-          "line": "svfieshh"
-        },
-        {
-          "id": "2bhgoftt",
-          "corpus": "hambaanglaang",
-          "line": "00187p#0000"
-        }
-      ]
+      "word": "September"
     }
   ],
   "traditional": "九月",
   "jyutping": "gau2 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "months are a number plus [月 jyut6](7oqgo4au). Careful: with 個 go3 it counts months: 九個月 gau2 go3 jyut6 \"nine months\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "qc5fhl0b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957578"
+    },
+    {
+      "id": "2qagi83e",
+      "corpus": "hkcancor",
+      "line": "930ebbe56c67a75b"
+    },
+    {
+      "id": "tt0xzm1d",
+      "corpus": "hkcancor",
+      "line": "81b79a987650f117"
+    },
+    {
+      "id": "svfieshh",
+      "corpus": "cantohok",
+      "line": "svfieshh"
+    },
+    {
+      "id": "2bhgoftt",
+      "corpus": "hambaanglaang",
+      "line": "00187p#0000"
+    }
+  ]
 }

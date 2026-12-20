@@ -1,55 +1,51 @@
 {
   "id": "hdp99rf0",
   "partOfSpeech": "adj",
+  "meaning": "precious, highly treasured",
   "english": [
     {
       "id": "7y9hfsoq",
-      "word": "cherished",
-      "meaning": "precious, highly treasured",
-      "note": "for things that are rare or mean a lot to you, eg. a rare book, a special memory. For \"worth a lot of money\" see: [值錢 zik6 cin2](1i8tdhva)",
-      "exampleSentences": [
-        {
-          "id": "hh7h1gmk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834178"
-        },
-        {
-          "id": "vd96posk",
-          "corpus": "cantohok",
-          "line": "vd96posk"
-        },
-        {
-          "id": "h5u7ktxo",
-          "corpus": "cantohok",
-          "line": "23h64sv8"
-        }
-      ]
+      "word": "cherished"
     },
     {
       "id": "ragt9p2i",
-      "word": "valuable",
-      "meaning": "precious, highly treasured",
-      "note": "for things that are rare or mean a lot to you, eg. a rare book, a special memory. For \"worth a lot of money\" see: [值錢 zik6 cin2](1i8tdhva)",
-      "exampleSentences": [
-        {
-          "id": "lz1xrmfv",
-          "corpus": "cantohok",
-          "line": "yxygixw1"
-        },
-        {
-          "id": "97bcsm21",
-          "corpus": "cantohok",
-          "line": "97bcsm21"
-        },
-        {
-          "id": "5rhmj3m5",
-          "corpus": "tatoeba",
-          "line": "9555935"
-        }
-      ]
+      "word": "valuable"
     }
   ],
   "traditional": "珍貴",
   "jyutping": "zan1 gwai3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for things that are rare or mean a lot to you, eg. a rare book, a special memory. For \"worth a lot of money\" see: [值錢 zik6 cin2](1i8tdhva)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "hh7h1gmk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834178"
+    },
+    {
+      "id": "vd96posk",
+      "corpus": "cantohok",
+      "line": "vd96posk"
+    },
+    {
+      "id": "h5u7ktxo",
+      "corpus": "cantohok",
+      "line": "23h64sv8"
+    },
+    {
+      "id": "lz1xrmfv",
+      "corpus": "cantohok",
+      "line": "yxygixw1"
+    },
+    {
+      "id": "97bcsm21",
+      "corpus": "cantohok",
+      "line": "97bcsm21"
+    },
+    {
+      "id": "5rhmj3m5",
+      "corpus": "tatoeba",
+      "line": "9555935"
+    }
+  ]
 }

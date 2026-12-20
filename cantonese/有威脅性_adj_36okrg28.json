@@ -1,33 +1,30 @@
 {
   "id": "36okrg28",
   "partOfSpeech": "adj",
+  "meaning": "menacing, posing a threat",
   "english": [
     {
       "id": "1iqz0mjn",
-      "word": "threatening",
-      "meaning": "menacing, posing a threat",
-      "exampleSentences": [
-        {
-          "id": "sueyytzh",
-          "corpus": "cantohok",
-          "line": "sueyytzh"
-        }
-      ]
+      "word": "threatening"
     },
     {
       "id": "g9l9pchr",
-      "word": "menacing",
-      "meaning": "menacing, posing a threat",
-      "exampleSentences": [
-        {
-          "id": "b8fvm9az",
-          "corpus": "cantohok",
-          "line": "b8fvm9az"
-        }
-      ]
+      "word": "menacing"
     }
   ],
   "traditional": "有威脅性",
   "jyutping": "jau5 wai1 hip3 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "sueyytzh",
+      "corpus": "cantohok",
+      "line": "sueyytzh"
+    },
+    {
+      "id": "b8fvm9az",
+      "corpus": "cantohok",
+      "line": "b8fvm9az"
+    }
+  ]
 }

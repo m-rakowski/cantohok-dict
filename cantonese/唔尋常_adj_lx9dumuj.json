@@ -1,33 +1,30 @@
 {
   "id": "lx9dumuj",
   "partOfSpeech": "adj",
+  "meaning": "out of the ordinary",
   "english": [
     {
       "id": "3aldpsp0",
-      "word": "unusual",
-      "meaning": "out of the ordinary",
-      "exampleSentences": [
-        {
-          "id": "tx479am5",
-          "corpus": "cantohok",
-          "line": "tx479am5"
-        }
-      ]
+      "word": "unusual"
     },
     {
       "id": "sykyystr",
-      "word": "atypical",
-      "meaning": "out of the ordinary",
-      "exampleSentences": [
-        {
-          "id": "uq7uaui8",
-          "corpus": "cantohok",
-          "line": "uq7uaui8"
-        }
-      ]
+      "word": "atypical"
     }
   ],
   "traditional": "唔尋常",
   "jyutping": "m4 cam4 soeng4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "tx479am5",
+      "corpus": "cantohok",
+      "line": "tx479am5"
+    },
+    {
+      "id": "uq7uaui8",
+      "corpus": "cantohok",
+      "line": "uq7uaui8"
+    }
+  ]
 }

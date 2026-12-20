@@ -1,36 +1,36 @@
 {
   "id": "ochyelxo",
   "partOfSpeech": "phrase",
+  "meaning": "9:30, the clock time",
   "english": [
     {
       "id": "jzftimw1",
-      "word": "half past nine",
-      "meaning": "9:30, the clock time",
-      "exampleSentences": [
-        {
-          "id": "yfe4h9pt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957930"
-        },
-        {
-          "id": "vld85oj9",
-          "corpus": "hkcancor",
-          "line": "039fadd9b5ebba10"
-        },
-        {
-          "id": "p4uhbvf9",
-          "corpus": "hkcancor",
-          "line": "e8f9a55ae57e5f29"
-        },
-        {
-          "id": "182t0t3s",
-          "corpus": "hkcancor",
-          "line": "091daf7206082d27"
-        }
-      ]
+      "word": "half past nine"
     }
   ],
   "traditional": "九點半",
   "jyutping": "gau2 dim2 bun3",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "yfe4h9pt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957930"
+    },
+    {
+      "id": "vld85oj9",
+      "corpus": "hkcancor",
+      "line": "039fadd9b5ebba10"
+    },
+    {
+      "id": "p4uhbvf9",
+      "corpus": "hkcancor",
+      "line": "e8f9a55ae57e5f29"
+    },
+    {
+      "id": "182t0t3s",
+      "corpus": "hkcancor",
+      "line": "091daf7206082d27"
+    }
+  ]
 }

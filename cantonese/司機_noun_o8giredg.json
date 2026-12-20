@@ -1,64 +1,61 @@
 {
   "id": "o8giredg",
   "partOfSpeech": "noun",
+  "meaning": "person who drives a vehicle",
   "english": [
     {
       "id": "jrsawm12",
-      "word": "driver",
-      "meaning": "person who drives a vehicle",
-      "note": "counted with [個 go3](me4zcwcy). Eg. 的士司機 dik1 si2 si1 gei1 \"taxi driver\", [巴士司機 baa1 si2 si1 gei1](8paf93ee) \"bus driver\". For the action of driving, see: [揸車 zaa1 ce1](xlki36fc)",
-      "exampleSentences": [
-        {
-          "id": "2725mdwz",
-          "corpus": "tatoeba",
-          "line": "575550"
-        },
-        {
-          "id": "jkz3zeza",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803983"
-        },
-        {
-          "id": "fqujxqn1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834598"
-        },
-        {
-          "id": "94ti3qlo",
-          "corpus": "cantohok",
-          "line": "94ti3qlo"
-        },
-        {
-          "id": "r3dbfute",
-          "corpus": "tatoeba",
-          "line": "1452319"
-        },
-        {
-          "id": "n6kj9wwf",
-          "corpus": "cantohok",
-          "line": "p0k2xqtu"
-        },
-        {
-          "id": "e1hj2a3j",
-          "corpus": "cantohok",
-          "line": "j53kj6bz"
-        },
-        {
-          "id": "7vjeji43",
-          "corpus": "cantohok",
-          "line": "6yn9v1m4"
-        }
-      ]
+      "word": "driver"
     },
     {
       "id": "p6foo0fe",
-      "word": "motorist",
-      "meaning": "person who drives a vehicle",
-      "note": "counted with [個 go3](me4zcwcy). Eg. 的士司機 dik1 si2 si1 gei1 \"taxi driver\", [巴士司機 baa1 si2 si1 gei1](8paf93ee) \"bus driver\". For the action of driving, see: [揸車 zaa1 ce1](xlki36fc)",
-      "exampleSentences": []
+      "word": "motorist"
     }
   ],
   "traditional": "司機",
   "jyutping": "si1 gei1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Eg. 的士司機 dik1 si2 si1 gei1 \"taxi driver\", [巴士司機 baa1 si2 si1 gei1](8paf93ee) \"bus driver\". For the action of driving, see: [揸車 zaa1 ce1](xlki36fc)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2725mdwz",
+      "corpus": "tatoeba",
+      "line": "575550"
+    },
+    {
+      "id": "jkz3zeza",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803983"
+    },
+    {
+      "id": "fqujxqn1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834598"
+    },
+    {
+      "id": "94ti3qlo",
+      "corpus": "cantohok",
+      "line": "94ti3qlo"
+    },
+    {
+      "id": "r3dbfute",
+      "corpus": "tatoeba",
+      "line": "1452319"
+    },
+    {
+      "id": "n6kj9wwf",
+      "corpus": "cantohok",
+      "line": "p0k2xqtu"
+    },
+    {
+      "id": "e1hj2a3j",
+      "corpus": "cantohok",
+      "line": "j53kj6bz"
+    },
+    {
+      "id": "7vjeji43",
+      "corpus": "cantohok",
+      "line": "6yn9v1m4"
+    }
+  ]
 }

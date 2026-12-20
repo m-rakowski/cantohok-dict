@@ -1,45 +1,41 @@
 {
   "id": "4i2rpfpe",
   "partOfSpeech": "noun",
+  "meaning": "shop that sells books",
   "english": [
     {
       "id": "estqmiax",
-      "word": "bookstore",
-      "meaning": "shop that sells books",
-      "note": "counted with [間 gaan1](3e6cwqp4). Also called [書局 syu1 guk6](huqh20bb)",
-      "exampleSentences": [
-        {
-          "id": "yrkmqc03",
-          "corpus": "cantohok",
-          "line": "yrkmqc03"
-        },
-        {
-          "id": "xiv690ns",
-          "corpus": "cantohok",
-          "line": "snsiokmj"
-        },
-        {
-          "id": "2hd5fc28",
-          "corpus": "cantohok",
-          "line": "kip9wju5"
-        }
-      ]
+      "word": "bookstore"
     },
     {
       "id": "6fyn1c3a",
-      "word": "bookshop",
-      "meaning": "shop that sells books",
-      "note": "counted with [間 gaan1](3e6cwqp4). Also called [書局 syu1 guk6](huqh20bb)",
-      "exampleSentences": [
-        {
-          "id": "dmojirms",
-          "corpus": "cantohok",
-          "line": "dmojirms"
-        }
-      ]
+      "word": "bookshop"
     }
   ],
   "traditional": "書店",
   "jyutping": "syu1 dim3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [間 gaan1](3e6cwqp4). Also called [書局 syu1 guk6](huqh20bb)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yrkmqc03",
+      "corpus": "cantohok",
+      "line": "yrkmqc03"
+    },
+    {
+      "id": "xiv690ns",
+      "corpus": "cantohok",
+      "line": "snsiokmj"
+    },
+    {
+      "id": "2hd5fc28",
+      "corpus": "cantohok",
+      "line": "kip9wju5"
+    },
+    {
+      "id": "dmojirms",
+      "corpus": "cantohok",
+      "line": "dmojirms"
+    }
+  ]
 }

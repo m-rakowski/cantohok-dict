@@ -1,42 +1,42 @@
 {
   "id": "fw2uwxds",
   "partOfSpeech": "pron",
+  "meaning": "the other ones",
   "english": [
     {
       "id": "md3tx11c",
-      "word": "the others",
-      "meaning": "the other ones",
-      "note": "also goes before a noun to mean \"other\": 第二啲星球 dai6 ji6 di1 sing1 kau4 \"other planets\"",
-      "exampleSentences": [
-        {
-          "id": "orexumm4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396481"
-        },
-        {
-          "id": "8yhjxai2",
-          "corpus": "hkcancor",
-          "line": "43b235ec9c6df235"
-        },
-        {
-          "id": "xsf50d79",
-          "corpus": "tatoeba",
-          "line": "562107"
-        },
-        {
-          "id": "t00l4rti",
-          "corpus": "tatoeba",
-          "line": "422975"
-        },
-        {
-          "id": "nhazl6lo",
-          "corpus": "tatoeba",
-          "line": "426960"
-        }
-      ]
+      "word": "the others"
     }
   ],
   "traditional": "第二啲",
   "jyutping": "dai6 ji6 di1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "also goes before a noun to mean \"other\": 第二啲星球 dai6 ji6 di1 sing1 kau4 \"other planets\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "orexumm4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396481"
+    },
+    {
+      "id": "8yhjxai2",
+      "corpus": "hkcancor",
+      "line": "43b235ec9c6df235"
+    },
+    {
+      "id": "xsf50d79",
+      "corpus": "tatoeba",
+      "line": "562107"
+    },
+    {
+      "id": "t00l4rti",
+      "corpus": "tatoeba",
+      "line": "422975"
+    },
+    {
+      "id": "nhazl6lo",
+      "corpus": "tatoeba",
+      "line": "426960"
+    }
+  ]
 }

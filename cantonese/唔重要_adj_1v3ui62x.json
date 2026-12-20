@@ -1,57 +1,50 @@
 {
   "id": "1v3ui62x",
   "partOfSpeech": "adj",
+  "meaning": "not important",
   "english": [
     {
       "id": "m2ku7861",
-      "word": "unimportant",
-      "meaning": "not important",
-      "note": "eg. 唔重要㗎 m4 zung6 jiu3 gaa3 \"it's not important\". To say \"never mind, it's OK\", use 唔緊要 m4 gan2 jiu3",
-      "exampleSentences": [
-        {
-          "id": "w963z2dp",
-          "corpus": "tatoeba",
-          "line": "5797629"
-        },
-        {
-          "id": "mkqze59i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39319069"
-        },
-        {
-          "id": "2cgbo7kf",
-          "corpus": "cantohok",
-          "line": "2cgbo7kf"
-        },
-        {
-          "id": "1p9v0zy7",
-          "corpus": "cantohok",
-          "line": "1p9v0zy7"
-        }
-      ]
+      "word": "unimportant"
     },
     {
       "id": "nh8olo6j",
-      "word": "trivial",
-      "meaning": "not important",
-      "note": "eg. 唔重要㗎 m4 zung6 jiu3 gaa3 \"it's not important\". To say \"never mind, it's OK\", use 唔緊要 m4 gan2 jiu3",
-      "exampleSentences": [
-        {
-          "id": "odg0sc6b",
-          "corpus": "cantohok",
-          "line": "odg0sc6b"
-        }
-      ]
+      "word": "trivial"
     },
     {
       "id": "90srzwb7",
-      "word": "minor",
-      "meaning": "not important",
-      "note": "eg. 唔重要㗎 m4 zung6 jiu3 gaa3 \"it's not important\". To say \"never mind, it's OK\", use 唔緊要 m4 gan2 jiu3",
-      "exampleSentences": []
+      "word": "minor"
     }
   ],
   "traditional": "唔重要",
   "jyutping": "m4 zung6 jiu3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 唔重要㗎 m4 zung6 jiu3 gaa3 \"it's not important\". To say \"never mind, it's OK\", use 唔緊要 m4 gan2 jiu3",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "w963z2dp",
+      "corpus": "tatoeba",
+      "line": "5797629"
+    },
+    {
+      "id": "mkqze59i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39319069"
+    },
+    {
+      "id": "2cgbo7kf",
+      "corpus": "cantohok",
+      "line": "2cgbo7kf"
+    },
+    {
+      "id": "1p9v0zy7",
+      "corpus": "cantohok",
+      "line": "1p9v0zy7"
+    },
+    {
+      "id": "odg0sc6b",
+      "corpus": "cantohok",
+      "line": "odg0sc6b"
+    }
+  ]
 }

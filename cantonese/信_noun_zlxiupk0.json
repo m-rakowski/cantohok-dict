@@ -1,75 +1,71 @@
 {
   "id": "zlxiupk0",
   "partOfSpeech": "noun",
+  "meaning": "written message sent to someone",
   "english": [
     {
       "id": "xdifx3f7",
-      "word": "letter",
-      "meaning": "written message sent to someone",
-      "note": "counted with [封 fung1](hgb9bt60): 一封信 jat1 fung1 seon3 \"a letter\". Goes with 寫 se2 \"write\", 寄 gei3 \"send by post\" and 收到 sau1 dou2 \"receive\".",
-      "exampleSentences": [
-        {
-          "id": "xrsvw74z",
-          "corpus": "tatoeba",
-          "line": "5374568"
-        },
-        {
-          "id": "y2upevs6",
-          "corpus": "tatoeba",
-          "line": "1452351"
-        },
-        {
-          "id": "7c2yywda",
-          "corpus": "tatoeba",
-          "line": "764054"
-        },
-        {
-          "id": "5f8srhii",
-          "corpus": "tatoeba",
-          "line": "401693"
-        },
-        {
-          "id": "0sefzizj",
-          "corpus": "cantohok",
-          "line": "0sefzizj"
-        },
-        {
-          "id": "2zkqibkp",
-          "corpus": "cantohok",
-          "line": "doxxa780"
-        },
-        {
-          "id": "i438qdof",
-          "corpus": "cantohok",
-          "line": "1spyxfwt"
-        }
-      ]
+      "word": "letter"
     },
     {
       "id": "vx1zixfk",
-      "word": "correspondence",
-      "meaning": "written message sent to someone",
-      "note": "counted with [封 fung1](hgb9bt60): 一封信 jat1 fung1 seon3 \"a letter\". Goes with 寫 se2 \"write\", 寄 gei3 \"send by post\" and 收到 sau1 dou2 \"receive\".",
-      "exampleSentences": [
-        {
-          "id": "j8qttqxg",
-          "corpus": "tatoeba",
-          "line": "7066674"
-        },
-        {
-          "id": "18xkt9c6",
-          "corpus": "tatoeba",
-          "line": "2080635"
-        },
-        {
-          "id": "8s86zxkq",
-          "corpus": "cantohok",
-          "line": "8s86zxkq"
-        }
-      ]
+      "word": "correspondence"
     }
   ],
   "traditional": "信",
   "jyutping": "seon3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [封 fung1](hgb9bt60): 一封信 jat1 fung1 seon3 \"a letter\". Goes with 寫 se2 \"write\", 寄 gei3 \"send by post\" and 收到 sau1 dou2 \"receive\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xrsvw74z",
+      "corpus": "tatoeba",
+      "line": "5374568"
+    },
+    {
+      "id": "y2upevs6",
+      "corpus": "tatoeba",
+      "line": "1452351"
+    },
+    {
+      "id": "7c2yywda",
+      "corpus": "tatoeba",
+      "line": "764054"
+    },
+    {
+      "id": "5f8srhii",
+      "corpus": "tatoeba",
+      "line": "401693"
+    },
+    {
+      "id": "0sefzizj",
+      "corpus": "cantohok",
+      "line": "0sefzizj"
+    },
+    {
+      "id": "2zkqibkp",
+      "corpus": "cantohok",
+      "line": "doxxa780"
+    },
+    {
+      "id": "i438qdof",
+      "corpus": "cantohok",
+      "line": "1spyxfwt"
+    },
+    {
+      "id": "j8qttqxg",
+      "corpus": "tatoeba",
+      "line": "7066674"
+    },
+    {
+      "id": "18xkt9c6",
+      "corpus": "tatoeba",
+      "line": "2080635"
+    },
+    {
+      "id": "8s86zxkq",
+      "corpus": "cantohok",
+      "line": "8s86zxkq"
+    }
+  ]
 }

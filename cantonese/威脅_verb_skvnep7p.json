@@ -1,42 +1,40 @@
 {
   "id": "skvnep7p",
   "partOfSpeech": "verb",
+  "meaning": "to threaten or frighten someone",
   "english": [
     {
       "id": "s5pn11t0",
-      "word": "threaten",
-      "meaning": "to threaten or frighten someone",
-      "exampleSentences": [
-        {
-          "id": "fzfvnwce",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41030042"
-        },
-        {
-          "id": "fujh53wf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32281083"
-        },
-        {
-          "id": "l46wqssc",
-          "corpus": "cantohok",
-          "line": "l46wqssc"
-        },
-        {
-          "id": "dhvm3it4",
-          "corpus": "cantohok",
-          "line": "a0bea5s4"
-        }
-      ]
+      "word": "threaten"
     },
     {
       "id": "fttd4mp7",
-      "word": "intimidate",
-      "meaning": "to threaten or frighten someone",
-      "exampleSentences": []
+      "word": "intimidate"
     }
   ],
   "traditional": "威脅",
   "jyutping": "wai1 hip3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fzfvnwce",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41030042"
+    },
+    {
+      "id": "fujh53wf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32281083"
+    },
+    {
+      "id": "l46wqssc",
+      "corpus": "cantohok",
+      "line": "l46wqssc"
+    },
+    {
+      "id": "dhvm3it4",
+      "corpus": "cantohok",
+      "line": "a0bea5s4"
+    }
+  ]
 }

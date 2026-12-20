@@ -1,43 +1,40 @@
 {
   "id": "xbojhkgr",
   "partOfSpeech": "verb",
+  "meaning": "to accumulate over time",
   "english": [
     {
       "id": "58bbnewz",
-      "word": "accrue",
-      "meaning": "to accumulate over time",
-      "exampleSentences": [
-        {
-          "id": "sn9c36tz",
-          "corpus": "cantohok",
-          "line": "t5nlsobb"
-        },
-        {
-          "id": "ywu6br6x",
-          "corpus": "cantohok",
-          "line": "ywu6br6x"
-        }
-      ]
+      "word": "accrue"
     },
     {
       "id": "t4uh33yc",
-      "word": "build up",
-      "meaning": "to accumulate over time",
-      "exampleSentences": [
-        {
-          "id": "zdno241p",
-          "corpus": "cantohok",
-          "line": "zdno241p"
-        },
-        {
-          "id": "yv7mvjli",
-          "corpus": "cantohok",
-          "line": "pzkjom4m"
-        }
-      ]
+      "word": "build up"
     }
   ],
   "traditional": "累積",
   "jyutping": "leoi6 zik1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "sn9c36tz",
+      "corpus": "cantohok",
+      "line": "t5nlsobb"
+    },
+    {
+      "id": "ywu6br6x",
+      "corpus": "cantohok",
+      "line": "ywu6br6x"
+    },
+    {
+      "id": "zdno241p",
+      "corpus": "cantohok",
+      "line": "zdno241p"
+    },
+    {
+      "id": "yv7mvjli",
+      "corpus": "cantohok",
+      "line": "pzkjom4m"
+    }
+  ]
 }

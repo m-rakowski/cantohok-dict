@@ -1,81 +1,77 @@
 {
   "id": "ysc87if8",
   "partOfSpeech": "verb",
+  "meaning": "delay / remain in readiness",
   "english": [
     {
       "id": "544si626",
-      "word": "wait",
-      "meaning": "delay / remain in readiness",
-      "note": "When waiting for someone or something, place the object directly after 等 (dang2), without a preposition: 等我 (dang2 ngo5) “wait for me”. To express duration, add it afterwards: 等我一陣 (dang2 ngo5 jat1 zan6) “wait for me a moment”. See also: [等陣 (dang2 zan6)](bqyaq628) — “wait a moment”, “in a bit” or “later”; a common colloquial shortening of 等一陣 (dang2 jat1 zan6).",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "jgylhjd9",
-          "corpus": "tatoeba",
-          "line": "4676022"
-        },
-        {
-          "id": "baw674w9",
-          "corpus": "tatoeba",
-          "line": "5359781"
-        },
-        {
-          "id": "bjrxuhkd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272433"
-        },
-        {
-          "id": "g8dwbkqb",
-          "corpus": "tatoeba",
-          "line": "1579589"
-        },
-        {
-          "id": "64hkjnd1",
-          "corpus": "tatoeba",
-          "line": "4544235"
-        },
-        {
-          "id": "5w7vgnua",
-          "corpus": "wiktionary",
-          "line": "37386a2a9b89"
-        }
-      ]
+      "word": "wait"
     },
     {
       "id": "51njaq73",
-      "word": "await",
-      "meaning": "delay / remain in readiness",
-      "note": "When waiting for someone or something, place the object directly after 等 (dang2), without a preposition: 等我 (dang2 ngo5) “wait for me”. To express duration, add it afterwards: 等我一陣 (dang2 ngo5 jat1 zan6) “wait for me a moment”. See also: [等陣 (dang2 zan6)](bqyaq628) — “wait a moment”, “in a bit” or “later”; a common colloquial shortening of 等一陣 (dang2 jat1 zan6).",
-      "exampleSentences": [
-        {
-          "id": "r6p3qpm3",
-          "corpus": "tatoeba",
-          "line": "458164"
-        },
-        {
-          "id": "6ikpgays",
-          "corpus": "tatoeba",
-          "line": "4646295"
-        },
-        {
-          "id": "znc2gk9h",
-          "corpus": "cantohok",
-          "line": "l67od4q9"
-        },
-        {
-          "id": "zkjtlao8",
-          "corpus": "cantohok",
-          "line": "21s9jqnm"
-        },
-        {
-          "id": "2c6o0jzo",
-          "corpus": "tatoeba",
-          "line": "1667936"
-        }
-      ]
+      "word": "await"
     }
   ],
   "traditional": "等",
   "jyutping": "dang2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "When waiting for someone or something, place the object directly after 等 (dang2), without a preposition: 等我 (dang2 ngo5) “wait for me”. To express duration, add it afterwards: 等我一陣 (dang2 ngo5 jat1 zan6) “wait for me a moment”. See also: [等陣 (dang2 zan6)](bqyaq628) — “wait a moment”, “in a bit” or “later”; a common colloquial shortening of 等一陣 (dang2 jat1 zan6).",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "jgylhjd9",
+      "corpus": "tatoeba",
+      "line": "4676022"
+    },
+    {
+      "id": "baw674w9",
+      "corpus": "tatoeba",
+      "line": "5359781"
+    },
+    {
+      "id": "bjrxuhkd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272433"
+    },
+    {
+      "id": "g8dwbkqb",
+      "corpus": "tatoeba",
+      "line": "1579589"
+    },
+    {
+      "id": "64hkjnd1",
+      "corpus": "tatoeba",
+      "line": "4544235"
+    },
+    {
+      "id": "5w7vgnua",
+      "corpus": "wiktionary",
+      "line": "37386a2a9b89"
+    },
+    {
+      "id": "r6p3qpm3",
+      "corpus": "tatoeba",
+      "line": "458164"
+    },
+    {
+      "id": "6ikpgays",
+      "corpus": "tatoeba",
+      "line": "4646295"
+    },
+    {
+      "id": "znc2gk9h",
+      "corpus": "cantohok",
+      "line": "l67od4q9"
+    },
+    {
+      "id": "zkjtlao8",
+      "corpus": "cantohok",
+      "line": "21s9jqnm"
+    },
+    {
+      "id": "2c6o0jzo",
+      "corpus": "tatoeba",
+      "line": "1667936"
+    }
+  ]
 }

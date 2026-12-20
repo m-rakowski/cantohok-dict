@@ -1,50 +1,46 @@
 {
   "id": "ellb9nbw",
   "partOfSpeech": "adj",
+  "meaning": "not suitable",
   "english": [
     {
       "id": "btcuxr9c",
-      "word": "unfit",
-      "meaning": "not suitable",
-      "note": "opposite: [適合 sik1 hap6](4cuuisz4). Similar: 唔啱 m4 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "azsc8sjp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496222"
-        },
-        {
-          "id": "lk26al0i",
-          "corpus": "cantohok",
-          "line": "lk26al0i"
-        }
-      ]
+      "word": "unfit"
     },
     {
       "id": "n1q5y54w",
-      "word": "unsuitable",
-      "meaning": "not suitable",
-      "note": "opposite: [適合 sik1 hap6](4cuuisz4). Similar: 唔啱 m4 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "zhfk17uc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106334"
-        },
-        {
-          "id": "ujo9p75l",
-          "corpus": "cantohok",
-          "line": "ujo9p75l"
-        },
-        {
-          "id": "e83i960e",
-          "corpus": "cantohok",
-          "line": "r7wt2kz9"
-        }
-      ]
+      "word": "unsuitable"
     }
   ],
   "traditional": "唔適合",
   "jyutping": "m4 sik1 hap6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [適合 sik1 hap6](4cuuisz4). Similar: 唔啱 m4 ngaam1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "azsc8sjp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496222"
+    },
+    {
+      "id": "lk26al0i",
+      "corpus": "cantohok",
+      "line": "lk26al0i"
+    },
+    {
+      "id": "zhfk17uc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106334"
+    },
+    {
+      "id": "ujo9p75l",
+      "corpus": "cantohok",
+      "line": "ujo9p75l"
+    },
+    {
+      "id": "e83i960e",
+      "corpus": "cantohok",
+      "line": "r7wt2kz9"
+    }
+  ]
 }

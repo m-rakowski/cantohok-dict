@@ -1,28 +1,28 @@
 {
   "id": "sg3fjzak",
   "partOfSpeech": "adj",
+  "meaning": "endless, without end",
   "english": [
     {
       "id": "ojv6slp5",
-      "word": "endless",
-      "meaning": "endless, without end",
-      "register": "written",
-      "note": "written and formal, met mostly in set phrases: 感激不盡 gam2 gik1 bat1 zeon6 \"I can't thank you enough\"",
-      "exampleSentences": [
-        {
-          "id": "bwn5g2p5",
-          "corpus": "tatoeba",
-          "line": "4464872"
-        },
-        {
-          "id": "ftgmw3tz",
-          "corpus": "cantohok",
-          "line": "ftgmw3tz"
-        }
-      ]
+      "word": "endless"
     }
   ],
   "traditional": "不盡",
   "jyutping": "bat1 zeon6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal, met mostly in set phrases: 感激不盡 gam2 gik1 bat1 zeon6 \"I can't thank you enough\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bwn5g2p5",
+      "corpus": "tatoeba",
+      "line": "4464872"
+    },
+    {
+      "id": "ftgmw3tz",
+      "corpus": "cantohok",
+      "line": "ftgmw3tz"
+    }
+  ]
 }

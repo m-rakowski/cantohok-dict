@@ -1,27 +1,27 @@
 {
   "id": "h9v6ytg2",
   "partOfSpeech": "noun",
+  "meaning": "release of a patient from hospital",
   "english": [
     {
       "id": "hnhpjg8g",
-      "word": "discharge",
-      "meaning": "release of a patient from hospital",
-      "note": "opposite: 入院 jap6 jyun2 \"going into hospital\"",
-      "exampleSentences": [
-        {
-          "id": "rgsjvxpn",
-          "corpus": "cantohok",
-          "line": "rgsjvxpn"
-        },
-        {
-          "id": "t9nzeloz",
-          "corpus": "cantohok",
-          "line": "un2b77e7"
-        }
-      ]
+      "word": "discharge"
     }
   ],
   "traditional": "出院",
   "jyutping": "ceot1 jyun2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "opposite: 入院 jap6 jyun2 \"going into hospital\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rgsjvxpn",
+      "corpus": "cantohok",
+      "line": "rgsjvxpn"
+    },
+    {
+      "id": "t9nzeloz",
+      "corpus": "cantohok",
+      "line": "un2b77e7"
+    }
+  ]
 }

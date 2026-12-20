@@ -1,47 +1,47 @@
 {
   "id": "bhbqjkox",
   "partOfSpeech": "verb",
+  "meaning": "to be different from",
   "english": [
     {
       "id": "3t3v1uo5",
-      "word": "differ",
-      "meaning": "to be different from",
-      "note": "the thing you compare with goes in the middle: 我同你唔同 ngo5 tung4 nei5 m4 tung4 \"I'm different from you\". Without 同 tung4, 唔同 m4 tung4 is simply \"different\"",
-      "exampleSentences": [
-        {
-          "id": "g884cjws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40804021"
-        },
-        {
-          "id": "rp2fm84d",
-          "corpus": "hkcancor",
-          "line": "54d18c550da2e1aa"
-        },
-        {
-          "id": "hq4yydll",
-          "corpus": "cantohok",
-          "line": "hq4yydll"
-        },
-        {
-          "id": "egk2xkhn",
-          "corpus": "cantohok",
-          "line": "kbifdowt"
-        },
-        {
-          "id": "ge2onxkh",
-          "corpus": "tatoeba",
-          "line": "385658"
-        },
-        {
-          "id": "vmul0wsk",
-          "corpus": "hambaanglaang",
-          "line": "00247p#0003"
-        }
-      ]
+      "word": "differ"
     }
   ],
   "traditional": "同…唔同",
   "jyutping": "tung4 … m4 tung4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing you compare with goes in the middle: 我同你唔同 ngo5 tung4 nei5 m4 tung4 \"I'm different from you\". Without 同 tung4, 唔同 m4 tung4 is simply \"different\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "g884cjws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40804021"
+    },
+    {
+      "id": "rp2fm84d",
+      "corpus": "hkcancor",
+      "line": "54d18c550da2e1aa"
+    },
+    {
+      "id": "hq4yydll",
+      "corpus": "cantohok",
+      "line": "hq4yydll"
+    },
+    {
+      "id": "egk2xkhn",
+      "corpus": "cantohok",
+      "line": "kbifdowt"
+    },
+    {
+      "id": "ge2onxkh",
+      "corpus": "tatoeba",
+      "line": "385658"
+    },
+    {
+      "id": "vmul0wsk",
+      "corpus": "hambaanglaang",
+      "line": "00247p#0003"
+    }
+  ]
 }

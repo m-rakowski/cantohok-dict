@@ -1,26 +1,26 @@
 {
   "id": "lkpmog38",
   "partOfSpeech": "adj",
+  "meaning": "colloquial, used in speech",
   "english": [
     {
       "id": "825n93h3",
-      "word": "colloquial",
-      "meaning": "colloquial, used in speech",
-      "exampleSentences": [
-        {
-          "id": "o8qjke0g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33090764"
-        },
-        {
-          "id": "ag697gzj",
-          "corpus": "cantohok",
-          "line": "ag697gzj"
-        }
-      ]
+      "word": "colloquial"
     }
   ],
   "traditional": "口語",
   "jyutping": "hau2 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o8qjke0g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33090764"
+    },
+    {
+      "id": "ag697gzj",
+      "corpus": "cantohok",
+      "line": "ag697gzj"
+    }
+  ]
 }

@@ -1,45 +1,41 @@
 {
   "id": "ulptzcn8",
   "partOfSpeech": "verb",
+  "meaning": "block up a drain, road or passage",
   "english": [
     {
       "id": "g3pvuwoj",
-      "word": "clog",
-      "meaning": "block up a drain, road or passage",
-      "note": "what gets blocked goes after it, and 咗 zo2 (done) comes before that: 塞住咗條路 sak1 zyu6 zo2 tiu4 lou6 \"blocked the road\"",
-      "exampleSentences": [
-        {
-          "id": "bv1esrxa",
-          "corpus": "cantohok",
-          "line": "bv1esrxa"
-        },
-        {
-          "id": "p5q3ti3d",
-          "corpus": "cantohok",
-          "line": "t163t7xb"
-        }
-      ]
+      "word": "clog"
     },
     {
       "id": "18w9wat6",
-      "word": "jam",
-      "meaning": "block up a drain, road or passage",
-      "note": "what gets blocked goes after it, and 咗 zo2 (done) comes before that: 塞住咗條路 sak1 zyu6 zo2 tiu4 lou6 \"blocked the road\"",
-      "exampleSentences": [
-        {
-          "id": "0gw84bmf",
-          "corpus": "cantohok",
-          "line": "0gw84bmf"
-        },
-        {
-          "id": "kuyly00r",
-          "corpus": "tatoeba",
-          "line": "758626"
-        }
-      ]
+      "word": "jam"
     }
   ],
   "traditional": "塞住",
   "jyutping": "sak1 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what gets blocked goes after it, and 咗 zo2 (done) comes before that: 塞住咗條路 sak1 zyu6 zo2 tiu4 lou6 \"blocked the road\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "bv1esrxa",
+      "corpus": "cantohok",
+      "line": "bv1esrxa"
+    },
+    {
+      "id": "p5q3ti3d",
+      "corpus": "cantohok",
+      "line": "t163t7xb"
+    },
+    {
+      "id": "0gw84bmf",
+      "corpus": "cantohok",
+      "line": "0gw84bmf"
+    },
+    {
+      "id": "kuyly00r",
+      "corpus": "tatoeba",
+      "line": "758626"
+    }
+  ]
 }
