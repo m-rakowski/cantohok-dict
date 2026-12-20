@@ -1,27 +1,27 @@
 {
   "id": "wxw3cqeg",
   "partOfSpeech": "noun",
+  "meaning": "Saturday and Sunday",
   "english": [
     {
       "id": "bez78ghg",
-      "word": "weekend",
-      "meaning": "Saturday and Sunday",
-      "note": "literally \"Saturday, Sunday\". Also [週末 zau1 mut6](z18rbsl4) \"weekend\"",
-      "exampleSentences": [
-        {
-          "id": "o7le75j9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40799940"
-        },
-        {
-          "id": "72q4ys5m",
-          "corpus": "cantohok",
-          "line": "72q4ys5m"
-        }
-      ]
+      "word": "weekend"
     }
   ],
   "traditional": "星期六日",
   "jyutping": "sing1 kei4 luk6 jat6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "literally \"Saturday, Sunday\". Also [週末 zau1 mut6](z18rbsl4) \"weekend\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "o7le75j9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40799940"
+    },
+    {
+      "id": "72q4ys5m",
+      "corpus": "cantohok",
+      "line": "72q4ys5m"
+    }
+  ]
 }

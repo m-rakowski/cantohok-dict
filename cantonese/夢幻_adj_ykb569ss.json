@@ -1,38 +1,35 @@
 {
   "id": "ykb569ss",
   "partOfSpeech": "adj",
+  "meaning": "dreamlike and enchanting",
   "english": [
     {
       "id": "e39v6wie",
-      "word": "magical",
-      "meaning": "dreamlike and enchanting",
-      "exampleSentences": [
-        {
-          "id": "yrwymi2n",
-          "corpus": "cantohok",
-          "line": "yrwymi2n"
-        }
-      ]
+      "word": "magical"
     },
     {
       "id": "fme1v9vv",
-      "word": "dreamy",
-      "meaning": "dreamlike and enchanting",
-      "exampleSentences": [
-        {
-          "id": "5s3nkq9s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37566983"
-        },
-        {
-          "id": "aqzzv50p",
-          "corpus": "cantohok",
-          "line": "aqzzv50p"
-        }
-      ]
+      "word": "dreamy"
     }
   ],
   "traditional": "夢幻",
   "jyutping": "mung6 waan6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "yrwymi2n",
+      "corpus": "cantohok",
+      "line": "yrwymi2n"
+    },
+    {
+      "id": "5s3nkq9s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37566983"
+    },
+    {
+      "id": "aqzzv50p",
+      "corpus": "cantohok",
+      "line": "aqzzv50p"
+    }
+  ]
 }

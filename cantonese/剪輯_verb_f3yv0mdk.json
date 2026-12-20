@@ -1,27 +1,27 @@
 {
   "id": "f3yv0mdk",
   "partOfSpeech": "verb",
+  "meaning": "to cut and edit video or audio",
   "english": [
     {
       "id": "bbyq28nd",
-      "word": "edit",
-      "meaning": "to cut and edit video or audio",
-      "note": "for recordings and footage, not for correcting text",
-      "exampleSentences": [
-        {
-          "id": "0deet3in",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886062"
-        },
-        {
-          "id": "mj6smglb",
-          "corpus": "cantohok",
-          "line": "mj6smglb"
-        }
-      ]
+      "word": "edit"
     }
   ],
   "traditional": "剪輯",
   "jyutping": "zin2 cap1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for recordings and footage, not for correcting text",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0deet3in",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886062"
+    },
+    {
+      "id": "mj6smglb",
+      "corpus": "cantohok",
+      "line": "mj6smglb"
+    }
+  ]
 }

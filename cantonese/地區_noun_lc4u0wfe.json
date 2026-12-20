@@ -1,74 +1,69 @@
 {
   "id": "lc4u0wfe",
   "partOfSpeech": "noun",
+  "meaning": "geographic region or district",
   "english": [
     {
       "id": "ixmj1h1q",
-      "word": "region",
-      "meaning": "geographic region or district",
-      "exampleSentences": [
-        {
-          "id": "y25u5auy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886121"
-        },
-        {
-          "id": "h9ccheou",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38928947"
-        },
-        {
-          "id": "0swzdkpp",
-          "corpus": "cantohok",
-          "line": "0swzdkpp"
-        },
-        {
-          "id": "0ocrudwt",
-          "corpus": "cantohok",
-          "line": "zxicixr1"
-        },
-        {
-          "id": "1jx47f61",
-          "corpus": "cantohok",
-          "line": "1jx47f61"
-        },
-        {
-          "id": "d39pe8we",
-          "corpus": "cantohok",
-          "line": "2wxmypxt"
-        },
-        {
-          "id": "mkpn0x92",
-          "corpus": "cantohok",
-          "line": "c6r6pj9x"
-        }
-      ]
+      "word": "region"
     },
     {
       "id": "c0xtzhu5",
-      "word": "district",
-      "meaning": "geographic region or district",
-      "exampleSentences": []
+      "word": "district"
     },
     {
       "id": "h21e7jtx",
-      "word": "area",
-      "meaning": "geographic region or district",
-      "exampleSentences": [
-        {
-          "id": "ck391enx",
-          "corpus": "cantohok",
-          "line": "8q04ymgk"
-        },
-        {
-          "id": "hd6v47nk",
-          "corpus": "cantohok",
-          "line": "hd6v47nk"
-        }
-      ]
+      "word": "area"
     }
   ],
   "traditional": "地區",
   "jyutping": "dei6 keoi1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y25u5auy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886121"
+    },
+    {
+      "id": "h9ccheou",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38928947"
+    },
+    {
+      "id": "0swzdkpp",
+      "corpus": "cantohok",
+      "line": "0swzdkpp"
+    },
+    {
+      "id": "0ocrudwt",
+      "corpus": "cantohok",
+      "line": "zxicixr1"
+    },
+    {
+      "id": "1jx47f61",
+      "corpus": "cantohok",
+      "line": "1jx47f61"
+    },
+    {
+      "id": "d39pe8we",
+      "corpus": "cantohok",
+      "line": "2wxmypxt"
+    },
+    {
+      "id": "mkpn0x92",
+      "corpus": "cantohok",
+      "line": "c6r6pj9x"
+    },
+    {
+      "id": "ck391enx",
+      "corpus": "cantohok",
+      "line": "8q04ymgk"
+    },
+    {
+      "id": "hd6v47nk",
+      "corpus": "cantohok",
+      "line": "hd6v47nk"
+    }
+  ]
 }

@@ -1,34 +1,31 @@
 {
   "id": "2a284d2i",
   "partOfSpeech": "noun",
+  "meaning": "soybean curd food",
   "english": [
     {
       "id": "e92gri9x",
-      "word": "tofu",
-      "meaning": "soybean curd food",
-      "note": "a block is counted with 磚 zyun1. [豆腐花 dau6 fu6 faa1](tm4huds3) is a soft, sweet tofu dessert",
-      "exampleSentences": [
-        {
-          "id": "ckhfssxx",
-          "corpus": "cantohok",
-          "line": "bbcyt5vo"
-        },
-        {
-          "id": "l92gwni4",
-          "corpus": "cantohok",
-          "line": "ldgwb51s"
-        }
-      ]
+      "word": "tofu"
     },
     {
       "id": "8lqcs948",
-      "word": "bean curd",
-      "meaning": "soybean curd food",
-      "note": "a block is counted with 磚 zyun1. [豆腐花 dau6 fu6 faa1](tm4huds3) is a soft, sweet tofu dessert",
-      "exampleSentences": []
+      "word": "bean curd"
     }
   ],
   "traditional": "豆腐",
   "jyutping": "dau6 fu6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a block is counted with 磚 zyun1. [豆腐花 dau6 fu6 faa1](tm4huds3) is a soft, sweet tofu dessert",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ckhfssxx",
+      "corpus": "cantohok",
+      "line": "bbcyt5vo"
+    },
+    {
+      "id": "l92gwni4",
+      "corpus": "cantohok",
+      "line": "ldgwb51s"
+    }
+  ]
 }

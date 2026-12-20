@@ -1,38 +1,38 @@
 {
   "id": "qozpfx7m",
   "partOfSpeech": "verb",
+  "meaning": "to combine different things together",
   "english": [
     {
       "id": "46nk8wmc",
-      "word": "mix",
-      "meaning": "to combine different things together",
-      "register": "written",
-      "note": "written and formal. For mixing things in speech, eg. food, see: [撈 lou1](v22q1k61) or [撈埋 lou1 maai4](fckh8hy6)",
-      "exampleSentences": [
-        {
-          "id": "xgfxg3dz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38959081"
-        },
-        {
-          "id": "kvtlckma",
-          "corpus": "cantohok",
-          "line": "kvtlckma"
-        },
-        {
-          "id": "bw8zjjej",
-          "corpus": "cantohok",
-          "line": "0nkwuh8m"
-        },
-        {
-          "id": "pib7fr6v",
-          "corpus": "cantohok",
-          "line": "jzg08b2x"
-        }
-      ]
+      "word": "mix"
     }
   ],
   "traditional": "混合",
   "jyutping": "wan6 hap6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal. For mixing things in speech, eg. food, see: [撈 lou1](v22q1k61) or [撈埋 lou1 maai4](fckh8hy6)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xgfxg3dz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38959081"
+    },
+    {
+      "id": "kvtlckma",
+      "corpus": "cantohok",
+      "line": "kvtlckma"
+    },
+    {
+      "id": "bw8zjjej",
+      "corpus": "cantohok",
+      "line": "0nkwuh8m"
+    },
+    {
+      "id": "pib7fr6v",
+      "corpus": "cantohok",
+      "line": "jzg08b2x"
+    }
+  ]
 }

@@ -1,75 +1,71 @@
 {
   "id": "ms0jlm2e",
   "partOfSpeech": "adj",
+  "meaning": "not knowing",
   "english": [
     {
       "id": "xqmbubrr",
-      "word": "ignorant",
-      "meaning": "not knowing",
-      "note": "the everyday \"I don't know\" is 我唔知 ngo5 m4 zi1. What you don't know goes right after: 我唔知要去邊度 ngo5 m4 zi1 jiu3 heoi3 bin1 dou6 \"I don't know where to go\". Careful: for not knowing how to do something, use [唔識 m4 sik1](v5jr327z)",
-      "exampleSentences": [
-        {
-          "id": "v7zgezle",
-          "corpus": "tatoeba",
-          "line": "1570043"
-        },
-        {
-          "id": "nmuygdxm",
-          "corpus": "tatoeba",
-          "line": "5641403"
-        },
-        {
-          "id": "iatwpnxn",
-          "corpus": "hambaanglaang",
-          "line": "00217#0003"
-        },
-        {
-          "id": "9t1fisw2",
-          "corpus": "cantohok",
-          "line": "hhywkdnj"
-        },
-        {
-          "id": "uayyrly2",
-          "corpus": "tatoeba",
-          "line": "1069147"
-        },
-        {
-          "id": "e1tb4uaf",
-          "corpus": "tatoeba",
-          "line": "5734820"
-        },
-        {
-          "id": "08d6ch2p",
-          "corpus": "tatoeba",
-          "line": "5761225"
-        },
-        {
-          "id": "1c5f3d7p",
-          "corpus": "cantohok",
-          "line": "huqzen6d"
-        }
-      ]
+      "word": "ignorant"
     },
     {
       "id": "mdxty43a",
-      "word": "unaware",
-      "meaning": "not knowing",
-      "note": "the everyday \"I don't know\" is 我唔知 ngo5 m4 zi1. What you don't know goes right after: 我唔知要去邊度 ngo5 m4 zi1 jiu3 heoi3 bin1 dou6 \"I don't know where to go\". Careful: for not knowing how to do something, use [唔識 m4 sik1](v5jr327z)",
-      "exampleSentences": [
-        {
-          "id": "szjgnw95",
-          "corpus": "tatoeba",
-          "line": "5761217"
-        },
-        {
-          "id": "wk80ilua",
-          "corpus": "tatoeba",
-          "line": "413245"
-        }
-      ]
+      "word": "unaware"
     }
   ],
   "traditional": "唔知",
   "jyutping": "m4 zi1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the everyday \"I don't know\" is 我唔知 ngo5 m4 zi1. What you don't know goes right after: 我唔知要去邊度 ngo5 m4 zi1 jiu3 heoi3 bin1 dou6 \"I don't know where to go\". Careful: for not knowing how to do something, use [唔識 m4 sik1](v5jr327z)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "v7zgezle",
+      "corpus": "tatoeba",
+      "line": "1570043"
+    },
+    {
+      "id": "nmuygdxm",
+      "corpus": "tatoeba",
+      "line": "5641403"
+    },
+    {
+      "id": "iatwpnxn",
+      "corpus": "hambaanglaang",
+      "line": "00217#0003"
+    },
+    {
+      "id": "9t1fisw2",
+      "corpus": "cantohok",
+      "line": "hhywkdnj"
+    },
+    {
+      "id": "uayyrly2",
+      "corpus": "tatoeba",
+      "line": "1069147"
+    },
+    {
+      "id": "e1tb4uaf",
+      "corpus": "tatoeba",
+      "line": "5734820"
+    },
+    {
+      "id": "08d6ch2p",
+      "corpus": "tatoeba",
+      "line": "5761225"
+    },
+    {
+      "id": "1c5f3d7p",
+      "corpus": "cantohok",
+      "line": "huqzen6d"
+    },
+    {
+      "id": "szjgnw95",
+      "corpus": "tatoeba",
+      "line": "5761217"
+    },
+    {
+      "id": "wk80ilua",
+      "corpus": "tatoeba",
+      "line": "413245"
+    }
+  ]
 }

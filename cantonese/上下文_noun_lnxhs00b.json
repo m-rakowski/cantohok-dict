@@ -1,38 +1,38 @@
 {
   "id": "lnxhs00b",
   "partOfSpeech": "noun",
+  "meaning": "surrounding words in a text",
   "english": [
     {
       "id": "w3gpaggw",
-      "word": "context",
-      "meaning": "surrounding words in a text",
-      "register": "written",
-      "note": "written. For the background of an event or situation, use [背景 bui3 ging2](v5r4t1mo)",
-      "exampleSentences": [
-        {
-          "id": "xz31qh8k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38915724"
-        },
-        {
-          "id": "z947406q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39104485"
-        },
-        {
-          "id": "jdqjc0yk",
-          "corpus": "cantohok",
-          "line": "jdqjc0yk"
-        },
-        {
-          "id": "81ynhrtu",
-          "corpus": "cantohok",
-          "line": "67ha0au3"
-        }
-      ]
+      "word": "context"
     }
   ],
   "traditional": "上下文",
   "jyutping": "soeng6 haa6 man4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written. For the background of an event or situation, use [背景 bui3 ging2](v5r4t1mo)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xz31qh8k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38915724"
+    },
+    {
+      "id": "z947406q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39104485"
+    },
+    {
+      "id": "jdqjc0yk",
+      "corpus": "cantohok",
+      "line": "jdqjc0yk"
+    },
+    {
+      "id": "81ynhrtu",
+      "corpus": "cantohok",
+      "line": "67ha0au3"
+    }
+  ]
 }

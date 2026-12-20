@@ -1,26 +1,26 @@
 {
   "id": "70cea0qq",
   "partOfSpeech": "noun",
+  "meaning": "US armed forces",
   "english": [
     {
       "id": "c4v4z55a",
-      "word": "US military",
-      "meaning": "US armed forces",
-      "exampleSentences": [
-        {
-          "id": "fhzjki9y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40766020"
-        },
-        {
-          "id": "osve0o12",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173637"
-        }
-      ]
+      "word": "US military"
     }
   ],
   "traditional": "美軍",
   "jyutping": "mei5 gwan1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fhzjki9y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40766020"
+    },
+    {
+      "id": "osve0o12",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173637"
+    }
+  ]
 }

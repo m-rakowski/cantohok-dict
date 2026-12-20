@@ -1,52 +1,52 @@
 {
   "id": "z4xkf32h",
   "partOfSpeech": "adv",
+  "meaning": "underneath, in a lower place",
   "english": [
     {
       "id": "ihm9o98e",
-      "word": "below",
-      "meaning": "underneath, in a lower place",
-      "note": "goes after the thing, with no word for \"of\": 張枱下面 zoeng1 toi2 haa6 min6 \"under the table\". Opposite: [上面 soeng6 min6](rq2fj34y) \"above, on top\"",
-      "exampleSentences": [
-        {
-          "id": "t1xg7jqs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34041317"
-        },
-        {
-          "id": "ftgouk4q",
-          "corpus": "tatoeba",
-          "line": "1269883"
-        },
-        {
-          "id": "7sjixbuu",
-          "corpus": "cantohok",
-          "line": "7sjixbuu"
-        },
-        {
-          "id": "hm2gmrnf",
-          "corpus": "hambaanglaang",
-          "line": "00265#0013"
-        },
-        {
-          "id": "n2cngw5b",
-          "corpus": "cantohok",
-          "line": "sni940ib"
-        },
-        {
-          "id": "67azzhyd",
-          "corpus": "hambaanglaang",
-          "line": "00148p#0008"
-        },
-        {
-          "id": "ujj76o52",
-          "corpus": "cantohok",
-          "line": "olxnrc7p"
-        }
-      ]
+      "word": "below"
     }
   ],
   "traditional": "下面",
   "jyutping": "haa6 min6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the thing, with no word for \"of\": 張枱下面 zoeng1 toi2 haa6 min6 \"under the table\". Opposite: [上面 soeng6 min6](rq2fj34y) \"above, on top\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "t1xg7jqs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34041317"
+    },
+    {
+      "id": "ftgouk4q",
+      "corpus": "tatoeba",
+      "line": "1269883"
+    },
+    {
+      "id": "7sjixbuu",
+      "corpus": "cantohok",
+      "line": "7sjixbuu"
+    },
+    {
+      "id": "hm2gmrnf",
+      "corpus": "hambaanglaang",
+      "line": "00265#0013"
+    },
+    {
+      "id": "n2cngw5b",
+      "corpus": "cantohok",
+      "line": "sni940ib"
+    },
+    {
+      "id": "67azzhyd",
+      "corpus": "hambaanglaang",
+      "line": "00148p#0008"
+    },
+    {
+      "id": "ujj76o52",
+      "corpus": "cantohok",
+      "line": "olxnrc7p"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "bv0zu357",
   "partOfSpeech": "noun",
+  "meaning": "someone's presence, the space in front of them",
   "english": [
     {
       "id": "mx86xt4e",
-      "word": "presence",
-      "meaning": "someone's presence, the space in front of them",
-      "note": "often in the pattern [喺…面前 hai2 … min6 cin4](jp2ux410) \"in the presence of\", with the person in the gap",
-      "exampleSentences": [
-        {
-          "id": "pfw4cutl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699217"
-        },
-        {
-          "id": "hkgjwifd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39319667"
-        },
-        {
-          "id": "wnmhtkay",
-          "corpus": "cantohok",
-          "line": "wnmhtkay"
-        },
-        {
-          "id": "dol4ndri",
-          "corpus": "cantohok",
-          "line": "3cxmea2o"
-        }
-      ]
+      "word": "presence"
     }
   ],
   "traditional": "面前",
   "jyutping": "min6 cin4",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "often in the pattern [喺…面前 hai2 … min6 cin4](jp2ux410) \"in the presence of\", with the person in the gap",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "pfw4cutl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699217"
+    },
+    {
+      "id": "hkgjwifd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39319667"
+    },
+    {
+      "id": "wnmhtkay",
+      "corpus": "cantohok",
+      "line": "wnmhtkay"
+    },
+    {
+      "id": "dol4ndri",
+      "corpus": "cantohok",
+      "line": "3cxmea2o"
+    }
+  ]
 }

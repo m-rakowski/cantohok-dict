@@ -1,75 +1,71 @@
 {
   "id": "saazlxr3",
   "partOfSpeech": "adj",
+  "meaning": "unwell, having an illness",
   "english": [
     {
       "id": "8di5icyj",
-      "word": "sick",
-      "meaning": "unwell, having an illness",
-      "note": "usually said with 咗: 我病咗 ngo5 beng6 zo2 \"I'm sick\", eg. telling your boss or teacher why you can't come",
-      "exampleSentences": [
-        {
-          "id": "wxlakaez",
-          "corpus": "tatoeba",
-          "line": "402511"
-        },
-        {
-          "id": "tqscduwh",
-          "corpus": "tatoeba",
-          "line": "821424"
-        },
-        {
-          "id": "xeuxjt0i",
-          "corpus": "tatoeba",
-          "line": "1733266"
-        },
-        {
-          "id": "ndarqs0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39318045"
-        },
-        {
-          "id": "vu2g2yxo",
-          "corpus": "hambaanglaang",
-          "line": "00171p#0016"
-        },
-        {
-          "id": "ho1u7e8c",
-          "corpus": "cantohok",
-          "line": "per33bsq"
-        },
-        {
-          "id": "y9s2ywqe",
-          "corpus": "cantohok",
-          "line": "y9s2ywqe"
-        },
-        {
-          "id": "ldlvc5lu",
-          "corpus": "cantohok",
-          "line": "s0j7mhiq"
-        },
-        {
-          "id": "ka8x4g4k",
-          "corpus": "cantohok",
-          "line": "ka8x4g4k"
-        }
-      ]
+      "word": "sick"
     },
     {
       "id": "vpoxw651",
-      "word": "ill",
-      "meaning": "unwell, having an illness",
-      "note": "usually said with 咗: 我病咗 ngo5 beng6 zo2 \"I'm sick\", eg. telling your boss or teacher why you can't come",
-      "exampleSentences": [
-        {
-          "id": "x40eujk8",
-          "corpus": "cantohok",
-          "line": "fxn31zlu"
-        }
-      ]
+      "word": "ill"
     }
   ],
   "traditional": "病",
   "jyutping": "beng6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "usually said with 咗: 我病咗 ngo5 beng6 zo2 \"I'm sick\", eg. telling your boss or teacher why you can't come",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "wxlakaez",
+      "corpus": "tatoeba",
+      "line": "402511"
+    },
+    {
+      "id": "tqscduwh",
+      "corpus": "tatoeba",
+      "line": "821424"
+    },
+    {
+      "id": "xeuxjt0i",
+      "corpus": "tatoeba",
+      "line": "1733266"
+    },
+    {
+      "id": "ndarqs0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39318045"
+    },
+    {
+      "id": "vu2g2yxo",
+      "corpus": "hambaanglaang",
+      "line": "00171p#0016"
+    },
+    {
+      "id": "ho1u7e8c",
+      "corpus": "cantohok",
+      "line": "per33bsq"
+    },
+    {
+      "id": "y9s2ywqe",
+      "corpus": "cantohok",
+      "line": "y9s2ywqe"
+    },
+    {
+      "id": "ldlvc5lu",
+      "corpus": "cantohok",
+      "line": "s0j7mhiq"
+    },
+    {
+      "id": "ka8x4g4k",
+      "corpus": "cantohok",
+      "line": "ka8x4g4k"
+    },
+    {
+      "id": "x40eujk8",
+      "corpus": "cantohok",
+      "line": "fxn31zlu"
+    }
+  ]
 }

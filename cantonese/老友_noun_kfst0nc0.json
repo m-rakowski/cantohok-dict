@@ -1,32 +1,32 @@
 {
   "id": "kfst0nc0",
   "partOfSpeech": "noun",
+  "meaning": "close friend, old buddy",
   "english": [
     {
       "id": "ooxyxiqa",
-      "word": "close friend",
-      "meaning": "close friend, old buddy",
-      "note": "casual, like \"buddy\": 我嘅老友 ngo5 ge3 lou5 jau5 \"my old friend\". The general word for \"friend\" is [朋友 pang4 jau5](4fblin8v)",
-      "exampleSentences": [
-        {
-          "id": "42vyy1ju",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564509"
-        },
-        {
-          "id": "ukb38nss",
-          "corpus": "cantohok",
-          "line": "ukb38nss"
-        },
-        {
-          "id": "pm5drw12",
-          "corpus": "hambaanglaang",
-          "line": "00149p#0000"
-        }
-      ]
+      "word": "close friend"
     }
   ],
   "traditional": "老友",
   "jyutping": "lou5 jau5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "casual, like \"buddy\": 我嘅老友 ngo5 ge3 lou5 jau5 \"my old friend\". The general word for \"friend\" is [朋友 pang4 jau5](4fblin8v)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "42vyy1ju",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564509"
+    },
+    {
+      "id": "ukb38nss",
+      "corpus": "cantohok",
+      "line": "ukb38nss"
+    },
+    {
+      "id": "pm5drw12",
+      "corpus": "hambaanglaang",
+      "line": "00149p#0000"
+    }
+  ]
 }

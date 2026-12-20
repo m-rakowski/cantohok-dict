@@ -1,40 +1,36 @@
 {
   "id": "cb9m28w1",
   "partOfSpeech": "verb",
+  "meaning": "violate or intrude on (rights, privacy)",
   "english": [
     {
       "id": "tx1sr980",
-      "word": "infringe",
-      "meaning": "violate or intrude on (rights, privacy)",
-      "note": "for a country or army invading, see: 入侵 jap6 cam1",
-      "exampleSentences": [
-        {
-          "id": "kfu4v5yx",
-          "corpus": "cantohok",
-          "line": "kfu4v5yx"
-        },
-        {
-          "id": "3vqbtsu4",
-          "corpus": "cantohok",
-          "line": "9uxfbzwa"
-        }
-      ]
+      "word": "infringe"
     },
     {
       "id": "42npxox8",
-      "word": "invade",
-      "meaning": "violate or intrude on (rights, privacy)",
-      "note": "for a country or army invading, see: 入侵 jap6 cam1",
-      "exampleSentences": [
-        {
-          "id": "9u4qetrl",
-          "corpus": "cantohok",
-          "line": "9u4qetrl"
-        }
-      ]
+      "word": "invade"
     }
   ],
   "traditional": "侵犯",
   "jyutping": "cam1 faan6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for a country or army invading, see: 入侵 jap6 cam1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kfu4v5yx",
+      "corpus": "cantohok",
+      "line": "kfu4v5yx"
+    },
+    {
+      "id": "3vqbtsu4",
+      "corpus": "cantohok",
+      "line": "9uxfbzwa"
+    },
+    {
+      "id": "9u4qetrl",
+      "corpus": "cantohok",
+      "line": "9u4qetrl"
+    }
+  ]
 }

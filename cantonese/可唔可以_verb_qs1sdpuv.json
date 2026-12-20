@@ -1,67 +1,67 @@
 {
   "id": "qs1sdpuv",
   "partOfSpeech": "verb",
+  "meaning": "\"would you...?\", asking politely",
   "english": [
     {
       "id": "q8i36rsi",
-      "word": "would",
-      "meaning": "\"would you...?\", asking politely",
-      "note": "goes before the verb, to ask if someone is willing to do something. Answer 可以 ho2 ji5 for yes or [唔可以 m4 ho2 ji5](emwsanov) for no",
-      "exampleSentences": [
-        {
-          "id": "0f6010qa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41001744"
-        },
-        {
-          "id": "uzwjeok6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035823"
-        },
-        {
-          "id": "lq81uoda",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38923869"
-        },
-        {
-          "id": "vtighnha",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173722"
-        },
-        {
-          "id": "c2f83pip",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219756"
-        },
-        {
-          "id": "telen9zz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173698"
-        },
-        {
-          "id": "c9z5b6c0",
-          "corpus": "cantohok",
-          "line": "jm5lohun"
-        },
-        {
-          "id": "gyxd2mi4",
-          "corpus": "cantohok",
-          "line": "ep38k8zi"
-        },
-        {
-          "id": "gdpsqs27",
-          "corpus": "cantohok",
-          "line": "claspv44"
-        },
-        {
-          "id": "l6u3knvw",
-          "corpus": "cantohok",
-          "line": "wf9gw64f"
-        }
-      ]
+      "word": "would"
     }
   ],
   "traditional": "可唔可以",
   "jyutping": "ho2 m4 ho2 ji5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb, to ask if someone is willing to do something. Answer 可以 ho2 ji5 for yes or [唔可以 m4 ho2 ji5](emwsanov) for no",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "0f6010qa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41001744"
+    },
+    {
+      "id": "uzwjeok6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035823"
+    },
+    {
+      "id": "lq81uoda",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38923869"
+    },
+    {
+      "id": "vtighnha",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173722"
+    },
+    {
+      "id": "c2f83pip",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219756"
+    },
+    {
+      "id": "telen9zz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173698"
+    },
+    {
+      "id": "c9z5b6c0",
+      "corpus": "cantohok",
+      "line": "jm5lohun"
+    },
+    {
+      "id": "gyxd2mi4",
+      "corpus": "cantohok",
+      "line": "ep38k8zi"
+    },
+    {
+      "id": "gdpsqs27",
+      "corpus": "cantohok",
+      "line": "claspv44"
+    },
+    {
+      "id": "l6u3knvw",
+      "corpus": "cantohok",
+      "line": "wf9gw64f"
+    }
+  ]
 }

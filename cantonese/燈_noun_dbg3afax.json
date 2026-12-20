@@ -1,70 +1,66 @@
 {
   "id": "dbg3afax",
   "partOfSpeech": "noun",
+  "meaning": "lamp or electric light",
   "english": [
     {
       "id": "z15301fw",
-      "word": "lamp",
-      "meaning": "lamp or electric light",
-      "note": "開燈 hoi1 dang1 \"turn on the light\", 熄燈 sik1 dang1 \"turn off the light\". A lamp is counted with 盞 zaan2. Traffic lights are [紅綠燈 hung4 luk6 dang1](ki43fszq)",
-      "exampleSentences": [
-        {
-          "id": "0uh30cb2",
-          "corpus": "cantohok",
-          "line": "0uh30cb2"
-        },
-        {
-          "id": "uaws4wax",
-          "corpus": "cantohok",
-          "line": "2rvf7eja"
-        },
-        {
-          "id": "vrct166x",
-          "corpus": "cantohok",
-          "line": "74cxj06i"
-        },
-        {
-          "id": "sjvnbacw",
-          "corpus": "cantohok",
-          "line": "33j34g1g"
-        },
-        {
-          "id": "ii7pjwmn",
-          "corpus": "cantohok",
-          "line": "90io6sbf"
-        }
-      ]
+      "word": "lamp"
     },
     {
       "id": "0aezm8vp",
-      "word": "light",
-      "meaning": "lamp or electric light",
-      "note": "開燈 hoi1 dang1 \"turn on the light\", 熄燈 sik1 dang1 \"turn off the light\". A lamp is counted with 盞 zaan2. Traffic lights are [紅綠燈 hung4 luk6 dang1](ki43fszq)",
-      "exampleSentences": [
-        {
-          "id": "hbzu1d06",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067446"
-        },
-        {
-          "id": "frib0yyw",
-          "corpus": "tatoeba",
-          "line": "1586115"
-        },
-        {
-          "id": "3axikg8r",
-          "corpus": "cantohok",
-          "line": "qjdiqp81"
-        },
-        {
-          "id": "ojd7yo21",
-          "corpus": "tatoeba",
-          "line": "642891"
-        }
-      ]
+      "word": "light"
     }
   ],
   "traditional": "燈",
   "jyutping": "dang1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "開燈 hoi1 dang1 \"turn on the light\", 熄燈 sik1 dang1 \"turn off the light\". A lamp is counted with 盞 zaan2. Traffic lights are [紅綠燈 hung4 luk6 dang1](ki43fszq)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0uh30cb2",
+      "corpus": "cantohok",
+      "line": "0uh30cb2"
+    },
+    {
+      "id": "uaws4wax",
+      "corpus": "cantohok",
+      "line": "2rvf7eja"
+    },
+    {
+      "id": "vrct166x",
+      "corpus": "cantohok",
+      "line": "74cxj06i"
+    },
+    {
+      "id": "sjvnbacw",
+      "corpus": "cantohok",
+      "line": "33j34g1g"
+    },
+    {
+      "id": "ii7pjwmn",
+      "corpus": "cantohok",
+      "line": "90io6sbf"
+    },
+    {
+      "id": "hbzu1d06",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067446"
+    },
+    {
+      "id": "frib0yyw",
+      "corpus": "tatoeba",
+      "line": "1586115"
+    },
+    {
+      "id": "3axikg8r",
+      "corpus": "cantohok",
+      "line": "qjdiqp81"
+    },
+    {
+      "id": "ojd7yo21",
+      "corpus": "tatoeba",
+      "line": "642891"
+    }
+  ]
 }

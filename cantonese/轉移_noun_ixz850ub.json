@@ -1,26 +1,26 @@
 {
   "id": "ixz850ub",
   "partOfSpeech": "noun",
+  "meaning": "moving something from one place or person to another",
   "english": [
     {
       "id": "e39ttoko",
-      "word": "transfer",
-      "meaning": "moving something from one place or person to another",
-      "exampleSentences": [
-        {
-          "id": "wvoj01zy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41072369"
-        },
-        {
-          "id": "zebdt828",
-          "corpus": "cantohok",
-          "line": "zebdt828"
-        }
-      ]
+      "word": "transfer"
     }
   ],
   "traditional": "轉移",
   "jyutping": "zyun2 ji4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wvoj01zy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41072369"
+    },
+    {
+      "id": "zebdt828",
+      "corpus": "cantohok",
+      "line": "zebdt828"
+    }
+  ]
 }

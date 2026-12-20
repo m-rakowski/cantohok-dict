@@ -1,65 +1,61 @@
 {
   "id": "76dl5509",
   "partOfSpeech": "adj",
+  "meaning": "strong, powerful",
   "english": [
     {
       "id": "03b3k7lo",
-      "word": "strong",
-      "meaning": "strong, powerful",
-      "note": "often heard as [好勁 hou2 ging6](f2tzmucs) \"very strong\", which can also praise something as terrific",
-      "exampleSentences": [
-        {
-          "id": "mof91q29",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39146888"
-        },
-        {
-          "id": "tpl3cn2q",
-          "corpus": "cantohok",
-          "line": "tpl3cn2q"
-        },
-        {
-          "id": "89og8frp",
-          "corpus": "cantohok",
-          "line": "lompy5h2"
-        },
-        {
-          "id": "cstu9ap7",
-          "corpus": "cantohok",
-          "line": "eyc7gf6u"
-        }
-      ]
+      "word": "strong"
     },
     {
       "id": "lkwwl9xr",
-      "word": "powerful",
-      "meaning": "strong, powerful",
-      "note": "often heard as [好勁 hou2 ging6](f2tzmucs) \"very strong\", which can also praise something as terrific",
-      "exampleSentences": [
-        {
-          "id": "zorp23uf",
-          "corpus": "cantohok",
-          "line": "zorp23uf"
-        },
-        {
-          "id": "q65jpdcg",
-          "corpus": "cantohok",
-          "line": "acqnqfzx"
-        },
-        {
-          "id": "ewsqk1o4",
-          "corpus": "cantohok",
-          "line": "4o8p3re5"
-        },
-        {
-          "id": "hgzc3vd8",
-          "corpus": "cantohok",
-          "line": "owicof0r"
-        }
-      ]
+      "word": "powerful"
     }
   ],
   "traditional": "勁",
   "jyutping": "ging6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "often heard as [好勁 hou2 ging6](f2tzmucs) \"very strong\", which can also praise something as terrific",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "mof91q29",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39146888"
+    },
+    {
+      "id": "tpl3cn2q",
+      "corpus": "cantohok",
+      "line": "tpl3cn2q"
+    },
+    {
+      "id": "89og8frp",
+      "corpus": "cantohok",
+      "line": "lompy5h2"
+    },
+    {
+      "id": "cstu9ap7",
+      "corpus": "cantohok",
+      "line": "eyc7gf6u"
+    },
+    {
+      "id": "zorp23uf",
+      "corpus": "cantohok",
+      "line": "zorp23uf"
+    },
+    {
+      "id": "q65jpdcg",
+      "corpus": "cantohok",
+      "line": "acqnqfzx"
+    },
+    {
+      "id": "ewsqk1o4",
+      "corpus": "cantohok",
+      "line": "4o8p3re5"
+    },
+    {
+      "id": "hgzc3vd8",
+      "corpus": "cantohok",
+      "line": "owicof0r"
+    }
+  ]
 }

@@ -1,51 +1,45 @@
 {
   "id": "q98lidkj",
   "partOfSpeech": "verb",
+  "meaning": "manage to get something",
   "english": [
     {
       "id": "xjp1rz1e",
-      "word": "get",
-      "meaning": "manage to get something",
-      "note": "到 shows you actually got it, while [攞 lo2](9dn6rztt) alone is \"take\". In speech, usually said [攞到 lo2 dou2](z2wrww70).",
-      "exampleSentences": [
-        {
-          "id": "nh44f5m8",
-          "corpus": "cantohok",
-          "line": "hn530bc1"
-        },
-        {
-          "id": "lmgo8uga",
-          "corpus": "cantohok",
-          "line": "lmgo8uga"
-        },
-        {
-          "id": "cvpynqqd",
-          "corpus": "cantohok",
-          "line": "c2sz37au"
-        },
-        {
-          "id": "k2o8ozke",
-          "corpus": "cantohok",
-          "line": "vv4at0l4"
-        }
-      ]
+      "word": "get"
     },
     {
       "id": "hmxj8re7",
-      "word": "acquire",
-      "meaning": "manage to get something",
-      "note": "到 shows you actually got it, while [攞 lo2](9dn6rztt) alone is \"take\". In speech, usually said [攞到 lo2 dou2](z2wrww70).",
-      "exampleSentences": []
+      "word": "acquire"
     },
     {
       "id": "try6p5wk",
-      "word": "obtain",
-      "meaning": "manage to get something",
-      "note": "到 shows you actually got it, while [攞 lo2](9dn6rztt) alone is \"take\". In speech, usually said [攞到 lo2 dou2](z2wrww70).",
-      "exampleSentences": []
+      "word": "obtain"
     }
   ],
   "traditional": "攞到",
   "jyutping": "lo2 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "到 shows you actually got it, while [攞 lo2](9dn6rztt) alone is \"take\". In speech, usually said [攞到 lo2 dou2](z2wrww70).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nh44f5m8",
+      "corpus": "cantohok",
+      "line": "hn530bc1"
+    },
+    {
+      "id": "lmgo8uga",
+      "corpus": "cantohok",
+      "line": "lmgo8uga"
+    },
+    {
+      "id": "cvpynqqd",
+      "corpus": "cantohok",
+      "line": "c2sz37au"
+    },
+    {
+      "id": "k2o8ozke",
+      "corpus": "cantohok",
+      "line": "vv4at0l4"
+    }
+  ]
 }

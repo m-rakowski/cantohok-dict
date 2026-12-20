@@ -1,60 +1,56 @@
 {
   "id": "k28enqck",
   "partOfSpeech": "verb",
+  "meaning": "to stay behind, not leave",
   "english": [
     {
       "id": "sh2qw76t",
-      "word": "stay",
-      "meaning": "to stay behind, not leave",
-      "note": "eg. 請你留低啦 cing2 nei5 lau4 dai1 laa1 \"please stay\". Careful: for living somewhere or staying at a hotel, use [住 zyu6](lempkjk5)",
-      "exampleSentences": [
-        {
-          "id": "67yo6cez",
-          "corpus": "tatoeba",
-          "line": "4675941"
-        },
-        {
-          "id": "2fh4wyie",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32302355"
-        },
-        {
-          "id": "q5z2tncg",
-          "corpus": "cantohok",
-          "line": "gkwd5mwf"
-        },
-        {
-          "id": "atufbxu6",
-          "corpus": "cantohok",
-          "line": "5d55w0p6"
-        },
-        {
-          "id": "zvmmzcxg",
-          "corpus": "cantohok",
-          "line": "zvmmzcxg"
-        }
-      ]
+      "word": "stay"
     },
     {
       "id": "sx85wt2j",
-      "word": "remain",
-      "meaning": "to stay behind, not leave",
-      "note": "eg. 請你留低啦 cing2 nei5 lau4 dai1 laa1 \"please stay\". Careful: for living somewhere or staying at a hotel, use [住 zyu6](lempkjk5)",
-      "exampleSentences": [
-        {
-          "id": "wvf7dstp",
-          "corpus": "cantohok",
-          "line": "wvf7dstp"
-        },
-        {
-          "id": "d5yklvuj",
-          "corpus": "cantohok",
-          "line": "2an0w3g8"
-        }
-      ]
+      "word": "remain"
     }
   ],
   "traditional": "留低",
   "jyutping": "lau4 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 請你留低啦 cing2 nei5 lau4 dai1 laa1 \"please stay\". Careful: for living somewhere or staying at a hotel, use [住 zyu6](lempkjk5)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "67yo6cez",
+      "corpus": "tatoeba",
+      "line": "4675941"
+    },
+    {
+      "id": "2fh4wyie",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32302355"
+    },
+    {
+      "id": "q5z2tncg",
+      "corpus": "cantohok",
+      "line": "gkwd5mwf"
+    },
+    {
+      "id": "atufbxu6",
+      "corpus": "cantohok",
+      "line": "5d55w0p6"
+    },
+    {
+      "id": "zvmmzcxg",
+      "corpus": "cantohok",
+      "line": "zvmmzcxg"
+    },
+    {
+      "id": "wvf7dstp",
+      "corpus": "cantohok",
+      "line": "wvf7dstp"
+    },
+    {
+      "id": "d5yklvuj",
+      "corpus": "cantohok",
+      "line": "2an0w3g8"
+    }
+  ]
 }

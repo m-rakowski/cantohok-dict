@@ -1,127 +1,115 @@
 {
   "id": "b096xmx1",
   "partOfSpeech": "verb",
+  "meaning": "try to see",
   "english": [
     {
       "id": "20r73qis",
-      "word": "look",
-      "meaning": "try to see",
-      "note": "also \"watch\" and \"read\": [睇戲 tai2 hei3](8b0102d0) \"watch a movie\", 睇書 tai2 syu1 \"read a book\", 睇醫生 tai2 ji1 sang1 \"see a doctor\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "f9bkd8l0",
-          "corpus": "tatoeba",
-          "line": "5355316"
-        },
-        {
-          "id": "9xoppfhr",
-          "corpus": "cantohok",
-          "line": "9xoppfhr"
-        },
-        {
-          "id": "mwqryvfo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865902"
-        },
-        {
-          "id": "iv3u9can",
-          "corpus": "tatoeba",
-          "line": "7986257"
-        },
-        {
-          "id": "p9s1vq23",
-          "corpus": "tatoeba",
-          "line": "1766049"
-        }
-      ]
+      "word": "look"
     },
     {
       "id": "42qpng3f",
-      "word": "see",
-      "meaning": "try to see",
-      "note": "also \"watch\" and \"read\": [睇戲 tai2 hei3](8b0102d0) \"watch a movie\", 睇書 tai2 syu1 \"read a book\", 睇醫生 tai2 ji1 sang1 \"see a doctor\"",
-      "exampleSentences": [
-        {
-          "id": "hev1cype",
-          "corpus": "tatoeba",
-          "line": "7996114"
-        },
-        {
-          "id": "47inva1o",
-          "corpus": "cantohok",
-          "line": "47inva1o"
-        }
-      ]
+      "word": "see"
     },
     {
       "id": "iyydckhg",
-      "word": "watch",
-      "meaning": "try to see",
-      "note": "also \"watch\" and \"read\": [睇戲 tai2 hei3](8b0102d0) \"watch a movie\", 睇書 tai2 syu1 \"read a book\", 睇醫生 tai2 ji1 sang1 \"see a doctor\"",
-      "exampleSentences": [
-        {
-          "id": "i817rqy2",
-          "corpus": "tatoeba",
-          "line": "1188105"
-        },
-        {
-          "id": "ljtivwoj",
-          "corpus": "tatoeba",
-          "line": "1573265"
-        },
-        {
-          "id": "3r8j7nyz",
-          "corpus": "tatoeba",
-          "line": "4646224"
-        },
-        {
-          "id": "1bbs92hu",
-          "corpus": "tatoeba",
-          "line": "616054"
-        },
-        {
-          "id": "at4gsdfp",
-          "corpus": "tatoeba",
-          "line": "393378"
-        },
-        {
-          "id": "y49nboeh",
-          "corpus": "wiktionary",
-          "line": "ef6ef4dce88e"
-        },
-        {
-          "id": "vlbkkewn",
-          "corpus": "wiktionary",
-          "line": "31f5457db368"
-        },
-        {
-          "id": "edadu56u",
-          "corpus": "wiktionary",
-          "line": "bd6c892ec02c"
-        }
-      ]
+      "word": "watch"
     },
     {
       "id": "8n2lkonc",
-      "word": "view",
-      "meaning": "try to see",
-      "note": "also \"watch\" and \"read\": [睇戲 tai2 hei3](8b0102d0) \"watch a movie\", 睇書 tai2 syu1 \"read a book\", 睇醫生 tai2 ji1 sang1 \"see a doctor\"",
-      "exampleSentences": [
-        {
-          "id": "s4ieuhr3",
-          "corpus": "tatoeba",
-          "line": "1188107"
-        },
-        {
-          "id": "kbk6zqr3",
-          "corpus": "tatoeba",
-          "line": "6103539"
-        }
-      ]
+      "word": "view"
     }
   ],
   "traditional": "睇",
   "jyutping": "tai2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also \"watch\" and \"read\": [睇戲 tai2 hei3](8b0102d0) \"watch a movie\", 睇書 tai2 syu1 \"read a book\", 睇醫生 tai2 ji1 sang1 \"see a doctor\"",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "f9bkd8l0",
+      "corpus": "tatoeba",
+      "line": "5355316"
+    },
+    {
+      "id": "9xoppfhr",
+      "corpus": "cantohok",
+      "line": "9xoppfhr"
+    },
+    {
+      "id": "mwqryvfo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865902"
+    },
+    {
+      "id": "iv3u9can",
+      "corpus": "tatoeba",
+      "line": "7986257"
+    },
+    {
+      "id": "p9s1vq23",
+      "corpus": "tatoeba",
+      "line": "1766049"
+    },
+    {
+      "id": "hev1cype",
+      "corpus": "tatoeba",
+      "line": "7996114"
+    },
+    {
+      "id": "47inva1o",
+      "corpus": "cantohok",
+      "line": "47inva1o"
+    },
+    {
+      "id": "i817rqy2",
+      "corpus": "tatoeba",
+      "line": "1188105"
+    },
+    {
+      "id": "ljtivwoj",
+      "corpus": "tatoeba",
+      "line": "1573265"
+    },
+    {
+      "id": "3r8j7nyz",
+      "corpus": "tatoeba",
+      "line": "4646224"
+    },
+    {
+      "id": "1bbs92hu",
+      "corpus": "tatoeba",
+      "line": "616054"
+    },
+    {
+      "id": "at4gsdfp",
+      "corpus": "tatoeba",
+      "line": "393378"
+    },
+    {
+      "id": "y49nboeh",
+      "corpus": "wiktionary",
+      "line": "ef6ef4dce88e"
+    },
+    {
+      "id": "vlbkkewn",
+      "corpus": "wiktionary",
+      "line": "31f5457db368"
+    },
+    {
+      "id": "edadu56u",
+      "corpus": "wiktionary",
+      "line": "bd6c892ec02c"
+    },
+    {
+      "id": "s4ieuhr3",
+      "corpus": "tatoeba",
+      "line": "1188107"
+    },
+    {
+      "id": "kbk6zqr3",
+      "corpus": "tatoeba",
+      "line": "6103539"
+    }
+  ]
 }

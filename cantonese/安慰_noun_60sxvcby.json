@@ -1,52 +1,45 @@
 {
   "id": "60sxvcby",
   "partOfSpeech": "noun",
+  "meaning": "emotional comfort, reassurance",
   "english": [
     {
       "id": "8hppfajd",
-      "word": "comfort",
-      "meaning": "emotional comfort, reassurance",
-      "note": "Careful: for feelings only. \"comfortable\", as of a chair or bed, is [舒服 syu1 fuk6](a466dbyt)",
-      "exampleSentences": [
-        {
-          "id": "7btdo4nm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910030"
-        },
-        {
-          "id": "1e4k2r5m",
-          "corpus": "cantohok",
-          "line": "1e4k2r5m"
-        },
-        {
-          "id": "03le5t18",
-          "corpus": "cantohok",
-          "line": "7lu6722j"
-        }
-      ]
+      "word": "comfort"
     },
     {
       "id": "h0jsv93p",
-      "word": "consolation",
-      "meaning": "emotional comfort, reassurance",
-      "note": "Careful: for feelings only. \"comfortable\", as of a chair or bed, is [舒服 syu1 fuk6](a466dbyt)",
-      "exampleSentences": [
-        {
-          "id": "50ntz4j6",
-          "corpus": "cantohok",
-          "line": "50ntz4j6"
-        }
-      ]
+      "word": "consolation"
     },
     {
       "id": "jw42a31q",
-      "word": "reassurance",
-      "meaning": "emotional comfort, reassurance",
-      "note": "Careful: for feelings only. \"comfortable\", as of a chair or bed, is [舒服 syu1 fuk6](a466dbyt)",
-      "exampleSentences": []
+      "word": "reassurance"
     }
   ],
   "traditional": "安慰",
   "jyutping": "on1 wai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: for feelings only. \"comfortable\", as of a chair or bed, is [舒服 syu1 fuk6](a466dbyt)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7btdo4nm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910030"
+    },
+    {
+      "id": "1e4k2r5m",
+      "corpus": "cantohok",
+      "line": "1e4k2r5m"
+    },
+    {
+      "id": "03le5t18",
+      "corpus": "cantohok",
+      "line": "7lu6722j"
+    },
+    {
+      "id": "50ntz4j6",
+      "corpus": "cantohok",
+      "line": "50ntz4j6"
+    }
+  ]
 }

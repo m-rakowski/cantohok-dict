@@ -1,33 +1,30 @@
 {
   "id": "vjs6emmw",
   "partOfSpeech": "noun",
+  "meaning": "melody of a song",
   "english": [
     {
       "id": "otmn59eu",
-      "word": "melody",
-      "meaning": "melody of a song",
-      "exampleSentences": [
-        {
-          "id": "3oxzuioh",
-          "corpus": "cantohok",
-          "line": "3oxzuioh"
-        }
-      ]
+      "word": "melody"
     },
     {
       "id": "kk3pdccl",
-      "word": "tune",
-      "meaning": "melody of a song",
-      "exampleSentences": [
-        {
-          "id": "21wnzesj",
-          "corpus": "cantohok",
-          "line": "21wnzesj"
-        }
-      ]
+      "word": "tune"
     }
   ],
   "traditional": "調",
   "jyutping": "diu6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3oxzuioh",
+      "corpus": "cantohok",
+      "line": "3oxzuioh"
+    },
+    {
+      "id": "21wnzesj",
+      "corpus": "cantohok",
+      "line": "21wnzesj"
+    }
+  ]
 }

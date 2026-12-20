@@ -1,26 +1,26 @@
 {
   "id": "urmeupgr",
   "partOfSpeech": "adj",
+  "meaning": "without limits",
   "english": [
     {
       "id": "s0yl67ki",
-      "word": "unlimited",
-      "meaning": "without limits",
-      "exampleSentences": [
-        {
-          "id": "k3zv2q9d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624297"
-        },
-        {
-          "id": "f06mbsg9",
-          "corpus": "cantohok",
-          "line": "f06mbsg9"
-        }
-      ]
+      "word": "unlimited"
     }
   ],
   "traditional": "冇限制",
   "jyutping": "mou5 haan6 zai3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "k3zv2q9d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624297"
+    },
+    {
+      "id": "f06mbsg9",
+      "corpus": "cantohok",
+      "line": "f06mbsg9"
+    }
+  ]
 }

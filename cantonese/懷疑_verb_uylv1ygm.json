@@ -1,32 +1,32 @@
 {
   "id": "uylv1ygm",
   "partOfSpeech": "verb",
+  "meaning": "be unsure that something is true",
   "english": [
     {
       "id": "1sd2rh39",
-      "word": "doubt",
-      "meaning": "be unsure that something is true",
-      "note": "Careful: 懷疑 waai4 ji4 can also mean \"suspect\", thinking that something is true, so check the context",
-      "exampleSentences": [
-        {
-          "id": "6m950obd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38899059"
-        },
-        {
-          "id": "fgcfr9lu",
-          "corpus": "cantohok",
-          "line": "fgcfr9lu"
-        },
-        {
-          "id": "dkm1baqp",
-          "corpus": "tatoeba",
-          "line": "6005131"
-        }
-      ]
+      "word": "doubt"
     }
   ],
   "traditional": "懷疑",
   "jyutping": "waai4 ji4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: 懷疑 waai4 ji4 can also mean \"suspect\", thinking that something is true, so check the context",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6m950obd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38899059"
+    },
+    {
+      "id": "fgcfr9lu",
+      "corpus": "cantohok",
+      "line": "fgcfr9lu"
+    },
+    {
+      "id": "dkm1baqp",
+      "corpus": "tatoeba",
+      "line": "6005131"
+    }
+  ]
 }

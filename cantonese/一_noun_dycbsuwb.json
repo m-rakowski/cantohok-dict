@@ -1,27 +1,27 @@
 {
   "id": "dycbsuwb",
   "partOfSpeech": "noun",
+  "meaning": "one, as in \"one pair\"",
   "english": [
     {
       "id": "83an03j6",
-      "word": "pair",
-      "meaning": "one, as in \"one pair\"",
-      "note": "Careful: 一 by itself means \"one\", not \"pair\". Add 對 deoi3 for a pair: 一對鞋 jat1 deoi3 haai4 \"a pair of shoes\"",
-      "exampleSentences": [
-        {
-          "id": "bmkmxnz0",
-          "corpus": "cantohok",
-          "line": "bmkmxnz0"
-        },
-        {
-          "id": "bdau645t",
-          "corpus": "hambaanglaang",
-          "line": "00156p#0022"
-        }
-      ]
+      "word": "pair"
     }
   ],
   "traditional": "一",
   "jyutping": "jat1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "Careful: 一 by itself means \"one\", not \"pair\". Add 對 deoi3 for a pair: 一對鞋 jat1 deoi3 haai4 \"a pair of shoes\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "bmkmxnz0",
+      "corpus": "cantohok",
+      "line": "bmkmxnz0"
+    },
+    {
+      "id": "bdau645t",
+      "corpus": "hambaanglaang",
+      "line": "00156p#0022"
+    }
+  ]
 }

@@ -1,48 +1,40 @@
 {
   "id": "jvce809n",
   "partOfSpeech": "noun",
+  "meaning": "bad side, disadvantage",
   "english": [
     {
       "id": "b0025bc4",
-      "word": "con",
-      "meaning": "bad side, disadvantage",
-      "note": "opposite: [好處 hou2 cyu3](yyauf60p) \"benefit, good side\"",
-      "exampleSentences": [
-        {
-          "id": "o031cti9",
-          "corpus": "cantohok",
-          "line": "o031cti9"
-        }
-      ]
+      "word": "con"
     },
     {
       "id": "y0mlembv",
-      "word": "drawback",
-      "meaning": "bad side, disadvantage",
-      "note": "opposite: [好處 hou2 cyu3](yyauf60p) \"benefit, good side\"",
-      "exampleSentences": [
-        {
-          "id": "nn9rik3p",
-          "corpus": "cantohok",
-          "line": "nn9rik3p"
-        }
-      ]
+      "word": "drawback"
     },
     {
       "id": "f7p4xoh9",
-      "word": "disadvantage",
-      "meaning": "bad side, disadvantage",
-      "note": "opposite: [好處 hou2 cyu3](yyauf60p) \"benefit, good side\"",
-      "exampleSentences": [
-        {
-          "id": "6fkg9e5e",
-          "corpus": "cantohok",
-          "line": "6fkg9e5e"
-        }
-      ]
+      "word": "disadvantage"
     }
   ],
   "traditional": "壞處",
   "jyutping": "waai6 cyu3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "opposite: [好處 hou2 cyu3](yyauf60p) \"benefit, good side\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o031cti9",
+      "corpus": "cantohok",
+      "line": "o031cti9"
+    },
+    {
+      "id": "nn9rik3p",
+      "corpus": "cantohok",
+      "line": "nn9rik3p"
+    },
+    {
+      "id": "6fkg9e5e",
+      "corpus": "cantohok",
+      "line": "6fkg9e5e"
+    }
+  ]
 }

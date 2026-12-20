@@ -1,31 +1,31 @@
 {
   "id": "b38joyc9",
   "partOfSpeech": "prep",
+  "meaning": "together with, at the same time as",
   "english": [
     {
       "id": "r9bzm7vu",
-      "word": "alongside",
-      "meaning": "together with, at the same time as",
-      "exampleSentences": [
-        {
-          "id": "ckpn4nns",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066509"
-        },
-        {
-          "id": "tkgww68i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38901412"
-        },
-        {
-          "id": "je214tza",
-          "corpus": "cantohok",
-          "line": "je214tza"
-        }
-      ]
+      "word": "alongside"
     }
   ],
   "traditional": "同時",
   "jyutping": "tung4 si4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ckpn4nns",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066509"
+    },
+    {
+      "id": "tkgww68i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38901412"
+    },
+    {
+      "id": "je214tza",
+      "corpus": "cantohok",
+      "line": "je214tza"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "m5wtoar8",
   "partOfSpeech": "adj",
+  "meaning": "operated by hand, not automatic",
   "english": [
     {
       "id": "jhzjqa1b",
-      "word": "manual",
-      "meaning": "operated by hand, not automatic",
-      "exampleSentences": [
-        {
-          "id": "yydeb20h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300646"
-        },
-        {
-          "id": "4ar68af1",
-          "corpus": "cantohok",
-          "line": "4ar68af1"
-        }
-      ]
+      "word": "manual"
     }
   ],
   "traditional": "手動",
   "jyutping": "sau2 dung6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "yydeb20h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300646"
+    },
+    {
+      "id": "4ar68af1",
+      "corpus": "cantohok",
+      "line": "4ar68af1"
+    }
+  ]
 }

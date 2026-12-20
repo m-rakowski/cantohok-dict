@@ -1,27 +1,27 @@
 {
   "id": "vtgzeo5e",
   "partOfSpeech": "prep",
+  "meaning": "up to a point in time",
   "english": [
     {
       "id": "916u5lg1",
-      "word": "until",
-      "meaning": "up to a point in time",
-      "note": "rather formal. In speech, [到 dou3](6qvqtxk6) is a simpler choice",
-      "exampleSentences": [
-        {
-          "id": "ddas5pd1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879619"
-        },
-        {
-          "id": "di088eem",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37050474"
-        }
-      ]
+      "word": "until"
     }
   ],
   "traditional": "直至",
   "jyutping": "zik6 zi3",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "rather formal. In speech, [到 dou3](6qvqtxk6) is a simpler choice",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "ddas5pd1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879619"
+    },
+    {
+      "id": "di088eem",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37050474"
+    }
+  ]
 }

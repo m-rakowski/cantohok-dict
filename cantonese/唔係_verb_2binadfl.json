@@ -1,67 +1,67 @@
 {
   "id": "2binadfl",
   "partOfSpeech": "verb",
+  "meaning": "is not, am not, are not",
   "english": [
     {
       "id": "bgzhz99p",
-      "word": "isn't",
-      "meaning": "is not, am not, are not",
-      "note": "the negative of 係 hai6: 我唔係學生 ngo5 m4 hai6 hok6 saang1 \"I'm not a student\". Careful: not needed before adjectives, \"not expensive\" is 唔貴 m4 gwai3",
-      "exampleSentences": [
-        {
-          "id": "0p9nwf3n",
-          "corpus": "tatoeba",
-          "line": "5928588"
-        },
-        {
-          "id": "ot8dj70q",
-          "corpus": "tatoeba",
-          "line": "1329352"
-        },
-        {
-          "id": "v5mpdeqn",
-          "corpus": "tatoeba",
-          "line": "5355362"
-        },
-        {
-          "id": "e32pmhwr",
-          "corpus": "tatoeba",
-          "line": "1422562"
-        },
-        {
-          "id": "izg3fx3m",
-          "corpus": "tatoeba",
-          "line": "5738677"
-        },
-        {
-          "id": "2a125aqb",
-          "corpus": "tatoeba",
-          "line": "9535838"
-        },
-        {
-          "id": "ccq7lulh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154868"
-        },
-        {
-          "id": "v9uio9s0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41428799"
-        },
-        {
-          "id": "isvobhnl",
-          "corpus": "tatoeba",
-          "line": "4465839"
-        },
-        {
-          "id": "xf75s8uc",
-          "corpus": "tatoeba",
-          "line": "5738660"
-        }
-      ]
+      "word": "isn't"
     }
   ],
   "traditional": "唔係",
   "jyutping": "m4 hai6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the negative of 係 hai6: 我唔係學生 ngo5 m4 hai6 hok6 saang1 \"I'm not a student\". Careful: not needed before adjectives, \"not expensive\" is 唔貴 m4 gwai3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0p9nwf3n",
+      "corpus": "tatoeba",
+      "line": "5928588"
+    },
+    {
+      "id": "ot8dj70q",
+      "corpus": "tatoeba",
+      "line": "1329352"
+    },
+    {
+      "id": "v5mpdeqn",
+      "corpus": "tatoeba",
+      "line": "5355362"
+    },
+    {
+      "id": "e32pmhwr",
+      "corpus": "tatoeba",
+      "line": "1422562"
+    },
+    {
+      "id": "izg3fx3m",
+      "corpus": "tatoeba",
+      "line": "5738677"
+    },
+    {
+      "id": "2a125aqb",
+      "corpus": "tatoeba",
+      "line": "9535838"
+    },
+    {
+      "id": "ccq7lulh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154868"
+    },
+    {
+      "id": "v9uio9s0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41428799"
+    },
+    {
+      "id": "isvobhnl",
+      "corpus": "tatoeba",
+      "line": "4465839"
+    },
+    {
+      "id": "xf75s8uc",
+      "corpus": "tatoeba",
+      "line": "5738660"
+    }
+  ]
 }

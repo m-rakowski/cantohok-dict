@@ -1,32 +1,30 @@
 {
   "id": "koz4v5x8",
   "partOfSpeech": "noun",
+  "meaning": "physical features of an area of land",
   "english": [
     {
       "id": "rk3aul4a",
-      "word": "terrain",
-      "meaning": "physical features of an area of land",
-      "exampleSentences": [
-        {
-          "id": "2534p3hm",
-          "corpus": "cantohok",
-          "line": "2534p3hm"
-        },
-        {
-          "id": "z8i8phhn",
-          "corpus": "cantohok",
-          "line": "ufeslrbg"
-        }
-      ]
+      "word": "terrain"
     },
     {
       "id": "qq7mtlsc",
-      "word": "topography",
-      "meaning": "physical features of an area of land",
-      "exampleSentences": []
+      "word": "topography"
     }
   ],
   "traditional": "地形",
   "jyutping": "dei6 jing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2534p3hm",
+      "corpus": "cantohok",
+      "line": "2534p3hm"
+    },
+    {
+      "id": "z8i8phhn",
+      "corpus": "cantohok",
+      "line": "ufeslrbg"
+    }
+  ]
 }

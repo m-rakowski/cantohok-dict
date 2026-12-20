@@ -1,64 +1,61 @@
 {
   "id": "i8f950zj",
   "partOfSpeech": "adj",
+  "meaning": "usual, typical",
   "english": [
     {
       "id": "wew2iwgb",
-      "word": "usual",
-      "meaning": "usual, typical",
-      "note": "also means \"generally\", before 都 dou1: 韓國菜一般都好辣 hon4 gwok3 coi3 jat1 bun1 dou1 hou2 laat6 \"Korean food is generally very spicy\"",
-      "exampleSentences": [
-        {
-          "id": "jrxbt4bk",
-          "corpus": "tatoeba",
-          "line": "762034"
-        },
-        {
-          "id": "06bwl5zn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32448189"
-        },
-        {
-          "id": "y6unf566",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39332508"
-        },
-        {
-          "id": "aivhhb7e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807746"
-        },
-        {
-          "id": "iq6lppge",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39229797"
-        },
-        {
-          "id": "zjmlckze",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212067"
-        },
-        {
-          "id": "7pjzz7ow",
-          "corpus": "hkcancor",
-          "line": "db9a57f33d9d0d95"
-        },
-        {
-          "id": "cs27l95p",
-          "corpus": "cantohok",
-          "line": "cs27l95p"
-        }
-      ]
+      "word": "usual"
     },
     {
       "id": "lkre7yye",
-      "word": "typical",
-      "meaning": "usual, typical",
-      "note": "also means \"generally\", before 都 dou1: 韓國菜一般都好辣 hon4 gwok3 coi3 jat1 bun1 dou1 hou2 laat6 \"Korean food is generally very spicy\"",
-      "exampleSentences": []
+      "word": "typical"
     }
   ],
   "traditional": "一般",
   "jyutping": "jat1 bun1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "also means \"generally\", before 都 dou1: 韓國菜一般都好辣 hon4 gwok3 coi3 jat1 bun1 dou1 hou2 laat6 \"Korean food is generally very spicy\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "jrxbt4bk",
+      "corpus": "tatoeba",
+      "line": "762034"
+    },
+    {
+      "id": "06bwl5zn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32448189"
+    },
+    {
+      "id": "y6unf566",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39332508"
+    },
+    {
+      "id": "aivhhb7e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807746"
+    },
+    {
+      "id": "iq6lppge",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39229797"
+    },
+    {
+      "id": "zjmlckze",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212067"
+    },
+    {
+      "id": "7pjzz7ow",
+      "corpus": "hkcancor",
+      "line": "db9a57f33d9d0d95"
+    },
+    {
+      "id": "cs27l95p",
+      "corpus": "cantohok",
+      "line": "cs27l95p"
+    }
+  ]
 }

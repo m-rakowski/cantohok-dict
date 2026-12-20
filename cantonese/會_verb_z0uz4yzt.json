@@ -1,80 +1,76 @@
 {
   "id": "z0uz4yzt",
   "partOfSpeech": "verb",
+  "meaning": "marks what is going to or likely to happen",
   "english": [
     {
       "id": "p0pxuztp",
-      "word": "will",
-      "meaning": "marks what is going to or likely to happen",
-      "note": "goes before the verb: 我會處理 ngo5 wui5 cyu5 lei5 \"I will deal with it\". \"won't\" is [唔會 m4 wui5](ggk4my3g), and 會唔會 wui5 m4 wui5 asks \"will…?\"",
-      "exampleSentences": [
-        {
-          "id": "kmv6qwd0",
-          "corpus": "tatoeba",
-          "line": "4826885"
-        },
-        {
-          "id": "fmepcjg9",
-          "corpus": "tatoeba",
-          "line": "6005127"
-        },
-        {
-          "id": "x9or7c99",
-          "corpus": "tatoeba",
-          "line": "417783"
-        },
-        {
-          "id": "nl8ja7dy",
-          "corpus": "tatoeba",
-          "line": "458853"
-        },
-        {
-          "id": "shwkskoe",
-          "corpus": "tatoeba",
-          "line": "5355335"
-        },
-        {
-          "id": "l499g9zc",
-          "corpus": "tatoeba",
-          "line": "4544272"
-        },
-        {
-          "id": "pjw1gqix",
-          "corpus": "tatoeba",
-          "line": "4675920"
-        },
-        {
-          "id": "iyn8x4v7",
-          "corpus": "tatoeba",
-          "line": "5763175"
-        },
-        {
-          "id": "uluhz9qn",
-          "corpus": "cantohok",
-          "line": "uluhz9qn"
-        },
-        {
-          "id": "ump103cx",
-          "corpus": "wiktionary",
-          "line": "85049808767f"
-        }
-      ]
+      "word": "will"
     },
     {
       "id": "f0vcihpc",
-      "word": "would",
-      "meaning": "marks what is going to or likely to happen",
-      "note": "goes before the verb: 我會處理 ngo5 wui5 cyu5 lei5 \"I will deal with it\". \"won't\" is [唔會 m4 wui5](ggk4my3g), and 會唔會 wui5 m4 wui5 asks \"will…?\"",
-      "exampleSentences": [
-        {
-          "id": "0ybdyr1f",
-          "corpus": "cantohok",
-          "line": "0ybdyr1f"
-        }
-      ]
+      "word": "would"
     }
   ],
   "traditional": "會",
   "jyutping": "wui5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the verb: 我會處理 ngo5 wui5 cyu5 lei5 \"I will deal with it\". \"won't\" is [唔會 m4 wui5](ggk4my3g), and 會唔會 wui5 m4 wui5 asks \"will…?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kmv6qwd0",
+      "corpus": "tatoeba",
+      "line": "4826885"
+    },
+    {
+      "id": "fmepcjg9",
+      "corpus": "tatoeba",
+      "line": "6005127"
+    },
+    {
+      "id": "x9or7c99",
+      "corpus": "tatoeba",
+      "line": "417783"
+    },
+    {
+      "id": "nl8ja7dy",
+      "corpus": "tatoeba",
+      "line": "458853"
+    },
+    {
+      "id": "shwkskoe",
+      "corpus": "tatoeba",
+      "line": "5355335"
+    },
+    {
+      "id": "l499g9zc",
+      "corpus": "tatoeba",
+      "line": "4544272"
+    },
+    {
+      "id": "pjw1gqix",
+      "corpus": "tatoeba",
+      "line": "4675920"
+    },
+    {
+      "id": "iyn8x4v7",
+      "corpus": "tatoeba",
+      "line": "5763175"
+    },
+    {
+      "id": "uluhz9qn",
+      "corpus": "cantohok",
+      "line": "uluhz9qn"
+    },
+    {
+      "id": "ump103cx",
+      "corpus": "wiktionary",
+      "line": "85049808767f"
+    },
+    {
+      "id": "0ybdyr1f",
+      "corpus": "cantohok",
+      "line": "0ybdyr1f"
+    }
+  ]
 }

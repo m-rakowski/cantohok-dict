@@ -1,36 +1,36 @@
 {
   "id": "h1zgbn7h",
   "partOfSpeech": "adj",
+  "meaning": "in common use, widely usable",
   "english": [
     {
       "id": "1hbasdga",
-      "word": "general",
-      "meaning": "in common use, widely usable",
-      "exampleSentences": [
-        {
-          "id": "2cm5p7tz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040833"
-        },
-        {
-          "id": "axtcpoer",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39241529"
-        },
-        {
-          "id": "ksnyimsf",
-          "corpus": "cantohok",
-          "line": "ksnyimsf"
-        },
-        {
-          "id": "6hof7xhi",
-          "corpus": "tatoeba",
-          "line": "12061631"
-        }
-      ]
+      "word": "general"
     }
   ],
   "traditional": "通用",
   "jyutping": "tung1 jung6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "2cm5p7tz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040833"
+    },
+    {
+      "id": "axtcpoer",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39241529"
+    },
+    {
+      "id": "ksnyimsf",
+      "corpus": "cantohok",
+      "line": "ksnyimsf"
+    },
+    {
+      "id": "6hof7xhi",
+      "corpus": "tatoeba",
+      "line": "12061631"
+    }
+  ]
 }

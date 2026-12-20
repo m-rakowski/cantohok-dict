@@ -1,41 +1,41 @@
 {
   "id": "y9ioxkxe",
   "partOfSpeech": "noun",
+  "meaning": "gene",
   "english": [
     {
       "id": "i4fqt1uj",
-      "word": "gene",
-      "meaning": "gene",
-      "exampleSentences": [
-        {
-          "id": "i58w9on0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37075407"
-        },
-        {
-          "id": "inbvsyih",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762716"
-        },
-        {
-          "id": "2evcs4it",
-          "corpus": "cantohok",
-          "line": "2evcs4it"
-        },
-        {
-          "id": "kbds5w5p",
-          "corpus": "cantohok",
-          "line": "htimfpcn"
-        },
-        {
-          "id": "ftdptl3k",
-          "corpus": "cantohok",
-          "line": "km594552"
-        }
-      ]
+      "word": "gene"
     }
   ],
   "traditional": "基因",
   "jyutping": "gei1 jan1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "i58w9on0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37075407"
+    },
+    {
+      "id": "inbvsyih",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762716"
+    },
+    {
+      "id": "2evcs4it",
+      "corpus": "cantohok",
+      "line": "2evcs4it"
+    },
+    {
+      "id": "kbds5w5p",
+      "corpus": "cantohok",
+      "line": "htimfpcn"
+    },
+    {
+      "id": "ftdptl3k",
+      "corpus": "cantohok",
+      "line": "km594552"
+    }
+  ]
 }

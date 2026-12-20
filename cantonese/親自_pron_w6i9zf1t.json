@@ -1,61 +1,49 @@
 {
   "id": "w6i9zf1t",
   "partOfSpeech": "pron",
+  "meaning": "oneself in person, for emphasis",
   "english": [
     {
       "id": "qoxi3zaa",
-      "word": "themselves",
-      "meaning": "oneself in person, for emphasis",
-      "note": "goes before the verb, stressing that someone does it personally and not through someone else. Careful: for doing something to yourself, use 自己 zi6 gei2",
-      "exampleSentences": [
-        {
-          "id": "gngab8ub",
-          "corpus": "cantohok",
-          "line": "gngab8ub"
-        }
-      ]
+      "word": "themselves"
     },
     {
       "id": "i75bj7tw",
-      "word": "himself",
-      "meaning": "oneself in person, for emphasis",
-      "note": "goes before the verb, stressing that someone does it personally and not through someone else. Careful: for doing something to yourself, use 自己 zi6 gei2",
-      "exampleSentences": [
-        {
-          "id": "op6zt9up",
-          "corpus": "cantohok",
-          "line": "op6zt9up"
-        }
-      ]
+      "word": "himself"
     },
     {
       "id": "ayi5uvki",
-      "word": "myself",
-      "meaning": "oneself in person, for emphasis",
-      "note": "goes before the verb, stressing that someone does it personally and not through someone else. Careful: for doing something to yourself, use 自己 zi6 gei2",
-      "exampleSentences": [
-        {
-          "id": "bhpvzu07",
-          "corpus": "cantohok",
-          "line": "bhpvzu07"
-        }
-      ]
+      "word": "myself"
     },
     {
       "id": "2ua1evc5",
-      "word": "ourselves",
-      "meaning": "oneself in person, for emphasis",
-      "note": "goes before the verb, stressing that someone does it personally and not through someone else. Careful: for doing something to yourself, use 自己 zi6 gei2",
-      "exampleSentences": [
-        {
-          "id": "zeybq7yp",
-          "corpus": "cantohok",
-          "line": "zeybq7yp"
-        }
-      ]
+      "word": "ourselves"
     }
   ],
   "traditional": "親自",
   "jyutping": "can1 zi6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, stressing that someone does it personally and not through someone else. Careful: for doing something to yourself, use 自己 zi6 gei2",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "gngab8ub",
+      "corpus": "cantohok",
+      "line": "gngab8ub"
+    },
+    {
+      "id": "op6zt9up",
+      "corpus": "cantohok",
+      "line": "op6zt9up"
+    },
+    {
+      "id": "bhpvzu07",
+      "corpus": "cantohok",
+      "line": "bhpvzu07"
+    },
+    {
+      "id": "zeybq7yp",
+      "corpus": "cantohok",
+      "line": "zeybq7yp"
+    }
+  ]
 }

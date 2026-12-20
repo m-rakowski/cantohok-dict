@@ -1,77 +1,70 @@
 {
   "id": "5o04j9gp",
   "partOfSpeech": "noun",
+  "meaning": "person studying at a school or university",
   "english": [
     {
       "id": "z0zbe07d",
-      "word": "student",
-      "meaning": "person studying at a school or university",
-      "note": "counted with [個 go3](me4zcwcy). Related: [大學生 daai6 hok6 saang1](lz12uxjy) \"university student\", [小學生 siu2 hok6 saang1](ax80qzd2) \"primary school pupil\"",
-      "exampleSentences": [
-        {
-          "id": "smps9zss",
-          "corpus": "tatoeba",
-          "line": "10645918"
-        },
-        {
-          "id": "2cmt4416",
-          "corpus": "tatoeba",
-          "line": "5761176"
-        },
-        {
-          "id": "gcjlf9u8",
-          "corpus": "tatoeba",
-          "line": "7986164"
-        },
-        {
-          "id": "jphc3c6g",
-          "corpus": "cantohok",
-          "line": "j1afet9l"
-        },
-        {
-          "id": "jwv8ts6g",
-          "corpus": "cantohok",
-          "line": "g4059kya"
-        },
-        {
-          "id": "z1t1rew7",
-          "corpus": "cantohok",
-          "line": "z1t1rew7"
-        },
-        {
-          "id": "xlbs9glq",
-          "corpus": "tatoeba",
-          "line": "408438"
-        },
-        {
-          "id": "uds6oeol",
-          "corpus": "cantohok",
-          "line": "3jcxh8b8"
-        }
-      ]
+      "word": "student"
     },
     {
       "id": "n5fv48g3",
-      "word": "pupil",
-      "meaning": "person studying at a school or university",
-      "note": "counted with [個 go3](me4zcwcy). Related: [大學生 daai6 hok6 saang1](lz12uxjy) \"university student\", [小學生 siu2 hok6 saang1](ax80qzd2) \"primary school pupil\"",
-      "exampleSentences": [
-        {
-          "id": "17bdj7py",
-          "corpus": "cantohok",
-          "line": "17bdj7py"
-        }
-      ]
+      "word": "pupil"
     },
     {
       "id": "v63qvr6n",
-      "word": "schoolchild",
-      "meaning": "person studying at a school or university",
-      "note": "counted with [個 go3](me4zcwcy). Related: [大學生 daai6 hok6 saang1](lz12uxjy) \"university student\", [小學生 siu2 hok6 saang1](ax80qzd2) \"primary school pupil\"",
-      "exampleSentences": []
+      "word": "schoolchild"
     }
   ],
   "traditional": "學生",
   "jyutping": "hok6 saang1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Related: [大學生 daai6 hok6 saang1](lz12uxjy) \"university student\", [小學生 siu2 hok6 saang1](ax80qzd2) \"primary school pupil\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "smps9zss",
+      "corpus": "tatoeba",
+      "line": "10645918"
+    },
+    {
+      "id": "2cmt4416",
+      "corpus": "tatoeba",
+      "line": "5761176"
+    },
+    {
+      "id": "gcjlf9u8",
+      "corpus": "tatoeba",
+      "line": "7986164"
+    },
+    {
+      "id": "jphc3c6g",
+      "corpus": "cantohok",
+      "line": "j1afet9l"
+    },
+    {
+      "id": "jwv8ts6g",
+      "corpus": "cantohok",
+      "line": "g4059kya"
+    },
+    {
+      "id": "z1t1rew7",
+      "corpus": "cantohok",
+      "line": "z1t1rew7"
+    },
+    {
+      "id": "xlbs9glq",
+      "corpus": "tatoeba",
+      "line": "408438"
+    },
+    {
+      "id": "uds6oeol",
+      "corpus": "cantohok",
+      "line": "3jcxh8b8"
+    },
+    {
+      "id": "17bdj7py",
+      "corpus": "cantohok",
+      "line": "17bdj7py"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "fcbp2d3e",
   "partOfSpeech": "noun",
+  "meaning": "fog or mist in the air",
   "english": [
     {
       "id": "mjjlyz9p",
-      "word": "fog",
-      "meaning": "fog or mist in the air",
-      "note": "for \"misty, very foggy\" weather see: [大霧 daai6 mou6](odx2srp2)",
-      "exampleSentences": [
-        {
-          "id": "fnwj67d1",
-          "corpus": "cantohok",
-          "line": "fnwj67d1"
-        },
-        {
-          "id": "uzl93521",
-          "corpus": "cantohok",
-          "line": "krvrj10p"
-        },
-        {
-          "id": "h10fhqlz",
-          "corpus": "cantohok",
-          "line": "llf1dk9s"
-        },
-        {
-          "id": "ggbggjlq",
-          "corpus": "cantohok",
-          "line": "w1vc9xoa"
-        }
-      ]
+      "word": "fog"
     },
     {
       "id": "ysixuznq",
-      "word": "mist",
-      "meaning": "fog or mist in the air",
-      "note": "for \"misty, very foggy\" weather see: [大霧 daai6 mou6](odx2srp2)",
-      "exampleSentences": [
-        {
-          "id": "ld0fyl9p",
-          "corpus": "cantohok",
-          "line": "ld0fyl9p"
-        },
-        {
-          "id": "otpf91y8",
-          "corpus": "cantohok",
-          "line": "5m15gnms"
-        }
-      ]
+      "word": "mist"
     }
   ],
   "traditional": "霧",
   "jyutping": "mou6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for \"misty, very foggy\" weather see: [大霧 daai6 mou6](odx2srp2)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fnwj67d1",
+      "corpus": "cantohok",
+      "line": "fnwj67d1"
+    },
+    {
+      "id": "uzl93521",
+      "corpus": "cantohok",
+      "line": "krvrj10p"
+    },
+    {
+      "id": "h10fhqlz",
+      "corpus": "cantohok",
+      "line": "llf1dk9s"
+    },
+    {
+      "id": "ggbggjlq",
+      "corpus": "cantohok",
+      "line": "w1vc9xoa"
+    },
+    {
+      "id": "ld0fyl9p",
+      "corpus": "cantohok",
+      "line": "ld0fyl9p"
+    },
+    {
+      "id": "otpf91y8",
+      "corpus": "cantohok",
+      "line": "5m15gnms"
+    }
+  ]
 }

@@ -1,89 +1,79 @@
 {
   "id": "ei6xwfnh",
   "partOfSpeech": "verb",
+  "meaning": "to frighten or startle",
   "english": [
     {
       "id": "mtyarln2",
-      "word": "alarm",
-      "meaning": "to frighten or startle",
-      "note": "spoken word. Also used when you are the one who gets a fright, not only when you scare someone else",
-      "exampleSentences": []
+      "word": "alarm"
     },
     {
       "id": "mgnu45h3",
-      "word": "frighten",
-      "meaning": "to frighten or startle",
-      "note": "spoken word. Also used when you are the one who gets a fright, not only when you scare someone else",
-      "exampleSentences": []
+      "word": "frighten"
     },
     {
       "id": "jl0k14so",
-      "word": "scare",
-      "meaning": "to frighten or startle",
-      "note": "spoken word. Also used when you are the one who gets a fright, not only when you scare someone else",
-      "exampleSentences": [
-        {
-          "id": "25m54f99",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800242"
-        },
-        {
-          "id": "a1h6fifu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865652"
-        },
-        {
-          "id": "pyqc7gk2",
-          "corpus": "cantohok",
-          "line": "pyqc7gk2"
-        },
-        {
-          "id": "1uspqxm9",
-          "corpus": "cantohok",
-          "line": "vqhknqgy"
-        },
-        {
-          "id": "zidige9j",
-          "corpus": "cantohok",
-          "line": "li97gzdi"
-        },
-        {
-          "id": "vdy3uwmr",
-          "corpus": "cantohok",
-          "line": "sh0a4use"
-        },
-        {
-          "id": "jtmmnde4",
-          "corpus": "cantohok",
-          "line": "kting8ww"
-        }
-      ]
+      "word": "scare"
     },
     {
       "id": "l0ap99s5",
-      "word": "startle",
-      "meaning": "to frighten or startle",
-      "note": "spoken word. Also used when you are the one who gets a fright, not only when you scare someone else",
-      "exampleSentences": [
-        {
-          "id": "v42vqie8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998791"
-        },
-        {
-          "id": "k5vcwm6x",
-          "corpus": "cantohok",
-          "line": "k5vcwm6x"
-        },
-        {
-          "id": "s0racpo0",
-          "corpus": "cantohok",
-          "line": "s7q7u04i"
-        }
-      ]
+      "word": "startle"
     }
   ],
   "traditional": "嚇親",
   "jyutping": "haak3 can1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "spoken word. Also used when you are the one who gets a fright, not only when you scare someone else",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "25m54f99",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800242"
+    },
+    {
+      "id": "a1h6fifu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865652"
+    },
+    {
+      "id": "pyqc7gk2",
+      "corpus": "cantohok",
+      "line": "pyqc7gk2"
+    },
+    {
+      "id": "1uspqxm9",
+      "corpus": "cantohok",
+      "line": "vqhknqgy"
+    },
+    {
+      "id": "zidige9j",
+      "corpus": "cantohok",
+      "line": "li97gzdi"
+    },
+    {
+      "id": "vdy3uwmr",
+      "corpus": "cantohok",
+      "line": "sh0a4use"
+    },
+    {
+      "id": "jtmmnde4",
+      "corpus": "cantohok",
+      "line": "kting8ww"
+    },
+    {
+      "id": "v42vqie8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998791"
+    },
+    {
+      "id": "k5vcwm6x",
+      "corpus": "cantohok",
+      "line": "k5vcwm6x"
+    },
+    {
+      "id": "s0racpo0",
+      "corpus": "cantohok",
+      "line": "s7q7u04i"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "b6dqtpgr",
   "partOfSpeech": "noun",
+  "meaning": "public transport",
   "english": [
     {
       "id": "ilaw184m",
-      "word": "public transport",
-      "meaning": "public transport",
-      "exampleSentences": [
-        {
-          "id": "jmy8zand",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896259"
-        },
-        {
-          "id": "7r9r1m20",
-          "corpus": "cantohok",
-          "line": "7r9r1m20"
-        },
-        {
-          "id": "uliwarc1",
-          "corpus": "cantohok",
-          "line": "uliwarc1"
-        }
-      ]
+      "word": "public transport"
     }
   ],
   "traditional": "公共交通",
   "jyutping": "gung1 gung6 gaau1 tung1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jmy8zand",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896259"
+    },
+    {
+      "id": "7r9r1m20",
+      "corpus": "cantohok",
+      "line": "7r9r1m20"
+    },
+    {
+      "id": "uliwarc1",
+      "corpus": "cantohok",
+      "line": "uliwarc1"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "l16k5rz5",
   "partOfSpeech": "verb",
+  "meaning": "to set off on a journey",
   "english": [
     {
       "id": "4ut9vxqi",
-      "word": "set off",
-      "meaning": "to set off on a journey",
-      "exampleSentences": [
-        {
-          "id": "02sr3vxr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40952208"
-        },
-        {
-          "id": "cyleri1b",
-          "corpus": "hkcancor",
-          "line": "c3884c79a79ec630"
-        }
-      ]
+      "word": "set off"
     }
   ],
   "traditional": "上路",
   "jyutping": "soeng5 lou6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "02sr3vxr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40952208"
+    },
+    {
+      "id": "cyleri1b",
+      "corpus": "hkcancor",
+      "line": "c3884c79a79ec630"
+    }
+  ]
 }

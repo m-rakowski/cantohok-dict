@@ -1,83 +1,75 @@
 {
   "id": "hy56c78d",
   "partOfSpeech": "verb",
+  "meaning": "form a picture in the mind",
   "english": [
     {
       "id": "d2ihpvdi",
-      "word": "imagine",
-      "meaning": "form a picture in the mind",
-      "note": "eg. [想像唔到 soeng2 zoeng6 m4 dou2](w9z2jg48) \"can't imagine, unimaginable\"",
-      "exampleSentences": [
-        {
-          "id": "3xpkg70a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40766016"
-        },
-        {
-          "id": "o77rtp9e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38933502"
-        },
-        {
-          "id": "lghybaf7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172550"
-        },
-        {
-          "id": "wahbonv0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39218542"
-        },
-        {
-          "id": "y2lcf3pb",
-          "corpus": "cantohok",
-          "line": "y2lcf3pb"
-        },
-        {
-          "id": "cqw1wmu0",
-          "corpus": "cantohok",
-          "line": "vlgxeesd"
-        },
-        {
-          "id": "yvqt2mhp",
-          "corpus": "cantohok",
-          "line": "v63iejgw"
-        },
-        {
-          "id": "cc0jzbzm",
-          "corpus": "hambaanglaang",
-          "line": "00235#0050"
-        }
-      ]
+      "word": "imagine"
     },
     {
       "id": "oyr8ok9b",
-      "word": "envisage",
-      "meaning": "form a picture in the mind",
-      "note": "eg. [想像唔到 soeng2 zoeng6 m4 dou2](w9z2jg48) \"can't imagine, unimaginable\"",
-      "exampleSentences": [
-        {
-          "id": "rteeqqu5",
-          "corpus": "cantohok",
-          "line": "rteeqqu5"
-        }
-      ]
+      "word": "envisage"
     },
     {
       "id": "5ao3jwf7",
-      "word": "picture",
-      "meaning": "form a picture in the mind",
-      "note": "eg. [想像唔到 soeng2 zoeng6 m4 dou2](w9z2jg48) \"can't imagine, unimaginable\"",
-      "exampleSentences": [
-        {
-          "id": "mhlpiwhb",
-          "corpus": "cantohok",
-          "line": "mhlpiwhb"
-        }
-      ]
+      "word": "picture"
     }
   ],
   "traditional": "想像",
   "jyutping": "soeng2 zoeng6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. [想像唔到 soeng2 zoeng6 m4 dou2](w9z2jg48) \"can't imagine, unimaginable\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3xpkg70a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40766016"
+    },
+    {
+      "id": "o77rtp9e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38933502"
+    },
+    {
+      "id": "lghybaf7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172550"
+    },
+    {
+      "id": "wahbonv0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39218542"
+    },
+    {
+      "id": "y2lcf3pb",
+      "corpus": "cantohok",
+      "line": "y2lcf3pb"
+    },
+    {
+      "id": "cqw1wmu0",
+      "corpus": "cantohok",
+      "line": "vlgxeesd"
+    },
+    {
+      "id": "yvqt2mhp",
+      "corpus": "cantohok",
+      "line": "v63iejgw"
+    },
+    {
+      "id": "cc0jzbzm",
+      "corpus": "hambaanglaang",
+      "line": "00235#0050"
+    },
+    {
+      "id": "rteeqqu5",
+      "corpus": "cantohok",
+      "line": "rteeqqu5"
+    },
+    {
+      "id": "mhlpiwhb",
+      "corpus": "cantohok",
+      "line": "mhlpiwhb"
+    }
+  ]
 }

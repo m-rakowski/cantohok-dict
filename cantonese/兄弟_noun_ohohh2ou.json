@@ -1,65 +1,54 @@
 {
   "id": "ohohh2ou",
   "partOfSpeech": "noun",
+  "meaning": "casual word for a male friend or man",
   "english": [
     {
       "id": "ovden7o4",
-      "word": "dude",
-      "meaning": "casual word for a male friend or man",
-      "note": "slang as a way of addressing a man, even a stranger. Also \"brother\" in the family sense",
-      "exampleSentences": [
-        {
-          "id": "cy8d9jnq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852405"
-        },
-        {
-          "id": "gtyl78jk",
-          "corpus": "cantohok",
-          "line": "gtyl78jk"
-        }
-      ]
+      "word": "dude"
     },
     {
       "id": "xwbfs6pa",
-      "word": "pal",
-      "meaning": "casual word for a male friend or man",
-      "note": "slang as a way of addressing a man, even a stranger. Also \"brother\" in the family sense",
-      "exampleSentences": [
-        {
-          "id": "k3lamsw2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39133024"
-        },
-        {
-          "id": "l24d9k73",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449334"
-        }
-      ]
+      "word": "pal"
     },
     {
       "id": "wlafcdjo",
-      "word": "bro",
-      "meaning": "casual word for a male friend or man",
-      "note": "slang as a way of addressing a man, even a stranger. Also \"brother\" in the family sense",
-      "exampleSentences": []
+      "word": "bro"
     },
     {
       "id": "r9rf06mg",
-      "word": "buddy",
-      "meaning": "casual word for a male friend or man",
-      "note": "slang as a way of addressing a man, even a stranger. Also \"brother\" in the family sense",
-      "exampleSentences": [
-        {
-          "id": "oanrf1sg",
-          "corpus": "cantohok",
-          "line": "oanrf1sg"
-        }
-      ]
+      "word": "buddy"
     }
   ],
   "traditional": "兄弟",
   "jyutping": "hing1 dai6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "slang as a way of addressing a man, even a stranger. Also \"brother\" in the family sense",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cy8d9jnq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852405"
+    },
+    {
+      "id": "gtyl78jk",
+      "corpus": "cantohok",
+      "line": "gtyl78jk"
+    },
+    {
+      "id": "k3lamsw2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39133024"
+    },
+    {
+      "id": "l24d9k73",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449334"
+    },
+    {
+      "id": "oanrf1sg",
+      "corpus": "cantohok",
+      "line": "oanrf1sg"
+    }
+  ]
 }

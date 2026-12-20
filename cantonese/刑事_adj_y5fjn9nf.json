@@ -1,32 +1,32 @@
 {
   "id": "y5fjn9nf",
   "partOfSpeech": "adj",
+  "meaning": "relating to criminal law",
   "english": [
     {
       "id": "m3ihbq7z",
-      "word": "criminal",
-      "meaning": "relating to criminal law",
-      "note": "formal legal word, goes before a noun. For a criminal (the person) see: [罪犯 zeoi6 faan6](y351bg7s)",
-      "exampleSentences": [
-        {
-          "id": "5wghld60",
-          "corpus": "hkcancor",
-          "line": "3596d23bd6140caf"
-        },
-        {
-          "id": "kyvc3far",
-          "corpus": "cantohok",
-          "line": "kyvc3far"
-        },
-        {
-          "id": "uu9ff729",
-          "corpus": "cantohok",
-          "line": "yirwrbq2"
-        }
-      ]
+      "word": "criminal"
     }
   ],
   "traditional": "刑事",
   "jyutping": "jing4 si6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "formal legal word, goes before a noun. For a criminal (the person) see: [罪犯 zeoi6 faan6](y351bg7s)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "5wghld60",
+      "corpus": "hkcancor",
+      "line": "3596d23bd6140caf"
+    },
+    {
+      "id": "kyvc3far",
+      "corpus": "cantohok",
+      "line": "kyvc3far"
+    },
+    {
+      "id": "uu9ff729",
+      "corpus": "cantohok",
+      "line": "yirwrbq2"
+    }
+  ]
 }

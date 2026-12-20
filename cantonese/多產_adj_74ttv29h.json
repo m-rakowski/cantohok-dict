@@ -1,36 +1,32 @@
 {
   "id": "74ttv29h",
   "partOfSpeech": "adj",
+  "meaning": "producing a lot of work, offspring or fruit",
   "english": [
     {
       "id": "gxq0kh33",
-      "word": "prolific",
-      "meaning": "producing a lot of work, offspring or fruit",
-      "note": "leans written and formal",
-      "exampleSentences": [
-        {
-          "id": "leoo17ka",
-          "corpus": "cantohok",
-          "line": "leoo17ka"
-        }
-      ]
+      "word": "prolific"
     },
     {
       "id": "250z2aqg",
-      "word": "productive",
-      "meaning": "producing a lot of work, offspring or fruit",
-      "register": "written",
-      "note": "leans written and formal",
-      "exampleSentences": [
-        {
-          "id": "87605287",
-          "corpus": "cantohok",
-          "line": "87605287"
-        }
-      ]
+      "word": "productive"
     }
   ],
   "traditional": "多產",
   "jyutping": "do1 caan2",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "leans written and formal",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "leoo17ka",
+      "corpus": "cantohok",
+      "line": "leoo17ka"
+    },
+    {
+      "id": "87605287",
+      "corpus": "cantohok",
+      "line": "87605287"
+    }
+  ]
 }

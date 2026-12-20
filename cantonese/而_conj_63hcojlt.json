@@ -1,43 +1,43 @@
 {
   "id": "63hcojlt",
   "partOfSpeech": "conj",
+  "meaning": "whereas, while on the other hand",
   "english": [
     {
       "id": "8w88ib9g",
-      "word": "whereas",
-      "meaning": "whereas, while on the other hand",
-      "register": "written",
-      "note": "rather formal. Starts the second half of a sentence, setting it against or beside the first",
-      "exampleSentences": [
-        {
-          "id": "mntvzjvw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40640265"
-        },
-        {
-          "id": "11ef6hfp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759808"
-        },
-        {
-          "id": "t0c8dzli",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945945"
-        },
-        {
-          "id": "1p4z069z",
-          "corpus": "cantohok",
-          "line": "1p4z069z"
-        },
-        {
-          "id": "ycqdaep0",
-          "corpus": "hambaanglaang",
-          "line": "00274#0005"
-        }
-      ]
+      "word": "whereas"
     }
   ],
   "traditional": "而",
   "jyutping": "ji4",
-  "cantonesePartOfSpeech": "conjunction"
+  "register": "written",
+  "note": "rather formal. Starts the second half of a sentence, setting it against or beside the first",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "mntvzjvw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40640265"
+    },
+    {
+      "id": "11ef6hfp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759808"
+    },
+    {
+      "id": "t0c8dzli",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945945"
+    },
+    {
+      "id": "1p4z069z",
+      "corpus": "cantohok",
+      "line": "1p4z069z"
+    },
+    {
+      "id": "ycqdaep0",
+      "corpus": "hambaanglaang",
+      "line": "00274#0005"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "dmcfdkwh",
   "partOfSpeech": "pron",
+  "meaning": "the same thing, likewise",
   "english": [
     {
       "id": "a1qb5re6",
-      "word": "same",
-      "meaning": "the same thing, likewise",
-      "note": "in everyday speech, [一樣 jat1 joeng6](7joftyff) is more usual",
-      "exampleSentences": [
-        {
-          "id": "xoinldv3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40967685"
-        },
-        {
-          "id": "2bu88gyx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529569"
-        },
-        {
-          "id": "isaxfr1y",
-          "corpus": "cantohok",
-          "line": "isaxfr1y"
-        }
-      ]
+      "word": "same"
     }
   ],
   "traditional": "同樣",
   "jyutping": "tung4 joeng6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "in everyday speech, [一樣 jat1 joeng6](7joftyff) is more usual",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "xoinldv3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40967685"
+    },
+    {
+      "id": "2bu88gyx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529569"
+    },
+    {
+      "id": "isaxfr1y",
+      "corpus": "cantohok",
+      "line": "isaxfr1y"
+    }
+  ]
 }

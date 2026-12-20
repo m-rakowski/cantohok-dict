@@ -1,55 +1,51 @@
 {
   "id": "b23mjkwv",
   "partOfSpeech": "noun",
+  "meaning": "category or type of people or things",
   "english": [
     {
       "id": "jy57gd28",
-      "word": "kind",
-      "meaning": "category or type of people or things",
-      "note": "often part of longer words: [種類 zung2 leoi6](5uk68rgg) \"variety, kind\", 類型 leoi6 jing4 \"type\". For everyday \"a kind of\", see: 種 zung2",
-      "exampleSentences": [
-        {
-          "id": "cqt0muh7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999229"
-        },
-        {
-          "id": "7arcc0k4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32333926"
-        },
-        {
-          "id": "v8obvdgh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949648"
-        },
-        {
-          "id": "1xds3n5q",
-          "corpus": "hkcancor",
-          "line": "58f4e3e51b90cb67"
-        },
-        {
-          "id": "47b2kz09",
-          "corpus": "cantohok",
-          "line": "47b2kz09"
-        }
-      ]
+      "word": "kind"
     },
     {
       "id": "prviz7u6",
-      "word": "class",
-      "meaning": "category or type of people or things",
-      "note": "often part of longer words: [種類 zung2 leoi6](5uk68rgg) \"variety, kind\", 類型 leoi6 jing4 \"type\". For everyday \"a kind of\", see: 種 zung2",
-      "exampleSentences": [
-        {
-          "id": "eqln7aj9",
-          "corpus": "cantohok",
-          "line": "eqln7aj9"
-        }
-      ]
+      "word": "class"
     }
   ],
   "traditional": "類",
   "jyutping": "leoi6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "often part of longer words: [種類 zung2 leoi6](5uk68rgg) \"variety, kind\", 類型 leoi6 jing4 \"type\". For everyday \"a kind of\", see: 種 zung2",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "cqt0muh7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999229"
+    },
+    {
+      "id": "7arcc0k4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32333926"
+    },
+    {
+      "id": "v8obvdgh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949648"
+    },
+    {
+      "id": "1xds3n5q",
+      "corpus": "hkcancor",
+      "line": "58f4e3e51b90cb67"
+    },
+    {
+      "id": "47b2kz09",
+      "corpus": "cantohok",
+      "line": "47b2kz09"
+    },
+    {
+      "id": "eqln7aj9",
+      "corpus": "cantohok",
+      "line": "eqln7aj9"
+    }
+  ]
 }

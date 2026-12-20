@@ -1,44 +1,36 @@
 {
   "id": "fm6p0uku",
   "partOfSpeech": "adj",
+  "meaning": "making you lose face",
   "english": [
     {
       "id": "db110tuq",
-      "word": "degrading",
-      "meaning": "making you lose face",
-      "note": "slang, for something embarrassing or disgraceful that makes you look bad in front of others",
-      "exampleSentences": [
-        {
-          "id": "ae4sut21",
-          "corpus": "cantohok",
-          "line": "ae4sut21"
-        }
-      ]
+      "word": "degrading"
     },
     {
       "id": "bl7588hr",
-      "word": "shameful",
-      "meaning": "making you lose face",
-      "register": "slang",
-      "note": "slang, for something embarrassing or disgraceful that makes you look bad in front of others",
-      "exampleSentences": [
-        {
-          "id": "02pfdv4i",
-          "corpus": "cantohok",
-          "line": "hh6mmovc"
-        }
-      ]
+      "word": "shameful"
     },
     {
       "id": "se14zu9w",
-      "word": "humiliating",
-      "meaning": "making you lose face",
-      "register": "slang",
-      "note": "slang, for something embarrassing or disgraceful that makes you look bad in front of others",
-      "exampleSentences": []
+      "word": "humiliating"
     }
   ],
   "traditional": "丟架",
   "jyutping": "diu1 gaa2",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, for something embarrassing or disgraceful that makes you look bad in front of others",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ae4sut21",
+      "corpus": "cantohok",
+      "line": "ae4sut21"
+    },
+    {
+      "id": "02pfdv4i",
+      "corpus": "cantohok",
+      "line": "hh6mmovc"
+    }
+  ]
 }

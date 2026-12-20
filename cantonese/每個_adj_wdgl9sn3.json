@@ -1,37 +1,37 @@
 {
   "id": "wdgl9sn3",
   "partOfSpeech": "adj",
+  "meaning": "each one, without exception",
   "english": [
     {
       "id": "b4yu18ec",
-      "word": "every",
-      "meaning": "each one, without exception",
-      "note": "often followed by 都 dou1 before the verb: 每個人都要食飯 mui5 go3 jan4 dou1 jiu3 sik6 faan6 \"everyone has to eat\". 個 is a classifier, so swap it to fit the noun: 每間學校 mui5 gaan1 hok6 haau6 \"every school\"",
-      "exampleSentences": [
-        {
-          "id": "5pffa4ju",
-          "corpus": "cantohok",
-          "line": "5pffa4ju"
-        },
-        {
-          "id": "ib5k8ret",
-          "corpus": "tatoeba",
-          "line": "6107277"
-        },
-        {
-          "id": "5q7dlmc2",
-          "corpus": "cantohok",
-          "line": "jssb9sfx"
-        },
-        {
-          "id": "nlm6xuy1",
-          "corpus": "cantohok",
-          "line": "f8gp8449"
-        }
-      ]
+      "word": "every"
     }
   ],
   "traditional": "每個",
   "jyutping": "mui5 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "often followed by 都 dou1 before the verb: 每個人都要食飯 mui5 go3 jan4 dou1 jiu3 sik6 faan6 \"everyone has to eat\". 個 is a classifier, so swap it to fit the noun: 每間學校 mui5 gaan1 hok6 haau6 \"every school\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "5pffa4ju",
+      "corpus": "cantohok",
+      "line": "5pffa4ju"
+    },
+    {
+      "id": "ib5k8ret",
+      "corpus": "tatoeba",
+      "line": "6107277"
+    },
+    {
+      "id": "5q7dlmc2",
+      "corpus": "cantohok",
+      "line": "jssb9sfx"
+    },
+    {
+      "id": "nlm6xuy1",
+      "corpus": "cantohok",
+      "line": "f8gp8449"
+    }
+  ]
 }

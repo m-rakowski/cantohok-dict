@@ -1,57 +1,57 @@
 {
   "id": "gryo0060",
   "partOfSpeech": "pron",
+  "meaning": "question word for choosing: which one",
   "english": [
     {
       "id": "6mzzer2s",
-      "word": "which",
-      "meaning": "question word for choosing: which one",
-      "note": "usually followed by a classifier: 你鍾意邊個 nei5 zung1 ji3 bin1 go3 \"which one do you like?\". For more than one, [邊啲 bin1 di1](einhjyv8). Careful: [邊個 bin1 go3](d1df5msm) also means \"who\"",
-      "exampleSentences": [
-        {
-          "id": "kmgc4u24",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31209261"
-        },
-        {
-          "id": "5dwict8w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38955929"
-        },
-        {
-          "id": "9zy0b63w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32386583"
-        },
-        {
-          "id": "nnoyz47q",
-          "corpus": "hkcancor",
-          "line": "f1910e0e7f234b84"
-        },
-        {
-          "id": "l3pl6v6m",
-          "corpus": "cantohok",
-          "line": "l3pl6v6m"
-        },
-        {
-          "id": "dw5ino2y",
-          "corpus": "cantohok",
-          "line": "mqmuh5tm"
-        },
-        {
-          "id": "tike65c1",
-          "corpus": "cantohok",
-          "line": "gvhxucz5"
-        },
-        {
-          "id": "96b55u0k",
-          "corpus": "hambaanglaang",
-          "line": "00155p#0015"
-        }
-      ]
+      "word": "which"
     }
   ],
   "traditional": "邊",
   "jyutping": "bin1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "usually followed by a classifier: 你鍾意邊個 nei5 zung1 ji3 bin1 go3 \"which one do you like?\". For more than one, [邊啲 bin1 di1](einhjyv8). Careful: [邊個 bin1 go3](d1df5msm) also means \"who\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "kmgc4u24",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31209261"
+    },
+    {
+      "id": "5dwict8w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38955929"
+    },
+    {
+      "id": "9zy0b63w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32386583"
+    },
+    {
+      "id": "nnoyz47q",
+      "corpus": "hkcancor",
+      "line": "f1910e0e7f234b84"
+    },
+    {
+      "id": "l3pl6v6m",
+      "corpus": "cantohok",
+      "line": "l3pl6v6m"
+    },
+    {
+      "id": "dw5ino2y",
+      "corpus": "cantohok",
+      "line": "mqmuh5tm"
+    },
+    {
+      "id": "tike65c1",
+      "corpus": "cantohok",
+      "line": "gvhxucz5"
+    },
+    {
+      "id": "96b55u0k",
+      "corpus": "hambaanglaang",
+      "line": "00155p#0015"
+    }
+  ]
 }

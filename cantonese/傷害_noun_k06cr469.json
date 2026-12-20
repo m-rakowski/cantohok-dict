@@ -1,47 +1,40 @@
 {
   "id": "k06cr469",
   "partOfSpeech": "noun",
+  "meaning": "harm or hurt done to someone, including emotional",
   "english": [
     {
       "id": "r4ocsw89",
-      "word": "harm",
-      "meaning": "harm or hurt done to someone, including emotional",
-      "note": "for physical damage to objects, use [損壞 syun2 waai6](rj9x0fe2)",
-      "exampleSentences": [
-        {
-          "id": "lzxshzwd",
-          "corpus": "cantohok",
-          "line": "qj52hhes"
-        },
-        {
-          "id": "6q0llr52",
-          "corpus": "cantohok",
-          "line": "6q0llr52"
-        }
-      ]
+      "word": "harm"
     },
     {
       "id": "rjdi3c2h",
-      "word": "damage",
-      "meaning": "harm or hurt done to someone, including emotional",
-      "note": "for physical damage to objects, use [損壞 syun2 waai6](rj9x0fe2)",
-      "exampleSentences": [
-        {
-          "id": "v3prm9nr",
-          "corpus": "cantohok",
-          "line": "v3prm9nr"
-        }
-      ]
+      "word": "damage"
     },
     {
       "id": "znl7c842",
-      "word": "mental harm",
-      "meaning": "harm or hurt done to someone, including emotional",
-      "note": "for physical damage to objects, use [損壞 syun2 waai6](rj9x0fe2)",
-      "exampleSentences": []
+      "word": "mental harm"
     }
   ],
   "traditional": "傷害",
   "jyutping": "soeng1 hoi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for physical damage to objects, use [損壞 syun2 waai6](rj9x0fe2)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lzxshzwd",
+      "corpus": "cantohok",
+      "line": "qj52hhes"
+    },
+    {
+      "id": "6q0llr52",
+      "corpus": "cantohok",
+      "line": "6q0llr52"
+    },
+    {
+      "id": "v3prm9nr",
+      "corpus": "cantohok",
+      "line": "v3prm9nr"
+    }
+  ]
 }

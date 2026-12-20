@@ -1,31 +1,31 @@
 {
   "id": "d0q4o3f4",
   "partOfSpeech": "verb",
+  "meaning": "state the meaning of",
   "english": [
     {
       "id": "0ed3vn0a",
-      "word": "define",
-      "meaning": "state the meaning of",
-      "exampleSentences": [
-        {
-          "id": "2tl8zuz0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529314"
-        },
-        {
-          "id": "pkd8d25y",
-          "corpus": "cantohok",
-          "line": "pkd8d25y"
-        },
-        {
-          "id": "jkqa86i3",
-          "corpus": "tatoeba",
-          "line": "5946671"
-        }
-      ]
+      "word": "define"
     }
   ],
   "traditional": "定義",
   "jyutping": "ding6 ji6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2tl8zuz0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529314"
+    },
+    {
+      "id": "pkd8d25y",
+      "corpus": "cantohok",
+      "line": "pkd8d25y"
+    },
+    {
+      "id": "jkqa86i3",
+      "corpus": "tatoeba",
+      "line": "5946671"
+    }
+  ]
 }

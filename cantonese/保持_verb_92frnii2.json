@@ -1,68 +1,60 @@
 {
   "id": "92frnii2",
   "partOfSpeech": "verb",
+  "meaning": "to keep or maintain a state",
   "english": [
     {
       "id": "j2np3iph",
-      "word": "preserve",
-      "meaning": "to keep or maintain a state",
-      "note": "for keeping something going or unchanged, eg. contact, quiet, order: 保持聯絡 bou2 ci4 lyun4 lok3 \"keep in touch\"",
-      "exampleSentences": [
-        {
-          "id": "jne1szl5",
-          "corpus": "cantohok",
-          "line": "jne1szl5"
-        }
-      ]
+      "word": "preserve"
     },
     {
       "id": "y1yrudyv",
-      "word": "maintain",
-      "meaning": "to keep or maintain a state",
-      "note": "for keeping something going or unchanged, eg. contact, quiet, order: 保持聯絡 bou2 ci4 lyun4 lok3 \"keep in touch\"",
-      "exampleSentences": [
-        {
-          "id": "1nottckr",
-          "corpus": "tatoeba",
-          "line": "426244"
-        },
-        {
-          "id": "zr7wy35t",
-          "corpus": "cantohok",
-          "line": "ynsm3hs4"
-        }
-      ]
+      "word": "maintain"
     },
     {
       "id": "5ky4ss64",
-      "word": "keep",
-      "meaning": "to keep or maintain a state",
-      "note": "for keeping something going or unchanged, eg. contact, quiet, order: 保持聯絡 bou2 ci4 lyun4 lok3 \"keep in touch\"",
-      "exampleSentences": [
-        {
-          "id": "t8lklhmk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209894"
-        },
-        {
-          "id": "jb71nt51",
-          "corpus": "cantohok",
-          "line": "mcw4snhd"
-        },
-        {
-          "id": "grc48yxn",
-          "corpus": "cantohok",
-          "line": "mksub9bw"
-        },
-        {
-          "id": "y2cfhexf",
-          "corpus": "cantohok",
-          "line": "jx0kobzt"
-        }
-      ]
+      "word": "keep"
     }
   ],
   "traditional": "保持",
   "jyutping": "bou2 ci4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for keeping something going or unchanged, eg. contact, quiet, order: 保持聯絡 bou2 ci4 lyun4 lok3 \"keep in touch\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jne1szl5",
+      "corpus": "cantohok",
+      "line": "jne1szl5"
+    },
+    {
+      "id": "1nottckr",
+      "corpus": "tatoeba",
+      "line": "426244"
+    },
+    {
+      "id": "zr7wy35t",
+      "corpus": "cantohok",
+      "line": "ynsm3hs4"
+    },
+    {
+      "id": "t8lklhmk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209894"
+    },
+    {
+      "id": "jb71nt51",
+      "corpus": "cantohok",
+      "line": "mcw4snhd"
+    },
+    {
+      "id": "grc48yxn",
+      "corpus": "cantohok",
+      "line": "mksub9bw"
+    },
+    {
+      "id": "y2cfhexf",
+      "corpus": "cantohok",
+      "line": "jx0kobzt"
+    }
+  ]
 }

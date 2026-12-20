@@ -1,40 +1,36 @@
 {
   "id": "y30u0krz",
   "partOfSpeech": "noun",
+  "meaning": "human warmth and friendliness",
   "english": [
     {
       "id": "tuivo8vq",
-      "word": "friendliness",
-      "meaning": "human warmth and friendliness",
-      "note": "the opposite is [冇人情味 mou5 jan4 cing4 mei6](a8k6qd01) \"cold, impersonal\"",
-      "exampleSentences": [
-        {
-          "id": "j0yge9qq",
-          "corpus": "cantohok",
-          "line": "j0yge9qq"
-        }
-      ]
+      "word": "friendliness"
     },
     {
       "id": "bvuc6tlu",
-      "word": "warmth",
-      "meaning": "human warmth and friendliness",
-      "note": "the opposite is [冇人情味 mou5 jan4 cing4 mei6](a8k6qd01) \"cold, impersonal\"",
-      "exampleSentences": [
-        {
-          "id": "b0uppoe7",
-          "corpus": "cantohok",
-          "line": "b0uppoe7"
-        },
-        {
-          "id": "cl17u678",
-          "corpus": "cantohok",
-          "line": "otx9agq0"
-        }
-      ]
+      "word": "warmth"
     }
   ],
   "traditional": "人情味",
   "jyutping": "jan4 cing4 mei6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the opposite is [冇人情味 mou5 jan4 cing4 mei6](a8k6qd01) \"cold, impersonal\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "j0yge9qq",
+      "corpus": "cantohok",
+      "line": "j0yge9qq"
+    },
+    {
+      "id": "b0uppoe7",
+      "corpus": "cantohok",
+      "line": "b0uppoe7"
+    },
+    {
+      "id": "cl17u678",
+      "corpus": "cantohok",
+      "line": "otx9agq0"
+    }
+  ]
 }

@@ -1,52 +1,45 @@
 {
   "id": "t9fm8hja",
   "partOfSpeech": "adj",
+  "meaning": "unkempt, messy and dirty",
   "english": [
     {
       "id": "iavgpy2v",
-      "word": "shabby",
-      "meaning": "unkempt, messy and dirty",
-      "note": "a slob is a [邋遢鬼 laat6 taat3 gwai2](1fdmdvct). [污糟邋遢 wu1 zou1 laat6 taat3](hgx7rulp) means \"filthy\"",
-      "exampleSentences": []
+      "word": "shabby"
     },
     {
       "id": "ox4nfqxv",
-      "word": "untidy",
-      "meaning": "unkempt, messy and dirty",
-      "note": "a slob is a [邋遢鬼 laat6 taat3 gwai2](1fdmdvct). [污糟邋遢 wu1 zou1 laat6 taat3](hgx7rulp) means \"filthy\"",
-      "exampleSentences": [
-        {
-          "id": "wlay453d",
-          "corpus": "cantohok",
-          "line": "wlay453d"
-        }
-      ]
+      "word": "untidy"
     },
     {
       "id": "u9neisgj",
-      "word": "messy",
-      "meaning": "unkempt, messy and dirty",
-      "note": "a slob is a [邋遢鬼 laat6 taat3 gwai2](1fdmdvct). [污糟邋遢 wu1 zou1 laat6 taat3](hgx7rulp) means \"filthy\"",
-      "exampleSentences": [
-        {
-          "id": "3yjdvba5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759654"
-        },
-        {
-          "id": "xw4pjvz5",
-          "corpus": "cantohok",
-          "line": "xw4pjvz5"
-        },
-        {
-          "id": "y7xko75j",
-          "corpus": "cantohok",
-          "line": "y7xko75j"
-        }
-      ]
+      "word": "messy"
     }
   ],
   "traditional": "邋遢",
   "jyutping": "laat6 taat3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a slob is a [邋遢鬼 laat6 taat3 gwai2](1fdmdvct). [污糟邋遢 wu1 zou1 laat6 taat3](hgx7rulp) means \"filthy\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "wlay453d",
+      "corpus": "cantohok",
+      "line": "wlay453d"
+    },
+    {
+      "id": "3yjdvba5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759654"
+    },
+    {
+      "id": "xw4pjvz5",
+      "corpus": "cantohok",
+      "line": "xw4pjvz5"
+    },
+    {
+      "id": "y7xko75j",
+      "corpus": "cantohok",
+      "line": "y7xko75j"
+    }
+  ]
 }

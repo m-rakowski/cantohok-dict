@@ -1,28 +1,28 @@
 {
   "id": "61zil03z",
   "partOfSpeech": "adj",
+  "meaning": "relating to motion",
   "english": [
     {
       "id": "iklz4bjr",
-      "word": "kinetic",
-      "meaning": "relating to motion",
-      "register": "written",
-      "note": "written and technical, eg. in art or science",
-      "exampleSentences": [
-        {
-          "id": "hel9kll5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39246119"
-        },
-        {
-          "id": "fmgbavel",
-          "corpus": "cantohok",
-          "line": "fmgbavel"
-        }
-      ]
+      "word": "kinetic"
     }
   ],
   "traditional": "動態",
   "jyutping": "dung6 taai3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "written and technical, eg. in art or science",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "hel9kll5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39246119"
+    },
+    {
+      "id": "fmgbavel",
+      "corpus": "cantohok",
+      "line": "fmgbavel"
+    }
+  ]
 }

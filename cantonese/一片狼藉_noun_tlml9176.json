@@ -1,36 +1,32 @@
 {
   "id": "tlml9176",
   "partOfSpeech": "noun",
+  "meaning": "a scene of ruin and mess",
   "english": [
     {
       "id": "jrz7uidr",
-      "word": "destruction",
-      "meaning": "a scene of ruin and mess",
-      "note": "set phrase for how a place looks afterwards, not the act of destroying it. Rather formal",
-      "exampleSentences": [
-        {
-          "id": "b6hqqjaf",
-          "corpus": "cantohok",
-          "line": "b6hqqjaf"
-        }
-      ]
+      "word": "destruction"
     },
     {
       "id": "s334jwl3",
-      "word": "shambles",
-      "meaning": "a scene of ruin and mess",
-      "register": "written",
-      "note": "set phrase for how a place looks afterwards, not the act of destroying it. Rather formal",
-      "exampleSentences": [
-        {
-          "id": "g1ml3ipk",
-          "corpus": "cantohok",
-          "line": "g1ml3ipk"
-        }
-      ]
+      "word": "shambles"
     }
   ],
   "traditional": "一片狼藉",
   "jyutping": "jat1 pin3 long4 zik6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "set phrase for how a place looks afterwards, not the act of destroying it. Rather formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "b6hqqjaf",
+      "corpus": "cantohok",
+      "line": "b6hqqjaf"
+    },
+    {
+      "id": "g1ml3ipk",
+      "corpus": "cantohok",
+      "line": "g1ml3ipk"
+    }
+  ]
 }

@@ -1,71 +1,65 @@
 {
   "id": "gshg9iue",
   "partOfSpeech": "prep",
+  "meaning": "on top of or above something",
   "english": [
     {
       "id": "yh51hn2d",
-      "word": "upon",
-      "meaning": "on top of or above something",
-      "note": "the thing goes in the middle: 喺張枱上面 hai2 zoeng1 toi2 soeng6 min6 \"on the table\"",
-      "exampleSentences": []
+      "word": "upon"
     },
     {
       "id": "0tu9656a",
-      "word": "over",
-      "meaning": "on top of or above something",
-      "note": "the thing goes in the middle: 喺張枱上面 hai2 zoeng1 toi2 soeng6 min6 \"on the table\"",
-      "exampleSentences": []
+      "word": "over"
     },
     {
       "id": "stu7f5sm",
-      "word": "on",
-      "meaning": "on top of or above something",
-      "note": "the thing goes in the middle: 喺張枱上面 hai2 zoeng1 toi2 soeng6 min6 \"on the table\"",
-      "exampleSentences": [
-        {
-          "id": "pvgwf3i7",
-          "corpus": "tatoeba",
-          "line": "3364554"
-        },
-        {
-          "id": "5yx0ce0m",
-          "corpus": "cantohok",
-          "line": "5yx0ce0m"
-        },
-        {
-          "id": "pvns3wu2",
-          "corpus": "cantohok",
-          "line": "0sai8p9m"
-        },
-        {
-          "id": "fhs1dzgl",
-          "corpus": "cantohok",
-          "line": "26w0akzj"
-        },
-        {
-          "id": "i6poqomr",
-          "corpus": "cantohok",
-          "line": "edzwariu"
-        },
-        {
-          "id": "5lcvpvqh",
-          "corpus": "cantohok",
-          "line": "yc65vii3"
-        },
-        {
-          "id": "yafdyuw1",
-          "corpus": "hambaanglaang",
-          "line": "00276p#0010"
-        },
-        {
-          "id": "m5ggv5wh",
-          "corpus": "tatoeba",
-          "line": "7066687"
-        }
-      ]
+      "word": "on"
     }
   ],
   "traditional": "喺…上面",
   "jyutping": "hai2 … soeng6 min6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing goes in the middle: 喺張枱上面 hai2 zoeng1 toi2 soeng6 min6 \"on the table\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "pvgwf3i7",
+      "corpus": "tatoeba",
+      "line": "3364554"
+    },
+    {
+      "id": "5yx0ce0m",
+      "corpus": "cantohok",
+      "line": "5yx0ce0m"
+    },
+    {
+      "id": "pvns3wu2",
+      "corpus": "cantohok",
+      "line": "0sai8p9m"
+    },
+    {
+      "id": "fhs1dzgl",
+      "corpus": "cantohok",
+      "line": "26w0akzj"
+    },
+    {
+      "id": "i6poqomr",
+      "corpus": "cantohok",
+      "line": "edzwariu"
+    },
+    {
+      "id": "5lcvpvqh",
+      "corpus": "cantohok",
+      "line": "yc65vii3"
+    },
+    {
+      "id": "yafdyuw1",
+      "corpus": "hambaanglaang",
+      "line": "00276p#0010"
+    },
+    {
+      "id": "m5ggv5wh",
+      "corpus": "tatoeba",
+      "line": "7066687"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "yiwd6fyr",
   "partOfSpeech": "noun",
+  "meaning": "eight o'clock",
   "english": [
     {
       "id": "dnih44kd",
-      "word": "eight o'clock",
-      "meaning": "eight o'clock",
-      "note": "the time goes before the verb: 我八點鐘起身 ngo5 baat3 dim2 zung1 hei2 san1 \"I get up at eight\". In speech 鐘 is often dropped: 八點 baat3 dim2",
-      "exampleSentences": [
-        {
-          "id": "pqjluwo5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40799851"
-        },
-        {
-          "id": "mg0pk1mf",
-          "corpus": "cantohok",
-          "line": "zd4w5hj3"
-        },
-        {
-          "id": "xnixtb12",
-          "corpus": "tatoeba",
-          "line": "1187979"
-        }
-      ]
+      "word": "eight o'clock"
     }
   ],
   "traditional": "八點鐘",
   "jyutping": "baat3 dim2 zung1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "the time goes before the verb: 我八點鐘起身 ngo5 baat3 dim2 zung1 hei2 san1 \"I get up at eight\". In speech 鐘 is often dropped: 八點 baat3 dim2",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "pqjluwo5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40799851"
+    },
+    {
+      "id": "mg0pk1mf",
+      "corpus": "cantohok",
+      "line": "zd4w5hj3"
+    },
+    {
+      "id": "xnixtb12",
+      "corpus": "tatoeba",
+      "line": "1187979"
+    }
+  ]
 }

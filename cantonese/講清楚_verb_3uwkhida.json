@@ -1,68 +1,60 @@
 {
   "id": "3uwkhida",
   "partOfSpeech": "verb",
+  "meaning": "to explain or say something clearly",
   "english": [
     {
       "id": "c9wik45y",
-      "word": "clarify",
-      "meaning": "to explain or say something clearly",
-      "note": "add 啲 to ask for more clarity: 講清楚啲 gong2 cing1 co2 di1 \"say it clearly\"",
-      "exampleSentences": [
-        {
-          "id": "he2t0bfj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800311"
-        },
-        {
-          "id": "26ovmzov",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38970383"
-        },
-        {
-          "id": "5qk3jf3u",
-          "corpus": "cantohok",
-          "line": "5qk3jf3u"
-        },
-        {
-          "id": "v0acz10v",
-          "corpus": "cantohok",
-          "line": "1s22oney"
-        }
-      ]
+      "word": "clarify"
     },
     {
       "id": "1gq90zec",
-      "word": "explain",
-      "meaning": "to explain or say something clearly",
-      "note": "add 啲 to ask for more clarity: 講清楚啲 gong2 cing1 co2 di1 \"say it clearly\"",
-      "exampleSentences": [
-        {
-          "id": "ymw7mre8",
-          "corpus": "cantohok",
-          "line": "ymw7mre8"
-        },
-        {
-          "id": "wt2pt29y",
-          "corpus": "cantohok",
-          "line": "rsda3qrw"
-        }
-      ]
+      "word": "explain"
     },
     {
       "id": "7z6svqgj",
-      "word": "articulate",
-      "meaning": "to explain or say something clearly",
-      "note": "add 啲 to ask for more clarity: 講清楚啲 gong2 cing1 co2 di1 \"say it clearly\"",
-      "exampleSentences": [
-        {
-          "id": "gmw6n46p",
-          "corpus": "tatoeba",
-          "line": "6109484"
-        }
-      ]
+      "word": "articulate"
     }
   ],
   "traditional": "講清楚",
   "jyutping": "gong2 cing1 co2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "add 啲 to ask for more clarity: 講清楚啲 gong2 cing1 co2 di1 \"say it clearly\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "he2t0bfj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800311"
+    },
+    {
+      "id": "26ovmzov",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38970383"
+    },
+    {
+      "id": "5qk3jf3u",
+      "corpus": "cantohok",
+      "line": "5qk3jf3u"
+    },
+    {
+      "id": "v0acz10v",
+      "corpus": "cantohok",
+      "line": "1s22oney"
+    },
+    {
+      "id": "ymw7mre8",
+      "corpus": "cantohok",
+      "line": "ymw7mre8"
+    },
+    {
+      "id": "wt2pt29y",
+      "corpus": "cantohok",
+      "line": "rsda3qrw"
+    },
+    {
+      "id": "gmw6n46p",
+      "corpus": "tatoeba",
+      "line": "6109484"
+    }
+  ]
 }

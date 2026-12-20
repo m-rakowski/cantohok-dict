@@ -1,82 +1,75 @@
 {
   "id": "pkffhfg8",
   "partOfSpeech": "verb",
+  "meaning": "cause or stir up (a reaction or feeling)",
   "english": [
     {
       "id": "svrmnpf4",
-      "word": "cause",
-      "meaning": "cause or stir up (a reaction or feeling)",
-      "note": "what gets caused goes right after it, as in [引起注意 jan5 hei2 zyu3 ji3](kvvqm9nm) \"attract attention\" and [引起興趣 jan5 hei2 hing3 ceoi3](d8h7bagp) \"arouse interest\".",
-      "exampleSentences": [
-        {
-          "id": "q71gbw7x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40964831"
-        },
-        {
-          "id": "m6yr4958",
-          "corpus": "cantohok",
-          "line": "m6yr4958"
-        },
-        {
-          "id": "g9kbw4ai",
-          "corpus": "cantohok",
-          "line": "92ngy1zl"
-        },
-        {
-          "id": "x79aulqo",
-          "corpus": "cantohok",
-          "line": "jp88gucy"
-        },
-        {
-          "id": "p3wgix66",
-          "corpus": "cantohok",
-          "line": "p3wgix66"
-        },
-        {
-          "id": "ufnteue5",
-          "corpus": "cantohok",
-          "line": "gc3rugd8"
-        },
-        {
-          "id": "9i9k83l3",
-          "corpus": "cantohok",
-          "line": "dvzpuwzt"
-        },
-        {
-          "id": "fax5o8y1",
-          "corpus": "cantohok",
-          "line": "pnbpt3xa"
-        },
-        {
-          "id": "m32uxwoe",
-          "corpus": "cantohok",
-          "line": "06v86e3b"
-        }
-      ]
+      "word": "cause"
     },
     {
       "id": "fzk61zt4",
-      "word": "arouse",
-      "meaning": "cause or stir up (a reaction or feeling)",
-      "note": "what gets caused goes right after it, as in [引起注意 jan5 hei2 zyu3 ji3](kvvqm9nm) \"attract attention\" and [引起興趣 jan5 hei2 hing3 ceoi3](d8h7bagp) \"arouse interest\".",
-      "exampleSentences": [
-        {
-          "id": "z1kx50x0",
-          "corpus": "cantohok",
-          "line": "2awm9xid"
-        }
-      ]
+      "word": "arouse"
     },
     {
       "id": "p0auwex4",
-      "word": "generate",
-      "meaning": "cause or stir up (a reaction or feeling)",
-      "note": "what gets caused goes right after it, as in [引起注意 jan5 hei2 zyu3 ji3](kvvqm9nm) \"attract attention\" and [引起興趣 jan5 hei2 hing3 ceoi3](d8h7bagp) \"arouse interest\".",
-      "exampleSentences": []
+      "word": "generate"
     }
   ],
   "traditional": "引起",
   "jyutping": "jan5 hei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what gets caused goes right after it, as in [引起注意 jan5 hei2 zyu3 ji3](kvvqm9nm) \"attract attention\" and [引起興趣 jan5 hei2 hing3 ceoi3](d8h7bagp) \"arouse interest\".",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "q71gbw7x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40964831"
+    },
+    {
+      "id": "m6yr4958",
+      "corpus": "cantohok",
+      "line": "m6yr4958"
+    },
+    {
+      "id": "g9kbw4ai",
+      "corpus": "cantohok",
+      "line": "92ngy1zl"
+    },
+    {
+      "id": "x79aulqo",
+      "corpus": "cantohok",
+      "line": "jp88gucy"
+    },
+    {
+      "id": "p3wgix66",
+      "corpus": "cantohok",
+      "line": "p3wgix66"
+    },
+    {
+      "id": "ufnteue5",
+      "corpus": "cantohok",
+      "line": "gc3rugd8"
+    },
+    {
+      "id": "9i9k83l3",
+      "corpus": "cantohok",
+      "line": "dvzpuwzt"
+    },
+    {
+      "id": "fax5o8y1",
+      "corpus": "cantohok",
+      "line": "pnbpt3xa"
+    },
+    {
+      "id": "m32uxwoe",
+      "corpus": "cantohok",
+      "line": "06v86e3b"
+    },
+    {
+      "id": "z1kx50x0",
+      "corpus": "cantohok",
+      "line": "2awm9xid"
+    }
+  ]
 }

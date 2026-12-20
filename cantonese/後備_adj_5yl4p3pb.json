@@ -1,36 +1,36 @@
 {
   "id": "5yl4p3pb",
   "partOfSpeech": "adj",
+  "meaning": "kept as a backup",
   "english": [
     {
       "id": "si4z58sc",
-      "word": "spare",
-      "meaning": "kept as a backup",
-      "exampleSentences": [
-        {
-          "id": "yc645qie",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949727"
-        },
-        {
-          "id": "twfwtb04",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957712"
-        },
-        {
-          "id": "igxjlw8d",
-          "corpus": "cantohok",
-          "line": "igxjlw8d"
-        },
-        {
-          "id": "x036vvzu",
-          "corpus": "cantohok",
-          "line": "9sevs305"
-        }
-      ]
+      "word": "spare"
     }
   ],
   "traditional": "後備",
   "jyutping": "hau6 bei6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "yc645qie",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949727"
+    },
+    {
+      "id": "twfwtb04",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957712"
+    },
+    {
+      "id": "igxjlw8d",
+      "corpus": "cantohok",
+      "line": "igxjlw8d"
+    },
+    {
+      "id": "x036vvzu",
+      "corpus": "cantohok",
+      "line": "9sevs305"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "srw8hvht",
   "partOfSpeech": "name",
+  "meaning": "Lantau Island",
   "english": [
     {
       "id": "5mp615f6",
-      "word": "Lantau Island",
-      "meaning": "Lantau Island",
-      "exampleSentences": [
-        {
-          "id": "6b98lsdv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807470"
-        },
-        {
-          "id": "s1ac820m",
-          "corpus": "cantohok",
-          "line": "s1ac820m"
-        },
-        {
-          "id": "c8cjlxjt",
-          "corpus": "cantohok",
-          "line": "hvuxm9ld"
-        }
-      ]
+      "word": "Lantau Island"
     }
   ],
   "traditional": "大嶼山",
   "jyutping": "daai6 jyu4 saan1",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "6b98lsdv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807470"
+    },
+    {
+      "id": "s1ac820m",
+      "corpus": "cantohok",
+      "line": "s1ac820m"
+    },
+    {
+      "id": "c8cjlxjt",
+      "corpus": "cantohok",
+      "line": "hvuxm9ld"
+    }
+  ]
 }

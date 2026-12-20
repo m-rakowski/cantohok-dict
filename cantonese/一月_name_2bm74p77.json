@@ -1,32 +1,32 @@
 {
   "id": "2bm74p77",
   "partOfSpeech": "name",
+  "meaning": "first month of the year",
   "english": [
     {
       "id": "rvsujrpg",
-      "word": "January",
-      "meaning": "first month of the year",
-      "note": "Careful: \"one month\" needs 個 go3: 一個月 jat1 go3 jyut6. Without it, 一月 jat1 jyut6 is January",
-      "exampleSentences": [
-        {
-          "id": "hf15ajud",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960570"
-        },
-        {
-          "id": "ad9xh5rv",
-          "corpus": "hkcancor",
-          "line": "57a4d5f523c70262"
-        },
-        {
-          "id": "0n6k0vtx",
-          "corpus": "cantohok",
-          "line": "0n6k0vtx"
-        }
-      ]
+      "word": "January"
     }
   ],
   "traditional": "一月",
   "jyutping": "jat1 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "Careful: \"one month\" needs 個 go3: 一個月 jat1 go3 jyut6. Without it, 一月 jat1 jyut6 is January",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "hf15ajud",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960570"
+    },
+    {
+      "id": "ad9xh5rv",
+      "corpus": "hkcancor",
+      "line": "57a4d5f523c70262"
+    },
+    {
+      "id": "0n6k0vtx",
+      "corpus": "cantohok",
+      "line": "0n6k0vtx"
+    }
+  ]
 }

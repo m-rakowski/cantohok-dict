@@ -1,31 +1,31 @@
 {
   "id": "spmtloqf",
   "partOfSpeech": "verb",
+  "meaning": "seep or soak through",
   "english": [
     {
       "id": "f90da2ee",
-      "word": "permeate",
-      "meaning": "seep or soak through",
-      "exampleSentences": [
-        {
-          "id": "f84ffovz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39147751"
-        },
-        {
-          "id": "4wwo249a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40708631"
-        },
-        {
-          "id": "0zd1vnpr",
-          "corpus": "cantohok",
-          "line": "0zd1vnpr"
-        }
-      ]
+      "word": "permeate"
     }
   ],
   "traditional": "滲透",
   "jyutping": "sam3 tau3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "f84ffovz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39147751"
+    },
+    {
+      "id": "4wwo249a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40708631"
+    },
+    {
+      "id": "0zd1vnpr",
+      "corpus": "cantohok",
+      "line": "0zd1vnpr"
+    }
+  ]
 }

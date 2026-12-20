@@ -1,28 +1,28 @@
 {
   "id": "5zi2lxb6",
   "partOfSpeech": "noun",
+  "meaning": "rice plant growing as a crop",
   "english": [
     {
       "id": "fwhn3p1r",
-      "word": "rice plant",
-      "meaning": "rice plant growing as a crop",
-      "register": "written",
-      "note": "marked as a written word. The uncooked grain is 米 mai5 and cooked rice is 飯 faan6",
-      "exampleSentences": [
-        {
-          "id": "wialpivr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180306"
-        },
-        {
-          "id": "e2ed3rrn",
-          "corpus": "cantohok",
-          "line": "e2ed3rrn"
-        }
-      ]
+      "word": "rice plant"
     }
   ],
   "traditional": "禾",
   "jyutping": "wo4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "marked as a written word. The uncooked grain is 米 mai5 and cooked rice is 飯 faan6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wialpivr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180306"
+    },
+    {
+      "id": "e2ed3rrn",
+      "corpus": "cantohok",
+      "line": "e2ed3rrn"
+    }
+  ]
 }

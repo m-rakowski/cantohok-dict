@@ -1,26 +1,26 @@
 {
   "id": "ycjiciwy",
   "partOfSpeech": "adj",
+  "meaning": "relating to myths",
   "english": [
     {
       "id": "6cny89us",
-      "word": "mythological",
-      "meaning": "relating to myths",
-      "exampleSentences": [
-        {
-          "id": "e0oxx5yp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38921631"
-        },
-        {
-          "id": "drkwmymc",
-          "corpus": "cantohok",
-          "line": "drkwmymc"
-        }
-      ]
+      "word": "mythological"
     }
   ],
   "traditional": "神話",
   "jyutping": "san4 waa2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "e0oxx5yp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38921631"
+    },
+    {
+      "id": "drkwmymc",
+      "corpus": "cantohok",
+      "line": "drkwmymc"
+    }
+  ]
 }

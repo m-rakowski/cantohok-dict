@@ -1,33 +1,30 @@
 {
   "id": "8oe9vx42",
   "partOfSpeech": "noun",
+  "meaning": "cube-shaped or block-shaped piece",
   "english": [
     {
       "id": "3h2za4oi",
-      "word": "cube",
-      "meaning": "cube-shaped or block-shaped piece",
-      "exampleSentences": [
-        {
-          "id": "m0j3akev",
-          "corpus": "cantohok",
-          "line": "m0j3akev"
-        }
-      ]
+      "word": "cube"
     },
     {
       "id": "uuaajgdj",
-      "word": "block",
-      "meaning": "cube-shaped or block-shaped piece",
-      "exampleSentences": [
-        {
-          "id": "bxsbkpdv",
-          "corpus": "cantohok",
-          "line": "bxsbkpdv"
-        }
-      ]
+      "word": "block"
     }
   ],
   "traditional": "方塊",
   "jyutping": "fong1 faai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "m0j3akev",
+      "corpus": "cantohok",
+      "line": "m0j3akev"
+    },
+    {
+      "id": "bxsbkpdv",
+      "corpus": "cantohok",
+      "line": "bxsbkpdv"
+    }
+  ]
 }

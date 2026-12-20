@@ -1,37 +1,37 @@
 {
   "id": "uej0s4hi",
   "partOfSpeech": "noun",
+  "meaning": "seven o'clock",
   "english": [
     {
       "id": "i1fedfv0",
-      "word": "seven o'clock",
-      "meaning": "seven o'clock",
-      "note": "鐘 zung1 is often dropped: [七點 cat1 dim2](rxhjkecw). The time goes before the verb: 我七點返工 ngo5 cat1 dim2 faan1 gung1 \"I start work at seven\"",
-      "exampleSentences": [
-        {
-          "id": "z21s5msp",
-          "corpus": "hkcancor",
-          "line": "ecbf5081d0e28ba5"
-        },
-        {
-          "id": "d7zjd7eg",
-          "corpus": "hkcancor",
-          "line": "314f528a689ed8b9"
-        },
-        {
-          "id": "947lal9e",
-          "corpus": "cantohok",
-          "line": "u4zxh0rw"
-        },
-        {
-          "id": "hpcg65n5",
-          "corpus": "tatoeba",
-          "line": "6539230"
-        }
-      ]
+      "word": "seven o'clock"
     }
   ],
   "traditional": "七點鐘",
   "jyutping": "cat1 dim2 zung1",
-  "cantonesePartOfSpeech": "time word"
+  "note": "鐘 zung1 is often dropped: [七點 cat1 dim2](rxhjkecw). The time goes before the verb: 我七點返工 ngo5 cat1 dim2 faan1 gung1 \"I start work at seven\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "z21s5msp",
+      "corpus": "hkcancor",
+      "line": "ecbf5081d0e28ba5"
+    },
+    {
+      "id": "d7zjd7eg",
+      "corpus": "hkcancor",
+      "line": "314f528a689ed8b9"
+    },
+    {
+      "id": "947lal9e",
+      "corpus": "cantohok",
+      "line": "u4zxh0rw"
+    },
+    {
+      "id": "hpcg65n5",
+      "corpus": "tatoeba",
+      "line": "6539230"
+    }
+  ]
 }

@@ -1,36 +1,32 @@
 {
   "id": "4wcuytzh",
   "partOfSpeech": "adj",
+  "meaning": "needing action right away",
   "english": [
     {
       "id": "tmdgs5y8",
-      "word": "urgent",
-      "meaning": "needing action right away",
-      "note": "rather formal, eg. for a pressing need or problem. In everyday speech, usually 急 gap1",
-      "exampleSentences": [
-        {
-          "id": "4ez1hl4f",
-          "corpus": "cantohok",
-          "line": "4ez1hl4f"
-        }
-      ]
+      "word": "urgent"
     },
     {
       "id": "bx67vzyp",
-      "word": "pressing",
-      "meaning": "needing action right away",
-      "register": "written",
-      "note": "rather formal, eg. for a pressing need or problem. In everyday speech, usually 急 gap1",
-      "exampleSentences": [
-        {
-          "id": "l03zcxdo",
-          "corpus": "cantohok",
-          "line": "l03zcxdo"
-        }
-      ]
+      "word": "pressing"
     }
   ],
   "traditional": "迫切",
   "jyutping": "bik1 cit3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "rather formal, eg. for a pressing need or problem. In everyday speech, usually 急 gap1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "4ez1hl4f",
+      "corpus": "cantohok",
+      "line": "4ez1hl4f"
+    },
+    {
+      "id": "l03zcxdo",
+      "corpus": "cantohok",
+      "line": "l03zcxdo"
+    }
+  ]
 }

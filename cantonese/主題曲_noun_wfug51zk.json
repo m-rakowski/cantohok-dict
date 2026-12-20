@@ -1,31 +1,31 @@
 {
   "id": "wfug51zk",
   "partOfSpeech": "noun",
+  "meaning": "theme song of a show or film",
   "english": [
     {
       "id": "842dl8xz",
-      "word": "theme song",
-      "meaning": "theme song of a show or film",
-      "exampleSentences": [
-        {
-          "id": "52wkws5z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39478088"
-        },
-        {
-          "id": "75mtpdzd",
-          "corpus": "hkcancor",
-          "line": "503b37d89786ac83"
-        },
-        {
-          "id": "tuumjmji",
-          "corpus": "cantohok",
-          "line": "tuumjmji"
-        }
-      ]
+      "word": "theme song"
     }
   ],
   "traditional": "主題曲",
   "jyutping": "zyu2 tai4 kuk1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "52wkws5z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39478088"
+    },
+    {
+      "id": "75mtpdzd",
+      "corpus": "hkcancor",
+      "line": "503b37d89786ac83"
+    },
+    {
+      "id": "tuumjmji",
+      "corpus": "cantohok",
+      "line": "tuumjmji"
+    }
+  ]
 }

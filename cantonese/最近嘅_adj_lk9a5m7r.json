@@ -1,32 +1,32 @@
 {
   "id": "lk9a5m7r",
   "partOfSpeech": "adj",
+  "meaning": "from a short time ago",
   "english": [
     {
       "id": "sbis5p28",
-      "word": "recent",
-      "meaning": "from a short time ago",
-      "note": "goes before the noun. Careful: the same characters read zeoi3 kan5 ge3 mean \"nearest\": 最近嘅舖頭喺邊度 zeoi3 kan5 ge3 pou3 tau2 hai2 bin1 dou6 \"where's the nearest shop?\"",
-      "exampleSentences": [
-        {
-          "id": "zkou2c3t",
-          "corpus": "cantohok",
-          "line": "zkou2c3t"
-        },
-        {
-          "id": "4fd3vala",
-          "corpus": "cantohok",
-          "line": "1rfy8ja9"
-        },
-        {
-          "id": "948963ed",
-          "corpus": "tatoeba",
-          "line": "5734937"
-        }
-      ]
+      "word": "recent"
     }
   ],
   "traditional": "最近嘅",
   "jyutping": "zeoi3 gan6 ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the noun. Careful: the same characters read zeoi3 kan5 ge3 mean \"nearest\": 最近嘅舖頭喺邊度 zeoi3 kan5 ge3 pou3 tau2 hai2 bin1 dou6 \"where's the nearest shop?\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "zkou2c3t",
+      "corpus": "cantohok",
+      "line": "zkou2c3t"
+    },
+    {
+      "id": "4fd3vala",
+      "corpus": "cantohok",
+      "line": "1rfy8ja9"
+    },
+    {
+      "id": "948963ed",
+      "corpus": "tatoeba",
+      "line": "5734937"
+    }
+  ]
 }

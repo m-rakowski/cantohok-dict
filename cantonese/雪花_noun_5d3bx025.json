@@ -1,26 +1,26 @@
 {
   "id": "5d3bx025",
   "partOfSpeech": "noun",
+  "meaning": "flake of snow",
   "english": [
     {
       "id": "d5dcyo05",
-      "word": "snowflake",
-      "meaning": "flake of snow",
-      "exampleSentences": [
-        {
-          "id": "7a5nxrvo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357847"
-        },
-        {
-          "id": "b24tdoof",
-          "corpus": "cantohok",
-          "line": "b24tdoof"
-        }
-      ]
+      "word": "snowflake"
     }
   ],
   "traditional": "雪花",
   "jyutping": "syut3 faa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7a5nxrvo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357847"
+    },
+    {
+      "id": "b24tdoof",
+      "corpus": "cantohok",
+      "line": "b24tdoof"
+    }
+  ]
 }

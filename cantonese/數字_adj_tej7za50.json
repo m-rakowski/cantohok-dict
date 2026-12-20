@@ -1,26 +1,26 @@
 {
   "id": "tej7za50",
   "partOfSpeech": "adj",
+  "meaning": "relating to numbers",
   "english": [
     {
       "id": "fluirkp4",
-      "word": "numerical",
-      "meaning": "relating to numbers",
-      "exampleSentences": [
-        {
-          "id": "ikgf8t6a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32345194"
-        },
-        {
-          "id": "g2kbx9z5",
-          "corpus": "cantohok",
-          "line": "g2kbx9z5"
-        }
-      ]
+      "word": "numerical"
     }
   ],
   "traditional": "數字",
   "jyutping": "sou3 zi6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "ikgf8t6a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32345194"
+    },
+    {
+      "id": "g2kbx9z5",
+      "corpus": "cantohok",
+      "line": "g2kbx9z5"
+    }
+  ]
 }

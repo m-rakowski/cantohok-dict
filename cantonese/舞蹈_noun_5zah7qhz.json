@@ -1,42 +1,37 @@
 {
   "id": "5zah7qhz",
   "partOfSpeech": "noun",
+  "meaning": "dance as an art or activity",
   "english": [
     {
       "id": "miyov5qs",
-      "word": "dancing",
-      "meaning": "dance as an art or activity",
-      "register": "written",
-      "note": "rather formal. For the action of dancing, say [跳舞 tiu3 mou5](xpsprz3g)",
-      "exampleSentences": [
-        {
-          "id": "8n87lfwk",
-          "corpus": "cantohok",
-          "line": "5pqkagq9"
-        }
-      ]
+      "word": "dancing"
     },
     {
       "id": "01sglydw",
-      "word": "dance",
-      "meaning": "dance as an art or activity",
-      "register": "written",
-      "note": "rather formal. For the action of dancing, say [跳舞 tiu3 mou5](xpsprz3g)",
-      "exampleSentences": [
-        {
-          "id": "ffckxnoz",
-          "corpus": "cantohok",
-          "line": "5ktyrm4h"
-        },
-        {
-          "id": "lik4mv24",
-          "corpus": "cantohok",
-          "line": "lik4mv24"
-        }
-      ]
+      "word": "dance"
     }
   ],
   "traditional": "舞蹈",
   "jyutping": "mou5 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "rather formal. For the action of dancing, say [跳舞 tiu3 mou5](xpsprz3g)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8n87lfwk",
+      "corpus": "cantohok",
+      "line": "5pqkagq9"
+    },
+    {
+      "id": "ffckxnoz",
+      "corpus": "cantohok",
+      "line": "5ktyrm4h"
+    },
+    {
+      "id": "lik4mv24",
+      "corpus": "cantohok",
+      "line": "lik4mv24"
+    }
+  ]
 }

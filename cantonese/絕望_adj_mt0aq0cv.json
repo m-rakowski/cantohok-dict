@@ -1,38 +1,35 @@
 {
   "id": "mt0aq0cv",
   "partOfSpeech": "adj",
+  "meaning": "in despair, without hope",
   "english": [
     {
       "id": "ik60pixf",
-      "word": "desperate",
-      "meaning": "in despair, without hope",
-      "exampleSentences": [
-        {
-          "id": "vbbzirsz",
-          "corpus": "cantohok",
-          "line": "vbbzirsz"
-        },
-        {
-          "id": "l2jbp62f",
-          "corpus": "cantohok",
-          "line": "k9dhrq1x"
-        }
-      ]
+      "word": "desperate"
     },
     {
       "id": "6wfjt96u",
-      "word": "hopeless",
-      "meaning": "in despair, without hope",
-      "exampleSentences": [
-        {
-          "id": "z1ocnxux",
-          "corpus": "cantohok",
-          "line": "z1ocnxux"
-        }
-      ]
+      "word": "hopeless"
     }
   ],
   "traditional": "絕望",
   "jyutping": "zyut6 mong6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vbbzirsz",
+      "corpus": "cantohok",
+      "line": "vbbzirsz"
+    },
+    {
+      "id": "l2jbp62f",
+      "corpus": "cantohok",
+      "line": "k9dhrq1x"
+    },
+    {
+      "id": "z1ocnxux",
+      "corpus": "cantohok",
+      "line": "z1ocnxux"
+    }
+  ]
 }

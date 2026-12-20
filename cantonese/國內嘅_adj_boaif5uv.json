@@ -1,26 +1,26 @@
 {
   "id": "boaif5uv",
   "partOfSpeech": "adj",
+  "meaning": "domestic, within a country",
   "english": [
     {
       "id": "yc86tjmv",
-      "word": "internal",
-      "meaning": "domestic, within a country",
-      "exampleSentences": [
-        {
-          "id": "q9tkckjb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228516"
-        },
-        {
-          "id": "cfw8anyu",
-          "corpus": "cantohok",
-          "line": "cfw8anyu"
-        }
-      ]
+      "word": "internal"
     }
   ],
   "traditional": "國內嘅",
   "jyutping": "gwok3 noi6 ge3",
-  "cantonesePartOfSpeech": "place word"
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "q9tkckjb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228516"
+    },
+    {
+      "id": "cfw8anyu",
+      "corpus": "cantohok",
+      "line": "cfw8anyu"
+    }
+  ]
 }

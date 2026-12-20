@@ -1,44 +1,41 @@
 {
   "id": "dez1ipzl",
   "partOfSpeech": "verb",
+  "meaning": "go well together, get along",
   "english": [
     {
       "id": "b7d12o8f",
-      "word": "mesh",
-      "meaning": "go well together, get along",
-      "note": "for people who click: 佢哋兩個好夾 keoi5 dei6 loeng5 go3 hou2 gaap3 \"the two of them are well matched\". Opposite: [唔夾 m4 gaap3](vlxhsnuc)",
-      "exampleSentences": [
-        {
-          "id": "zf5hl7hn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38934476"
-        },
-        {
-          "id": "sirifhtc",
-          "corpus": "cantohok",
-          "line": "sirifhtc"
-        },
-        {
-          "id": "l9ddyj19",
-          "corpus": "cantohok",
-          "line": "x7bzg52c"
-        },
-        {
-          "id": "3519l2r2",
-          "corpus": "wiktionary",
-          "line": "5caba47c1230"
-        }
-      ]
+      "word": "mesh"
     },
     {
       "id": "7zp4lqgs",
-      "word": "match",
-      "meaning": "go well together, get along",
-      "note": "for people who click: 佢哋兩個好夾 keoi5 dei6 loeng5 go3 hou2 gaap3 \"the two of them are well matched\". Opposite: [唔夾 m4 gaap3](vlxhsnuc)",
-      "exampleSentences": []
+      "word": "match"
     }
   ],
   "traditional": "夾",
   "jyutping": "gaap3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for people who click: 佢哋兩個好夾 keoi5 dei6 loeng5 go3 hou2 gaap3 \"the two of them are well matched\". Opposite: [唔夾 m4 gaap3](vlxhsnuc)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "zf5hl7hn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38934476"
+    },
+    {
+      "id": "sirifhtc",
+      "corpus": "cantohok",
+      "line": "sirifhtc"
+    },
+    {
+      "id": "l9ddyj19",
+      "corpus": "cantohok",
+      "line": "x7bzg52c"
+    },
+    {
+      "id": "3519l2r2",
+      "corpus": "wiktionary",
+      "line": "5caba47c1230"
+    }
+  ]
 }

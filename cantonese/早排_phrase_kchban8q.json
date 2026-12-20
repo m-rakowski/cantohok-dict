@@ -1,22 +1,22 @@
 {
   "id": "kchban8q",
   "partOfSpeech": "phrase",
+  "meaning": "some time ago, recently",
   "english": [
     {
       "id": "upb9tlzw",
-      "word": "a while ago",
-      "meaning": "some time ago, recently",
-      "note": "also said [早嗰排 zou2 go2 paai4](zd0obrhu)",
-      "exampleSentences": [
-        {
-          "id": "97vs1o7a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807673"
-        }
-      ]
+      "word": "a while ago"
     }
   ],
   "traditional": "早排",
   "jyutping": "zou2 paai4",
-  "cantonesePartOfSpeech": "time word"
+  "note": "also said [早嗰排 zou2 go2 paai4](zd0obrhu)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "97vs1o7a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807673"
+    }
+  ]
 }

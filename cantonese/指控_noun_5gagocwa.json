@@ -1,33 +1,30 @@
 {
   "id": "5gagocwa",
   "partOfSpeech": "noun",
+  "meaning": "claim that someone did wrong",
   "english": [
     {
       "id": "twpeaozf",
-      "word": "accusation",
-      "meaning": "claim that someone did wrong",
-      "exampleSentences": [
-        {
-          "id": "bx6rmqif",
-          "corpus": "cantohok",
-          "line": "bx6rmqif"
-        }
-      ]
+      "word": "accusation"
     },
     {
       "id": "qjqi1fwb",
-      "word": "allegation",
-      "meaning": "claim that someone did wrong",
-      "exampleSentences": [
-        {
-          "id": "cin8g8vo",
-          "corpus": "cantohok",
-          "line": "cin8g8vo"
-        }
-      ]
+      "word": "allegation"
     }
   ],
   "traditional": "指控",
   "jyutping": "zi2 hung3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bx6rmqif",
+      "corpus": "cantohok",
+      "line": "bx6rmqif"
+    },
+    {
+      "id": "cin8g8vo",
+      "corpus": "cantohok",
+      "line": "cin8g8vo"
+    }
+  ]
 }

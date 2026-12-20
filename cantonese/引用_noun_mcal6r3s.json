@@ -1,33 +1,30 @@
 {
   "id": "mcal6r3s",
   "partOfSpeech": "noun",
+  "meaning": "quoting words or a source",
   "english": [
     {
       "id": "0ibgg5vt",
-      "word": "citation",
-      "meaning": "quoting words or a source",
-      "exampleSentences": [
-        {
-          "id": "u9c807ha",
-          "corpus": "cantohok",
-          "line": "u9c807ha"
-        }
-      ]
+      "word": "citation"
     },
     {
       "id": "92hqt1yi",
-      "word": "quotation",
-      "meaning": "quoting words or a source",
-      "exampleSentences": [
-        {
-          "id": "xyv5wxva",
-          "corpus": "cantohok",
-          "line": "xyv5wxva"
-        }
-      ]
+      "word": "quotation"
     }
   ],
   "traditional": "引用",
   "jyutping": "jan5 jung6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "u9c807ha",
+      "corpus": "cantohok",
+      "line": "u9c807ha"
+    },
+    {
+      "id": "xyv5wxva",
+      "corpus": "cantohok",
+      "line": "xyv5wxva"
+    }
+  ]
 }

@@ -1,36 +1,32 @@
 {
   "id": "5oz5o0vp",
   "partOfSpeech": "noun",
+  "meaning": "calm, undisturbed peace",
   "english": [
     {
       "id": "u8fo32ve",
-      "word": "repose",
-      "meaning": "calm, undisturbed peace",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": []
+      "word": "repose"
     },
     {
       "id": "9g8fs835",
-      "word": "peace",
-      "meaning": "calm, undisturbed peace",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "j9kvcb12",
-          "corpus": "cantohok",
-          "line": "j9kvcb12"
-        },
-        {
-          "id": "rs1gkyuh",
-          "corpus": "cantohok",
-          "line": "p5gl5s4p"
-        }
-      ]
+      "word": "peace"
     }
   ],
   "traditional": "安寧",
   "jyutping": "on1 ning4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "j9kvcb12",
+      "corpus": "cantohok",
+      "line": "j9kvcb12"
+    },
+    {
+      "id": "rs1gkyuh",
+      "corpus": "cantohok",
+      "line": "p5gl5s4p"
+    }
+  ]
 }

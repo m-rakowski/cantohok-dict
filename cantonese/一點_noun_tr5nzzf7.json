@@ -1,27 +1,27 @@
 {
   "id": "tr5nzzf7",
   "partOfSpeech": "noun",
+  "meaning": "one o'clock",
   "english": [
     {
       "id": "di63tph4",
-      "word": "one o'clock",
-      "meaning": "one o'clock",
-      "note": "add 半 bun3 for half past: 一點半 jat1 dim2 bun3 \"half past one\"",
-      "exampleSentences": [
-        {
-          "id": "3dc7rgwg",
-          "corpus": "hkcancor",
-          "line": "f6676bc61838aaa1"
-        },
-        {
-          "id": "cjpq6mev",
-          "corpus": "tatoeba",
-          "line": "12080070"
-        }
-      ]
+      "word": "one o'clock"
     }
   ],
   "traditional": "一點",
   "jyutping": "jat1 dim2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "add 半 bun3 for half past: 一點半 jat1 dim2 bun3 \"half past one\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "3dc7rgwg",
+      "corpus": "hkcancor",
+      "line": "f6676bc61838aaa1"
+    },
+    {
+      "id": "cjpq6mev",
+      "corpus": "tatoeba",
+      "line": "12080070"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "ma9ygeqf",
   "partOfSpeech": "verb",
+  "meaning": "run away, take off in a hurry",
   "english": [
     {
       "id": "8dhxhj5b",
-      "word": "bolt",
-      "meaning": "run away, take off in a hurry",
-      "note": "colloquial, eg. escaping from trouble or from someone chasing you",
-      "exampleSentences": [
-        {
-          "id": "7089ri7x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111342"
-        },
-        {
-          "id": "osf0zbio",
-          "corpus": "cantohok",
-          "line": "osf0zbio"
-        },
-        {
-          "id": "lsbhjeoz",
-          "corpus": "cantohok",
-          "line": "tbcbcizz"
-        }
-      ]
+      "word": "bolt"
     },
     {
       "id": "te8d2ht6",
-      "word": "flee",
-      "meaning": "run away, take off in a hurry",
-      "note": "colloquial, eg. escaping from trouble or from someone chasing you",
-      "exampleSentences": [
-        {
-          "id": "s2vhlopt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39502995"
-        },
-        {
-          "id": "wsnwypvh",
-          "corpus": "cantohok",
-          "line": "wsnwypvh"
-        },
-        {
-          "id": "b13lzcf4",
-          "corpus": "cantohok",
-          "line": "drjuiubr"
-        }
-      ]
+      "word": "flee"
     }
   ],
   "traditional": "走佬",
   "jyutping": "zau2 lou2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "colloquial, eg. escaping from trouble or from someone chasing you",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7089ri7x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111342"
+    },
+    {
+      "id": "osf0zbio",
+      "corpus": "cantohok",
+      "line": "osf0zbio"
+    },
+    {
+      "id": "lsbhjeoz",
+      "corpus": "cantohok",
+      "line": "tbcbcizz"
+    },
+    {
+      "id": "s2vhlopt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39502995"
+    },
+    {
+      "id": "wsnwypvh",
+      "corpus": "cantohok",
+      "line": "wsnwypvh"
+    },
+    {
+      "id": "b13lzcf4",
+      "corpus": "cantohok",
+      "line": "drjuiubr"
+    }
+  ]
 }

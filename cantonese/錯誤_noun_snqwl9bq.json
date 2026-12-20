@@ -1,66 +1,62 @@
 {
   "id": "snqwl9bq",
   "partOfSpeech": "noun",
+  "meaning": "something done wrong",
   "english": [
     {
       "id": "as5yr24v",
-      "word": "error",
-      "meaning": "something done wrong",
-      "note": "\"make a mistake\" uses [犯 faan6](bfwogdf5): 犯錯誤 faan6 co3 ng6. For plain \"wrong\", say 錯 co3",
-      "exampleSentences": [
-        {
-          "id": "rz8o4sv2",
-          "corpus": "cantohok",
-          "line": "rz8o4sv2"
-        },
-        {
-          "id": "fndap0nv",
-          "corpus": "cantohok",
-          "line": "ame5etmy"
-        },
-        {
-          "id": "nlertpf3",
-          "corpus": "cantohok",
-          "line": "agz80yup"
-        }
-      ]
+      "word": "error"
     },
     {
       "id": "bxnn11ls",
-      "word": "mistake",
-      "meaning": "something done wrong",
-      "register": "written",
-      "note": "\"make a mistake\" uses [犯 faan6](bfwogdf5): 犯錯誤 faan6 co3 ng6. For plain \"wrong\", say 錯 co3",
-      "exampleSentences": [
-        {
-          "id": "e6apnozr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883243"
-        },
-        {
-          "id": "ow1kbjql",
-          "corpus": "cantohok",
-          "line": "wvlqk851"
-        },
-        {
-          "id": "eiwgteuk",
-          "corpus": "cantohok",
-          "line": "eiwgteuk"
-        },
-        {
-          "id": "mqjfllvy",
-          "corpus": "tatoeba",
-          "line": "4826826"
-        },
-        {
-          "id": "avvgb0oy",
-          "corpus": "tatoeba",
-          "line": "1899964"
-        }
-      ]
+      "word": "mistake"
     }
   ],
   "traditional": "錯誤",
   "jyutping": "co3 ng6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "\"make a mistake\" uses [犯 faan6](bfwogdf5): 犯錯誤 faan6 co3 ng6. For plain \"wrong\", say 錯 co3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rz8o4sv2",
+      "corpus": "cantohok",
+      "line": "rz8o4sv2"
+    },
+    {
+      "id": "fndap0nv",
+      "corpus": "cantohok",
+      "line": "ame5etmy"
+    },
+    {
+      "id": "nlertpf3",
+      "corpus": "cantohok",
+      "line": "agz80yup"
+    },
+    {
+      "id": "e6apnozr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883243"
+    },
+    {
+      "id": "ow1kbjql",
+      "corpus": "cantohok",
+      "line": "wvlqk851"
+    },
+    {
+      "id": "eiwgteuk",
+      "corpus": "cantohok",
+      "line": "eiwgteuk"
+    },
+    {
+      "id": "mqjfllvy",
+      "corpus": "tatoeba",
+      "line": "4826826"
+    },
+    {
+      "id": "avvgb0oy",
+      "corpus": "tatoeba",
+      "line": "1899964"
+    }
+  ]
 }

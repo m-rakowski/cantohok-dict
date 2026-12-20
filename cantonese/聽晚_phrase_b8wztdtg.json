@@ -1,32 +1,32 @@
 {
   "id": "b8wztdtg",
   "partOfSpeech": "phrase",
+  "meaning": "tomorrow evening or night",
   "english": [
     {
       "id": "9p067wpl",
-      "word": "tomorrow evening",
-      "meaning": "tomorrow evening or night",
-      "note": "goes before the verb: 我聽晚喺屋企食飯 ngo5 ting1 maan5 hai2 uk1 kei2 sik6 faan6 \"I'm eating at home tomorrow evening\". \"tomorrow\" is 聽日 ting1 jat6.",
-      "exampleSentences": [
-        {
-          "id": "qlgmepei",
-          "corpus": "cantohok",
-          "line": "001ggy57"
-        },
-        {
-          "id": "p4yrpkh8",
-          "corpus": "cantohok",
-          "line": "231n2uw3"
-        },
-        {
-          "id": "uyra21q5",
-          "corpus": "wiktionary",
-          "line": "df487bfadbd8"
-        }
-      ]
+      "word": "tomorrow evening"
     }
   ],
   "traditional": "聽晚",
   "jyutping": "ting1 maan5",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before the verb: 我聽晚喺屋企食飯 ngo5 ting1 maan5 hai2 uk1 kei2 sik6 faan6 \"I'm eating at home tomorrow evening\". \"tomorrow\" is 聽日 ting1 jat6.",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "qlgmepei",
+      "corpus": "cantohok",
+      "line": "001ggy57"
+    },
+    {
+      "id": "p4yrpkh8",
+      "corpus": "cantohok",
+      "line": "231n2uw3"
+    },
+    {
+      "id": "uyra21q5",
+      "corpus": "wiktionary",
+      "line": "df487bfadbd8"
+    }
+  ]
 }

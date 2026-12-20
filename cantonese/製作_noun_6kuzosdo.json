@@ -1,51 +1,51 @@
 {
   "id": "6kuzosdo",
   "partOfSpeech": "noun",
+  "meaning": "the process of producing something",
   "english": [
     {
       "id": "0t4zfomb",
-      "word": "making",
-      "meaning": "the process of producing something",
-      "exampleSentences": [
-        {
-          "id": "8quzynl5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38877940"
-        },
-        {
-          "id": "z00wfhm1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40950024"
-        },
-        {
-          "id": "r0tp2x6j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144837"
-        },
-        {
-          "id": "kgbzvafu",
-          "corpus": "hkcancor",
-          "line": "011275c81d962a49"
-        },
-        {
-          "id": "oy87cmxw",
-          "corpus": "cantohok",
-          "line": "oy87cmxw"
-        },
-        {
-          "id": "bw19mfbu",
-          "corpus": "cantohok",
-          "line": "bewsmgu1"
-        },
-        {
-          "id": "44iw5vuu",
-          "corpus": "cantohok",
-          "line": "e5wb9o3k"
-        }
-      ]
+      "word": "making"
     }
   ],
   "traditional": "製作",
   "jyutping": "zai3 zok3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8quzynl5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38877940"
+    },
+    {
+      "id": "z00wfhm1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40950024"
+    },
+    {
+      "id": "r0tp2x6j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144837"
+    },
+    {
+      "id": "kgbzvafu",
+      "corpus": "hkcancor",
+      "line": "011275c81d962a49"
+    },
+    {
+      "id": "oy87cmxw",
+      "corpus": "cantohok",
+      "line": "oy87cmxw"
+    },
+    {
+      "id": "bw19mfbu",
+      "corpus": "cantohok",
+      "line": "bewsmgu1"
+    },
+    {
+      "id": "44iw5vuu",
+      "corpus": "cantohok",
+      "line": "e5wb9o3k"
+    }
+  ]
 }

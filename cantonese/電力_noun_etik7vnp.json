@@ -1,45 +1,41 @@
 {
   "id": "etik7vnp",
   "partOfSpeech": "noun",
+  "meaning": "electric power, the electricity supply",
   "english": [
     {
       "id": "cds0ujro",
-      "word": "power",
-      "meaning": "electric power, the electricity supply",
-      "note": "eg. 電力公司 din6 lik6 gung1 si1 \"power company\". In everyday talk, usually just 電 din6: 冇電 mou5 din6 \"no power, out of battery\".",
-      "exampleSentences": [
-        {
-          "id": "v8h9fjpa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206239"
-        },
-        {
-          "id": "fjflmeet",
-          "corpus": "cantohok",
-          "line": "fjflmeet"
-        }
-      ]
+      "word": "power"
     },
     {
       "id": "bl8gvc72",
-      "word": "electricity",
-      "meaning": "electric power, the electricity supply",
-      "note": "eg. 電力公司 din6 lik6 gung1 si1 \"power company\". In everyday talk, usually just 電 din6: 冇電 mou5 din6 \"no power, out of battery\".",
-      "exampleSentences": [
-        {
-          "id": "jmf2txem",
-          "corpus": "cantohok",
-          "line": "jmf2txem"
-        },
-        {
-          "id": "c729w2wx",
-          "corpus": "tatoeba",
-          "line": "472626"
-        }
-      ]
+      "word": "electricity"
     }
   ],
   "traditional": "電力",
   "jyutping": "din6 lik6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 電力公司 din6 lik6 gung1 si1 \"power company\". In everyday talk, usually just 電 din6: 冇電 mou5 din6 \"no power, out of battery\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v8h9fjpa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206239"
+    },
+    {
+      "id": "fjflmeet",
+      "corpus": "cantohok",
+      "line": "fjflmeet"
+    },
+    {
+      "id": "jmf2txem",
+      "corpus": "cantohok",
+      "line": "jmf2txem"
+    },
+    {
+      "id": "c729w2wx",
+      "corpus": "tatoeba",
+      "line": "472626"
+    }
+  ]
 }

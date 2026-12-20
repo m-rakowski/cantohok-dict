@@ -1,91 +1,79 @@
 {
   "id": "3ge5miyf",
   "partOfSpeech": "adj",
+  "meaning": "hard, not easy",
   "english": [
     {
       "id": "chfilkx8",
-      "word": "difficult",
-      "meaning": "hard, not easy",
-      "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "z6i7y2du",
-          "corpus": "tatoeba",
-          "line": "7996126"
-        },
-        {
-          "id": "explhyxz",
-          "corpus": "tatoeba",
-          "line": "590098"
-        },
-        {
-          "id": "8ufuveq7",
-          "corpus": "tatoeba",
-          "line": "5761063"
-        },
-        {
-          "id": "tonni0yk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061957"
-        },
-        {
-          "id": "l6v8pu3k",
-          "corpus": "tatoeba",
-          "line": "3868196"
-        },
-        {
-          "id": "ecdwtlh7",
-          "corpus": "tatoeba",
-          "line": "7986242"
-        },
-        {
-          "id": "py3nkuza",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529433"
-        },
-        {
-          "id": "1ummar5s",
-          "corpus": "cantohok",
-          "line": "1ummar5s"
-        },
-        {
-          "id": "u9d87ohc",
-          "corpus": "tatoeba",
-          "line": "1892675"
-        }
-      ]
+      "word": "difficult"
     },
     {
       "id": "67dnmz37",
-      "word": "hard",
-      "meaning": "hard, not easy",
-      "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
-      "exampleSentences": []
+      "word": "hard"
     },
     {
       "id": "3as7h6w6",
-      "word": "tough",
-      "meaning": "hard, not easy",
-      "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
-      "exampleSentences": []
+      "word": "tough"
     },
     {
       "id": "y5zjuuf5",
-      "word": "challenging",
-      "meaning": "hard, not easy",
-      "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
-      "exampleSentences": []
+      "word": "challenging"
     },
     {
       "id": "3al7zv83",
-      "word": "tricky",
-      "meaning": "hard, not easy",
-      "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
-      "exampleSentences": []
+      "word": "tricky"
     }
   ],
   "traditional": "難",
   "jyutping": "naan4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "before a verb, \"hard to\": 好難講 hou2 naan4 gong2 \"hard to say\"",
+  "cantonesePartOfSpeech": "adjective",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "z6i7y2du",
+      "corpus": "tatoeba",
+      "line": "7996126"
+    },
+    {
+      "id": "explhyxz",
+      "corpus": "tatoeba",
+      "line": "590098"
+    },
+    {
+      "id": "8ufuveq7",
+      "corpus": "tatoeba",
+      "line": "5761063"
+    },
+    {
+      "id": "tonni0yk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061957"
+    },
+    {
+      "id": "l6v8pu3k",
+      "corpus": "tatoeba",
+      "line": "3868196"
+    },
+    {
+      "id": "ecdwtlh7",
+      "corpus": "tatoeba",
+      "line": "7986242"
+    },
+    {
+      "id": "py3nkuza",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529433"
+    },
+    {
+      "id": "1ummar5s",
+      "corpus": "cantohok",
+      "line": "1ummar5s"
+    },
+    {
+      "id": "u9d87ohc",
+      "corpus": "tatoeba",
+      "line": "1892675"
+    }
+  ]
 }

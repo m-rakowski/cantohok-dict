@@ -1,37 +1,37 @@
 {
   "id": "p3hkephf",
   "partOfSpeech": "verb",
+  "meaning": "to retrieve, get something back",
   "english": [
     {
       "id": "f735e4rl",
-      "word": "retrieve",
-      "meaning": "to retrieve, get something back",
-      "note": "[攞 lo2](9dn6rztt) \"take\" plus 返 for \"back\". The thing you get back goes after 攞返",
-      "exampleSentences": [
-        {
-          "id": "6oijovf8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061818"
-        },
-        {
-          "id": "yr3ahhdz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998671"
-        },
-        {
-          "id": "z9dbh7gv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834597"
-        },
-        {
-          "id": "g8bnwf3c",
-          "corpus": "cantohok",
-          "line": "x8m0pmjt"
-        }
-      ]
+      "word": "retrieve"
     }
   ],
   "traditional": "攞返",
   "jyutping": "lo2 faan2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[攞 lo2](9dn6rztt) \"take\" plus 返 for \"back\". The thing you get back goes after 攞返",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6oijovf8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061818"
+    },
+    {
+      "id": "yr3ahhdz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998671"
+    },
+    {
+      "id": "z9dbh7gv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834597"
+    },
+    {
+      "id": "g8bnwf3c",
+      "corpus": "cantohok",
+      "line": "x8m0pmjt"
+    }
+  ]
 }

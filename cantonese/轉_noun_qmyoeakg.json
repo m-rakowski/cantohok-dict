@@ -1,41 +1,41 @@
 {
   "id": "qmyoeakg",
   "partOfSpeech": "noun",
+  "meaning": "a turn or spin, one round",
   "english": [
     {
       "id": "oundykse",
-      "word": "turn",
-      "meaning": "a turn or spin, one round",
-      "exampleSentences": [
-        {
-          "id": "grkj2jbc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759820"
-        },
-        {
-          "id": "uccsjxcu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907471"
-        },
-        {
-          "id": "8v5l3fi3",
-          "corpus": "cantohok",
-          "line": "8v5l3fi3"
-        },
-        {
-          "id": "1a4nl1gk",
-          "corpus": "cantohok",
-          "line": "m1qii85r"
-        },
-        {
-          "id": "nb3fxjr3",
-          "corpus": "tatoeba",
-          "line": "8764167"
-        }
-      ]
+      "word": "turn"
     }
   ],
   "traditional": "轉",
   "jyutping": "zyun2",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "grkj2jbc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759820"
+    },
+    {
+      "id": "uccsjxcu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907471"
+    },
+    {
+      "id": "8v5l3fi3",
+      "corpus": "cantohok",
+      "line": "8v5l3fi3"
+    },
+    {
+      "id": "1a4nl1gk",
+      "corpus": "cantohok",
+      "line": "m1qii85r"
+    },
+    {
+      "id": "nb3fxjr3",
+      "corpus": "tatoeba",
+      "line": "8764167"
+    }
+  ]
 }

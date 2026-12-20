@@ -1,26 +1,26 @@
 {
   "id": "vjxann08",
   "partOfSpeech": "noun",
+  "meaning": "collection of language data for study",
   "english": [
     {
       "id": "t6nlibt7",
-      "word": "corpus",
-      "meaning": "collection of language data for study",
-      "exampleSentences": [
-        {
-          "id": "onkvci00",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40958242"
-        },
-        {
-          "id": "sy96lh51",
-          "corpus": "cantohok",
-          "line": "sy96lh51"
-        }
-      ]
+      "word": "corpus"
     }
   ],
   "traditional": "語料庫",
   "jyutping": "jyu5 liu2 fu3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "onkvci00",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40958242"
+    },
+    {
+      "id": "sy96lh51",
+      "corpus": "cantohok",
+      "line": "sy96lh51"
+    }
+  ]
 }

@@ -1,44 +1,39 @@
 {
   "id": "inx803cy",
   "partOfSpeech": "verb",
+  "meaning": "to loosen, come loose or untie",
   "english": [
     {
       "id": "qjxx6nau",
-      "word": "slack",
-      "meaning": "to loosen, come loose or untie",
-      "exampleSentences": [
-        {
-          "id": "b7dd81x7",
-          "corpus": "cantohok",
-          "line": "b7dd81x7"
-        }
-      ]
+      "word": "slack"
     },
     {
       "id": "2q87ntiv",
-      "word": "loosen",
-      "meaning": "to loosen, come loose or untie",
-      "exampleSentences": []
+      "word": "loosen"
     },
     {
       "id": "5rk70i1b",
-      "word": "untie",
-      "meaning": "to loosen, come loose or untie",
-      "exampleSentences": [
-        {
-          "id": "mhvznrun",
-          "corpus": "cantohok",
-          "line": "mhvznrun"
-        },
-        {
-          "id": "59m0evnr",
-          "corpus": "cantohok",
-          "line": "zwwp1w2q"
-        }
-      ]
+      "word": "untie"
     }
   ],
   "traditional": "鬆開",
   "jyutping": "sung1 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "b7dd81x7",
+      "corpus": "cantohok",
+      "line": "b7dd81x7"
+    },
+    {
+      "id": "mhvznrun",
+      "corpus": "cantohok",
+      "line": "mhvznrun"
+    },
+    {
+      "id": "59m0evnr",
+      "corpus": "cantohok",
+      "line": "zwwp1w2q"
+    }
+  ]
 }

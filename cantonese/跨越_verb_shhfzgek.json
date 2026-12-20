@@ -1,36 +1,36 @@
 {
   "id": "shhfzgek",
   "partOfSpeech": "verb",
+  "meaning": "to stretch across",
   "english": [
     {
       "id": "kltfy1z1",
-      "word": "span",
-      "meaning": "to stretch across",
-      "exampleSentences": [
-        {
-          "id": "ccosmyor",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916548"
-        },
-        {
-          "id": "da1n64ax",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624833"
-        },
-        {
-          "id": "2r6aguzz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39227916"
-        },
-        {
-          "id": "uewy455m",
-          "corpus": "cantohok",
-          "line": "uewy455m"
-        }
-      ]
+      "word": "span"
     }
   ],
   "traditional": "跨越",
   "jyutping": "kwaa1 jyut6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ccosmyor",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916548"
+    },
+    {
+      "id": "da1n64ax",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624833"
+    },
+    {
+      "id": "2r6aguzz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39227916"
+    },
+    {
+      "id": "uewy455m",
+      "corpus": "cantohok",
+      "line": "uewy455m"
+    }
+  ]
 }

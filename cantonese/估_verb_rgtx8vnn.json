@@ -1,101 +1,88 @@
 {
   "id": "rgtx8vnn",
   "partOfSpeech": "verb",
+  "meaning": "to guess, or suppose without knowing for sure",
   "english": [
     {
       "id": "k0qktuqx",
-      "word": "guess",
-      "meaning": "to guess, or suppose without knowing for sure",
-      "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
-      "exampleSentences": [
-        {
-          "id": "ms8yh8jr",
-          "corpus": "tatoeba",
-          "line": "6532467"
-        },
-        {
-          "id": "6s5b64ui",
-          "corpus": "tatoeba",
-          "line": "5734827"
-        },
-        {
-          "id": "njsxe8vy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357900"
-        },
-        {
-          "id": "odau6g3l",
-          "corpus": "cantohok",
-          "line": "odau6g3l"
-        },
-        {
-          "id": "hb8lpsrg",
-          "corpus": "wiktionary",
-          "line": "8b3a7a439f84"
-        }
-      ]
+      "word": "guess"
     },
     {
       "id": "23uwviqs",
-      "word": "think",
-      "meaning": "to guess, or suppose without knowing for sure",
-      "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
-      "exampleSentences": [
-        {
-          "id": "khvtjgnc",
-          "corpus": "tatoeba",
-          "line": "7988305"
-        },
-        {
-          "id": "27g4ecg4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39115386"
-        },
-        {
-          "id": "3hh6u7uy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931568"
-        },
-        {
-          "id": "v1hwb06v",
-          "corpus": "hkcancor",
-          "line": "ee02d1173848cfc2"
-        },
-        {
-          "id": "ij3trseg",
-          "corpus": "cantohok",
-          "line": "ij3trseg"
-        },
-        {
-          "id": "15gvvikq",
-          "corpus": "cantohok",
-          "line": "0ybdyr1f"
-        }
-      ]
+      "word": "think"
     },
     {
       "id": "qdqdst64",
-      "word": "reckon",
-      "meaning": "to guess, or suppose without knowing for sure",
-      "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
-      "exampleSentences": []
+      "word": "reckon"
     },
     {
       "id": "3ietm69l",
-      "word": "suppose",
-      "meaning": "to guess, or suppose without knowing for sure",
-      "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
-      "exampleSentences": []
+      "word": "suppose"
     },
     {
       "id": "t2ipus6r",
-      "word": "estimate",
-      "meaning": "to guess, or suppose without knowing for sure",
-      "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
-      "exampleSentences": []
+      "word": "estimate"
     }
   ],
   "traditional": "估",
   "jyutping": "gu2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 你估吓 nei5 gu2 haa5 \"have a guess\", 估唔到 gu2 m4 dou2 \"didn't expect that\". To give your opinion, \"I think\" is usually [覺得 gok3 dak1](vomtrmqa) or 諗 nam2.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ms8yh8jr",
+      "corpus": "tatoeba",
+      "line": "6532467"
+    },
+    {
+      "id": "6s5b64ui",
+      "corpus": "tatoeba",
+      "line": "5734827"
+    },
+    {
+      "id": "njsxe8vy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357900"
+    },
+    {
+      "id": "odau6g3l",
+      "corpus": "cantohok",
+      "line": "odau6g3l"
+    },
+    {
+      "id": "hb8lpsrg",
+      "corpus": "wiktionary",
+      "line": "8b3a7a439f84"
+    },
+    {
+      "id": "khvtjgnc",
+      "corpus": "tatoeba",
+      "line": "7988305"
+    },
+    {
+      "id": "27g4ecg4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39115386"
+    },
+    {
+      "id": "3hh6u7uy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931568"
+    },
+    {
+      "id": "v1hwb06v",
+      "corpus": "hkcancor",
+      "line": "ee02d1173848cfc2"
+    },
+    {
+      "id": "ij3trseg",
+      "corpus": "cantohok",
+      "line": "ij3trseg"
+    },
+    {
+      "id": "15gvvikq",
+      "corpus": "cantohok",
+      "line": "0ybdyr1f"
+    }
+  ]
 }

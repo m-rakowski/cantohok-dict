@@ -1,28 +1,28 @@
 {
   "id": "zorr2log",
   "partOfSpeech": "noun",
+  "meaning": "the state of being poor",
   "english": [
     {
       "id": "r0wpxntb",
-      "word": "poverty",
-      "meaning": "the state of being poor",
-      "register": "written",
-      "note": "written and formal. In speech, usually just say someone is [窮 kung4](0ntd2cb3) \"poor\"",
-      "exampleSentences": [
-        {
-          "id": "b0f80q5u",
-          "corpus": "tatoeba",
-          "line": "4778613"
-        },
-        {
-          "id": "05srt109",
-          "corpus": "cantohok",
-          "line": "05srt109"
-        }
-      ]
+      "word": "poverty"
     }
   ],
   "traditional": "貧窮",
   "jyutping": "pan4 kung4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. In speech, usually just say someone is [窮 kung4](0ntd2cb3) \"poor\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "b0f80q5u",
+      "corpus": "tatoeba",
+      "line": "4778613"
+    },
+    {
+      "id": "05srt109",
+      "corpus": "cantohok",
+      "line": "05srt109"
+    }
+  ]
 }

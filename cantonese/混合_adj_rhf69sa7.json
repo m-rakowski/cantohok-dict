@@ -1,31 +1,31 @@
 {
   "id": "rhf69sa7",
   "partOfSpeech": "adj",
+  "meaning": "mixed from different kinds",
   "english": [
     {
       "id": "sz446dte",
-      "word": "hybrid",
-      "meaning": "mixed from different kinds",
-      "exampleSentences": [
-        {
-          "id": "9ay92qoe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886050"
-        },
-        {
-          "id": "ztmje0u0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880994"
-        },
-        {
-          "id": "cfa0e51r",
-          "corpus": "cantohok",
-          "line": "cfa0e51r"
-        }
-      ]
+      "word": "hybrid"
     }
   ],
   "traditional": "混合",
   "jyutping": "wan6 hap6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "9ay92qoe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886050"
+    },
+    {
+      "id": "ztmje0u0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880994"
+    },
+    {
+      "id": "cfa0e51r",
+      "corpus": "cantohok",
+      "line": "cfa0e51r"
+    }
+  ]
 }

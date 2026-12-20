@@ -1,32 +1,32 @@
 {
   "id": "ey2j92gi",
   "partOfSpeech": "adj",
+  "meaning": "lacking experience",
   "english": [
     {
       "id": "0a2bnt1q",
-      "word": "inexperienced",
-      "meaning": "lacking experience",
-      "note": "opposite: [有經驗 jau5 ging1 jim6](jxaw653h) \"experienced\"",
-      "exampleSentences": [
-        {
-          "id": "0j8zfmol",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916529"
-        },
-        {
-          "id": "oa385j42",
-          "corpus": "cantohok",
-          "line": "oa385j42"
-        },
-        {
-          "id": "lf8a2cxk",
-          "corpus": "cantohok",
-          "line": "egf0qjj8"
-        }
-      ]
+      "word": "inexperienced"
     }
   ],
   "traditional": "冇經驗",
   "jyutping": "mou5 ging1 jim6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [有經驗 jau5 ging1 jim6](jxaw653h) \"experienced\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "0j8zfmol",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916529"
+    },
+    {
+      "id": "oa385j42",
+      "corpus": "cantohok",
+      "line": "oa385j42"
+    },
+    {
+      "id": "lf8a2cxk",
+      "corpus": "cantohok",
+      "line": "egf0qjj8"
+    }
+  ]
 }

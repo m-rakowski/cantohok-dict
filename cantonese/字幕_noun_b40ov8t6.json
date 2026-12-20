@@ -1,58 +1,55 @@
 {
   "id": "b40ov8t6",
   "partOfSpeech": "noun",
+  "meaning": "on-screen subtitles or captions",
   "english": [
     {
       "id": "xfbhrl2d",
-      "word": "caption",
-      "meaning": "on-screen subtitles or captions",
-      "exampleSentences": [
-        {
-          "id": "nagir3tq",
-          "corpus": "cantohok",
-          "line": "nagir3tq"
-        }
-      ]
+      "word": "caption"
     },
     {
       "id": "ahg6qpwk",
-      "word": "subtitle",
-      "meaning": "on-screen subtitles or captions",
-      "exampleSentences": [
-        {
-          "id": "miqoe7zp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011283"
-        },
-        {
-          "id": "csnr2pip",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40954248"
-        },
-        {
-          "id": "vbp4gfi7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843638"
-        },
-        {
-          "id": "jvb16pzu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018210"
-        },
-        {
-          "id": "9w3xaia9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011074"
-        },
-        {
-          "id": "mvwtkzro",
-          "corpus": "cantohok",
-          "line": "mvwtkzro"
-        }
-      ]
+      "word": "subtitle"
     }
   ],
   "traditional": "字幕",
   "jyutping": "zi6 mok6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nagir3tq",
+      "corpus": "cantohok",
+      "line": "nagir3tq"
+    },
+    {
+      "id": "miqoe7zp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011283"
+    },
+    {
+      "id": "csnr2pip",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40954248"
+    },
+    {
+      "id": "vbp4gfi7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843638"
+    },
+    {
+      "id": "jvb16pzu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018210"
+    },
+    {
+      "id": "9w3xaia9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011074"
+    },
+    {
+      "id": "mvwtkzro",
+      "corpus": "cantohok",
+      "line": "mvwtkzro"
+    }
+  ]
 }

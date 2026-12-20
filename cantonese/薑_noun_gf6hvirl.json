@@ -1,31 +1,31 @@
 {
   "id": "gf6hvirl",
   "partOfSpeech": "noun",
+  "meaning": "ginger, the root used in cooking",
   "english": [
     {
       "id": "946hsbna",
-      "word": "ginger",
-      "meaning": "ginger, the root used in cooking",
-      "exampleSentences": [
-        {
-          "id": "y91x68vq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912945"
-        },
-        {
-          "id": "g0b5korh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37579733"
-        },
-        {
-          "id": "fa379sr5",
-          "corpus": "cantohok",
-          "line": "fa379sr5"
-        }
-      ]
+      "word": "ginger"
     }
   ],
   "traditional": "薑",
   "jyutping": "goeng1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y91x68vq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912945"
+    },
+    {
+      "id": "g0b5korh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37579733"
+    },
+    {
+      "id": "fa379sr5",
+      "corpus": "cantohok",
+      "line": "fa379sr5"
+    }
+  ]
 }

@@ -1,42 +1,35 @@
 {
   "id": "b5i5jab2",
   "partOfSpeech": "verb",
+  "meaning": "meet or match (requirements, a standard)",
   "english": [
     {
       "id": "tm52csdh",
-      "word": "conform",
-      "meaning": "meet or match (requirements, a standard)",
-      "note": "the requirement or standard goes right after it, no \"to\" or \"with\". Common in [符合條件 fu4 hap6 tiu4 gin6](fid4u6mf) \"qualify\" and [符合規定 fu4 hap6 kwai1 ding6](8bcxp6rd) \"compliant\"",
-      "exampleSentences": [
-        {
-          "id": "17uktot1",
-          "corpus": "cantohok",
-          "line": "17uktot1"
-        }
-      ]
+      "word": "conform"
     },
     {
       "id": "7m4nfthz",
-      "word": "fit",
-      "meaning": "meet or match (requirements, a standard)",
-      "note": "the requirement or standard goes right after it, no \"to\" or \"with\". Common in [符合條件 fu4 hap6 tiu4 gin6](fid4u6mf) \"qualify\" and [符合規定 fu4 hap6 kwai1 ding6](8bcxp6rd) \"compliant\"",
-      "exampleSentences": []
+      "word": "fit"
     },
     {
       "id": "x5p98mqn",
-      "word": "match",
-      "meaning": "meet or match (requirements, a standard)",
-      "note": "the requirement or standard goes right after it, no \"to\" or \"with\". Common in [符合條件 fu4 hap6 tiu4 gin6](fid4u6mf) \"qualify\" and [符合規定 fu4 hap6 kwai1 ding6](8bcxp6rd) \"compliant\"",
-      "exampleSentences": [
-        {
-          "id": "espryfmw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216616"
-        }
-      ]
+      "word": "match"
     }
   ],
   "traditional": "符合",
   "jyutping": "fu4 hap6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the requirement or standard goes right after it, no \"to\" or \"with\". Common in [符合條件 fu4 hap6 tiu4 gin6](fid4u6mf) \"qualify\" and [符合規定 fu4 hap6 kwai1 ding6](8bcxp6rd) \"compliant\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "17uktot1",
+      "corpus": "cantohok",
+      "line": "17uktot1"
+    },
+    {
+      "id": "espryfmw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216616"
+    }
+  ]
 }

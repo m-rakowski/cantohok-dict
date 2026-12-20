@@ -1,27 +1,27 @@
 {
   "id": "v58c8t3r",
   "partOfSpeech": "prep",
+  "meaning": "asking what something is like or how it works",
   "english": [
     {
       "id": "aq94u10w",
-      "word": "what is ... like",
-      "meaning": "asking what something is like or how it works",
-      "note": "goes after the thing you ask about: 間屋係點㗎 gaan1 uk1 hai6 dim2 gaa3 \"what's the flat like?\". Built on [點 dim2](rng0815x) \"how\", so there is no separate word for \"like\".",
-      "exampleSentences": [
-        {
-          "id": "224wgl7u",
-          "corpus": "cantohok",
-          "line": "224wgl7u"
-        },
-        {
-          "id": "g2j549ie",
-          "corpus": "tatoeba",
-          "line": "557828"
-        }
-      ]
+      "word": "what is ... like"
     }
   ],
   "traditional": "係點㗎",
   "jyutping": "hai6 dim2 gaa3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after the thing you ask about: 間屋係點㗎 gaan1 uk1 hai6 dim2 gaa3 \"what's the flat like?\". Built on [點 dim2](rng0815x) \"how\", so there is no separate word for \"like\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "224wgl7u",
+      "corpus": "cantohok",
+      "line": "224wgl7u"
+    },
+    {
+      "id": "g2j549ie",
+      "corpus": "tatoeba",
+      "line": "557828"
+    }
+  ]
 }

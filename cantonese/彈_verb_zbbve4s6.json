@@ -1,32 +1,32 @@
 {
   "id": "zbbve4s6",
   "partOfSpeech": "verb",
+  "meaning": "to flick with a finger",
   "english": [
     {
       "id": "homzr6jt",
-      "word": "flick",
-      "meaning": "to flick with a finger",
-      "note": "Careful: read [彈 taan4](cpb1zywk), the same character means \"bounce\"",
-      "exampleSentences": [
-        {
-          "id": "as83aqc0",
-          "corpus": "hkcancor",
-          "line": "fa0918c1b0b28e3a"
-        },
-        {
-          "id": "x8i715ql",
-          "corpus": "cantohok",
-          "line": "x8i715ql"
-        },
-        {
-          "id": "dwj3ttg1",
-          "corpus": "tatoeba",
-          "line": "5359852"
-        }
-      ]
+      "word": "flick"
     }
   ],
   "traditional": "彈",
   "jyutping": "daan6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: read [彈 taan4](cpb1zywk), the same character means \"bounce\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "as83aqc0",
+      "corpus": "hkcancor",
+      "line": "fa0918c1b0b28e3a"
+    },
+    {
+      "id": "x8i715ql",
+      "corpus": "cantohok",
+      "line": "x8i715ql"
+    },
+    {
+      "id": "dwj3ttg1",
+      "corpus": "tatoeba",
+      "line": "5359852"
+    }
+  ]
 }

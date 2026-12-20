@@ -1,37 +1,37 @@
 {
   "id": "9aq34zbc",
   "partOfSpeech": "verb",
+  "meaning": "to treat or take something as",
   "english": [
     {
       "id": "rflfo0kv",
-      "word": "regard as",
-      "meaning": "to treat or take something as",
-      "note": "split it around the first thing: 當 A 係 B. Eg. 唔好當我係細路 m4 hou2 dong1 ngo5 hai6 sai3 lou6 \"don't treat me like a child\"",
-      "exampleSentences": [
-        {
-          "id": "2uuwq5ri",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32302765"
-        },
-        {
-          "id": "f5fr007l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40761108"
-        },
-        {
-          "id": "77yf89ns",
-          "corpus": "cantohok",
-          "line": "77yf89ns"
-        },
-        {
-          "id": "4b4zrhl2",
-          "corpus": "tatoeba",
-          "line": "7032038"
-        }
-      ]
+      "word": "regard as"
     }
   ],
   "traditional": "當…係",
   "jyutping": "dong1 … hai6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "split it around the first thing: 當 A 係 B. Eg. 唔好當我係細路 m4 hou2 dong1 ngo5 hai6 sai3 lou6 \"don't treat me like a child\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "2uuwq5ri",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32302765"
+    },
+    {
+      "id": "f5fr007l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40761108"
+    },
+    {
+      "id": "77yf89ns",
+      "corpus": "cantohok",
+      "line": "77yf89ns"
+    },
+    {
+      "id": "4b4zrhl2",
+      "corpus": "tatoeba",
+      "line": "7032038"
+    }
+  ]
 }

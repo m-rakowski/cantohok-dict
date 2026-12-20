@@ -1,40 +1,36 @@
 {
   "id": "utiv0ecn",
   "partOfSpeech": "noun",
+  "meaning": "being alone; loneliness",
   "english": [
     {
       "id": "nqj7tdp6",
-      "word": "solitude",
-      "meaning": "being alone; loneliness",
-      "note": "for the feeling of loneliness, there is also [孤獨感 gu1 duk6 gam2](s0u923xp)",
-      "exampleSentences": [
-        {
-          "id": "9xj2lq86",
-          "corpus": "cantohok",
-          "line": "9xj2lq86"
-        }
-      ]
+      "word": "solitude"
     },
     {
       "id": "uxkwgfd8",
-      "word": "loneliness",
-      "meaning": "being alone; loneliness",
-      "note": "for the feeling of loneliness, there is also [孤獨感 gu1 duk6 gam2](s0u923xp)",
-      "exampleSentences": [
-        {
-          "id": "bvhl1ujr",
-          "corpus": "hkcancor",
-          "line": "97bbd15b717145c1"
-        },
-        {
-          "id": "244mu04q",
-          "corpus": "cantohok",
-          "line": "244mu04q"
-        }
-      ]
+      "word": "loneliness"
     }
   ],
   "traditional": "孤獨",
   "jyutping": "gu1 duk6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for the feeling of loneliness, there is also [孤獨感 gu1 duk6 gam2](s0u923xp)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9xj2lq86",
+      "corpus": "cantohok",
+      "line": "9xj2lq86"
+    },
+    {
+      "id": "bvhl1ujr",
+      "corpus": "hkcancor",
+      "line": "97bbd15b717145c1"
+    },
+    {
+      "id": "244mu04q",
+      "corpus": "cantohok",
+      "line": "244mu04q"
+    }
+  ]
 }

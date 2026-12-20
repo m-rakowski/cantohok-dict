@@ -1,37 +1,37 @@
 {
   "id": "l914eupq",
   "partOfSpeech": "verb",
+  "meaning": "to count, to be valid",
   "english": [
     {
       "id": "22e204px",
-      "word": "count",
-      "meaning": "to count, to be valid",
-      "note": "about whether something like a promise or a game result still stands. Careful: to count numbers is [數 sou2](q4k4qe7p)",
-      "exampleSentences": [
-        {
-          "id": "gpfjmlzd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219816"
-        },
-        {
-          "id": "elf2o731",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31371980"
-        },
-        {
-          "id": "uxfg1frx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880206"
-        },
-        {
-          "id": "g35e5ddw",
-          "corpus": "cantohok",
-          "line": "g35e5ddw"
-        }
-      ]
+      "word": "count"
     }
   ],
   "traditional": "算數",
   "jyutping": "syun3 sou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "about whether something like a promise or a game result still stands. Careful: to count numbers is [數 sou2](q4k4qe7p)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gpfjmlzd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219816"
+    },
+    {
+      "id": "elf2o731",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31371980"
+    },
+    {
+      "id": "uxfg1frx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880206"
+    },
+    {
+      "id": "g35e5ddw",
+      "corpus": "cantohok",
+      "line": "g35e5ddw"
+    }
+  ]
 }

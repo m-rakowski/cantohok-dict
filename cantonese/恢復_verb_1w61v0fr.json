@@ -1,64 +1,59 @@
 {
   "id": "1w61v0fr",
   "partOfSpeech": "verb",
+  "meaning": "to bring back or return to normal; to resume",
   "english": [
     {
       "id": "g81ms614",
-      "word": "revive",
-      "meaning": "to bring back or return to normal; to resume",
-      "exampleSentences": []
+      "word": "revive"
     },
     {
       "id": "7ypdhsmp",
-      "word": "resume",
-      "meaning": "to bring back or return to normal; to resume",
-      "exampleSentences": [
-        {
-          "id": "fxgefs1g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957930"
-        },
-        {
-          "id": "ilxzyxtf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38890644"
-        },
-        {
-          "id": "eo66lqin",
-          "corpus": "cantohok",
-          "line": "dgi7u3rk"
-        }
-      ]
+      "word": "resume"
     },
     {
       "id": "c4totyte",
-      "word": "restore",
-      "meaning": "to bring back or return to normal; to resume",
-      "exampleSentences": [
-        {
-          "id": "uvtr4uac",
-          "corpus": "cantohok",
-          "line": "uvtr4uac"
-        },
-        {
-          "id": "wevb05ax",
-          "corpus": "cantohok",
-          "line": "0d0zocad"
-        },
-        {
-          "id": "cacdhiix",
-          "corpus": "cantohok",
-          "line": "ecrcopl3"
-        },
-        {
-          "id": "ff10txbh",
-          "corpus": "cantohok",
-          "line": "qzqrlocf"
-        }
-      ]
+      "word": "restore"
     }
   ],
   "traditional": "恢復",
   "jyutping": "fui1 fuk6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fxgefs1g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957930"
+    },
+    {
+      "id": "ilxzyxtf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38890644"
+    },
+    {
+      "id": "eo66lqin",
+      "corpus": "cantohok",
+      "line": "dgi7u3rk"
+    },
+    {
+      "id": "uvtr4uac",
+      "corpus": "cantohok",
+      "line": "uvtr4uac"
+    },
+    {
+      "id": "wevb05ax",
+      "corpus": "cantohok",
+      "line": "0d0zocad"
+    },
+    {
+      "id": "cacdhiix",
+      "corpus": "cantohok",
+      "line": "ecrcopl3"
+    },
+    {
+      "id": "ff10txbh",
+      "corpus": "cantohok",
+      "line": "qzqrlocf"
+    }
+  ]
 }

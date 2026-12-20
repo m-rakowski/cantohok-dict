@@ -1,38 +1,35 @@
 {
   "id": "2gr3kcgw",
   "partOfSpeech": "noun",
+  "meaning": "usefulness, what something is good for",
   "english": [
     {
       "id": "0aa91k8e",
-      "word": "utility",
-      "meaning": "usefulness, what something is good for",
-      "exampleSentences": [
-        {
-          "id": "r2dvz67x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120608"
-        },
-        {
-          "id": "zee5sddb",
-          "corpus": "cantohok",
-          "line": "zee5sddb"
-        }
-      ]
+      "word": "utility"
     },
     {
       "id": "7t7bmqlv",
-      "word": "use",
-      "meaning": "usefulness, what something is good for",
-      "exampleSentences": [
-        {
-          "id": "hzwon7t8",
-          "corpus": "cantohok",
-          "line": "hzwon7t8"
-        }
-      ]
+      "word": "use"
     }
   ],
   "traditional": "用處",
   "jyutping": "jung6 cyu3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r2dvz67x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120608"
+    },
+    {
+      "id": "zee5sddb",
+      "corpus": "cantohok",
+      "line": "zee5sddb"
+    },
+    {
+      "id": "hzwon7t8",
+      "corpus": "cantohok",
+      "line": "hzwon7t8"
+    }
+  ]
 }

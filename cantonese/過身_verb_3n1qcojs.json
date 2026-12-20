@@ -1,65 +1,61 @@
 {
   "id": "3n1qcojs",
   "partOfSpeech": "verb",
+  "meaning": "to pass away (of a person)",
   "english": [
     {
       "id": "5xpkro0e",
-      "word": "die",
-      "meaning": "to pass away (of a person)",
-      "note": "the gentle, respectful way to say someone has died, eg. when talking about a friend's relative. 死 sei2 is blunt",
-      "exampleSentences": [
-        {
-          "id": "gyfi66vo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31606354"
-        },
-        {
-          "id": "rfebp126",
-          "corpus": "cantohok",
-          "line": "zs285wew"
-        },
-        {
-          "id": "zpuhg5x8",
-          "corpus": "cantohok",
-          "line": "zpuhg5x8"
-        },
-        {
-          "id": "krz7bgmt",
-          "corpus": "cantohok",
-          "line": "2rgw71dy"
-        },
-        {
-          "id": "bwjr64vz",
-          "corpus": "cantohok",
-          "line": "s67ot86r"
-        },
-        {
-          "id": "k4j8sbk4",
-          "corpus": "cantohok",
-          "line": "sgsnuz7l"
-        }
-      ]
+      "word": "die"
     },
     {
       "id": "0w72sjx8",
-      "word": "pass away",
-      "meaning": "to pass away (of a person)",
-      "note": "the gentle, respectful way to say someone has died, eg. when talking about a friend's relative. 死 sei2 is blunt",
-      "exampleSentences": [
-        {
-          "id": "qymhaes2",
-          "corpus": "cantohok",
-          "line": "qymhaes2"
-        },
-        {
-          "id": "qkds0pp9",
-          "corpus": "cantohok",
-          "line": "qkds0pp9"
-        }
-      ]
+      "word": "pass away"
     }
   ],
   "traditional": "過身",
   "jyutping": "gwo3 san1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the gentle, respectful way to say someone has died, eg. when talking about a friend's relative. 死 sei2 is blunt",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gyfi66vo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31606354"
+    },
+    {
+      "id": "rfebp126",
+      "corpus": "cantohok",
+      "line": "zs285wew"
+    },
+    {
+      "id": "zpuhg5x8",
+      "corpus": "cantohok",
+      "line": "zpuhg5x8"
+    },
+    {
+      "id": "krz7bgmt",
+      "corpus": "cantohok",
+      "line": "2rgw71dy"
+    },
+    {
+      "id": "bwjr64vz",
+      "corpus": "cantohok",
+      "line": "s67ot86r"
+    },
+    {
+      "id": "k4j8sbk4",
+      "corpus": "cantohok",
+      "line": "sgsnuz7l"
+    },
+    {
+      "id": "qymhaes2",
+      "corpus": "cantohok",
+      "line": "qymhaes2"
+    },
+    {
+      "id": "qkds0pp9",
+      "corpus": "cantohok",
+      "line": "qkds0pp9"
+    }
+  ]
 }

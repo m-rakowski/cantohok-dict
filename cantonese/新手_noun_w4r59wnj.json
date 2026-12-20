@@ -1,57 +1,55 @@
 {
   "id": "w4r59wnj",
   "partOfSpeech": "noun",
+  "meaning": "person new to an activity or job",
   "english": [
     {
       "id": "bfg8jsu9",
-      "word": "beginner",
-      "meaning": "person new to an activity or job",
-      "exampleSentences": [
-        {
-          "id": "wi4ixohv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919248"
-        },
-        {
-          "id": "w21qbvm7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945190"
-        },
-        {
-          "id": "jt9jiqwu",
-          "corpus": "cantohok",
-          "line": "jt9jiqwu"
-        },
-        {
-          "id": "g5tsp96y",
-          "corpus": "cantohok",
-          "line": "15wn5vtg"
-        },
-        {
-          "id": "5pe0gcoz",
-          "corpus": "cantohok",
-          "line": "ppsyd4yh"
-        },
-        {
-          "id": "vpocu453",
-          "corpus": "cantohok",
-          "line": "zs69ayqv"
-        },
-        {
-          "id": "dgodrxd0",
-          "corpus": "cantohok",
-          "line": "dgodrxd0"
-        }
-      ]
+      "word": "beginner"
     },
     {
       "id": "cn9cix31",
-      "word": "novice",
-      "meaning": "person new to an activity or job",
-      "exampleSentences": []
+      "word": "novice"
     }
   ],
   "traditional": "新手",
   "jyutping": "san1 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wi4ixohv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919248"
+    },
+    {
+      "id": "w21qbvm7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945190"
+    },
+    {
+      "id": "jt9jiqwu",
+      "corpus": "cantohok",
+      "line": "jt9jiqwu"
+    },
+    {
+      "id": "g5tsp96y",
+      "corpus": "cantohok",
+      "line": "15wn5vtg"
+    },
+    {
+      "id": "5pe0gcoz",
+      "corpus": "cantohok",
+      "line": "ppsyd4yh"
+    },
+    {
+      "id": "vpocu453",
+      "corpus": "cantohok",
+      "line": "zs69ayqv"
+    },
+    {
+      "id": "dgodrxd0",
+      "corpus": "cantohok",
+      "line": "dgodrxd0"
+    }
+  ]
 }

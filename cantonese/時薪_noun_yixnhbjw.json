@@ -1,43 +1,40 @@
 {
   "id": "yixnhbjw",
   "partOfSpeech": "noun",
+  "meaning": "pay per hour",
   "english": [
     {
       "id": "e37yyplf",
-      "word": "hourly wage",
-      "meaning": "pay per hour",
-      "exampleSentences": [
-        {
-          "id": "j5qw9509",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852444"
-        },
-        {
-          "id": "y9mhs2eg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173670"
-        },
-        {
-          "id": "6xmtf19x",
-          "corpus": "cantohok",
-          "line": "6xmtf19x"
-        }
-      ]
+      "word": "hourly wage"
     },
     {
       "id": "q7y71mhm",
-      "word": "hourly rate",
-      "meaning": "pay per hour",
-      "exampleSentences": [
-        {
-          "id": "bx63yupm",
-          "corpus": "cantohok",
-          "line": "bx63yupm"
-        }
-      ]
+      "word": "hourly rate"
     }
   ],
   "traditional": "時薪",
   "jyutping": "si4 san1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "j5qw9509",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852444"
+    },
+    {
+      "id": "y9mhs2eg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173670"
+    },
+    {
+      "id": "6xmtf19x",
+      "corpus": "cantohok",
+      "line": "6xmtf19x"
+    },
+    {
+      "id": "bx63yupm",
+      "corpus": "cantohok",
+      "line": "bx63yupm"
+    }
+  ]
 }

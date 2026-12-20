@@ -1,26 +1,26 @@
 {
   "id": "s31vn1f0",
   "partOfSpeech": null,
+  "meaning": "counts volumes or copies of books and albums",
   "english": [
     {
-      "word": null,
-      "meaning": "counts volumes or copies of books and albums",
-      "note": "八冊書 means eight books.",
-      "exampleSentences": [
-        {
-          "id": "g2t3kbdh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140876"
-        },
-        {
-          "id": "majtugse",
-          "corpus": "hkcancor",
-          "line": "93d5e4efaded1a0e"
-        }
-      ]
+      "word": null
     }
   ],
   "traditional": "冊",
   "jyutping": "caak3",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "八冊書 means eight books.",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "g2t3kbdh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140876"
+    },
+    {
+      "id": "majtugse",
+      "corpus": "hkcancor",
+      "line": "93d5e4efaded1a0e"
+    }
+  ]
 }

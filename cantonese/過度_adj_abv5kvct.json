@@ -1,33 +1,33 @@
 {
   "id": "abv5kvct",
   "partOfSpeech": "adj",
+  "meaning": "beyond a healthy or reasonable limit",
   "english": [
     {
       "id": "2o5itmoz",
-      "word": "excessive",
-      "meaning": "beyond a healthy or reasonable limit",
-      "register": "written",
-      "note": "written; in everyday speech, \"too much\" is usually [太多 taai3 do1](ib4wt5wc)",
-      "exampleSentences": [
-        {
-          "id": "50m349r5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114520"
-        },
-        {
-          "id": "wngkn5je",
-          "corpus": "cantohok",
-          "line": "wngkn5je"
-        },
-        {
-          "id": "ldn6qjm3",
-          "corpus": "cantohok",
-          "line": "y6wwdq3r"
-        }
-      ]
+      "word": "excessive"
     }
   ],
   "traditional": "過度",
   "jyutping": "gwo3 dou6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written; in everyday speech, \"too much\" is usually [太多 taai3 do1](ib4wt5wc)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "50m349r5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114520"
+    },
+    {
+      "id": "wngkn5je",
+      "corpus": "cantohok",
+      "line": "wngkn5je"
+    },
+    {
+      "id": "ldn6qjm3",
+      "corpus": "cantohok",
+      "line": "y6wwdq3r"
+    }
+  ]
 }

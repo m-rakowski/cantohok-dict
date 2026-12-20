@@ -1,22 +1,22 @@
 {
   "id": "mbbt695f",
   "partOfSpeech": "phrase",
+  "meaning": "around eleven or twelve o'clock",
   "english": [
     {
       "id": "bx24fp7c",
-      "word": "eleven or twelve o'clock",
-      "meaning": "around eleven or twelve o'clock",
-      "note": "two neighbouring numbers said together mean \"one or the other\", so there is no word for \"or\" here",
-      "exampleSentences": [
-        {
-          "id": "njuipsha",
-          "corpus": "hkcancor",
-          "line": "55599fd153511c4c"
-        }
-      ]
+      "word": "eleven or twelve o'clock"
     }
   ],
   "traditional": "十一二點",
   "jyutping": "sap6 jat1 ji6 dim2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "two neighbouring numbers said together mean \"one or the other\", so there is no word for \"or\" here",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "njuipsha",
+      "corpus": "hkcancor",
+      "line": "55599fd153511c4c"
+    }
+  ]
 }

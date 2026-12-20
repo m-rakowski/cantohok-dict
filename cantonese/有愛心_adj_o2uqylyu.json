@@ -1,44 +1,39 @@
 {
   "id": "o2uqylyu",
   "partOfSpeech": "adj",
+  "meaning": "caring and compassionate",
   "english": [
     {
       "id": "08qgicrf",
-      "word": "caring",
-      "meaning": "caring and compassionate",
-      "exampleSentences": [
-        {
-          "id": "wbw4ky39",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172600"
-        },
-        {
-          "id": "gggdpoch",
-          "corpus": "cantohok",
-          "line": "gggdpoch"
-        }
-      ]
+      "word": "caring"
     },
     {
       "id": "oaanv2kj",
-      "word": "humane",
-      "meaning": "caring and compassionate",
-      "exampleSentences": []
+      "word": "humane"
     },
     {
       "id": "l9nvyza4",
-      "word": "compassionate",
-      "meaning": "caring and compassionate",
-      "exampleSentences": [
-        {
-          "id": "w5sy1rcf",
-          "corpus": "cantohok",
-          "line": "w5sy1rcf"
-        }
-      ]
+      "word": "compassionate"
     }
   ],
   "traditional": "有愛心",
   "jyutping": "jau5 oi3 sam1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "wbw4ky39",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172600"
+    },
+    {
+      "id": "gggdpoch",
+      "corpus": "cantohok",
+      "line": "gggdpoch"
+    },
+    {
+      "id": "w5sy1rcf",
+      "corpus": "cantohok",
+      "line": "w5sy1rcf"
+    }
+  ]
 }

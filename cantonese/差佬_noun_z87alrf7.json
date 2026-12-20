@@ -1,62 +1,57 @@
 {
   "id": "z87alrf7",
   "partOfSpeech": "noun",
+  "meaning": "police officer, a cop",
   "english": [
     {
       "id": "hoyjj87w",
-      "word": "police officer",
-      "meaning": "police officer, a cop",
-      "register": "slang",
-      "note": "slang, can sound blunt or rude, so don't call an officer this to their face. The neutral word is [警察 ging2 caat3](r2inlznt). Eg. 差佬啊 caai1 lou2 aa3 \"it's the cops!\"",
-      "exampleSentences": [
-        {
-          "id": "2sf8b4yy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33505780"
-        },
-        {
-          "id": "33n5ah5h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066387"
-        },
-        {
-          "id": "bubwfgpr",
-          "corpus": "cantohok",
-          "line": "bubwfgpr"
-        },
-        {
-          "id": "kkbgr0wo",
-          "corpus": "tatoeba",
-          "line": "12065348"
-        }
-      ]
+      "word": "police officer"
     },
     {
       "id": "xna6vo7p",
-      "word": "policeman",
-      "meaning": "police officer, a cop",
-      "register": "slang",
-      "note": "slang, can sound blunt or rude, so don't call an officer this to their face. The neutral word is [警察 ging2 caat3](r2inlznt). Eg. 差佬啊 caai1 lou2 aa3 \"it's the cops!\"",
-      "exampleSentences": [
-        {
-          "id": "h0x76a71",
-          "corpus": "cantohok",
-          "line": "h0x76a71"
-        },
-        {
-          "id": "9i0n1r8y",
-          "corpus": "tatoeba",
-          "line": "396393"
-        },
-        {
-          "id": "qhw3j7tz",
-          "corpus": "tatoeba",
-          "line": "12077959"
-        }
-      ]
+      "word": "policeman"
     }
   ],
   "traditional": "差佬",
   "jyutping": "caai1 lou2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "slang",
+  "note": "slang, can sound blunt or rude, so don't call an officer this to their face. The neutral word is [警察 ging2 caat3](r2inlznt). Eg. 差佬啊 caai1 lou2 aa3 \"it's the cops!\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2sf8b4yy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33505780"
+    },
+    {
+      "id": "33n5ah5h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066387"
+    },
+    {
+      "id": "bubwfgpr",
+      "corpus": "cantohok",
+      "line": "bubwfgpr"
+    },
+    {
+      "id": "kkbgr0wo",
+      "corpus": "tatoeba",
+      "line": "12065348"
+    },
+    {
+      "id": "h0x76a71",
+      "corpus": "cantohok",
+      "line": "h0x76a71"
+    },
+    {
+      "id": "9i0n1r8y",
+      "corpus": "tatoeba",
+      "line": "396393"
+    },
+    {
+      "id": "qhw3j7tz",
+      "corpus": "tatoeba",
+      "line": "12077959"
+    }
+  ]
 }

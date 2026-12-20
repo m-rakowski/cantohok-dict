@@ -1,90 +1,86 @@
 {
   "id": "x69gbpos",
   "partOfSpeech": "verb",
+  "meaning": "to come to an end, be over",
   "english": [
     {
       "id": "56e62xlg",
-      "word": "end",
-      "meaning": "to come to an end, be over",
-      "note": "often with 咗: 完咗 jyun4 zo2 \"it's over\". Also goes right after another verb to mean finish doing it: 食完 sik6 jyun4 \"finish eating\", 做完 zou6 jyun4 \"finish doing\"",
-      "exampleSentences": [
-        {
-          "id": "nn9icuau",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800729"
-        },
-        {
-          "id": "fhdjn1pk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762985"
-        },
-        {
-          "id": "p416tkhw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40508644"
-        },
-        {
-          "id": "zyv8lz93",
-          "corpus": "cantohok",
-          "line": "zyv8lz93"
-        },
-        {
-          "id": "6k5duvx5",
-          "corpus": "cantohok",
-          "line": "yfvbl3ol"
-        },
-        {
-          "id": "27hl018p",
-          "corpus": "cantohok",
-          "line": "w7qnxdmb"
-        },
-        {
-          "id": "rlggeop2",
-          "corpus": "tatoeba",
-          "line": "12097662"
-        },
-        {
-          "id": "bix1qw8n",
-          "corpus": "cantohok",
-          "line": "2eelyion"
-        },
-        {
-          "id": "fqdfcffu",
-          "corpus": "wiktionary",
-          "line": "e245432bb4ef"
-        },
-        {
-          "id": "rq856wu9",
-          "corpus": "wiktionary",
-          "line": "5c99e01f633f"
-        },
-        {
-          "id": "8cmzlisy",
-          "corpus": "wiktionary",
-          "line": "12097c6c03fb"
-        }
-      ]
+      "word": "end"
     },
     {
       "id": "8wtik9q3",
-      "word": "finish",
-      "meaning": "to come to an end, be over",
-      "note": "often with 咗: 完咗 jyun4 zo2 \"it's over\". Also goes right after another verb to mean finish doing it: 食完 sik6 jyun4 \"finish eating\", 做完 zou6 jyun4 \"finish doing\"",
-      "exampleSentences": [
-        {
-          "id": "gbsgul8x",
-          "corpus": "cantohok",
-          "line": "97kmkizt"
-        },
-        {
-          "id": "u3hxfkjg",
-          "corpus": "cantohok",
-          "line": "u3hxfkjg"
-        }
-      ]
+      "word": "finish"
     }
   ],
   "traditional": "完",
   "jyutping": "jyun4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often with 咗: 完咗 jyun4 zo2 \"it's over\". Also goes right after another verb to mean finish doing it: 食完 sik6 jyun4 \"finish eating\", 做完 zou6 jyun4 \"finish doing\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nn9icuau",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800729"
+    },
+    {
+      "id": "fhdjn1pk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762985"
+    },
+    {
+      "id": "p416tkhw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40508644"
+    },
+    {
+      "id": "zyv8lz93",
+      "corpus": "cantohok",
+      "line": "zyv8lz93"
+    },
+    {
+      "id": "6k5duvx5",
+      "corpus": "cantohok",
+      "line": "yfvbl3ol"
+    },
+    {
+      "id": "27hl018p",
+      "corpus": "cantohok",
+      "line": "w7qnxdmb"
+    },
+    {
+      "id": "rlggeop2",
+      "corpus": "tatoeba",
+      "line": "12097662"
+    },
+    {
+      "id": "bix1qw8n",
+      "corpus": "cantohok",
+      "line": "2eelyion"
+    },
+    {
+      "id": "fqdfcffu",
+      "corpus": "wiktionary",
+      "line": "e245432bb4ef"
+    },
+    {
+      "id": "rq856wu9",
+      "corpus": "wiktionary",
+      "line": "5c99e01f633f"
+    },
+    {
+      "id": "8cmzlisy",
+      "corpus": "wiktionary",
+      "line": "12097c6c03fb"
+    },
+    {
+      "id": "gbsgul8x",
+      "corpus": "cantohok",
+      "line": "97kmkizt"
+    },
+    {
+      "id": "u3hxfkjg",
+      "corpus": "cantohok",
+      "line": "u3hxfkjg"
+    }
+  ]
 }

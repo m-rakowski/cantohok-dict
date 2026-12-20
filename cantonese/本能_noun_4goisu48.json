@@ -1,26 +1,26 @@
 {
   "id": "4goisu48",
   "partOfSpeech": "noun",
+  "meaning": "instinct, an inborn impulse",
   "english": [
     {
       "id": "6oitkx3x",
-      "word": "instinct",
-      "meaning": "instinct, an inborn impulse",
-      "exampleSentences": [
-        {
-          "id": "4t6hk7qi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018205"
-        },
-        {
-          "id": "zdnt67gx",
-          "corpus": "cantohok",
-          "line": "zdnt67gx"
-        }
-      ]
+      "word": "instinct"
     }
   ],
   "traditional": "本能",
   "jyutping": "bun2 nang4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4t6hk7qi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018205"
+    },
+    {
+      "id": "zdnt67gx",
+      "corpus": "cantohok",
+      "line": "zdnt67gx"
+    }
+  ]
 }

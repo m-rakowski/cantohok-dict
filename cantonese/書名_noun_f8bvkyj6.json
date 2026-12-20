@@ -1,26 +1,26 @@
 {
   "id": "f8bvkyj6",
   "partOfSpeech": "noun",
+  "meaning": "title of a book",
   "english": [
     {
       "id": "30dg2d27",
-      "word": "book title",
-      "meaning": "title of a book",
-      "exampleSentences": [
-        {
-          "id": "ei1ef1iq",
-          "corpus": "hkcancor",
-          "line": "529b6f75cf6c0129"
-        },
-        {
-          "id": "bztmwpdv",
-          "corpus": "cantohok",
-          "line": "wul8fead"
-        }
-      ]
+      "word": "book title"
     }
   ],
   "traditional": "書名",
   "jyutping": "syu1 meng2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ei1ef1iq",
+      "corpus": "hkcancor",
+      "line": "529b6f75cf6c0129"
+    },
+    {
+      "id": "bztmwpdv",
+      "corpus": "cantohok",
+      "line": "wul8fead"
+    }
+  ]
 }

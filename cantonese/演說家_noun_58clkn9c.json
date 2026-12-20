@@ -1,28 +1,28 @@
 {
   "id": "58clkn9c",
   "partOfSpeech": "noun",
+  "meaning": "skilled public speaker",
   "english": [
     {
       "id": "bz3o77rg",
-      "word": "orator",
-      "meaning": "skilled public speaker",
-      "register": "written",
-      "note": "formal, more of a written word",
-      "exampleSentences": [
-        {
-          "id": "pzp4eumz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31714137"
-        },
-        {
-          "id": "cva71ka5",
-          "corpus": "cantohok",
-          "line": "cva71ka5"
-        }
-      ]
+      "word": "orator"
     }
   ],
   "traditional": "演說家",
   "jyutping": "jin2 syut3 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, more of a written word",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pzp4eumz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31714137"
+    },
+    {
+      "id": "cva71ka5",
+      "corpus": "cantohok",
+      "line": "cva71ka5"
+    }
+  ]
 }

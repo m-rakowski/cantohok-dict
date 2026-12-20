@@ -1,25 +1,25 @@
 {
   "id": "yojmupk6",
   "partOfSpeech": null,
+  "meaning": "counts stocks or tranches of shares",
   "english": [
     {
-      "word": null,
-      "meaning": "counts stocks or tranches of shares",
-      "exampleSentences": [
-        {
-          "id": "cf6tnao5",
-          "corpus": "hkcancor",
-          "line": "1ed22c4ec7231df7"
-        },
-        {
-          "id": "kvm1cdno",
-          "corpus": "cantohok",
-          "line": "gkqv7x06"
-        }
-      ]
+      "word": null
     }
   ],
   "traditional": "股",
   "jyutping": "gu2",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "cf6tnao5",
+      "corpus": "hkcancor",
+      "line": "1ed22c4ec7231df7"
+    },
+    {
+      "id": "kvm1cdno",
+      "corpus": "cantohok",
+      "line": "gkqv7x06"
+    }
+  ]
 }

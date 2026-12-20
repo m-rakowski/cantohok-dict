@@ -1,37 +1,37 @@
 {
   "id": "tz3y6dv3",
   "partOfSpeech": "verb",
+  "meaning": "upload",
   "english": [
     {
       "id": "mqmpperf",
-      "word": "upload",
-      "meaning": "upload",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "fydgewts",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929440"
-        },
-        {
-          "id": "f23vwi7k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206430"
-        },
-        {
-          "id": "60q882g7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37113391"
-        },
-        {
-          "id": "fjn5qcyn",
-          "corpus": "cantohok",
-          "line": "fjn5qcyn"
-        }
-      ]
+      "word": "upload"
     }
   ],
   "traditional": "上載",
   "jyutping": "soeng6 zoi3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fydgewts",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929440"
+    },
+    {
+      "id": "f23vwi7k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206430"
+    },
+    {
+      "id": "60q882g7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37113391"
+    },
+    {
+      "id": "fjn5qcyn",
+      "corpus": "cantohok",
+      "line": "fjn5qcyn"
+    }
+  ]
 }

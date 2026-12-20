@@ -1,38 +1,35 @@
 {
   "id": "5nr1yu55",
   "partOfSpeech": "verb",
+  "meaning": "to move a boat with oars or a paddle",
   "english": [
     {
       "id": "1e4qnpt1",
-      "word": "row",
-      "meaning": "to move a boat with oars or a paddle",
-      "exampleSentences": [
-        {
-          "id": "3sowhcr2",
-          "corpus": "cantohok",
-          "line": "3sowhcr2"
-        }
-      ]
+      "word": "row"
     },
     {
       "id": "ts8ibtow",
-      "word": "paddle",
-      "meaning": "to move a boat with oars or a paddle",
-      "exampleSentences": [
-        {
-          "id": "kup23drh",
-          "corpus": "cantohok",
-          "line": "kh0ud0m8"
-        },
-        {
-          "id": "26w0akzj",
-          "corpus": "cantohok",
-          "line": "26w0akzj"
-        }
-      ]
+      "word": "paddle"
     }
   ],
   "traditional": "划船",
   "jyutping": "waa1 syun4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3sowhcr2",
+      "corpus": "cantohok",
+      "line": "3sowhcr2"
+    },
+    {
+      "id": "kup23drh",
+      "corpus": "cantohok",
+      "line": "kh0ud0m8"
+    },
+    {
+      "id": "26w0akzj",
+      "corpus": "cantohok",
+      "line": "26w0akzj"
+    }
+  ]
 }

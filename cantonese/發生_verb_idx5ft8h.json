@@ -1,82 +1,75 @@
 {
   "id": "idx5ft8h",
   "partOfSpeech": "verb",
+  "meaning": "to take place (an event or situation)",
   "english": [
     {
       "id": "xu8fjvkk",
-      "word": "happen",
-      "meaning": "to take place (an event or situation)",
-      "note": "the thing that happens can go after it: 尋日發生咗一場地震 cam4 jat6 faat3 sang1 zo2 jat1 coeng4 dei6 zan3 \"there was an earthquake yesterday\". \"what happened?\" is 發生咩事 faat3 sang1 me1 si6",
-      "exampleSentences": [
-        {
-          "id": "vqgcbinf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929647"
-        },
-        {
-          "id": "80yj37m5",
-          "corpus": "tatoeba",
-          "line": "5355332"
-        },
-        {
-          "id": "k01mo47d",
-          "corpus": "tatoeba",
-          "line": "5943394"
-        },
-        {
-          "id": "pjy9zoc9",
-          "corpus": "tatoeba",
-          "line": "4675914"
-        },
-        {
-          "id": "lak2fuc3",
-          "corpus": "tatoeba",
-          "line": "4675991"
-        },
-        {
-          "id": "t1rxhbs8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298152"
-        },
-        {
-          "id": "on4c86bo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39361664"
-        },
-        {
-          "id": "lyi0louu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085853"
-        },
-        {
-          "id": "hf723y8e",
-          "corpus": "cantohok",
-          "line": "hf723y8e"
-        }
-      ]
+      "word": "happen"
     },
     {
       "id": "nkfjygsn",
-      "word": "occur",
-      "meaning": "to take place (an event or situation)",
-      "note": "the thing that happens can go after it: 尋日發生咗一場地震 cam4 jat6 faat3 sang1 zo2 jat1 coeng4 dei6 zan3 \"there was an earthquake yesterday\". \"what happened?\" is 發生咩事 faat3 sang1 me1 si6",
-      "exampleSentences": [
-        {
-          "id": "yb8ko4av",
-          "corpus": "cantohok",
-          "line": "yb8ko4av"
-        }
-      ]
+      "word": "occur"
     },
     {
       "id": "puou09en",
-      "word": "arise",
-      "meaning": "to take place (an event or situation)",
-      "note": "the thing that happens can go after it: 尋日發生咗一場地震 cam4 jat6 faat3 sang1 zo2 jat1 coeng4 dei6 zan3 \"there was an earthquake yesterday\". \"what happened?\" is 發生咩事 faat3 sang1 me1 si6",
-      "exampleSentences": []
+      "word": "arise"
     }
   ],
   "traditional": "發生",
   "jyutping": "faat3 sang1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the thing that happens can go after it: 尋日發生咗一場地震 cam4 jat6 faat3 sang1 zo2 jat1 coeng4 dei6 zan3 \"there was an earthquake yesterday\". \"what happened?\" is 發生咩事 faat3 sang1 me1 si6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vqgcbinf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929647"
+    },
+    {
+      "id": "80yj37m5",
+      "corpus": "tatoeba",
+      "line": "5355332"
+    },
+    {
+      "id": "k01mo47d",
+      "corpus": "tatoeba",
+      "line": "5943394"
+    },
+    {
+      "id": "pjy9zoc9",
+      "corpus": "tatoeba",
+      "line": "4675914"
+    },
+    {
+      "id": "lak2fuc3",
+      "corpus": "tatoeba",
+      "line": "4675991"
+    },
+    {
+      "id": "t1rxhbs8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298152"
+    },
+    {
+      "id": "on4c86bo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39361664"
+    },
+    {
+      "id": "lyi0louu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085853"
+    },
+    {
+      "id": "hf723y8e",
+      "corpus": "cantohok",
+      "line": "hf723y8e"
+    },
+    {
+      "id": "yb8ko4av",
+      "corpus": "cantohok",
+      "line": "yb8ko4av"
+    }
+  ]
 }

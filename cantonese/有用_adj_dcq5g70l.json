@@ -1,65 +1,61 @@
 {
   "id": "dcq5g70l",
   "partOfSpeech": "adj",
+  "meaning": "of practical use or help",
   "english": [
     {
       "id": "flc4caa2",
-      "word": "useful",
-      "meaning": "of practical use or help",
-      "note": "eg. 好有用 hou2 jau5 jung6 \"really useful\". Opposite: [冇用 mou5 jung6](fifuzzbf) \"useless\"",
-      "exampleSentences": [
-        {
-          "id": "85x4cn7m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957740"
-        },
-        {
-          "id": "6hpr1sgj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32372997"
-        },
-        {
-          "id": "29npl8oe",
-          "corpus": "cantohok",
-          "line": "29npl8oe"
-        },
-        {
-          "id": "50rx25rw",
-          "corpus": "hambaanglaang",
-          "line": "00252p#0009"
-        },
-        {
-          "id": "cwcsea7w",
-          "corpus": "cantohok",
-          "line": "l3pl6v6m"
-        },
-        {
-          "id": "n5ooswfg",
-          "corpus": "cantohok",
-          "line": "xbu60r72"
-        },
-        {
-          "id": "qftyjw31",
-          "corpus": "tatoeba",
-          "line": "5761385"
-        }
-      ]
+      "word": "useful"
     },
     {
       "id": "u9vsdy4r",
-      "word": "helpful",
-      "meaning": "of practical use or help",
-      "note": "eg. 好有用 hou2 jau5 jung6 \"really useful\". Opposite: [冇用 mou5 jung6](fifuzzbf) \"useless\"",
-      "exampleSentences": [
-        {
-          "id": "fuj3pyu7",
-          "corpus": "cantohok",
-          "line": "fuj3pyu7"
-        }
-      ]
+      "word": "helpful"
     }
   ],
   "traditional": "有用",
   "jyutping": "jau5 jung6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 好有用 hou2 jau5 jung6 \"really useful\". Opposite: [冇用 mou5 jung6](fifuzzbf) \"useless\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "85x4cn7m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957740"
+    },
+    {
+      "id": "6hpr1sgj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32372997"
+    },
+    {
+      "id": "29npl8oe",
+      "corpus": "cantohok",
+      "line": "29npl8oe"
+    },
+    {
+      "id": "50rx25rw",
+      "corpus": "hambaanglaang",
+      "line": "00252p#0009"
+    },
+    {
+      "id": "cwcsea7w",
+      "corpus": "cantohok",
+      "line": "l3pl6v6m"
+    },
+    {
+      "id": "n5ooswfg",
+      "corpus": "cantohok",
+      "line": "xbu60r72"
+    },
+    {
+      "id": "qftyjw31",
+      "corpus": "tatoeba",
+      "line": "5761385"
+    },
+    {
+      "id": "fuj3pyu7",
+      "corpus": "cantohok",
+      "line": "fuj3pyu7"
+    }
+  ]
 }

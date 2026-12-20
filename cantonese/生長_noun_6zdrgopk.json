@@ -1,38 +1,38 @@
 {
   "id": "6zdrgopk",
   "partOfSpeech": "noun",
+  "meaning": "growth of living things",
   "english": [
     {
       "id": "8aspsonq",
-      "word": "growing",
-      "meaning": "growth of living things",
-      "register": "written",
-      "note": "also used as a verb, \"to grow\", eg. for plants that grow well in a warm place",
-      "exampleSentences": [
-        {
-          "id": "y9zwtruu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222240"
-        },
-        {
-          "id": "g5xxsj3e",
-          "corpus": "cantohok",
-          "line": "g5xxsj3e"
-        },
-        {
-          "id": "1wufhtf3",
-          "corpus": "cantohok",
-          "line": "qrx7ruyh"
-        },
-        {
-          "id": "kl2qddwh",
-          "corpus": "hambaanglaang",
-          "line": "00233p#0016"
-        }
-      ]
+      "word": "growing"
     }
   ],
   "traditional": "生長",
   "jyutping": "sang1 zoeng2",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "also used as a verb, \"to grow\", eg. for plants that grow well in a warm place",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "y9zwtruu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222240"
+    },
+    {
+      "id": "g5xxsj3e",
+      "corpus": "cantohok",
+      "line": "g5xxsj3e"
+    },
+    {
+      "id": "1wufhtf3",
+      "corpus": "cantohok",
+      "line": "qrx7ruyh"
+    },
+    {
+      "id": "kl2qddwh",
+      "corpus": "hambaanglaang",
+      "line": "00233p#0016"
+    }
+  ]
 }

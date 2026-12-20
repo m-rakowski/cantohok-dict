@@ -1,38 +1,35 @@
 {
   "id": "00j608jk",
   "partOfSpeech": "verb",
+  "meaning": "take in (liquid, nutrients, knowledge)",
   "english": [
     {
       "id": "mu88boze",
-      "word": "absorb",
-      "meaning": "take in (liquid, nutrients, knowledge)",
-      "exampleSentences": [
-        {
-          "id": "derqolbo",
-          "corpus": "cantohok",
-          "line": "derqolbo"
-        },
-        {
-          "id": "ltes4fe3",
-          "corpus": "cantohok",
-          "line": "ynydremp"
-        }
-      ]
+      "word": "absorb"
     },
     {
       "id": "w2wvsml5",
-      "word": "assimilate",
-      "meaning": "take in (liquid, nutrients, knowledge)",
-      "exampleSentences": [
-        {
-          "id": "fu5mmj0j",
-          "corpus": "cantohok",
-          "line": "fu5mmj0j"
-        }
-      ]
+      "word": "assimilate"
     }
   ],
   "traditional": "吸收",
   "jyutping": "kap1 sau1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "derqolbo",
+      "corpus": "cantohok",
+      "line": "derqolbo"
+    },
+    {
+      "id": "ltes4fe3",
+      "corpus": "cantohok",
+      "line": "ynydremp"
+    },
+    {
+      "id": "fu5mmj0j",
+      "corpus": "cantohok",
+      "line": "fu5mmj0j"
+    }
+  ]
 }

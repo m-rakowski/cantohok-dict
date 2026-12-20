@@ -1,40 +1,36 @@
 {
   "id": "q3fwml26",
   "partOfSpeech": "noun",
+  "meaning": "12 o'clock, the middle of the day",
   "english": [
     {
       "id": "myf16fx4",
-      "word": "midday",
-      "meaning": "12 o'clock, the middle of the day",
-      "note": "goes before the verb: 我中午食飯 ngo5 zung1 ng5 sik6 faan6 \"I eat at noon\". In speech, [晏晝 aan3 zau3](vjavybq8) is also common for around lunchtime and the afternoon",
-      "exampleSentences": [
-        {
-          "id": "t74mif12",
-          "corpus": "cantohok",
-          "line": "t74mif12"
-        },
-        {
-          "id": "jcqenh1t",
-          "corpus": "tatoeba",
-          "line": "3179100"
-        }
-      ]
+      "word": "midday"
     },
     {
       "id": "d1nv3kbz",
-      "word": "noon",
-      "meaning": "12 o'clock, the middle of the day",
-      "note": "goes before the verb: 我中午食飯 ngo5 zung1 ng5 sik6 faan6 \"I eat at noon\". In speech, [晏晝 aan3 zau3](vjavybq8) is also common for around lunchtime and the afternoon",
-      "exampleSentences": [
-        {
-          "id": "7rl8odoj",
-          "corpus": "cantohok",
-          "line": "7rl8odoj"
-        }
-      ]
+      "word": "noon"
     }
   ],
   "traditional": "中午",
   "jyutping": "zung1 ng5",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before the verb: 我中午食飯 ngo5 zung1 ng5 sik6 faan6 \"I eat at noon\". In speech, [晏晝 aan3 zau3](vjavybq8) is also common for around lunchtime and the afternoon",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "t74mif12",
+      "corpus": "cantohok",
+      "line": "t74mif12"
+    },
+    {
+      "id": "jcqenh1t",
+      "corpus": "tatoeba",
+      "line": "3179100"
+    },
+    {
+      "id": "7rl8odoj",
+      "corpus": "cantohok",
+      "line": "7rl8odoj"
+    }
+  ]
 }

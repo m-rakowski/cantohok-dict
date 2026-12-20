@@ -1,27 +1,27 @@
 {
   "id": "yjvw1e1w",
   "partOfSpeech": "noun",
+  "meaning": "the 2nd day of the month",
   "english": [
     {
       "id": "hect5tna",
-      "word": "the 2nd",
-      "meaning": "the 2nd day of the month",
-      "note": "in a full date the month comes first, then this. 號 hou6 is the spoken word for the day in a date",
-      "exampleSentences": [
-        {
-          "id": "87d9bxsh",
-          "corpus": "hkcancor",
-          "line": "57a4d5f523c70262"
-        },
-        {
-          "id": "jxzf1ufo",
-          "corpus": "hkcancor",
-          "line": "b727f2afec59d114"
-        }
-      ]
+      "word": "the 2nd"
     }
   ],
   "traditional": "二號",
   "jyutping": "ji6 hou6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "in a full date the month comes first, then this. 號 hou6 is the spoken word for the day in a date",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "87d9bxsh",
+      "corpus": "hkcancor",
+      "line": "57a4d5f523c70262"
+    },
+    {
+      "id": "jxzf1ufo",
+      "corpus": "hkcancor",
+      "line": "b727f2afec59d114"
+    }
+  ]
 }

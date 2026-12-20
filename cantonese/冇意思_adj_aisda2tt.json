@@ -1,37 +1,37 @@
 {
   "id": "aisda2tt",
   "partOfSpeech": "adj",
+  "meaning": "having no meaning",
   "english": [
     {
       "id": "xyqx8xpb",
-      "word": "meaningless",
-      "meaning": "having no meaning",
-      "note": "eg. a made-up word or a random sign: 嗰個字冇意思 go2 go3 zi6 mou5 ji3 si1 \"that word doesn't mean anything\". Opposite: [有意思 jau5 ji3 si1](kifvvkw5)",
-      "exampleSentences": [
-        {
-          "id": "ns96st7j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222558"
-        },
-        {
-          "id": "qa36aqjx",
-          "corpus": "cantohok",
-          "line": "qa36aqjx"
-        },
-        {
-          "id": "v9iovzc5",
-          "corpus": "cantohok",
-          "line": "mjdyc41d"
-        },
-        {
-          "id": "m8zlrvp4",
-          "corpus": "tatoeba",
-          "line": "6479301"
-        }
-      ]
+      "word": "meaningless"
     }
   ],
   "traditional": "冇意思",
   "jyutping": "mou5 ji3 si1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. a made-up word or a random sign: 嗰個字冇意思 go2 go3 zi6 mou5 ji3 si1 \"that word doesn't mean anything\". Opposite: [有意思 jau5 ji3 si1](kifvvkw5)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ns96st7j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222558"
+    },
+    {
+      "id": "qa36aqjx",
+      "corpus": "cantohok",
+      "line": "qa36aqjx"
+    },
+    {
+      "id": "v9iovzc5",
+      "corpus": "cantohok",
+      "line": "mjdyc41d"
+    },
+    {
+      "id": "m8zlrvp4",
+      "corpus": "tatoeba",
+      "line": "6479301"
+    }
+  ]
 }

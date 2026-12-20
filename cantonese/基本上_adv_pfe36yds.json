@@ -1,93 +1,81 @@
 {
   "id": "pfe36yds",
   "partOfSpeech": "adv",
+  "meaning": "basically, for the most part",
   "english": [
     {
       "id": "mhj6mjfd",
-      "word": "basically",
-      "meaning": "basically, for the most part",
-      "exampleSentences": [
-        {
-          "id": "0pi9g4l0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843191"
-        },
-        {
-          "id": "wv8591gb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38888038"
-        },
-        {
-          "id": "3h2piv13",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40835086"
-        },
-        {
-          "id": "z75clxes",
-          "corpus": "hkcancor",
-          "line": "a465a0d8af71677e"
-        },
-        {
-          "id": "i1d3zsxb",
-          "corpus": "hkcancor",
-          "line": "c4cbf76e8a3e7f60"
-        },
-        {
-          "id": "l8gsv3p6",
-          "corpus": "cantohok",
-          "line": "l8gsv3p6"
-        }
-      ]
+      "word": "basically"
     },
     {
       "id": "1bkcrfsy",
-      "word": "essentially",
-      "meaning": "basically, for the most part",
-      "exampleSentences": [
-        {
-          "id": "0f3rp7po",
-          "corpus": "tatoeba",
-          "line": "10645911"
-        }
-      ]
+      "word": "essentially"
     },
     {
       "id": "4jipgity",
-      "word": "mostly",
-      "meaning": "basically, for the most part",
-      "exampleSentences": [
-        {
-          "id": "i4hteg59",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37047393"
-        },
-        {
-          "id": "qh1skat6",
-          "corpus": "cantohok",
-          "line": "qh1skat6"
-        }
-      ]
+      "word": "mostly"
     },
     {
       "id": "y47ddkjf",
-      "word": "largely",
-      "meaning": "basically, for the most part",
-      "exampleSentences": []
+      "word": "largely"
     },
     {
       "id": "4vmukhkx",
-      "word": "practically",
-      "meaning": "basically, for the most part",
-      "exampleSentences": []
+      "word": "practically"
     },
     {
       "id": "298macel",
-      "word": "virtually",
-      "meaning": "basically, for the most part",
-      "exampleSentences": []
+      "word": "virtually"
     }
   ],
   "traditional": "基本上",
   "jyutping": "gei1 bun2 soeng6",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "0pi9g4l0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843191"
+    },
+    {
+      "id": "wv8591gb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38888038"
+    },
+    {
+      "id": "3h2piv13",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40835086"
+    },
+    {
+      "id": "z75clxes",
+      "corpus": "hkcancor",
+      "line": "a465a0d8af71677e"
+    },
+    {
+      "id": "i1d3zsxb",
+      "corpus": "hkcancor",
+      "line": "c4cbf76e8a3e7f60"
+    },
+    {
+      "id": "l8gsv3p6",
+      "corpus": "cantohok",
+      "line": "l8gsv3p6"
+    },
+    {
+      "id": "0f3rp7po",
+      "corpus": "tatoeba",
+      "line": "10645911"
+    },
+    {
+      "id": "i4hteg59",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37047393"
+    },
+    {
+      "id": "qh1skat6",
+      "corpus": "cantohok",
+      "line": "qh1skat6"
+    }
+  ]
 }

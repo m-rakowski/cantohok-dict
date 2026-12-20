@@ -1,38 +1,35 @@
 {
   "id": "xcd3sx24",
   "partOfSpeech": "noun",
+  "meaning": "religious belief",
   "english": [
     {
       "id": "0kn0i6fm",
-      "word": "religious faith",
-      "meaning": "religious belief",
-      "exampleSentences": [
-        {
-          "id": "jam4uz7c",
-          "corpus": "cantohok",
-          "line": "jam4uz7c"
-        },
-        {
-          "id": "i5vk7x0q",
-          "corpus": "cantohok",
-          "line": "wxm42f1x"
-        }
-      ]
+      "word": "religious faith"
     },
     {
       "id": "fnr5800l",
-      "word": "faith",
-      "meaning": "religious belief",
-      "exampleSentences": [
-        {
-          "id": "y3aqs68a",
-          "corpus": "cantohok",
-          "line": "y3aqs68a"
-        }
-      ]
+      "word": "faith"
     }
   ],
   "traditional": "信仰",
   "jyutping": "seon3 joeng5",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jam4uz7c",
+      "corpus": "cantohok",
+      "line": "jam4uz7c"
+    },
+    {
+      "id": "i5vk7x0q",
+      "corpus": "cantohok",
+      "line": "wxm42f1x"
+    },
+    {
+      "id": "y3aqs68a",
+      "corpus": "cantohok",
+      "line": "y3aqs68a"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "l8ggx1i9",
   "partOfSpeech": "pron",
+  "meaning": "a certain unnamed person",
   "english": [
     {
       "id": "lfrom8c4",
-      "word": "someone",
-      "meaning": "a certain unnamed person",
-      "register": "written",
-      "note": "written or formal. In speech, usually [有人 jau5 jan4](supvmccn) or [有個人 jau5 go3 jan4](qycwwa7t)",
-      "exampleSentences": [
-        {
-          "id": "n7vq522p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212201"
-        },
-        {
-          "id": "l4k1cyi6",
-          "corpus": "cantohok",
-          "line": "l4k1cyi6"
-        }
-      ]
+      "word": "someone"
     }
   ],
   "traditional": "某人",
   "jyutping": "mau5 jan4",
-  "cantonesePartOfSpeech": "pronoun"
+  "register": "written",
+  "note": "written or formal. In speech, usually [有人 jau5 jan4](supvmccn) or [有個人 jau5 go3 jan4](qycwwa7t)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "n7vq522p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212201"
+    },
+    {
+      "id": "l4k1cyi6",
+      "corpus": "cantohok",
+      "line": "l4k1cyi6"
+    }
+  ]
 }

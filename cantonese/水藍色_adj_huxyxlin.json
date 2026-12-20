@@ -1,26 +1,26 @@
 {
   "id": "huxyxlin",
   "partOfSpeech": "adj",
+  "meaning": "light greenish-blue colour",
   "english": [
     {
       "id": "a732aplx",
-      "word": "aqua",
-      "meaning": "light greenish-blue colour",
-      "exampleSentences": [
-        {
-          "id": "z766lngw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40641507"
-        },
-        {
-          "id": "yzlsi454",
-          "corpus": "cantohok",
-          "line": "yzlsi454"
-        }
-      ]
+      "word": "aqua"
     }
   ],
   "traditional": "水藍色",
   "jyutping": "seoi2 laam4 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z766lngw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40641507"
+    },
+    {
+      "id": "yzlsi454",
+      "corpus": "cantohok",
+      "line": "yzlsi454"
+    }
+  ]
 }

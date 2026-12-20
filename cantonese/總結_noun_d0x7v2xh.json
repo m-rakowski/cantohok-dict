@@ -1,43 +1,40 @@
 {
   "id": "d0x7v2xh",
   "partOfSpeech": "noun",
+  "meaning": "recap of the main points",
   "english": [
     {
       "id": "eptuilin",
-      "word": "summary",
-      "meaning": "recap of the main points",
-      "exampleSentences": [
-        {
-          "id": "u08d5tbt",
-          "corpus": "cantohok",
-          "line": "u08d5tbt"
-        }
-      ]
+      "word": "summary"
     },
     {
       "id": "8xdv8opt",
-      "word": "summing-up",
-      "meaning": "recap of the main points",
-      "exampleSentences": [
-        {
-          "id": "easr7e8d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282254"
-        },
-        {
-          "id": "ovum570e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31211919"
-        },
-        {
-          "id": "v6mo6eaq",
-          "corpus": "cantohok",
-          "line": "v6mo6eaq"
-        }
-      ]
+      "word": "summing-up"
     }
   ],
   "traditional": "總結",
   "jyutping": "zung2 git3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "u08d5tbt",
+      "corpus": "cantohok",
+      "line": "u08d5tbt"
+    },
+    {
+      "id": "easr7e8d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282254"
+    },
+    {
+      "id": "ovum570e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31211919"
+    },
+    {
+      "id": "v6mo6eaq",
+      "corpus": "cantohok",
+      "line": "v6mo6eaq"
+    }
+  ]
 }

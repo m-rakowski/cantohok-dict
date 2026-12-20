@@ -1,31 +1,31 @@
 {
   "id": "6mue5ct3",
   "partOfSpeech": "noun",
+  "meaning": "territory ruled by another country",
   "english": [
     {
       "id": "v6s15n9e",
-      "word": "colony",
-      "meaning": "territory ruled by another country",
-      "exampleSentences": [
-        {
-          "id": "iotkxg4j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38910564"
-        },
-        {
-          "id": "qofjkf0r",
-          "corpus": "cantohok",
-          "line": "bxrbrm1x"
-        },
-        {
-          "id": "m841wwyx",
-          "corpus": "cantohok",
-          "line": "m9xij8zy"
-        }
-      ]
+      "word": "colony"
     }
   ],
   "traditional": "殖民地",
   "jyutping": "zik6 man4 dei6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "iotkxg4j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38910564"
+    },
+    {
+      "id": "qofjkf0r",
+      "corpus": "cantohok",
+      "line": "bxrbrm1x"
+    },
+    {
+      "id": "m841wwyx",
+      "corpus": "cantohok",
+      "line": "m9xij8zy"
+    }
+  ]
 }

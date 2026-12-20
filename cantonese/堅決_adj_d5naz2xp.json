@@ -1,38 +1,35 @@
 {
   "id": "d5naz2xp",
   "partOfSpeech": "adj",
+  "meaning": "resolute, not giving way",
   "english": [
     {
       "id": "58ps5oe3",
-      "word": "determined",
-      "meaning": "resolute, not giving way",
-      "exampleSentences": [
-        {
-          "id": "3esxcoja",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223927"
-        },
-        {
-          "id": "unw00un9",
-          "corpus": "cantohok",
-          "line": "unw00un9"
-        }
-      ]
+      "word": "determined"
     },
     {
       "id": "u2aj5x4f",
-      "word": "firm",
-      "meaning": "resolute, not giving way",
-      "exampleSentences": [
-        {
-          "id": "0nyp925t",
-          "corpus": "cantohok",
-          "line": "0nyp925t"
-        }
-      ]
+      "word": "firm"
     }
   ],
   "traditional": "堅決",
   "jyutping": "gin1 kyut3",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "3esxcoja",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223927"
+    },
+    {
+      "id": "unw00un9",
+      "corpus": "cantohok",
+      "line": "unw00un9"
+    },
+    {
+      "id": "0nyp925t",
+      "corpus": "cantohok",
+      "line": "0nyp925t"
+    }
+  ]
 }

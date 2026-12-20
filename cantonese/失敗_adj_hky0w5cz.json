@@ -1,31 +1,31 @@
 {
   "id": "hky0w5cz",
   "partOfSpeech": "adj",
+  "meaning": "unsuccessful, ending in failure",
   "english": [
     {
       "id": "r94an8i8",
-      "word": "unsuccessful",
-      "meaning": "unsuccessful, ending in failure",
-      "exampleSentences": [
-        {
-          "id": "hok14kn6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604389"
-        },
-        {
-          "id": "z3h2xgwf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39115362"
-        },
-        {
-          "id": "hkbj2xgx",
-          "corpus": "cantohok",
-          "line": "hkbj2xgx"
-        }
-      ]
+      "word": "unsuccessful"
     }
   ],
   "traditional": "失敗",
   "jyutping": "sat1 baai6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hok14kn6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604389"
+    },
+    {
+      "id": "z3h2xgwf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39115362"
+    },
+    {
+      "id": "hkbj2xgx",
+      "corpus": "cantohok",
+      "line": "hkbj2xgx"
+    }
+  ]
 }

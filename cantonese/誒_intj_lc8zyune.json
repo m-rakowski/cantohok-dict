@@ -1,31 +1,31 @@
 {
   "id": "lc8zyune",
   "partOfSpeech": "intj",
+  "meaning": "hesitation sound while thinking",
   "english": [
     {
       "id": "4naf4sly",
-      "word": "er",
-      "meaning": "hesitation sound while thinking",
-      "exampleSentences": [
-        {
-          "id": "plrsjf7p",
-          "corpus": "hkcancor",
-          "line": "55498b56edee1b51"
-        },
-        {
-          "id": "s7izx040",
-          "corpus": "hkcancor",
-          "line": "24dd419e056354e4"
-        },
-        {
-          "id": "x44xp116",
-          "corpus": "hkcancor",
-          "line": "f1fdab613a814a13"
-        }
-      ]
+      "word": "er"
     }
   ],
   "traditional": "誒",
   "jyutping": "e6",
-  "cantonesePartOfSpeech": "interjection"
+  "cantonesePartOfSpeech": "interjection",
+  "exampleSentences": [
+    {
+      "id": "plrsjf7p",
+      "corpus": "hkcancor",
+      "line": "55498b56edee1b51"
+    },
+    {
+      "id": "s7izx040",
+      "corpus": "hkcancor",
+      "line": "24dd419e056354e4"
+    },
+    {
+      "id": "x44xp116",
+      "corpus": "hkcancor",
+      "line": "f1fdab613a814a13"
+    }
+  ]
 }

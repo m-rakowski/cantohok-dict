@@ -1,26 +1,26 @@
 {
   "id": "gzzgboa4",
   "partOfSpeech": "verb",
+  "meaning": "to change into another unit or currency",
   "english": [
     {
       "id": "g3sjyck0",
-      "word": "convert",
-      "meaning": "to change into another unit or currency",
-      "exampleSentences": [
-        {
-          "id": "rw8qvuwx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33373611"
-        },
-        {
-          "id": "mhhjqvor",
-          "corpus": "cantohok",
-          "line": "mhhjqvor"
-        }
-      ]
+      "word": "convert"
     }
   ],
   "traditional": "換算",
   "jyutping": "wun6 syun3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "rw8qvuwx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33373611"
+    },
+    {
+      "id": "mhhjqvor",
+      "corpus": "cantohok",
+      "line": "mhhjqvor"
+    }
+  ]
 }

@@ -1,50 +1,41 @@
 {
   "id": "xtnw39qo",
   "partOfSpeech": "noun",
+  "meaning": "joy, a feeling of great happiness",
   "english": [
     {
       "id": "v1dg1l53",
-      "word": "glee",
-      "meaning": "joy, a feeling of great happiness",
-      "register": "written",
-      "note": "written; in speech, usually just say someone is [開心 hoi1 sam1](l9kv3shp) \"happy\"",
-      "exampleSentences": [
-        {
-          "id": "38n5297v",
-          "corpus": "cantohok",
-          "line": "38n5297v"
-        }
-      ]
+      "word": "glee"
     },
     {
       "id": "ulmjba4b",
-      "word": "delight",
-      "meaning": "joy, a feeling of great happiness",
-      "register": "written",
-      "note": "written; in speech, usually just say someone is [開心 hoi1 sam1](l9kv3shp) \"happy\"",
-      "exampleSentences": []
+      "word": "delight"
     },
     {
       "id": "njd173gr",
-      "word": "joy",
-      "meaning": "joy, a feeling of great happiness",
-      "register": "written",
-      "note": "written; in speech, usually just say someone is [開心 hoi1 sam1](l9kv3shp) \"happy\"",
-      "exampleSentences": [
-        {
-          "id": "5q5ubj5r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040476"
-        },
-        {
-          "id": "lmn4qtm2",
-          "corpus": "cantohok",
-          "line": "lmn4qtm2"
-        }
-      ]
+      "word": "joy"
     }
   ],
   "traditional": "喜悅",
   "jyutping": "hei2 jyut6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written; in speech, usually just say someone is [開心 hoi1 sam1](l9kv3shp) \"happy\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "38n5297v",
+      "corpus": "cantohok",
+      "line": "38n5297v"
+    },
+    {
+      "id": "5q5ubj5r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040476"
+    },
+    {
+      "id": "lmn4qtm2",
+      "corpus": "cantohok",
+      "line": "lmn4qtm2"
+    }
+  ]
 }

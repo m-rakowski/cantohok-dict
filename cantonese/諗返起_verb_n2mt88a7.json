@@ -1,50 +1,46 @@
 {
   "id": "n2mt88a7",
   "partOfSpeech": "verb",
+  "meaning": "think back to a past memory",
   "english": [
     {
       "id": "pf63u17k",
-      "word": "reminisce",
-      "meaning": "think back to a past memory",
-      "note": "what comes back to mind goes after it: 諗返起細個嗰陣 nam2 faan1 hei2 sai3 go3 go2 zan6 \"think back to when I was little\"",
-      "exampleSentences": [
-        {
-          "id": "7z7krr3t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39319696"
-        },
-        {
-          "id": "ck1fvdge",
-          "corpus": "tatoeba",
-          "line": "422007"
-        },
-        {
-          "id": "g377gkuc",
-          "corpus": "cantohok",
-          "line": "g377gkuc"
-        }
-      ]
+      "word": "reminisce"
     },
     {
       "id": "ymjaq1lt",
-      "word": "recollect",
-      "meaning": "think back to a past memory",
-      "note": "what comes back to mind goes after it: 諗返起細個嗰陣 nam2 faan1 hei2 sai3 go3 go2 zan6 \"think back to when I was little\"",
-      "exampleSentences": [
-        {
-          "id": "rh1nuyhz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32315678"
-        },
-        {
-          "id": "6s631erh",
-          "corpus": "cantohok",
-          "line": "6s631erh"
-        }
-      ]
+      "word": "recollect"
     }
   ],
   "traditional": "諗返起",
   "jyutping": "nam2 faan1 hei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what comes back to mind goes after it: 諗返起細個嗰陣 nam2 faan1 hei2 sai3 go3 go2 zan6 \"think back to when I was little\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7z7krr3t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39319696"
+    },
+    {
+      "id": "ck1fvdge",
+      "corpus": "tatoeba",
+      "line": "422007"
+    },
+    {
+      "id": "g377gkuc",
+      "corpus": "cantohok",
+      "line": "g377gkuc"
+    },
+    {
+      "id": "rh1nuyhz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32315678"
+    },
+    {
+      "id": "6s631erh",
+      "corpus": "cantohok",
+      "line": "6s631erh"
+    }
+  ]
 }

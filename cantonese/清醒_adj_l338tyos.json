@@ -1,60 +1,56 @@
 {
   "id": "l338tyos",
   "partOfSpeech": "adj",
+  "meaning": "awake and clear-headed",
   "english": [
     {
       "id": "5eas7mmt",
-      "word": "awake",
-      "meaning": "awake and clear-headed",
-      "note": "stresses having a clear, alert mind, eg. after a few drinks or just after getting up. For waking up, the verb is [醒 seng2](9ns8e9qh)",
-      "exampleSentences": [
-        {
-          "id": "5sjnkvej",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41000017"
-        },
-        {
-          "id": "aefbfs1u",
-          "corpus": "cantohok",
-          "line": "imb7o3uc"
-        },
-        {
-          "id": "y61wkte8",
-          "corpus": "cantohok",
-          "line": "y61wkte8"
-        }
-      ]
+      "word": "awake"
     },
     {
       "id": "yzkdlb1k",
-      "word": "conscious",
-      "meaning": "awake and clear-headed",
-      "note": "stresses having a clear, alert mind, eg. after a few drinks or just after getting up. For waking up, the verb is [醒 seng2](9ns8e9qh)",
-      "exampleSentences": [
-        {
-          "id": "q1dwf1ws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949848"
-        },
-        {
-          "id": "15flus0m",
-          "corpus": "cantohok",
-          "line": "15flus0m"
-        },
-        {
-          "id": "8ne76so8",
-          "corpus": "cantohok",
-          "line": "39yx4bsa"
-        },
-        {
-          "id": "tu57ruzk",
-          "corpus": "cantohok",
-          "line": "2v8ere86"
-        }
-      ]
+      "word": "conscious"
     }
   ],
   "traditional": "清醒",
   "jyutping": "cing1 sing2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "stresses having a clear, alert mind, eg. after a few drinks or just after getting up. For waking up, the verb is [醒 seng2](9ns8e9qh)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "5sjnkvej",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41000017"
+    },
+    {
+      "id": "aefbfs1u",
+      "corpus": "cantohok",
+      "line": "imb7o3uc"
+    },
+    {
+      "id": "y61wkte8",
+      "corpus": "cantohok",
+      "line": "y61wkte8"
+    },
+    {
+      "id": "q1dwf1ws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949848"
+    },
+    {
+      "id": "15flus0m",
+      "corpus": "cantohok",
+      "line": "15flus0m"
+    },
+    {
+      "id": "8ne76so8",
+      "corpus": "cantohok",
+      "line": "39yx4bsa"
+    },
+    {
+      "id": "tu57ruzk",
+      "corpus": "cantohok",
+      "line": "2v8ere86"
+    }
+  ]
 }

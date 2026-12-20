@@ -1,45 +1,41 @@
 {
   "id": "5oiu5rb9",
   "partOfSpeech": "noun",
+  "meaning": "survey form with questions to fill in",
   "english": [
     {
       "id": "cfcac8oo",
-      "word": "questionnaire",
-      "meaning": "survey form with questions to fill in",
-      "note": "counted with [份 fan6](p53pvwtf). You [填 tin4](c8bo58in) it in",
-      "exampleSentences": [
-        {
-          "id": "c9tx1kpi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575754"
-        },
-        {
-          "id": "p21eqjqu",
-          "corpus": "cantohok",
-          "line": "p21eqjqu"
-        },
-        {
-          "id": "rl1tq6hs",
-          "corpus": "cantohok",
-          "line": "6xutz6dq"
-        }
-      ]
+      "word": "questionnaire"
     },
     {
       "id": "200k764w",
-      "word": "survey",
-      "meaning": "survey form with questions to fill in",
-      "note": "counted with [份 fan6](p53pvwtf). You [填 tin4](c8bo58in) it in",
-      "exampleSentences": [
-        {
-          "id": "wksm66rx",
-          "corpus": "cantohok",
-          "line": "wksm66rx"
-        }
-      ]
+      "word": "survey"
     }
   ],
   "traditional": "問卷",
   "jyutping": "man6 gyun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [份 fan6](p53pvwtf). You [填 tin4](c8bo58in) it in",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c9tx1kpi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575754"
+    },
+    {
+      "id": "p21eqjqu",
+      "corpus": "cantohok",
+      "line": "p21eqjqu"
+    },
+    {
+      "id": "rl1tq6hs",
+      "corpus": "cantohok",
+      "line": "6xutz6dq"
+    },
+    {
+      "id": "wksm66rx",
+      "corpus": "cantohok",
+      "line": "wksm66rx"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "azkppko5",
   "partOfSpeech": "noun",
+  "meaning": "province, a region of a country",
   "english": [
     {
       "id": "ip32mbgb",
-      "word": "province",
-      "meaning": "province, a region of a country",
-      "note": "after the name of a province, use [省 saang2](qd93w7al)",
-      "exampleSentences": [
-        {
-          "id": "x9az74rm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38900731"
-        },
-        {
-          "id": "yxkbxswa",
-          "corpus": "cantohok",
-          "line": "yxkbxswa"
-        }
-      ]
+      "word": "province"
     }
   ],
   "traditional": "省份",
   "jyutping": "saang2 fan6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "after the name of a province, use [省 saang2](qd93w7al)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "x9az74rm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38900731"
+    },
+    {
+      "id": "yxkbxswa",
+      "corpus": "cantohok",
+      "line": "yxkbxswa"
+    }
+  ]
 }

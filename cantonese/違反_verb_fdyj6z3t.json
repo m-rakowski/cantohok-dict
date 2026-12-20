@@ -1,68 +1,60 @@
 {
   "id": "fdyj6z3t",
   "partOfSpeech": "verb",
+  "meaning": "to break a law, rule or agreement",
   "english": [
     {
       "id": "xtix5huj",
-      "word": "violate",
-      "meaning": "to break a law, rule or agreement",
-      "note": "for laws, rules and agreements, not for physically breaking things",
-      "exampleSentences": [
-        {
-          "id": "i9xoetuf",
-          "corpus": "cantohok",
-          "line": "i9xoetuf"
-        },
-        {
-          "id": "xsu37nr9",
-          "corpus": "cantohok",
-          "line": "vkbmzzkb"
-        }
-      ]
+      "word": "violate"
     },
     {
       "id": "qprt25ma",
-      "word": "infringe",
-      "meaning": "to break a law, rule or agreement",
-      "note": "for laws, rules and agreements, not for physically breaking things",
-      "exampleSentences": [
-        {
-          "id": "0b8mbadr",
-          "corpus": "cantohok",
-          "line": "0b8mbadr"
-        },
-        {
-          "id": "q8b31tt7",
-          "corpus": "cantohok",
-          "line": "s1ana67s"
-        }
-      ]
+      "word": "infringe"
     },
     {
       "id": "av1strxd",
-      "word": "break",
-      "meaning": "to break a law, rule or agreement",
-      "note": "for laws, rules and agreements, not for physically breaking things",
-      "exampleSentences": [
-        {
-          "id": "rzfpnyvm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929306"
-        },
-        {
-          "id": "eq8i46v2",
-          "corpus": "cantohok",
-          "line": "eq8i46v2"
-        },
-        {
-          "id": "xiztnvui",
-          "corpus": "cantohok",
-          "line": "76y2sajx"
-        }
-      ]
+      "word": "break"
     }
   ],
   "traditional": "違反",
   "jyutping": "wai4 faan2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for laws, rules and agreements, not for physically breaking things",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "i9xoetuf",
+      "corpus": "cantohok",
+      "line": "i9xoetuf"
+    },
+    {
+      "id": "xsu37nr9",
+      "corpus": "cantohok",
+      "line": "vkbmzzkb"
+    },
+    {
+      "id": "0b8mbadr",
+      "corpus": "cantohok",
+      "line": "0b8mbadr"
+    },
+    {
+      "id": "q8b31tt7",
+      "corpus": "cantohok",
+      "line": "s1ana67s"
+    },
+    {
+      "id": "rzfpnyvm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929306"
+    },
+    {
+      "id": "eq8i46v2",
+      "corpus": "cantohok",
+      "line": "eq8i46v2"
+    },
+    {
+      "id": "xiztnvui",
+      "corpus": "cantohok",
+      "line": "76y2sajx"
+    }
+  ]
 }

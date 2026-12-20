@@ -1,35 +1,31 @@
 {
   "id": "y8ksnqiu",
   "partOfSpeech": "adj",
+  "meaning": "not famous, little known",
   "english": [
     {
       "id": "15ung3uv",
-      "word": "unknown",
-      "meaning": "not famous, little known",
-      "note": "opposite: [出名 ceot1 meng2](eznuv166) \"famous\"",
-      "exampleSentences": [
-        {
-          "id": "4s6c78r3",
-          "corpus": "cantohok",
-          "line": "4s6c78r3"
-        }
-      ]
+      "word": "unknown"
     },
     {
       "id": "kqg4emxc",
-      "word": "obscure",
-      "meaning": "not famous, little known",
-      "note": "opposite: [出名 ceot1 meng2](eznuv166) \"famous\"",
-      "exampleSentences": [
-        {
-          "id": "6597crzy",
-          "corpus": "cantohok",
-          "line": "6597crzy"
-        }
-      ]
+      "word": "obscure"
     }
   ],
   "traditional": "唔出名",
   "jyutping": "m4 ceot1 meng2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [出名 ceot1 meng2](eznuv166) \"famous\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "4s6c78r3",
+      "corpus": "cantohok",
+      "line": "4s6c78r3"
+    },
+    {
+      "id": "6597crzy",
+      "corpus": "cantohok",
+      "line": "6597crzy"
+    }
+  ]
 }

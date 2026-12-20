@@ -1,36 +1,36 @@
 {
   "id": "tto3iiga",
   "partOfSpeech": "noun",
+  "meaning": "repeated changing back and forth",
   "english": [
     {
       "id": "qtjrcybx",
-      "word": "fluctuation",
-      "meaning": "repeated changing back and forth",
-      "exampleSentences": [
-        {
-          "id": "h75se4np",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070311"
-        },
-        {
-          "id": "p1tvmf38",
-          "corpus": "hkcancor",
-          "line": "907eb16e8655a96a"
-        },
-        {
-          "id": "k483omyl",
-          "corpus": "cantohok",
-          "line": "k483omyl"
-        },
-        {
-          "id": "teltx1qt",
-          "corpus": "cantohok",
-          "line": "q41cr9jj"
-        }
-      ]
+      "word": "fluctuation"
     }
   ],
   "traditional": "反覆",
   "jyutping": "faan2 fuk1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "h75se4np",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070311"
+    },
+    {
+      "id": "p1tvmf38",
+      "corpus": "hkcancor",
+      "line": "907eb16e8655a96a"
+    },
+    {
+      "id": "k483omyl",
+      "corpus": "cantohok",
+      "line": "k483omyl"
+    },
+    {
+      "id": "teltx1qt",
+      "corpus": "cantohok",
+      "line": "q41cr9jj"
+    }
+  ]
 }

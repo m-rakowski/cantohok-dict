@@ -1,37 +1,37 @@
 {
   "id": "eulvxw6g",
   "partOfSpeech": "noun",
+  "meaning": "spoken language, dialect",
   "english": [
     {
       "id": "9id29szn",
-      "word": "language",
-      "meaning": "spoken language, dialect",
-      "note": "often follows a place name to mean the speech of that place, with the tone changing to waa2: [廣東話 gwong2 dung1 waa2](bevzksnu) \"Cantonese\"",
-      "exampleSentences": [
-        {
-          "id": "z6qd524h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966402"
-        },
-        {
-          "id": "zy801p5g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111375"
-        },
-        {
-          "id": "zik2iov3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113165"
-        },
-        {
-          "id": "bbmlo0je",
-          "corpus": "cantohok",
-          "line": "bbmlo0je"
-        }
-      ]
+      "word": "language"
     }
   ],
   "traditional": "話",
   "jyutping": "waa6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "often follows a place name to mean the speech of that place, with the tone changing to waa2: [廣東話 gwong2 dung1 waa2](bevzksnu) \"Cantonese\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z6qd524h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966402"
+    },
+    {
+      "id": "zy801p5g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111375"
+    },
+    {
+      "id": "zik2iov3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113165"
+    },
+    {
+      "id": "bbmlo0je",
+      "corpus": "cantohok",
+      "line": "bbmlo0je"
+    }
+  ]
 }

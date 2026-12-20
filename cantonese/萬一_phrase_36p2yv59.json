@@ -1,42 +1,42 @@
 {
   "id": "36p2yv59",
   "partOfSpeech": "phrase",
+  "meaning": "if by any chance (something bad happens)",
   "english": [
     {
       "id": "59k37hwr",
-      "word": "in case",
-      "meaning": "if by any chance (something bad happens)",
-      "note": "starts the part about something unlikely and unwanted: 萬一落雨 maan6 jat1 lok6 jyu5 \"in case it rains\"",
-      "exampleSentences": [
-        {
-          "id": "2xw89y1r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40808538"
-        },
-        {
-          "id": "v0uzfb0x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907352"
-        },
-        {
-          "id": "6gjsld84",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750481"
-        },
-        {
-          "id": "slzotl33",
-          "corpus": "hkcancor",
-          "line": "2593a11b0d944f52"
-        },
-        {
-          "id": "buuobnqh",
-          "corpus": "hambaanglaang",
-          "line": "00195p#0027"
-        }
-      ]
+      "word": "in case"
     }
   ],
   "traditional": "萬一",
   "jyutping": "maan6 jat1",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "starts the part about something unlikely and unwanted: 萬一落雨 maan6 jat1 lok6 jyu5 \"in case it rains\"",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "2xw89y1r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40808538"
+    },
+    {
+      "id": "v0uzfb0x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907352"
+    },
+    {
+      "id": "6gjsld84",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750481"
+    },
+    {
+      "id": "slzotl33",
+      "corpus": "hkcancor",
+      "line": "2593a11b0d944f52"
+    },
+    {
+      "id": "buuobnqh",
+      "corpus": "hambaanglaang",
+      "line": "00195p#0027"
+    }
+  ]
 }

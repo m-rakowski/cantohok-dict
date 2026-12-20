@@ -1,33 +1,30 @@
 {
   "id": "gsbao5lm",
   "partOfSpeech": "noun",
+  "meaning": "chimney or smokestack",
   "english": [
     {
       "id": "v23uc6w5",
-      "word": "chimney",
-      "meaning": "chimney or smokestack",
-      "exampleSentences": [
-        {
-          "id": "swyjh4bd",
-          "corpus": "cantohok",
-          "line": "swyjh4bd"
-        }
-      ]
+      "word": "chimney"
     },
     {
       "id": "krbohszm",
-      "word": "smokestack",
-      "meaning": "chimney or smokestack",
-      "exampleSentences": [
-        {
-          "id": "mau9enuy",
-          "corpus": "cantohok",
-          "line": "mau9enuy"
-        }
-      ]
+      "word": "smokestack"
     }
   ],
   "traditional": "煙囪",
   "jyutping": "jin1 cung1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "swyjh4bd",
+      "corpus": "cantohok",
+      "line": "swyjh4bd"
+    },
+    {
+      "id": "mau9enuy",
+      "corpus": "cantohok",
+      "line": "mau9enuy"
+    }
+  ]
 }

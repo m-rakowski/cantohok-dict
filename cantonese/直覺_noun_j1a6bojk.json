@@ -1,47 +1,40 @@
 {
   "id": "j1a6bojk",
   "partOfSpeech": "noun",
+  "meaning": "gut feeling, knowing something without reasoning it out",
   "english": [
     {
       "id": "pt1ft1rc",
-      "word": "intuition",
-      "meaning": "gut feeling, knowing something without reasoning it out",
-      "note": "for inborn instinct, as in animals, the word is 本能 bun2 nang4",
-      "exampleSentences": [
-        {
-          "id": "vjusxw90",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39107242"
-        },
-        {
-          "id": "tw6c9nvv",
-          "corpus": "cantohok",
-          "line": "tw6c9nvv"
-        }
-      ]
+      "word": "intuition"
     },
     {
       "id": "rxgeexcw",
-      "word": "instinct",
-      "meaning": "gut feeling, knowing something without reasoning it out",
-      "note": "for inborn instinct, as in animals, the word is 本能 bun2 nang4",
-      "exampleSentences": [
-        {
-          "id": "7pql4dh5",
-          "corpus": "cantohok",
-          "line": "7pql4dh5"
-        }
-      ]
+      "word": "instinct"
     },
     {
       "id": "lnadg2md",
-      "word": "hunch",
-      "meaning": "gut feeling, knowing something without reasoning it out",
-      "note": "for inborn instinct, as in animals, the word is 本能 bun2 nang4",
-      "exampleSentences": []
+      "word": "hunch"
     }
   ],
   "traditional": "直覺",
   "jyutping": "zik6 gok3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for inborn instinct, as in animals, the word is 本能 bun2 nang4",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vjusxw90",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39107242"
+    },
+    {
+      "id": "tw6c9nvv",
+      "corpus": "cantohok",
+      "line": "tw6c9nvv"
+    },
+    {
+      "id": "7pql4dh5",
+      "corpus": "cantohok",
+      "line": "7pql4dh5"
+    }
+  ]
 }

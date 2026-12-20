@@ -1,91 +1,78 @@
 {
   "id": "jpx5r70w",
   "partOfSpeech": "adv",
+  "meaning": "so, that's why",
   "english": [
     {
       "id": "uy03jmx4",
-      "word": "therefore",
-      "meaning": "so, that's why",
-      "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
-      "exampleSentences": [
-        {
-          "id": "vn61wil2",
-          "corpus": "tatoeba",
-          "line": "1733266"
-        },
-        {
-          "id": "vvwepg6r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851836"
-        },
-        {
-          "id": "98msa8e3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263492"
-        },
-        {
-          "id": "oyv16l9w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38905508"
-        },
-        {
-          "id": "boni8t11",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228627"
-        },
-        {
-          "id": "4a7jmiwf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999841"
-        },
-        {
-          "id": "r1n2qkcm",
-          "corpus": "cantohok",
-          "line": "r1n2qkcm"
-        }
-      ]
+      "word": "therefore"
     },
     {
       "id": "klnk4gof",
-      "word": "consequently",
-      "meaning": "so, that's why",
-      "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
-      "exampleSentences": []
+      "word": "consequently"
     },
     {
       "id": "tz7nlh7e",
-      "word": "hence",
-      "meaning": "so, that's why",
-      "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
-      "exampleSentences": []
+      "word": "hence"
     },
     {
       "id": "nl88ro7z",
-      "word": "thus",
-      "meaning": "so, that's why",
-      "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
-      "exampleSentences": []
+      "word": "thus"
     },
     {
       "id": "e7bv5n1y",
-      "word": "that's why",
-      "meaning": "so, that's why",
-      "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
-      "exampleSentences": [
-        {
-          "id": "per33bsq",
-          "corpus": "cantohok",
-          "line": "per33bsq"
-        },
-        {
-          "id": "ucu8zfy4",
-          "corpus": "tatoeba",
-          "line": "1567831"
-        }
-      ]
+      "word": "that's why"
     }
   ],
   "traditional": "所以",
   "jyutping": "so2 ji5",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes in front of the result, often after a reason with 因為 jan1 wai6 \"because\": 我病咗，所以冇返學 ngo5 beng6 zo2, so2 ji5 mou5 faan1 hok6 \"I was sick, so I didn't go to school\"",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "vn61wil2",
+      "corpus": "tatoeba",
+      "line": "1733266"
+    },
+    {
+      "id": "vvwepg6r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851836"
+    },
+    {
+      "id": "98msa8e3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263492"
+    },
+    {
+      "id": "oyv16l9w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38905508"
+    },
+    {
+      "id": "boni8t11",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228627"
+    },
+    {
+      "id": "4a7jmiwf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999841"
+    },
+    {
+      "id": "r1n2qkcm",
+      "corpus": "cantohok",
+      "line": "r1n2qkcm"
+    },
+    {
+      "id": "per33bsq",
+      "corpus": "cantohok",
+      "line": "per33bsq"
+    },
+    {
+      "id": "ucu8zfy4",
+      "corpus": "tatoeba",
+      "line": "1567831"
+    }
+  ]
 }

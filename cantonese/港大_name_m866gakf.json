@@ -1,22 +1,22 @@
 {
   "id": "m866gakf",
   "partOfSpeech": "name",
+  "meaning": "the University of Hong Kong",
   "english": [
     {
       "id": "lug77tz1",
-      "word": "HKU",
-      "meaning": "the University of Hong Kong",
-      "note": "short for 香港大學 hoeng1 gong2 daai6 hok6",
-      "exampleSentences": [
-        {
-          "id": "m3fp6qir",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40821762"
-        }
-      ]
+      "word": "HKU"
     }
   ],
   "traditional": "港大",
   "jyutping": "gong2 daai6",
-  "cantonesePartOfSpeech": "abbreviation"
+  "note": "short for 香港大學 hoeng1 gong2 daai6 hok6",
+  "cantonesePartOfSpeech": "abbreviation",
+  "exampleSentences": [
+    {
+      "id": "m3fp6qir",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40821762"
+    }
+  ]
 }

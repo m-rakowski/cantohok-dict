@@ -1,35 +1,31 @@
 {
   "id": "7d4ckam3",
   "partOfSpeech": "noun",
+  "meaning": "a single step of a staircase",
   "english": [
     {
       "id": "5g8gswwk",
-      "word": "stair",
-      "meaning": "a single step of a staircase",
-      "note": "the whole staircase is [樓梯 lau4 tai1](gutzqp5u)",
-      "exampleSentences": [
-        {
-          "id": "ysrjlkml",
-          "corpus": "cantohok",
-          "line": "ysrjlkml"
-        }
-      ]
+      "word": "stair"
     },
     {
       "id": "3xwqkh5w",
-      "word": "step",
-      "meaning": "a single step of a staircase",
-      "note": "the whole staircase is [樓梯 lau4 tai1](gutzqp5u)",
-      "exampleSentences": [
-        {
-          "id": "teyqgx5h",
-          "corpus": "cantohok",
-          "line": "teyqgx5h"
-        }
-      ]
+      "word": "step"
     }
   ],
   "traditional": "梯級",
   "jyutping": "tai1 kap1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the whole staircase is [樓梯 lau4 tai1](gutzqp5u)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ysrjlkml",
+      "corpus": "cantohok",
+      "line": "ysrjlkml"
+    },
+    {
+      "id": "teyqgx5h",
+      "corpus": "cantohok",
+      "line": "teyqgx5h"
+    }
+  ]
 }

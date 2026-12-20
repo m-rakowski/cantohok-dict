@@ -1,41 +1,41 @@
 {
   "id": "457b4ey0",
   "partOfSpeech": "verb",
+  "meaning": "to comment on or critique",
   "english": [
     {
       "id": "74pnv1n0",
-      "word": "review",
-      "meaning": "to comment on or critique",
-      "exampleSentences": [
-        {
-          "id": "jeq4ramg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604483"
-        },
-        {
-          "id": "zoftmsl8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39222223"
-        },
-        {
-          "id": "xoyst7v9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881312"
-        },
-        {
-          "id": "pygwgbnj",
-          "corpus": "hkcancor",
-          "line": "b458ecea00d6aa34"
-        },
-        {
-          "id": "nhbe5v8h",
-          "corpus": "cantohok",
-          "line": "nhbe5v8h"
-        }
-      ]
+      "word": "review"
     }
   ],
   "traditional": "評論",
   "jyutping": "ping4 leon6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jeq4ramg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604483"
+    },
+    {
+      "id": "zoftmsl8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39222223"
+    },
+    {
+      "id": "xoyst7v9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881312"
+    },
+    {
+      "id": "pygwgbnj",
+      "corpus": "hkcancor",
+      "line": "b458ecea00d6aa34"
+    },
+    {
+      "id": "nhbe5v8h",
+      "corpus": "cantohok",
+      "line": "nhbe5v8h"
+    }
+  ]
 }

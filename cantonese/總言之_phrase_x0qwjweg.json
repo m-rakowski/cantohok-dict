@@ -1,27 +1,27 @@
 {
   "id": "x0qwjweg",
   "partOfSpeech": "phrase",
+  "meaning": "to sum up, to put it briefly",
   "english": [
     {
       "id": "6vzdl1g7",
-      "word": "in short",
-      "meaning": "to sum up, to put it briefly",
-      "note": "the fuller form 總而言之 zung2 ji4 jin4 zi1 is more common",
-      "exampleSentences": [
-        {
-          "id": "5hyk7gxe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32804567"
-        },
-        {
-          "id": "ydeg2bbz",
-          "corpus": "hkcancor",
-          "line": "738c923644ac30ee"
-        }
-      ]
+      "word": "in short"
     }
   ],
   "traditional": "總言之",
   "jyutping": "zung2 jin4 zi1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "the fuller form 總而言之 zung2 ji4 jin4 zi1 is more common",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "5hyk7gxe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32804567"
+    },
+    {
+      "id": "ydeg2bbz",
+      "corpus": "hkcancor",
+      "line": "738c923644ac30ee"
+    }
+  ]
 }

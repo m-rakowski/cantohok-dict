@@ -1,75 +1,71 @@
 {
   "id": "ng6mpa0c",
   "partOfSpeech": "pron",
+  "meaning": "all things",
   "english": [
     {
       "id": "6de6zji7",
-      "word": "everything",
-      "meaning": "all things",
-      "note": "usually followed by 都 dou1 before the verb: 所有嘢都好貴 so2 jau5 je5 dou1 hou2 gwai3 \"everything is expensive\"",
-      "exampleSentences": [
-        {
-          "id": "grtdiiyi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058075"
-        },
-        {
-          "id": "qy2m3h4r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061757"
-        },
-        {
-          "id": "ncq2u3ma",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886031"
-        },
-        {
-          "id": "8q0dgb9r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865690"
-        },
-        {
-          "id": "n38lgseu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155489"
-        },
-        {
-          "id": "c5sa1cqg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39602190"
-        },
-        {
-          "id": "6pmh09ay",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879390"
-        },
-        {
-          "id": "yof2vhac",
-          "corpus": "cantohok",
-          "line": "yof2vhac"
-        },
-        {
-          "id": "thytgzry",
-          "corpus": "tatoeba",
-          "line": "4826908"
-        }
-      ]
+      "word": "everything"
     },
     {
       "id": "63lwvq6t",
-      "word": "all",
-      "meaning": "all things",
-      "note": "usually followed by 都 dou1 before the verb: 所有嘢都好貴 so2 jau5 je5 dou1 hou2 gwai3 \"everything is expensive\"",
-      "exampleSentences": [
-        {
-          "id": "wjtdiaxw",
-          "corpus": "cantohok",
-          "line": "wjtdiaxw"
-        }
-      ]
+      "word": "all"
     }
   ],
   "traditional": "所有嘢",
   "jyutping": "so2 jau5 je5",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "usually followed by 都 dou1 before the verb: 所有嘢都好貴 so2 jau5 je5 dou1 hou2 gwai3 \"everything is expensive\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "grtdiiyi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058075"
+    },
+    {
+      "id": "qy2m3h4r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061757"
+    },
+    {
+      "id": "ncq2u3ma",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886031"
+    },
+    {
+      "id": "8q0dgb9r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865690"
+    },
+    {
+      "id": "n38lgseu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155489"
+    },
+    {
+      "id": "c5sa1cqg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39602190"
+    },
+    {
+      "id": "6pmh09ay",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879390"
+    },
+    {
+      "id": "yof2vhac",
+      "corpus": "cantohok",
+      "line": "yof2vhac"
+    },
+    {
+      "id": "thytgzry",
+      "corpus": "tatoeba",
+      "line": "4826908"
+    },
+    {
+      "id": "wjtdiaxw",
+      "corpus": "cantohok",
+      "line": "wjtdiaxw"
+    }
+  ]
 }

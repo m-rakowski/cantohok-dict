@@ -1,64 +1,61 @@
 {
   "id": "chngqrbh",
   "partOfSpeech": "verb",
+  "meaning": "to drink alcohol",
   "english": [
     {
       "id": "ctwe4vme",
-      "word": "drink",
-      "meaning": "to drink alcohol",
-      "note": "Careful: for drinking water, tea and so on, use just [飲 jam2](vpu43paj). 飲酒 always means alcohol: 我好少飲酒 ngo5 hou2 siu2 jam2 zau2 \"I rarely drink\"",
-      "exampleSentences": [
-        {
-          "id": "kj27hkiw",
-          "corpus": "tatoeba",
-          "line": "5373631"
-        },
-        {
-          "id": "6sc0b4yy",
-          "corpus": "tatoeba",
-          "line": "5359809"
-        },
-        {
-          "id": "4qq9pfwb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298129"
-        },
-        {
-          "id": "x740vm7m",
-          "corpus": "tatoeba",
-          "line": "1966590"
-        },
-        {
-          "id": "vrajhis2",
-          "corpus": "cantohok",
-          "line": "vrajhis2"
-        },
-        {
-          "id": "pz9hdan8",
-          "corpus": "cantohok",
-          "line": "vwfs1ro4"
-        },
-        {
-          "id": "limo29do",
-          "corpus": "cantohok",
-          "line": "kg77j412"
-        },
-        {
-          "id": "d9etd9s3",
-          "corpus": "cantohok",
-          "line": "e9dvfuw8"
-        }
-      ]
+      "word": "drink"
     },
     {
       "id": "lzpqzu3x",
-      "word": "drink alcohol",
-      "meaning": "to drink alcohol",
-      "note": "Careful: for drinking water, tea and so on, use just [飲 jam2](vpu43paj). 飲酒 always means alcohol: 我好少飲酒 ngo5 hou2 siu2 jam2 zau2 \"I rarely drink\"",
-      "exampleSentences": []
+      "word": "drink alcohol"
     }
   ],
   "traditional": "飲酒",
   "jyutping": "jam2 zau2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for drinking water, tea and so on, use just [飲 jam2](vpu43paj). 飲酒 always means alcohol: 我好少飲酒 ngo5 hou2 siu2 jam2 zau2 \"I rarely drink\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kj27hkiw",
+      "corpus": "tatoeba",
+      "line": "5373631"
+    },
+    {
+      "id": "6sc0b4yy",
+      "corpus": "tatoeba",
+      "line": "5359809"
+    },
+    {
+      "id": "4qq9pfwb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298129"
+    },
+    {
+      "id": "x740vm7m",
+      "corpus": "tatoeba",
+      "line": "1966590"
+    },
+    {
+      "id": "vrajhis2",
+      "corpus": "cantohok",
+      "line": "vrajhis2"
+    },
+    {
+      "id": "pz9hdan8",
+      "corpus": "cantohok",
+      "line": "vwfs1ro4"
+    },
+    {
+      "id": "limo29do",
+      "corpus": "cantohok",
+      "line": "kg77j412"
+    },
+    {
+      "id": "d9etd9s3",
+      "corpus": "cantohok",
+      "line": "e9dvfuw8"
+    }
+  ]
 }

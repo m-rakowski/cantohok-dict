@@ -1,37 +1,37 @@
 {
   "id": "62os7p2k",
   "partOfSpeech": "verb",
+  "meaning": "give money to charity",
   "english": [
     {
       "id": "ei5fo2e9",
-      "word": "donate money",
-      "meaning": "give money to charity",
-      "note": "with an amount, the number replaces 錢: 捐一百蚊 gyun1 jat1 baak3 man1 \"donate a hundred dollars\"",
-      "exampleSentences": [
-        {
-          "id": "8x7pbym8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35519760"
-        },
-        {
-          "id": "9ltb95hx",
-          "corpus": "cantohok",
-          "line": "9ltb95hx"
-        },
-        {
-          "id": "9vz0nnk0",
-          "corpus": "tatoeba",
-          "line": "4534079"
-        },
-        {
-          "id": "p18ggj9c",
-          "corpus": "cantohok",
-          "line": "ojxgs7vp"
-        }
-      ]
+      "word": "donate money"
     }
   ],
   "traditional": "捐錢",
   "jyutping": "gyun1 cin2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "with an amount, the number replaces 錢: 捐一百蚊 gyun1 jat1 baak3 man1 \"donate a hundred dollars\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8x7pbym8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35519760"
+    },
+    {
+      "id": "9ltb95hx",
+      "corpus": "cantohok",
+      "line": "9ltb95hx"
+    },
+    {
+      "id": "9vz0nnk0",
+      "corpus": "tatoeba",
+      "line": "4534079"
+    },
+    {
+      "id": "p18ggj9c",
+      "corpus": "cantohok",
+      "line": "ojxgs7vp"
+    }
+  ]
 }

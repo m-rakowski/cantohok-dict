@@ -1,57 +1,57 @@
 {
   "id": "tqun0m7n",
   "partOfSpeech": "pron",
+  "meaning": "all people",
   "english": [
     {
       "id": "kbg35cs1",
-      "word": "everybody",
-      "meaning": "all people",
-      "note": "often followed by 都 dou1: 所有人都 so2 jau5 jan4 dou1 \"everyone (all)\". In everyday speech, [大家 daai6 gaa1](4ulfx6k7) is common too.",
-      "exampleSentences": [
-        {
-          "id": "sv45rqbl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843590"
-        },
-        {
-          "id": "rb6g15ax",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38870553"
-        },
-        {
-          "id": "cod02ldw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39311434"
-        },
-        {
-          "id": "wa1bqoo2",
-          "corpus": "cantohok",
-          "line": "wa1bqoo2"
-        },
-        {
-          "id": "q6njvij4",
-          "corpus": "tatoeba",
-          "line": "5738662"
-        },
-        {
-          "id": "wu4ob9ov",
-          "corpus": "cantohok",
-          "line": "b0bzj4vj"
-        },
-        {
-          "id": "a5m74i2s",
-          "corpus": "tatoeba",
-          "line": "1985582"
-        },
-        {
-          "id": "02iccprh",
-          "corpus": "cantohok",
-          "line": "dbqknnx2"
-        }
-      ]
+      "word": "everybody"
     }
   ],
   "traditional": "所有人",
   "jyutping": "so2 jau5 jan4",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "often followed by 都 dou1: 所有人都 so2 jau5 jan4 dou1 \"everyone (all)\". In everyday speech, [大家 daai6 gaa1](4ulfx6k7) is common too.",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "sv45rqbl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843590"
+    },
+    {
+      "id": "rb6g15ax",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38870553"
+    },
+    {
+      "id": "cod02ldw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39311434"
+    },
+    {
+      "id": "wa1bqoo2",
+      "corpus": "cantohok",
+      "line": "wa1bqoo2"
+    },
+    {
+      "id": "q6njvij4",
+      "corpus": "tatoeba",
+      "line": "5738662"
+    },
+    {
+      "id": "wu4ob9ov",
+      "corpus": "cantohok",
+      "line": "b0bzj4vj"
+    },
+    {
+      "id": "a5m74i2s",
+      "corpus": "tatoeba",
+      "line": "1985582"
+    },
+    {
+      "id": "02iccprh",
+      "corpus": "cantohok",
+      "line": "dbqknnx2"
+    }
+  ]
 }

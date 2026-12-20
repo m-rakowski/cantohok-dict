@@ -1,43 +1,40 @@
 {
   "id": "50m7kfvi",
   "partOfSpeech": "noun",
+  "meaning": "something that helps cause a result",
   "english": [
     {
       "id": "1bukj0dw",
-      "word": "factor",
-      "meaning": "something that helps cause a result",
-      "exampleSentences": [
-        {
-          "id": "6zxijz3k",
-          "corpus": "hkcancor",
-          "line": "ec3ffa92c4af6eee"
-        },
-        {
-          "id": "aybgj63y",
-          "corpus": "cantohok",
-          "line": "aybgj63y"
-        },
-        {
-          "id": "ar3bgnfw",
-          "corpus": "cantohok",
-          "line": "j8ar9x3o"
-        }
-      ]
+      "word": "factor"
     },
     {
       "id": "gesckzod",
-      "word": "element",
-      "meaning": "something that helps cause a result",
-      "exampleSentences": [
-        {
-          "id": "47n8dr8k",
-          "corpus": "cantohok",
-          "line": "47n8dr8k"
-        }
-      ]
+      "word": "element"
     }
   ],
   "traditional": "因素",
   "jyutping": "jan1 sou3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6zxijz3k",
+      "corpus": "hkcancor",
+      "line": "ec3ffa92c4af6eee"
+    },
+    {
+      "id": "aybgj63y",
+      "corpus": "cantohok",
+      "line": "aybgj63y"
+    },
+    {
+      "id": "ar3bgnfw",
+      "corpus": "cantohok",
+      "line": "j8ar9x3o"
+    },
+    {
+      "id": "47n8dr8k",
+      "corpus": "cantohok",
+      "line": "47n8dr8k"
+    }
+  ]
 }

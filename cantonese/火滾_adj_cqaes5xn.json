@@ -1,35 +1,31 @@
 {
   "id": "cqaes5xn",
   "partOfSpeech": "adj",
+  "meaning": "very angry, furious",
   "english": [
     {
       "id": "syrgrzio",
-      "word": "angry",
-      "meaning": "very angry, furious",
-      "note": "colloquial and strong, like \"pissed off\". The plain word for \"angry\" is 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "faa7xl9u",
-          "corpus": "cantohok",
-          "line": "faa7xl9u"
-        }
-      ]
+      "word": "angry"
     },
     {
       "id": "sydcztbi",
-      "word": "furious",
-      "meaning": "very angry, furious",
-      "note": "colloquial and strong, like \"pissed off\". The plain word for \"angry\" is 嬲 nau1",
-      "exampleSentences": [
-        {
-          "id": "myqqegem",
-          "corpus": "cantohok",
-          "line": "myqqegem"
-        }
-      ]
+      "word": "furious"
     }
   ],
   "traditional": "火滾",
   "jyutping": "fo2 gwan2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "colloquial and strong, like \"pissed off\". The plain word for \"angry\" is 嬲 nau1",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "faa7xl9u",
+      "corpus": "cantohok",
+      "line": "faa7xl9u"
+    },
+    {
+      "id": "myqqegem",
+      "corpus": "cantohok",
+      "line": "myqqegem"
+    }
+  ]
 }

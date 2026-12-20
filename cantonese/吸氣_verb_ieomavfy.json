@@ -1,34 +1,31 @@
 {
   "id": "ieomavfy",
   "partOfSpeech": "verb",
+  "meaning": "draw air into the lungs",
   "english": [
     {
       "id": "abs65xku",
-      "word": "inhale",
-      "meaning": "draw air into the lungs",
-      "note": "opposite: [呼氣 fu1 hei3](kud15xxq) \"breathe out\"",
-      "exampleSentences": [
-        {
-          "id": "z6wbf6kr",
-          "corpus": "cantohok",
-          "line": "w5m8khwc"
-        },
-        {
-          "id": "empbeymc",
-          "corpus": "cantohok",
-          "line": "empbeymc"
-        }
-      ]
+      "word": "inhale"
     },
     {
       "id": "1utzlyhe",
-      "word": "breathe in",
-      "meaning": "draw air into the lungs",
-      "note": "opposite: [呼氣 fu1 hei3](kud15xxq) \"breathe out\"",
-      "exampleSentences": []
+      "word": "breathe in"
     }
   ],
   "traditional": "吸氣",
   "jyutping": "kap1 hei3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "opposite: [呼氣 fu1 hei3](kud15xxq) \"breathe out\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "z6wbf6kr",
+      "corpus": "cantohok",
+      "line": "w5m8khwc"
+    },
+    {
+      "id": "empbeymc",
+      "corpus": "cantohok",
+      "line": "empbeymc"
+    }
+  ]
 }

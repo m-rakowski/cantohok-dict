@@ -1,32 +1,32 @@
 {
   "id": "ptaexj1n",
   "partOfSpeech": "det",
+  "meaning": "no matter which, any one of them",
   "english": [
     {
       "id": "sr3xctlc",
-      "word": "whichever",
-      "meaning": "no matter which, any one of them",
-      "note": "wraps around a classifier or noun, with 都 before the verb or adjective: 邊日都得 bin1 jat6 dou1 dak1 \"any day is fine\". Without 都, 邊 asks \"which?\"",
-      "exampleSentences": [
-        {
-          "id": "fofflpjl",
-          "corpus": "cantohok",
-          "line": "fofflpjl"
-        },
-        {
-          "id": "mdurg7dv",
-          "corpus": "hambaanglaang",
-          "line": "00019#0029"
-        },
-        {
-          "id": "ftqn6bqf",
-          "corpus": "tatoeba",
-          "line": "406610"
-        }
-      ]
+      "word": "whichever"
     }
   ],
   "traditional": "邊…都",
   "jyutping": "bin1 … dou1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "wraps around a classifier or noun, with 都 before the verb or adjective: 邊日都得 bin1 jat6 dou1 dak1 \"any day is fine\". Without 都, 邊 asks \"which?\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "fofflpjl",
+      "corpus": "cantohok",
+      "line": "fofflpjl"
+    },
+    {
+      "id": "mdurg7dv",
+      "corpus": "hambaanglaang",
+      "line": "00019#0029"
+    },
+    {
+      "id": "ftqn6bqf",
+      "corpus": "tatoeba",
+      "line": "406610"
+    }
+  ]
 }

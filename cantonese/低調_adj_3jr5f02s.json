@@ -1,43 +1,40 @@
 {
   "id": "3jr5f02s",
   "partOfSpeech": "adj",
+  "meaning": "low-key, not drawing attention",
   "english": [
     {
       "id": "amg1j2v1",
-      "word": "unobtrusive",
-      "meaning": "low-key, not drawing attention",
-      "exampleSentences": [
-        {
-          "id": "lrd589dg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113167"
-        },
-        {
-          "id": "mg7uf87b",
-          "corpus": "cantohok",
-          "line": "mg7uf87b"
-        },
-        {
-          "id": "4rao3fvl",
-          "corpus": "cantohok",
-          "line": "p2ypruh6"
-        }
-      ]
+      "word": "unobtrusive"
     },
     {
       "id": "3bej68yn",
-      "word": "understated",
-      "meaning": "low-key, not drawing attention",
-      "exampleSentences": [
-        {
-          "id": "w7yv1yok",
-          "corpus": "cantohok",
-          "line": "w7yv1yok"
-        }
-      ]
+      "word": "understated"
     }
   ],
   "traditional": "低調",
   "jyutping": "dai1 diu6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "lrd589dg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113167"
+    },
+    {
+      "id": "mg7uf87b",
+      "corpus": "cantohok",
+      "line": "mg7uf87b"
+    },
+    {
+      "id": "4rao3fvl",
+      "corpus": "cantohok",
+      "line": "p2ypruh6"
+    },
+    {
+      "id": "w7yv1yok",
+      "corpus": "cantohok",
+      "line": "w7yv1yok"
+    }
+  ]
 }

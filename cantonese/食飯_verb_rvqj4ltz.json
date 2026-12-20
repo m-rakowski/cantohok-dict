@@ -1,63 +1,63 @@
 {
   "id": "rvqj4ltz",
   "partOfSpeech": "verb",
+  "meaning": "eat, have a meal",
   "english": [
     {
       "id": "eohwmcuo",
-      "word": "eat",
-      "meaning": "eat, have a meal",
-      "note": "have a meal, not only rice. 食咗飯未 sik6 zo2 faan6 mei6 \"have you eaten?\" is also a friendly greeting",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "iz5ie31c",
-          "corpus": "tatoeba",
-          "line": "1761662"
-        },
-        {
-          "id": "10fucfci",
-          "corpus": "tatoeba",
-          "line": "787359"
-        },
-        {
-          "id": "4gfissw9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154868"
-        },
-        {
-          "id": "p2xq23kb",
-          "corpus": "tatoeba",
-          "line": "4322104"
-        },
-        {
-          "id": "5kl3ya60",
-          "corpus": "cantohok",
-          "line": "5kl3ya60"
-        },
-        {
-          "id": "c00hlhfg",
-          "corpus": "cantohok",
-          "line": "8h9sw2vi"
-        },
-        {
-          "id": "wgvj697w",
-          "corpus": "cantohok",
-          "line": "bha0e8w8"
-        },
-        {
-          "id": "lamizjan",
-          "corpus": "cantohok",
-          "line": "q78nh9jr"
-        },
-        {
-          "id": "2ygltlxb",
-          "corpus": "cantohok",
-          "line": "1qor8nwd"
-        }
-      ]
+      "word": "eat"
     }
   ],
   "traditional": "食飯",
   "jyutping": "sik6 faan6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "have a meal, not only rice. 食咗飯未 sik6 zo2 faan6 mei6 \"have you eaten?\" is also a friendly greeting",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "iz5ie31c",
+      "corpus": "tatoeba",
+      "line": "1761662"
+    },
+    {
+      "id": "10fucfci",
+      "corpus": "tatoeba",
+      "line": "787359"
+    },
+    {
+      "id": "4gfissw9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154868"
+    },
+    {
+      "id": "p2xq23kb",
+      "corpus": "tatoeba",
+      "line": "4322104"
+    },
+    {
+      "id": "5kl3ya60",
+      "corpus": "cantohok",
+      "line": "5kl3ya60"
+    },
+    {
+      "id": "c00hlhfg",
+      "corpus": "cantohok",
+      "line": "8h9sw2vi"
+    },
+    {
+      "id": "wgvj697w",
+      "corpus": "cantohok",
+      "line": "bha0e8w8"
+    },
+    {
+      "id": "lamizjan",
+      "corpus": "cantohok",
+      "line": "q78nh9jr"
+    },
+    {
+      "id": "2ygltlxb",
+      "corpus": "cantohok",
+      "line": "1qor8nwd"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "6kjczxdm",
   "partOfSpeech": "conj",
+  "meaning": "if, said at the end of the condition",
   "english": [
     {
       "id": "79xoingc",
-      "word": "if",
-      "meaning": "if, said at the end of the condition",
-      "note": "goes at the end of the \"if\" part, not the start: 你去嘅話 nei5 heoi3 ge3 waa6 \"if you go\". Often paired with [如果 jyu4 gwo2](jns0hjya) at the start",
-      "exampleSentences": [
-        {
-          "id": "k5g4d20y",
-          "corpus": "hkcancor",
-          "line": "6c8d4564dbda6115"
-        },
-        {
-          "id": "293kllhb",
-          "corpus": "hkcancor",
-          "line": "7a9665b2230c3d89"
-        },
-        {
-          "id": "8g3vdslx",
-          "corpus": "cantohok",
-          "line": "m58qnm25"
-        },
-        {
-          "id": "rg82w8ae",
-          "corpus": "cantohok",
-          "line": "rgsjvxpn"
-        },
-        {
-          "id": "z5iymwsc",
-          "corpus": "hambaanglaang",
-          "line": "00201#0038"
-        }
-      ]
+      "word": "if"
     }
   ],
   "traditional": "嘅話",
   "jyutping": "ge3 waa6",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes at the end of the \"if\" part, not the start: 你去嘅話 nei5 heoi3 ge3 waa6 \"if you go\". Often paired with [如果 jyu4 gwo2](jns0hjya) at the start",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "k5g4d20y",
+      "corpus": "hkcancor",
+      "line": "6c8d4564dbda6115"
+    },
+    {
+      "id": "293kllhb",
+      "corpus": "hkcancor",
+      "line": "7a9665b2230c3d89"
+    },
+    {
+      "id": "8g3vdslx",
+      "corpus": "cantohok",
+      "line": "m58qnm25"
+    },
+    {
+      "id": "rg82w8ae",
+      "corpus": "cantohok",
+      "line": "rgsjvxpn"
+    },
+    {
+      "id": "z5iymwsc",
+      "corpus": "hambaanglaang",
+      "line": "00201#0038"
+    }
+  ]
 }

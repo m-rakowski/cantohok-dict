@@ -1,36 +1,32 @@
 {
   "id": "k897b1gx",
   "partOfSpeech": "noun",
+  "meaning": "size of a decrease or reduction",
   "english": [
     {
       "id": "ubv1kf6a",
-      "word": "decrease",
-      "meaning": "size of a decrease or reduction",
-      "note": "formal, for how much a figure has gone down. For the act of reducing, see: 減少 gaam2 siu2",
-      "exampleSentences": [
-        {
-          "id": "tspc8ib2",
-          "corpus": "cantohok",
-          "line": "tspc8ib2"
-        }
-      ]
+      "word": "decrease"
     },
     {
       "id": "31yao81l",
-      "word": "reduction",
-      "meaning": "size of a decrease or reduction",
-      "register": "written",
-      "note": "formal, for how much a figure has gone down. For the act of reducing, see: 減少 gaam2 siu2",
-      "exampleSentences": [
-        {
-          "id": "o5xmzwgh",
-          "corpus": "cantohok",
-          "line": "o5xmzwgh"
-        }
-      ]
+      "word": "reduction"
     }
   ],
   "traditional": "減幅",
   "jyutping": "gaam2 fuk1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, for how much a figure has gone down. For the act of reducing, see: 減少 gaam2 siu2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tspc8ib2",
+      "corpus": "cantohok",
+      "line": "tspc8ib2"
+    },
+    {
+      "id": "o5xmzwgh",
+      "corpus": "cantohok",
+      "line": "o5xmzwgh"
+    }
+  ]
 }

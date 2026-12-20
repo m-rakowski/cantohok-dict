@@ -1,55 +1,52 @@
 {
   "id": "ellhpmk9",
   "partOfSpeech": "adj",
+  "meaning": "necessary, can't be done without",
   "english": [
     {
       "id": "8gm7y2ec",
-      "word": "essential",
-      "meaning": "necessary, can't be done without",
-      "register": "written",
-      "note": "common in [有必要 jau5 bit1 jiu3](26dcd05k) \"necessary\" and [冇必要 mou5 bit1 jiu3](o4te8z1t) \"no need\". For everyday \"need to\", see: 要 jiu3",
-      "exampleSentences": [
-        {
-          "id": "a7scqj4g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396430"
-        },
-        {
-          "id": "hvfsrx8y",
-          "corpus": "tatoeba",
-          "line": "4464869"
-        },
-        {
-          "id": "iaey7fsv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298138"
-        },
-        {
-          "id": "24asc76d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040501"
-        },
-        {
-          "id": "yqxexzls",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886028"
-        },
-        {
-          "id": "bjma36mu",
-          "corpus": "cantohok",
-          "line": "bjma36mu"
-        }
-      ]
+      "word": "essential"
     },
     {
       "id": "4jl7izgv",
-      "word": "necessary",
-      "meaning": "necessary, can't be done without",
-      "note": "common in [有必要 jau5 bit1 jiu3](26dcd05k) \"necessary\" and [冇必要 mou5 bit1 jiu3](o4te8z1t) \"no need\". For everyday \"need to\", see: 要 jiu3",
-      "exampleSentences": []
+      "word": "necessary"
     }
   ],
   "traditional": "必要",
   "jyutping": "bit1 jiu3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "common in [有必要 jau5 bit1 jiu3](26dcd05k) \"necessary\" and [冇必要 mou5 bit1 jiu3](o4te8z1t) \"no need\". For everyday \"need to\", see: 要 jiu3",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "a7scqj4g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396430"
+    },
+    {
+      "id": "hvfsrx8y",
+      "corpus": "tatoeba",
+      "line": "4464869"
+    },
+    {
+      "id": "iaey7fsv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298138"
+    },
+    {
+      "id": "24asc76d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040501"
+    },
+    {
+      "id": "yqxexzls",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886028"
+    },
+    {
+      "id": "bjma36mu",
+      "corpus": "cantohok",
+      "line": "bjma36mu"
+    }
+  ]
 }

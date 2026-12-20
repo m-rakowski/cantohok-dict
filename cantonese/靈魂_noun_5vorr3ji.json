@@ -1,53 +1,50 @@
 {
   "id": "5vorr3ji",
   "partOfSpeech": "noun",
+  "meaning": "a person's soul or spirit",
   "english": [
     {
       "id": "fhncq668",
-      "word": "soul",
-      "meaning": "a person's soul or spirit",
-      "exampleSentences": [
-        {
-          "id": "jubsvifs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38901805"
-        },
-        {
-          "id": "lvrq5zvf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449332"
-        },
-        {
-          "id": "lfi7zfwi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624727"
-        },
-        {
-          "id": "4l03e177",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32314824"
-        },
-        {
-          "id": "qhh5e7h8",
-          "corpus": "cantohok",
-          "line": "qhh5e7h8"
-        }
-      ]
+      "word": "soul"
     },
     {
       "id": "v0gbkh4q",
-      "word": "spirit",
-      "meaning": "a person's soul or spirit",
-      "exampleSentences": [
-        {
-          "id": "ecqssebf",
-          "corpus": "cantohok",
-          "line": "ecqssebf"
-        }
-      ]
+      "word": "spirit"
     }
   ],
   "traditional": "靈魂",
   "jyutping": "ling4 wan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jubsvifs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38901805"
+    },
+    {
+      "id": "lvrq5zvf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449332"
+    },
+    {
+      "id": "lfi7zfwi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624727"
+    },
+    {
+      "id": "4l03e177",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32314824"
+    },
+    {
+      "id": "qhh5e7h8",
+      "corpus": "cantohok",
+      "line": "qhh5e7h8"
+    },
+    {
+      "id": "ecqssebf",
+      "corpus": "cantohok",
+      "line": "ecqssebf"
+    }
+  ]
 }

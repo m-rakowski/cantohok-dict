@@ -1,22 +1,22 @@
 {
   "id": "g4rqptjl",
   "partOfSpeech": "phrase",
+  "meaning": "the 8th day of the month",
   "english": [
     {
       "id": "vopoftjr",
-      "word": "the eighth",
-      "meaning": "the 8th day of the month",
-      "note": "in a full date, the month comes before it",
-      "exampleSentences": [
-        {
-          "id": "i9aefd07",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38913410"
-        }
-      ]
+      "word": "the eighth"
     }
   ],
   "traditional": "八號",
   "jyutping": "baat3 hou6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "in a full date, the month comes before it",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "i9aefd07",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38913410"
+    }
+  ]
 }

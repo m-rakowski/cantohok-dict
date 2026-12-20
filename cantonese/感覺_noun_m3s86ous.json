@@ -1,65 +1,61 @@
 {
   "id": "m3s86ous",
   "partOfSpeech": "noun",
+  "meaning": "a feeling; a sense of something",
   "english": [
     {
       "id": "p9kzj1ce",
-      "word": "feel",
-      "meaning": "a feeling; a sense of something",
-      "note": "eg. 你有咩感覺 nei5 jau5 me1 gam2 gok3 \"how do you feel about it?\". To say \"I feel…\", usually use [覺得 gok3 dak1](vomtrmqa): 我覺得好攰 ngo5 gok3 dak1 hou2 gui6 \"I feel tired\".",
-      "exampleSentences": [
-        {
-          "id": "tpkszq8y",
-          "corpus": "tatoeba",
-          "line": "5774646"
-        },
-        {
-          "id": "iqc3dews",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018487"
-        },
-        {
-          "id": "4wgq6whg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40934856"
-        },
-        {
-          "id": "yh72vrrs",
-          "corpus": "cantohok",
-          "line": "ywf0dciz"
-        },
-        {
-          "id": "z3x3r7ei",
-          "corpus": "tatoeba",
-          "line": "5949206"
-        },
-        {
-          "id": "judy7x1e",
-          "corpus": "cantohok",
-          "line": "judy7x1e"
-        }
-      ]
+      "word": "feel"
     },
     {
       "id": "q6iuttbe",
-      "word": "sense",
-      "meaning": "a feeling; a sense of something",
-      "note": "eg. 你有咩感覺 nei5 jau5 me1 gam2 gok3 \"how do you feel about it?\". To say \"I feel…\", usually use [覺得 gok3 dak1](vomtrmqa): 我覺得好攰 ngo5 gok3 dak1 hou2 gui6 \"I feel tired\".",
-      "exampleSentences": [
-        {
-          "id": "s60t8sc5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913018"
-        },
-        {
-          "id": "gi60uq3k",
-          "corpus": "cantohok",
-          "line": "gi60uq3k"
-        }
-      ]
+      "word": "sense"
     }
   ],
   "traditional": "感覺",
   "jyutping": "gam2 gok3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 你有咩感覺 nei5 jau5 me1 gam2 gok3 \"how do you feel about it?\". To say \"I feel…\", usually use [覺得 gok3 dak1](vomtrmqa): 我覺得好攰 ngo5 gok3 dak1 hou2 gui6 \"I feel tired\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tpkszq8y",
+      "corpus": "tatoeba",
+      "line": "5774646"
+    },
+    {
+      "id": "iqc3dews",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018487"
+    },
+    {
+      "id": "4wgq6whg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40934856"
+    },
+    {
+      "id": "yh72vrrs",
+      "corpus": "cantohok",
+      "line": "ywf0dciz"
+    },
+    {
+      "id": "z3x3r7ei",
+      "corpus": "tatoeba",
+      "line": "5949206"
+    },
+    {
+      "id": "judy7x1e",
+      "corpus": "cantohok",
+      "line": "judy7x1e"
+    },
+    {
+      "id": "s60t8sc5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913018"
+    },
+    {
+      "id": "gi60uq3k",
+      "corpus": "cantohok",
+      "line": "gi60uq3k"
+    }
+  ]
 }

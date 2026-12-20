@@ -1,39 +1,36 @@
 {
   "id": "8ohgbj8e",
   "partOfSpeech": "adj",
+  "meaning": "average, nothing special",
   "english": [
     {
       "id": "onfij7pf",
-      "word": "average",
-      "meaning": "average, nothing special",
-      "note": "a modest or lukewarm \"so-so\": 我啲廣東話一般 ngo5 di1 gwong2 dung1 waa2 jat1 bun1 \"my Cantonese is just average\"",
-      "exampleSentences": [
-        {
-          "id": "1zcbwips",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39132858"
-        },
-        {
-          "id": "w38pocml",
-          "corpus": "hambaanglaang",
-          "line": "00274#0020"
-        },
-        {
-          "id": "anbocx9g",
-          "corpus": "cantohok",
-          "line": "anbocx9g"
-        }
-      ]
+      "word": "average"
     },
     {
       "id": "kjlz6wk1",
-      "word": "ordinary",
-      "meaning": "average, nothing special",
-      "note": "a modest or lukewarm \"so-so\": 我啲廣東話一般 ngo5 di1 gwong2 dung1 waa2 jat1 bun1 \"my Cantonese is just average\"",
-      "exampleSentences": []
+      "word": "ordinary"
     }
   ],
   "traditional": "一般",
   "jyutping": "jat1 bun1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a modest or lukewarm \"so-so\": 我啲廣東話一般 ngo5 di1 gwong2 dung1 waa2 jat1 bun1 \"my Cantonese is just average\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "1zcbwips",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39132858"
+    },
+    {
+      "id": "w38pocml",
+      "corpus": "hambaanglaang",
+      "line": "00274#0020"
+    },
+    {
+      "id": "anbocx9g",
+      "corpus": "cantohok",
+      "line": "anbocx9g"
+    }
+  ]
 }

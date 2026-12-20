@@ -1,42 +1,42 @@
 {
   "id": "8lk6tegv",
   "partOfSpeech": "verb",
+  "meaning": "to come from a place or source",
   "english": [
     {
       "id": "5hy4vp38",
-      "word": "originate",
-      "meaning": "to come from a place or source",
-      "note": "the source goes right after it, with no extra word for \"from\": 嚟自香港 lai4 zi6 hoeng1 gong2 \"come from Hong Kong\"",
-      "exampleSentences": [
-        {
-          "id": "l12pgq3u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144663"
-        },
-        {
-          "id": "bq6em2ie",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155519"
-        },
-        {
-          "id": "mqkmj9mc",
-          "corpus": "cantohok",
-          "line": "mqkmj9mc"
-        },
-        {
-          "id": "hfp3d0qd",
-          "corpus": "cantohok",
-          "line": "rrrctocf"
-        },
-        {
-          "id": "06zh22nq",
-          "corpus": "hambaanglaang",
-          "line": "00284p#0031"
-        }
-      ]
+      "word": "originate"
     }
   ],
   "traditional": "嚟自",
   "jyutping": "lai4 zi6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the source goes right after it, with no extra word for \"from\": 嚟自香港 lai4 zi6 hoeng1 gong2 \"come from Hong Kong\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "l12pgq3u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144663"
+    },
+    {
+      "id": "bq6em2ie",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155519"
+    },
+    {
+      "id": "mqkmj9mc",
+      "corpus": "cantohok",
+      "line": "mqkmj9mc"
+    },
+    {
+      "id": "hfp3d0qd",
+      "corpus": "cantohok",
+      "line": "rrrctocf"
+    },
+    {
+      "id": "06zh22nq",
+      "corpus": "hambaanglaang",
+      "line": "00284p#0031"
+    }
+  ]
 }

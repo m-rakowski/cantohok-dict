@@ -1,26 +1,26 @@
 {
   "id": "h24kpgww",
   "partOfSpeech": "verb",
+  "meaning": "to fail to hit",
   "english": [
     {
       "id": "nxl5kezo",
-      "word": "miss",
-      "meaning": "to fail to hit",
-      "exampleSentences": [
-        {
-          "id": "1hjougsg",
-          "corpus": "cantohok",
-          "line": "1hjougsg"
-        },
-        {
-          "id": "p7bm2rgd",
-          "corpus": "cantohok",
-          "line": "2gtisc0w"
-        }
-      ]
+      "word": "miss"
     }
   ],
   "traditional": "唔中",
   "jyutping": "m4 zung3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "1hjougsg",
+      "corpus": "cantohok",
+      "line": "1hjougsg"
+    },
+    {
+      "id": "p7bm2rgd",
+      "corpus": "cantohok",
+      "line": "2gtisc0w"
+    }
+  ]
 }

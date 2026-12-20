@@ -1,50 +1,46 @@
 {
   "id": "d8mofyjy",
   "partOfSpeech": "verb",
+  "meaning": "honour the memory of a person or event",
   "english": [
     {
       "id": "suv39o3s",
-      "word": "commemorate",
-      "meaning": "honour the memory of a person or event",
-      "note": "also in [紀念日 gei2 nim6 jat6](0phgmiga) \"anniversary\" and [紀念品 gei2 nim6 ban2](dfocsk2e) \"souvenir\"",
-      "exampleSentences": [
-        {
-          "id": "1yhs9zct",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40970903"
-        },
-        {
-          "id": "j71crtvv",
-          "corpus": "cantohok",
-          "line": "j71crtvv"
-        },
-        {
-          "id": "3gw7dmgx",
-          "corpus": "cantohok",
-          "line": "bnq40u1q"
-        },
-        {
-          "id": "hbi7e8wo",
-          "corpus": "cantohok",
-          "line": "hbi7e8wo"
-        }
-      ]
+      "word": "commemorate"
     },
     {
       "id": "qyie1nlu",
-      "word": "mark an occasion",
-      "meaning": "honour the memory of a person or event",
-      "note": "also in [紀念日 gei2 nim6 jat6](0phgmiga) \"anniversary\" and [紀念品 gei2 nim6 ban2](dfocsk2e) \"souvenir\"",
-      "exampleSentences": [
-        {
-          "id": "760v1xrl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40240224"
-        }
-      ]
+      "word": "mark an occasion"
     }
   ],
   "traditional": "紀念",
   "jyutping": "gei2 nim6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also in [紀念日 gei2 nim6 jat6](0phgmiga) \"anniversary\" and [紀念品 gei2 nim6 ban2](dfocsk2e) \"souvenir\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1yhs9zct",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40970903"
+    },
+    {
+      "id": "j71crtvv",
+      "corpus": "cantohok",
+      "line": "j71crtvv"
+    },
+    {
+      "id": "3gw7dmgx",
+      "corpus": "cantohok",
+      "line": "bnq40u1q"
+    },
+    {
+      "id": "hbi7e8wo",
+      "corpus": "cantohok",
+      "line": "hbi7e8wo"
+    },
+    {
+      "id": "760v1xrl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40240224"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "1qsnyvp1",
   "partOfSpeech": "verb",
+  "meaning": "to belittle, put down someone's worth",
   "english": [
     {
       "id": "rdusedyk",
-      "word": "degrade",
-      "meaning": "to belittle, put down someone's worth",
-      "exampleSentences": [
-        {
-          "id": "bcdvyvnh",
-          "corpus": "cantohok",
-          "line": "bcdvyvnh"
-        },
-        {
-          "id": "83q6f4jq",
-          "corpus": "cantohok",
-          "line": "z3xkcud4"
-        }
-      ]
+      "word": "degrade"
     },
     {
       "id": "n2jsa9f5",
-      "word": "disparage",
-      "meaning": "to belittle, put down someone's worth",
-      "exampleSentences": [
-        {
-          "id": "988105ub",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282648"
-        }
-      ]
+      "word": "disparage"
     }
   ],
   "traditional": "貶低",
   "jyutping": "bin2 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "bcdvyvnh",
+      "corpus": "cantohok",
+      "line": "bcdvyvnh"
+    },
+    {
+      "id": "83q6f4jq",
+      "corpus": "cantohok",
+      "line": "z3xkcud4"
+    },
+    {
+      "id": "988105ub",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282648"
+    }
+  ]
 }

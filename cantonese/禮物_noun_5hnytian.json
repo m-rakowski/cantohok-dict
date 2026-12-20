@@ -1,75 +1,71 @@
 {
   "id": "5hnytian",
   "partOfSpeech": "noun",
+  "meaning": "something given to someone, eg. for a birthday",
   "english": [
     {
       "id": "1szt0pn7",
-      "word": "gift",
-      "meaning": "something given to someone, eg. for a birthday",
-      "note": "goes with [送 sung3](3edup6z9) \"give as a present\": 送禮物俾佢 sung3 lai5 mat6 bei2 keoi5 \"give him a present\". Counted with [份 fan6](p53pvwtf).",
-      "exampleSentences": [
-        {
-          "id": "tjp425za",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31753954"
-        },
-        {
-          "id": "v1igjpbx",
-          "corpus": "tatoeba",
-          "line": "5774650"
-        },
-        {
-          "id": "832m7fvl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39104481"
-        },
-        {
-          "id": "pbx5i7pc",
-          "corpus": "cantohok",
-          "line": "pbx5i7pc"
-        },
-        {
-          "id": "qabkw7sd",
-          "corpus": "tatoeba",
-          "line": "6545226"
-        },
-        {
-          "id": "w69so1t8",
-          "corpus": "cantohok",
-          "line": "1jfgfyco"
-        },
-        {
-          "id": "a6etxny8",
-          "corpus": "tatoeba",
-          "line": "1450039"
-        },
-        {
-          "id": "d7aoxjrc",
-          "corpus": "tatoeba",
-          "line": "535805"
-        }
-      ]
+      "word": "gift"
     },
     {
       "id": "6wme6kcw",
-      "word": "present",
-      "meaning": "something given to someone, eg. for a birthday",
-      "note": "goes with [送 sung3](3edup6z9) \"give as a present\": 送禮物俾佢 sung3 lai5 mat6 bei2 keoi5 \"give him a present\". Counted with [份 fan6](p53pvwtf).",
-      "exampleSentences": [
-        {
-          "id": "1fqd8mjb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800749"
-        },
-        {
-          "id": "0rtu2l5u",
-          "corpus": "cantohok",
-          "line": "0rtu2l5u"
-        }
-      ]
+      "word": "present"
     }
   ],
   "traditional": "禮物",
   "jyutping": "lai5 mat6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with [送 sung3](3edup6z9) \"give as a present\": 送禮物俾佢 sung3 lai5 mat6 bei2 keoi5 \"give him a present\". Counted with [份 fan6](p53pvwtf).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tjp425za",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31753954"
+    },
+    {
+      "id": "v1igjpbx",
+      "corpus": "tatoeba",
+      "line": "5774650"
+    },
+    {
+      "id": "832m7fvl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39104481"
+    },
+    {
+      "id": "pbx5i7pc",
+      "corpus": "cantohok",
+      "line": "pbx5i7pc"
+    },
+    {
+      "id": "qabkw7sd",
+      "corpus": "tatoeba",
+      "line": "6545226"
+    },
+    {
+      "id": "w69so1t8",
+      "corpus": "cantohok",
+      "line": "1jfgfyco"
+    },
+    {
+      "id": "a6etxny8",
+      "corpus": "tatoeba",
+      "line": "1450039"
+    },
+    {
+      "id": "d7aoxjrc",
+      "corpus": "tatoeba",
+      "line": "535805"
+    },
+    {
+      "id": "1fqd8mjb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800749"
+    },
+    {
+      "id": "0rtu2l5u",
+      "corpus": "cantohok",
+      "line": "0rtu2l5u"
+    }
+  ]
 }

@@ -1,50 +1,46 @@
 {
   "id": "l268v2kp",
   "partOfSpeech": "noun",
+  "meaning": "consensus, shared agreement",
   "english": [
     {
       "id": "rqz1tbhj",
-      "word": "consensus",
-      "meaning": "consensus, shared agreement",
-      "note": "often with [達成 daat6 sing4](3vvjyuwl) \"reach\": 達成共識 daat6 sing4 gung6 sik1 \"reach an agreement\"",
-      "exampleSentences": [
-        {
-          "id": "cqc2mxuu",
-          "corpus": "cantohok",
-          "line": "cqc2mxuu"
-        },
-        {
-          "id": "q21uj76u",
-          "corpus": "tatoeba",
-          "line": "5387028"
-        },
-        {
-          "id": "25u1izhd",
-          "corpus": "cantohok",
-          "line": "lekdencp"
-        },
-        {
-          "id": "2eoc5tn0",
-          "corpus": "cantohok",
-          "line": "4pe6l2xh"
-        }
-      ]
+      "word": "consensus"
     },
     {
       "id": "dle238nx",
-      "word": "agreement",
-      "meaning": "consensus, shared agreement",
-      "note": "often with [達成 daat6 sing4](3vvjyuwl) \"reach\": 達成共識 daat6 sing4 gung6 sik1 \"reach an agreement\"",
-      "exampleSentences": [
-        {
-          "id": "vmci8syf",
-          "corpus": "cantohok",
-          "line": "vmci8syf"
-        }
-      ]
+      "word": "agreement"
     }
   ],
   "traditional": "共識",
   "jyutping": "gung6 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "often with [達成 daat6 sing4](3vvjyuwl) \"reach\": 達成共識 daat6 sing4 gung6 sik1 \"reach an agreement\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cqc2mxuu",
+      "corpus": "cantohok",
+      "line": "cqc2mxuu"
+    },
+    {
+      "id": "q21uj76u",
+      "corpus": "tatoeba",
+      "line": "5387028"
+    },
+    {
+      "id": "25u1izhd",
+      "corpus": "cantohok",
+      "line": "lekdencp"
+    },
+    {
+      "id": "2eoc5tn0",
+      "corpus": "cantohok",
+      "line": "4pe6l2xh"
+    },
+    {
+      "id": "vmci8syf",
+      "corpus": "cantohok",
+      "line": "vmci8syf"
+    }
+  ]
 }

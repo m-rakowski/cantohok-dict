@@ -1,37 +1,35 @@
 {
   "id": "lhn3c9lx",
   "partOfSpeech": "noun",
+  "meaning": "social circle, group of people",
   "english": [
     {
       "id": "h8ncw9nj",
-      "word": "social group",
-      "meaning": "social circle, group of people",
-      "exampleSentences": []
+      "word": "social group"
     },
     {
       "id": "oh10e2t9",
-      "word": "circle",
-      "meaning": "social circle, group of people",
-      "exampleSentences": [
-        {
-          "id": "53jkuxcr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39311916"
-        },
-        {
-          "id": "l0e94eqw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887740"
-        },
-        {
-          "id": "bvc3zugz",
-          "corpus": "cantohok",
-          "line": "bvc3zugz"
-        }
-      ]
+      "word": "circle"
     }
   ],
   "traditional": "圈子",
   "jyutping": "hyun1 zi2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "53jkuxcr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39311916"
+    },
+    {
+      "id": "l0e94eqw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887740"
+    },
+    {
+      "id": "bvc3zugz",
+      "corpus": "cantohok",
+      "line": "bvc3zugz"
+    }
+  ]
 }

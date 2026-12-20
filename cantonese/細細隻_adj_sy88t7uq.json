@@ -1,27 +1,27 @@
 {
   "id": "sy88t7uq",
   "partOfSpeech": "adj",
+  "meaning": "tiny, very small (animal)",
   "english": [
     {
       "id": "hlm4z47v",
-      "word": "miniature",
-      "meaning": "tiny, very small (animal)",
-      "note": "mostly for animals, as 隻 zek3 is their classifier. Add 嘅 before the noun: 細細隻嘅動物 sai3 sai3 zek3 ge3 dung6 mat6 \"a tiny animal\"",
-      "exampleSentences": [
-        {
-          "id": "tkr730jp",
-          "corpus": "cantohok",
-          "line": "tkr730jp"
-        },
-        {
-          "id": "9i71l4sh",
-          "corpus": "tatoeba",
-          "line": "616216"
-        }
-      ]
+      "word": "miniature"
     }
   ],
   "traditional": "細細隻",
   "jyutping": "sai3 sai3 zek3",
-  "cantonesePartOfSpeech": "descriptive word"
+  "note": "mostly for animals, as 隻 zek3 is their classifier. Add 嘅 before the noun: 細細隻嘅動物 sai3 sai3 zek3 ge3 dung6 mat6 \"a tiny animal\"",
+  "cantonesePartOfSpeech": "descriptive word",
+  "exampleSentences": [
+    {
+      "id": "tkr730jp",
+      "corpus": "cantohok",
+      "line": "tkr730jp"
+    },
+    {
+      "id": "9i71l4sh",
+      "corpus": "tatoeba",
+      "line": "616216"
+    }
+  ]
 }

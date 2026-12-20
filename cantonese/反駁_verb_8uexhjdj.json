@@ -1,50 +1,44 @@
 {
   "id": "8uexhjdj",
   "partOfSpeech": "verb",
+  "meaning": "argue back against a claim",
   "english": [
     {
       "id": "3vm0voz3",
-      "word": "refute",
-      "meaning": "argue back against a claim",
-      "exampleSentences": [
-        {
-          "id": "jv04wvft",
-          "corpus": "cantohok",
-          "line": "jv04wvft"
-        }
-      ]
+      "word": "refute"
     },
     {
       "id": "ujhskxy9",
-      "word": "contradict",
-      "meaning": "argue back against a claim",
-      "exampleSentences": [
-        {
-          "id": "h99fac9z",
-          "corpus": "cantohok",
-          "line": "h99fac9z"
-        },
-        {
-          "id": "wvjop1bz",
-          "corpus": "hambaanglaang",
-          "line": "00236#0019"
-        }
-      ]
+      "word": "contradict"
     },
     {
       "id": "gp3vhyk6",
-      "word": "counter",
-      "meaning": "argue back against a claim",
-      "exampleSentences": [
-        {
-          "id": "2vniyiv5",
-          "corpus": "cantohok",
-          "line": "2vniyiv5"
-        }
-      ]
+      "word": "counter"
     }
   ],
   "traditional": "反駁",
   "jyutping": "faan2 bok3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jv04wvft",
+      "corpus": "cantohok",
+      "line": "jv04wvft"
+    },
+    {
+      "id": "h99fac9z",
+      "corpus": "cantohok",
+      "line": "h99fac9z"
+    },
+    {
+      "id": "wvjop1bz",
+      "corpus": "hambaanglaang",
+      "line": "00236#0019"
+    },
+    {
+      "id": "2vniyiv5",
+      "corpus": "cantohok",
+      "line": "2vniyiv5"
+    }
+  ]
 }

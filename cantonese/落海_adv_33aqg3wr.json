@@ -1,36 +1,36 @@
 {
   "id": "33aqg3wr",
   "partOfSpeech": "adv",
+  "meaning": "off a boat, into the sea",
   "english": [
     {
       "id": "cu5oojbt",
-      "word": "overboard",
-      "meaning": "off a boat, into the sea",
-      "exampleSentences": [
-        {
-          "id": "w4ounktp",
-          "corpus": "cantohok",
-          "line": "w4ounktp"
-        },
-        {
-          "id": "npvs7r51",
-          "corpus": "cantohok",
-          "line": "pugilwaq"
-        },
-        {
-          "id": "2ax2tq5d",
-          "corpus": "cantohok",
-          "line": "s5pafsp1"
-        },
-        {
-          "id": "73c6rl73",
-          "corpus": "tatoeba",
-          "line": "540585"
-        }
-      ]
+      "word": "overboard"
     }
   ],
   "traditional": "落海",
   "jyutping": "lok6 hoi2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w4ounktp",
+      "corpus": "cantohok",
+      "line": "w4ounktp"
+    },
+    {
+      "id": "npvs7r51",
+      "corpus": "cantohok",
+      "line": "pugilwaq"
+    },
+    {
+      "id": "2ax2tq5d",
+      "corpus": "cantohok",
+      "line": "s5pafsp1"
+    },
+    {
+      "id": "73c6rl73",
+      "corpus": "tatoeba",
+      "line": "540585"
+    }
+  ]
 }

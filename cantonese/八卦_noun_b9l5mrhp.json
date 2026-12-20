@@ -1,27 +1,27 @@
 {
   "id": "b9l5mrhp",
   "partOfSpeech": "noun",
+  "meaning": "gossip about other people's private matters",
   "english": [
     {
       "id": "sst21vwd",
-      "word": "gossip",
-      "meaning": "gossip about other people's private matters",
-      "note": "\"to gossip\" is [講八卦 gong2 baat3 gwaa3](npad53ik). 八卦 baat3 gwaa3 also describes a person as \"nosy\".",
-      "exampleSentences": [
-        {
-          "id": "qgaufa7t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40730958"
-        },
-        {
-          "id": "zou1bi88",
-          "corpus": "cantohok",
-          "line": "zou1bi88"
-        }
-      ]
+      "word": "gossip"
     }
   ],
   "traditional": "八卦",
   "jyutping": "baat3 gwaa3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"to gossip\" is [講八卦 gong2 baat3 gwaa3](npad53ik). 八卦 baat3 gwaa3 also describes a person as \"nosy\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qgaufa7t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40730958"
+    },
+    {
+      "id": "zou1bi88",
+      "corpus": "cantohok",
+      "line": "zou1bi88"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "jpq0osfm",
   "partOfSpeech": "conj",
+  "meaning": "since, now that (giving a reason)",
   "english": [
     {
       "id": "k93kq1t6",
-      "word": "since",
-      "meaning": "since, now that (giving a reason)",
-      "note": "starts the reason, a fact both sides already know, and the result follows, often with 就: 既然你嚟到，就食飯啦 gei3 jin4 nei5 lai4 dou3, zau6 sik6 faan6 laa1 \"since you're here, have a meal\". Careful: \"since\" for time is [自從 zi6 cung4](dq1oq57a).",
-      "exampleSentences": [
-        {
-          "id": "k7fe8fq6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39347254"
-        },
-        {
-          "id": "l0q7fsn8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38928928"
-        },
-        {
-          "id": "8f8iob5x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41544432"
-        },
-        {
-          "id": "vnc12pxz",
-          "corpus": "cantohok",
-          "line": "vnc12pxz"
-        },
-        {
-          "id": "ed0drnfz",
-          "corpus": "hambaanglaang",
-          "line": "00200#0024"
-        }
-      ]
+      "word": "since"
     },
     {
       "id": "p0ho8jsp",
-      "word": "given that",
-      "meaning": "since, now that (giving a reason)",
-      "note": "starts the reason, a fact both sides already know, and the result follows, often with 就: 既然你嚟到，就食飯啦 gei3 jin4 nei5 lai4 dou3, zau6 sik6 faan6 laa1 \"since you're here, have a meal\". Careful: \"since\" for time is [自從 zi6 cung4](dq1oq57a).",
-      "exampleSentences": [
-        {
-          "id": "t0vgpr3d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212123"
-        }
-      ]
+      "word": "given that"
     }
   ],
   "traditional": "既然",
   "jyutping": "gei3 jin4",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "starts the reason, a fact both sides already know, and the result follows, often with 就: 既然你嚟到，就食飯啦 gei3 jin4 nei5 lai4 dou3, zau6 sik6 faan6 laa1 \"since you're here, have a meal\". Careful: \"since\" for time is [自從 zi6 cung4](dq1oq57a).",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "k7fe8fq6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39347254"
+    },
+    {
+      "id": "l0q7fsn8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38928928"
+    },
+    {
+      "id": "8f8iob5x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41544432"
+    },
+    {
+      "id": "vnc12pxz",
+      "corpus": "cantohok",
+      "line": "vnc12pxz"
+    },
+    {
+      "id": "ed0drnfz",
+      "corpus": "hambaanglaang",
+      "line": "00200#0024"
+    },
+    {
+      "id": "t0vgpr3d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212123"
+    }
+  ]
 }

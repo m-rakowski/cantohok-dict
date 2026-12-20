@@ -1,45 +1,39 @@
 {
   "id": "axlengyb",
   "partOfSpeech": "noun",
+  "meaning": "a pause; a complete stop",
   "english": [
     {
       "id": "zefkrqs4",
-      "word": "pause",
-      "meaning": "a pause; a complete stop",
-      "exampleSentences": [
-        {
-          "id": "thj26gne",
-          "corpus": "cantohok",
-          "line": "thj26gne"
-        }
-      ]
+      "word": "pause"
     },
     {
       "id": "ukiwobr6",
-      "word": "standstill",
-      "meaning": "a pause; a complete stop",
-      "exampleSentences": [
-        {
-          "id": "glaeu0v0",
-          "corpus": "cantohok",
-          "line": "glaeu0v0"
-        }
-      ]
+      "word": "standstill"
     },
     {
       "id": "eiyzvs8b",
-      "word": "halt",
-      "meaning": "a pause; a complete stop",
-      "exampleSentences": [
-        {
-          "id": "oq46iapk",
-          "corpus": "cantohok",
-          "line": "oq46iapk"
-        }
-      ]
+      "word": "halt"
     }
   ],
   "traditional": "停頓",
   "jyutping": "ting4 deon6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "thj26gne",
+      "corpus": "cantohok",
+      "line": "thj26gne"
+    },
+    {
+      "id": "glaeu0v0",
+      "corpus": "cantohok",
+      "line": "glaeu0v0"
+    },
+    {
+      "id": "oq46iapk",
+      "corpus": "cantohok",
+      "line": "oq46iapk"
+    }
+  ]
 }

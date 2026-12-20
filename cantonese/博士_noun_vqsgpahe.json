@@ -1,27 +1,27 @@
 {
   "id": "vqsgpahe",
   "partOfSpeech": "noun",
+  "meaning": "person with a doctorate, also the title \"Dr\"",
   "english": [
     {
       "id": "ccrzrkou",
-      "word": "PhD holder",
-      "meaning": "person with a doctorate, also the title \"Dr\"",
-      "note": "as a title, goes after the name: 陳博士 can4 bok3 si6 \"Dr Chan\". Careful: a medical doctor is [醫生 ji1 sang1](95x9jsvs)",
-      "exampleSentences": [
-        {
-          "id": "9k899rcj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126422"
-        },
-        {
-          "id": "ltczyzy7",
-          "corpus": "hambaanglaang",
-          "line": "00225p#0029"
-        }
-      ]
+      "word": "PhD holder"
     }
   ],
   "traditional": "博士",
   "jyutping": "bok3 si6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "as a title, goes after the name: 陳博士 can4 bok3 si6 \"Dr Chan\". Careful: a medical doctor is [醫生 ji1 sang1](95x9jsvs)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9k899rcj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126422"
+    },
+    {
+      "id": "ltczyzy7",
+      "corpus": "hambaanglaang",
+      "line": "00225p#0029"
+    }
+  ]
 }

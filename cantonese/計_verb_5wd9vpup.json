@@ -1,79 +1,76 @@
 {
   "id": "5wd9vpup",
   "partOfSpeech": "verb",
+  "meaning": "to work out a number",
   "english": [
     {
       "id": "8q3dduki",
-      "word": "calculate",
-      "meaning": "to work out a number",
-      "note": "add 下 for a quick \"let me work it out\": 等我計下 dang2 ngo5 gai3 haa5, eg. adding up a bill or checking a price. Also [計數 gai3 sou3](ielg175x) \"do sums\"",
-      "exampleSentences": [
-        {
-          "id": "xymridb6",
-          "corpus": "tatoeba",
-          "line": "424890"
-        },
-        {
-          "id": "4z18zel0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852444"
-        },
-        {
-          "id": "u4x9o9u6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32299559"
-        },
-        {
-          "id": "93p0lwk4",
-          "corpus": "tatoeba",
-          "line": "422038"
-        },
-        {
-          "id": "cfxxc1l9",
-          "corpus": "cantohok",
-          "line": "cfxxc1l9"
-        },
-        {
-          "id": "xtbznoj2",
-          "corpus": "hambaanglaang",
-          "line": "00286p#0019"
-        },
-        {
-          "id": "1uiazu7h",
-          "corpus": "cantohok",
-          "line": "k9ec91zs"
-        },
-        {
-          "id": "b521eayq",
-          "corpus": "cantohok",
-          "line": "upvxbhdx"
-        },
-        {
-          "id": "b3kuf8q1",
-          "corpus": "cantohok",
-          "line": "wd06kr40"
-        },
-        {
-          "id": "gavgb2xn",
-          "corpus": "tatoeba",
-          "line": "1393501"
-        },
-        {
-          "id": "9solsvwz",
-          "corpus": "wiktionary",
-          "line": "2654667a917f"
-        }
-      ]
+      "word": "calculate"
     },
     {
       "id": "9ddphbtj",
-      "word": "compute",
-      "meaning": "to work out a number",
-      "note": "add 下 for a quick \"let me work it out\": 等我計下 dang2 ngo5 gai3 haa5, eg. adding up a bill or checking a price. Also [計數 gai3 sou3](ielg175x) \"do sums\"",
-      "exampleSentences": []
+      "word": "compute"
     }
   ],
   "traditional": "計",
   "jyutping": "gai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "add 下 for a quick \"let me work it out\": 等我計下 dang2 ngo5 gai3 haa5, eg. adding up a bill or checking a price. Also [計數 gai3 sou3](ielg175x) \"do sums\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xymridb6",
+      "corpus": "tatoeba",
+      "line": "424890"
+    },
+    {
+      "id": "4z18zel0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852444"
+    },
+    {
+      "id": "u4x9o9u6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32299559"
+    },
+    {
+      "id": "93p0lwk4",
+      "corpus": "tatoeba",
+      "line": "422038"
+    },
+    {
+      "id": "cfxxc1l9",
+      "corpus": "cantohok",
+      "line": "cfxxc1l9"
+    },
+    {
+      "id": "xtbznoj2",
+      "corpus": "hambaanglaang",
+      "line": "00286p#0019"
+    },
+    {
+      "id": "1uiazu7h",
+      "corpus": "cantohok",
+      "line": "k9ec91zs"
+    },
+    {
+      "id": "b521eayq",
+      "corpus": "cantohok",
+      "line": "upvxbhdx"
+    },
+    {
+      "id": "b3kuf8q1",
+      "corpus": "cantohok",
+      "line": "wd06kr40"
+    },
+    {
+      "id": "gavgb2xn",
+      "corpus": "tatoeba",
+      "line": "1393501"
+    },
+    {
+      "id": "9solsvwz",
+      "corpus": "wiktionary",
+      "line": "2654667a917f"
+    }
+  ]
 }

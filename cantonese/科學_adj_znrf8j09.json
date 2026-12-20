@@ -1,26 +1,26 @@
 {
   "id": "znrf8j09",
   "partOfSpeech": "adj",
+  "meaning": "scientific, to do with science",
   "english": [
     {
       "id": "c2qhlt28",
-      "word": "scientific",
-      "meaning": "scientific, to do with science",
-      "exampleSentences": [
-        {
-          "id": "vzqul3yl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604770"
-        },
-        {
-          "id": "66bizifi",
-          "corpus": "cantohok",
-          "line": "66bizifi"
-        }
-      ]
+      "word": "scientific"
     }
   ],
   "traditional": "科學",
   "jyutping": "fo1 hok6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vzqul3yl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604770"
+    },
+    {
+      "id": "66bizifi",
+      "corpus": "cantohok",
+      "line": "66bizifi"
+    }
+  ]
 }

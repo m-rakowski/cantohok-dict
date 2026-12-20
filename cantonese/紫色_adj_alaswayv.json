@@ -1,39 +1,36 @@
 {
   "id": "alaswayv",
   "partOfSpeech": "adj",
+  "meaning": "purple or violet in colour",
   "english": [
     {
       "id": "iukugjjq",
-      "word": "purple",
-      "meaning": "purple or violet in colour",
-      "note": "add 嘅 ge3 before a noun: 紫色嘅裙 zi2 sik1 ge3 kwan4 \"purple dress\"",
-      "exampleSentences": [
-        {
-          "id": "t017fwyb",
-          "corpus": "cantohok",
-          "line": "t017fwyb"
-        },
-        {
-          "id": "cga5bkd7",
-          "corpus": "hambaanglaang",
-          "line": "00128p#0022"
-        },
-        {
-          "id": "nv5hfzce",
-          "corpus": "hambaanglaang",
-          "line": "00192p#0028"
-        }
-      ]
+      "word": "purple"
     },
     {
       "id": "tetyijri",
-      "word": "violet",
-      "meaning": "purple or violet in colour",
-      "note": "add 嘅 ge3 before a noun: 紫色嘅裙 zi2 sik1 ge3 kwan4 \"purple dress\"",
-      "exampleSentences": []
+      "word": "violet"
     }
   ],
   "traditional": "紫色",
   "jyutping": "zi2 sik1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "add 嘅 ge3 before a noun: 紫色嘅裙 zi2 sik1 ge3 kwan4 \"purple dress\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "t017fwyb",
+      "corpus": "cantohok",
+      "line": "t017fwyb"
+    },
+    {
+      "id": "cga5bkd7",
+      "corpus": "hambaanglaang",
+      "line": "00128p#0022"
+    },
+    {
+      "id": "nv5hfzce",
+      "corpus": "hambaanglaang",
+      "line": "00192p#0028"
+    }
+  ]
 }

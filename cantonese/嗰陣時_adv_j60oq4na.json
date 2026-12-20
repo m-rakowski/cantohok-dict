@@ -1,42 +1,42 @@
 {
   "id": "j60oq4na",
   "partOfSpeech": "adv",
+  "meaning": "at the time when (not a question)",
   "english": [
     {
       "id": "97pw9gcl",
-      "word": "when",
-      "meaning": "at the time when (not a question)",
-      "note": "goes at the end of the \"when\" part: 我細個嗰陣時 ngo5 sai3 go3 go2 zan6 si4 \"when I was little\". Careful: to ask \"when?\" use [幾時 gei2 si4](mivkrtgy)",
-      "exampleSentences": [
-        {
-          "id": "vs4ubxmp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206300"
-        },
-        {
-          "id": "4mxeb71m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886524"
-        },
-        {
-          "id": "nyyuhesp",
-          "corpus": "cantohok",
-          "line": "nyyuhesp"
-        },
-        {
-          "id": "xglhoyif",
-          "corpus": "tatoeba",
-          "line": "9961269"
-        },
-        {
-          "id": "t821720o",
-          "corpus": "tatoeba",
-          "line": "401675"
-        }
-      ]
+      "word": "when"
     }
   ],
   "traditional": "嗰陣時",
   "jyutping": "go2 zan6 si4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes at the end of the \"when\" part: 我細個嗰陣時 ngo5 sai3 go3 go2 zan6 si4 \"when I was little\". Careful: to ask \"when?\" use [幾時 gei2 si4](mivkrtgy)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "vs4ubxmp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206300"
+    },
+    {
+      "id": "4mxeb71m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886524"
+    },
+    {
+      "id": "nyyuhesp",
+      "corpus": "cantohok",
+      "line": "nyyuhesp"
+    },
+    {
+      "id": "xglhoyif",
+      "corpus": "tatoeba",
+      "line": "9961269"
+    },
+    {
+      "id": "t821720o",
+      "corpus": "tatoeba",
+      "line": "401675"
+    }
+  ]
 }

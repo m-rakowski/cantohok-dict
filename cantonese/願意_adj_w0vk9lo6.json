@@ -1,55 +1,51 @@
 {
   "id": "w0vk9lo6",
   "partOfSpeech": "adj",
+  "meaning": "willing to do something",
   "english": [
     {
       "id": "k31li49j",
-      "word": "prepared",
-      "meaning": "willing to do something",
-      "note": "goes before the verb: 我願意等 ngo5 jyun6 ji3 dang2 \"I'm willing to wait\". Careful: \"prepared\" meaning ready is [準備好 zeon2 bei6 hou2](b0615v5l)",
-      "exampleSentences": [
-        {
-          "id": "1w97ngu2",
-          "corpus": "cantohok",
-          "line": "1w97ngu2"
-        },
-        {
-          "id": "akr2dsoy",
-          "corpus": "cantohok",
-          "line": "c4ry6ckx"
-        }
-      ]
+      "word": "prepared"
     },
     {
       "id": "jcvri7u3",
-      "word": "willing",
-      "meaning": "willing to do something",
-      "note": "goes before the verb: 我願意等 ngo5 jyun6 ji3 dang2 \"I'm willing to wait\". Careful: \"prepared\" meaning ready is [準備好 zeon2 bei6 hou2](b0615v5l)",
-      "exampleSentences": [
-        {
-          "id": "ef3nj8tf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888599"
-        },
-        {
-          "id": "sfc8ppyv",
-          "corpus": "cantohok",
-          "line": "sfc8ppyv"
-        },
-        {
-          "id": "vpsqjmc4",
-          "corpus": "cantohok",
-          "line": "vpsqjmc4"
-        },
-        {
-          "id": "c5esnw2p",
-          "corpus": "hambaanglaang",
-          "line": "00224p#0041"
-        }
-      ]
+      "word": "willing"
     }
   ],
   "traditional": "願意",
   "jyutping": "jyun6 ji3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the verb: 我願意等 ngo5 jyun6 ji3 dang2 \"I'm willing to wait\". Careful: \"prepared\" meaning ready is [準備好 zeon2 bei6 hou2](b0615v5l)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1w97ngu2",
+      "corpus": "cantohok",
+      "line": "1w97ngu2"
+    },
+    {
+      "id": "akr2dsoy",
+      "corpus": "cantohok",
+      "line": "c4ry6ckx"
+    },
+    {
+      "id": "ef3nj8tf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888599"
+    },
+    {
+      "id": "sfc8ppyv",
+      "corpus": "cantohok",
+      "line": "sfc8ppyv"
+    },
+    {
+      "id": "vpsqjmc4",
+      "corpus": "cantohok",
+      "line": "vpsqjmc4"
+    },
+    {
+      "id": "c5esnw2p",
+      "corpus": "hambaanglaang",
+      "line": "00224p#0041"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "mihel2ci",
   "partOfSpeech": "noun",
+  "meaning": "tied knot in string or rope",
   "english": [
     {
       "id": "zjvkkia8",
-      "word": "knot",
-      "meaning": "tied knot in string or rope",
-      "note": "also read [結 lit3](ecx8l365). To tie a knot is [打結 daa2 git3](oujjfk5a)",
-      "exampleSentences": [
-        {
-          "id": "o86yzog3",
-          "corpus": "tatoeba",
-          "line": "385304"
-        },
-        {
-          "id": "axhkjjt5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40835114"
-        },
-        {
-          "id": "zwwp1w2q",
-          "corpus": "cantohok",
-          "line": "zwwp1w2q"
-        },
-        {
-          "id": "51xf592j",
-          "corpus": "cantohok",
-          "line": "mhvznrun"
-        },
-        {
-          "id": "p41ivdhd",
-          "corpus": "cantohok",
-          "line": "quywrel1"
-        }
-      ]
+      "word": "knot"
     }
   ],
   "traditional": "結",
   "jyutping": "git3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also read [結 lit3](ecx8l365). To tie a knot is [打結 daa2 git3](oujjfk5a)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o86yzog3",
+      "corpus": "tatoeba",
+      "line": "385304"
+    },
+    {
+      "id": "axhkjjt5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40835114"
+    },
+    {
+      "id": "zwwp1w2q",
+      "corpus": "cantohok",
+      "line": "zwwp1w2q"
+    },
+    {
+      "id": "51xf592j",
+      "corpus": "cantohok",
+      "line": "mhvznrun"
+    },
+    {
+      "id": "p41ivdhd",
+      "corpus": "cantohok",
+      "line": "quywrel1"
+    }
+  ]
 }

@@ -1,50 +1,46 @@
 {
   "id": "3jfjjbp3",
   "partOfSpeech": "noun",
+  "meaning": "decorative picture or motif",
   "english": [
     {
       "id": "g7xh6p5b",
-      "word": "pattern",
-      "meaning": "decorative picture or motif",
-      "note": "for the shapes you see on something, eg. on clothes or in fireworks. The work of designing something is 設計 cit3 gai3",
-      "exampleSentences": [
-        {
-          "id": "u171jd59",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010858"
-        },
-        {
-          "id": "xkjx2qz8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40760157"
-        },
-        {
-          "id": "vplsf6sl",
-          "corpus": "cantohok",
-          "line": "vplsf6sl"
-        },
-        {
-          "id": "zgzam8mb",
-          "corpus": "hambaanglaang",
-          "line": "00016#0013"
-        }
-      ]
+      "word": "pattern"
     },
     {
       "id": "980m21l0",
-      "word": "design",
-      "meaning": "decorative picture or motif",
-      "note": "for the shapes you see on something, eg. on clothes or in fireworks. The work of designing something is 設計 cit3 gai3",
-      "exampleSentences": [
-        {
-          "id": "18v51so5",
-          "corpus": "cantohok",
-          "line": "18v51so5"
-        }
-      ]
+      "word": "design"
     }
   ],
   "traditional": "圖案",
   "jyutping": "tou4 on3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for the shapes you see on something, eg. on clothes or in fireworks. The work of designing something is 設計 cit3 gai3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "u171jd59",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010858"
+    },
+    {
+      "id": "xkjx2qz8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40760157"
+    },
+    {
+      "id": "vplsf6sl",
+      "corpus": "cantohok",
+      "line": "vplsf6sl"
+    },
+    {
+      "id": "zgzam8mb",
+      "corpus": "hambaanglaang",
+      "line": "00016#0013"
+    },
+    {
+      "id": "18v51so5",
+      "corpus": "cantohok",
+      "line": "18v51so5"
+    }
+  ]
 }

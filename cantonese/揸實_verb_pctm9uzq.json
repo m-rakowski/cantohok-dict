@@ -1,38 +1,35 @@
 {
   "id": "pctm9uzq",
   "partOfSpeech": "verb",
+  "meaning": "grip tightly in the hand",
   "english": [
     {
       "id": "2fk85dly",
-      "word": "clench",
-      "meaning": "grip tightly in the hand",
-      "exampleSentences": [
-        {
-          "id": "mjluit7m",
-          "corpus": "cantohok",
-          "line": "mjluit7m"
-        }
-      ]
+      "word": "clench"
     },
     {
       "id": "a1n01cnh",
-      "word": "clutch",
-      "meaning": "grip tightly in the hand",
-      "exampleSentences": [
-        {
-          "id": "ktkq4mvk",
-          "corpus": "cantohok",
-          "line": "00ffi1c9"
-        },
-        {
-          "id": "qivnw0cm",
-          "corpus": "cantohok",
-          "line": "qivnw0cm"
-        }
-      ]
+      "word": "clutch"
     }
   ],
   "traditional": "揸實",
   "jyutping": "zaa1 sat6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mjluit7m",
+      "corpus": "cantohok",
+      "line": "mjluit7m"
+    },
+    {
+      "id": "ktkq4mvk",
+      "corpus": "cantohok",
+      "line": "00ffi1c9"
+    },
+    {
+      "id": "qivnw0cm",
+      "corpus": "cantohok",
+      "line": "qivnw0cm"
+    }
+  ]
 }

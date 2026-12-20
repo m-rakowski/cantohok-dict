@@ -1,26 +1,26 @@
 {
   "id": "ocf1aopu",
   "partOfSpeech": "adj",
+  "meaning": "giving an instant photo, ready on the spot",
   "english": [
     {
       "id": "llinfjw1",
-      "word": "instant-photo",
-      "meaning": "giving an instant photo, ready on the spot",
-      "exampleSentences": [
-        {
-          "id": "gjc4vvnu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910111"
-        },
-        {
-          "id": "8evg76mb",
-          "corpus": "cantohok",
-          "line": "8evg76mb"
-        }
-      ]
+      "word": "instant-photo"
     }
   ],
   "traditional": "即影即有",
   "jyutping": "zik1 jing2 zik1 jau5",
-  "cantonesePartOfSpeech": "idiom"
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "gjc4vvnu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910111"
+    },
+    {
+      "id": "8evg76mb",
+      "corpus": "cantohok",
+      "line": "8evg76mb"
+    }
+  ]
 }

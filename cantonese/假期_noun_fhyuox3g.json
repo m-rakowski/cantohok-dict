@@ -1,65 +1,61 @@
 {
   "id": "fhyuox3g",
   "partOfSpeech": "noun",
+  "meaning": "days off from work or school",
   "english": [
     {
       "id": "kfbxlw7e",
-      "word": "holiday",
-      "meaning": "days off from work or school",
-      "note": "eg. 假期去咗邊啊 gaa3 kei4 heoi3 zo2 bin1 aa3 \"where did you go for the holiday?\". A public holiday is [公眾假期 gung1 zung3 gaa3 kei4](8ck1v140)",
-      "exampleSentences": [
-        {
-          "id": "sijns117",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32534722"
-        },
-        {
-          "id": "ongfbhu4",
-          "corpus": "hkcancor",
-          "line": "21359a64aaded82d"
-        },
-        {
-          "id": "7e445245",
-          "corpus": "tatoeba",
-          "line": "12056882"
-        },
-        {
-          "id": "bnesvewp",
-          "corpus": "cantohok",
-          "line": "jpl0kn45"
-        },
-        {
-          "id": "935b6d8q",
-          "corpus": "cantohok",
-          "line": "935b6d8q"
-        },
-        {
-          "id": "yu6pgfxo",
-          "corpus": "cantohok",
-          "line": "ctmyufgq"
-        }
-      ]
+      "word": "holiday"
     },
     {
       "id": "lqhb5o0o",
-      "word": "vacation",
-      "meaning": "days off from work or school",
-      "note": "eg. 假期去咗邊啊 gaa3 kei4 heoi3 zo2 bin1 aa3 \"where did you go for the holiday?\". A public holiday is [公眾假期 gung1 zung3 gaa3 kei4](8ck1v140)",
-      "exampleSentences": [
-        {
-          "id": "dwb7o5u3",
-          "corpus": "cantohok",
-          "line": "dwb7o5u3"
-        },
-        {
-          "id": "h67h8hqk",
-          "corpus": "cantohok",
-          "line": "q63o1t5r"
-        }
-      ]
+      "word": "vacation"
     }
   ],
   "traditional": "假期",
   "jyutping": "gaa3 kei4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 假期去咗邊啊 gaa3 kei4 heoi3 zo2 bin1 aa3 \"where did you go for the holiday?\". A public holiday is [公眾假期 gung1 zung3 gaa3 kei4](8ck1v140)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sijns117",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32534722"
+    },
+    {
+      "id": "ongfbhu4",
+      "corpus": "hkcancor",
+      "line": "21359a64aaded82d"
+    },
+    {
+      "id": "7e445245",
+      "corpus": "tatoeba",
+      "line": "12056882"
+    },
+    {
+      "id": "bnesvewp",
+      "corpus": "cantohok",
+      "line": "jpl0kn45"
+    },
+    {
+      "id": "935b6d8q",
+      "corpus": "cantohok",
+      "line": "935b6d8q"
+    },
+    {
+      "id": "yu6pgfxo",
+      "corpus": "cantohok",
+      "line": "ctmyufgq"
+    },
+    {
+      "id": "dwb7o5u3",
+      "corpus": "cantohok",
+      "line": "dwb7o5u3"
+    },
+    {
+      "id": "h67h8hqk",
+      "corpus": "cantohok",
+      "line": "q63o1t5r"
+    }
+  ]
 }

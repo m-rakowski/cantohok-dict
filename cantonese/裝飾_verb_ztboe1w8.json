@@ -1,44 +1,39 @@
 {
   "id": "ztboe1w8",
   "partOfSpeech": "verb",
+  "meaning": "to decorate, to make look nicer",
   "english": [
     {
       "id": "6wvvloex",
-      "word": "adorn",
-      "meaning": "to decorate, to make look nicer",
-      "exampleSentences": []
+      "word": "adorn"
     },
     {
       "id": "gcijxro0",
-      "word": "decorate",
-      "meaning": "to decorate, to make look nicer",
-      "exampleSentences": [
-        {
-          "id": "jizqffho",
-          "corpus": "cantohok",
-          "line": "jizqffho"
-        },
-        {
-          "id": "3utdgva6",
-          "corpus": "cantohok",
-          "line": "m1yxi6hl"
-        }
-      ]
+      "word": "decorate"
     },
     {
       "id": "542spow1",
-      "word": "beautify",
-      "meaning": "to decorate, to make look nicer",
-      "exampleSentences": [
-        {
-          "id": "2lxe9l31",
-          "corpus": "cantohok",
-          "line": "2lxe9l31"
-        }
-      ]
+      "word": "beautify"
     }
   ],
   "traditional": "裝飾",
   "jyutping": "zong1 sik1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jizqffho",
+      "corpus": "cantohok",
+      "line": "jizqffho"
+    },
+    {
+      "id": "3utdgva6",
+      "corpus": "cantohok",
+      "line": "m1yxi6hl"
+    },
+    {
+      "id": "2lxe9l31",
+      "corpus": "cantohok",
+      "line": "2lxe9l31"
+    }
+  ]
 }

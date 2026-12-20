@@ -1,32 +1,32 @@
 {
   "id": "2f1ql4xe",
   "partOfSpeech": "noun",
+  "meaning": "the fifth one in order",
   "english": [
     {
       "id": "mjom6fls",
-      "word": "fifth",
-      "meaning": "the fifth one in order",
-      "note": "the noun goes right after: 第五個人 dai6 ng5 go3 jan4 \"the fifth person\"",
-      "exampleSentences": [
-        {
-          "id": "z50jo89o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263391"
-        },
-        {
-          "id": "phpzvety",
-          "corpus": "cantohok",
-          "line": "phpzvety"
-        },
-        {
-          "id": "1tn2s4a2",
-          "corpus": "tatoeba",
-          "line": "678911"
-        }
-      ]
+      "word": "fifth"
     }
   ],
   "traditional": "第五個",
   "jyutping": "dai6 ng5 go3",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "the noun goes right after: 第五個人 dai6 ng5 go3 jan4 \"the fifth person\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "z50jo89o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263391"
+    },
+    {
+      "id": "phpzvety",
+      "corpus": "cantohok",
+      "line": "phpzvety"
+    },
+    {
+      "id": "1tn2s4a2",
+      "corpus": "tatoeba",
+      "line": "678911"
+    }
+  ]
 }

@@ -1,36 +1,36 @@
 {
   "id": "wrllo2l2",
   "partOfSpeech": "name",
+  "meaning": "twelfth month of the year",
   "english": [
     {
       "id": "fkl23693",
-      "word": "December",
-      "meaning": "twelfth month of the year",
-      "exampleSentences": [
-        {
-          "id": "uwzf8swh",
-          "corpus": "hkcancor",
-          "line": "986e81c75e185ca9"
-        },
-        {
-          "id": "cmzh6ys9",
-          "corpus": "hkcancor",
-          "line": "b25995ef2cb8d34a"
-        },
-        {
-          "id": "q4y3qeba",
-          "corpus": "cantohok",
-          "line": "q4y3qeba"
-        },
-        {
-          "id": "3fc9yfkg",
-          "corpus": "tatoeba",
-          "line": "402496"
-        }
-      ]
+      "word": "December"
     }
   ],
   "traditional": "十二月",
   "jyutping": "sap6 ji6 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "uwzf8swh",
+      "corpus": "hkcancor",
+      "line": "986e81c75e185ca9"
+    },
+    {
+      "id": "cmzh6ys9",
+      "corpus": "hkcancor",
+      "line": "b25995ef2cb8d34a"
+    },
+    {
+      "id": "q4y3qeba",
+      "corpus": "cantohok",
+      "line": "q4y3qeba"
+    },
+    {
+      "id": "3fc9yfkg",
+      "corpus": "tatoeba",
+      "line": "402496"
+    }
+  ]
 }

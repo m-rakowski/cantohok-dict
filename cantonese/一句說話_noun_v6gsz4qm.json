@@ -1,32 +1,32 @@
 {
   "id": "v6gsz4qm",
   "partOfSpeech": "noun",
+  "meaning": "a comment, something said",
   "english": [
     {
       "id": "lwe0op9b",
-      "word": "remark",
-      "meaning": "a comment, something said",
-      "note": "literally \"one sentence of speech\": 句 geoi3 is the classifier for things people say",
-      "exampleSentences": [
-        {
-          "id": "fytvopql",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881621"
-        },
-        {
-          "id": "msiofr8y",
-          "corpus": "cantohok",
-          "line": "msiofr8y"
-        },
-        {
-          "id": "7biqwvgk",
-          "corpus": "cantohok",
-          "line": "0prtj34t"
-        }
-      ]
+      "word": "remark"
     }
   ],
   "traditional": "一句說話",
   "jyutping": "jat1 geoi3 syut3 waa6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "literally \"one sentence of speech\": 句 geoi3 is the classifier for things people say",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fytvopql",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881621"
+    },
+    {
+      "id": "msiofr8y",
+      "corpus": "cantohok",
+      "line": "msiofr8y"
+    },
+    {
+      "id": "7biqwvgk",
+      "corpus": "cantohok",
+      "line": "0prtj34t"
+    }
+  ]
 }

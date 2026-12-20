@@ -1,26 +1,26 @@
 {
   "id": "1bjofxzl",
   "partOfSpeech": "noun",
+  "meaning": "publication, the act of publishing",
   "english": [
     {
       "id": "larhehb8",
-      "word": "publication",
-      "meaning": "publication, the act of publishing",
-      "exampleSentences": [
-        {
-          "id": "tsbu10bg",
-          "corpus": "hkcancor",
-          "line": "86a908f4c383f0e8"
-        },
-        {
-          "id": "npl6hgs5",
-          "corpus": "cantohok",
-          "line": "npl6hgs5"
-        }
-      ]
+      "word": "publication"
     }
   ],
   "traditional": "出版",
   "jyutping": "ceot1 baan2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tsbu10bg",
+      "corpus": "hkcancor",
+      "line": "86a908f4c383f0e8"
+    },
+    {
+      "id": "npl6hgs5",
+      "corpus": "cantohok",
+      "line": "npl6hgs5"
+    }
+  ]
 }

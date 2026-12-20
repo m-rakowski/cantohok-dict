@@ -1,38 +1,35 @@
 {
   "id": "o9fc7yur",
   "partOfSpeech": "noun",
+  "meaning": "spreading of information or disease",
   "english": [
     {
       "id": "nrdr4zu6",
-      "word": "dissemination",
-      "meaning": "spreading of information or disease",
-      "exampleSentences": [
-        {
-          "id": "vw2eia2t",
-          "corpus": "cantohok",
-          "line": "vw2eia2t"
-        },
-        {
-          "id": "tsgde7sx",
-          "corpus": "cantohok",
-          "line": "fzvi1lsk"
-        }
-      ]
+      "word": "dissemination"
     },
     {
       "id": "z0efxmhp",
-      "word": "transmission",
-      "meaning": "spreading of information or disease",
-      "exampleSentences": [
-        {
-          "id": "5rhmo1b7",
-          "corpus": "cantohok",
-          "line": "5rhmo1b7"
-        }
-      ]
+      "word": "transmission"
     }
   ],
   "traditional": "傳播",
   "jyutping": "cyun4 bo3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vw2eia2t",
+      "corpus": "cantohok",
+      "line": "vw2eia2t"
+    },
+    {
+      "id": "tsgde7sx",
+      "corpus": "cantohok",
+      "line": "fzvi1lsk"
+    },
+    {
+      "id": "5rhmo1b7",
+      "corpus": "cantohok",
+      "line": "5rhmo1b7"
+    }
+  ]
 }

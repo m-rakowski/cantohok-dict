@@ -1,34 +1,31 @@
 {
   "id": "abrhsz7s",
   "partOfSpeech": "noun",
+  "meaning": "a break from activity; sleep",
   "english": [
     {
       "id": "879iscid",
-      "word": "rest",
-      "meaning": "a break from activity; sleep",
-      "note": "also a verb, \"to rest\". Another word for resting or taking a breather is [唞 tau2](s0w40byo)",
-      "exampleSentences": [
-        {
-          "id": "8mh9zzt5",
-          "corpus": "cantohok",
-          "line": "8mh9zzt5"
-        },
-        {
-          "id": "o8tdkg3y",
-          "corpus": "cantohok",
-          "line": "stzkbf82"
-        }
-      ]
+      "word": "rest"
     },
     {
       "id": "tsimatlj",
-      "word": "short rest",
-      "meaning": "a break from activity; sleep",
-      "note": "also a verb, \"to rest\". Another word for resting or taking a breather is [唞 tau2](s0w40byo)",
-      "exampleSentences": []
+      "word": "short rest"
     }
   ],
   "traditional": "休息",
   "jyutping": "jau1 sik1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also a verb, \"to rest\". Another word for resting or taking a breather is [唞 tau2](s0w40byo)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8mh9zzt5",
+      "corpus": "cantohok",
+      "line": "8mh9zzt5"
+    },
+    {
+      "id": "o8tdkg3y",
+      "corpus": "cantohok",
+      "line": "stzkbf82"
+    }
+  ]
 }

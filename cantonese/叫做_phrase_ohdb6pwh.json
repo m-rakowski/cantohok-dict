@@ -1,37 +1,37 @@
 {
   "id": "ohdb6pwh",
   "partOfSpeech": "phrase",
+  "meaning": "what counts as, what is meant by a term",
   "english": [
     {
       "id": "e6u5ngb4",
-      "word": "what is called",
-      "meaning": "what counts as, what is meant by a term",
-      "note": "often with 咩 or 乜嘢 before it, to ask what a term means: 咩叫做靚女 me1 giu3 zou6 leng3 neoi2 \"what does 'pretty girl' mean?\"",
-      "exampleSentences": [
-        {
-          "id": "3o2sc0jx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39116263"
-        },
-        {
-          "id": "iy3nydfv",
-          "corpus": "hkcancor",
-          "line": "23b4f88c2ed23b46"
-        },
-        {
-          "id": "cwok86hw",
-          "corpus": "hambaanglaang",
-          "line": "00063#0029"
-        },
-        {
-          "id": "azjqj3as",
-          "corpus": "hambaanglaang",
-          "line": "00169#0028"
-        }
-      ]
+      "word": "what is called"
     }
   ],
   "traditional": "叫做",
   "jyutping": "giu3 zou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often with 咩 or 乜嘢 before it, to ask what a term means: 咩叫做靚女 me1 giu3 zou6 leng3 neoi2 \"what does 'pretty girl' mean?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3o2sc0jx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39116263"
+    },
+    {
+      "id": "iy3nydfv",
+      "corpus": "hkcancor",
+      "line": "23b4f88c2ed23b46"
+    },
+    {
+      "id": "cwok86hw",
+      "corpus": "hambaanglaang",
+      "line": "00063#0029"
+    },
+    {
+      "id": "azjqj3as",
+      "corpus": "hambaanglaang",
+      "line": "00169#0028"
+    }
+  ]
 }

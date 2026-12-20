@@ -1,27 +1,27 @@
 {
   "id": "ljofs2s6",
   "partOfSpeech": "adv",
+  "meaning": "gathered close in a group",
   "english": [
     {
       "id": "7l48l1cs",
-      "word": "around",
-      "meaning": "gathered close in a group",
-      "note": "for people coming together around someone or something, as in [圍埋傾 wai4 maai4 king1](2p1oin2r) \"huddle to talk\"",
-      "exampleSentences": [
-        {
-          "id": "f4n9tyip",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40508645"
-        },
-        {
-          "id": "3dgv4se3",
-          "corpus": "cantohok",
-          "line": "3dgv4se3"
-        }
-      ]
+      "word": "around"
     }
   ],
   "traditional": "圍埋",
   "jyutping": "wai4 maai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for people coming together around someone or something, as in [圍埋傾 wai4 maai4 king1](2p1oin2r) \"huddle to talk\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "f4n9tyip",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40508645"
+    },
+    {
+      "id": "3dgv4se3",
+      "corpus": "cantohok",
+      "line": "3dgv4se3"
+    }
+  ]
 }

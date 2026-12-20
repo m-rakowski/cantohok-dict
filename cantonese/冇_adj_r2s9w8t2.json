@@ -1,47 +1,47 @@
 {
   "id": "r2s9w8t2",
   "partOfSpeech": "adj",
+  "meaning": "without, not containing",
   "english": [
     {
       "id": "010yx2e2",
-      "word": "free of",
-      "meaning": "without, not containing",
-      "note": "goes before the thing that is missing. Opposite: 有 jau5. Careful: never 唔有 m4 jau5",
-      "exampleSentences": [
-        {
-          "id": "6sv27o1g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142352"
-        },
-        {
-          "id": "c534hsyb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39201586"
-        },
-        {
-          "id": "4fyk0vhx",
-          "corpus": "cantohok",
-          "line": "4fyk0vhx"
-        },
-        {
-          "id": "qf5d1tfr",
-          "corpus": "cantohok",
-          "line": "sign746g"
-        },
-        {
-          "id": "t84n9mrv",
-          "corpus": "cantohok",
-          "line": "cx5ue8c9"
-        },
-        {
-          "id": "m8f8s0zx",
-          "corpus": "cantohok",
-          "line": "a4x2gdtt"
-        }
-      ]
+      "word": "free of"
     }
   ],
   "traditional": "冇",
   "jyutping": "mou5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the thing that is missing. Opposite: 有 jau5. Careful: never 唔有 m4 jau5",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "6sv27o1g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142352"
+    },
+    {
+      "id": "c534hsyb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39201586"
+    },
+    {
+      "id": "4fyk0vhx",
+      "corpus": "cantohok",
+      "line": "4fyk0vhx"
+    },
+    {
+      "id": "qf5d1tfr",
+      "corpus": "cantohok",
+      "line": "sign746g"
+    },
+    {
+      "id": "t84n9mrv",
+      "corpus": "cantohok",
+      "line": "cx5ue8c9"
+    },
+    {
+      "id": "m8f8s0zx",
+      "corpus": "cantohok",
+      "line": "a4x2gdtt"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "r66giyb9",
   "partOfSpeech": "verb",
+  "meaning": "to give marks or a rating",
   "english": [
     {
       "id": "rtqi0sbj",
-      "word": "grade",
-      "meaning": "to give marks or a rating",
-      "exampleSentences": [
-        {
-          "id": "1odv1q1s",
-          "corpus": "cantohok",
-          "line": "1odv1q1s"
-        }
-      ]
+      "word": "grade"
     },
     {
       "id": "pmnnf8j7",
-      "word": "score",
-      "meaning": "to give marks or a rating",
-      "exampleSentences": [
-        {
-          "id": "u7owar3y",
-          "corpus": "cantohok",
-          "line": "u7owar3y"
-        }
-      ]
+      "word": "score"
     }
   ],
   "traditional": "評分",
   "jyutping": "ping4 fan1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1odv1q1s",
+      "corpus": "cantohok",
+      "line": "1odv1q1s"
+    },
+    {
+      "id": "u7owar3y",
+      "corpus": "cantohok",
+      "line": "u7owar3y"
+    }
+  ]
 }

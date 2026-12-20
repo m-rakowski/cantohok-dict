@@ -1,42 +1,42 @@
 {
   "id": "l2b93s13",
   "partOfSpeech": "noun",
+  "meaning": "kilogram",
   "english": [
     {
       "id": "2fsjhciz",
-      "word": "kilogram",
-      "meaning": "kilogram",
-      "note": "in Hong Kong markets, food is often priced by the [斤 gan1](zqesjx0c) \"catty\" instead, which is about 600 grams",
-      "exampleSentences": [
-        {
-          "id": "givq5lrr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37562940"
-        },
-        {
-          "id": "4c5hezah",
-          "corpus": "cantohok",
-          "line": "b3896ct0"
-        },
-        {
-          "id": "xylris58",
-          "corpus": "cantohok",
-          "line": "vngoh6np"
-        },
-        {
-          "id": "o0nwr5wb",
-          "corpus": "cantohok",
-          "line": "3zie164o"
-        },
-        {
-          "id": "w6eevaam",
-          "corpus": "cantohok",
-          "line": "xiwhs4q3"
-        }
-      ]
+      "word": "kilogram"
     }
   ],
   "traditional": "公斤",
   "jyutping": "gung1 gan1",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "in Hong Kong markets, food is often priced by the [斤 gan1](zqesjx0c) \"catty\" instead, which is about 600 grams",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "givq5lrr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37562940"
+    },
+    {
+      "id": "4c5hezah",
+      "corpus": "cantohok",
+      "line": "b3896ct0"
+    },
+    {
+      "id": "xylris58",
+      "corpus": "cantohok",
+      "line": "vngoh6np"
+    },
+    {
+      "id": "o0nwr5wb",
+      "corpus": "cantohok",
+      "line": "3zie164o"
+    },
+    {
+      "id": "w6eevaam",
+      "corpus": "cantohok",
+      "line": "xiwhs4q3"
+    }
+  ]
 }

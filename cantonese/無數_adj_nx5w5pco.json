@@ -1,41 +1,37 @@
 {
   "id": "nx5w5pco",
   "partOfSpeech": "adj",
+  "meaning": "too many to count",
   "english": [
     {
       "id": "3irs3ly0",
-      "word": "myriad",
-      "meaning": "too many to count",
-      "note": "leans written and formal. In speech, you can say [多到數唔晒 do1 dou3 sou3 m4 saai3](xf5lf1u4)",
-      "exampleSentences": [
-        {
-          "id": "g8h3ykke",
-          "corpus": "cantohok",
-          "line": "g8h3ykke"
-        }
-      ]
+      "word": "myriad"
     },
     {
       "id": "aozlj5wk",
-      "word": "countless",
-      "meaning": "too many to count",
-      "register": "written",
-      "note": "leans written and formal. In speech, you can say [多到數唔晒 do1 dou3 sou3 m4 saai3](xf5lf1u4)",
-      "exampleSentences": [
-        {
-          "id": "poq3yyrf",
-          "corpus": "cantohok",
-          "line": "poq3yyrf"
-        },
-        {
-          "id": "3dhuomjq",
-          "corpus": "cantohok",
-          "line": "r3ou15kc"
-        }
-      ]
+      "word": "countless"
     }
   ],
   "traditional": "無數",
   "jyutping": "mou4 sou3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "leans written and formal. In speech, you can say [多到數唔晒 do1 dou3 sou3 m4 saai3](xf5lf1u4)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "g8h3ykke",
+      "corpus": "cantohok",
+      "line": "g8h3ykke"
+    },
+    {
+      "id": "poq3yyrf",
+      "corpus": "cantohok",
+      "line": "poq3yyrf"
+    },
+    {
+      "id": "3dhuomjq",
+      "corpus": "cantohok",
+      "line": "r3ou15kc"
+    }
+  ]
 }

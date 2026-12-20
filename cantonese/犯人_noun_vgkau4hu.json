@@ -1,56 +1,48 @@
 {
   "id": "vgkau4hu",
   "partOfSpeech": "noun",
+  "meaning": "criminal; prisoner",
   "english": [
     {
       "id": "xrrm4np8",
-      "word": "criminal",
-      "meaning": "criminal; prisoner",
-      "exampleSentences": [
-        {
-          "id": "e9gbjlsy",
-          "corpus": "cantohok",
-          "line": "e9gbjlsy"
-        }
-      ]
+      "word": "criminal"
     },
     {
       "id": "hb1ufisi",
-      "word": "prisoner",
-      "meaning": "criminal; prisoner",
-      "exampleSentences": [
-        {
-          "id": "nxswts55",
-          "corpus": "tatoeba",
-          "line": "1899681"
-        },
-        {
-          "id": "empjuwlr",
-          "corpus": "cantohok",
-          "line": "0vy1il9p"
-        }
-      ]
+      "word": "prisoner"
     },
     {
       "id": "97hspfxl",
-      "word": "offender",
-      "meaning": "criminal; prisoner",
-      "exampleSentences": []
+      "word": "offender"
     },
     {
       "id": "8dg7r98v",
-      "word": "convict",
-      "meaning": "criminal; prisoner",
-      "exampleSentences": [
-        {
-          "id": "iywhlqhu",
-          "corpus": "cantohok",
-          "line": "iywhlqhu"
-        }
-      ]
+      "word": "convict"
     }
   ],
   "traditional": "犯人",
   "jyutping": "faan6 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "e9gbjlsy",
+      "corpus": "cantohok",
+      "line": "e9gbjlsy"
+    },
+    {
+      "id": "nxswts55",
+      "corpus": "tatoeba",
+      "line": "1899681"
+    },
+    {
+      "id": "empjuwlr",
+      "corpus": "cantohok",
+      "line": "0vy1il9p"
+    },
+    {
+      "id": "iywhlqhu",
+      "corpus": "cantohok",
+      "line": "iywhlqhu"
+    }
+  ]
 }

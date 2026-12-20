@@ -1,64 +1,61 @@
 {
   "id": "0hjhdmyu",
   "partOfSpeech": "noun",
+  "meaning": "password; secret code",
   "english": [
     {
       "id": "jlanq50y",
-      "word": "password",
-      "meaning": "password; secret code",
-      "note": "counted with [個 go3](me4zcwcy). For typing one in, eg. on a phone, computer or bank machine, use 入: 入密碼 jap6 mat6 maa5 \"enter the password\"",
-      "exampleSentences": [
-        {
-          "id": "jrefunpa",
-          "corpus": "cantohok",
-          "line": "jaqubj9n"
-        },
-        {
-          "id": "12w0ggo5",
-          "corpus": "cantohok",
-          "line": "12w0ggo5"
-        },
-        {
-          "id": "5sn7vbl1",
-          "corpus": "cantohok",
-          "line": "zzdczinu"
-        },
-        {
-          "id": "ykwssb4y",
-          "corpus": "tatoeba",
-          "line": "397169"
-        },
-        {
-          "id": "ifsvnjoh",
-          "corpus": "cantohok",
-          "line": "xx162rz5"
-        },
-        {
-          "id": "78fdh421",
-          "corpus": "hambaanglaang",
-          "line": "00160p#0035"
-        },
-        {
-          "id": "ni8gvitu",
-          "corpus": "hambaanglaang",
-          "line": "00160p#0029"
-        },
-        {
-          "id": "1ogy25mv",
-          "corpus": "hambaanglaang",
-          "line": "00160p#0025"
-        }
-      ]
+      "word": "password"
     },
     {
       "id": "jd0o3662",
-      "word": "code",
-      "meaning": "password; secret code",
-      "note": "counted with [個 go3](me4zcwcy). For typing one in, eg. on a phone, computer or bank machine, use 入: 入密碼 jap6 mat6 maa5 \"enter the password\"",
-      "exampleSentences": []
+      "word": "code"
     }
   ],
   "traditional": "密碼",
   "jyutping": "mat6 maa5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). For typing one in, eg. on a phone, computer or bank machine, use 入: 入密碼 jap6 mat6 maa5 \"enter the password\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "jrefunpa",
+      "corpus": "cantohok",
+      "line": "jaqubj9n"
+    },
+    {
+      "id": "12w0ggo5",
+      "corpus": "cantohok",
+      "line": "12w0ggo5"
+    },
+    {
+      "id": "5sn7vbl1",
+      "corpus": "cantohok",
+      "line": "zzdczinu"
+    },
+    {
+      "id": "ykwssb4y",
+      "corpus": "tatoeba",
+      "line": "397169"
+    },
+    {
+      "id": "ifsvnjoh",
+      "corpus": "cantohok",
+      "line": "xx162rz5"
+    },
+    {
+      "id": "78fdh421",
+      "corpus": "hambaanglaang",
+      "line": "00160p#0035"
+    },
+    {
+      "id": "ni8gvitu",
+      "corpus": "hambaanglaang",
+      "line": "00160p#0029"
+    },
+    {
+      "id": "1ogy25mv",
+      "corpus": "hambaanglaang",
+      "line": "00160p#0025"
+    }
+  ]
 }

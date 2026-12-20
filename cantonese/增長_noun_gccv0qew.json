@@ -1,38 +1,35 @@
 {
   "id": "gccv0qew",
   "partOfSpeech": "noun",
+  "meaning": "growth, a rise in amount",
   "english": [
     {
       "id": "vpumslxs",
-      "word": "growth",
-      "meaning": "growth, a rise in amount",
-      "exampleSentences": [
-        {
-          "id": "dl03cnli",
-          "corpus": "cantohok",
-          "line": "dl03cnli"
-        },
-        {
-          "id": "db7lj24r",
-          "corpus": "cantohok",
-          "line": "54xbbd0j"
-        }
-      ]
+      "word": "growth"
     },
     {
       "id": "c8n6444h",
-      "word": "increase",
-      "meaning": "growth, a rise in amount",
-      "exampleSentences": [
-        {
-          "id": "cusqxp3e",
-          "corpus": "cantohok",
-          "line": "cusqxp3e"
-        }
-      ]
+      "word": "increase"
     }
   ],
   "traditional": "增長",
   "jyutping": "zang1 zoeng2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dl03cnli",
+      "corpus": "cantohok",
+      "line": "dl03cnli"
+    },
+    {
+      "id": "db7lj24r",
+      "corpus": "cantohok",
+      "line": "54xbbd0j"
+    },
+    {
+      "id": "cusqxp3e",
+      "corpus": "cantohok",
+      "line": "cusqxp3e"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "iclg6wn2",
   "partOfSpeech": "noun",
+  "meaning": "translation device or tool",
   "english": [
     {
       "id": "pgva15pq",
-      "word": "translation device",
-      "meaning": "translation device or tool",
-      "exampleSentences": [
-        {
-          "id": "9zrlk1l3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042583"
-        },
-        {
-          "id": "7mmhlxtx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40706879"
-        },
-        {
-          "id": "xi16ee0f",
-          "corpus": "cantohok",
-          "line": "xi16ee0f"
-        }
-      ]
+      "word": "translation device"
     }
   ],
   "traditional": "翻譯器",
   "jyutping": "faan1 jik6 hei3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9zrlk1l3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042583"
+    },
+    {
+      "id": "7mmhlxtx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40706879"
+    },
+    {
+      "id": "xi16ee0f",
+      "corpus": "cantohok",
+      "line": "xi16ee0f"
+    }
+  ]
 }

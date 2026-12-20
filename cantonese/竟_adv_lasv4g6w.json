@@ -1,28 +1,28 @@
 {
   "id": "lasv4g6w",
   "partOfSpeech": "adv",
+  "meaning": "unexpectedly, to one's surprise",
   "english": [
     {
       "id": "ttwsblz8",
-      "word": "surprisingly",
-      "meaning": "unexpectedly, to one's surprise",
-      "register": "written",
-      "note": "written; in speech, usually [竟然 ging2 jin4](iou80ixo) or [居然 geoi1 jin4](7x7ommy8). Goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "ik6dw3ll",
-          "corpus": "cantohok",
-          "line": "ik6dw3ll"
-        },
-        {
-          "id": "ljk3hvno",
-          "corpus": "hkcancor",
-          "line": "b7ffb1baf8f89c99"
-        }
-      ]
+      "word": "surprisingly"
     }
   ],
   "traditional": "竟",
   "jyutping": "ging2",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "written",
+  "note": "written; in speech, usually [竟然 ging2 jin4](iou80ixo) or [居然 geoi1 jin4](7x7ommy8). Goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ik6dw3ll",
+      "corpus": "cantohok",
+      "line": "ik6dw3ll"
+    },
+    {
+      "id": "ljk3hvno",
+      "corpus": "hkcancor",
+      "line": "b7ffb1baf8f89c99"
+    }
+  ]
 }

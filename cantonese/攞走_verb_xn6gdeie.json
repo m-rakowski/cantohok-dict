@@ -1,44 +1,41 @@
 {
   "id": "xn6gdeie",
   "partOfSpeech": "verb",
+  "meaning": "to remove, take something away",
   "english": [
     {
       "id": "eerb8656",
-      "word": "remove",
-      "meaning": "to remove, take something away",
-      "note": "[攞 lo2](9dn6rztt) \"take\" plus 走 zau2 \"away\". [拎走 ling1 zau2](lrnnwe8k) also means \"take away\"",
-      "exampleSentences": [
-        {
-          "id": "ybxlxy65",
-          "corpus": "cantohok",
-          "line": "ybxlxy65"
-        },
-        {
-          "id": "t7kktr2y",
-          "corpus": "cantohok",
-          "line": "wabsbot4"
-        },
-        {
-          "id": "1a6amq58",
-          "corpus": "cantohok",
-          "line": "c3uqohq8"
-        },
-        {
-          "id": "8eyfj780",
-          "corpus": "cantohok",
-          "line": "8eyfj780"
-        }
-      ]
+      "word": "remove"
     },
     {
       "id": "1rlc67ju",
-      "word": "take away",
-      "meaning": "to remove, take something away",
-      "note": "[攞 lo2](9dn6rztt) \"take\" plus 走 zau2 \"away\". [拎走 ling1 zau2](lrnnwe8k) also means \"take away\"",
-      "exampleSentences": []
+      "word": "take away"
     }
   ],
   "traditional": "攞走",
   "jyutping": "lo2 zau2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[攞 lo2](9dn6rztt) \"take\" plus 走 zau2 \"away\". [拎走 ling1 zau2](lrnnwe8k) also means \"take away\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ybxlxy65",
+      "corpus": "cantohok",
+      "line": "ybxlxy65"
+    },
+    {
+      "id": "t7kktr2y",
+      "corpus": "cantohok",
+      "line": "wabsbot4"
+    },
+    {
+      "id": "1a6amq58",
+      "corpus": "cantohok",
+      "line": "c3uqohq8"
+    },
+    {
+      "id": "8eyfj780",
+      "corpus": "cantohok",
+      "line": "8eyfj780"
+    }
+  ]
 }

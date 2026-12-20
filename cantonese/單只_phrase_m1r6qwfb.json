@@ -1,27 +1,27 @@
 {
   "id": "m1r6qwfb",
   "partOfSpeech": "phrase",
+  "meaning": "not only, not just",
   "english": [
     {
       "id": "yuk9pul6",
-      "word": "not only",
-      "meaning": "not only, not just",
-      "note": "usually follows 唔: 唔單只 m4 daan1 zi2 \"not only\". The second half often has 仲 zung6 \"also, even\"",
-      "exampleSentences": [
-        {
-          "id": "d8u63kct",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37110079"
-        },
-        {
-          "id": "f7rnada9",
-          "corpus": "hambaanglaang",
-          "line": "00246p#0037"
-        }
-      ]
+      "word": "not only"
     }
   ],
   "traditional": "單只",
   "jyutping": "daan1 zi2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "usually follows 唔: 唔單只 m4 daan1 zi2 \"not only\". The second half often has 仲 zung6 \"also, even\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "d8u63kct",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37110079"
+    },
+    {
+      "id": "f7rnada9",
+      "corpus": "hambaanglaang",
+      "line": "00246p#0037"
+    }
+  ]
 }

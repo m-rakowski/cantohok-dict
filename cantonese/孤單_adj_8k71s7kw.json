@@ -1,45 +1,41 @@
 {
   "id": "8k71s7kw",
   "partOfSpeech": "adj",
+  "meaning": "lonely, feeling alone",
   "english": [
     {
       "id": "7i7hbxxl",
-      "word": "lonely",
-      "meaning": "lonely, feeling alone",
-      "note": "about the feeling. For simply doing something by yourself, say 一個人 jat1 go3 jan4",
-      "exampleSentences": [
-        {
-          "id": "4k9y0jrz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39218542"
-        },
-        {
-          "id": "b7idkydn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057194"
-        },
-        {
-          "id": "g4393b35",
-          "corpus": "cantohok",
-          "line": "g4393b35"
-        }
-      ]
+      "word": "lonely"
     },
     {
       "id": "ke0i088e",
-      "word": "alone",
-      "meaning": "lonely, feeling alone",
-      "note": "about the feeling. For simply doing something by yourself, say 一個人 jat1 go3 jan4",
-      "exampleSentences": [
-        {
-          "id": "s14zjc36",
-          "corpus": "cantohok",
-          "line": "s14zjc36"
-        }
-      ]
+      "word": "alone"
     }
   ],
   "traditional": "孤單",
   "jyutping": "gu1 daan1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "about the feeling. For simply doing something by yourself, say 一個人 jat1 go3 jan4",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "4k9y0jrz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39218542"
+    },
+    {
+      "id": "b7idkydn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057194"
+    },
+    {
+      "id": "g4393b35",
+      "corpus": "cantohok",
+      "line": "g4393b35"
+    },
+    {
+      "id": "s14zjc36",
+      "corpus": "cantohok",
+      "line": "s14zjc36"
+    }
+  ]
 }

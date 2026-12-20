@@ -1,67 +1,67 @@
 {
   "id": "yigkya6o",
   "partOfSpeech": "num",
+  "meaning": "the number 1,000,000",
   "english": [
     {
       "id": "oth6gut7",
-      "word": "million",
-      "meaning": "the number 1,000,000",
-      "note": "keeps a number in front, even for one: 一百萬 jat1 baak3 maan6 \"a million\", 兩百萬 loeng5 baak3 maan6 \"two million\"",
-      "exampleSentences": [
-        {
-          "id": "l958x0q8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32524904"
-        },
-        {
-          "id": "dkyfz4k6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925121"
-        },
-        {
-          "id": "c6h1gl41",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887663"
-        },
-        {
-          "id": "83b53f3o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40909997"
-        },
-        {
-          "id": "yhvjth3e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282275"
-        },
-        {
-          "id": "hyke4e7m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834598"
-        },
-        {
-          "id": "8axmlqji",
-          "corpus": "cantohok",
-          "line": "8axmlqji"
-        },
-        {
-          "id": "a8rgkct4",
-          "corpus": "cantohok",
-          "line": "65xixzzq"
-        },
-        {
-          "id": "7jj5wq50",
-          "corpus": "tatoeba",
-          "line": "5928717"
-        },
-        {
-          "id": "vivnwrdd",
-          "corpus": "tatoeba",
-          "line": "5761182"
-        }
-      ]
+      "word": "million"
     }
   ],
   "traditional": "百萬",
   "jyutping": "baak3 maan6",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "keeps a number in front, even for one: 一百萬 jat1 baak3 maan6 \"a million\", 兩百萬 loeng5 baak3 maan6 \"two million\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "l958x0q8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32524904"
+    },
+    {
+      "id": "dkyfz4k6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925121"
+    },
+    {
+      "id": "c6h1gl41",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887663"
+    },
+    {
+      "id": "83b53f3o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40909997"
+    },
+    {
+      "id": "yhvjth3e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282275"
+    },
+    {
+      "id": "hyke4e7m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834598"
+    },
+    {
+      "id": "8axmlqji",
+      "corpus": "cantohok",
+      "line": "8axmlqji"
+    },
+    {
+      "id": "a8rgkct4",
+      "corpus": "cantohok",
+      "line": "65xixzzq"
+    },
+    {
+      "id": "7jj5wq50",
+      "corpus": "tatoeba",
+      "line": "5928717"
+    },
+    {
+      "id": "vivnwrdd",
+      "corpus": "tatoeba",
+      "line": "5761182"
+    }
+  ]
 }

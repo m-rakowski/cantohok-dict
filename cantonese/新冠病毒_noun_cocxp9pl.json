@@ -1,26 +1,26 @@
 {
   "id": "cocxp9pl",
   "partOfSpeech": "noun",
+  "meaning": "the COVID-19 virus",
   "english": [
     {
       "id": "fce5acll",
-      "word": "coronavirus",
-      "meaning": "the COVID-19 virus",
-      "exampleSentences": [
-        {
-          "id": "y0qej2cc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120542"
-        },
-        {
-          "id": "dbbdyzzz",
-          "corpus": "cantohok",
-          "line": "dbbdyzzz"
-        }
-      ]
+      "word": "coronavirus"
     }
   ],
   "traditional": "新冠病毒",
   "jyutping": "san1 gun1 beng6 duk6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y0qej2cc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120542"
+    },
+    {
+      "id": "dbbdyzzz",
+      "corpus": "cantohok",
+      "line": "dbbdyzzz"
+    }
+  ]
 }

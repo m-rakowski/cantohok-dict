@@ -1,41 +1,41 @@
 {
   "id": "4zq45ruo",
   "partOfSpeech": "name",
+  "meaning": "Macau",
   "english": [
     {
       "id": "1d2g38xf",
-      "word": "Macau",
-      "meaning": "Macau",
-      "exampleSentences": [
-        {
-          "id": "gugr2y26",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990752"
-        },
-        {
-          "id": "m6pujehu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38941362"
-        },
-        {
-          "id": "fjbbd5fc",
-          "corpus": "cantohok",
-          "line": "fjbbd5fc"
-        },
-        {
-          "id": "fy6fdldy",
-          "corpus": "cantohok",
-          "line": "3ff4e4bf"
-        },
-        {
-          "id": "rwsevsos",
-          "corpus": "cantohok",
-          "line": "bcvo2jk3"
-        }
-      ]
+      "word": "Macau"
     }
   ],
   "traditional": "澳門",
   "jyutping": "ou3 mun2",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "gugr2y26",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990752"
+    },
+    {
+      "id": "m6pujehu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38941362"
+    },
+    {
+      "id": "fjbbd5fc",
+      "corpus": "cantohok",
+      "line": "fjbbd5fc"
+    },
+    {
+      "id": "fy6fdldy",
+      "corpus": "cantohok",
+      "line": "3ff4e4bf"
+    },
+    {
+      "id": "rwsevsos",
+      "corpus": "cantohok",
+      "line": "bcvo2jk3"
+    }
+  ]
 }

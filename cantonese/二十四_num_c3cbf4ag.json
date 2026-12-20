@@ -1,26 +1,26 @@
 {
   "id": "c3cbf4ag",
   "partOfSpeech": "num",
+  "meaning": "twenty-four",
   "english": [
     {
       "id": "d849m3qm",
-      "word": "24",
-      "meaning": "twenty-four",
-      "exampleSentences": [
-        {
-          "id": "kp1r7ygs",
-          "corpus": "cantohok",
-          "line": "ivvc743b"
-        },
-        {
-          "id": "launs8hl",
-          "corpus": "cantohok",
-          "line": "j3ycsgpg"
-        }
-      ]
+      "word": "24"
     }
   ],
   "traditional": "二十四",
   "jyutping": "ji6 sap6 sei3",
-  "cantonesePartOfSpeech": "numeral"
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "kp1r7ygs",
+      "corpus": "cantohok",
+      "line": "ivvc743b"
+    },
+    {
+      "id": "launs8hl",
+      "corpus": "cantohok",
+      "line": "j3ycsgpg"
+    }
+  ]
 }

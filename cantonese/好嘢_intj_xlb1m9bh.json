@@ -1,32 +1,32 @@
 {
   "id": "xlb1m9bh",
   "partOfSpeech": "intj",
+  "meaning": "a cheer of joy or approval",
   "english": [
     {
       "id": "seweg2ta",
-      "word": "hooray",
-      "meaning": "a cheer of joy or approval",
-      "note": "say it when something good happens, eg. your team wins, you hear you have a day off",
-      "exampleSentences": [
-        {
-          "id": "65mi8hvz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34941502"
-        },
-        {
-          "id": "lciuexln",
-          "corpus": "cantohok",
-          "line": "lciuexln"
-        },
-        {
-          "id": "hzdqh441",
-          "corpus": "hambaanglaang",
-          "line": "00150p#0018"
-        }
-      ]
+      "word": "hooray"
     }
   ],
   "traditional": "好嘢",
   "jyutping": "hou2 je5",
-  "cantonesePartOfSpeech": "interjection"
+  "note": "say it when something good happens, eg. your team wins, you hear you have a day off",
+  "cantonesePartOfSpeech": "interjection",
+  "exampleSentences": [
+    {
+      "id": "65mi8hvz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34941502"
+    },
+    {
+      "id": "lciuexln",
+      "corpus": "cantohok",
+      "line": "lciuexln"
+    },
+    {
+      "id": "hzdqh441",
+      "corpus": "hambaanglaang",
+      "line": "00150p#0018"
+    }
+  ]
 }

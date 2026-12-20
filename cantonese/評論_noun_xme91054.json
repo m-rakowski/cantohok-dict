@@ -1,50 +1,46 @@
 {
   "id": "xme91054",
   "partOfSpeech": "noun",
+  "meaning": "critical review; remark or commentary",
   "english": [
     {
       "id": "q38la1gw",
-      "word": "review",
-      "meaning": "critical review; remark or commentary",
-      "note": "fairly formal, eg. news commentary or a film review. A comment posted online is [留言 lau4 jin4](u2kncr3y), and your opinion or feedback is 意見 ji3 gin3",
-      "exampleSentences": [
-        {
-          "id": "1hb3n9eu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37585893"
-        },
-        {
-          "id": "s0idscj4",
-          "corpus": "cantohok",
-          "line": "s0idscj4"
-        }
-      ]
+      "word": "review"
     },
     {
       "id": "35ypsh4i",
-      "word": "comment",
-      "meaning": "critical review; remark or commentary",
-      "note": "fairly formal, eg. news commentary or a film review. A comment posted online is [留言 lau4 jin4](u2kncr3y), and your opinion or feedback is 意見 ji3 gin3",
-      "exampleSentences": [
-        {
-          "id": "4z9soxlk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35512760"
-        },
-        {
-          "id": "x0giijt5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37623243"
-        },
-        {
-          "id": "v06f3nov",
-          "corpus": "tatoeba",
-          "line": "1894961"
-        }
-      ]
+      "word": "comment"
     }
   ],
   "traditional": "評論",
   "jyutping": "ping4 leon6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "fairly formal, eg. news commentary or a film review. A comment posted online is [留言 lau4 jin4](u2kncr3y), and your opinion or feedback is 意見 ji3 gin3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1hb3n9eu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37585893"
+    },
+    {
+      "id": "s0idscj4",
+      "corpus": "cantohok",
+      "line": "s0idscj4"
+    },
+    {
+      "id": "4z9soxlk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35512760"
+    },
+    {
+      "id": "x0giijt5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37623243"
+    },
+    {
+      "id": "v06f3nov",
+      "corpus": "tatoeba",
+      "line": "1894961"
+    }
+  ]
 }

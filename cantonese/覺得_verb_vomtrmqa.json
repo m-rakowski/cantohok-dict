@@ -1,79 +1,71 @@
 {
   "id": "vomtrmqa",
   "partOfSpeech": "verb",
+  "meaning": "feel, think",
   "english": [
     {
       "id": "e2ua812y",
-      "word": "feel",
-      "meaning": "feel, think",
-      "note": "for opinions and feelings: 我覺得 ngo5 gok3 dak1 \"I think, I feel\", eg. 我覺得太貴 ngo5 gok3 dak1 taai3 gwai3 \"I think it's too expensive\". See also: [諗 (nam2)](j71xdzew) \"think, consider\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "enraa2ne",
-          "corpus": "tatoeba",
-          "line": "5734829"
-        },
-        {
-          "id": "ofl709nw",
-          "corpus": "tatoeba",
-          "line": "6318073"
-        },
-        {
-          "id": "r1sfez8n",
-          "corpus": "tatoeba",
-          "line": "6944846"
-        }
-      ]
+      "word": "feel"
     },
     {
       "id": "cwa2ixna",
-      "word": "think",
-      "meaning": "feel, think",
-      "note": "for opinions and feelings: 我覺得 ngo5 gok3 dak1 \"I think, I feel\", eg. 我覺得太貴 ngo5 gok3 dak1 taai3 gwai3 \"I think it's too expensive\". See also: [諗 (nam2)](j71xdzew) \"think, consider\"",
-      "exampleSentences": [
-        {
-          "id": "7s30o9rq",
-          "corpus": "tatoeba",
-          "line": "7988315"
-        },
-        {
-          "id": "5g4timg2",
-          "corpus": "tatoeba",
-          "line": "4826763"
-        },
-        {
-          "id": "7hn63tpb",
-          "corpus": "tatoeba",
-          "line": "6005127"
-        },
-        {
-          "id": "yaylkb9i",
-          "corpus": "tatoeba",
-          "line": "5730009"
-        },
-        {
-          "id": "u4lab4f9",
-          "corpus": "cantohok",
-          "line": "u4lab4f9"
-        }
-      ]
+      "word": "think"
     },
     {
       "id": "6jloyjij",
-      "word": "believe",
-      "meaning": "feel, think",
-      "note": "for opinions and feelings: 我覺得 ngo5 gok3 dak1 \"I think, I feel\", eg. 我覺得太貴 ngo5 gok3 dak1 taai3 gwai3 \"I think it's too expensive\". See also: [諗 (nam2)](j71xdzew) \"think, consider\"",
-      "exampleSentences": [
-        {
-          "id": "44h3xuxc",
-          "corpus": "cantohok",
-          "line": "44h3xuxc"
-        }
-      ]
+      "word": "believe"
     }
   ],
   "traditional": "覺得",
   "jyutping": "gok3 dak1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for opinions and feelings: 我覺得 ngo5 gok3 dak1 \"I think, I feel\", eg. 我覺得太貴 ngo5 gok3 dak1 taai3 gwai3 \"I think it's too expensive\". See also: [諗 (nam2)](j71xdzew) \"think, consider\"",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "enraa2ne",
+      "corpus": "tatoeba",
+      "line": "5734829"
+    },
+    {
+      "id": "ofl709nw",
+      "corpus": "tatoeba",
+      "line": "6318073"
+    },
+    {
+      "id": "r1sfez8n",
+      "corpus": "tatoeba",
+      "line": "6944846"
+    },
+    {
+      "id": "7s30o9rq",
+      "corpus": "tatoeba",
+      "line": "7988315"
+    },
+    {
+      "id": "5g4timg2",
+      "corpus": "tatoeba",
+      "line": "4826763"
+    },
+    {
+      "id": "7hn63tpb",
+      "corpus": "tatoeba",
+      "line": "6005127"
+    },
+    {
+      "id": "yaylkb9i",
+      "corpus": "tatoeba",
+      "line": "5730009"
+    },
+    {
+      "id": "u4lab4f9",
+      "corpus": "cantohok",
+      "line": "u4lab4f9"
+    },
+    {
+      "id": "44h3xuxc",
+      "corpus": "cantohok",
+      "line": "44h3xuxc"
+    }
+  ]
 }

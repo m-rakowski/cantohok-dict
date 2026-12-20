@@ -1,27 +1,27 @@
 {
   "id": "8cd7qzrh",
   "partOfSpeech": "verb",
+  "meaning": "to judge or comment on critically",
   "english": [
     {
       "id": "4i9s8def",
-      "word": "review",
-      "meaning": "to judge or comment on critically",
-      "note": "often seen in longer words: [評論 ping4 leon6](xme91054) \"to comment on\", [評分 ping4 fan1](r66giyb9) \"to score, to grade\"",
-      "exampleSentences": [
-        {
-          "id": "ukaikh0u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197905"
-        },
-        {
-          "id": "h2tcgjwk",
-          "corpus": "hkcancor",
-          "line": "b458ecea00d6aa34"
-        }
-      ]
+      "word": "review"
     }
   ],
   "traditional": "評",
   "jyutping": "ping4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often seen in longer words: [評論 ping4 leon6](xme91054) \"to comment on\", [評分 ping4 fan1](r66giyb9) \"to score, to grade\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ukaikh0u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197905"
+    },
+    {
+      "id": "h2tcgjwk",
+      "corpus": "hkcancor",
+      "line": "b458ecea00d6aa34"
+    }
+  ]
 }

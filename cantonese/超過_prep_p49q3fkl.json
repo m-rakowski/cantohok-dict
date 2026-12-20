@@ -1,47 +1,47 @@
 {
   "id": "p49q3fkl",
   "partOfSpeech": "prep",
+  "meaning": "beyond a number or amount, more than",
   "english": [
     {
       "id": "8ihm45ag",
-      "word": "past",
-      "meaning": "beyond a number or amount, more than",
-      "note": "goes right before the number: 超過一萬個 ciu1 gwo3 jat1 maan6 go3 \"over ten thousand\"",
-      "exampleSentences": [
-        {
-          "id": "qk3t8566",
-          "corpus": "tatoeba",
-          "line": "4826896"
-        },
-        {
-          "id": "ifnt6jg7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38901859"
-        },
-        {
-          "id": "kraypb28",
-          "corpus": "hkcancor",
-          "line": "224892619bc58cdc"
-        },
-        {
-          "id": "geyfn36l",
-          "corpus": "cantohok",
-          "line": "geyfn36l"
-        },
-        {
-          "id": "02lshrl3",
-          "corpus": "tatoeba",
-          "line": "5733416"
-        },
-        {
-          "id": "gz4ia51b",
-          "corpus": "tatoeba",
-          "line": "4826773"
-        }
-      ]
+      "word": "past"
     }
   ],
   "traditional": "超過",
   "jyutping": "ciu1 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes right before the number: 超過一萬個 ciu1 gwo3 jat1 maan6 go3 \"over ten thousand\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qk3t8566",
+      "corpus": "tatoeba",
+      "line": "4826896"
+    },
+    {
+      "id": "ifnt6jg7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38901859"
+    },
+    {
+      "id": "kraypb28",
+      "corpus": "hkcancor",
+      "line": "224892619bc58cdc"
+    },
+    {
+      "id": "geyfn36l",
+      "corpus": "cantohok",
+      "line": "geyfn36l"
+    },
+    {
+      "id": "02lshrl3",
+      "corpus": "tatoeba",
+      "line": "5733416"
+    },
+    {
+      "id": "gz4ia51b",
+      "corpus": "tatoeba",
+      "line": "4826773"
+    }
+  ]
 }

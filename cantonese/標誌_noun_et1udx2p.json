@@ -1,45 +1,41 @@
 {
   "id": "et1udx2p",
   "partOfSpeech": "noun",
+  "meaning": "logo, emblem or symbol that stands for something",
   "english": [
     {
       "id": "7d5f6oqc",
-      "word": "logo",
-      "meaning": "logo, emblem or symbol that stands for something",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "3s8jojyr",
-          "corpus": "cantohok",
-          "line": "3s8jojyr"
-        },
-        {
-          "id": "ovjdhgcf",
-          "corpus": "cantohok",
-          "line": "fahijzub"
-        }
-      ]
+      "word": "logo"
     },
     {
       "id": "40uej92i",
-      "word": "symbol",
-      "meaning": "logo, emblem or symbol that stands for something",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "p7znarjq",
-          "corpus": "cantohok",
-          "line": "p7znarjq"
-        },
-        {
-          "id": "ozi7e4nk",
-          "corpus": "cantohok",
-          "line": "16c0atnh"
-        }
-      ]
+      "word": "symbol"
     }
   ],
   "traditional": "標誌",
   "jyutping": "biu1 zi3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3s8jojyr",
+      "corpus": "cantohok",
+      "line": "3s8jojyr"
+    },
+    {
+      "id": "ovjdhgcf",
+      "corpus": "cantohok",
+      "line": "fahijzub"
+    },
+    {
+      "id": "p7znarjq",
+      "corpus": "cantohok",
+      "line": "p7znarjq"
+    },
+    {
+      "id": "ozi7e4nk",
+      "corpus": "cantohok",
+      "line": "16c0atnh"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "o9yj2i6a",
   "partOfSpeech": "noun",
+  "meaning": "source, where something comes from",
   "english": [
     {
       "id": "3b6y7yw0",
-      "word": "origin",
-      "meaning": "source, where something comes from",
-      "exampleSentences": [
-        {
-          "id": "suo9xzje",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999459"
-        },
-        {
-          "id": "6hgdune3",
-          "corpus": "cantohok",
-          "line": "6hgdune3"
-        }
-      ]
+      "word": "origin"
     }
   ],
   "traditional": "源頭",
   "jyutping": "jyun4 tau4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "suo9xzje",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999459"
+    },
+    {
+      "id": "6hgdune3",
+      "corpus": "cantohok",
+      "line": "6hgdune3"
+    }
+  ]
 }

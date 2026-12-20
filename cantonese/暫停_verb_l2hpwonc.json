@@ -1,45 +1,41 @@
 {
   "id": "l2hpwonc",
   "partOfSpeech": "verb",
+  "meaning": "to pause or suspend for a time",
   "english": [
     {
       "id": "qe40opwa",
-      "word": "suspend",
-      "meaning": "to pause or suspend for a time",
-      "note": "also for pausing a video, song or game",
-      "exampleSentences": [
-        {
-          "id": "lap56b5v",
-          "corpus": "cantohok",
-          "line": "wlwe96hs"
-        },
-        {
-          "id": "brli35g4",
-          "corpus": "cantohok",
-          "line": "brli35g4"
-        }
-      ]
+      "word": "suspend"
     },
     {
       "id": "i9zglp3t",
-      "word": "pause",
-      "meaning": "to pause or suspend for a time",
-      "note": "also for pausing a video, song or game",
-      "exampleSentences": [
-        {
-          "id": "0y22mxm4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924971"
-        },
-        {
-          "id": "d0hvqof2",
-          "corpus": "cantohok",
-          "line": "d0hvqof2"
-        }
-      ]
+      "word": "pause"
     }
   ],
   "traditional": "暫停",
   "jyutping": "zaam6 ting4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also for pausing a video, song or game",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "lap56b5v",
+      "corpus": "cantohok",
+      "line": "wlwe96hs"
+    },
+    {
+      "id": "brli35g4",
+      "corpus": "cantohok",
+      "line": "brli35g4"
+    },
+    {
+      "id": "0y22mxm4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924971"
+    },
+    {
+      "id": "d0hvqof2",
+      "corpus": "cantohok",
+      "line": "d0hvqof2"
+    }
+  ]
 }

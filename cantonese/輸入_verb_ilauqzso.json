@@ -1,64 +1,61 @@
 {
   "id": "ilauqzso",
   "partOfSpeech": "verb",
+  "meaning": "to bring in goods; to type in data",
   "english": [
     {
       "id": "jxgz2zp3",
-      "word": "import",
-      "meaning": "to bring in goods; to type in data",
-      "note": "for typing things into a computer or phone, eg. a password, a phone number. For importing goods, also [進口 zeon3 hau2](syrw74w4)",
-      "exampleSentences": []
+      "word": "import"
     },
     {
       "id": "xwo0inme",
-      "word": "enter",
-      "meaning": "to bring in goods; to type in data",
-      "note": "for typing things into a computer or phone, eg. a password, a phone number. For importing goods, also [進口 zeon3 hau2](syrw74w4)",
-      "exampleSentences": [
-        {
-          "id": "kkp579od",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155209"
-        },
-        {
-          "id": "myogyn32",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929620"
-        },
-        {
-          "id": "bbmu0p2u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881163"
-        },
-        {
-          "id": "jaqubj9n",
-          "corpus": "cantohok",
-          "line": "jaqubj9n"
-        },
-        {
-          "id": "lvqyiexj",
-          "corpus": "cantohok",
-          "line": "40gime6t"
-        },
-        {
-          "id": "mng18tvi",
-          "corpus": "cantohok",
-          "line": "xx162rz5"
-        },
-        {
-          "id": "5lk2in1t",
-          "corpus": "cantohok",
-          "line": "w1ueb51n"
-        },
-        {
-          "id": "pwv0fna7",
-          "corpus": "cantohok",
-          "line": "k5trwrde"
-        }
-      ]
+      "word": "enter"
     }
   ],
   "traditional": "輸入",
   "jyutping": "syu1 jap6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for typing things into a computer or phone, eg. a password, a phone number. For importing goods, also [進口 zeon3 hau2](syrw74w4)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kkp579od",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155209"
+    },
+    {
+      "id": "myogyn32",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929620"
+    },
+    {
+      "id": "bbmu0p2u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881163"
+    },
+    {
+      "id": "jaqubj9n",
+      "corpus": "cantohok",
+      "line": "jaqubj9n"
+    },
+    {
+      "id": "lvqyiexj",
+      "corpus": "cantohok",
+      "line": "40gime6t"
+    },
+    {
+      "id": "mng18tvi",
+      "corpus": "cantohok",
+      "line": "xx162rz5"
+    },
+    {
+      "id": "5lk2in1t",
+      "corpus": "cantohok",
+      "line": "w1ueb51n"
+    },
+    {
+      "id": "pwv0fna7",
+      "corpus": "cantohok",
+      "line": "k5trwrde"
+    }
+  ]
 }

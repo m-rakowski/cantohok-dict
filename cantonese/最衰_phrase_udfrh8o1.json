@@ -1,31 +1,31 @@
 {
   "id": "udfrh8o1",
   "partOfSpeech": "phrase",
+  "meaning": "in the worst case",
   "english": [
     {
       "id": "cxs422wk",
-      "word": "at worst",
-      "meaning": "in the worst case",
-      "exampleSentences": [
-        {
-          "id": "vuzphdg9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39717202"
-        },
-        {
-          "id": "i8oqnuaj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223585"
-        },
-        {
-          "id": "1w97tmho",
-          "corpus": "hkcancor",
-          "line": "216b9439df597bee"
-        }
-      ]
+      "word": "at worst"
     }
   ],
   "traditional": "最衰",
   "jyutping": "zeoi3 seoi1",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "vuzphdg9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39717202"
+    },
+    {
+      "id": "i8oqnuaj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223585"
+    },
+    {
+      "id": "1w97tmho",
+      "corpus": "hkcancor",
+      "line": "216b9439df597bee"
+    }
+  ]
 }

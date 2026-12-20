@@ -1,45 +1,41 @@
 {
   "id": "j41eobvm",
   "partOfSpeech": "verb",
+  "meaning": "to give off its own light",
   "english": [
     {
       "id": "yei9o5aq",
-      "word": "shine",
-      "meaning": "to give off its own light",
-      "note": "for a light shining on something, use 照 ziu3",
-      "exampleSentences": [
-        {
-          "id": "j1f2hahx",
-          "corpus": "cantohok",
-          "line": "j1f2hahx"
-        },
-        {
-          "id": "eyybi2vi",
-          "corpus": "cantohok",
-          "line": "q7vpwmfc"
-        },
-        {
-          "id": "2c8i0nl7",
-          "corpus": "tatoeba",
-          "line": "1899469"
-        }
-      ]
+      "word": "shine"
     },
     {
       "id": "kei4txo9",
-      "word": "give off light",
-      "meaning": "to give off its own light",
-      "note": "for a light shining on something, use 照 ziu3",
-      "exampleSentences": [
-        {
-          "id": "5jy8in87",
-          "corpus": "cantohok",
-          "line": "5jy8in87"
-        }
-      ]
+      "word": "give off light"
     }
   ],
   "traditional": "發光",
   "jyutping": "faat3 gwong1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for a light shining on something, use 照 ziu3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "j1f2hahx",
+      "corpus": "cantohok",
+      "line": "j1f2hahx"
+    },
+    {
+      "id": "eyybi2vi",
+      "corpus": "cantohok",
+      "line": "q7vpwmfc"
+    },
+    {
+      "id": "2c8i0nl7",
+      "corpus": "tatoeba",
+      "line": "1899469"
+    },
+    {
+      "id": "5jy8in87",
+      "corpus": "cantohok",
+      "line": "5jy8in87"
+    }
+  ]
 }

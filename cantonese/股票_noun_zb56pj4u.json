@@ -1,60 +1,56 @@
 {
   "id": "zb56pj4u",
   "partOfSpeech": "noun",
+  "meaning": "company shares on the stock market",
   "english": [
     {
       "id": "m1rlxp9v",
-      "word": "share",
-      "meaning": "company shares on the stock market",
-      "note": "one particular stock is counted with 隻 zek3. To trade them is [炒股票 caau2 gu2 piu3](j9cr96uv).",
-      "exampleSentences": [
-        {
-          "id": "o1atkgbz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999580"
-        },
-        {
-          "id": "xojwueya",
-          "corpus": "cantohok",
-          "line": "b5moq85j"
-        },
-        {
-          "id": "o7cfd64w",
-          "corpus": "cantohok",
-          "line": "o7cfd64w"
-        },
-        {
-          "id": "uv9iglzw",
-          "corpus": "cantohok",
-          "line": "miinn9fx"
-        },
-        {
-          "id": "lovodiwd",
-          "corpus": "cantohok",
-          "line": "qh02gxj1"
-        },
-        {
-          "id": "fdb1io6v",
-          "corpus": "cantohok",
-          "line": "ueagzl12"
-        }
-      ]
+      "word": "share"
     },
     {
       "id": "3fxnage3",
-      "word": "stock",
-      "meaning": "company shares on the stock market",
-      "note": "one particular stock is counted with 隻 zek3. To trade them is [炒股票 caau2 gu2 piu3](j9cr96uv).",
-      "exampleSentences": [
-        {
-          "id": "1kiqdr3w",
-          "corpus": "cantohok",
-          "line": "ebc3tnzz"
-        }
-      ]
+      "word": "stock"
     }
   ],
   "traditional": "股票",
   "jyutping": "gu2 piu3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "one particular stock is counted with 隻 zek3. To trade them is [炒股票 caau2 gu2 piu3](j9cr96uv).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o1atkgbz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999580"
+    },
+    {
+      "id": "xojwueya",
+      "corpus": "cantohok",
+      "line": "b5moq85j"
+    },
+    {
+      "id": "o7cfd64w",
+      "corpus": "cantohok",
+      "line": "o7cfd64w"
+    },
+    {
+      "id": "uv9iglzw",
+      "corpus": "cantohok",
+      "line": "miinn9fx"
+    },
+    {
+      "id": "lovodiwd",
+      "corpus": "cantohok",
+      "line": "qh02gxj1"
+    },
+    {
+      "id": "fdb1io6v",
+      "corpus": "cantohok",
+      "line": "ueagzl12"
+    },
+    {
+      "id": "1kiqdr3w",
+      "corpus": "cantohok",
+      "line": "ebc3tnzz"
+    }
+  ]
 }

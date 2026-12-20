@@ -1,58 +1,50 @@
 {
   "id": "s4t9to0j",
   "partOfSpeech": "adj",
+  "meaning": "a short distance away",
   "english": [
     {
       "id": "6yu8kfd2",
-      "word": "near",
-      "meaning": "a short distance away",
-      "note": "好近 hou2 kan5 \"very close\"; opposite: [遠 jyun5](0h0vw095). \"nearest\" is 最近 zeoi3 kan5: 最近嘅銀行喺邊呀 zeoi3 kan5 ge3 ngan4 hong4 hai2 bin1 aa3 \"where is the nearest bank?\". Careful: read 最近 zeoi3 gan6, it means \"recently\"",
-      "exampleSentences": [
-        {
-          "id": "2ommjxuo",
-          "corpus": "tatoeba",
-          "line": "5355317"
-        },
-        {
-          "id": "97ev6rye",
-          "corpus": "cantohok",
-          "line": "35yjmjdp"
-        },
-        {
-          "id": "4vqqwenu",
-          "corpus": "tatoeba",
-          "line": "6082050"
-        }
-      ]
+      "word": "near"
     },
     {
       "id": "95heeu6b",
-      "word": "close",
-      "meaning": "a short distance away",
-      "note": "好近 hou2 kan5 \"very close\"; opposite: [遠 jyun5](0h0vw095). \"nearest\" is 最近 zeoi3 kan5: 最近嘅銀行喺邊呀 zeoi3 kan5 ge3 ngan4 hong4 hai2 bin1 aa3 \"where is the nearest bank?\". Careful: read 最近 zeoi3 gan6, it means \"recently\"",
-      "exampleSentences": [
-        {
-          "id": "vea3m9su",
-          "corpus": "cantohok",
-          "line": "vea3m9su"
-        }
-      ]
+      "word": "close"
     },
     {
       "id": "ithmyfnf",
-      "word": "nearby",
-      "meaning": "a short distance away",
-      "note": "好近 hou2 kan5 \"very close\"; opposite: [遠 jyun5](0h0vw095). \"nearest\" is 最近 zeoi3 kan5: 最近嘅銀行喺邊呀 zeoi3 kan5 ge3 ngan4 hong4 hai2 bin1 aa3 \"where is the nearest bank?\". Careful: read 最近 zeoi3 gan6, it means \"recently\"",
-      "exampleSentences": [
-        {
-          "id": "vt98l9yu",
-          "corpus": "cantohok",
-          "line": "vt98l9yu"
-        }
-      ]
+      "word": "nearby"
     }
   ],
   "traditional": "近",
   "jyutping": "kan5",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "好近 hou2 kan5 \"very close\"; opposite: [遠 jyun5](0h0vw095). \"nearest\" is 最近 zeoi3 kan5: 最近嘅銀行喺邊呀 zeoi3 kan5 ge3 ngan4 hong4 hai2 bin1 aa3 \"where is the nearest bank?\". Careful: read 最近 zeoi3 gan6, it means \"recently\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2ommjxuo",
+      "corpus": "tatoeba",
+      "line": "5355317"
+    },
+    {
+      "id": "97ev6rye",
+      "corpus": "cantohok",
+      "line": "35yjmjdp"
+    },
+    {
+      "id": "4vqqwenu",
+      "corpus": "tatoeba",
+      "line": "6082050"
+    },
+    {
+      "id": "vea3m9su",
+      "corpus": "cantohok",
+      "line": "vea3m9su"
+    },
+    {
+      "id": "vt98l9yu",
+      "corpus": "cantohok",
+      "line": "vt98l9yu"
+    }
+  ]
 }

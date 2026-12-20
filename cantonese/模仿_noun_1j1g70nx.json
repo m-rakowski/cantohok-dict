@@ -1,32 +1,30 @@
 {
   "id": "1j1g70nx",
   "partOfSpeech": "noun",
+  "meaning": "copying or trying to match someone",
   "english": [
     {
       "id": "do718f5g",
-      "word": "emulation",
-      "meaning": "copying or trying to match someone",
-      "exampleSentences": []
+      "word": "emulation"
     },
     {
       "id": "rezc42bq",
-      "word": "imitation",
-      "meaning": "copying or trying to match someone",
-      "exampleSentences": [
-        {
-          "id": "o875xf3l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575758"
-        },
-        {
-          "id": "c6zwllop",
-          "corpus": "cantohok",
-          "line": "c6zwllop"
-        }
-      ]
+      "word": "imitation"
     }
   ],
   "traditional": "模仿",
   "jyutping": "mou4 fong2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o875xf3l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575758"
+    },
+    {
+      "id": "c6zwllop",
+      "corpus": "cantohok",
+      "line": "c6zwllop"
+    }
+  ]
 }

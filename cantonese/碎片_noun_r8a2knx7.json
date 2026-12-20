@@ -1,33 +1,30 @@
 {
   "id": "r8a2knx7",
   "partOfSpeech": "noun",
+  "meaning": "small piece broken off something",
   "english": [
     {
       "id": "ukpem7u2",
-      "word": "fragment",
-      "meaning": "small piece broken off something",
-      "exampleSentences": [
-        {
-          "id": "kkn5sqdd",
-          "corpus": "cantohok",
-          "line": "kkn5sqdd"
-        }
-      ]
+      "word": "fragment"
     },
     {
       "id": "kbyq5ssf",
-      "word": "splinter",
-      "meaning": "small piece broken off something",
-      "exampleSentences": [
-        {
-          "id": "ikg0gypj",
-          "corpus": "cantohok",
-          "line": "ikg0gypj"
-        }
-      ]
+      "word": "splinter"
     }
   ],
   "traditional": "碎片",
   "jyutping": "seoi3 pin3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kkn5sqdd",
+      "corpus": "cantohok",
+      "line": "kkn5sqdd"
+    },
+    {
+      "id": "ikg0gypj",
+      "corpus": "cantohok",
+      "line": "ikg0gypj"
+    }
+  ]
 }

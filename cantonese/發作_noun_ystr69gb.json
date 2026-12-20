@@ -1,67 +1,67 @@
 {
   "id": "ystr69gb",
   "partOfSpeech": "noun",
+  "meaning": "sudden bout of an illness",
   "english": [
     {
       "id": "134ndebd",
-      "word": "attack",
-      "meaning": "sudden bout of an illness",
-      "note": "goes after the name of the illness: 哮喘發作 haau1 cyun2 faat3 zok3 \"asthma attack\"",
-      "exampleSentences": [
-        {
-          "id": "w9wk6pni",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37586508"
-        },
-        {
-          "id": "f6gd0cvo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31606561"
-        },
-        {
-          "id": "rjv1tmvh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834706"
-        },
-        {
-          "id": "b4hfm5ob",
-          "corpus": "cantohok",
-          "line": "b4hfm5ob"
-        },
-        {
-          "id": "nx07q7wy",
-          "corpus": "hambaanglaang",
-          "line": "00004#0004"
-        },
-        {
-          "id": "b3o1k1qk",
-          "corpus": "hambaanglaang",
-          "line": "00004#0011"
-        },
-        {
-          "id": "s5szzxiq",
-          "corpus": "cantohok",
-          "line": "f07ta1ae"
-        },
-        {
-          "id": "91x3s0kz",
-          "corpus": "hambaanglaang",
-          "line": "00004#0009"
-        },
-        {
-          "id": "ei986kj6",
-          "corpus": "cantohok",
-          "line": "ooey91h7"
-        },
-        {
-          "id": "gbmkobgz",
-          "corpus": "cantohok",
-          "line": "qns4ye2r"
-        }
-      ]
+      "word": "attack"
     }
   ],
   "traditional": "發作",
   "jyutping": "faat3 zok3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes after the name of the illness: 哮喘發作 haau1 cyun2 faat3 zok3 \"asthma attack\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w9wk6pni",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37586508"
+    },
+    {
+      "id": "f6gd0cvo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31606561"
+    },
+    {
+      "id": "rjv1tmvh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834706"
+    },
+    {
+      "id": "b4hfm5ob",
+      "corpus": "cantohok",
+      "line": "b4hfm5ob"
+    },
+    {
+      "id": "nx07q7wy",
+      "corpus": "hambaanglaang",
+      "line": "00004#0004"
+    },
+    {
+      "id": "b3o1k1qk",
+      "corpus": "hambaanglaang",
+      "line": "00004#0011"
+    },
+    {
+      "id": "s5szzxiq",
+      "corpus": "cantohok",
+      "line": "f07ta1ae"
+    },
+    {
+      "id": "91x3s0kz",
+      "corpus": "hambaanglaang",
+      "line": "00004#0009"
+    },
+    {
+      "id": "ei986kj6",
+      "corpus": "cantohok",
+      "line": "ooey91h7"
+    },
+    {
+      "id": "gbmkobgz",
+      "corpus": "cantohok",
+      "line": "qns4ye2r"
+    }
+  ]
 }

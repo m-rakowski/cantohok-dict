@@ -1,73 +1,65 @@
 {
   "id": "z11b0flq",
   "partOfSpeech": "adv",
+  "meaning": "in a way that is plain to see",
   "english": [
     {
       "id": "tvun3rng",
-      "word": "clearly",
-      "meaning": "in a way that is plain to see",
-      "note": "goes before what is obvious: 好明顯唔得啦 hou2 ming4 hin2 m4 dak1 laa1 \"obviously that won't work\"",
-      "exampleSentences": [
-        {
-          "id": "4pr400fl",
-          "corpus": "cantohok",
-          "line": "4pr400fl"
-        },
-        {
-          "id": "iqqj9o4u",
-          "corpus": "cantohok",
-          "line": "mt9evhfe"
-        }
-      ]
+      "word": "clearly"
     },
     {
       "id": "jwaddr6z",
-      "word": "obviously",
-      "meaning": "in a way that is plain to see",
-      "note": "goes before what is obvious: 好明顯唔得啦 hou2 ming4 hin2 m4 dak1 laa1 \"obviously that won't work\"",
-      "exampleSentences": [
-        {
-          "id": "a5puph0d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144937"
-        },
-        {
-          "id": "j6ro30pv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39602370"
-        },
-        {
-          "id": "1u7bo4ls",
-          "corpus": "tatoeba",
-          "line": "7832886"
-        },
-        {
-          "id": "x1wnrrqr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141043"
-        },
-        {
-          "id": "1fy1hqtf",
-          "corpus": "cantohok",
-          "line": "1fy1hqtf"
-        }
-      ]
+      "word": "obviously"
     },
     {
       "id": "vpd2i9q0",
-      "word": "evidently",
-      "meaning": "in a way that is plain to see",
-      "note": "goes before what is obvious: 好明顯唔得啦 hou2 ming4 hin2 m4 dak1 laa1 \"obviously that won't work\"",
-      "exampleSentences": [
-        {
-          "id": "d2bne0cy",
-          "corpus": "cantohok",
-          "line": "d2bne0cy"
-        }
-      ]
+      "word": "evidently"
     }
   ],
   "traditional": "好明顯",
   "jyutping": "hou2 ming4 hin2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before what is obvious: 好明顯唔得啦 hou2 ming4 hin2 m4 dak1 laa1 \"obviously that won't work\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "4pr400fl",
+      "corpus": "cantohok",
+      "line": "4pr400fl"
+    },
+    {
+      "id": "iqqj9o4u",
+      "corpus": "cantohok",
+      "line": "mt9evhfe"
+    },
+    {
+      "id": "a5puph0d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144937"
+    },
+    {
+      "id": "j6ro30pv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39602370"
+    },
+    {
+      "id": "1u7bo4ls",
+      "corpus": "tatoeba",
+      "line": "7832886"
+    },
+    {
+      "id": "x1wnrrqr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141043"
+    },
+    {
+      "id": "1fy1hqtf",
+      "corpus": "cantohok",
+      "line": "1fy1hqtf"
+    },
+    {
+      "id": "d2bne0cy",
+      "corpus": "cantohok",
+      "line": "d2bne0cy"
+    }
+  ]
 }

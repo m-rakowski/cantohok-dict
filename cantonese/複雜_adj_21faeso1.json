@@ -1,74 +1,69 @@
 {
   "id": "21faeso1",
   "partOfSpeech": "adj",
+  "meaning": "complicated, not simple",
   "english": [
     {
       "id": "q7eb9sht",
-      "word": "involved",
-      "meaning": "complicated, not simple",
-      "exampleSentences": []
+      "word": "involved"
     },
     {
       "id": "tgjwwblc",
-      "word": "complex",
-      "meaning": "complicated, not simple",
-      "exampleSentences": [
-        {
-          "id": "04teowb6",
-          "corpus": "cantohok",
-          "line": "04teowb6"
-        },
-        {
-          "id": "yead5lf6",
-          "corpus": "cantohok",
-          "line": "7hxe9ecq"
-        },
-        {
-          "id": "vt2mgahx",
-          "corpus": "cantohok",
-          "line": "bbn4oois"
-        }
-      ]
+      "word": "complex"
     },
     {
       "id": "ldiwa2ek",
-      "word": "complicated",
-      "meaning": "complicated, not simple",
-      "exampleSentences": [
-        {
-          "id": "p7sk39qo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537326"
-        },
-        {
-          "id": "rrqcfu9u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198736"
-        },
-        {
-          "id": "ujrnl49c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172892"
-        },
-        {
-          "id": "ryi8zhuw",
-          "corpus": "hkcancor",
-          "line": "d0a8bbe5ec85d70a"
-        },
-        {
-          "id": "2q0wjkrf",
-          "corpus": "hkcancor",
-          "line": "19a642bcea1a003a"
-        },
-        {
-          "id": "orgpw9m9",
-          "corpus": "cantohok",
-          "line": "orgpw9m9"
-        }
-      ]
+      "word": "complicated"
     }
   ],
   "traditional": "複雜",
   "jyutping": "fuk1 zaap6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "04teowb6",
+      "corpus": "cantohok",
+      "line": "04teowb6"
+    },
+    {
+      "id": "yead5lf6",
+      "corpus": "cantohok",
+      "line": "7hxe9ecq"
+    },
+    {
+      "id": "vt2mgahx",
+      "corpus": "cantohok",
+      "line": "bbn4oois"
+    },
+    {
+      "id": "p7sk39qo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537326"
+    },
+    {
+      "id": "rrqcfu9u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198736"
+    },
+    {
+      "id": "ujrnl49c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172892"
+    },
+    {
+      "id": "ryi8zhuw",
+      "corpus": "hkcancor",
+      "line": "d0a8bbe5ec85d70a"
+    },
+    {
+      "id": "2q0wjkrf",
+      "corpus": "hkcancor",
+      "line": "19a642bcea1a003a"
+    },
+    {
+      "id": "orgpw9m9",
+      "corpus": "cantohok",
+      "line": "orgpw9m9"
+    }
+  ]
 }

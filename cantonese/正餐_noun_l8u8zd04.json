@@ -1,31 +1,31 @@
 {
   "id": "l8u8zd04",
   "partOfSpeech": "noun",
+  "meaning": "main meal of the day",
   "english": [
     {
       "id": "zjz0953y",
-      "word": "main meal",
-      "meaning": "main meal of the day",
-      "exampleSentences": [
-        {
-          "id": "abllm83d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886163"
-        },
-        {
-          "id": "3ogko5oa",
-          "corpus": "cantohok",
-          "line": "3ogko5oa"
-        },
-        {
-          "id": "4etx8bx0",
-          "corpus": "cantohok",
-          "line": "s3r8uae1"
-        }
-      ]
+      "word": "main meal"
     }
   ],
   "traditional": "正餐",
   "jyutping": "zing3 caan1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "abllm83d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886163"
+    },
+    {
+      "id": "3ogko5oa",
+      "corpus": "cantohok",
+      "line": "3ogko5oa"
+    },
+    {
+      "id": "4etx8bx0",
+      "corpus": "cantohok",
+      "line": "s3r8uae1"
+    }
+  ]
 }

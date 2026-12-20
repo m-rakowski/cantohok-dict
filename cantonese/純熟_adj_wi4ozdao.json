@@ -1,31 +1,31 @@
 {
   "id": "wi4ozdao",
   "partOfSpeech": "adj",
+  "meaning": "skilled through much practice",
   "english": [
     {
       "id": "7q9sqr2b",
-      "word": "skilled",
-      "meaning": "skilled through much practice",
-      "exampleSentences": [
-        {
-          "id": "koztj4wk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38948381"
-        },
-        {
-          "id": "up3gziej",
-          "corpus": "hkcancor",
-          "line": "3944f102047a793a"
-        },
-        {
-          "id": "vswn8736",
-          "corpus": "cantohok",
-          "line": "oobom5vc"
-        }
-      ]
+      "word": "skilled"
     }
   ],
   "traditional": "純熟",
   "jyutping": "seon4 suk6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "koztj4wk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38948381"
+    },
+    {
+      "id": "up3gziej",
+      "corpus": "hkcancor",
+      "line": "3944f102047a793a"
+    },
+    {
+      "id": "vswn8736",
+      "corpus": "cantohok",
+      "line": "oobom5vc"
+    }
+  ]
 }

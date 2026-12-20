@@ -1,54 +1,51 @@
 {
   "id": "qik8b2oq",
   "partOfSpeech": "noun",
+  "meaning": "lack of success; a loss",
   "english": [
     {
       "id": "lcwlfplz",
-      "word": "failure",
-      "meaning": "lack of success; a loss",
-      "note": "the same word is also the verb \"to fail\" and the adjective \"unsuccessful\"",
-      "exampleSentences": [
-        {
-          "id": "y3cxq1ow",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142436"
-        },
-        {
-          "id": "58e7idd1",
-          "corpus": "cantohok",
-          "line": "a4re7i5y"
-        },
-        {
-          "id": "nxgepm03",
-          "corpus": "tatoeba",
-          "line": "1953750"
-        },
-        {
-          "id": "dp5go323",
-          "corpus": "cantohok",
-          "line": "dp5go323"
-        },
-        {
-          "id": "64i7mf8c",
-          "corpus": "cantohok",
-          "line": "x4g49jq9"
-        },
-        {
-          "id": "nkbw2ceg",
-          "corpus": "cantohok",
-          "line": "2l25zzqv"
-        }
-      ]
+      "word": "failure"
     },
     {
       "id": "m5bljo7r",
-      "word": "defeat",
-      "meaning": "lack of success; a loss",
-      "note": "the same word is also the verb \"to fail\" and the adjective \"unsuccessful\"",
-      "exampleSentences": []
+      "word": "defeat"
     }
   ],
   "traditional": "失敗",
   "jyutping": "sat1 baai6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the same word is also the verb \"to fail\" and the adjective \"unsuccessful\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y3cxq1ow",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142436"
+    },
+    {
+      "id": "58e7idd1",
+      "corpus": "cantohok",
+      "line": "a4re7i5y"
+    },
+    {
+      "id": "nxgepm03",
+      "corpus": "tatoeba",
+      "line": "1953750"
+    },
+    {
+      "id": "dp5go323",
+      "corpus": "cantohok",
+      "line": "dp5go323"
+    },
+    {
+      "id": "64i7mf8c",
+      "corpus": "cantohok",
+      "line": "x4g49jq9"
+    },
+    {
+      "id": "nkbw2ceg",
+      "corpus": "cantohok",
+      "line": "2l25zzqv"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "6y39elrk",
   "partOfSpeech": "noun",
+  "meaning": "person who wins",
   "english": [
     {
       "id": "n1j6hfb7",
-      "word": "winner",
-      "meaning": "person who wins",
-      "exampleSentences": [
-        {
-          "id": "wn7ah71g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32359336"
-        },
-        {
-          "id": "kljylat7",
-          "corpus": "cantohok",
-          "line": "kljylat7"
-        }
-      ]
+      "word": "winner"
     }
   ],
   "traditional": "贏家",
   "jyutping": "jeng4 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wn7ah71g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32359336"
+    },
+    {
+      "id": "kljylat7",
+      "corpus": "cantohok",
+      "line": "kljylat7"
+    }
+  ]
 }

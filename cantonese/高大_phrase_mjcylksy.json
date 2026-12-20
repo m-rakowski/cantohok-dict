@@ -1,36 +1,36 @@
 {
   "id": "mjcylksy",
   "partOfSpeech": "phrase",
+  "meaning": "tall and big in build",
   "english": [
     {
       "id": "339kbpjc",
-      "word": "tall and big",
-      "meaning": "tall and big in build",
-      "exampleSentences": [
-        {
-          "id": "slvcfco2",
-          "corpus": "hkcancor",
-          "line": "46afb46700e960c5"
-        },
-        {
-          "id": "bvinzb3c",
-          "corpus": "cantohok",
-          "line": "3l8bg6od"
-        },
-        {
-          "id": "52cuoitx",
-          "corpus": "cantohok",
-          "line": "2k12hbxa"
-        },
-        {
-          "id": "gkz9kzmt",
-          "corpus": "hambaanglaang",
-          "line": "00222p#0001"
-        }
-      ]
+      "word": "tall and big"
     }
   ],
   "traditional": "高大",
   "jyutping": "gou1 daai6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "slvcfco2",
+      "corpus": "hkcancor",
+      "line": "46afb46700e960c5"
+    },
+    {
+      "id": "bvinzb3c",
+      "corpus": "cantohok",
+      "line": "3l8bg6od"
+    },
+    {
+      "id": "52cuoitx",
+      "corpus": "cantohok",
+      "line": "2k12hbxa"
+    },
+    {
+      "id": "gkz9kzmt",
+      "corpus": "hambaanglaang",
+      "line": "00222p#0001"
+    }
+  ]
 }

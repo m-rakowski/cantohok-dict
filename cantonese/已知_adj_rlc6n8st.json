@@ -1,28 +1,28 @@
 {
   "id": "rlc6n8st",
   "partOfSpeech": "adj",
+  "meaning": "already known, established",
   "english": [
     {
       "id": "v0m634ob",
-      "word": "known",
-      "meaning": "already known, established",
-      "register": "written",
-      "note": "written and formal, for facts and information",
-      "exampleSentences": [
-        {
-          "id": "fkusfoik",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865726"
-        },
-        {
-          "id": "whoux5iw",
-          "corpus": "cantohok",
-          "line": "whoux5iw"
-        }
-      ]
+      "word": "known"
     }
   ],
   "traditional": "已知",
   "jyutping": "ji5 zi1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "written and formal, for facts and information",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "fkusfoik",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865726"
+    },
+    {
+      "id": "whoux5iw",
+      "corpus": "cantohok",
+      "line": "whoux5iw"
+    }
+  ]
 }

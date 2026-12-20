@@ -1,45 +1,41 @@
 {
   "id": "ml1yni66",
   "partOfSpeech": "noun",
+  "meaning": "awareness of something; consciousness, being awake",
   "english": [
     {
       "id": "dseyg9zw",
-      "word": "awareness",
-      "meaning": "awareness of something; consciousness, being awake",
-      "note": "失去意識 sat1 heoi3 ji3 sik1 \"lose consciousness\"",
-      "exampleSentences": [
-        {
-          "id": "tpitw24a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39133191"
-        },
-        {
-          "id": "9l2efe5p",
-          "corpus": "cantohok",
-          "line": "9l2efe5p"
-        },
-        {
-          "id": "c57urknj",
-          "corpus": "cantohok",
-          "line": "c57urknj"
-        }
-      ]
+      "word": "awareness"
     },
     {
       "id": "7i39b49g",
-      "word": "consciousness",
-      "meaning": "awareness of something; consciousness, being awake",
-      "note": "失去意識 sat1 heoi3 ji3 sik1 \"lose consciousness\"",
-      "exampleSentences": [
-        {
-          "id": "84tol5bl",
-          "corpus": "hambaanglaang",
-          "line": "00027#0023"
-        }
-      ]
+      "word": "consciousness"
     }
   ],
   "traditional": "意識",
   "jyutping": "ji3 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "失去意識 sat1 heoi3 ji3 sik1 \"lose consciousness\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tpitw24a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39133191"
+    },
+    {
+      "id": "9l2efe5p",
+      "corpus": "cantohok",
+      "line": "9l2efe5p"
+    },
+    {
+      "id": "c57urknj",
+      "corpus": "cantohok",
+      "line": "c57urknj"
+    },
+    {
+      "id": "84tol5bl",
+      "corpus": "hambaanglaang",
+      "line": "00027#0023"
+    }
+  ]
 }

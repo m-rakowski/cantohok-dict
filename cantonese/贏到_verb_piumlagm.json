@@ -1,27 +1,27 @@
 {
   "id": "piumlagm",
   "partOfSpeech": "verb",
+  "meaning": "to win and get something, eg. a prize",
   "english": [
     {
       "id": "42jkkbc5",
-      "word": "win",
-      "meaning": "to win and get something, eg. a prize",
-      "note": "[贏 jeng4](al4250ui) \"win\" plus 到, which shows you actually got something. The thing won goes after it",
-      "exampleSentences": [
-        {
-          "id": "4jf1lo0q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39481009"
-        },
-        {
-          "id": "6alq3mjs",
-          "corpus": "cantohok",
-          "line": "6alq3mjs"
-        }
-      ]
+      "word": "win"
     }
   ],
   "traditional": "贏到",
   "jyutping": "jeng4 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "[贏 jeng4](al4250ui) \"win\" plus 到, which shows you actually got something. The thing won goes after it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4jf1lo0q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39481009"
+    },
+    {
+      "id": "6alq3mjs",
+      "corpus": "cantohok",
+      "line": "6alq3mjs"
+    }
+  ]
 }

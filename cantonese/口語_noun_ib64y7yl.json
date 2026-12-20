@@ -1,37 +1,37 @@
 {
   "id": "ib64y7yl",
   "partOfSpeech": "noun",
+  "meaning": "spoken language, as opposed to written",
   "english": [
     {
       "id": "omtgeqpx",
-      "word": "speech",
-      "meaning": "spoken language, as opposed to written",
-      "note": "contrasts with 書面語 syu1 min6 jyu5 \"written language\"",
-      "exampleSentences": [
-        {
-          "id": "whf1keax",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40891194"
-        },
-        {
-          "id": "cbxycqd4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040769"
-        },
-        {
-          "id": "ifsubi40",
-          "corpus": "cantohok",
-          "line": "xdjw604b"
-        },
-        {
-          "id": "i93d6okm",
-          "corpus": "cantohok",
-          "line": "i93d6okm"
-        }
-      ]
+      "word": "speech"
     }
   ],
   "traditional": "口語",
   "jyutping": "hau2 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "contrasts with 書面語 syu1 min6 jyu5 \"written language\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "whf1keax",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40891194"
+    },
+    {
+      "id": "cbxycqd4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040769"
+    },
+    {
+      "id": "ifsubi40",
+      "corpus": "cantohok",
+      "line": "xdjw604b"
+    },
+    {
+      "id": "i93d6okm",
+      "corpus": "cantohok",
+      "line": "i93d6okm"
+    }
+  ]
 }

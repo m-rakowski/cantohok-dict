@@ -1,48 +1,45 @@
 {
   "id": "wpt772gd",
   "partOfSpeech": "noun",
+  "meaning": "written script, a system of writing",
   "english": [
     {
       "id": "tzk45znq",
-      "word": "writing",
-      "meaning": "written script, a system of writing",
-      "exampleSentences": [
-        {
-          "id": "ny4lgbzl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040769"
-        },
-        {
-          "id": "8fdwhp63",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39265953"
-        },
-        {
-          "id": "tiim0e2o",
-          "corpus": "cantohok",
-          "line": "tiim0e2o"
-        }
-      ]
+      "word": "writing"
     },
     {
       "id": "8axxpdi8",
-      "word": "script",
-      "meaning": "written script, a system of writing",
-      "exampleSentences": [
-        {
-          "id": "jfisn8sd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283590"
-        },
-        {
-          "id": "lev0lr7d",
-          "corpus": "cantohok",
-          "line": "lev0lr7d"
-        }
-      ]
+      "word": "script"
     }
   ],
   "traditional": "文字",
   "jyutping": "man4 zi6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ny4lgbzl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040769"
+    },
+    {
+      "id": "8fdwhp63",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39265953"
+    },
+    {
+      "id": "tiim0e2o",
+      "corpus": "cantohok",
+      "line": "tiim0e2o"
+    },
+    {
+      "id": "jfisn8sd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283590"
+    },
+    {
+      "id": "lev0lr7d",
+      "corpus": "cantohok",
+      "line": "lev0lr7d"
+    }
+  ]
 }

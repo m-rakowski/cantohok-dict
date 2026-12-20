@@ -1,21 +1,21 @@
 {
   "id": "faaeqkz1",
   "partOfSpeech": "noun",
+  "meaning": "spoken-language interpreter",
   "english": [
     {
       "id": "5uxj1393",
-      "word": "interpreter",
-      "meaning": "spoken-language interpreter",
-      "exampleSentences": [
-        {
-          "id": "uxmh1wnh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057201"
-        }
-      ]
+      "word": "interpreter"
     }
   ],
   "traditional": "傳譯員",
   "jyutping": "cyun4 jik6 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uxmh1wnh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057201"
+    }
+  ]
 }

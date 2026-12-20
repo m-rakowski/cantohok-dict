@@ -1,42 +1,42 @@
 {
   "id": "6yxrnrln",
   "partOfSpeech": "prep",
+  "meaning": "in comparison with",
   "english": [
     {
       "id": "ve560gcz",
-      "word": "compared to",
-      "meaning": "in comparison with",
-      "note": "often opens the sentence, before the thing you compare against: 比起茶，我更加鍾意咖啡 bei2 hei2 caa4, ngo5 gang3 gaa1 zung1 ji3 gaa3 fe1 \"compared with tea, I like coffee more\". For a plain \"than\" see: 比 bei2",
-      "exampleSentences": [
-        {
-          "id": "y8b5e3y9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852315"
-        },
-        {
-          "id": "0bzg0u07",
-          "corpus": "hkcancor",
-          "line": "d9c7ababe61b6f42"
-        },
-        {
-          "id": "3d3qzd87",
-          "corpus": "tatoeba",
-          "line": "1902054"
-        },
-        {
-          "id": "ntueq53o",
-          "corpus": "hambaanglaang",
-          "line": "00287p#0008"
-        },
-        {
-          "id": "t94cv1jq",
-          "corpus": "hambaanglaang",
-          "line": "00235#0070"
-        }
-      ]
+      "word": "compared to"
     }
   ],
   "traditional": "比起",
   "jyutping": "bei2 hei2",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "often opens the sentence, before the thing you compare against: 比起茶，我更加鍾意咖啡 bei2 hei2 caa4, ngo5 gang3 gaa1 zung1 ji3 gaa3 fe1 \"compared with tea, I like coffee more\". For a plain \"than\" see: 比 bei2",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "y8b5e3y9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852315"
+    },
+    {
+      "id": "0bzg0u07",
+      "corpus": "hkcancor",
+      "line": "d9c7ababe61b6f42"
+    },
+    {
+      "id": "3d3qzd87",
+      "corpus": "tatoeba",
+      "line": "1902054"
+    },
+    {
+      "id": "ntueq53o",
+      "corpus": "hambaanglaang",
+      "line": "00287p#0008"
+    },
+    {
+      "id": "t94cv1jq",
+      "corpus": "hambaanglaang",
+      "line": "00235#0070"
+    }
+  ]
 }

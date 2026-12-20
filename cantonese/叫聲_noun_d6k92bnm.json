@@ -1,53 +1,45 @@
 {
   "id": "d6k92bnm",
   "partOfSpeech": "noun",
+  "meaning": "a yell or shout; an animal's call or cry",
   "english": [
     {
       "id": "humb1wq1",
-      "word": "yell",
-      "meaning": "a yell or shout; an animal's call or cry",
-      "note": "the animal can go in front: [狗叫聲 gau2 giu3 seng1](dxfa8zlc) \"barking\"",
-      "exampleSentences": [
-        {
-          "id": "smcl3kyl",
-          "corpus": "cantohok",
-          "line": "smcl3kyl"
-        }
-      ]
+      "word": "yell"
     },
     {
       "id": "d2113m71",
-      "word": "animal call",
-      "meaning": "a yell or shout; an animal's call or cry",
-      "note": "the animal can go in front: [狗叫聲 gau2 giu3 seng1](dxfa8zlc) \"barking\"",
-      "exampleSentences": [
-        {
-          "id": "16c4ey6q",
-          "corpus": "cantohok",
-          "line": "16c4ey6q"
-        }
-      ]
+      "word": "animal call"
     },
     {
       "id": "ntdiptq5",
-      "word": "animal cry",
-      "meaning": "a yell or shout; an animal's call or cry",
-      "note": "the animal can go in front: [狗叫聲 gau2 giu3 seng1](dxfa8zlc) \"barking\"",
-      "exampleSentences": [
-        {
-          "id": "zh1nsotn",
-          "corpus": "cantohok",
-          "line": "zh1nsotn"
-        },
-        {
-          "id": "o8orr9yt",
-          "corpus": "hambaanglaang",
-          "line": "00239p#0020"
-        }
-      ]
+      "word": "animal cry"
     }
   ],
   "traditional": "叫聲",
   "jyutping": "giu3 seng1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the animal can go in front: [狗叫聲 gau2 giu3 seng1](dxfa8zlc) \"barking\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "smcl3kyl",
+      "corpus": "cantohok",
+      "line": "smcl3kyl"
+    },
+    {
+      "id": "16c4ey6q",
+      "corpus": "cantohok",
+      "line": "16c4ey6q"
+    },
+    {
+      "id": "zh1nsotn",
+      "corpus": "cantohok",
+      "line": "zh1nsotn"
+    },
+    {
+      "id": "o8orr9yt",
+      "corpus": "hambaanglaang",
+      "line": "00239p#0020"
+    }
+  ]
 }

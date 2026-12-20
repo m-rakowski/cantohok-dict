@@ -1,47 +1,47 @@
 {
   "id": "citgbtnv",
   "partOfSpeech": "noun",
+  "meaning": "Chinese-style restaurant",
   "english": [
     {
       "id": "gcn3c9fc",
-      "word": "restaurant",
-      "meaning": "Chinese-style restaurant",
-      "note": "where you go to [飲茶 jam2 caa4](tsfnggi7) \"go for dim sum\". For restaurants in general, [餐廳 caan1 teng1](lx7fz31l) is a common word",
-      "exampleSentences": [
-        {
-          "id": "uzgra0kf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40809080"
-        },
-        {
-          "id": "qw6lnx99",
-          "corpus": "hkcancor",
-          "line": "f88a05b83fe13e37"
-        },
-        {
-          "id": "fqtq8yo8",
-          "corpus": "cantohok",
-          "line": "kcvk8jet"
-        },
-        {
-          "id": "yke2vtc2",
-          "corpus": "cantohok",
-          "line": "r7wbbg0c"
-        },
-        {
-          "id": "ms6ja8nj",
-          "corpus": "hambaanglaang",
-          "line": "00203#0018"
-        },
-        {
-          "id": "1glf5ff3",
-          "corpus": "cantohok",
-          "line": "otaayczo"
-        }
-      ]
+      "word": "restaurant"
     }
   ],
   "traditional": "酒樓",
   "jyutping": "zau2 lau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "where you go to [飲茶 jam2 caa4](tsfnggi7) \"go for dim sum\". For restaurants in general, [餐廳 caan1 teng1](lx7fz31l) is a common word",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uzgra0kf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40809080"
+    },
+    {
+      "id": "qw6lnx99",
+      "corpus": "hkcancor",
+      "line": "f88a05b83fe13e37"
+    },
+    {
+      "id": "fqtq8yo8",
+      "corpus": "cantohok",
+      "line": "kcvk8jet"
+    },
+    {
+      "id": "yke2vtc2",
+      "corpus": "cantohok",
+      "line": "r7wbbg0c"
+    },
+    {
+      "id": "ms6ja8nj",
+      "corpus": "hambaanglaang",
+      "line": "00203#0018"
+    },
+    {
+      "id": "1glf5ff3",
+      "corpus": "cantohok",
+      "line": "otaayczo"
+    }
+  ]
 }

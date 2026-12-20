@@ -1,27 +1,27 @@
 {
   "id": "u6x3keir",
   "partOfSpeech": "adv",
+  "meaning": "merely, no more than",
   "english": [
     {
       "id": "s1b5e592",
-      "word": "only",
-      "meaning": "merely, no more than",
-      "note": "also in the form [只不過 zi2 bat1 gwo3](ssm1pvrt) \"merely\". Careful: 不過 bat1 gwo3 can also mean \"but\"",
-      "exampleSentences": [
-        {
-          "id": "biitv1qa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120216"
-        },
-        {
-          "id": "tdtnm2mz",
-          "corpus": "cantohok",
-          "line": "tdtnm2mz"
-        }
-      ]
+      "word": "only"
     }
   ],
   "traditional": "不過",
   "jyutping": "bat1 gwo3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "also in the form [只不過 zi2 bat1 gwo3](ssm1pvrt) \"merely\". Careful: 不過 bat1 gwo3 can also mean \"but\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "biitv1qa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120216"
+    },
+    {
+      "id": "tdtnm2mz",
+      "corpus": "cantohok",
+      "line": "tdtnm2mz"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "yrs3vvxi",
   "partOfSpeech": "noun",
+  "meaning": "traditional Chinese opera",
   "english": [
     {
       "id": "cyd8dv4w",
-      "word": "Chinese opera",
-      "meaning": "traditional Chinese opera",
-      "note": "a general term; Cantonese opera is [粵劇 jyut6 kek6](b71pwxwy)",
-      "exampleSentences": [
-        {
-          "id": "bfyiiohk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38896119"
-        },
-        {
-          "id": "21ty54dm",
-          "corpus": "cantohok",
-          "line": "21ty54dm"
-        }
-      ]
+      "word": "Chinese opera"
     }
   ],
   "traditional": "戲曲",
   "jyutping": "hei3 kuk1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a general term; Cantonese opera is [粵劇 jyut6 kek6](b71pwxwy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bfyiiohk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38896119"
+    },
+    {
+      "id": "21ty54dm",
+      "corpus": "cantohok",
+      "line": "21ty54dm"
+    }
+  ]
 }

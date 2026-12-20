@@ -1,40 +1,36 @@
 {
   "id": "756nnmvz",
   "partOfSpeech": "noun",
+  "meaning": "caring concern for someone or something",
   "english": [
     {
       "id": "9k3y1ged",
-      "word": "care",
-      "meaning": "caring concern for someone or something",
-      "note": "eg. 多謝你關心 do1 ze6 nei5 gwaan1 sam1 \"thanks for your concern\", said when someone asks about your health or your problems",
-      "exampleSentences": [
-        {
-          "id": "6gornfgi",
-          "corpus": "cantohok",
-          "line": "6gornfgi"
-        }
-      ]
+      "word": "care"
     },
     {
       "id": "19gdipp2",
-      "word": "concern",
-      "meaning": "caring concern for someone or something",
-      "note": "eg. 多謝你關心 do1 ze6 nei5 gwaan1 sam1 \"thanks for your concern\", said when someone asks about your health or your problems",
-      "exampleSentences": [
-        {
-          "id": "wctfmb2y",
-          "corpus": "tatoeba",
-          "line": "5949236"
-        },
-        {
-          "id": "ifrinxq1",
-          "corpus": "cantohok",
-          "line": "opa8e8iu"
-        }
-      ]
+      "word": "concern"
     }
   ],
   "traditional": "關心",
   "jyutping": "gwaan1 sam1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 多謝你關心 do1 ze6 nei5 gwaan1 sam1 \"thanks for your concern\", said when someone asks about your health or your problems",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6gornfgi",
+      "corpus": "cantohok",
+      "line": "6gornfgi"
+    },
+    {
+      "id": "wctfmb2y",
+      "corpus": "tatoeba",
+      "line": "5949236"
+    },
+    {
+      "id": "ifrinxq1",
+      "corpus": "cantohok",
+      "line": "opa8e8iu"
+    }
+  ]
 }

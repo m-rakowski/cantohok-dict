@@ -1,36 +1,32 @@
 {
   "id": "qh0ejbcz",
   "partOfSpeech": "noun",
+  "meaning": "useless or incompetent person",
   "english": [
     {
       "id": "b2ywz8qg",
-      "word": "incompetent person",
-      "meaning": "useless or incompetent person",
-      "register": "slang",
-      "note": "slang and a strong insult: do not call people this",
-      "exampleSentences": [
-        {
-          "id": "moh2rxt6",
-          "corpus": "cantohok",
-          "line": "moh2rxt6"
-        }
-      ]
+      "word": "incompetent person"
     },
     {
       "id": "54x6jg7d",
-      "word": "useless person",
-      "meaning": "useless or incompetent person",
-      "note": "slang and a strong insult: do not call people this",
-      "exampleSentences": [
-        {
-          "id": "ebwx52o2",
-          "corpus": "cantohok",
-          "line": "ebwx52o2"
-        }
-      ]
+      "word": "useless person"
     }
   ],
   "traditional": "廢人",
   "jyutping": "fai3 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "slang",
+  "note": "slang and a strong insult: do not call people this",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "moh2rxt6",
+      "corpus": "cantohok",
+      "line": "moh2rxt6"
+    },
+    {
+      "id": "ebwx52o2",
+      "corpus": "cantohok",
+      "line": "ebwx52o2"
+    }
+  ]
 }

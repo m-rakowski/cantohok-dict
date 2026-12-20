@@ -1,42 +1,42 @@
 {
   "id": "beg6qblv",
   "partOfSpeech": "noun",
+  "meaning": "the compass direction east",
   "english": [
     {
       "id": "2leicycd",
-      "word": "east",
-      "meaning": "the compass direction east",
-      "note": "for \"the east side\", you can say [東面 dung1 min6](92ghv5rf). Also in [東北 dung1 bak1](gl9d6s2q) \"northeast\" and [東南 dung1 naam4](v93nyxxz) \"southeast\"",
-      "exampleSentences": [
-        {
-          "id": "n13peqyw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40692625"
-        },
-        {
-          "id": "t7l201ed",
-          "corpus": "cantohok",
-          "line": "t7l201ed"
-        },
-        {
-          "id": "95lbyith",
-          "corpus": "cantohok",
-          "line": "lq8gxlzx"
-        },
-        {
-          "id": "kfcoidv1",
-          "corpus": "tatoeba",
-          "line": "1324117"
-        },
-        {
-          "id": "n0kjiw7l",
-          "corpus": "tatoeba",
-          "line": "6120136"
-        }
-      ]
+      "word": "east"
     }
   ],
   "traditional": "東",
   "jyutping": "dung1",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "for \"the east side\", you can say [東面 dung1 min6](92ghv5rf). Also in [東北 dung1 bak1](gl9d6s2q) \"northeast\" and [東南 dung1 naam4](v93nyxxz) \"southeast\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "n13peqyw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40692625"
+    },
+    {
+      "id": "t7l201ed",
+      "corpus": "cantohok",
+      "line": "t7l201ed"
+    },
+    {
+      "id": "95lbyith",
+      "corpus": "cantohok",
+      "line": "lq8gxlzx"
+    },
+    {
+      "id": "kfcoidv1",
+      "corpus": "tatoeba",
+      "line": "1324117"
+    },
+    {
+      "id": "n0kjiw7l",
+      "corpus": "tatoeba",
+      "line": "6120136"
+    }
+  ]
 }

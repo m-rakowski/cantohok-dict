@@ -1,38 +1,35 @@
 {
   "id": "epv286h4",
   "partOfSpeech": "adj",
+  "meaning": "deserving respect",
   "english": [
     {
       "id": "gq06datc",
-      "word": "respectable",
-      "meaning": "deserving respect",
-      "exampleSentences": [
-        {
-          "id": "raakkm8a",
-          "corpus": "cantohok",
-          "line": "raakkm8a"
-        },
-        {
-          "id": "xaowypeo",
-          "corpus": "cantohok",
-          "line": "xaowypeo"
-        }
-      ]
+      "word": "respectable"
     },
     {
       "id": "u3ezlg17",
-      "word": "respected",
-      "meaning": "deserving respect",
-      "exampleSentences": [
-        {
-          "id": "2bj61tn7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40839386"
-        }
-      ]
+      "word": "respected"
     }
   ],
   "traditional": "值得尊敬",
   "jyutping": "zik6 dak1 zyun1 ging3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "raakkm8a",
+      "corpus": "cantohok",
+      "line": "raakkm8a"
+    },
+    {
+      "id": "xaowypeo",
+      "corpus": "cantohok",
+      "line": "xaowypeo"
+    },
+    {
+      "id": "2bj61tn7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40839386"
+    }
+  ]
 }

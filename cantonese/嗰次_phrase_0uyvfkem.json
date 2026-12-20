@@ -1,41 +1,41 @@
 {
   "id": "0uyvfkem",
   "partOfSpeech": "phrase",
+  "meaning": "on that past occasion",
   "english": [
     {
       "id": "81yi32j3",
-      "word": "that time",
-      "meaning": "on that past occasion",
-      "exampleSentences": [
-        {
-          "id": "xn1t66rc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800649"
-        },
-        {
-          "id": "1ioi5xg6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31961267"
-        },
-        {
-          "id": "q7tzv29r",
-          "corpus": "cantohok",
-          "line": "i15xi2us"
-        },
-        {
-          "id": "sijoz6gj",
-          "corpus": "cantohok",
-          "line": "kting8ww"
-        },
-        {
-          "id": "ducc211o",
-          "corpus": "cantohok",
-          "line": "b86wym3s"
-        }
-      ]
+      "word": "that time"
     }
   ],
   "traditional": "嗰次",
   "jyutping": "go2 ci3",
-  "cantonesePartOfSpeech": "pronoun"
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "xn1t66rc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800649"
+    },
+    {
+      "id": "1ioi5xg6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31961267"
+    },
+    {
+      "id": "q7tzv29r",
+      "corpus": "cantohok",
+      "line": "i15xi2us"
+    },
+    {
+      "id": "sijoz6gj",
+      "corpus": "cantohok",
+      "line": "kting8ww"
+    },
+    {
+      "id": "ducc211o",
+      "corpus": "cantohok",
+      "line": "b86wym3s"
+    }
+  ]
 }

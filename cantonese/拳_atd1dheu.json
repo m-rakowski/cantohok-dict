@@ -1,31 +1,31 @@
 {
   "id": "atd1dheu",
   "partOfSpeech": null,
+  "meaning": "counts punches",
   "english": [
     {
-      "word": null,
-      "meaning": "counts punches",
-      "note": "一拳 means one punch.",
-      "exampleSentences": [
-        {
-          "id": "8eev9g0b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33421586"
-        },
-        {
-          "id": "3xt6l6sn",
-          "corpus": "cantohok",
-          "line": "8vihtjk7"
-        },
-        {
-          "id": "z9m20cia",
-          "corpus": "cantohok",
-          "line": "utreaycc"
-        }
-      ]
+      "word": null
     }
   ],
   "traditional": "拳",
   "jyutping": "kyun4",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "一拳 means one punch.",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "8eev9g0b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33421586"
+    },
+    {
+      "id": "3xt6l6sn",
+      "corpus": "cantohok",
+      "line": "8vihtjk7"
+    },
+    {
+      "id": "z9m20cia",
+      "corpus": "cantohok",
+      "line": "utreaycc"
+    }
+  ]
 }

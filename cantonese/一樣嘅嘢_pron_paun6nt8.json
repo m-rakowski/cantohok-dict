@@ -1,32 +1,32 @@
 {
   "id": "paun6nt8",
   "partOfSpeech": "pron",
+  "meaning": "the same thing",
   "english": [
     {
       "id": "ltaimdsr",
-      "word": "same",
-      "meaning": "the same thing",
-      "note": "eg. 一樣嘅嘢嚟 jat1 joeng6 ge3 je5 lai4 \"it's the same thing\", said when two things someone treats as different really aren't",
-      "exampleSentences": [
-        {
-          "id": "4eo9gqxo",
-          "corpus": "tatoeba",
-          "line": "4465819"
-        },
-        {
-          "id": "c7kk1w7o",
-          "corpus": "tatoeba",
-          "line": "4465820"
-        },
-        {
-          "id": "4einkgh1",
-          "corpus": "cantohok",
-          "line": "4einkgh1"
-        }
-      ]
+      "word": "same"
     }
   ],
   "traditional": "一樣嘅嘢",
   "jyutping": "jat1 joeng6 ge3 je5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 一樣嘅嘢嚟 jat1 joeng6 ge3 je5 lai4 \"it's the same thing\", said when two things someone treats as different really aren't",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4eo9gqxo",
+      "corpus": "tatoeba",
+      "line": "4465819"
+    },
+    {
+      "id": "c7kk1w7o",
+      "corpus": "tatoeba",
+      "line": "4465820"
+    },
+    {
+      "id": "4einkgh1",
+      "corpus": "cantohok",
+      "line": "4einkgh1"
+    }
+  ]
 }

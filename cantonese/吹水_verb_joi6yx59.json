@@ -1,36 +1,32 @@
 {
   "id": "joi6yx59",
   "partOfSpeech": "verb",
+  "meaning": "to brag, to talk big",
   "english": [
     {
       "id": "tbgkpaof",
-      "word": "boast",
-      "meaning": "to brag, to talk big",
-      "note": "slang. Can also mean [吹水 ceoi1 seoi2](aw0g3qhe) \"to chat idly\", so the context decides.",
-      "exampleSentences": [
-        {
-          "id": "xqcqw54s",
-          "corpus": "cantohok",
-          "line": "xqcqw54s"
-        }
-      ]
+      "word": "boast"
     },
     {
       "id": "l8guie67",
-      "word": "exaggerate",
-      "meaning": "to brag, to talk big",
-      "register": "slang",
-      "note": "slang. Can also mean [吹水 ceoi1 seoi2](aw0g3qhe) \"to chat idly\", so the context decides.",
-      "exampleSentences": [
-        {
-          "id": "atfdm1j8",
-          "corpus": "cantohok",
-          "line": "atfdm1j8"
-        }
-      ]
+      "word": "exaggerate"
     }
   ],
   "traditional": "吹水",
   "jyutping": "ceoi1 seoi2",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang. Can also mean [吹水 ceoi1 seoi2](aw0g3qhe) \"to chat idly\", so the context decides.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xqcqw54s",
+      "corpus": "cantohok",
+      "line": "xqcqw54s"
+    },
+    {
+      "id": "atfdm1j8",
+      "corpus": "cantohok",
+      "line": "atfdm1j8"
+    }
+  ]
 }

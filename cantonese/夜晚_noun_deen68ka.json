@@ -1,75 +1,71 @@
 {
   "id": "deen68ka",
   "partOfSpeech": "noun",
+  "meaning": "night-time, the hours after dark",
   "english": [
     {
       "id": "sxcej2bv",
-      "word": "night",
-      "meaning": "night-time, the hours after dark",
-      "note": "goes before what happens then, with no word for \"at\": 呢度夜晚好靜 ni1 dou6 je6 maan5 hou2 zing6 \"it's quiet here at night\". \"tonight\" is 今晚 gam1 maan5.",
-      "exampleSentences": [
-        {
-          "id": "b1yls2g5",
-          "corpus": "tatoeba",
-          "line": "5777478"
-        },
-        {
-          "id": "jfc0uoku",
-          "corpus": "tatoeba",
-          "line": "415931"
-        },
-        {
-          "id": "3b047hnc",
-          "corpus": "cantohok",
-          "line": "3b047hnc"
-        },
-        {
-          "id": "0sf2nln5",
-          "corpus": "cantohok",
-          "line": "iqva28wz"
-        },
-        {
-          "id": "r50cuu0u",
-          "corpus": "cantohok",
-          "line": "t5e6vbhw"
-        },
-        {
-          "id": "j90yh1do",
-          "corpus": "cantohok",
-          "line": "0uh30cb2"
-        }
-      ]
+      "word": "night"
     },
     {
       "id": "ddwzpji6",
-      "word": "evening",
-      "meaning": "night-time, the hours after dark",
-      "note": "goes before what happens then, with no word for \"at\": 呢度夜晚好靜 ni1 dou6 je6 maan5 hou2 zing6 \"it's quiet here at night\". \"tonight\" is 今晚 gam1 maan5.",
-      "exampleSentences": [
-        {
-          "id": "2jqligac",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747212"
-        },
-        {
-          "id": "wielvde7",
-          "corpus": "tatoeba",
-          "line": "1761662"
-        },
-        {
-          "id": "ux7botzd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37077085"
-        },
-        {
-          "id": "7v5ecuhu",
-          "corpus": "cantohok",
-          "line": "7v5ecuhu"
-        }
-      ]
+      "word": "evening"
     }
   ],
   "traditional": "夜晚",
   "jyutping": "je6 maan5",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before what happens then, with no word for \"at\": 呢度夜晚好靜 ni1 dou6 je6 maan5 hou2 zing6 \"it's quiet here at night\". \"tonight\" is 今晚 gam1 maan5.",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "b1yls2g5",
+      "corpus": "tatoeba",
+      "line": "5777478"
+    },
+    {
+      "id": "jfc0uoku",
+      "corpus": "tatoeba",
+      "line": "415931"
+    },
+    {
+      "id": "3b047hnc",
+      "corpus": "cantohok",
+      "line": "3b047hnc"
+    },
+    {
+      "id": "0sf2nln5",
+      "corpus": "cantohok",
+      "line": "iqva28wz"
+    },
+    {
+      "id": "r50cuu0u",
+      "corpus": "cantohok",
+      "line": "t5e6vbhw"
+    },
+    {
+      "id": "j90yh1do",
+      "corpus": "cantohok",
+      "line": "0uh30cb2"
+    },
+    {
+      "id": "2jqligac",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747212"
+    },
+    {
+      "id": "wielvde7",
+      "corpus": "tatoeba",
+      "line": "1761662"
+    },
+    {
+      "id": "ux7botzd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37077085"
+    },
+    {
+      "id": "7v5ecuhu",
+      "corpus": "cantohok",
+      "line": "7v5ecuhu"
+    }
+  ]
 }

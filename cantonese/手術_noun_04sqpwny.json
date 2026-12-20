@@ -1,73 +1,65 @@
 {
   "id": "04sqpwny",
   "partOfSpeech": "noun",
+  "meaning": "medical surgery",
   "english": [
     {
       "id": "d7s3jm1y",
-      "word": "operation",
-      "meaning": "medical surgery",
-      "note": "goes with 做: [做手術 zou6 sau2 seot6](v42gjdlf) \"have or perform an operation\"",
-      "exampleSentences": [
-        {
-          "id": "woabzb9q",
-          "corpus": "cantohok",
-          "line": "woabzb9q"
-        },
-        {
-          "id": "09peakl7",
-          "corpus": "cantohok",
-          "line": "r54ibyzs"
-        },
-        {
-          "id": "2ph1v51c",
-          "corpus": "cantohok",
-          "line": "7rxpx0ns"
-        },
-        {
-          "id": "w7r1z5ul",
-          "corpus": "cantohok",
-          "line": "r547tb40"
-        },
-        {
-          "id": "eylxnt0w",
-          "corpus": "cantohok",
-          "line": "u51eha4z"
-        }
-      ]
+      "word": "operation"
     },
     {
       "id": "lxdm1cs4",
-      "word": "surgery",
-      "meaning": "medical surgery",
-      "note": "goes with 做: [做手術 zou6 sau2 seot6](v42gjdlf) \"have or perform an operation\"",
-      "exampleSentences": [
-        {
-          "id": "7resmj9p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800612"
-        },
-        {
-          "id": "pme8i1d6",
-          "corpus": "cantohok",
-          "line": "pme8i1d6"
-        }
-      ]
+      "word": "surgery"
     },
     {
       "id": "i1hm1ylc",
-      "word": "surgical procedure",
-      "meaning": "medical surgery",
-      "note": "goes with 做: [做手術 zou6 sau2 seot6](v42gjdlf) \"have or perform an operation\"",
-      "exampleSentences": [
-        {
-          "id": "d900qhxv",
-          "corpus": "cantohok",
-          "line": "d900qhxv"
-        }
-      ]
+      "word": "surgical procedure"
     }
   ],
   "traditional": "手術",
   "jyutping": "sau2 seot6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with 做: [做手術 zou6 sau2 seot6](v42gjdlf) \"have or perform an operation\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "woabzb9q",
+      "corpus": "cantohok",
+      "line": "woabzb9q"
+    },
+    {
+      "id": "09peakl7",
+      "corpus": "cantohok",
+      "line": "r54ibyzs"
+    },
+    {
+      "id": "2ph1v51c",
+      "corpus": "cantohok",
+      "line": "7rxpx0ns"
+    },
+    {
+      "id": "w7r1z5ul",
+      "corpus": "cantohok",
+      "line": "r547tb40"
+    },
+    {
+      "id": "eylxnt0w",
+      "corpus": "cantohok",
+      "line": "u51eha4z"
+    },
+    {
+      "id": "7resmj9p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800612"
+    },
+    {
+      "id": "pme8i1d6",
+      "corpus": "cantohok",
+      "line": "pme8i1d6"
+    },
+    {
+      "id": "d900qhxv",
+      "corpus": "cantohok",
+      "line": "d900qhxv"
+    }
+  ]
 }

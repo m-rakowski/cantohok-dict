@@ -1,32 +1,30 @@
 {
   "id": "7rx6h4hv",
   "partOfSpeech": "adj",
+  "meaning": "supernatural, to do with ghosts",
   "english": [
     {
       "id": "z6eayt89",
-      "word": "supernatural",
-      "meaning": "supernatural, to do with ghosts",
-      "exampleSentences": [
-        {
-          "id": "wngomygi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961693"
-        },
-        {
-          "id": "k63520p9",
-          "corpus": "cantohok",
-          "line": "k63520p9"
-        }
-      ]
+      "word": "supernatural"
     },
     {
       "id": "ddkmv3w2",
-      "word": "ghostly",
-      "meaning": "supernatural, to do with ghosts",
-      "exampleSentences": []
+      "word": "ghostly"
     }
   ],
   "traditional": "靈異",
   "jyutping": "ling4 ji6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "wngomygi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961693"
+    },
+    {
+      "id": "k63520p9",
+      "corpus": "cantohok",
+      "line": "k63520p9"
+    }
+  ]
 }

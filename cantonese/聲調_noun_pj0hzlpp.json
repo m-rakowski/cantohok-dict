@@ -1,57 +1,57 @@
 {
   "id": "pj0hzlpp",
   "partOfSpeech": "noun",
+  "meaning": "pitch tone of a syllable",
   "english": [
     {
       "id": "j1nrkhtw",
-      "word": "tone",
-      "meaning": "pitch tone of a syllable",
-      "note": "Cantonese has six, written as the numbers 1 to 6 in jyutping",
-      "exampleSentences": [
-        {
-          "id": "pu55xa4d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011559"
-        },
-        {
-          "id": "i1fwomij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113991"
-        },
-        {
-          "id": "4lajuyvy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37119975"
-        },
-        {
-          "id": "f8hqj51n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39464844"
-        },
-        {
-          "id": "3yqyfq93",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39587920"
-        },
-        {
-          "id": "c46gbjce",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37573444"
-        },
-        {
-          "id": "qtdnxk1a",
-          "corpus": "cantohok",
-          "line": "qtdnxk1a"
-        },
-        {
-          "id": "eqc01e94",
-          "corpus": "cantohok",
-          "line": "mt8e84ic"
-        }
-      ]
+      "word": "tone"
     }
   ],
   "traditional": "聲調",
   "jyutping": "sing1 diu6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Cantonese has six, written as the numbers 1 to 6 in jyutping",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pu55xa4d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011559"
+    },
+    {
+      "id": "i1fwomij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113991"
+    },
+    {
+      "id": "4lajuyvy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37119975"
+    },
+    {
+      "id": "f8hqj51n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39464844"
+    },
+    {
+      "id": "3yqyfq93",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39587920"
+    },
+    {
+      "id": "c46gbjce",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37573444"
+    },
+    {
+      "id": "qtdnxk1a",
+      "corpus": "cantohok",
+      "line": "qtdnxk1a"
+    },
+    {
+      "id": "eqc01e94",
+      "corpus": "cantohok",
+      "line": "mt8e84ic"
+    }
+  ]
 }

@@ -1,75 +1,71 @@
 {
   "id": "gcf0rruj",
   "partOfSpeech": "adv",
+  "meaning": "in fact, to tell the truth",
   "english": [
     {
       "id": "e4myxf72",
-      "word": "actually",
-      "meaning": "in fact, to tell the truth",
-      "note": "goes at the start when correcting or admitting something: 其實我知 kei4 sat6 ngo5 zi1 \"actually, I know\". Careful: for \"really\" as in \"really good\", use 好 hou2 or 真係 zan1 hai6",
-      "exampleSentences": [
-        {
-          "id": "6enylwix",
-          "corpus": "tatoeba",
-          "line": "5794905"
-        },
-        {
-          "id": "rb6bv23j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155367"
-        },
-        {
-          "id": "il5e74s5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999157"
-        },
-        {
-          "id": "f87c28s2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106332"
-        },
-        {
-          "id": "jojb9ui2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947053"
-        },
-        {
-          "id": "jrom8lvw",
-          "corpus": "hkcancor",
-          "line": "0b901283fd76cc13"
-        },
-        {
-          "id": "skywanfd",
-          "corpus": "hkcancor",
-          "line": "594e8e20bdb96e9a"
-        },
-        {
-          "id": "ymi0p8fh",
-          "corpus": "cantohok",
-          "line": "ymi0p8fh"
-        },
-        {
-          "id": "32dhgmhk",
-          "corpus": "hambaanglaang",
-          "line": "00237#0034"
-        }
-      ]
+      "word": "actually"
     },
     {
       "id": "8ocfnbfx",
-      "word": "really",
-      "meaning": "in fact, to tell the truth",
-      "note": "goes at the start when correcting or admitting something: 其實我知 kei4 sat6 ngo5 zi1 \"actually, I know\". Careful: for \"really\" as in \"really good\", use 好 hou2 or 真係 zan1 hai6",
-      "exampleSentences": [
-        {
-          "id": "vylt6eb3",
-          "corpus": "tatoeba",
-          "line": "5221191"
-        }
-      ]
+      "word": "really"
     }
   ],
   "traditional": "其實",
   "jyutping": "kei4 sat6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes at the start when correcting or admitting something: 其實我知 kei4 sat6 ngo5 zi1 \"actually, I know\". Careful: for \"really\" as in \"really good\", use 好 hou2 or 真係 zan1 hai6",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "6enylwix",
+      "corpus": "tatoeba",
+      "line": "5794905"
+    },
+    {
+      "id": "rb6bv23j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155367"
+    },
+    {
+      "id": "il5e74s5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999157"
+    },
+    {
+      "id": "f87c28s2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106332"
+    },
+    {
+      "id": "jojb9ui2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947053"
+    },
+    {
+      "id": "jrom8lvw",
+      "corpus": "hkcancor",
+      "line": "0b901283fd76cc13"
+    },
+    {
+      "id": "skywanfd",
+      "corpus": "hkcancor",
+      "line": "594e8e20bdb96e9a"
+    },
+    {
+      "id": "ymi0p8fh",
+      "corpus": "cantohok",
+      "line": "ymi0p8fh"
+    },
+    {
+      "id": "32dhgmhk",
+      "corpus": "hambaanglaang",
+      "line": "00237#0034"
+    },
+    {
+      "id": "vylt6eb3",
+      "corpus": "tatoeba",
+      "line": "5221191"
+    }
+  ]
 }

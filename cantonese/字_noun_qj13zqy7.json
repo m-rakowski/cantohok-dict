@@ -1,52 +1,52 @@
 {
   "id": "qj13zqy7",
   "partOfSpeech": "noun",
+  "meaning": "written character, such as a Chinese character",
   "english": [
     {
       "id": "osglrem9",
-      "word": "character",
-      "meaning": "written character, such as a Chinese character",
-      "note": "counted with [個 go3](me4zcwcy). Often where English says \"word\": 我唔識讀呢個字 ngo5 m4 sik1 duk6 ni1 go3 zi6 \"I don't know how to pronounce this word\". [寫字 se2 zi6](wqdi5mj5) is \"to write\".",
-      "exampleSentences": [
-        {
-          "id": "ta6iko21",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37071790"
-        },
-        {
-          "id": "wmk9q6km",
-          "corpus": "tatoeba",
-          "line": "402965"
-        },
-        {
-          "id": "6bagyia0",
-          "corpus": "tatoeba",
-          "line": "7988328"
-        },
-        {
-          "id": "856zsxk6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263490"
-        },
-        {
-          "id": "es8nouo5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38946339"
-        },
-        {
-          "id": "sqise165",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33421585"
-        },
-        {
-          "id": "m3pyw6x1",
-          "corpus": "cantohok",
-          "line": "m3pyw6x1"
-        }
-      ]
+      "word": "character"
     }
   ],
   "traditional": "字",
   "jyutping": "zi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Often where English says \"word\": 我唔識讀呢個字 ngo5 m4 sik1 duk6 ni1 go3 zi6 \"I don't know how to pronounce this word\". [寫字 se2 zi6](wqdi5mj5) is \"to write\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ta6iko21",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37071790"
+    },
+    {
+      "id": "wmk9q6km",
+      "corpus": "tatoeba",
+      "line": "402965"
+    },
+    {
+      "id": "6bagyia0",
+      "corpus": "tatoeba",
+      "line": "7988328"
+    },
+    {
+      "id": "856zsxk6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263490"
+    },
+    {
+      "id": "es8nouo5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38946339"
+    },
+    {
+      "id": "sqise165",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33421585"
+    },
+    {
+      "id": "m3pyw6x1",
+      "corpus": "cantohok",
+      "line": "m3pyw6x1"
+    }
+  ]
 }

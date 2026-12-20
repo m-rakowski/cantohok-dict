@@ -1,27 +1,27 @@
 {
   "id": "j3ajnshe",
   "partOfSpeech": "pron",
+  "meaning": "not either one of two",
   "english": [
     {
       "id": "5v3xpgqz",
-      "word": "neither",
-      "meaning": "not either one of two",
-      "note": "the classifier and noun go in the gap, and the verb or adjective goes after 唔. The opposite, \"both\", is [兩…都 loeng5 … dou1](hgqlcu12)",
-      "exampleSentences": [
-        {
-          "id": "52a3zk2s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057289"
-        },
-        {
-          "id": "8qm9mha0",
-          "corpus": "cantohok",
-          "line": "8qm9mha0"
-        }
-      ]
+      "word": "neither"
     }
   ],
   "traditional": "兩…都唔",
   "jyutping": "loeng5 … dou1 m4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the classifier and noun go in the gap, and the verb or adjective goes after 唔. The opposite, \"both\", is [兩…都 loeng5 … dou1](hgqlcu12)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "52a3zk2s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057289"
+    },
+    {
+      "id": "8qm9mha0",
+      "corpus": "cantohok",
+      "line": "8qm9mha0"
+    }
+  ]
 }

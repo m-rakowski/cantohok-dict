@@ -1,48 +1,45 @@
 {
   "id": "hdssfws4",
   "partOfSpeech": "noun",
+  "meaning": "facial expression",
   "english": [
     {
       "id": "2lze4gtt",
-      "word": "expression",
-      "meaning": "facial expression",
-      "exampleSentences": [
-        {
-          "id": "x1qci43l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40650558"
-        },
-        {
-          "id": "qvsp42ew",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38888627"
-        },
-        {
-          "id": "ol3hm9yo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39113264"
-        },
-        {
-          "id": "28153ndv",
-          "corpus": "cantohok",
-          "line": "28153ndv"
-        }
-      ]
+      "word": "expression"
     },
     {
       "id": "566syp06",
-      "word": "look",
-      "meaning": "facial expression",
-      "exampleSentences": [
-        {
-          "id": "rtvrs5q2",
-          "corpus": "cantohok",
-          "line": "rtvrs5q2"
-        }
-      ]
+      "word": "look"
     }
   ],
   "traditional": "表情",
   "jyutping": "biu2 cing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "x1qci43l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40650558"
+    },
+    {
+      "id": "qvsp42ew",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38888627"
+    },
+    {
+      "id": "ol3hm9yo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39113264"
+    },
+    {
+      "id": "28153ndv",
+      "corpus": "cantohok",
+      "line": "28153ndv"
+    },
+    {
+      "id": "rtvrs5q2",
+      "corpus": "cantohok",
+      "line": "rtvrs5q2"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "eiebprab",
   "partOfSpeech": "verb",
+  "meaning": "to judge how good something is",
   "english": [
     {
       "id": "eeev3qo3",
-      "word": "rate",
-      "meaning": "to judge how good something is",
-      "exampleSentences": [
-        {
-          "id": "7yslii1i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999694"
-        },
-        {
-          "id": "8ezfjdv1",
-          "corpus": "cantohok",
-          "line": "8ezfjdv1"
-        }
-      ]
+      "word": "rate"
     }
   ],
   "traditional": "評價",
   "jyutping": "ping4 gaa3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7yslii1i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999694"
+    },
+    {
+      "id": "8ezfjdv1",
+      "corpus": "cantohok",
+      "line": "8ezfjdv1"
+    }
+  ]
 }

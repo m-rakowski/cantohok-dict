@@ -1,23 +1,23 @@
 {
   "id": "kqzfhfpl",
   "partOfSpeech": "noun",
+  "meaning": "implied meaning, what is meant but not said",
   "english": [
     {
       "id": "1cp9xoqt",
-      "word": "implication",
-      "meaning": "implied meaning, what is meant but not said",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "caekymrt",
-          "corpus": "cantohok",
-          "line": "caekymrt"
-        }
-      ]
+      "word": "implication"
     }
   ],
   "traditional": "言外之意",
   "jyutping": "jin4 ngoi6 zi1 ji3",
-  "cantonesePartOfSpeech": "idiom"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "caekymrt",
+      "corpus": "cantohok",
+      "line": "caekymrt"
+    }
+  ]
 }

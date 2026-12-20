@@ -1,36 +1,36 @@
 {
   "id": "p1bj6tlo",
   "partOfSpeech": "verb",
+  "meaning": "instruct someone to do something",
   "english": [
     {
       "id": "kjnz67mi",
-      "word": "charge",
-      "meaning": "instruct someone to do something",
-      "exampleSentences": [
-        {
-          "id": "89dso9qz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41036008"
-        },
-        {
-          "id": "93jbpf5a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858469"
-        },
-        {
-          "id": "eecaiwb3",
-          "corpus": "cantohok",
-          "line": "eecaiwb3"
-        },
-        {
-          "id": "fwnbf3d0",
-          "corpus": "cantohok",
-          "line": "lkqnnb9j"
-        }
-      ]
+      "word": "charge"
     }
   ],
   "traditional": "吩咐",
   "jyutping": "fan1 fu3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "89dso9qz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41036008"
+    },
+    {
+      "id": "93jbpf5a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858469"
+    },
+    {
+      "id": "eecaiwb3",
+      "corpus": "cantohok",
+      "line": "eecaiwb3"
+    },
+    {
+      "id": "fwnbf3d0",
+      "corpus": "cantohok",
+      "line": "lkqnnb9j"
+    }
+  ]
 }

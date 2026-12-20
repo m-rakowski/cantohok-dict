@@ -1,32 +1,30 @@
 {
   "id": "ehj8jja4",
   "partOfSpeech": "noun",
+  "meaning": "professional entertainer or performer",
   "english": [
     {
       "id": "cs5es7ld",
-      "word": "entertainer",
-      "meaning": "professional entertainer or performer",
-      "exampleSentences": [
-        {
-          "id": "qyp9ofwf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858163"
-        },
-        {
-          "id": "e3a5zcvr",
-          "corpus": "cantohok",
-          "line": "e3a5zcvr"
-        }
-      ]
+      "word": "entertainer"
     },
     {
       "id": "z9c4tddh",
-      "word": "performer",
-      "meaning": "professional entertainer or performer",
-      "exampleSentences": []
+      "word": "performer"
     }
   ],
   "traditional": "藝人",
   "jyutping": "ngai6 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qyp9ofwf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858163"
+    },
+    {
+      "id": "e3a5zcvr",
+      "corpus": "cantohok",
+      "line": "e3a5zcvr"
+    }
+  ]
 }

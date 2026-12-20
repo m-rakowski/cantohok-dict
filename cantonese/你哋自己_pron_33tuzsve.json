@@ -1,32 +1,32 @@
 {
   "id": "33tuzsve",
   "partOfSpeech": "pron",
+  "meaning": "second person plural reflexive pronoun",
   "english": [
     {
       "id": "lcugnbzj",
-      "word": "yourselves",
-      "meaning": "second person plural reflexive pronoun",
-      "note": "said to a group. For one person, leave out 哋 dei6",
-      "exampleSentences": [
-        {
-          "id": "ggznf6tg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998786"
-        },
-        {
-          "id": "171e9sdk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282316"
-        },
-        {
-          "id": "hdbrosvw",
-          "corpus": "cantohok",
-          "line": "hdbrosvw"
-        }
-      ]
+      "word": "yourselves"
     }
   ],
   "traditional": "你哋自己",
   "jyutping": "nei5 dei6 zi6 gei2",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "said to a group. For one person, leave out 哋 dei6",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "ggznf6tg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998786"
+    },
+    {
+      "id": "171e9sdk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282316"
+    },
+    {
+      "id": "hdbrosvw",
+      "corpus": "cantohok",
+      "line": "hdbrosvw"
+    }
+  ]
 }

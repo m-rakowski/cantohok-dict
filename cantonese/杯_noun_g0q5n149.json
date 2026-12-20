@@ -1,85 +1,81 @@
 {
   "id": "g0q5n149",
   "partOfSpeech": "noun",
+  "meaning": "drinking cup or glass",
   "english": [
     {
       "id": "71p88eyx",
-      "word": "cup",
-      "meaning": "drinking cup or glass",
-      "note": "also the measure word for drinks: 我想飲杯咖啡 ngo5 soeng2 jam2 bui1 gaa3 fe1 \"I'd like a cup of coffee\". Careful: glass the material is [玻璃 bo1 lei1](t3ch9s5x).",
-      "exampleSentences": [
-        {
-          "id": "w3pc1ab6",
-          "corpus": "tatoeba",
-          "line": "10650633"
-        },
-        {
-          "id": "ex1gg9ui",
-          "corpus": "tatoeba",
-          "line": "1343289"
-        },
-        {
-          "id": "wodgr8ln",
-          "corpus": "tatoeba",
-          "line": "1708824"
-        },
-        {
-          "id": "nagzru3l",
-          "corpus": "tatoeba",
-          "line": "759740"
-        },
-        {
-          "id": "b77ldxkb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40422141"
-        },
-        {
-          "id": "ss3ypooc",
-          "corpus": "cantohok",
-          "line": "ss3ypooc"
-        },
-        {
-          "id": "wyjm6qbs",
-          "corpus": "tatoeba",
-          "line": "598108"
-        },
-        {
-          "id": "q7lkgqs5",
-          "corpus": "wiktionary",
-          "line": "0c70c54cfdc2"
-        },
-        {
-          "id": "pa1a0s26",
-          "corpus": "wiktionary",
-          "line": "e142608d5a56"
-        }
-      ]
+      "word": "cup"
     },
     {
       "id": "nxjcgqv5",
-      "word": "glass",
-      "meaning": "drinking cup or glass",
-      "note": "also the measure word for drinks: 我想飲杯咖啡 ngo5 soeng2 jam2 bui1 gaa3 fe1 \"I'd like a cup of coffee\". Careful: glass the material is [玻璃 bo1 lei1](t3ch9s5x).",
-      "exampleSentences": [
-        {
-          "id": "qkps2yhb",
-          "corpus": "tatoeba",
-          "line": "1083802"
-        },
-        {
-          "id": "fwpoposa",
-          "corpus": "cantohok",
-          "line": "fwpoposa"
-        },
-        {
-          "id": "3cu9qysw",
-          "corpus": "cantohok",
-          "line": "lu3qjm3u"
-        }
-      ]
+      "word": "glass"
     }
   ],
   "traditional": "杯",
   "jyutping": "bui1",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "also the measure word for drinks: 我想飲杯咖啡 ngo5 soeng2 jam2 bui1 gaa3 fe1 \"I'd like a cup of coffee\". Careful: glass the material is [玻璃 bo1 lei1](t3ch9s5x).",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "w3pc1ab6",
+      "corpus": "tatoeba",
+      "line": "10650633"
+    },
+    {
+      "id": "ex1gg9ui",
+      "corpus": "tatoeba",
+      "line": "1343289"
+    },
+    {
+      "id": "wodgr8ln",
+      "corpus": "tatoeba",
+      "line": "1708824"
+    },
+    {
+      "id": "nagzru3l",
+      "corpus": "tatoeba",
+      "line": "759740"
+    },
+    {
+      "id": "b77ldxkb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40422141"
+    },
+    {
+      "id": "ss3ypooc",
+      "corpus": "cantohok",
+      "line": "ss3ypooc"
+    },
+    {
+      "id": "wyjm6qbs",
+      "corpus": "tatoeba",
+      "line": "598108"
+    },
+    {
+      "id": "q7lkgqs5",
+      "corpus": "wiktionary",
+      "line": "0c70c54cfdc2"
+    },
+    {
+      "id": "pa1a0s26",
+      "corpus": "wiktionary",
+      "line": "e142608d5a56"
+    },
+    {
+      "id": "qkps2yhb",
+      "corpus": "tatoeba",
+      "line": "1083802"
+    },
+    {
+      "id": "fwpoposa",
+      "corpus": "cantohok",
+      "line": "fwpoposa"
+    },
+    {
+      "id": "3cu9qysw",
+      "corpus": "cantohok",
+      "line": "lu3qjm3u"
+    }
+  ]
 }

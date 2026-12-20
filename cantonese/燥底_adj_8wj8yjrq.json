@@ -1,73 +1,58 @@
 {
   "id": "8wj8yjrq",
   "partOfSpeech": "adj",
+  "meaning": "short-tempered, easily annoyed",
   "english": [
     {
       "id": "gbkfuxh9",
-      "word": "tetchy",
-      "meaning": "short-tempered, easily annoyed",
-      "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
-      "exampleSentences": [
-        {
-          "id": "q4hxustn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851868"
-        },
-        {
-          "id": "v69q2d5x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38892887"
-        }
-      ]
+      "word": "tetchy"
     },
     {
       "id": "8uhigafe",
-      "word": "bad-tempered",
-      "meaning": "short-tempered, easily annoyed",
-      "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
-      "exampleSentences": [
-        {
-          "id": "1csxance",
-          "corpus": "cantohok",
-          "line": "1csxance"
-        }
-      ]
+      "word": "bad-tempered"
     },
     {
       "id": "s9mj5pfw",
-      "word": "irritable",
-      "meaning": "short-tempered, easily annoyed",
-      "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
-      "exampleSentences": [
-        {
-          "id": "alwljwuv",
-          "corpus": "cantohok",
-          "line": "alwljwuv"
-        }
-      ]
+      "word": "irritable"
     },
     {
       "id": "bt24hsve",
-      "word": "hot-tempered",
-      "meaning": "short-tempered, easily annoyed",
-      "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
-      "exampleSentences": []
+      "word": "hot-tempered"
     },
     {
       "id": "44yfoplk",
-      "word": "quick-tempered",
-      "meaning": "short-tempered, easily annoyed",
-      "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
-      "exampleSentences": [
-        {
-          "id": "bycqae53",
-          "corpus": "cantohok",
-          "line": "bycqae53"
-        }
-      ]
+      "word": "quick-tempered"
     }
   ],
   "traditional": "燥底",
   "jyutping": "cou3 dai2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "colloquial. A similar word is [易嬲 ji6 nau1](6uxg5ai0)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "q4hxustn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851868"
+    },
+    {
+      "id": "v69q2d5x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38892887"
+    },
+    {
+      "id": "1csxance",
+      "corpus": "cantohok",
+      "line": "1csxance"
+    },
+    {
+      "id": "alwljwuv",
+      "corpus": "cantohok",
+      "line": "alwljwuv"
+    },
+    {
+      "id": "bycqae53",
+      "corpus": "cantohok",
+      "line": "bycqae53"
+    }
+  ]
 }

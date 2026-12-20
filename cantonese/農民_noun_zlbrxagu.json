@@ -1,33 +1,30 @@
 {
   "id": "zlbrxagu",
   "partOfSpeech": "noun",
+  "meaning": "person who farms the land",
   "english": [
     {
       "id": "eprwaj8f",
-      "word": "peasant",
-      "meaning": "person who farms the land",
-      "exampleSentences": [
-        {
-          "id": "5l0c743z",
-          "corpus": "cantohok",
-          "line": "5l0c743z"
-        }
-      ]
+      "word": "peasant"
     },
     {
       "id": "mwqx9eas",
-      "word": "farmer",
-      "meaning": "person who farms the land",
-      "exampleSentences": [
-        {
-          "id": "kd05qx2c",
-          "corpus": "cantohok",
-          "line": "kd05qx2c"
-        }
-      ]
+      "word": "farmer"
     }
   ],
   "traditional": "農民",
   "jyutping": "nung4 man4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5l0c743z",
+      "corpus": "cantohok",
+      "line": "5l0c743z"
+    },
+    {
+      "id": "kd05qx2c",
+      "corpus": "cantohok",
+      "line": "kd05qx2c"
+    }
+  ]
 }

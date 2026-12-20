@@ -1,36 +1,36 @@
 {
   "id": "px0rpp08",
   "partOfSpeech": "adj",
+  "meaning": "the newest, most recent",
   "english": [
     {
       "id": "e6prff8i",
-      "word": "latest",
-      "meaning": "the newest, most recent",
-      "exampleSentences": [
-        {
-          "id": "dxy4lgry",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216617"
-        },
-        {
-          "id": "4oprvwzv",
-          "corpus": "cantohok",
-          "line": "4oprvwzv"
-        },
-        {
-          "id": "bshgq6ic",
-          "corpus": "cantohok",
-          "line": "1zhtps1u"
-        },
-        {
-          "id": "szz3mj8b",
-          "corpus": "cantohok",
-          "line": "1rm2zo7j"
-        }
-      ]
+      "word": "latest"
     }
   ],
   "traditional": "最新嘅",
   "jyutping": "zeoi3 san1 ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "dxy4lgry",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216617"
+    },
+    {
+      "id": "4oprvwzv",
+      "corpus": "cantohok",
+      "line": "4oprvwzv"
+    },
+    {
+      "id": "bshgq6ic",
+      "corpus": "cantohok",
+      "line": "1zhtps1u"
+    },
+    {
+      "id": "szz3mj8b",
+      "corpus": "cantohok",
+      "line": "1rm2zo7j"
+    }
+  ]
 }

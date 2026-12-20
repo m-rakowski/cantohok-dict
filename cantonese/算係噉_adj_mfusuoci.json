@@ -1,36 +1,36 @@
 {
   "id": "mfusuoci",
   "partOfSpeech": "adj",
+  "meaning": "just passable, not great",
   "english": [
     {
       "id": "6lwp3js7",
-      "word": "so-so",
-      "meaning": "just passable, not great",
-      "exampleSentences": [
-        {
-          "id": "bwwthpht",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39104144"
-        },
-        {
-          "id": "5q8wsd4c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38914640"
-        },
-        {
-          "id": "s48xh3fo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759814"
-        },
-        {
-          "id": "xuh6pz82",
-          "corpus": "hkcancor",
-          "line": "cacbba26d7dd04f0"
-        }
-      ]
+      "word": "so-so"
     }
   ],
   "traditional": "算係噉",
   "jyutping": "syun3 hai6 gam2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "bwwthpht",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39104144"
+    },
+    {
+      "id": "5q8wsd4c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38914640"
+    },
+    {
+      "id": "s48xh3fo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759814"
+    },
+    {
+      "id": "xuh6pz82",
+      "corpus": "hkcancor",
+      "line": "cacbba26d7dd04f0"
+    }
+  ]
 }

@@ -1,23 +1,23 @@
 {
   "id": "1s395amx",
   "partOfSpeech": "noun",
+  "meaning": "hour, in formal clock times",
   "english": [
     {
       "id": "yrz6aa0a",
-      "word": "hour",
-      "meaning": "hour, in formal clock times",
-      "register": "written",
-      "note": "written and formal. In speech, clock times use 點 dim2, and a length of time in hours uses [鐘頭 zung1 tau4](651ibz26)",
-      "exampleSentences": [
-        {
-          "id": "86ahcl1w",
-          "corpus": "cantohok",
-          "line": "86ahcl1w"
-        }
-      ]
+      "word": "hour"
     }
   ],
   "traditional": "時",
   "jyutping": "si4",
-  "cantonesePartOfSpeech": "measure word"
+  "register": "written",
+  "note": "written and formal. In speech, clock times use 點 dim2, and a length of time in hours uses [鐘頭 zung1 tau4](651ibz26)",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "86ahcl1w",
+      "corpus": "cantohok",
+      "line": "86ahcl1w"
+    }
+  ]
 }

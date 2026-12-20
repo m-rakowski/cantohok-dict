@@ -1,26 +1,26 @@
 {
   "id": "j1vnf21l",
   "partOfSpeech": "verb",
+  "meaning": "to yell at someone",
   "english": [
     {
       "id": "8pfoznoq",
-      "word": "yell",
-      "meaning": "to yell at someone",
-      "exampleSentences": [
-        {
-          "id": "bot2wpas",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923369"
-        },
-        {
-          "id": "qv6zhwal",
-          "corpus": "cantohok",
-          "line": "qv6zhwal"
-        }
-      ]
+      "word": "yell"
     }
   ],
   "traditional": "嗌人",
   "jyutping": "aai3 jan4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "bot2wpas",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923369"
+    },
+    {
+      "id": "qv6zhwal",
+      "corpus": "cantohok",
+      "line": "qv6zhwal"
+    }
+  ]
 }

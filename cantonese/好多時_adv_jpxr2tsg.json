@@ -1,44 +1,41 @@
 {
   "id": "jpxr2tsg",
   "partOfSpeech": "adv",
+  "meaning": "often, a lot of the time",
   "english": [
     {
       "id": "iseh8v1j",
-      "word": "often",
-      "meaning": "often, a lot of the time",
-      "note": "goes before the verb or at the start of the sentence. 成日 seng4 jat6 is also common in speech and can mean \"all the time\"",
-      "exampleSentences": [
-        {
-          "id": "ygzdbig6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885916"
-        },
-        {
-          "id": "yamar74t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886705"
-        },
-        {
-          "id": "0eu4usfs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067454"
-        },
-        {
-          "id": "805h1fq7",
-          "corpus": "cantohok",
-          "line": "805h1fq7"
-        }
-      ]
+      "word": "often"
     },
     {
       "id": "81qjzyyp",
-      "word": "frequently",
-      "meaning": "often, a lot of the time",
-      "note": "goes before the verb or at the start of the sentence. 成日 seng4 jat6 is also common in speech and can mean \"all the time\"",
-      "exampleSentences": []
+      "word": "frequently"
     }
   ],
   "traditional": "好多時",
   "jyutping": "hou2 do1 si4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb or at the start of the sentence. 成日 seng4 jat6 is also common in speech and can mean \"all the time\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ygzdbig6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885916"
+    },
+    {
+      "id": "yamar74t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886705"
+    },
+    {
+      "id": "0eu4usfs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067454"
+    },
+    {
+      "id": "805h1fq7",
+      "corpus": "cantohok",
+      "line": "805h1fq7"
+    }
+  ]
 }

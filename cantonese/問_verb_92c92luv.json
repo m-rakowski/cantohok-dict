@@ -1,79 +1,76 @@
 {
   "id": "92c92luv",
   "partOfSpeech": "verb",
+  "meaning": "put a question to someone",
   "english": [
     {
       "id": "bnkmesjk",
-      "word": "ask",
-      "meaning": "put a question to someone",
-      "note": "the person goes right after it: 問佢 man6 keoi5 \"ask him\". To politely start a question, say [請問 cing2 man6](ikvzbqy4). Careful: asking someone to do something is 叫 giu3, not 問",
-      "exampleSentences": [
-        {
-          "id": "kh48eeot",
-          "corpus": "tatoeba",
-          "line": "1082830"
-        },
-        {
-          "id": "0uy2edoz",
-          "corpus": "tatoeba",
-          "line": "5795829"
-        },
-        {
-          "id": "lbk2egk7",
-          "corpus": "tatoeba",
-          "line": "406469"
-        },
-        {
-          "id": "066vfp1k",
-          "corpus": "tatoeba",
-          "line": "423911"
-        },
-        {
-          "id": "ey66s6vc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800597"
-        },
-        {
-          "id": "pujdd5ev",
-          "corpus": "cantohok",
-          "line": "pujdd5ev"
-        },
-        {
-          "id": "ra8ng5pf",
-          "corpus": "tatoeba",
-          "line": "5373620"
-        },
-        {
-          "id": "usmyjmm3",
-          "corpus": "tatoeba",
-          "line": "1883168"
-        },
-        {
-          "id": "6kow89h1",
-          "corpus": "tatoeba",
-          "line": "534378"
-        },
-        {
-          "id": "xfkz47ts",
-          "corpus": "tatoeba",
-          "line": "1733481"
-        },
-        {
-          "id": "p9xwnqrl",
-          "corpus": "wiktionary",
-          "line": "e18a2cab3622"
-        }
-      ]
+      "word": "ask"
     },
     {
       "id": "g6e54b6y",
-      "word": "question",
-      "meaning": "put a question to someone",
-      "note": "the person goes right after it: 問佢 man6 keoi5 \"ask him\". To politely start a question, say [請問 cing2 man6](ikvzbqy4). Careful: asking someone to do something is 叫 giu3, not 問",
-      "exampleSentences": []
+      "word": "question"
     }
   ],
   "traditional": "問",
   "jyutping": "man6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it: 問佢 man6 keoi5 \"ask him\". To politely start a question, say [請問 cing2 man6](ikvzbqy4). Careful: asking someone to do something is 叫 giu3, not 問",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kh48eeot",
+      "corpus": "tatoeba",
+      "line": "1082830"
+    },
+    {
+      "id": "0uy2edoz",
+      "corpus": "tatoeba",
+      "line": "5795829"
+    },
+    {
+      "id": "lbk2egk7",
+      "corpus": "tatoeba",
+      "line": "406469"
+    },
+    {
+      "id": "066vfp1k",
+      "corpus": "tatoeba",
+      "line": "423911"
+    },
+    {
+      "id": "ey66s6vc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800597"
+    },
+    {
+      "id": "pujdd5ev",
+      "corpus": "cantohok",
+      "line": "pujdd5ev"
+    },
+    {
+      "id": "ra8ng5pf",
+      "corpus": "tatoeba",
+      "line": "5373620"
+    },
+    {
+      "id": "usmyjmm3",
+      "corpus": "tatoeba",
+      "line": "1883168"
+    },
+    {
+      "id": "6kow89h1",
+      "corpus": "tatoeba",
+      "line": "534378"
+    },
+    {
+      "id": "xfkz47ts",
+      "corpus": "tatoeba",
+      "line": "1733481"
+    },
+    {
+      "id": "p9xwnqrl",
+      "corpus": "wiktionary",
+      "line": "e18a2cab3622"
+    }
+  ]
 }

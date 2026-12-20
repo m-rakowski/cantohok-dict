@@ -1,48 +1,40 @@
 {
   "id": "461fql1q",
   "partOfSpeech": "adv",
+  "meaning": "possibly, there is a chance",
   "english": [
     {
       "id": "uv2bqmaf",
-      "word": "potentially",
-      "meaning": "possibly, there is a chance",
-      "note": "goes before the verb. Shorter and very common: [可能 ho2 nang4](hh552zp9)",
-      "exampleSentences": [
-        {
-          "id": "c0j25fo2",
-          "corpus": "cantohok",
-          "line": "c0j25fo2"
-        }
-      ]
+      "word": "potentially"
     },
     {
       "id": "jig0zgnf",
-      "word": "maybe",
-      "meaning": "possibly, there is a chance",
-      "note": "goes before the verb. Shorter and very common: [可能 ho2 nang4](hh552zp9)",
-      "exampleSentences": [
-        {
-          "id": "9rui1hhe",
-          "corpus": "cantohok",
-          "line": "9rui1hhe"
-        }
-      ]
+      "word": "maybe"
     },
     {
       "id": "7f5pa9tq",
-      "word": "possibly",
-      "meaning": "possibly, there is a chance",
-      "note": "goes before the verb. Shorter and very common: [可能 ho2 nang4](hh552zp9)",
-      "exampleSentences": [
-        {
-          "id": "c9lungho",
-          "corpus": "cantohok",
-          "line": "c9lungho"
-        }
-      ]
+      "word": "possibly"
     }
   ],
   "traditional": "有可能",
   "jyutping": "jau5 ho2 nang4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb. Shorter and very common: [可能 ho2 nang4](hh552zp9)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "c0j25fo2",
+      "corpus": "cantohok",
+      "line": "c0j25fo2"
+    },
+    {
+      "id": "9rui1hhe",
+      "corpus": "cantohok",
+      "line": "9rui1hhe"
+    },
+    {
+      "id": "c9lungho",
+      "corpus": "cantohok",
+      "line": "c9lungho"
+    }
+  ]
 }

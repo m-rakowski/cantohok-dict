@@ -1,75 +1,71 @@
 {
   "id": "zh5jtnr6",
   "partOfSpeech": "adj",
+  "meaning": "gone missing, nowhere to be found",
   "english": [
     {
       "id": "efm0f0ve",
-      "word": "missing",
-      "meaning": "gone missing, nowhere to be found",
-      "note": "for keys, an umbrella, a phone. The thing you lost can go right after it: 我唔見咗把遮 ngo5 m4 gin3 zo2 baa2 ze1 \"I've lost my umbrella\". Careful: if you have lost your way, see: [蕩失路 dong6 sat1 lou6](myfc1hnk)",
-      "exampleSentences": [
-        {
-          "id": "qzfu3pts",
-          "corpus": "cantohok",
-          "line": "qzfu3pts"
-        },
-        {
-          "id": "unh4rbzn",
-          "corpus": "cantohok",
-          "line": "c4vg2rq0"
-        },
-        {
-          "id": "bgua9zba",
-          "corpus": "cantohok",
-          "line": "962iwuap"
-        },
-        {
-          "id": "gxrrnu7b",
-          "corpus": "cantohok",
-          "line": "2u4jbnw0"
-        }
-      ]
+      "word": "missing"
     },
     {
       "id": "j9fq869g",
-      "word": "lost",
-      "meaning": "gone missing, nowhere to be found",
-      "note": "for keys, an umbrella, a phone. The thing you lost can go right after it: 我唔見咗把遮 ngo5 m4 gin3 zo2 baa2 ze1 \"I've lost my umbrella\". Careful: if you have lost your way, see: [蕩失路 dong6 sat1 lou6](myfc1hnk)",
-      "exampleSentences": [
-        {
-          "id": "gvxq9iw1",
-          "corpus": "tatoeba",
-          "line": "1398683"
-        },
-        {
-          "id": "ohaapu6j",
-          "corpus": "tatoeba",
-          "line": "4544330"
-        },
-        {
-          "id": "nor9vcxn",
-          "corpus": "tatoeba",
-          "line": "5774659"
-        },
-        {
-          "id": "igen62ek",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38884382"
-        },
-        {
-          "id": "nzs5ppg8",
-          "corpus": "cantohok",
-          "line": "nzs5ppg8"
-        },
-        {
-          "id": "88ji6e1y",
-          "corpus": "tatoeba",
-          "line": "12117096"
-        }
-      ]
+      "word": "lost"
     }
   ],
   "traditional": "唔見咗",
   "jyutping": "m4 gin3 zo2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for keys, an umbrella, a phone. The thing you lost can go right after it: 我唔見咗把遮 ngo5 m4 gin3 zo2 baa2 ze1 \"I've lost my umbrella\". Careful: if you have lost your way, see: [蕩失路 dong6 sat1 lou6](myfc1hnk)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qzfu3pts",
+      "corpus": "cantohok",
+      "line": "qzfu3pts"
+    },
+    {
+      "id": "unh4rbzn",
+      "corpus": "cantohok",
+      "line": "c4vg2rq0"
+    },
+    {
+      "id": "bgua9zba",
+      "corpus": "cantohok",
+      "line": "962iwuap"
+    },
+    {
+      "id": "gxrrnu7b",
+      "corpus": "cantohok",
+      "line": "2u4jbnw0"
+    },
+    {
+      "id": "gvxq9iw1",
+      "corpus": "tatoeba",
+      "line": "1398683"
+    },
+    {
+      "id": "ohaapu6j",
+      "corpus": "tatoeba",
+      "line": "4544330"
+    },
+    {
+      "id": "nor9vcxn",
+      "corpus": "tatoeba",
+      "line": "5774659"
+    },
+    {
+      "id": "igen62ek",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38884382"
+    },
+    {
+      "id": "nzs5ppg8",
+      "corpus": "cantohok",
+      "line": "nzs5ppg8"
+    },
+    {
+      "id": "88ji6e1y",
+      "corpus": "tatoeba",
+      "line": "12117096"
+    }
+  ]
 }

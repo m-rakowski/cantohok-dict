@@ -1,32 +1,32 @@
 {
   "id": "ojvrayjq",
   "partOfSpeech": "noun",
+  "meaning": "how a word is spelled",
   "english": [
     {
       "id": "liy6aj1h",
-      "word": "spelling",
-      "meaning": "how a word is spelled",
-      "note": "the verb \"to spell\" is 串字 cyun3 zi6",
-      "exampleSentences": [
-        {
-          "id": "7pk2smoh",
-          "corpus": "tatoeba",
-          "line": "550774"
-        },
-        {
-          "id": "g3yfv9jo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38900859"
-        },
-        {
-          "id": "88ray28e",
-          "corpus": "cantohok",
-          "line": "88ray28e"
-        }
-      ]
+      "word": "spelling"
     }
   ],
   "traditional": "串法",
   "jyutping": "cyun3 faat3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the verb \"to spell\" is 串字 cyun3 zi6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "7pk2smoh",
+      "corpus": "tatoeba",
+      "line": "550774"
+    },
+    {
+      "id": "g3yfv9jo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38900859"
+    },
+    {
+      "id": "88ray28e",
+      "corpus": "cantohok",
+      "line": "88ray28e"
+    }
+  ]
 }

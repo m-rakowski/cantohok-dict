@@ -1,40 +1,36 @@
 {
   "id": "aunmilok",
   "partOfSpeech": "adj",
+  "meaning": "meant for one person",
   "english": [
     {
       "id": "wizvpsza",
-      "word": "one-person",
-      "meaning": "meant for one person",
-      "note": "goes before the noun: 單人房 daan1 jan4 fong2 \"single room\". For two people it's [雙人 soeng1 jan4](gfv6tldj).",
-      "exampleSentences": [
-        {
-          "id": "21n7z353",
-          "corpus": "cantohok",
-          "line": "21n7z353"
-        }
-      ]
+      "word": "one-person"
     },
     {
       "id": "ar68xhu2",
-      "word": "single",
-      "meaning": "meant for one person",
-      "note": "goes before the noun: 單人房 daan1 jan4 fong2 \"single room\". For two people it's [雙人 soeng1 jan4](gfv6tldj).",
-      "exampleSentences": [
-        {
-          "id": "g62nmky8",
-          "corpus": "tatoeba",
-          "line": "645763"
-        },
-        {
-          "id": "uveisjjj",
-          "corpus": "cantohok",
-          "line": "uveisjjj"
-        }
-      ]
+      "word": "single"
     }
   ],
   "traditional": "單人",
   "jyutping": "daan1 jan4",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun: 單人房 daan1 jan4 fong2 \"single room\". For two people it's [雙人 soeng1 jan4](gfv6tldj).",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "21n7z353",
+      "corpus": "cantohok",
+      "line": "21n7z353"
+    },
+    {
+      "id": "g62nmky8",
+      "corpus": "tatoeba",
+      "line": "645763"
+    },
+    {
+      "id": "uveisjjj",
+      "corpus": "cantohok",
+      "line": "uveisjjj"
+    }
+  ]
 }

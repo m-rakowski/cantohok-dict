@@ -1,53 +1,50 @@
 {
   "id": "mp2ulrwz",
   "partOfSpeech": "adj",
+  "meaning": "widespread, common to most",
   "english": [
     {
       "id": "d5iluow6",
-      "word": "widespread",
-      "meaning": "widespread, common to most",
-      "exampleSentences": [
-        {
-          "id": "oeb3sk43",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069144"
-        },
-        {
-          "id": "bm0bw4zg",
-          "corpus": "cantohok",
-          "line": "bm0bw4zg"
-        },
-        {
-          "id": "9cpgfgjn",
-          "corpus": "cantohok",
-          "line": "2hh8de3l"
-        },
-        {
-          "id": "x1pjia0b",
-          "corpus": "cantohok",
-          "line": "5bpg7oj0"
-        }
-      ]
+      "word": "widespread"
     },
     {
       "id": "f42m907i",
-      "word": "general",
-      "meaning": "widespread, common to most",
-      "exampleSentences": [
-        {
-          "id": "eupna2sz",
-          "corpus": "cantohok",
-          "line": "eupna2sz"
-        },
-        {
-          "id": "70glln4a",
-          "corpus": "cantohok",
-          "line": "gvuxcom6"
-        }
-      ]
+      "word": "general"
     }
   ],
   "traditional": "普遍",
   "jyutping": "pou2 pin3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "oeb3sk43",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069144"
+    },
+    {
+      "id": "bm0bw4zg",
+      "corpus": "cantohok",
+      "line": "bm0bw4zg"
+    },
+    {
+      "id": "9cpgfgjn",
+      "corpus": "cantohok",
+      "line": "2hh8de3l"
+    },
+    {
+      "id": "x1pjia0b",
+      "corpus": "cantohok",
+      "line": "5bpg7oj0"
+    },
+    {
+      "id": "eupna2sz",
+      "corpus": "cantohok",
+      "line": "eupna2sz"
+    },
+    {
+      "id": "70glln4a",
+      "corpus": "cantohok",
+      "line": "gvuxcom6"
+    }
+  ]
 }

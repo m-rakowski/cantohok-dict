@@ -1,32 +1,30 @@
 {
   "id": "cptpnv63",
   "partOfSpeech": "adj",
+  "meaning": "earnest and sincere",
   "english": [
     {
       "id": "mon3b9vb",
-      "word": "earnest",
-      "meaning": "earnest and sincere",
-      "exampleSentences": []
+      "word": "earnest"
     },
     {
       "id": "ozan2ksh",
-      "word": "sincere",
-      "meaning": "earnest and sincere",
-      "exampleSentences": [
-        {
-          "id": "w4qwn3ci",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32421764"
-        },
-        {
-          "id": "dkddur9p",
-          "corpus": "cantohok",
-          "line": "dkddur9p"
-        }
-      ]
+      "word": "sincere"
     }
   ],
   "traditional": "誠懇",
   "jyutping": "sing4 han2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "w4qwn3ci",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32421764"
+    },
+    {
+      "id": "dkddur9p",
+      "corpus": "cantohok",
+      "line": "dkddur9p"
+    }
+  ]
 }

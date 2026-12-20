@@ -1,26 +1,26 @@
 {
   "id": "kue0tons",
   "partOfSpeech": "name",
+  "meaning": "Hong Kong's main stock market index",
   "english": [
     {
       "id": "574btq2m",
-      "word": "Hang Seng Index",
-      "meaning": "Hong Kong's main stock market index",
-      "exampleSentences": [
-        {
-          "id": "xtx36miy",
-          "corpus": "hkcancor",
-          "line": "f572da7559d81949"
-        },
-        {
-          "id": "lm9g20ag",
-          "corpus": "hkcancor",
-          "line": "c3b4e24ce8172ae5"
-        }
-      ]
+      "word": "Hang Seng Index"
     }
   ],
   "traditional": "恆生指數",
   "jyutping": "hang4 sang1 zi2 sou3",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "xtx36miy",
+      "corpus": "hkcancor",
+      "line": "f572da7559d81949"
+    },
+    {
+      "id": "lm9g20ag",
+      "corpus": "hkcancor",
+      "line": "c3b4e24ce8172ae5"
+    }
+  ]
 }

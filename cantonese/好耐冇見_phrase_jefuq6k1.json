@@ -1,27 +1,27 @@
 {
   "id": "jefuq6k1",
   "partOfSpeech": "phrase",
+  "meaning": "greeting after a long time apart",
   "english": [
     {
       "id": "mnhfiytx",
-      "word": "long time no see",
-      "meaning": "greeting after a long time apart",
-      "note": "say it on meeting someone again after a while, eg. an old classmate, a former coworker, a relative back from abroad",
-      "exampleSentences": [
-        {
-          "id": "1ty2b05c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40838615"
-        },
-        {
-          "id": "kadyvqyu",
-          "corpus": "cantohok",
-          "line": "kadyvqyu"
-        }
-      ]
+      "word": "long time no see"
     }
   ],
   "traditional": "好耐冇見",
   "jyutping": "hou2 noi6 mou5 gin3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "say it on meeting someone again after a while, eg. an old classmate, a former coworker, a relative back from abroad",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "1ty2b05c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40838615"
+    },
+    {
+      "id": "kadyvqyu",
+      "corpus": "cantohok",
+      "line": "kadyvqyu"
+    }
+  ]
 }

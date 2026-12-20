@@ -1,32 +1,32 @@
 {
   "id": "kanne0jn",
   "partOfSpeech": "conj",
+  "meaning": "either … or, offering two choices",
   "english": [
     {
       "id": "ytbibkit",
-      "word": "either or",
-      "meaning": "either … or, offering two choices",
-      "note": "goes in front of each of the two choices",
-      "exampleSentences": [
-        {
-          "id": "4rknhsnd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895826"
-        },
-        {
-          "id": "ll522s2y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951409"
-        },
-        {
-          "id": "srswjq7o",
-          "corpus": "hkcancor",
-          "line": "6146ffddbcd70b5f"
-        }
-      ]
+      "word": "either or"
     }
   ],
   "traditional": "一係",
   "jyutping": "jat1 hai6",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes in front of each of the two choices",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "4rknhsnd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895826"
+    },
+    {
+      "id": "ll522s2y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951409"
+    },
+    {
+      "id": "srswjq7o",
+      "corpus": "hkcancor",
+      "line": "6146ffddbcd70b5f"
+    }
+  ]
 }

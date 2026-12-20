@@ -1,47 +1,47 @@
 {
   "id": "9yehi1tw",
   "partOfSpeech": "verb",
+  "meaning": "describe in words",
   "english": [
     {
       "id": "7da3dinr",
-      "word": "describe",
-      "meaning": "describe in words",
-      "note": "often follows 點 \"how\": 我唔知應該點形容 ngo5 m4 zi1 jing1 goi1 dim2 jing4 jung4 \"I don't know how to describe it\"",
-      "exampleSentences": [
-        {
-          "id": "qxhu40wi",
-          "corpus": "tatoeba",
-          "line": "3477031"
-        },
-        {
-          "id": "d4xlh526",
-          "corpus": "tatoeba",
-          "line": "422973"
-        },
-        {
-          "id": "qnh4fn55",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40842972"
-        },
-        {
-          "id": "toyum2bd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843814"
-        },
-        {
-          "id": "ywf0dciz",
-          "corpus": "cantohok",
-          "line": "ywf0dciz"
-        },
-        {
-          "id": "9mc6om09",
-          "corpus": "tatoeba",
-          "line": "1344162"
-        }
-      ]
+      "word": "describe"
     }
   ],
   "traditional": "形容",
   "jyutping": "jing4 jung4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often follows 點 \"how\": 我唔知應該點形容 ngo5 m4 zi1 jing1 goi1 dim2 jing4 jung4 \"I don't know how to describe it\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qxhu40wi",
+      "corpus": "tatoeba",
+      "line": "3477031"
+    },
+    {
+      "id": "d4xlh526",
+      "corpus": "tatoeba",
+      "line": "422973"
+    },
+    {
+      "id": "qnh4fn55",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40842972"
+    },
+    {
+      "id": "toyum2bd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843814"
+    },
+    {
+      "id": "ywf0dciz",
+      "corpus": "cantohok",
+      "line": "ywf0dciz"
+    },
+    {
+      "id": "9mc6om09",
+      "corpus": "tatoeba",
+      "line": "1344162"
+    }
+  ]
 }

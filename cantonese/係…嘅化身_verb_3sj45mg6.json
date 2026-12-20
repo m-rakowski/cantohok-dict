@@ -1,40 +1,36 @@
 {
   "id": "3sj45mg6",
   "partOfSpeech": "verb",
+  "meaning": "to be the embodiment of a quality",
   "english": [
     {
       "id": "w0syujg5",
-      "word": "personify",
-      "meaning": "to be the embodiment of a quality",
-      "note": "the quality goes in the gap between 係 hai6 and 嘅 ge3, and whoever embodies it goes before 係",
-      "exampleSentences": [
-        {
-          "id": "fmgdcpr5",
-          "corpus": "cantohok",
-          "line": "fz4qgsc9"
-        },
-        {
-          "id": "kbvyodyh",
-          "corpus": "cantohok",
-          "line": "kbvyodyh"
-        }
-      ]
+      "word": "personify"
     },
     {
       "id": "4i0h4b6a",
-      "word": "embody",
-      "meaning": "to be the embodiment of a quality",
-      "note": "the quality goes in the gap between 係 hai6 and 嘅 ge3, and whoever embodies it goes before 係",
-      "exampleSentences": [
-        {
-          "id": "fwm80n10",
-          "corpus": "cantohok",
-          "line": "fwm80n10"
-        }
-      ]
+      "word": "embody"
     }
   ],
   "traditional": "係…嘅化身",
   "jyutping": "hai6 … ge3 faa3 san1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the quality goes in the gap between 係 hai6 and 嘅 ge3, and whoever embodies it goes before 係",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "fmgdcpr5",
+      "corpus": "cantohok",
+      "line": "fz4qgsc9"
+    },
+    {
+      "id": "kbvyodyh",
+      "corpus": "cantohok",
+      "line": "kbvyodyh"
+    },
+    {
+      "id": "fwm80n10",
+      "corpus": "cantohok",
+      "line": "fwm80n10"
+    }
+  ]
 }

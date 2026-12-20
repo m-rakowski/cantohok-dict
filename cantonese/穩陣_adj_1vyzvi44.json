@@ -1,76 +1,63 @@
 {
   "id": "1vyzvi44",
   "partOfSpeech": "adj",
+  "meaning": "dependable and safe, unlikely to go wrong",
   "english": [
     {
       "id": "a1cgpnrp",
-      "word": "dependable",
-      "meaning": "dependable and safe, unlikely to go wrong",
-      "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
-      "exampleSentences": []
+      "word": "dependable"
     },
     {
       "id": "0i4uej6d",
-      "word": "stable",
-      "meaning": "dependable and safe, unlikely to go wrong",
-      "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
-      "exampleSentences": [
-        {
-          "id": "yf6v50tl",
-          "corpus": "cantohok",
-          "line": "94ti3qlo"
-        }
-      ]
+      "word": "stable"
     },
     {
       "id": "og2m9erv",
-      "word": "secure",
-      "meaning": "dependable and safe, unlikely to go wrong",
-      "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
-      "exampleSentences": []
+      "word": "secure"
     },
     {
       "id": "u0ywl3cg",
-      "word": "reliable",
-      "meaning": "dependable and safe, unlikely to go wrong",
-      "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
-      "exampleSentences": []
+      "word": "reliable"
     },
     {
       "id": "21nrw08n",
-      "word": "safe",
-      "meaning": "dependable and safe, unlikely to go wrong",
-      "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
-      "exampleSentences": [
-        {
-          "id": "kd2k0szz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37080733"
-        },
-        {
-          "id": "lgpsxxke",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38897346"
-        },
-        {
-          "id": "zt1krj04",
-          "corpus": "cantohok",
-          "line": "zt1krj04"
-        },
-        {
-          "id": "9e77v8v4",
-          "corpus": "cantohok",
-          "line": "9e77v8v4"
-        },
-        {
-          "id": "ygzl1st2",
-          "corpus": "cantohok",
-          "line": "ygzl1st2"
-        }
-      ]
+      "word": "safe"
     }
   ],
   "traditional": "穩陣",
   "jyutping": "wan2 zan6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for a person you can count on, or a safe choice or way of doing something. Opposite: 唔穩陣 m4 wan2 zan6 \"shaky, unreliable\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "yf6v50tl",
+      "corpus": "cantohok",
+      "line": "94ti3qlo"
+    },
+    {
+      "id": "kd2k0szz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37080733"
+    },
+    {
+      "id": "lgpsxxke",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38897346"
+    },
+    {
+      "id": "zt1krj04",
+      "corpus": "cantohok",
+      "line": "zt1krj04"
+    },
+    {
+      "id": "9e77v8v4",
+      "corpus": "cantohok",
+      "line": "9e77v8v4"
+    },
+    {
+      "id": "ygzl1st2",
+      "corpus": "cantohok",
+      "line": "ygzl1st2"
+    }
+  ]
 }

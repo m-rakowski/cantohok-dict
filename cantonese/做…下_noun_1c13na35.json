@@ -1,27 +1,27 @@
 {
   "id": "1c13na35",
   "partOfSpeech": "noun",
+  "meaning": "repetitions of an exercise movement",
   "english": [
     {
       "id": "u2yk5enp",
-      "word": "repetition",
-      "meaning": "repetitions of an exercise movement",
-      "note": "the number of times goes in the gap between 做 and 下",
-      "exampleSentences": [
-        {
-          "id": "jbyrwbn7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889317"
-        },
-        {
-          "id": "v30303e7",
-          "corpus": "cantohok",
-          "line": "v30303e7"
-        }
-      ]
+      "word": "repetition"
     }
   ],
   "traditional": "做…下",
   "jyutping": "zou6 … haa6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the number of times goes in the gap between 做 and 下",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "jbyrwbn7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889317"
+    },
+    {
+      "id": "v30303e7",
+      "corpus": "cantohok",
+      "line": "v30303e7"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "jmyrlpb2",
   "partOfSpeech": "noun",
+  "meaning": "taste bud",
   "english": [
     {
       "id": "b1gs1bf9",
-      "word": "tastebud",
-      "meaning": "taste bud",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "a66urxj1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38875311"
-        },
-        {
-          "id": "glkcd77z",
-          "corpus": "cantohok",
-          "line": "glkcd77z"
-        }
-      ]
+      "word": "tastebud"
     }
   ],
   "traditional": "味蕾",
   "jyutping": "mei6 leoi4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "a66urxj1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38875311"
+    },
+    {
+      "id": "glkcd77z",
+      "corpus": "cantohok",
+      "line": "glkcd77z"
+    }
+  ]
 }

@@ -1,47 +1,47 @@
 {
   "id": "4tm65om9",
   "partOfSpeech": "noun",
+  "meaning": "data or power that a system puts out",
   "english": [
     {
       "id": "iw4cepst",
-      "word": "output",
-      "meaning": "data or power that a system puts out",
-      "note": "opposite: [輸入 syu1 jap6](ee9k2t0h) \"input\"",
-      "exampleSentences": [
-        {
-          "id": "qzjar2yp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40842957"
-        },
-        {
-          "id": "e49vbmhs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38911890"
-        },
-        {
-          "id": "n8n1dkgm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32540824"
-        },
-        {
-          "id": "ghl9dso6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111142"
-        },
-        {
-          "id": "52gnqb1g",
-          "corpus": "cantohok",
-          "line": "52gnqb1g"
-        },
-        {
-          "id": "9fu12hxx",
-          "corpus": "cantohok",
-          "line": "p5mrquad"
-        }
-      ]
+      "word": "output"
     }
   ],
   "traditional": "輸出",
   "jyutping": "syu1 ceot1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "opposite: [輸入 syu1 jap6](ee9k2t0h) \"input\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qzjar2yp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40842957"
+    },
+    {
+      "id": "e49vbmhs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38911890"
+    },
+    {
+      "id": "n8n1dkgm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32540824"
+    },
+    {
+      "id": "ghl9dso6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111142"
+    },
+    {
+      "id": "52gnqb1g",
+      "corpus": "cantohok",
+      "line": "52gnqb1g"
+    },
+    {
+      "id": "9fu12hxx",
+      "corpus": "cantohok",
+      "line": "p5mrquad"
+    }
+  ]
 }

@@ -1,74 +1,71 @@
 {
   "id": "hm6xnvdm",
   "partOfSpeech": "adj",
+  "meaning": "free from danger or harm",
   "english": [
     {
       "id": "bw9we984",
-      "word": "safe",
-      "meaning": "free from danger or harm",
-      "note": "ask 安唔安全 on1 m4 on1 cyun4 \"is it safe?\". Before a noun, add 嘅: 安全嘅地方 on1 cyun4 ge3 dei6 fong1 \"a safe place\". Opposite: [唔安全 m4 on1 cyun4](gorn0qo5)",
-      "exampleSentences": [
-        {
-          "id": "j2zc18wv",
-          "corpus": "tatoeba",
-          "line": "6475167"
-        },
-        {
-          "id": "cx65n6vc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807499"
-        },
-        {
-          "id": "j7pz6vfa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40240231"
-        },
-        {
-          "id": "ljdj9jlc",
-          "corpus": "cantohok",
-          "line": "ljdj9jlc"
-        },
-        {
-          "id": "n6rklpfo",
-          "corpus": "cantohok",
-          "line": "n6rklpfo"
-        },
-        {
-          "id": "50x1u4sx",
-          "corpus": "tatoeba",
-          "line": "5761124"
-        },
-        {
-          "id": "st9s6512",
-          "corpus": "tatoeba",
-          "line": "12108271"
-        },
-        {
-          "id": "ji57i3kd",
-          "corpus": "cantohok",
-          "line": "pqw8x7j7"
-        },
-        {
-          "id": "16ta0xjg",
-          "corpus": "hambaanglaang",
-          "line": "00225p#0051"
-        },
-        {
-          "id": "8zturdzk",
-          "corpus": "hambaanglaang",
-          "line": "00119p#0016"
-        }
-      ]
+      "word": "safe"
     },
     {
       "id": "1dakthvj",
-      "word": "secure",
-      "meaning": "free from danger or harm",
-      "note": "ask 安唔安全 on1 m4 on1 cyun4 \"is it safe?\". Before a noun, add 嘅: 安全嘅地方 on1 cyun4 ge3 dei6 fong1 \"a safe place\". Opposite: [唔安全 m4 on1 cyun4](gorn0qo5)",
-      "exampleSentences": []
+      "word": "secure"
     }
   ],
   "traditional": "安全",
   "jyutping": "on1 cyun4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "ask 安唔安全 on1 m4 on1 cyun4 \"is it safe?\". Before a noun, add 嘅: 安全嘅地方 on1 cyun4 ge3 dei6 fong1 \"a safe place\". Opposite: [唔安全 m4 on1 cyun4](gorn0qo5)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "j2zc18wv",
+      "corpus": "tatoeba",
+      "line": "6475167"
+    },
+    {
+      "id": "cx65n6vc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807499"
+    },
+    {
+      "id": "j7pz6vfa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40240231"
+    },
+    {
+      "id": "ljdj9jlc",
+      "corpus": "cantohok",
+      "line": "ljdj9jlc"
+    },
+    {
+      "id": "n6rklpfo",
+      "corpus": "cantohok",
+      "line": "n6rklpfo"
+    },
+    {
+      "id": "50x1u4sx",
+      "corpus": "tatoeba",
+      "line": "5761124"
+    },
+    {
+      "id": "st9s6512",
+      "corpus": "tatoeba",
+      "line": "12108271"
+    },
+    {
+      "id": "ji57i3kd",
+      "corpus": "cantohok",
+      "line": "pqw8x7j7"
+    },
+    {
+      "id": "16ta0xjg",
+      "corpus": "hambaanglaang",
+      "line": "00225p#0051"
+    },
+    {
+      "id": "8zturdzk",
+      "corpus": "hambaanglaang",
+      "line": "00119p#0016"
+    }
+  ]
 }

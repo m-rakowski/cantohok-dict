@@ -1,33 +1,30 @@
 {
   "id": "o7oefwdr",
   "partOfSpeech": "noun",
+  "meaning": "return to health after illness or injury",
   "english": [
     {
       "id": "nej86ry1",
-      "word": "recovery",
-      "meaning": "return to health after illness or injury",
-      "exampleSentences": [
-        {
-          "id": "7rxpx0ns",
-          "corpus": "cantohok",
-          "line": "7rxpx0ns"
-        }
-      ]
+      "word": "recovery"
     },
     {
       "id": "9lgspbdx",
-      "word": "recuperation",
-      "meaning": "return to health after illness or injury",
-      "exampleSentences": [
-        {
-          "id": "mchop69e",
-          "corpus": "cantohok",
-          "line": "mchop69e"
-        }
-      ]
+      "word": "recuperation"
     }
   ],
   "traditional": "康復",
   "jyutping": "hong1 fuk6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7rxpx0ns",
+      "corpus": "cantohok",
+      "line": "7rxpx0ns"
+    },
+    {
+      "id": "mchop69e",
+      "corpus": "cantohok",
+      "line": "mchop69e"
+    }
+  ]
 }

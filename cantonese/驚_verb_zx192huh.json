@@ -1,32 +1,32 @@
 {
   "id": "zx192huh",
   "partOfSpeech": "verb",
+  "meaning": "to fear, to be afraid of",
   "english": [
     {
       "id": "wx7887g0",
-      "word": "dread",
-      "meaning": "to fear, to be afraid of",
-      "note": "the thing feared goes right after it, no \"of\": 我好驚狗 ngo5 hou2 geng1 gau2 \"I'm really scared of dogs\". Also for worrying that something will happen: 我驚遲到 ngo5 geng1 ci4 dou3 \"I'm afraid I'll be late\"",
-      "exampleSentences": [
-        {
-          "id": "p5xsk4v1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38874257"
-        },
-        {
-          "id": "ydfzyn44",
-          "corpus": "cantohok",
-          "line": "ydfzyn44"
-        },
-        {
-          "id": "elymwyzh",
-          "corpus": "hambaanglaang",
-          "line": "00140p#0020"
-        }
-      ]
+      "word": "dread"
     }
   ],
   "traditional": "驚",
   "jyutping": "geng1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "the thing feared goes right after it, no \"of\": 我好驚狗 ngo5 hou2 geng1 gau2 \"I'm really scared of dogs\". Also for worrying that something will happen: 我驚遲到 ngo5 geng1 ci4 dou3 \"I'm afraid I'll be late\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "p5xsk4v1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38874257"
+    },
+    {
+      "id": "ydfzyn44",
+      "corpus": "cantohok",
+      "line": "ydfzyn44"
+    },
+    {
+      "id": "elymwyzh",
+      "corpus": "hambaanglaang",
+      "line": "00140p#0020"
+    }
+  ]
 }

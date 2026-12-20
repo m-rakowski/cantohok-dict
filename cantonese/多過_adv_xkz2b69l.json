@@ -1,27 +1,27 @@
 {
   "id": "xkz2b69l",
   "partOfSpeech": "adv",
+  "meaning": "more than (a number or amount)",
   "english": [
     {
       "id": "s36nkqgq",
-      "word": "above",
-      "meaning": "more than (a number or amount)",
-      "note": "the number or amount being passed comes right after it",
-      "exampleSentences": [
-        {
-          "id": "qcvepk51",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999967"
-        },
-        {
-          "id": "3z0lplxe",
-          "corpus": "cantohok",
-          "line": "3z0lplxe"
-        }
-      ]
+      "word": "above"
     }
   ],
   "traditional": "多過",
   "jyutping": "do1 gwo3",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "the number or amount being passed comes right after it",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "qcvepk51",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999967"
+    },
+    {
+      "id": "3z0lplxe",
+      "corpus": "cantohok",
+      "line": "3z0lplxe"
+    }
+  ]
 }

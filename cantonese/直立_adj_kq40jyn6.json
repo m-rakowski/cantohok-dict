@@ -1,49 +1,41 @@
 {
   "id": "kq40jyn6",
   "partOfSpeech": "adj",
+  "meaning": "standing straight up, vertical",
   "english": [
     {
       "id": "i8fsu3kt",
-      "word": "upright",
-      "meaning": "standing straight up, vertical",
-      "note": "written and formal. For standing up straight, see: [企直 kei5 zik6](3b3q2ann)",
-      "exampleSentences": [
-        {
-          "id": "h8keh15l",
-          "corpus": "cantohok",
-          "line": "h8keh15l"
-        }
-      ]
+      "word": "upright"
     },
     {
       "id": "d13isw2n",
-      "word": "vertical",
-      "meaning": "standing straight up, vertical",
-      "note": "written and formal. For standing up straight, see: [企直 kei5 zik6](3b3q2ann)",
-      "exampleSentences": [
-        {
-          "id": "d83ci3le",
-          "corpus": "cantohok",
-          "line": "d83ci3le"
-        }
-      ]
+      "word": "vertical"
     },
     {
       "id": "7ns3ihfi",
-      "word": "erect",
-      "meaning": "standing straight up, vertical",
-      "register": "written",
-      "note": "written and formal. For standing up straight, see: [企直 kei5 zik6](3b3q2ann)",
-      "exampleSentences": [
-        {
-          "id": "tq6s6989",
-          "corpus": "cantohok",
-          "line": "tq6s6989"
-        }
-      ]
+      "word": "erect"
     }
   ],
   "traditional": "直立",
   "jyutping": "zik6 lap6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal. For standing up straight, see: [企直 kei5 zik6](3b3q2ann)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "h8keh15l",
+      "corpus": "cantohok",
+      "line": "h8keh15l"
+    },
+    {
+      "id": "d83ci3le",
+      "corpus": "cantohok",
+      "line": "d83ci3le"
+    },
+    {
+      "id": "tq6s6989",
+      "corpus": "cantohok",
+      "line": "tq6s6989"
+    }
+  ]
 }

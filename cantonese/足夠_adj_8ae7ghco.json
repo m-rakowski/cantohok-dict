@@ -1,60 +1,56 @@
 {
   "id": "8ae7ghco",
   "partOfSpeech": "adj",
+  "meaning": "sufficient, enough in amount or level",
   "english": [
     {
       "id": "lqtnhnjn",
-      "word": "sufficient",
-      "meaning": "sufficient, enough in amount or level",
-      "note": "a bit formal; in everyday speech, usually just [夠 gau3](xw9e1s3o)",
-      "exampleSentences": [
-        {
-          "id": "dcbiqnoi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896259"
-        },
-        {
-          "id": "xddoepr4",
-          "corpus": "hkcancor",
-          "line": "5adc70564579d6db"
-        },
-        {
-          "id": "a36ck618",
-          "corpus": "cantohok",
-          "line": "a36ck618"
-        },
-        {
-          "id": "1llc5iv5",
-          "corpus": "cantohok",
-          "line": "o1b4bv5b"
-        },
-        {
-          "id": "8uaei3uk",
-          "corpus": "cantohok",
-          "line": "fvuyvron"
-        },
-        {
-          "id": "t6ojlwzm",
-          "corpus": "cantohok",
-          "line": "la2hsh4o"
-        }
-      ]
+      "word": "sufficient"
     },
     {
       "id": "8bcb0d59",
-      "word": "adequate",
-      "meaning": "sufficient, enough in amount or level",
-      "note": "a bit formal; in everyday speech, usually just [夠 gau3](xw9e1s3o)",
-      "exampleSentences": [
-        {
-          "id": "lz6byxtt",
-          "corpus": "cantohok",
-          "line": "lz6byxtt"
-        }
-      ]
+      "word": "adequate"
     }
   ],
   "traditional": "足夠",
   "jyutping": "zuk1 gau3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a bit formal; in everyday speech, usually just [夠 gau3](xw9e1s3o)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "dcbiqnoi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896259"
+    },
+    {
+      "id": "xddoepr4",
+      "corpus": "hkcancor",
+      "line": "5adc70564579d6db"
+    },
+    {
+      "id": "a36ck618",
+      "corpus": "cantohok",
+      "line": "a36ck618"
+    },
+    {
+      "id": "1llc5iv5",
+      "corpus": "cantohok",
+      "line": "o1b4bv5b"
+    },
+    {
+      "id": "8uaei3uk",
+      "corpus": "cantohok",
+      "line": "fvuyvron"
+    },
+    {
+      "id": "t6ojlwzm",
+      "corpus": "cantohok",
+      "line": "la2hsh4o"
+    },
+    {
+      "id": "lz6byxtt",
+      "corpus": "cantohok",
+      "line": "lz6byxtt"
+    }
+  ]
 }

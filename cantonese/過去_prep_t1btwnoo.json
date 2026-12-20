@@ -1,67 +1,67 @@
 {
   "id": "t1btwnoo",
   "partOfSpeech": "prep",
+  "meaning": "in the past, formerly",
   "english": [
     {
       "id": "gx88twyo",
-      "word": "in the past",
-      "meaning": "in the past, formerly",
-      "note": "goes before what was true then, often at the start of the sentence. In speech, [以前 ji5 cin4](4bx10vx1) \"before\" is very common",
-      "exampleSentences": [
-        {
-          "id": "4svs7t63",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39318793"
-        },
-        {
-          "id": "5fyfq7lx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434476"
-        },
-        {
-          "id": "5pbmqmyp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759789"
-        },
-        {
-          "id": "d9xqn220",
-          "corpus": "hkcancor",
-          "line": "6abe6d9fa5722a22"
-        },
-        {
-          "id": "eovdq4jy",
-          "corpus": "cantohok",
-          "line": "eovdq4jy"
-        },
-        {
-          "id": "87fd53y1",
-          "corpus": "tatoeba",
-          "line": "2687917"
-        },
-        {
-          "id": "ojcya14a",
-          "corpus": "cantohok",
-          "line": "k427w7i0"
-        },
-        {
-          "id": "735kawce",
-          "corpus": "cantohok",
-          "line": "srz1y423"
-        },
-        {
-          "id": "vxoz5eih",
-          "corpus": "cantohok",
-          "line": "y8cxxa4p"
-        },
-        {
-          "id": "i1bjdg1f",
-          "corpus": "cantohok",
-          "line": "xabxupqk"
-        }
-      ]
+      "word": "in the past"
     }
   ],
   "traditional": "過去",
   "jyutping": "gwo3 heoi3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before what was true then, often at the start of the sentence. In speech, [以前 ji5 cin4](4bx10vx1) \"before\" is very common",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4svs7t63",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39318793"
+    },
+    {
+      "id": "5fyfq7lx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434476"
+    },
+    {
+      "id": "5pbmqmyp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759789"
+    },
+    {
+      "id": "d9xqn220",
+      "corpus": "hkcancor",
+      "line": "6abe6d9fa5722a22"
+    },
+    {
+      "id": "eovdq4jy",
+      "corpus": "cantohok",
+      "line": "eovdq4jy"
+    },
+    {
+      "id": "87fd53y1",
+      "corpus": "tatoeba",
+      "line": "2687917"
+    },
+    {
+      "id": "ojcya14a",
+      "corpus": "cantohok",
+      "line": "k427w7i0"
+    },
+    {
+      "id": "735kawce",
+      "corpus": "cantohok",
+      "line": "srz1y423"
+    },
+    {
+      "id": "vxoz5eih",
+      "corpus": "cantohok",
+      "line": "y8cxxa4p"
+    },
+    {
+      "id": "i1bjdg1f",
+      "corpus": "cantohok",
+      "line": "xabxupqk"
+    }
+  ]
 }

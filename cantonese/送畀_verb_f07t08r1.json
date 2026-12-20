@@ -1,64 +1,61 @@
 {
   "id": "f07t08r1",
   "partOfSpeech": "verb",
+  "meaning": "to give someone something as a gift",
   "english": [
     {
       "id": "sfdylsz8",
-      "word": "bestow",
-      "meaning": "to give someone something as a gift",
-      "note": "the person receiving goes right after it. The gift often goes between 送 sung3 and 畀 bei2, with the person after 畀",
-      "exampleSentences": []
+      "word": "bestow"
     },
     {
       "id": "vqzz012z",
-      "word": "present",
-      "meaning": "to give someone something as a gift",
-      "note": "the person receiving goes right after it. The gift often goes between 送 sung3 and 畀 bei2, with the person after 畀",
-      "exampleSentences": [
-        {
-          "id": "9gnrdnuo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39412305"
-        },
-        {
-          "id": "aaqabjki",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843208"
-        },
-        {
-          "id": "6hikzx1j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216457"
-        },
-        {
-          "id": "fhr2zwqi",
-          "corpus": "cantohok",
-          "line": "87goyf9u"
-        },
-        {
-          "id": "86cc52ey",
-          "corpus": "cantohok",
-          "line": "86cc52ey"
-        },
-        {
-          "id": "zj5r9dig",
-          "corpus": "cantohok",
-          "line": "pey0tob5"
-        },
-        {
-          "id": "wenx8sxj",
-          "corpus": "cantohok",
-          "line": "zl2kaq7q"
-        },
-        {
-          "id": "wvyu5l1p",
-          "corpus": "cantohok",
-          "line": "6wec0648"
-        }
-      ]
+      "word": "present"
     }
   ],
   "traditional": "送畀",
   "jyutping": "sung3 bei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person receiving goes right after it. The gift often goes between 送 sung3 and 畀 bei2, with the person after 畀",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9gnrdnuo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39412305"
+    },
+    {
+      "id": "aaqabjki",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843208"
+    },
+    {
+      "id": "6hikzx1j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216457"
+    },
+    {
+      "id": "fhr2zwqi",
+      "corpus": "cantohok",
+      "line": "87goyf9u"
+    },
+    {
+      "id": "86cc52ey",
+      "corpus": "cantohok",
+      "line": "86cc52ey"
+    },
+    {
+      "id": "zj5r9dig",
+      "corpus": "cantohok",
+      "line": "pey0tob5"
+    },
+    {
+      "id": "wenx8sxj",
+      "corpus": "cantohok",
+      "line": "zl2kaq7q"
+    },
+    {
+      "id": "wvyu5l1p",
+      "corpus": "cantohok",
+      "line": "6wec0648"
+    }
+  ]
 }

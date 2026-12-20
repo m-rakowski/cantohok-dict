@@ -1,26 +1,26 @@
 {
   "id": "oxsugqkq",
   "partOfSpeech": "noun",
+  "meaning": "the evening of December 24",
   "english": [
     {
       "id": "4m6vqg43",
-      "word": "Christmas Eve",
-      "meaning": "the evening of December 24",
-      "exampleSentences": [
-        {
-          "id": "gv81i5n8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142422"
-        },
-        {
-          "id": "0wa35i63",
-          "corpus": "hkcancor",
-          "line": "fc6945979caaf247"
-        }
-      ]
+      "word": "Christmas Eve"
     }
   ],
   "traditional": "平安夜",
   "jyutping": "ping4 on1 je6",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "gv81i5n8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142422"
+    },
+    {
+      "id": "0wa35i63",
+      "corpus": "hkcancor",
+      "line": "fc6945979caaf247"
+    }
+  ]
 }

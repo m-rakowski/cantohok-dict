@@ -1,32 +1,32 @@
 {
   "id": "8v0nu5oc",
   "partOfSpeech": "verb",
+  "meaning": "write down, keep a record of",
   "english": [
     {
       "id": "7qkednfh",
-      "word": "note",
-      "meaning": "write down, keep a record of",
-      "note": "for jotting something down in everyday speech, see: [記低 gei3 dai1](iumsyx12)",
-      "exampleSentences": [
-        {
-          "id": "l5p16u2d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624883"
-        },
-        {
-          "id": "wlpscavo",
-          "corpus": "cantohok",
-          "line": "wlpscavo"
-        },
-        {
-          "id": "9wsqycgt",
-          "corpus": "cantohok",
-          "line": "li9voj55"
-        }
-      ]
+      "word": "note"
     }
   ],
   "traditional": "記錄",
   "jyutping": "gei3 luk6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for jotting something down in everyday speech, see: [記低 gei3 dai1](iumsyx12)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "l5p16u2d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624883"
+    },
+    {
+      "id": "wlpscavo",
+      "corpus": "cantohok",
+      "line": "wlpscavo"
+    },
+    {
+      "id": "9wsqycgt",
+      "corpus": "cantohok",
+      "line": "li9voj55"
+    }
+  ]
 }

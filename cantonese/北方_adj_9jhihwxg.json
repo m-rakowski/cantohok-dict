@@ -1,31 +1,31 @@
 {
   "id": "9jhihwxg",
   "partOfSpeech": "adj",
+  "meaning": "northern",
   "english": [
     {
       "id": "1zyvf03u",
-      "word": "north",
-      "meaning": "northern",
-      "exampleSentences": [
-        {
-          "id": "4dzpt76e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37579709"
-        },
-        {
-          "id": "74o35bo4",
-          "corpus": "cantohok",
-          "line": "v1x69jzr"
-        },
-        {
-          "id": "rg7r70c0",
-          "corpus": "cantohok",
-          "line": "rg7r70c0"
-        }
-      ]
+      "word": "north"
     }
   ],
   "traditional": "北方",
   "jyutping": "bak1 fong1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4dzpt76e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37579709"
+    },
+    {
+      "id": "74o35bo4",
+      "corpus": "cantohok",
+      "line": "v1x69jzr"
+    },
+    {
+      "id": "rg7r70c0",
+      "corpus": "cantohok",
+      "line": "rg7r70c0"
+    }
+  ]
 }

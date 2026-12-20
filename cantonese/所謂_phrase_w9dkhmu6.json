@@ -1,52 +1,52 @@
 {
   "id": "w9dkhmu6",
   "partOfSpeech": "phrase",
+  "meaning": "\"it matters\", used in the negative for \"doesn't matter\"",
   "english": [
     {
       "id": "qhso24p1",
-      "word": "doesn't matter",
-      "meaning": "\"it matters\", used in the negative for \"doesn't matter\"",
-      "note": "Careful: needs 冇 mou5 in front to mean \"doesn't matter\": 冇所謂 mou5 so2 wai6 \"I don't mind\", eg. a friend asks what you want to eat or where to go. Also 冇乜所謂 mou5 mat1 so2 wai6 \"it's no big deal\"",
-      "exampleSentences": [
-        {
-          "id": "lppmq0tm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999240"
-        },
-        {
-          "id": "pwzbnsoe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40951868"
-        },
-        {
-          "id": "it3vhroz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31252622"
-        },
-        {
-          "id": "uax8mb00",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907396"
-        },
-        {
-          "id": "zrt73lml",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834158"
-        },
-        {
-          "id": "rwmkbeq3",
-          "corpus": "hkcancor",
-          "line": "53c093ceb843b94f"
-        },
-        {
-          "id": "8p00ua69",
-          "corpus": "tatoeba",
-          "line": "5375411"
-        }
-      ]
+      "word": "doesn't matter"
     }
   ],
   "traditional": "所謂",
   "jyutping": "so2 wai6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "Careful: needs 冇 mou5 in front to mean \"doesn't matter\": 冇所謂 mou5 so2 wai6 \"I don't mind\", eg. a friend asks what you want to eat or where to go. Also 冇乜所謂 mou5 mat1 so2 wai6 \"it's no big deal\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "lppmq0tm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999240"
+    },
+    {
+      "id": "pwzbnsoe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40951868"
+    },
+    {
+      "id": "it3vhroz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31252622"
+    },
+    {
+      "id": "uax8mb00",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907396"
+    },
+    {
+      "id": "zrt73lml",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834158"
+    },
+    {
+      "id": "rwmkbeq3",
+      "corpus": "hkcancor",
+      "line": "53c093ceb843b94f"
+    },
+    {
+      "id": "8p00ua69",
+      "corpus": "tatoeba",
+      "line": "5375411"
+    }
+  ]
 }

@@ -1,47 +1,45 @@
 {
   "id": "a18jzqfr",
   "partOfSpeech": "verb",
+  "meaning": "keep going despite difficulty",
   "english": [
     {
       "id": "hsbmwjyx",
-      "word": "persist",
-      "meaning": "keep going despite difficulty",
-      "exampleSentences": [
-        {
-          "id": "tjrvxlja",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759706"
-        },
-        {
-          "id": "gl2btp51",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575847"
-        },
-        {
-          "id": "t2a9k309",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155110"
-        },
-        {
-          "id": "o5sa07lr",
-          "corpus": "cantohok",
-          "line": "o5sa07lr"
-        },
-        {
-          "id": "507tfcf1",
-          "corpus": "cantohok",
-          "line": "507tfcf1"
-        }
-      ]
+      "word": "persist"
     },
     {
       "id": "ihpv01f1",
-      "word": "persevere",
-      "meaning": "keep going despite difficulty",
-      "exampleSentences": []
+      "word": "persevere"
     }
   ],
   "traditional": "堅持",
   "jyutping": "gin1 ci4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tjrvxlja",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759706"
+    },
+    {
+      "id": "gl2btp51",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575847"
+    },
+    {
+      "id": "t2a9k309",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155110"
+    },
+    {
+      "id": "o5sa07lr",
+      "corpus": "cantohok",
+      "line": "o5sa07lr"
+    },
+    {
+      "id": "507tfcf1",
+      "corpus": "cantohok",
+      "line": "507tfcf1"
+    }
+  ]
 }

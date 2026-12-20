@@ -1,49 +1,46 @@
 {
   "id": "amhr8x36",
   "partOfSpeech": "noun",
+  "meaning": "a large pile or large amount",
   "english": [
     {
       "id": "ljp52zcv",
-      "word": "lot",
-      "meaning": "a large pile or large amount",
-      "note": "goes before the noun, with no separate word for \"of\"",
-      "exampleSentences": [
-        {
-          "id": "3elmohrx",
-          "corpus": "cantohok",
-          "line": "3elmohrx"
-        },
-        {
-          "id": "42lmefqm",
-          "corpus": "cantohok",
-          "line": "42lmefqm"
-        },
-        {
-          "id": "dzn2tpa9",
-          "corpus": "cantohok",
-          "line": "dzn2tpa9"
-        },
-        {
-          "id": "xcic6rnm",
-          "corpus": "cantohok",
-          "line": "xcic6rnm"
-        },
-        {
-          "id": "f2fc1hp7",
-          "corpus": "cantohok",
-          "line": "dvuumz1u"
-        }
-      ]
+      "word": "lot"
     },
     {
       "id": "uco1z5d8",
-      "word": "heap",
-      "meaning": "a large pile or large amount",
-      "note": "goes before the noun, with no separate word for \"of\"",
-      "exampleSentences": []
+      "word": "heap"
     }
   ],
   "traditional": "一大堆",
   "jyutping": "jat1 daai6 deoi1",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes before the noun, with no separate word for \"of\"",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "3elmohrx",
+      "corpus": "cantohok",
+      "line": "3elmohrx"
+    },
+    {
+      "id": "42lmefqm",
+      "corpus": "cantohok",
+      "line": "42lmefqm"
+    },
+    {
+      "id": "dzn2tpa9",
+      "corpus": "cantohok",
+      "line": "dzn2tpa9"
+    },
+    {
+      "id": "xcic6rnm",
+      "corpus": "cantohok",
+      "line": "xcic6rnm"
+    },
+    {
+      "id": "f2fc1hp7",
+      "corpus": "cantohok",
+      "line": "dvuumz1u"
+    }
+  ]
 }

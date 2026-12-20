@@ -1,45 +1,41 @@
 {
   "id": "ssesf8im",
   "partOfSpeech": "verb",
+  "meaning": "bring about, give rise to",
   "english": [
     {
       "id": "iffehm4c",
-      "word": "generate",
-      "meaning": "bring about, give rise to",
-      "note": "for results, effects or energy. For making or manufacturing goods, see: 製造 zai3 zou6",
-      "exampleSentences": [
-        {
-          "id": "1of85toi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39934530"
-        },
-        {
-          "id": "ez6apyph",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040474"
-        },
-        {
-          "id": "1gzdt5yv",
-          "corpus": "cantohok",
-          "line": "1gzdt5yv"
-        }
-      ]
+      "word": "generate"
     },
     {
       "id": "hrcs9tco",
-      "word": "produce",
-      "meaning": "bring about, give rise to",
-      "note": "for results, effects or energy. For making or manufacturing goods, see: 製造 zai3 zou6",
-      "exampleSentences": [
-        {
-          "id": "0s0r79av",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205114"
-        }
-      ]
+      "word": "produce"
     }
   ],
   "traditional": "產生",
   "jyutping": "caan2 sang1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for results, effects or energy. For making or manufacturing goods, see: 製造 zai3 zou6",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1of85toi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39934530"
+    },
+    {
+      "id": "ez6apyph",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040474"
+    },
+    {
+      "id": "1gzdt5yv",
+      "corpus": "cantohok",
+      "line": "1gzdt5yv"
+    },
+    {
+      "id": "0s0r79av",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205114"
+    }
+  ]
 }

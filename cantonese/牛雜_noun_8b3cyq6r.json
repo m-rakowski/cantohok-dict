@@ -1,35 +1,31 @@
 {
   "id": "8b3cyq6r",
   "partOfSpeech": "noun",
+  "meaning": "cow innards eaten as food",
   "english": [
     {
       "id": "bgke0wcp",
-      "word": "offal",
-      "meaning": "cow innards eaten as food",
-      "note": "usually stewed, a well-known Hong Kong street snack",
-      "exampleSentences": [
-        {
-          "id": "s7f8g412",
-          "corpus": "cantohok",
-          "line": "s7f8g412"
-        }
-      ]
+      "word": "offal"
     },
     {
       "id": "qkkcb3sm",
-      "word": "beef offal",
-      "meaning": "cow innards eaten as food",
-      "note": "usually stewed, a well-known Hong Kong street snack",
-      "exampleSentences": [
-        {
-          "id": "3o29pzha",
-          "corpus": "cantohok",
-          "line": "3o29pzha"
-        }
-      ]
+      "word": "beef offal"
     }
   ],
   "traditional": "牛雜",
   "jyutping": "ngau4 zaap6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "usually stewed, a well-known Hong Kong street snack",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "s7f8g412",
+      "corpus": "cantohok",
+      "line": "s7f8g412"
+    },
+    {
+      "id": "3o29pzha",
+      "corpus": "cantohok",
+      "line": "3o29pzha"
+    }
+  ]
 }

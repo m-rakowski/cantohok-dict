@@ -1,45 +1,41 @@
 {
   "id": "28mpj4e8",
   "partOfSpeech": "verb",
+  "meaning": "to melt, or dissolve in liquid",
   "english": [
     {
       "id": "g2p8j0sh",
-      "word": "dissolve",
-      "meaning": "to melt, or dissolve in liquid",
-      "note": "for ice melting and also for things like sugar dissolving in water: 啲冰溶咗 di1 bing1 jung4 zo2 \"the ice has melted\"",
-      "exampleSentences": [
-        {
-          "id": "5p8eyqf4",
-          "corpus": "cantohok",
-          "line": "5p8eyqf4"
-        },
-        {
-          "id": "6h6dxukf",
-          "corpus": "cantohok",
-          "line": "blan8ruz"
-        }
-      ]
+      "word": "dissolve"
     },
     {
       "id": "v4bo2h83",
-      "word": "melt",
-      "meaning": "to melt, or dissolve in liquid",
-      "note": "for ice melting and also for things like sugar dissolving in water: 啲冰溶咗 di1 bing1 jung4 zo2 \"the ice has melted\"",
-      "exampleSentences": [
-        {
-          "id": "xc27wfne",
-          "corpus": "cantohok",
-          "line": "xc27wfne"
-        },
-        {
-          "id": "b534xolq",
-          "corpus": "tatoeba",
-          "line": "616294"
-        }
-      ]
+      "word": "melt"
     }
   ],
   "traditional": "溶",
   "jyutping": "jung4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for ice melting and also for things like sugar dissolving in water: 啲冰溶咗 di1 bing1 jung4 zo2 \"the ice has melted\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5p8eyqf4",
+      "corpus": "cantohok",
+      "line": "5p8eyqf4"
+    },
+    {
+      "id": "6h6dxukf",
+      "corpus": "cantohok",
+      "line": "blan8ruz"
+    },
+    {
+      "id": "xc27wfne",
+      "corpus": "cantohok",
+      "line": "xc27wfne"
+    },
+    {
+      "id": "b534xolq",
+      "corpus": "tatoeba",
+      "line": "616294"
+    }
+  ]
 }

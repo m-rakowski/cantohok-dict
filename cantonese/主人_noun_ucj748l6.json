@@ -1,58 +1,55 @@
 {
   "id": "ucj748l6",
   "partOfSpeech": "noun",
+  "meaning": "pet's owner; master",
   "english": [
     {
       "id": "2b9fr2jz",
-      "word": "pet owner",
-      "meaning": "pet's owner; master",
-      "exampleSentences": [
-        {
-          "id": "ledokf4h",
-          "corpus": "cantohok",
-          "line": "ledokf4h"
-        },
-        {
-          "id": "03hjtu9z",
-          "corpus": "cantohok",
-          "line": "s5vz75km"
-        },
-        {
-          "id": "1v8921pc",
-          "corpus": "cantohok",
-          "line": "ksb0jctj"
-        },
-        {
-          "id": "tce65i2t",
-          "corpus": "cantohok",
-          "line": "bzy876h7"
-        },
-        {
-          "id": "2eeg5ir4",
-          "corpus": "cantohok",
-          "line": "hk7snlll"
-        }
-      ]
+      "word": "pet owner"
     },
     {
       "id": "p1ezywyj",
-      "word": "master",
-      "meaning": "pet's owner; master",
-      "exampleSentences": [
-        {
-          "id": "2qgaofzt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858109"
-        },
-        {
-          "id": "uhbyesog",
-          "corpus": "cantohok",
-          "line": "wpfekv28"
-        }
-      ]
+      "word": "master"
     }
   ],
   "traditional": "主人",
   "jyutping": "zyu2 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ledokf4h",
+      "corpus": "cantohok",
+      "line": "ledokf4h"
+    },
+    {
+      "id": "03hjtu9z",
+      "corpus": "cantohok",
+      "line": "s5vz75km"
+    },
+    {
+      "id": "1v8921pc",
+      "corpus": "cantohok",
+      "line": "ksb0jctj"
+    },
+    {
+      "id": "tce65i2t",
+      "corpus": "cantohok",
+      "line": "bzy876h7"
+    },
+    {
+      "id": "2eeg5ir4",
+      "corpus": "cantohok",
+      "line": "hk7snlll"
+    },
+    {
+      "id": "2qgaofzt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858109"
+    },
+    {
+      "id": "uhbyesog",
+      "corpus": "cantohok",
+      "line": "wpfekv28"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "m1eedosq",
   "partOfSpeech": "adv",
+  "meaning": "even, for something surprising",
   "english": [
     {
       "id": "3z8m3jb5",
-      "word": "even",
-      "meaning": "even, for something surprising",
-      "note": "goes before the surprising thing, with 都 dou1 later in the sentence before the verb: [連…都 lin4 … dou1](we54ye20).",
-      "exampleSentences": [
-        {
-          "id": "7bjcziig",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198723"
-        },
-        {
-          "id": "v303qzp9",
-          "corpus": "hkcancor",
-          "line": "46961f47b4d550dd"
-        }
-      ]
+      "word": "even"
     }
   ],
   "traditional": "連",
   "jyutping": "lin4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the surprising thing, with 都 dou1 later in the sentence before the verb: [連…都 lin4 … dou1](we54ye20).",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "7bjcziig",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198723"
+    },
+    {
+      "id": "v303qzp9",
+      "corpus": "hkcancor",
+      "line": "46961f47b4d550dd"
+    }
+  ]
 }

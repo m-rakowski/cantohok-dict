@@ -1,66 +1,62 @@
 {
   "id": "ejsjlter",
   "partOfSpeech": "noun",
+  "meaning": "row or line, as of written text",
   "english": [
     {
       "id": "nvoxxw6o",
-      "word": "row",
-      "meaning": "row or line, as of written text",
-      "note": "goes right after a number: 兩行字 loeng5 hong4 zi6 \"two lines of text\". For a row of seats, usually 排 paai4. Careful: read [行 haang4](zh5qbbs2), the same character means \"walk\"",
-      "exampleSentences": [
-        {
-          "id": "38aths3n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747248"
-        },
-        {
-          "id": "tc244dn0",
-          "corpus": "cantohok",
-          "line": "tc244dn0"
-        }
-      ]
+      "word": "row"
     },
     {
       "id": "ezl0lhzm",
-      "word": "line",
-      "meaning": "row or line, as of written text",
-      "register": "written",
-      "note": "goes right after a number: 兩行字 loeng5 hong4 zi6 \"two lines of text\". For a row of seats, usually 排 paai4. Careful: read [行 haang4](zh5qbbs2), the same character means \"walk\"",
-      "exampleSentences": [
-        {
-          "id": "emoaom69",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32359364"
-        },
-        {
-          "id": "hlcltefv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38970762"
-        },
-        {
-          "id": "dldiarjn",
-          "corpus": "cantohok",
-          "line": "dldiarjn"
-        },
-        {
-          "id": "1yxxftv2",
-          "corpus": "hambaanglaang",
-          "line": "00060#0008"
-        },
-        {
-          "id": "5qcig4g0",
-          "corpus": "cantohok",
-          "line": "4xo6eyc5"
-        },
-        {
-          "id": "udk07dpp",
-          "corpus": "wiktionary",
-          "line": "cf57bd8f15c6"
-        }
-      ]
+      "word": "line"
     }
   ],
   "traditional": "行",
   "jyutping": "hong4",
-  "cantonesePartOfSpeech": "measure word"
+  "register": "written",
+  "note": "goes right after a number: 兩行字 loeng5 hong4 zi6 \"two lines of text\". For a row of seats, usually 排 paai4. Careful: read [行 haang4](zh5qbbs2), the same character means \"walk\"",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "38aths3n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747248"
+    },
+    {
+      "id": "tc244dn0",
+      "corpus": "cantohok",
+      "line": "tc244dn0"
+    },
+    {
+      "id": "emoaom69",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32359364"
+    },
+    {
+      "id": "hlcltefv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38970762"
+    },
+    {
+      "id": "dldiarjn",
+      "corpus": "cantohok",
+      "line": "dldiarjn"
+    },
+    {
+      "id": "1yxxftv2",
+      "corpus": "hambaanglaang",
+      "line": "00060#0008"
+    },
+    {
+      "id": "5qcig4g0",
+      "corpus": "cantohok",
+      "line": "4xo6eyc5"
+    },
+    {
+      "id": "udk07dpp",
+      "corpus": "wiktionary",
+      "line": "cf57bd8f15c6"
+    }
+  ]
 }

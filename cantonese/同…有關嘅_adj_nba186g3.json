@@ -1,37 +1,37 @@
 {
   "id": "nba186g3",
   "partOfSpeech": "adj",
+  "meaning": "connected with something, -related",
   "english": [
     {
       "id": "e4h2653k",
-      "word": "related",
-      "meaning": "connected with something, -related",
-      "note": "the topic goes in the gap between 同 tung4 and 有關 jau5 gwaan1, and the whole phrase goes before the noun it describes",
-      "exampleSentences": [
-        {
-          "id": "ece5gvit",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973792"
-        },
-        {
-          "id": "u1fcm55d",
-          "corpus": "cantohok",
-          "line": "jwhjqvgy"
-        },
-        {
-          "id": "0j02vo83",
-          "corpus": "cantohok",
-          "line": "98c774ie"
-        },
-        {
-          "id": "ikdbdyya",
-          "corpus": "cantohok",
-          "line": "5vu627dy"
-        }
-      ]
+      "word": "related"
     }
   ],
   "traditional": "同…有關嘅",
   "jyutping": "tung4 … jau5 gwaan1 ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the topic goes in the gap between 同 tung4 and 有關 jau5 gwaan1, and the whole phrase goes before the noun it describes",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ece5gvit",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973792"
+    },
+    {
+      "id": "u1fcm55d",
+      "corpus": "cantohok",
+      "line": "jwhjqvgy"
+    },
+    {
+      "id": "0j02vo83",
+      "corpus": "cantohok",
+      "line": "98c774ie"
+    },
+    {
+      "id": "ikdbdyya",
+      "corpus": "cantohok",
+      "line": "5vu627dy"
+    }
+  ]
 }

@@ -1,48 +1,45 @@
 {
   "id": "mjrcnsgc",
   "partOfSpeech": "noun",
+  "meaning": "ratio, relative proportion",
   "english": [
     {
       "id": "g9bfo529",
-      "word": "proportion",
-      "meaning": "ratio, relative proportion",
-      "exampleSentences": [
-        {
-          "id": "io72vl7o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111191"
-        },
-        {
-          "id": "xuzmqog9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41056834"
-        },
-        {
-          "id": "rk5l71n8",
-          "corpus": "cantohok",
-          "line": "rk5l71n8"
-        },
-        {
-          "id": "jpyyj4j9",
-          "corpus": "cantohok",
-          "line": "zktc8mwj"
-        }
-      ]
+      "word": "proportion"
     },
     {
       "id": "jbqm2txg",
-      "word": "ratio",
-      "meaning": "ratio, relative proportion",
-      "exampleSentences": [
-        {
-          "id": "6is04uf3",
-          "corpus": "cantohok",
-          "line": "6is04uf3"
-        }
-      ]
+      "word": "ratio"
     }
   ],
   "traditional": "比例",
   "jyutping": "bei2 lai6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "io72vl7o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111191"
+    },
+    {
+      "id": "xuzmqog9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41056834"
+    },
+    {
+      "id": "rk5l71n8",
+      "corpus": "cantohok",
+      "line": "rk5l71n8"
+    },
+    {
+      "id": "jpyyj4j9",
+      "corpus": "cantohok",
+      "line": "zktc8mwj"
+    },
+    {
+      "id": "6is04uf3",
+      "corpus": "cantohok",
+      "line": "6is04uf3"
+    }
+  ]
 }

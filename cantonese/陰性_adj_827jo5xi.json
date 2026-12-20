@@ -1,27 +1,27 @@
 {
   "id": "827jo5xi",
   "partOfSpeech": "adj",
+  "meaning": "negative, of a test result",
   "english": [
     {
       "id": "cmh6jmxj",
-      "word": "test-negative",
-      "meaning": "negative, of a test result",
-      "note": "opposite: [陽性 joeng4 sing3](gyy9lnux) \"test-positive\"",
-      "exampleSentences": [
-        {
-          "id": "gyu2mpe8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40840711"
-        },
-        {
-          "id": "gic8jqfo",
-          "corpus": "cantohok",
-          "line": "gic8jqfo"
-        }
-      ]
+      "word": "test-negative"
     }
   ],
   "traditional": "陰性",
   "jyutping": "jam1 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [陽性 joeng4 sing3](gyy9lnux) \"test-positive\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "gyu2mpe8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40840711"
+    },
+    {
+      "id": "gic8jqfo",
+      "corpus": "cantohok",
+      "line": "gic8jqfo"
+    }
+  ]
 }

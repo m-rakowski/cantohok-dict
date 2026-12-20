@@ -1,38 +1,35 @@
 {
   "id": "o5aki042",
   "partOfSpeech": "verb",
+  "meaning": "knock down, defeat an opponent",
   "english": [
     {
       "id": "awt1u65m",
-      "word": "demolish",
-      "meaning": "knock down, defeat an opponent",
-      "exampleSentences": [
-        {
-          "id": "3sbw9owf",
-          "corpus": "cantohok",
-          "line": "3sbw9owf"
-        }
-      ]
+      "word": "demolish"
     },
     {
       "id": "1r0r3t9o",
-      "word": "beat",
-      "meaning": "knock down, defeat an opponent",
-      "exampleSentences": [
-        {
-          "id": "bg9qfupe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39479513"
-        },
-        {
-          "id": "4brywsm1",
-          "corpus": "cantohok",
-          "line": "4brywsm1"
-        }
-      ]
+      "word": "beat"
     }
   ],
   "traditional": "打低",
   "jyutping": "daa2 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3sbw9owf",
+      "corpus": "cantohok",
+      "line": "3sbw9owf"
+    },
+    {
+      "id": "bg9qfupe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39479513"
+    },
+    {
+      "id": "4brywsm1",
+      "corpus": "cantohok",
+      "line": "4brywsm1"
+    }
+  ]
 }

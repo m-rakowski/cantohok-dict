@@ -1,32 +1,32 @@
 {
   "id": "9e2jfvzz",
   "partOfSpeech": "noun",
+  "meaning": "bank or system account",
   "english": [
     {
       "id": "r725mqjh",
-      "word": "account",
-      "meaning": "bank or system account",
-      "note": "for a bank account, also [戶口 wu6 hau2](qv1h6mkp), which is very common in speech",
-      "exampleSentences": [
-        {
-          "id": "wp9fueb6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38882055"
-        },
-        {
-          "id": "wzhnc3s9",
-          "corpus": "cantohok",
-          "line": "wzhnc3s9"
-        },
-        {
-          "id": "3j0em5df",
-          "corpus": "cantohok",
-          "line": "c3nyvchb"
-        }
-      ]
+      "word": "account"
     }
   ],
   "traditional": "賬戶",
   "jyutping": "zoeng3 wu6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a bank account, also [戶口 wu6 hau2](qv1h6mkp), which is very common in speech",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wp9fueb6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38882055"
+    },
+    {
+      "id": "wzhnc3s9",
+      "corpus": "cantohok",
+      "line": "wzhnc3s9"
+    },
+    {
+      "id": "3j0em5df",
+      "corpus": "cantohok",
+      "line": "c3nyvchb"
+    }
+  ]
 }

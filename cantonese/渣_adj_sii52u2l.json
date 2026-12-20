@@ -1,38 +1,38 @@
 {
   "id": "sii52u2l",
   "partOfSpeech": "adj",
+  "meaning": "lousy, of bad quality",
   "english": [
     {
       "id": "7ykv80fl",
-      "word": "poor-quality",
-      "meaning": "lousy, of bad quality",
-      "register": "slang",
-      "note": "slang",
-      "exampleSentences": [
-        {
-          "id": "u6h1ppn6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32345214"
-        },
-        {
-          "id": "op55nrpm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041195"
-        },
-        {
-          "id": "jscfc88q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300386"
-        },
-        {
-          "id": "0b1yy9ei",
-          "corpus": "cantohok",
-          "line": "0b1yy9ei"
-        }
-      ]
+      "word": "poor-quality"
     }
   ],
   "traditional": "渣",
   "jyutping": "zaa1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "u6h1ppn6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32345214"
+    },
+    {
+      "id": "op55nrpm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041195"
+    },
+    {
+      "id": "jscfc88q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300386"
+    },
+    {
+      "id": "0b1yy9ei",
+      "corpus": "cantohok",
+      "line": "0b1yy9ei"
+    }
+  ]
 }

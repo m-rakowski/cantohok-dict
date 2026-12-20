@@ -1,51 +1,41 @@
 {
   "id": "xowtu7ph",
   "partOfSpeech": "adj",
+  "meaning": "showing contempt",
   "english": [
     {
       "id": "z9rkekuo",
-      "word": "scornful",
-      "meaning": "showing contempt",
-      "register": "written",
-      "note": "written and formal; in speech, usually [睇唔起人 tai2 m4 hei2 jan4](6uvvcg72)",
-      "exampleSentences": [
-        {
-          "id": "gpqs4jtc",
-          "corpus": "cantohok",
-          "line": "gpqs4jtc"
-        }
-      ]
+      "word": "scornful"
     },
     {
       "id": "fiy6ec4r",
-      "word": "disdainful",
-      "meaning": "showing contempt",
-      "register": "written",
-      "note": "written and formal; in speech, usually [睇唔起人 tai2 m4 hei2 jan4](6uvvcg72)",
-      "exampleSentences": [
-        {
-          "id": "4694fwvu",
-          "corpus": "cantohok",
-          "line": "4694fwvu"
-        }
-      ]
+      "word": "disdainful"
     },
     {
       "id": "cknudgx0",
-      "word": "contemptuous",
-      "meaning": "showing contempt",
-      "register": "written",
-      "note": "written and formal; in speech, usually [睇唔起人 tai2 m4 hei2 jan4](6uvvcg72)",
-      "exampleSentences": [
-        {
-          "id": "5dc71mqh",
-          "corpus": "cantohok",
-          "line": "5dc71mqh"
-        }
-      ]
+      "word": "contemptuous"
     }
   ],
   "traditional": "輕蔑",
   "jyutping": "hing1 mit6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal; in speech, usually [睇唔起人 tai2 m4 hei2 jan4](6uvvcg72)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "gpqs4jtc",
+      "corpus": "cantohok",
+      "line": "gpqs4jtc"
+    },
+    {
+      "id": "4694fwvu",
+      "corpus": "cantohok",
+      "line": "4694fwvu"
+    },
+    {
+      "id": "5dc71mqh",
+      "corpus": "cantohok",
+      "line": "5dc71mqh"
+    }
+  ]
 }

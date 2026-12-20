@@ -1,45 +1,41 @@
 {
   "id": "51n81vel",
   "partOfSpeech": "verb",
+  "meaning": "count in, include in the total",
   "english": [
     {
       "id": "tda40jem",
-      "word": "count",
-      "meaning": "count in, include in the total",
-      "note": "opposite: [唔計 m4 gai3](gxgrwj7j) \"not count, leave out\"",
-      "exampleSentences": [
-        {
-          "id": "mktd457x",
-          "corpus": "cantohok",
-          "line": "mktd457x"
-        },
-        {
-          "id": "3zhg1dw4",
-          "corpus": "cantohok",
-          "line": "id2lq5fk"
-        }
-      ]
+      "word": "count"
     },
     {
       "id": "m7u0s8e3",
-      "word": "include",
-      "meaning": "count in, include in the total",
-      "note": "opposite: [唔計 m4 gai3](gxgrwj7j) \"not count, leave out\"",
-      "exampleSentences": [
-        {
-          "id": "vv331mps",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155561"
-        },
-        {
-          "id": "x15muvp7",
-          "corpus": "cantohok",
-          "line": "x15muvp7"
-        }
-      ]
+      "word": "include"
     }
   ],
   "traditional": "計埋",
   "jyutping": "gai3 maai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "opposite: [唔計 m4 gai3](gxgrwj7j) \"not count, leave out\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mktd457x",
+      "corpus": "cantohok",
+      "line": "mktd457x"
+    },
+    {
+      "id": "3zhg1dw4",
+      "corpus": "cantohok",
+      "line": "id2lq5fk"
+    },
+    {
+      "id": "vv331mps",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155561"
+    },
+    {
+      "id": "x15muvp7",
+      "corpus": "cantohok",
+      "line": "x15muvp7"
+    }
+  ]
 }

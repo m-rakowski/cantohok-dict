@@ -1,26 +1,26 @@
 {
   "id": "yovbngde",
   "partOfSpeech": "adj",
+  "meaning": "inseparable, cannot be split apart",
   "english": [
     {
       "id": "vg6uc9ug",
-      "word": "inseparable",
-      "meaning": "inseparable, cannot be split apart",
-      "exampleSentences": [
-        {
-          "id": "5ms3wxe6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759638"
-        },
-        {
-          "id": "l9r5gvpf",
-          "corpus": "cantohok",
-          "line": "l9r5gvpf"
-        }
-      ]
+      "word": "inseparable"
     }
   ],
   "traditional": "分唔開",
   "jyutping": "fan1 m4 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5ms3wxe6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759638"
+    },
+    {
+      "id": "l9r5gvpf",
+      "corpus": "cantohok",
+      "line": "l9r5gvpf"
+    }
+  ]
 }

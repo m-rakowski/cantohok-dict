@@ -1,33 +1,33 @@
 {
   "id": "3vjpy5e6",
   "partOfSpeech": "noun",
+  "meaning": "family name, surname",
   "english": [
     {
       "id": "ezlv93n6",
-      "word": "last name",
-      "meaning": "family name, surname",
-      "register": "written",
-      "note": "written and formal; in speech, usually [姓 sing3](slgux61p)",
-      "exampleSentences": [
-        {
-          "id": "25j4i0xr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902323"
-        },
-        {
-          "id": "01w7p0u3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35519282"
-        },
-        {
-          "id": "fn1ccfhx",
-          "corpus": "cantohok",
-          "line": "fn1ccfhx"
-        }
-      ]
+      "word": "last name"
     }
   ],
   "traditional": "姓氏",
   "jyutping": "sing3 si6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal; in speech, usually [姓 sing3](slgux61p)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "25j4i0xr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902323"
+    },
+    {
+      "id": "01w7p0u3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35519282"
+    },
+    {
+      "id": "fn1ccfhx",
+      "corpus": "cantohok",
+      "line": "fn1ccfhx"
+    }
+  ]
 }

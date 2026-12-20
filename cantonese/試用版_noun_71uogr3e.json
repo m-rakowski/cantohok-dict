@@ -1,26 +1,26 @@
 {
   "id": "71uogr3e",
   "partOfSpeech": "noun",
+  "meaning": "trial version of software",
   "english": [
     {
       "id": "xcx8u5ie",
-      "word": "demo",
-      "meaning": "trial version of software",
-      "exampleSentences": [
-        {
-          "id": "6vsil04a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38877895"
-        },
-        {
-          "id": "1o1fz8ns",
-          "corpus": "cantohok",
-          "line": "1o1fz8ns"
-        }
-      ]
+      "word": "demo"
     }
   ],
   "traditional": "試用版",
   "jyutping": "si3 jung6 baan2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6vsil04a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38877895"
+    },
+    {
+      "id": "1o1fz8ns",
+      "corpus": "cantohok",
+      "line": "1o1fz8ns"
+    }
+  ]
 }

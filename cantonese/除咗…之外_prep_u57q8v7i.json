@@ -1,35 +1,31 @@
 {
   "id": "u57q8v7i",
   "partOfSpeech": "prep",
+  "meaning": "as well as, on top of",
   "english": [
     {
       "id": "ve3dgre7",
-      "word": "in addition to",
-      "meaning": "as well as, on top of",
-      "note": "goes around the thing, and the second half often has 仲 zung6 \"also\": 除咗茶之外，我仲飲咖啡 ceoi4 zo2 caa4 zi1 ngoi6, ngo5 zung6 jam2 gaa3 fe1 \"besides tea, I also drink coffee\"",
-      "exampleSentences": [
-        {
-          "id": "qil3iohz",
-          "corpus": "cantohok",
-          "line": "qil3iohz"
-        }
-      ]
+      "word": "in addition to"
     },
     {
       "id": "f5x9cjtp",
-      "word": "besides",
-      "meaning": "as well as, on top of",
-      "note": "goes around the thing, and the second half often has 仲 zung6 \"also\": 除咗茶之外，我仲飲咖啡 ceoi4 zo2 caa4 zi1 ngoi6, ngo5 zung6 jam2 gaa3 fe1 \"besides tea, I also drink coffee\"",
-      "exampleSentences": [
-        {
-          "id": "mify6ghz",
-          "corpus": "tatoeba",
-          "line": "5949248"
-        }
-      ]
+      "word": "besides"
     }
   ],
   "traditional": "除咗…之外",
   "jyutping": "ceoi4 zo2 … zi1 ngoi6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes around the thing, and the second half often has 仲 zung6 \"also\": 除咗茶之外，我仲飲咖啡 ceoi4 zo2 caa4 zi1 ngoi6, ngo5 zung6 jam2 gaa3 fe1 \"besides tea, I also drink coffee\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "qil3iohz",
+      "corpus": "cantohok",
+      "line": "qil3iohz"
+    },
+    {
+      "id": "mify6ghz",
+      "corpus": "tatoeba",
+      "line": "5949248"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "3lqzterx",
   "partOfSpeech": "prep",
+  "meaning": "only a certain amount short of; almost",
   "english": [
     {
       "id": "00x5ua4t",
-      "word": "just short of",
-      "meaning": "only a certain amount short of; almost",
-      "note": "how much is missing goes between 差 and 就, and what nearly happens goes after: 差少少就遲到 caa1 siu2 siu2 zau6 ci4 dou3 \"almost late\"",
-      "exampleSentences": [
-        {
-          "id": "0wgnlbt8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800599"
-        },
-        {
-          "id": "olb1wv6q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34223005"
-        },
-        {
-          "id": "lf1mqhi9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40919134"
-        },
-        {
-          "id": "5p7qvpc9",
-          "corpus": "cantohok",
-          "line": "5p7qvpc9"
-        },
-        {
-          "id": "tdcoxb7q",
-          "corpus": "hambaanglaang",
-          "line": "00021#0014"
-        }
-      ]
+      "word": "just short of"
     }
   ],
   "traditional": "差…就",
   "jyutping": "caa1 … zau6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "how much is missing goes between 差 and 就, and what nearly happens goes after: 差少少就遲到 caa1 siu2 siu2 zau6 ci4 dou3 \"almost late\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "0wgnlbt8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800599"
+    },
+    {
+      "id": "olb1wv6q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34223005"
+    },
+    {
+      "id": "lf1mqhi9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40919134"
+    },
+    {
+      "id": "5p7qvpc9",
+      "corpus": "cantohok",
+      "line": "5p7qvpc9"
+    },
+    {
+      "id": "tdcoxb7q",
+      "corpus": "hambaanglaang",
+      "line": "00021#0014"
+    }
+  ]
 }

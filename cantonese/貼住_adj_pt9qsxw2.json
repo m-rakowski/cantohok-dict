@@ -1,26 +1,26 @@
 {
   "id": "pt9qsxw2",
   "partOfSpeech": "adj",
+  "meaning": "right next to and touching",
   "english": [
     {
       "id": "fa4sd07l",
-      "word": "adjoining",
-      "meaning": "right next to and touching",
-      "exampleSentences": [
-        {
-          "id": "qgh74rlx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858165"
-        },
-        {
-          "id": "szk6yoc9",
-          "corpus": "cantohok",
-          "line": "szk6yoc9"
-        }
-      ]
+      "word": "adjoining"
     }
   ],
   "traditional": "貼住",
   "jyutping": "tip3 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qgh74rlx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858165"
+    },
+    {
+      "id": "szk6yoc9",
+      "corpus": "cantohok",
+      "line": "szk6yoc9"
+    }
+  ]
 }

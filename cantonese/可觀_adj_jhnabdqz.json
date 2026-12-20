@@ -1,47 +1,42 @@
 {
   "id": "jhnabdqz",
   "partOfSpeech": "adj",
+  "meaning": "considerably large (amount)",
   "english": [
     {
       "id": "yo0xortg",
-      "word": "considerable",
-      "meaning": "considerably large (amount)",
-      "register": "written",
-      "note": "written and formal, eg. for a sum of money or a profit. In speech, [唔少 m4 siu2](mmaxynpm) is simpler",
-      "exampleSentences": [
-        {
-          "id": "zgh75i8e",
-          "corpus": "cantohok",
-          "line": "uappm4ok"
-        },
-        {
-          "id": "ve6dma8r",
-          "corpus": "cantohok",
-          "line": "phewfeqo"
-        },
-        {
-          "id": "eegy6ok0",
-          "corpus": "cantohok",
-          "line": "eegy6ok0"
-        }
-      ]
+      "word": "considerable"
     },
     {
       "id": "9nalitbu",
-      "word": "sizeable",
-      "meaning": "considerably large (amount)",
-      "register": "written",
-      "note": "written and formal, eg. for a sum of money or a profit. In speech, [唔少 m4 siu2](mmaxynpm) is simpler",
-      "exampleSentences": [
-        {
-          "id": "ashapvo8",
-          "corpus": "cantohok",
-          "line": "ashapvo8"
-        }
-      ]
+      "word": "sizeable"
     }
   ],
   "traditional": "可觀",
   "jyutping": "ho2 gun1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written and formal, eg. for a sum of money or a profit. In speech, [唔少 m4 siu2](mmaxynpm) is simpler",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "zgh75i8e",
+      "corpus": "cantohok",
+      "line": "uappm4ok"
+    },
+    {
+      "id": "ve6dma8r",
+      "corpus": "cantohok",
+      "line": "phewfeqo"
+    },
+    {
+      "id": "eegy6ok0",
+      "corpus": "cantohok",
+      "line": "eegy6ok0"
+    },
+    {
+      "id": "ashapvo8",
+      "corpus": "cantohok",
+      "line": "ashapvo8"
+    }
+  ]
 }

@@ -1,65 +1,61 @@
 {
   "id": "qy7cjza3",
   "partOfSpeech": "noun",
+  "meaning": "the number 0",
   "english": [
     {
       "id": "hk592fel",
-      "word": "nought",
-      "meaning": "the number 0",
-      "note": "in scores: 二比零 ji6 bei2 ling4 \"two-nil\". Also fills a gap inside a number: 一百零五 jat1 baak3 ling4 ng5 \"a hundred and five\"",
-      "exampleSentences": [
-        {
-          "id": "33cafpfq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32524904"
-        },
-        {
-          "id": "bzgllv01",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41015508"
-        },
-        {
-          "id": "kkopceva",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40934961"
-        },
-        {
-          "id": "tuwl66tw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949668"
-        },
-        {
-          "id": "aid5fsbf",
-          "corpus": "cantohok",
-          "line": "aid5fsbf"
-        },
-        {
-          "id": "5rv44zjb",
-          "corpus": "hambaanglaang",
-          "line": "00167p#0033"
-        }
-      ]
+      "word": "nought"
     },
     {
       "id": "iya1wox6",
-      "word": "zero",
-      "meaning": "the number 0",
-      "note": "in scores: 二比零 ji6 bei2 ling4 \"two-nil\". Also fills a gap inside a number: 一百零五 jat1 baak3 ling4 ng5 \"a hundred and five\"",
-      "exampleSentences": [
-        {
-          "id": "qo81ztny",
-          "corpus": "tatoeba",
-          "line": "7986309"
-        },
-        {
-          "id": "ynbds4ku",
-          "corpus": "cantohok",
-          "line": "ynbds4ku"
-        }
-      ]
+      "word": "zero"
     }
   ],
   "traditional": "零",
   "jyutping": "ling4",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "in scores: 二比零 ji6 bei2 ling4 \"two-nil\". Also fills a gap inside a number: 一百零五 jat1 baak3 ling4 ng5 \"a hundred and five\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "33cafpfq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32524904"
+    },
+    {
+      "id": "bzgllv01",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41015508"
+    },
+    {
+      "id": "kkopceva",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40934961"
+    },
+    {
+      "id": "tuwl66tw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949668"
+    },
+    {
+      "id": "aid5fsbf",
+      "corpus": "cantohok",
+      "line": "aid5fsbf"
+    },
+    {
+      "id": "5rv44zjb",
+      "corpus": "hambaanglaang",
+      "line": "00167p#0033"
+    },
+    {
+      "id": "qo81ztny",
+      "corpus": "tatoeba",
+      "line": "7986309"
+    },
+    {
+      "id": "ynbds4ku",
+      "corpus": "cantohok",
+      "line": "ynbds4ku"
+    }
+  ]
 }

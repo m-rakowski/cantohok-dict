@@ -1,50 +1,47 @@
 {
   "id": "5yqiyvlz",
   "partOfSpeech": "noun",
+  "meaning": "shortage, not enough of something",
   "english": [
     {
       "id": "vzc41355",
-      "word": "lack",
-      "meaning": "shortage, not enough of something",
-      "register": "written",
-      "note": "rather formal. In speech, usually just say [唔夠 m4 gau3](oh7jls75) \"not enough\"",
-      "exampleSentences": [
-        {
-          "id": "bqe03m89",
-          "corpus": "cantohok",
-          "line": "t29s4xh6"
-        },
-        {
-          "id": "58f8a6yd",
-          "corpus": "cantohok",
-          "line": "gdin5llq"
-        },
-        {
-          "id": "xtlcqpmp",
-          "corpus": "cantohok",
-          "line": "xtlcqpmp"
-        },
-        {
-          "id": "hkt0ngz7",
-          "corpus": "cantohok",
-          "line": "2w1jlfa9"
-        },
-        {
-          "id": "3slhzh0y",
-          "corpus": "cantohok",
-          "line": "368ha6kt"
-        }
-      ]
+      "word": "lack"
     },
     {
       "id": "a94brlel",
-      "word": "deficiency",
-      "meaning": "shortage, not enough of something",
-      "note": "rather formal. In speech, usually just say [唔夠 m4 gau3](oh7jls75) \"not enough\"",
-      "exampleSentences": []
+      "word": "deficiency"
     }
   ],
   "traditional": "不足",
   "jyutping": "bat1 zuk1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "rather formal. In speech, usually just say [唔夠 m4 gau3](oh7jls75) \"not enough\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bqe03m89",
+      "corpus": "cantohok",
+      "line": "t29s4xh6"
+    },
+    {
+      "id": "58f8a6yd",
+      "corpus": "cantohok",
+      "line": "gdin5llq"
+    },
+    {
+      "id": "xtlcqpmp",
+      "corpus": "cantohok",
+      "line": "xtlcqpmp"
+    },
+    {
+      "id": "hkt0ngz7",
+      "corpus": "cantohok",
+      "line": "2w1jlfa9"
+    },
+    {
+      "id": "3slhzh0y",
+      "corpus": "cantohok",
+      "line": "368ha6kt"
+    }
+  ]
 }

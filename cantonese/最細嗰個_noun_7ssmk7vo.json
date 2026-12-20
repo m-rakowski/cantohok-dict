@@ -1,26 +1,26 @@
 {
   "id": "7ssmk7vo",
   "partOfSpeech": "noun",
+  "meaning": "youngest child in a family",
   "english": [
     {
       "id": "ffwtvz2x",
-      "word": "youngest child",
-      "meaning": "youngest child in a family",
-      "exampleSentences": [
-        {
-          "id": "03c53evb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38903490"
-        },
-        {
-          "id": "49wfboe2",
-          "corpus": "cantohok",
-          "line": "49wfboe2"
-        }
-      ]
+      "word": "youngest child"
     }
   ],
   "traditional": "最細嗰個",
   "jyutping": "zeoi3 sai3 go2 go3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "03c53evb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38903490"
+    },
+    {
+      "id": "49wfboe2",
+      "corpus": "cantohok",
+      "line": "49wfboe2"
+    }
+  ]
 }

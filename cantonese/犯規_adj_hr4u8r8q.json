@@ -1,31 +1,31 @@
 {
   "id": "hr4u8r8q",
   "partOfSpeech": "adj",
+  "meaning": "against the rules, as in a game",
   "english": [
     {
       "id": "npu1pq78",
-      "word": "foul",
-      "meaning": "against the rules, as in a game",
-      "exampleSentences": [
-        {
-          "id": "908u8247",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39504269"
-        },
-        {
-          "id": "v7w492o7",
-          "corpus": "cantohok",
-          "line": "v7w492o7"
-        },
-        {
-          "id": "292fdjvw",
-          "corpus": "cantohok",
-          "line": "0mdovfjk"
-        }
-      ]
+      "word": "foul"
     }
   ],
   "traditional": "犯規",
   "jyutping": "faan6 kwai1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "908u8247",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39504269"
+    },
+    {
+      "id": "v7w492o7",
+      "corpus": "cantohok",
+      "line": "v7w492o7"
+    },
+    {
+      "id": "292fdjvw",
+      "corpus": "cantohok",
+      "line": "0mdovfjk"
+    }
+  ]
 }

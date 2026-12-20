@@ -1,64 +1,61 @@
 {
   "id": "t8yj0wcb",
   "partOfSpeech": "adj",
+  "meaning": "having little light",
   "english": [
     {
       "id": "8i7ulvus",
-      "word": "dark",
-      "meaning": "having little light",
-      "note": "eg. 間房好暗 gaan1 fong2 hou2 am3 \"the room is very dark\". For a dark colour, see: [深色 sam1 sik1](bag3viaw)",
-      "exampleSentences": [
-        {
-          "id": "y8qofyw3",
-          "corpus": "tatoeba",
-          "line": "5360937"
-        },
-        {
-          "id": "p1zeqna8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283474"
-        },
-        {
-          "id": "83gmhsdm",
-          "corpus": "cantohok",
-          "line": "83gmhsdm"
-        },
-        {
-          "id": "243lm50i",
-          "corpus": "cantohok",
-          "line": "1p1c1vqj"
-        },
-        {
-          "id": "m86129uz",
-          "corpus": "cantohok",
-          "line": "os4vzvds"
-        },
-        {
-          "id": "v2uzq1x4",
-          "corpus": "tatoeba",
-          "line": "6477977"
-        },
-        {
-          "id": "fiieozq0",
-          "corpus": "cantohok",
-          "line": "3u0dvfel"
-        },
-        {
-          "id": "ashczehd",
-          "corpus": "cantohok",
-          "line": "u8n043fd"
-        }
-      ]
+      "word": "dark"
     },
     {
       "id": "7gqd3ogt",
-      "word": "dim",
-      "meaning": "having little light",
-      "note": "eg. 間房好暗 gaan1 fong2 hou2 am3 \"the room is very dark\". For a dark colour, see: [深色 sam1 sik1](bag3viaw)",
-      "exampleSentences": []
+      "word": "dim"
     }
   ],
   "traditional": "暗",
   "jyutping": "am3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 間房好暗 gaan1 fong2 hou2 am3 \"the room is very dark\". For a dark colour, see: [深色 sam1 sik1](bag3viaw)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "y8qofyw3",
+      "corpus": "tatoeba",
+      "line": "5360937"
+    },
+    {
+      "id": "p1zeqna8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283474"
+    },
+    {
+      "id": "83gmhsdm",
+      "corpus": "cantohok",
+      "line": "83gmhsdm"
+    },
+    {
+      "id": "243lm50i",
+      "corpus": "cantohok",
+      "line": "1p1c1vqj"
+    },
+    {
+      "id": "m86129uz",
+      "corpus": "cantohok",
+      "line": "os4vzvds"
+    },
+    {
+      "id": "v2uzq1x4",
+      "corpus": "tatoeba",
+      "line": "6477977"
+    },
+    {
+      "id": "fiieozq0",
+      "corpus": "cantohok",
+      "line": "3u0dvfel"
+    },
+    {
+      "id": "ashczehd",
+      "corpus": "cantohok",
+      "line": "u8n043fd"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "s1j9yvo6",
   "partOfSpeech": "adj",
+  "meaning": "with pay (leave, holidays, work)",
   "english": [
     {
       "id": "bli6nm4y",
-      "word": "paid",
-      "meaning": "with pay (leave, holidays, work)",
-      "note": "goes before the noun: 有薪假期 jau5 san1 gaa3 kei4 \"paid holiday\"",
-      "exampleSentences": [
-        {
-          "id": "ctmyufgq",
-          "corpus": "cantohok",
-          "line": "ctmyufgq"
-        },
-        {
-          "id": "tre95vgw",
-          "corpus": "cantohok",
-          "line": "lb853tf6"
-        },
-        {
-          "id": "70phy0el",
-          "corpus": "tatoeba",
-          "line": "2065171"
-        }
-      ]
+      "word": "paid"
     }
   ],
   "traditional": "有薪",
   "jyutping": "jau5 san1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun: 有薪假期 jau5 san1 gaa3 kei4 \"paid holiday\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "ctmyufgq",
+      "corpus": "cantohok",
+      "line": "ctmyufgq"
+    },
+    {
+      "id": "tre95vgw",
+      "corpus": "cantohok",
+      "line": "lb853tf6"
+    },
+    {
+      "id": "70phy0el",
+      "corpus": "tatoeba",
+      "line": "2065171"
+    }
+  ]
 }

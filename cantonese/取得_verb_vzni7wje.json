@@ -1,42 +1,37 @@
 {
   "id": "vzni7wje",
   "partOfSpeech": "verb",
+  "meaning": "to gain or attain (a result, a qualification, etc.)",
   "english": [
     {
       "id": "yd9u8hy9",
-      "word": "obtain",
-      "meaning": "to gain or attain (a result, a qualification, etc.)",
-      "register": "written",
-      "note": "written and formal; in speech, usually [攞到 lo2 dou3](q98lidkj)",
-      "exampleSentences": [
-        {
-          "id": "pxwuvzpe",
-          "corpus": "cantohok",
-          "line": "pxwuvzpe"
-        }
-      ]
+      "word": "obtain"
     },
     {
       "id": "1qqwv7l0",
-      "word": "achieve",
-      "meaning": "to gain or attain (a result, a qualification, etc.)",
-      "register": "written",
-      "note": "written and formal; in speech, usually [攞到 lo2 dou3](q98lidkj)",
-      "exampleSentences": [
-        {
-          "id": "55aghyee",
-          "corpus": "cantohok",
-          "line": "ctp40kxv"
-        },
-        {
-          "id": "aezxsp7h",
-          "corpus": "cantohok",
-          "line": "aezxsp7h"
-        }
-      ]
+      "word": "achieve"
     }
   ],
   "traditional": "取得",
   "jyutping": "ceoi2 dak1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal; in speech, usually [攞到 lo2 dou3](q98lidkj)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pxwuvzpe",
+      "corpus": "cantohok",
+      "line": "pxwuvzpe"
+    },
+    {
+      "id": "55aghyee",
+      "corpus": "cantohok",
+      "line": "ctp40kxv"
+    },
+    {
+      "id": "aezxsp7h",
+      "corpus": "cantohok",
+      "line": "aezxsp7h"
+    }
+  ]
 }

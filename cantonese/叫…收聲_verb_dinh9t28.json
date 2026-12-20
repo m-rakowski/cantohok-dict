@@ -1,32 +1,32 @@
 {
   "id": "dinh9t28",
   "partOfSpeech": "verb",
+  "meaning": "tell someone to stop talking",
   "english": [
     {
       "id": "u3tkou15",
-      "word": "hush",
-      "meaning": "tell someone to stop talking",
-      "note": "the person being hushed goes in the gap between 叫 and 收聲. Careful: 收聲 sau1 seng1 said straight to someone is blunt and rude, like \"shut up\"",
-      "exampleSentences": [
-        {
-          "id": "5kww4p5s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272291"
-        },
-        {
-          "id": "5vkzmc3d",
-          "corpus": "cantohok",
-          "line": "5vkzmc3d"
-        },
-        {
-          "id": "he4pys94",
-          "corpus": "cantohok",
-          "line": "l92f0tdz"
-        }
-      ]
+      "word": "hush"
     }
   ],
   "traditional": "叫…收聲",
   "jyutping": "giu3 … sau1 seng1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person being hushed goes in the gap between 叫 and 收聲. Careful: 收聲 sau1 seng1 said straight to someone is blunt and rude, like \"shut up\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "5kww4p5s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272291"
+    },
+    {
+      "id": "5vkzmc3d",
+      "corpus": "cantohok",
+      "line": "5vkzmc3d"
+    },
+    {
+      "id": "he4pys94",
+      "corpus": "cantohok",
+      "line": "l92f0tdz"
+    }
+  ]
 }

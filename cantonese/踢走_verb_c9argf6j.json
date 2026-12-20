@@ -1,31 +1,31 @@
 {
   "id": "c9argf6j",
   "partOfSpeech": "verb",
+  "meaning": "kick out, get rid of",
   "english": [
     {
       "id": "ukq7m8bj",
-      "word": "kick out",
-      "meaning": "kick out, get rid of",
-      "exampleSentences": [
-        {
-          "id": "xfdyyaq7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747096"
-        },
-        {
-          "id": "5noqza1a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961819"
-        },
-        {
-          "id": "580n6e0l",
-          "corpus": "cantohok",
-          "line": "580n6e0l"
-        }
-      ]
+      "word": "kick out"
     }
   ],
   "traditional": "踢走",
   "jyutping": "tek3 zau2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xfdyyaq7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747096"
+    },
+    {
+      "id": "5noqza1a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961819"
+    },
+    {
+      "id": "580n6e0l",
+      "corpus": "cantohok",
+      "line": "580n6e0l"
+    }
+  ]
 }

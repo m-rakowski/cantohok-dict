@@ -1,26 +1,26 @@
 {
   "id": "ri1x94gi",
   "partOfSpeech": "adj",
+  "meaning": "currently existing",
   "english": [
     {
       "id": "f3m1rg65",
-      "word": "existing",
-      "meaning": "currently existing",
-      "exampleSentences": [
-        {
-          "id": "r87kgnwi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896330"
-        },
-        {
-          "id": "zuezggpf",
-          "corpus": "cantohok",
-          "line": "zuezggpf"
-        }
-      ]
+      "word": "existing"
     }
   ],
   "traditional": "而家有嘅",
   "jyutping": "ji4 gaa1 jau5 ge3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "r87kgnwi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896330"
+    },
+    {
+      "id": "zuezggpf",
+      "corpus": "cantohok",
+      "line": "zuezggpf"
+    }
+  ]
 }

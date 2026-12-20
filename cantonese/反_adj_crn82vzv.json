@@ -1,37 +1,37 @@
 {
   "id": "crn82vzv",
   "partOfSpeech": "adj",
+  "meaning": "turned the wrong way up",
   "english": [
     {
       "id": "61dpc9jy",
-      "word": "upside down",
-      "meaning": "turned the wrong way up",
-      "note": "also used for \"inside out\"",
-      "exampleSentences": [
-        {
-          "id": "vk1x0vbg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957236"
-        },
-        {
-          "id": "ctclnynz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955257"
-        },
-        {
-          "id": "de52h8i4",
-          "corpus": "cantohok",
-          "line": "de52h8i4"
-        },
-        {
-          "id": "m8w7no2w",
-          "corpus": "cantohok",
-          "line": "re4bnbex"
-        }
-      ]
+      "word": "upside down"
     }
   ],
   "traditional": "反",
   "jyutping": "faan2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also used for \"inside out\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vk1x0vbg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957236"
+    },
+    {
+      "id": "ctclnynz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955257"
+    },
+    {
+      "id": "de52h8i4",
+      "corpus": "cantohok",
+      "line": "de52h8i4"
+    },
+    {
+      "id": "m8w7no2w",
+      "corpus": "cantohok",
+      "line": "re4bnbex"
+    }
+  ]
 }

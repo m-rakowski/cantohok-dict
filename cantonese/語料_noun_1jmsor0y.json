@@ -1,32 +1,32 @@
 {
   "id": "1jmsor0y",
   "partOfSpeech": "noun",
+  "meaning": "corpus, collected language data",
   "english": [
     {
       "id": "2lnk3r5a",
-      "word": "corpus",
-      "meaning": "corpus, collected language data",
-      "note": "the language material itself. A corpus as an organised database is [語料庫 jyu5 liu2 fu3](vjxann08)",
-      "exampleSentences": [
-        {
-          "id": "h52yyj0i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041369"
-        },
-        {
-          "id": "d6pwc57e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40749936"
-        },
-        {
-          "id": "ta0ywbzm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067305"
-        }
-      ]
+      "word": "corpus"
     }
   ],
   "traditional": "語料",
   "jyutping": "jyu5 liu2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the language material itself. A corpus as an organised database is [語料庫 jyu5 liu2 fu3](vjxann08)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h52yyj0i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041369"
+    },
+    {
+      "id": "d6pwc57e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40749936"
+    },
+    {
+      "id": "ta0ywbzm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067305"
+    }
+  ]
 }

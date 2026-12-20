@@ -1,81 +1,77 @@
 {
   "id": "j1ioxma9",
   "partOfSpeech": "phrase",
+  "meaning": "to ask if someone possesses something",
   "english": [
     {
       "id": "xgx7lbro",
-      "word": "do you have",
-      "meaning": "to ask if someone possesses something",
-      "note": "a yes/no question, answer [有 jau5](a61h4vss) \"yes\" or [冇 mou5](hc7ulrgf) \"no\". also \"did you…?\": 你有冇食飯 nei5 jau5 mou5 sik6 faan6 \"did you eat?\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "8viszx35",
-          "corpus": "tatoeba",
-          "line": "1780719"
-        },
-        {
-          "id": "4a3ul0d1",
-          "corpus": "tatoeba",
-          "line": "1393429"
-        },
-        {
-          "id": "32hhlvo1",
-          "corpus": "tatoeba",
-          "line": "542567"
-        },
-        {
-          "id": "n8yk314t",
-          "corpus": "tatoeba",
-          "line": "423911"
-        },
-        {
-          "id": "xxdnfvvb",
-          "corpus": "tatoeba",
-          "line": "1016746"
-        },
-        {
-          "id": "xue4ow2y",
-          "corpus": "cantohok",
-          "line": "xue4ow2y"
-        },
-        {
-          "id": "u7bi6th6",
-          "corpus": "wiktionary",
-          "line": "2a1d559f7ed8"
-        }
-      ]
+      "word": "do you have"
     },
     {
       "id": "0w57uxt4",
-      "word": "is there",
-      "meaning": "to ask if someone possesses something",
-      "note": "a yes/no question, answer [有 jau5](a61h4vss) \"yes\" or [冇 mou5](hc7ulrgf) \"no\". also \"did you…?\": 你有冇食飯 nei5 jau5 mou5 sik6 faan6 \"did you eat?\"",
-      "exampleSentences": [
-        {
-          "id": "p4t69wcc",
-          "corpus": "tatoeba",
-          "line": "1343279"
-        },
-        {
-          "id": "iqgimfig",
-          "corpus": "tatoeba",
-          "line": "569720"
-        },
-        {
-          "id": "0bizn3jo",
-          "corpus": "tatoeba",
-          "line": "5949237"
-        },
-        {
-          "id": "rq42epmz",
-          "corpus": "cantohok",
-          "line": "rq42epmz"
-        }
-      ]
+      "word": "is there"
     }
   ],
   "traditional": "有冇",
   "jyutping": "jau5 mou5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "a yes/no question, answer [有 jau5](a61h4vss) \"yes\" or [冇 mou5](hc7ulrgf) \"no\". also \"did you…?\": 你有冇食飯 nei5 jau5 mou5 sik6 faan6 \"did you eat?\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "8viszx35",
+      "corpus": "tatoeba",
+      "line": "1780719"
+    },
+    {
+      "id": "4a3ul0d1",
+      "corpus": "tatoeba",
+      "line": "1393429"
+    },
+    {
+      "id": "32hhlvo1",
+      "corpus": "tatoeba",
+      "line": "542567"
+    },
+    {
+      "id": "n8yk314t",
+      "corpus": "tatoeba",
+      "line": "423911"
+    },
+    {
+      "id": "xxdnfvvb",
+      "corpus": "tatoeba",
+      "line": "1016746"
+    },
+    {
+      "id": "xue4ow2y",
+      "corpus": "cantohok",
+      "line": "xue4ow2y"
+    },
+    {
+      "id": "u7bi6th6",
+      "corpus": "wiktionary",
+      "line": "2a1d559f7ed8"
+    },
+    {
+      "id": "p4t69wcc",
+      "corpus": "tatoeba",
+      "line": "1343279"
+    },
+    {
+      "id": "iqgimfig",
+      "corpus": "tatoeba",
+      "line": "569720"
+    },
+    {
+      "id": "0bizn3jo",
+      "corpus": "tatoeba",
+      "line": "5949237"
+    },
+    {
+      "id": "rq42epmz",
+      "corpus": "cantohok",
+      "line": "rq42epmz"
+    }
+  ]
 }

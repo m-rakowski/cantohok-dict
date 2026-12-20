@@ -1,57 +1,55 @@
 {
   "id": "hdhp77wl",
   "partOfSpeech": "noun",
+  "meaning": "the supplying of goods or services",
   "english": [
     {
       "id": "36cp8cr9",
-      "word": "provision",
-      "meaning": "the supplying of goods or services",
-      "exampleSentences": [
-        {
-          "id": "sldgaedm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206239"
-        },
-        {
-          "id": "1mj5dqfc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896275"
-        },
-        {
-          "id": "jsixiuby",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041694"
-        },
-        {
-          "id": "21al2dzd",
-          "corpus": "cantohok",
-          "line": "jmf2txem"
-        },
-        {
-          "id": "jm5s641f",
-          "corpus": "cantohok",
-          "line": "h6ljoli1"
-        },
-        {
-          "id": "q5g1vc1b",
-          "corpus": "cantohok",
-          "line": "0q9lkvna"
-        },
-        {
-          "id": "ssw81v00",
-          "corpus": "cantohok",
-          "line": "ssw81v00"
-        }
-      ]
+      "word": "provision"
     },
     {
       "id": "zi1ykj32",
-      "word": "supply",
-      "meaning": "the supplying of goods or services",
-      "exampleSentences": []
+      "word": "supply"
     }
   ],
   "traditional": "供應",
   "jyutping": "gung1 jing3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "sldgaedm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206239"
+    },
+    {
+      "id": "1mj5dqfc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896275"
+    },
+    {
+      "id": "jsixiuby",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041694"
+    },
+    {
+      "id": "21al2dzd",
+      "corpus": "cantohok",
+      "line": "jmf2txem"
+    },
+    {
+      "id": "jm5s641f",
+      "corpus": "cantohok",
+      "line": "h6ljoli1"
+    },
+    {
+      "id": "q5g1vc1b",
+      "corpus": "cantohok",
+      "line": "0q9lkvna"
+    },
+    {
+      "id": "ssw81v00",
+      "corpus": "cantohok",
+      "line": "ssw81v00"
+    }
+  ]
 }

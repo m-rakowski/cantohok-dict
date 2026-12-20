@@ -1,65 +1,61 @@
 {
   "id": "xw9e1s3o",
   "partOfSpeech": "adj",
+  "meaning": "enough",
   "english": [
     {
       "id": "9sac1vko",
-      "word": "sufficient",
-      "meaning": "enough",
-      "note": "夠喇 gau3 laa3 \"that's enough\"; opposite: [唔夠 m4 gau3](oh7jls75). Careful: it goes before an adjective, \"big enough\" is 夠大 gau3 daai6",
-      "exampleSentences": [
-        {
-          "id": "s4j4j5ee",
-          "corpus": "tatoeba",
-          "line": "7988152"
-        },
-        {
-          "id": "js8p1jzk",
-          "corpus": "hambaanglaang",
-          "line": "00204#0030"
-        },
-        {
-          "id": "oj2d5ij6",
-          "corpus": "cantohok",
-          "line": "oj2d5ij6"
-        },
-        {
-          "id": "ipr0s2ez",
-          "corpus": "cantohok",
-          "line": "v30303e7"
-        },
-        {
-          "id": "nvnatvqk",
-          "corpus": "cantohok",
-          "line": "u1hderdc"
-        },
-        {
-          "id": "8hvmf8yl",
-          "corpus": "cantohok",
-          "line": "brrqwud5"
-        }
-      ]
+      "word": "sufficient"
     },
     {
       "id": "7ur7wmpk",
-      "word": "adequate",
-      "meaning": "enough",
-      "note": "夠喇 gau3 laa3 \"that's enough\"; opposite: [唔夠 m4 gau3](oh7jls75). Careful: it goes before an adjective, \"big enough\" is 夠大 gau3 daai6",
-      "exampleSentences": [
-        {
-          "id": "nph8opeb",
-          "corpus": "hambaanglaang",
-          "line": "00062#0013"
-        },
-        {
-          "id": "rznr8unv",
-          "corpus": "cantohok",
-          "line": "rznr8unv"
-        }
-      ]
+      "word": "adequate"
     }
   ],
   "traditional": "夠",
   "jyutping": "gau3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "夠喇 gau3 laa3 \"that's enough\"; opposite: [唔夠 m4 gau3](oh7jls75). Careful: it goes before an adjective, \"big enough\" is 夠大 gau3 daai6",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "s4j4j5ee",
+      "corpus": "tatoeba",
+      "line": "7988152"
+    },
+    {
+      "id": "js8p1jzk",
+      "corpus": "hambaanglaang",
+      "line": "00204#0030"
+    },
+    {
+      "id": "oj2d5ij6",
+      "corpus": "cantohok",
+      "line": "oj2d5ij6"
+    },
+    {
+      "id": "ipr0s2ez",
+      "corpus": "cantohok",
+      "line": "v30303e7"
+    },
+    {
+      "id": "nvnatvqk",
+      "corpus": "cantohok",
+      "line": "u1hderdc"
+    },
+    {
+      "id": "8hvmf8yl",
+      "corpus": "cantohok",
+      "line": "brrqwud5"
+    },
+    {
+      "id": "nph8opeb",
+      "corpus": "hambaanglaang",
+      "line": "00062#0013"
+    },
+    {
+      "id": "rznr8unv",
+      "corpus": "cantohok",
+      "line": "rznr8unv"
+    }
+  ]
 }

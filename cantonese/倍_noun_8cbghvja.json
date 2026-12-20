@@ -1,47 +1,47 @@
 {
   "id": "8cbghvja",
   "partOfSpeech": "noun",
+  "meaning": "-fold, times as much",
   "english": [
     {
       "id": "01txbpwt",
-      "word": "times",
-      "meaning": "-fold, times as much",
-      "note": "goes after the number: 兩倍 loeng5 pui5 \"double\". Careful: \"times\" meaning occasions is [次 ci3](4mlq60o8), so \"three times\" as in \"I went three times\" doesn't use 倍",
-      "exampleSentences": [
-        {
-          "id": "pzfbozp0",
-          "corpus": "tatoeba",
-          "line": "4826770"
-        },
-        {
-          "id": "66ulms0q",
-          "corpus": "tatoeba",
-          "line": "750860"
-        },
-        {
-          "id": "totg0fe7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058051"
-        },
-        {
-          "id": "vhbv5slj",
-          "corpus": "tatoeba",
-          "line": "532217"
-        },
-        {
-          "id": "bf54p91k",
-          "corpus": "tatoeba",
-          "line": "5355304"
-        },
-        {
-          "id": "0d2naqrc",
-          "corpus": "tatoeba",
-          "line": "7996165"
-        }
-      ]
+      "word": "times"
     }
   ],
   "traditional": "倍",
   "jyutping": "pui5",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes after the number: 兩倍 loeng5 pui5 \"double\". Careful: \"times\" meaning occasions is [次 ci3](4mlq60o8), so \"three times\" as in \"I went three times\" doesn't use 倍",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "pzfbozp0",
+      "corpus": "tatoeba",
+      "line": "4826770"
+    },
+    {
+      "id": "66ulms0q",
+      "corpus": "tatoeba",
+      "line": "750860"
+    },
+    {
+      "id": "totg0fe7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058051"
+    },
+    {
+      "id": "vhbv5slj",
+      "corpus": "tatoeba",
+      "line": "532217"
+    },
+    {
+      "id": "bf54p91k",
+      "corpus": "tatoeba",
+      "line": "5355304"
+    },
+    {
+      "id": "0d2naqrc",
+      "corpus": "tatoeba",
+      "line": "7996165"
+    }
+  ]
 }

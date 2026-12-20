@@ -1,22 +1,22 @@
 {
   "id": "6khlcojq",
   "partOfSpeech": "phrase",
+  "meaning": "whatever you do (don't), in a strong warning",
   "english": [
     {
       "id": "clzdq1rc",
-      "word": "whatever you do",
-      "meaning": "whatever you do (don't), in a strong warning",
-      "note": "goes before [唔好 m4 hou2](ubflmzcn) \"don't\" to stress the warning",
-      "exampleSentences": [
-        {
-          "id": "wiyd623n",
-          "corpus": "hkcancor",
-          "line": "7bda57da93f59fab"
-        }
-      ]
+      "word": "whatever you do"
     }
   ],
   "traditional": "千其",
   "jyutping": "cin1 kei4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before [唔好 m4 hou2](ubflmzcn) \"don't\" to stress the warning",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "wiyd623n",
+      "corpus": "hkcancor",
+      "line": "7bda57da93f59fab"
+    }
+  ]
 }

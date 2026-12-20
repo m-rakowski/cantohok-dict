@@ -1,26 +1,26 @@
 {
   "id": "j7bevc3m",
   "partOfSpeech": "noun",
+  "meaning": "required standard or technical specs",
   "english": [
     {
       "id": "r415wtgk",
-      "word": "specification",
-      "meaning": "required standard or technical specs",
-      "exampleSentences": [
-        {
-          "id": "rduayizv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205146"
-        },
-        {
-          "id": "5us459mp",
-          "corpus": "cantohok",
-          "line": "5us459mp"
-        }
-      ]
+      "word": "specification"
     }
   ],
   "traditional": "規格",
   "jyutping": "kwai1 gaak3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rduayizv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205146"
+    },
+    {
+      "id": "5us459mp",
+      "corpus": "cantohok",
+      "line": "5us459mp"
+    }
+  ]
 }

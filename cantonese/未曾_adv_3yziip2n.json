@@ -1,32 +1,32 @@
 {
   "id": "3yziip2n",
   "partOfSpeech": "adv",
+  "meaning": "not yet, never before",
   "english": [
     {
       "id": "z0qksylq",
-      "word": "not yet",
-      "meaning": "not yet, never before",
-      "note": "goes before the verb, often with 過 after the verb: 未曾聽過 mei6 cang4 teng1 gwo3 \"have never heard\". For a plain \"not yet\", see [未 mei6](bp8wl3to)",
-      "exampleSentences": [
-        {
-          "id": "rorvdr2a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39141010"
-        },
-        {
-          "id": "324qp2r4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145298"
-        },
-        {
-          "id": "fd8urgsz",
-          "corpus": "tatoeba",
-          "line": "12276047"
-        }
-      ]
+      "word": "not yet"
     }
   ],
   "traditional": "未曾",
   "jyutping": "mei6 cang4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, often with 過 after the verb: 未曾聽過 mei6 cang4 teng1 gwo3 \"have never heard\". For a plain \"not yet\", see [未 mei6](bp8wl3to)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "rorvdr2a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39141010"
+    },
+    {
+      "id": "324qp2r4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145298"
+    },
+    {
+      "id": "fd8urgsz",
+      "corpus": "tatoeba",
+      "line": "12276047"
+    }
+  ]
 }

@@ -1,40 +1,36 @@
 {
   "id": "va2rjwee",
   "partOfSpeech": "verb",
+  "meaning": "feel or experience for yourself (an emotion, an atmosphere)",
   "english": [
     {
       "id": "8vew55x8",
-      "word": "experience",
-      "meaning": "feel or experience for yourself (an emotion, an atmosphere)",
-      "note": "Careful: for \"I feel\" meaning \"I think\", use [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "9cbb62fn",
-          "corpus": "cantohok",
-          "line": "9cbb62fn"
-        },
-        {
-          "id": "oguia5sv",
-          "corpus": "cantohok",
-          "line": "opa8e8iu"
-        }
-      ]
+      "word": "experience"
     },
     {
       "id": "djdnexlj",
-      "word": "feel",
-      "meaning": "feel or experience for yourself (an emotion, an atmosphere)",
-      "note": "Careful: for \"I feel\" meaning \"I think\", use [覺得 gok3 dak1](vomtrmqa)",
-      "exampleSentences": [
-        {
-          "id": "8dxhsvuo",
-          "corpus": "cantohok",
-          "line": "8dxhsvuo"
-        }
-      ]
+      "word": "feel"
     }
   ],
   "traditional": "感受",
   "jyutping": "gam2 sau6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for \"I feel\" meaning \"I think\", use [覺得 gok3 dak1](vomtrmqa)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9cbb62fn",
+      "corpus": "cantohok",
+      "line": "9cbb62fn"
+    },
+    {
+      "id": "oguia5sv",
+      "corpus": "cantohok",
+      "line": "opa8e8iu"
+    },
+    {
+      "id": "8dxhsvuo",
+      "corpus": "cantohok",
+      "line": "8dxhsvuo"
+    }
+  ]
 }

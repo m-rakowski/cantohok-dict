@@ -1,40 +1,36 @@
 {
   "id": "ur6nzvko",
   "partOfSpeech": "noun",
+  "meaning": "bathtub",
   "english": [
     {
       "id": "1l2v3w4c",
-      "word": "bath",
-      "meaning": "bathtub",
-      "note": "counted with [個 go3](me4zcwcy). Eg. Asking about a hotel room: 間房有冇浴缸㗎 gaan1 fong2 jau5 mou5 juk6 gong1 gaa3 \"does the room have a bath?\"",
-      "exampleSentences": [
-        {
-          "id": "zolfjvpj",
-          "corpus": "tatoeba",
-          "line": "415734"
-        },
-        {
-          "id": "isppon1c",
-          "corpus": "cantohok",
-          "line": "4elbd9es"
-        }
-      ]
+      "word": "bath"
     },
     {
       "id": "7o2ya7s2",
-      "word": "tub",
-      "meaning": "bathtub",
-      "note": "counted with [個 go3](me4zcwcy). Eg. Asking about a hotel room: 間房有冇浴缸㗎 gaan1 fong2 jau5 mou5 juk6 gong1 gaa3 \"does the room have a bath?\"",
-      "exampleSentences": [
-        {
-          "id": "dcj01qy9",
-          "corpus": "cantohok",
-          "line": "dcj01qy9"
-        }
-      ]
+      "word": "tub"
     }
   ],
   "traditional": "浴缸",
   "jyutping": "juk6 gong1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Eg. Asking about a hotel room: 間房有冇浴缸㗎 gaan1 fong2 jau5 mou5 juk6 gong1 gaa3 \"does the room have a bath?\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zolfjvpj",
+      "corpus": "tatoeba",
+      "line": "415734"
+    },
+    {
+      "id": "isppon1c",
+      "corpus": "cantohok",
+      "line": "4elbd9es"
+    },
+    {
+      "id": "dcj01qy9",
+      "corpus": "cantohok",
+      "line": "dcj01qy9"
+    }
+  ]
 }

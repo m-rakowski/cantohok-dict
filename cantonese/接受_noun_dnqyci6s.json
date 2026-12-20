@@ -1,26 +1,26 @@
 {
   "id": "dnqyci6s",
   "partOfSpeech": "noun",
+  "meaning": "the act of accepting",
   "english": [
     {
       "id": "1zkvo4uw",
-      "word": "acceptance",
-      "meaning": "the act of accepting",
-      "exampleSentences": [
-        {
-          "id": "7urt51y5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067297"
-        },
-        {
-          "id": "ngb8stml",
-          "corpus": "cantohok",
-          "line": "ngb8stml"
-        }
-      ]
+      "word": "acceptance"
     }
   ],
   "traditional": "接受",
   "jyutping": "zip3 sau6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "7urt51y5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067297"
+    },
+    {
+      "id": "ngb8stml",
+      "corpus": "cantohok",
+      "line": "ngb8stml"
+    }
+  ]
 }

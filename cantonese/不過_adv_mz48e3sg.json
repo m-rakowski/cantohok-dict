@@ -1,89 +1,79 @@
 {
   "id": "mz48e3sg",
   "partOfSpeech": "adv",
+  "meaning": "however, but still",
   "english": [
     {
       "id": "dktqtl1h",
-      "word": "however",
-      "meaning": "however, but still",
-      "note": "goes at the start of the contrasting part. Careful: even where English puts \"though\" at the end, 不過 still comes first. Close in meaning to 但係 daan6 hai6",
-      "exampleSentences": [
-        {
-          "id": "xjahiiek",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765793"
-        },
-        {
-          "id": "epoendpl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39125374"
-        },
-        {
-          "id": "y0kl3yf2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32365893"
-        },
-        {
-          "id": "xakizsfy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37066759"
-        },
-        {
-          "id": "9pu48yjz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300823"
-        },
-        {
-          "id": "gumtbb0f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206850"
-        },
-        {
-          "id": "xyrwy8q2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357574"
-        },
-        {
-          "id": "snyvwn0j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219682"
-        },
-        {
-          "id": "clrmdisx",
-          "corpus": "cantohok",
-          "line": "clrmdisx"
-        }
-      ]
+      "word": "however"
     },
     {
       "id": "xycq7wmk",
-      "word": "though",
-      "meaning": "however, but still",
-      "note": "goes at the start of the contrasting part. Careful: even where English puts \"though\" at the end, 不過 still comes first. Close in meaning to 但係 daan6 hai6",
-      "exampleSentences": [
-        {
-          "id": "ur62rlye",
-          "corpus": "cantohok",
-          "line": "ur62rlye"
-        }
-      ]
+      "word": "though"
     },
     {
       "id": "b3c47n5t",
-      "word": "nevertheless",
-      "meaning": "however, but still",
-      "note": "goes at the start of the contrasting part. Careful: even where English puts \"though\" at the end, 不過 still comes first. Close in meaning to 但係 daan6 hai6",
-      "exampleSentences": []
+      "word": "nevertheless"
     },
     {
       "id": "eywhd7b7",
-      "word": "nonetheless",
-      "meaning": "however, but still",
-      "note": "goes at the start of the contrasting part. Careful: even where English puts \"though\" at the end, 不過 still comes first. Close in meaning to 但係 daan6 hai6",
-      "exampleSentences": []
+      "word": "nonetheless"
     }
   ],
   "traditional": "不過",
   "jyutping": "bat1 gwo3",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes at the start of the contrasting part. Careful: even where English puts \"though\" at the end, 不過 still comes first. Close in meaning to 但係 daan6 hai6",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "xjahiiek",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765793"
+    },
+    {
+      "id": "epoendpl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39125374"
+    },
+    {
+      "id": "y0kl3yf2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32365893"
+    },
+    {
+      "id": "xakizsfy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37066759"
+    },
+    {
+      "id": "9pu48yjz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300823"
+    },
+    {
+      "id": "gumtbb0f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206850"
+    },
+    {
+      "id": "xyrwy8q2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357574"
+    },
+    {
+      "id": "snyvwn0j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219682"
+    },
+    {
+      "id": "clrmdisx",
+      "corpus": "cantohok",
+      "line": "clrmdisx"
+    },
+    {
+      "id": "ur62rlye",
+      "corpus": "cantohok",
+      "line": "ur62rlye"
+    }
+  ]
 }

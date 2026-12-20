@@ -1,47 +1,47 @@
 {
   "id": "yjdv68nf",
   "partOfSpeech": "phrase",
+  "meaning": "not only, more than",
   "english": [
     {
       "id": "8vqw5dtl",
-      "word": "not just",
-      "meaning": "not only, more than",
-      "note": "often paired with 都 dou1 \"also\": 唔止佢，我都去 m4 zi2 keoi5, ngo5 dou1 heoi3 \"not just him, I'm going too\". Before a number it means \"more than\": 唔止三個 m4 zi2 saam1 go3 \"more than three\"",
-      "exampleSentences": [
-        {
-          "id": "00qljyd2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960064"
-        },
-        {
-          "id": "nwh2blec",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40661786"
-        },
-        {
-          "id": "dhikxyhj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205950"
-        },
-        {
-          "id": "zyzj6yk5",
-          "corpus": "cantohok",
-          "line": "jlpskozl"
-        },
-        {
-          "id": "cqf97kiv",
-          "corpus": "tatoeba",
-          "line": "5221236"
-        },
-        {
-          "id": "7w73tgpe",
-          "corpus": "hambaanglaang",
-          "line": "00237#0042"
-        }
-      ]
+      "word": "not just"
     }
   ],
   "traditional": "唔止",
   "jyutping": "m4 zi2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "often paired with 都 dou1 \"also\": 唔止佢，我都去 m4 zi2 keoi5, ngo5 dou1 heoi3 \"not just him, I'm going too\". Before a number it means \"more than\": 唔止三個 m4 zi2 saam1 go3 \"more than three\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "00qljyd2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960064"
+    },
+    {
+      "id": "nwh2blec",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40661786"
+    },
+    {
+      "id": "dhikxyhj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205950"
+    },
+    {
+      "id": "zyzj6yk5",
+      "corpus": "cantohok",
+      "line": "jlpskozl"
+    },
+    {
+      "id": "cqf97kiv",
+      "corpus": "tatoeba",
+      "line": "5221236"
+    },
+    {
+      "id": "7w73tgpe",
+      "corpus": "hambaanglaang",
+      "line": "00237#0042"
+    }
+  ]
 }

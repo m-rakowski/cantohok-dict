@@ -1,32 +1,32 @@
 {
   "id": "ksic2bvg",
   "partOfSpeech": "verb",
+  "meaning": "lend something to someone",
   "english": [
     {
       "id": "ca56c7ob",
-      "word": "lend",
-      "meaning": "lend something to someone",
-      "note": "Careful: [借 ze3](5jyxv3f5) alone can be \"borrow\"; 借畀 makes it \"lend\", with the person right after: 我借畀你 ngo5 ze3 bei2 nei5 \"I'll lend it to you\". The thing can go in the middle: 借隻碟畀我 ze3 zek3 dip2 bei2 ngo5 \"lend me the CD\"",
-      "exampleSentences": [
-        {
-          "id": "aorc4jne",
-          "corpus": "cantohok",
-          "line": "aorc4jne"
-        },
-        {
-          "id": "p365tyy4",
-          "corpus": "cantohok",
-          "line": "xboc3iix"
-        },
-        {
-          "id": "s7ds2cxg",
-          "corpus": "tatoeba",
-          "line": "12133509"
-        }
-      ]
+      "word": "lend"
     }
   ],
   "traditional": "借畀",
   "jyutping": "ze3 bei2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: [借 ze3](5jyxv3f5) alone can be \"borrow\"; 借畀 makes it \"lend\", with the person right after: 我借畀你 ngo5 ze3 bei2 nei5 \"I'll lend it to you\". The thing can go in the middle: 借隻碟畀我 ze3 zek3 dip2 bei2 ngo5 \"lend me the CD\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "aorc4jne",
+      "corpus": "cantohok",
+      "line": "aorc4jne"
+    },
+    {
+      "id": "p365tyy4",
+      "corpus": "cantohok",
+      "line": "xboc3iix"
+    },
+    {
+      "id": "s7ds2cxg",
+      "corpus": "tatoeba",
+      "line": "12133509"
+    }
+  ]
 }

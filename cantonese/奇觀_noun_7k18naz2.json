@@ -1,34 +1,31 @@
 {
   "id": "7k18naz2",
   "partOfSpeech": "noun",
+  "meaning": "amazing sight, a wonder",
   "english": [
     {
       "id": "4usnx1wa",
-      "word": "wonder",
-      "meaning": "amazing sight, a wonder",
-      "exampleSentences": [
-        {
-          "id": "37ukqqa2",
-          "corpus": "cantohok",
-          "line": "37ukqqa2"
-        }
-      ]
+      "word": "wonder"
     },
     {
       "id": "dnfcvo5m",
-      "word": "spectacle",
-      "meaning": "amazing sight, a wonder",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "bhchnzzs",
-          "corpus": "cantohok",
-          "line": "bhchnzzs"
-        }
-      ]
+      "word": "spectacle"
     }
   ],
   "traditional": "奇觀",
   "jyutping": "kei4 gun1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "37ukqqa2",
+      "corpus": "cantohok",
+      "line": "37ukqqa2"
+    },
+    {
+      "id": "bhchnzzs",
+      "corpus": "cantohok",
+      "line": "bhchnzzs"
+    }
+  ]
 }

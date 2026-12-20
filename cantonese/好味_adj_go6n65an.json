@@ -1,65 +1,61 @@
 {
   "id": "go6n65an",
   "partOfSpeech": "adj",
+  "meaning": "tasty (food or drink)",
   "english": [
     {
       "id": "djxhmn3u",
-      "word": "delicious",
-      "meaning": "tasty (food or drink)",
-      "note": "eg. at the table or trying a snack: 好好味 hou2 hou2 mei6 \"really tasty\". Also [好食 hou2 sik6](m86gibyu), for things you eat",
-      "exampleSentences": [
-        {
-          "id": "l0cbgul8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32159613"
-        },
-        {
-          "id": "thw57cec",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800688"
-        },
-        {
-          "id": "8sofb1qg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931562"
-        },
-        {
-          "id": "k744qqcy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40880513"
-        },
-        {
-          "id": "0pawi5ar",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925025"
-        },
-        {
-          "id": "po5j4pg5",
-          "corpus": "cantohok",
-          "line": "po5j4pg5"
-        }
-      ]
+      "word": "delicious"
     },
     {
       "id": "ajyvfq19",
-      "word": "yummy",
-      "meaning": "tasty (food or drink)",
-      "note": "eg. at the table or trying a snack: 好好味 hou2 hou2 mei6 \"really tasty\". Also [好食 hou2 sik6](m86gibyu), for things you eat",
-      "exampleSentences": [
-        {
-          "id": "he7fya72",
-          "corpus": "tatoeba",
-          "line": "659603"
-        },
-        {
-          "id": "vl9s0fyy",
-          "corpus": "cantohok",
-          "line": "vl9s0fyy"
-        }
-      ]
+      "word": "yummy"
     }
   ],
   "traditional": "好味",
   "jyutping": "hou2 mei6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. at the table or trying a snack: 好好味 hou2 hou2 mei6 \"really tasty\". Also [好食 hou2 sik6](m86gibyu), for things you eat",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "l0cbgul8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32159613"
+    },
+    {
+      "id": "thw57cec",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800688"
+    },
+    {
+      "id": "8sofb1qg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931562"
+    },
+    {
+      "id": "k744qqcy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40880513"
+    },
+    {
+      "id": "0pawi5ar",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925025"
+    },
+    {
+      "id": "po5j4pg5",
+      "corpus": "cantohok",
+      "line": "po5j4pg5"
+    },
+    {
+      "id": "he7fya72",
+      "corpus": "tatoeba",
+      "line": "659603"
+    },
+    {
+      "id": "vl9s0fyy",
+      "corpus": "cantohok",
+      "line": "vl9s0fyy"
+    }
+  ]
 }

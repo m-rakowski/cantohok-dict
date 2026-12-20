@@ -1,32 +1,32 @@
 {
   "id": "l9b5uwj1",
   "partOfSpeech": "noun",
+  "meaning": "how big or small something is",
   "english": [
     {
       "id": "qtpv5t9l",
-      "word": "size",
-      "meaning": "how big or small something is",
-      "note": "built from [大 daai6](wcoqgg0p) \"big\" and [細 sai3](0hzmlx7h) \"small\". For a clothes or shoe size, say 碼 maa5",
-      "exampleSentences": [
-        {
-          "id": "s6zvfk2r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32359298"
-        },
-        {
-          "id": "6ls9s4jr",
-          "corpus": "cantohok",
-          "line": "6ls9s4jr"
-        },
-        {
-          "id": "v9tmg0o2",
-          "corpus": "cantohok",
-          "line": "5zw2yt01"
-        }
-      ]
+      "word": "size"
     }
   ],
   "traditional": "大細",
   "jyutping": "daai6 sai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "built from [大 daai6](wcoqgg0p) \"big\" and [細 sai3](0hzmlx7h) \"small\". For a clothes or shoe size, say 碼 maa5",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "s6zvfk2r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32359298"
+    },
+    {
+      "id": "6ls9s4jr",
+      "corpus": "cantohok",
+      "line": "6ls9s4jr"
+    },
+    {
+      "id": "v9tmg0o2",
+      "corpus": "cantohok",
+      "line": "5zw2yt01"
+    }
+  ]
 }

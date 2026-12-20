@@ -1,31 +1,31 @@
 {
   "id": "se5gego9",
   "partOfSpeech": "noun",
+  "meaning": "job during the summer holidays",
   "english": [
     {
       "id": "evghii71",
-      "word": "summer job",
-      "meaning": "job during the summer holidays",
-      "exampleSentences": [
-        {
-          "id": "sszrs631",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300774"
-        },
-        {
-          "id": "cu7b2157",
-          "corpus": "hkcancor",
-          "line": "ba0c051f49403dc1"
-        },
-        {
-          "id": "72p5k4fs",
-          "corpus": "cantohok",
-          "line": "q56ii11x"
-        }
-      ]
+      "word": "summer job"
     }
   ],
   "traditional": "暑期工",
   "jyutping": "syu2 kei4 gung1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sszrs631",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300774"
+    },
+    {
+      "id": "cu7b2157",
+      "corpus": "hkcancor",
+      "line": "ba0c051f49403dc1"
+    },
+    {
+      "id": "72p5k4fs",
+      "corpus": "cantohok",
+      "line": "q56ii11x"
+    }
+  ]
 }

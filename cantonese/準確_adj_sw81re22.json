@@ -1,63 +1,55 @@
 {
   "id": "sw81re22",
   "partOfSpeech": "adj",
+  "meaning": "precise, accurate, exactly right",
   "english": [
     {
       "id": "2clf0v0r",
-      "word": "precise",
-      "meaning": "precise, accurate, exactly right",
-      "note": "準確啲講 zeon2 kok3 di1 gong2 \"more precisely\", for when you correct or narrow down what you just said",
-      "exampleSentences": [
-        {
-          "id": "rcs674z2",
-          "corpus": "cantohok",
-          "line": "rcs674z2"
-        },
-        {
-          "id": "goe8483l",
-          "corpus": "hambaanglaang",
-          "line": "00203#0000"
-        }
-      ]
+      "word": "precise"
     },
     {
       "id": "9r0uq411",
-      "word": "accurate",
-      "meaning": "precise, accurate, exactly right",
-      "note": "準確啲講 zeon2 kok3 di1 gong2 \"more precisely\", for when you correct or narrow down what you just said",
-      "exampleSentences": [
-        {
-          "id": "wzel2pmy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880133"
-        },
-        {
-          "id": "lwvo9jlp",
-          "corpus": "cantohok",
-          "line": "lwvo9jlp"
-        },
-        {
-          "id": "ogfd6qib",
-          "corpus": "cantohok",
-          "line": "3ec1koif"
-        }
-      ]
+      "word": "accurate"
     },
     {
       "id": "6440lorl",
-      "word": "exact",
-      "meaning": "precise, accurate, exactly right",
-      "note": "準確啲講 zeon2 kok3 di1 gong2 \"more precisely\", for when you correct or narrow down what you just said",
-      "exampleSentences": [
-        {
-          "id": "ehsa85bw",
-          "corpus": "cantohok",
-          "line": "tsc7qxdy"
-        }
-      ]
+      "word": "exact"
     }
   ],
   "traditional": "準確",
   "jyutping": "zeon2 kok3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "準確啲講 zeon2 kok3 di1 gong2 \"more precisely\", for when you correct or narrow down what you just said",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "rcs674z2",
+      "corpus": "cantohok",
+      "line": "rcs674z2"
+    },
+    {
+      "id": "goe8483l",
+      "corpus": "hambaanglaang",
+      "line": "00203#0000"
+    },
+    {
+      "id": "wzel2pmy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880133"
+    },
+    {
+      "id": "lwvo9jlp",
+      "corpus": "cantohok",
+      "line": "lwvo9jlp"
+    },
+    {
+      "id": "ogfd6qib",
+      "corpus": "cantohok",
+      "line": "3ec1koif"
+    },
+    {
+      "id": "ehsa85bw",
+      "corpus": "cantohok",
+      "line": "tsc7qxdy"
+    }
+  ]
 }

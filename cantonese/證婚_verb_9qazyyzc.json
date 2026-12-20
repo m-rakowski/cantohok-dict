@@ -1,35 +1,31 @@
 {
   "id": "9qazyyzc",
   "partOfSpeech": "verb",
+  "meaning": "officiate at a marriage ceremony",
   "english": [
     {
       "id": "quby0bf1",
-      "word": "perform a wedding",
-      "meaning": "officiate at a marriage ceremony",
-      "note": "Careful: said of the person conducting the ceremony, not of the couple getting married",
-      "exampleSentences": [
-        {
-          "id": "0nbi1g9l",
-          "corpus": "cantohok",
-          "line": "0nbi1g9l"
-        }
-      ]
+      "word": "perform a wedding"
     },
     {
       "id": "gl2i8kr5",
-      "word": "officiate a wedding",
-      "meaning": "officiate at a marriage ceremony",
-      "note": "Careful: said of the person conducting the ceremony, not of the couple getting married",
-      "exampleSentences": [
-        {
-          "id": "zpmkcddb",
-          "corpus": "cantohok",
-          "line": "zpmkcddb"
-        }
-      ]
+      "word": "officiate a wedding"
     }
   ],
   "traditional": "證婚",
   "jyutping": "zing3 fan1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: said of the person conducting the ceremony, not of the couple getting married",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0nbi1g9l",
+      "corpus": "cantohok",
+      "line": "0nbi1g9l"
+    },
+    {
+      "id": "zpmkcddb",
+      "corpus": "cantohok",
+      "line": "zpmkcddb"
+    }
+  ]
 }

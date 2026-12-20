@@ -1,81 +1,71 @@
 {
   "id": "rgxvyj0j",
   "partOfSpeech": "adj",
+  "meaning": "crazy or absurd (a person or their behaviour)",
   "english": [
     {
       "id": "xe706b0g",
-      "word": "insane",
-      "meaning": "crazy or absurd (a person or their behaviour)",
-      "register": "slang",
-      "note": "slang, and can offend, so take care who you say it to. Also written [癡線 ci1 sin3](hzvip0iw).",
-      "exampleSentences": [
-        {
-          "id": "14jws6r9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37075317"
-        },
-        {
-          "id": "a5jrzrdr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31866519"
-        },
-        {
-          "id": "9g0oedpt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699306"
-        },
-        {
-          "id": "nr464g4n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37592576"
-        },
-        {
-          "id": "jookrd9u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925403"
-        },
-        {
-          "id": "b8omfxmg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41030056"
-        },
-        {
-          "id": "frg3ror9",
-          "corpus": "cantohok",
-          "line": "frg3ror9"
-        }
-      ]
+      "word": "insane"
     },
     {
       "id": "75cp47a7",
-      "word": "ridiculous",
-      "meaning": "crazy or absurd (a person or their behaviour)",
-      "register": "slang",
-      "note": "slang, and can offend, so take care who you say it to. Also written [癡線 ci1 sin3](hzvip0iw).",
-      "exampleSentences": [
-        {
-          "id": "ogvfls5e",
-          "corpus": "cantohok",
-          "line": "ogvfls5e"
-        }
-      ]
+      "word": "ridiculous"
     },
     {
       "id": "o2ipcd2c",
-      "word": "crazy",
-      "meaning": "crazy or absurd (a person or their behaviour)",
-      "register": "slang",
-      "note": "slang, and can offend, so take care who you say it to. Also written [癡線 ci1 sin3](hzvip0iw).",
-      "exampleSentences": [
-        {
-          "id": "nylqxfka",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069593"
-        }
-      ]
+      "word": "crazy"
     }
   ],
   "traditional": "黐線",
   "jyutping": "ci1 sin3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, and can offend, so take care who you say it to. Also written [癡線 ci1 sin3](hzvip0iw).",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "14jws6r9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37075317"
+    },
+    {
+      "id": "a5jrzrdr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31866519"
+    },
+    {
+      "id": "9g0oedpt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699306"
+    },
+    {
+      "id": "nr464g4n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37592576"
+    },
+    {
+      "id": "jookrd9u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925403"
+    },
+    {
+      "id": "b8omfxmg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41030056"
+    },
+    {
+      "id": "frg3ror9",
+      "corpus": "cantohok",
+      "line": "frg3ror9"
+    },
+    {
+      "id": "ogvfls5e",
+      "corpus": "cantohok",
+      "line": "ogvfls5e"
+    },
+    {
+      "id": "nylqxfka",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069593"
+    }
+  ]
 }

@@ -1,133 +1,98 @@
 {
   "id": "z68pp6q0",
   "partOfSpeech": "pron",
+  "meaning": "third person singular pronoun",
   "english": [
     {
       "id": "5rcnq67e",
-      "word": "he/she/it",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "1w8pw1sd",
-          "corpus": "tatoeba",
-          "line": "6486909"
-        },
-        {
-          "id": "vva25kpi",
-          "corpus": "tatoeba",
-          "line": "1570043"
-        },
-        {
-          "id": "yngoo4pc",
-          "corpus": "cantohok",
-          "line": "hdmbkojz"
-        }
-      ]
+      "word": "he/she/it"
     },
     {
       "id": "bs7acdwr",
-      "word": "he",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "exampleSentences": [
-        {
-          "id": "gvatdqti",
-          "corpus": "tatoeba",
-          "line": "6486909"
-        },
-        {
-          "id": "36h0xzjr",
-          "corpus": "tatoeba",
-          "line": "4646224"
-        },
-        {
-          "id": "ivetif2f",
-          "corpus": "tatoeba",
-          "line": "5375397"
-        },
-        {
-          "id": "piwulfwl",
-          "corpus": "tatoeba",
-          "line": "1272702"
-        },
-        {
-          "id": "hqw402gn",
-          "corpus": "tatoeba",
-          "line": "519159"
-        },
-        {
-          "id": "rh7fptlo",
-          "corpus": "wiktionary",
-          "line": "920ed6e57e55"
-        },
-        {
-          "id": "x8v8n4zy",
-          "corpus": "wiktionary",
-          "line": "7ee85adf32ef"
-        },
-        {
-          "id": "2ynkrkmk",
-          "corpus": "wiktionary",
-          "line": "3a18eb271c54"
-        }
-      ]
+      "word": "he"
     },
     {
       "id": "afokugja",
-      "word": "she",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "exampleSentences": [
-        {
-          "id": "ckz539ya",
-          "corpus": "tatoeba",
-          "line": "1570043"
-        }
-      ]
+      "word": "she"
     },
     {
       "id": "5rtt1p43",
-      "word": "him",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "exampleSentences": [
-        {
-          "id": "o93n4ol0",
-          "corpus": "tatoeba",
-          "line": "7986261"
-        }
-      ]
+      "word": "him"
     },
     {
       "id": "udadwl9w",
-      "word": "her",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "exampleSentences": [
-        {
-          "id": "qa3b1h5i",
-          "corpus": "tatoeba",
-          "line": "1240175"
-        }
-      ]
+      "word": "her"
     },
     {
       "id": "t781f3rw",
-      "word": "it",
-      "meaning": "third person singular pronoun",
-      "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
-      "exampleSentences": [
-        {
-          "id": "hdmbkojz",
-          "corpus": "cantohok",
-          "line": "hdmbkojz"
-        }
-      ]
+      "word": "it"
     }
   ],
   "traditional": "佢",
   "jyutping": "keoi5",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "same word for \"he\", \"she\" and \"it\". also \"him\" and \"her\" as an object",
+  "cantonesePartOfSpeech": "pronoun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "1w8pw1sd",
+      "corpus": "tatoeba",
+      "line": "6486909"
+    },
+    {
+      "id": "vva25kpi",
+      "corpus": "tatoeba",
+      "line": "1570043"
+    },
+    {
+      "id": "yngoo4pc",
+      "corpus": "cantohok",
+      "line": "hdmbkojz"
+    },
+    {
+      "id": "36h0xzjr",
+      "corpus": "tatoeba",
+      "line": "4646224"
+    },
+    {
+      "id": "ivetif2f",
+      "corpus": "tatoeba",
+      "line": "5375397"
+    },
+    {
+      "id": "piwulfwl",
+      "corpus": "tatoeba",
+      "line": "1272702"
+    },
+    {
+      "id": "hqw402gn",
+      "corpus": "tatoeba",
+      "line": "519159"
+    },
+    {
+      "id": "rh7fptlo",
+      "corpus": "wiktionary",
+      "line": "920ed6e57e55"
+    },
+    {
+      "id": "x8v8n4zy",
+      "corpus": "wiktionary",
+      "line": "7ee85adf32ef"
+    },
+    {
+      "id": "2ynkrkmk",
+      "corpus": "wiktionary",
+      "line": "3a18eb271c54"
+    },
+    {
+      "id": "o93n4ol0",
+      "corpus": "tatoeba",
+      "line": "7986261"
+    },
+    {
+      "id": "qa3b1h5i",
+      "corpus": "tatoeba",
+      "line": "1240175"
+    }
+  ]
 }

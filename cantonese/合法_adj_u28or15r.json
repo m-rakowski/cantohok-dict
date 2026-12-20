@@ -1,48 +1,40 @@
 {
   "id": "u28or15r",
   "partOfSpeech": "adj",
+  "meaning": "allowed by law",
   "english": [
     {
       "id": "57m9izm2",
-      "word": "legal",
-      "meaning": "allowed by law",
-      "note": "opposite: [唔合法 m4 hap6 faat3](143r679s) \"illegal\"",
-      "exampleSentences": [
-        {
-          "id": "93ndgs9y",
-          "corpus": "cantohok",
-          "line": "93ndgs9y"
-        }
-      ]
+      "word": "legal"
     },
     {
       "id": "kw4uiols",
-      "word": "lawful",
-      "meaning": "allowed by law",
-      "note": "opposite: [唔合法 m4 hap6 faat3](143r679s) \"illegal\"",
-      "exampleSentences": [
-        {
-          "id": "6sc8zvmg",
-          "corpus": "cantohok",
-          "line": "6sc8zvmg"
-        }
-      ]
+      "word": "lawful"
     },
     {
       "id": "r8wlxrj3",
-      "word": "legitimate",
-      "meaning": "allowed by law",
-      "note": "opposite: [唔合法 m4 hap6 faat3](143r679s) \"illegal\"",
-      "exampleSentences": [
-        {
-          "id": "r22lin21",
-          "corpus": "cantohok",
-          "line": "r22lin21"
-        }
-      ]
+      "word": "legitimate"
     }
   ],
   "traditional": "合法",
   "jyutping": "hap6 faat3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [唔合法 m4 hap6 faat3](143r679s) \"illegal\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "93ndgs9y",
+      "corpus": "cantohok",
+      "line": "93ndgs9y"
+    },
+    {
+      "id": "6sc8zvmg",
+      "corpus": "cantohok",
+      "line": "6sc8zvmg"
+    },
+    {
+      "id": "r22lin21",
+      "corpus": "cantohok",
+      "line": "r22lin21"
+    }
+  ]
 }

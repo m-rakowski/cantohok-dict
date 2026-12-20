@@ -1,38 +1,35 @@
 {
   "id": "xjzdi8ui",
   "partOfSpeech": "noun",
+  "meaning": "manufacturer, a business that makes goods",
   "english": [
     {
       "id": "3gpy55dh",
-      "word": "producer",
-      "meaning": "manufacturer, a business that makes goods",
-      "exampleSentences": [
-        {
-          "id": "x7zcqzzd",
-          "corpus": "cantohok",
-          "line": "x7zcqzzd"
-        }
-      ]
+      "word": "producer"
     },
     {
       "id": "dgc38nwy",
-      "word": "manufacturer",
-      "meaning": "manufacturer, a business that makes goods",
-      "exampleSentences": [
-        {
-          "id": "g5dncxpn",
-          "corpus": "cantohok",
-          "line": "g5dncxpn"
-        },
-        {
-          "id": "f89gefu8",
-          "corpus": "cantohok",
-          "line": "f89gefu8"
-        }
-      ]
+      "word": "manufacturer"
     }
   ],
   "traditional": "生產商",
   "jyutping": "sang1 caan2 soeng1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "x7zcqzzd",
+      "corpus": "cantohok",
+      "line": "x7zcqzzd"
+    },
+    {
+      "id": "g5dncxpn",
+      "corpus": "cantohok",
+      "line": "g5dncxpn"
+    },
+    {
+      "id": "f89gefu8",
+      "corpus": "cantohok",
+      "line": "f89gefu8"
+    }
+  ]
 }

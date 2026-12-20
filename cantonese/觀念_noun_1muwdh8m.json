@@ -1,36 +1,36 @@
 {
   "id": "1muwdh8m",
   "partOfSpeech": "noun",
+  "meaning": "idea or way of thinking",
   "english": [
     {
       "id": "3f3x3tnk",
-      "word": "concept",
-      "meaning": "idea or way of thinking",
-      "exampleSentences": [
-        {
-          "id": "sso5vokq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40952205"
-        },
-        {
-          "id": "3ykw5fwz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907381"
-        },
-        {
-          "id": "fq2hru3u",
-          "corpus": "cantohok",
-          "line": "fq2hru3u"
-        },
-        {
-          "id": "y6tz5q4u",
-          "corpus": "cantohok",
-          "line": "ehx72j7t"
-        }
-      ]
+      "word": "concept"
     }
   ],
   "traditional": "觀念",
   "jyutping": "gun1 nim6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "sso5vokq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40952205"
+    },
+    {
+      "id": "3ykw5fwz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907381"
+    },
+    {
+      "id": "fq2hru3u",
+      "corpus": "cantohok",
+      "line": "fq2hru3u"
+    },
+    {
+      "id": "y6tz5q4u",
+      "corpus": "cantohok",
+      "line": "ehx72j7t"
+    }
+  ]
 }

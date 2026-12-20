@@ -1,36 +1,32 @@
 {
   "id": "b3k9slq9",
   "partOfSpeech": "adj",
+  "meaning": "excellent, high in quality",
   "english": [
     {
       "id": "tyedvlp8",
-      "word": "super",
-      "meaning": "excellent, high in quality",
-      "register": "slang",
-      "note": "slang when used to praise something as \"super\"",
-      "exampleSentences": [
-        {
-          "id": "m3f9f5bx",
-          "corpus": "cantohok",
-          "line": "m3f9f5bx"
-        }
-      ]
+      "word": "super"
     },
     {
       "id": "55xx2x7h",
-      "word": "excellent",
-      "meaning": "excellent, high in quality",
-      "note": "slang when used to praise something as \"super\"",
-      "exampleSentences": [
-        {
-          "id": "q8wytd9w",
-          "corpus": "cantohok",
-          "line": "q8wytd9w"
-        }
-      ]
+      "word": "excellent"
     }
   ],
   "traditional": "高質",
   "jyutping": "gou1 zat1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang when used to praise something as \"super\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "m3f9f5bx",
+      "corpus": "cantohok",
+      "line": "m3f9f5bx"
+    },
+    {
+      "id": "q8wytd9w",
+      "corpus": "cantohok",
+      "line": "q8wytd9w"
+    }
+  ]
 }

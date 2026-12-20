@@ -1,37 +1,37 @@
 {
   "id": "87zya2mg",
   "partOfSpeech": "verb",
+  "meaning": "try not to (do something)",
   "english": [
     {
       "id": "uvbs81on",
-      "word": "avoid",
-      "meaning": "try not to (do something)",
-      "note": "goes before the verb you are trying not to do. Built from [盡量 zeon6 loeng6](pblazu68) \"as much as possible\" and [唔 m4](gyl2rq16) \"not\"",
-      "exampleSentences": [
-        {
-          "id": "vqffn0i6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957565"
-        },
-        {
-          "id": "ap06el0o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822033"
-        },
-        {
-          "id": "wjyqv8q3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504743"
-        },
-        {
-          "id": "nwdziccu",
-          "corpus": "cantohok",
-          "line": "nwdziccu"
-        }
-      ]
+      "word": "avoid"
     }
   ],
   "traditional": "盡量唔",
   "jyutping": "zeon6 loeng6 m4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb you are trying not to do. Built from [盡量 zeon6 loeng6](pblazu68) \"as much as possible\" and [唔 m4](gyl2rq16) \"not\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "vqffn0i6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957565"
+    },
+    {
+      "id": "ap06el0o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822033"
+    },
+    {
+      "id": "wjyqv8q3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504743"
+    },
+    {
+      "id": "nwdziccu",
+      "corpus": "cantohok",
+      "line": "nwdziccu"
+    }
+  ]
 }

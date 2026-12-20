@@ -1,59 +1,56 @@
 {
   "id": "joh9c3sr",
   "partOfSpeech": "verb",
+  "meaning": "set something down somewhere",
   "english": [
     {
       "id": "2yc0wdlq",
-      "word": "put",
-      "meaning": "set something down somewhere",
-      "note": "the place usually follows with 喺 hai2. [擺 baai2](f4hpw843) is a close synonym, and 放低 fong3 dai1 is to put something down",
-      "exampleSentences": [
-        {
-          "id": "698wlxnh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140857"
-        },
-        {
-          "id": "ncjbq6lu",
-          "corpus": "cantohok",
-          "line": "ncjbq6lu"
-        },
-        {
-          "id": "cnj2zkvp",
-          "corpus": "cantohok",
-          "line": "ffkcmooa"
-        },
-        {
-          "id": "qw1cf8np",
-          "corpus": "cantohok",
-          "line": "aq151v5e"
-        },
-        {
-          "id": "djvspxf6",
-          "corpus": "cantohok",
-          "line": "gwi6taou"
-        },
-        {
-          "id": "dbrevq1p",
-          "corpus": "cantohok",
-          "line": "kk0zo091"
-        },
-        {
-          "id": "x0zrl6k6",
-          "corpus": "cantohok",
-          "line": "5p8eyqf4"
-        }
-      ]
+      "word": "put"
     },
     {
       "id": "7jl7fws0",
-      "word": "place",
-      "meaning": "set something down somewhere",
-      "note": "the place usually follows with 喺 hai2. [擺 baai2](f4hpw843) is a close synonym, and 放低 fong3 dai1 is to put something down",
-      "exampleSentences": []
+      "word": "place"
     }
   ],
   "traditional": "放",
   "jyutping": "fong3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the place usually follows with 喺 hai2. [擺 baai2](f4hpw843) is a close synonym, and 放低 fong3 dai1 is to put something down",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "698wlxnh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140857"
+    },
+    {
+      "id": "ncjbq6lu",
+      "corpus": "cantohok",
+      "line": "ncjbq6lu"
+    },
+    {
+      "id": "cnj2zkvp",
+      "corpus": "cantohok",
+      "line": "ffkcmooa"
+    },
+    {
+      "id": "qw1cf8np",
+      "corpus": "cantohok",
+      "line": "aq151v5e"
+    },
+    {
+      "id": "djvspxf6",
+      "corpus": "cantohok",
+      "line": "gwi6taou"
+    },
+    {
+      "id": "dbrevq1p",
+      "corpus": "cantohok",
+      "line": "kk0zo091"
+    },
+    {
+      "id": "x0zrl6k6",
+      "corpus": "cantohok",
+      "line": "5p8eyqf4"
+    }
+  ]
 }

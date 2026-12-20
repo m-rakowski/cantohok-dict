@@ -1,32 +1,32 @@
 {
   "id": "xyaproeb",
   "partOfSpeech": "pron",
+  "meaning": "the one or ones belonging to us",
   "english": [
     {
       "id": "3it595kt",
-      "word": "ours",
-      "meaning": "the one or ones belonging to us",
-      "note": "can stand alone without a noun: 呢個係我哋嘅 ni1 go3 hai6 ngo5 dei6 ge3 \"this is ours\"",
-      "exampleSentences": [
-        {
-          "id": "8mfmqthm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39280948"
-        },
-        {
-          "id": "2la2sgsx",
-          "corpus": "cantohok",
-          "line": "2la2sgsx"
-        },
-        {
-          "id": "jyh9a8zb",
-          "corpus": "tatoeba",
-          "line": "2067334"
-        }
-      ]
+      "word": "ours"
     }
   ],
   "traditional": "我哋嘅",
   "jyutping": "ngo5 dei6 ge3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "can stand alone without a noun: 呢個係我哋嘅 ni1 go3 hai6 ngo5 dei6 ge3 \"this is ours\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "8mfmqthm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39280948"
+    },
+    {
+      "id": "2la2sgsx",
+      "corpus": "cantohok",
+      "line": "2la2sgsx"
+    },
+    {
+      "id": "jyh9a8zb",
+      "corpus": "tatoeba",
+      "line": "2067334"
+    }
+  ]
 }

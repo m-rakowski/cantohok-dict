@@ -1,65 +1,61 @@
 {
   "id": "f7fgf0iy",
   "partOfSpeech": "noun",
+  "meaning": "amount of money something costs",
   "english": [
     {
       "id": "nqba42ni",
-      "word": "price",
-      "meaning": "amount of money something costs",
-      "note": "to ask \"how much?\" in a shop, just say 幾多錢 gei2 do1 cin2. Cheap is [平 peng4](u2m19xss), expensive is [貴 gwai3](argfwq8g).",
-      "exampleSentences": [
-        {
-          "id": "q6lumt00",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38941171"
-        },
-        {
-          "id": "ypsn60wp",
-          "corpus": "cantohok",
-          "line": "ypsn60wp"
-        },
-        {
-          "id": "2hm7i2ht",
-          "corpus": "cantohok",
-          "line": "9wx51fs8"
-        },
-        {
-          "id": "q8vjflqd",
-          "corpus": "cantohok",
-          "line": "dt4fzdpu"
-        },
-        {
-          "id": "vjmy892i",
-          "corpus": "cantohok",
-          "line": "rwa04580"
-        },
-        {
-          "id": "6bfu74fc",
-          "corpus": "cantohok",
-          "line": "1ywylpax"
-        },
-        {
-          "id": "mj88uo8l",
-          "corpus": "cantohok",
-          "line": "aitkiywr"
-        }
-      ]
+      "word": "price"
     },
     {
       "id": "rwophbkf",
-      "word": "cost",
-      "meaning": "amount of money something costs",
-      "note": "to ask \"how much?\" in a shop, just say 幾多錢 gei2 do1 cin2. Cheap is [平 peng4](u2m19xss), expensive is [貴 gwai3](argfwq8g).",
-      "exampleSentences": [
-        {
-          "id": "x8jfaao3",
-          "corpus": "tatoeba",
-          "line": "12086699"
-        }
-      ]
+      "word": "cost"
     }
   ],
   "traditional": "價錢",
   "jyutping": "gaa3 cin4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "to ask \"how much?\" in a shop, just say 幾多錢 gei2 do1 cin2. Cheap is [平 peng4](u2m19xss), expensive is [貴 gwai3](argfwq8g).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "q6lumt00",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38941171"
+    },
+    {
+      "id": "ypsn60wp",
+      "corpus": "cantohok",
+      "line": "ypsn60wp"
+    },
+    {
+      "id": "2hm7i2ht",
+      "corpus": "cantohok",
+      "line": "9wx51fs8"
+    },
+    {
+      "id": "q8vjflqd",
+      "corpus": "cantohok",
+      "line": "dt4fzdpu"
+    },
+    {
+      "id": "vjmy892i",
+      "corpus": "cantohok",
+      "line": "rwa04580"
+    },
+    {
+      "id": "6bfu74fc",
+      "corpus": "cantohok",
+      "line": "1ywylpax"
+    },
+    {
+      "id": "mj88uo8l",
+      "corpus": "cantohok",
+      "line": "aitkiywr"
+    },
+    {
+      "id": "x8jfaao3",
+      "corpus": "tatoeba",
+      "line": "12086699"
+    }
+  ]
 }

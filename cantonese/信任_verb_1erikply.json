@@ -1,36 +1,36 @@
 {
   "id": "1erikply",
   "partOfSpeech": "verb",
+  "meaning": "have confidence in someone",
   "english": [
     {
       "id": "8xvdd2gy",
-      "word": "trust",
-      "meaning": "have confidence in someone",
-      "exampleSentences": [
-        {
-          "id": "fh5v022f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40930849"
-        },
-        {
-          "id": "1rfugl64",
-          "corpus": "cantohok",
-          "line": "1rfugl64"
-        },
-        {
-          "id": "x11gv7y4",
-          "corpus": "tatoeba",
-          "line": "5774595"
-        },
-        {
-          "id": "qfy9ms8e",
-          "corpus": "cantohok",
-          "line": "018lbmgj"
-        }
-      ]
+      "word": "trust"
     }
   ],
   "traditional": "信任",
   "jyutping": "seon3 jam6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fh5v022f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40930849"
+    },
+    {
+      "id": "1rfugl64",
+      "corpus": "cantohok",
+      "line": "1rfugl64"
+    },
+    {
+      "id": "x11gv7y4",
+      "corpus": "tatoeba",
+      "line": "5774595"
+    },
+    {
+      "id": "qfy9ms8e",
+      "corpus": "cantohok",
+      "line": "018lbmgj"
+    }
+  ]
 }

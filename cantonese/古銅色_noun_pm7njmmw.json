@@ -1,38 +1,35 @@
 {
   "id": "pm7njmmw",
   "partOfSpeech": "noun",
+  "meaning": "bronze colour; suntanned skin colour",
   "english": [
     {
       "id": "f2n5ik23",
-      "word": "tan",
-      "meaning": "bronze colour; suntanned skin colour",
-      "exampleSentences": [
-        {
-          "id": "hmde7fjh",
-          "corpus": "cantohok",
-          "line": "hmde7fjh"
-        },
-        {
-          "id": "w4rukff2",
-          "corpus": "cantohok",
-          "line": "sr0tesv1"
-        }
-      ]
+      "word": "tan"
     },
     {
       "id": "xdn4yamo",
-      "word": "bronze",
-      "meaning": "bronze colour; suntanned skin colour",
-      "exampleSentences": [
-        {
-          "id": "piyjlin8",
-          "corpus": "cantohok",
-          "line": "piyjlin8"
-        }
-      ]
+      "word": "bronze"
     }
   ],
   "traditional": "古銅色",
   "jyutping": "gu2 tung4 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hmde7fjh",
+      "corpus": "cantohok",
+      "line": "hmde7fjh"
+    },
+    {
+      "id": "w4rukff2",
+      "corpus": "cantohok",
+      "line": "sr0tesv1"
+    },
+    {
+      "id": "piyjlin8",
+      "corpus": "cantohok",
+      "line": "piyjlin8"
+    }
+  ]
 }

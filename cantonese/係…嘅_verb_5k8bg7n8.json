@@ -1,67 +1,67 @@
 {
   "id": "5k8bg7n8",
   "partOfSpeech": "verb",
+  "meaning": "to be someone's, belong to them",
   "english": [
     {
       "id": "nwd9xzjm",
-      "word": "belong",
-      "meaning": "to be someone's, belong to them",
-      "note": "the thing comes first, and the owner goes between 係 and 嘅: 呢本書係我嘅 ni1 bun2 syu1 hai6 ngo5 ge3 \"this book is mine\"",
-      "exampleSentences": [
-        {
-          "id": "rxxm4ccp",
-          "corpus": "tatoeba",
-          "line": "1272439"
-        },
-        {
-          "id": "3bzwe48c",
-          "corpus": "tatoeba",
-          "line": "7988188"
-        },
-        {
-          "id": "46lcv4w4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39682057"
-        },
-        {
-          "id": "imgcu1of",
-          "corpus": "tatoeba",
-          "line": "1870360"
-        },
-        {
-          "id": "1mkhae3q",
-          "corpus": "cantohok",
-          "line": "oaorufs9"
-        },
-        {
-          "id": "a5xpxn26",
-          "corpus": "cantohok",
-          "line": "3sogxai8"
-        },
-        {
-          "id": "wih7warp",
-          "corpus": "cantohok",
-          "line": "4nsj42jc"
-        },
-        {
-          "id": "t37eyc3n",
-          "corpus": "cantohok",
-          "line": "88h1zbkq"
-        },
-        {
-          "id": "xqnw1vt4",
-          "corpus": "hambaanglaang",
-          "line": "00012#0007"
-        },
-        {
-          "id": "9e3cnpmd",
-          "corpus": "tatoeba",
-          "line": "594678"
-        }
-      ]
+      "word": "belong"
     }
   ],
   "traditional": "係…嘅",
   "jyutping": "hai6 … ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing comes first, and the owner goes between 係 and 嘅: 呢本書係我嘅 ni1 bun2 syu1 hai6 ngo5 ge3 \"this book is mine\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "rxxm4ccp",
+      "corpus": "tatoeba",
+      "line": "1272439"
+    },
+    {
+      "id": "3bzwe48c",
+      "corpus": "tatoeba",
+      "line": "7988188"
+    },
+    {
+      "id": "46lcv4w4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39682057"
+    },
+    {
+      "id": "imgcu1of",
+      "corpus": "tatoeba",
+      "line": "1870360"
+    },
+    {
+      "id": "1mkhae3q",
+      "corpus": "cantohok",
+      "line": "oaorufs9"
+    },
+    {
+      "id": "a5xpxn26",
+      "corpus": "cantohok",
+      "line": "3sogxai8"
+    },
+    {
+      "id": "wih7warp",
+      "corpus": "cantohok",
+      "line": "4nsj42jc"
+    },
+    {
+      "id": "t37eyc3n",
+      "corpus": "cantohok",
+      "line": "88h1zbkq"
+    },
+    {
+      "id": "xqnw1vt4",
+      "corpus": "hambaanglaang",
+      "line": "00012#0007"
+    },
+    {
+      "id": "9e3cnpmd",
+      "corpus": "tatoeba",
+      "line": "594678"
+    }
+  ]
 }

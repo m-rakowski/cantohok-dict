@@ -1,47 +1,47 @@
 {
   "id": "9984ztwu",
   "partOfSpeech": "verb",
+  "meaning": "keep in balance, keep things even",
   "english": [
     {
       "id": "gaml1ymv",
-      "word": "balance",
-      "meaning": "keep in balance, keep things even",
-      "note": "\"keep your balance\" is 保持平衡 bou2 ci4 ping4 hang4",
-      "exampleSentences": [
-        {
-          "id": "noefm65x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957524"
-        },
-        {
-          "id": "nu9qruwq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947764"
-        },
-        {
-          "id": "7v5tplts",
-          "corpus": "cantohok",
-          "line": "7v5tplts"
-        },
-        {
-          "id": "mnjsf8f2",
-          "corpus": "cantohok",
-          "line": "926nvgg5"
-        },
-        {
-          "id": "s3hp9de3",
-          "corpus": "cantohok",
-          "line": "q7hdgdk2"
-        },
-        {
-          "id": "go133uqu",
-          "corpus": "tatoeba",
-          "line": "851702"
-        }
-      ]
+      "word": "balance"
     }
   ],
   "traditional": "平衡",
   "jyutping": "ping4 hang4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "\"keep your balance\" is 保持平衡 bou2 ci4 ping4 hang4",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "noefm65x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957524"
+    },
+    {
+      "id": "nu9qruwq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947764"
+    },
+    {
+      "id": "7v5tplts",
+      "corpus": "cantohok",
+      "line": "7v5tplts"
+    },
+    {
+      "id": "mnjsf8f2",
+      "corpus": "cantohok",
+      "line": "926nvgg5"
+    },
+    {
+      "id": "s3hp9de3",
+      "corpus": "cantohok",
+      "line": "q7hdgdk2"
+    },
+    {
+      "id": "go133uqu",
+      "corpus": "tatoeba",
+      "line": "851702"
+    }
+  ]
 }

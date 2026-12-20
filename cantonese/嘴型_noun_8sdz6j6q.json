@@ -1,26 +1,26 @@
 {
   "id": "8sdz6j6q",
   "partOfSpeech": "noun",
+  "meaning": "shape of the mouth",
   "english": [
     {
       "id": "ubz0k2ic",
-      "word": "mouth shape",
-      "meaning": "shape of the mouth",
-      "exampleSentences": [
-        {
-          "id": "tkitvi4a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042399"
-        },
-        {
-          "id": "xijavt3q",
-          "corpus": "hkcancor",
-          "line": "d9edf57176028ae2"
-        }
-      ]
+      "word": "mouth shape"
     }
   ],
   "traditional": "嘴型",
   "jyutping": "zeoi2 jing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tkitvi4a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042399"
+    },
+    {
+      "id": "xijavt3q",
+      "corpus": "hkcancor",
+      "line": "d9edf57176028ae2"
+    }
+  ]
 }

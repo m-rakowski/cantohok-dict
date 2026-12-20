@@ -1,37 +1,32 @@
 {
   "id": "ts4t9mie",
   "partOfSpeech": "adv",
+  "meaning": "in a loving, affectionate way",
   "english": [
     {
       "id": "3pbd1rub",
-      "word": "lovingly",
-      "meaning": "in a loving, affectionate way",
-      "register": "slang",
-      "note": "slang. Goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "1padglpc",
-          "corpus": "cantohok",
-          "line": "1padglpc"
-        }
-      ]
+      "word": "lovingly"
     },
     {
       "id": "bat27r9w",
-      "word": "affectionately",
-      "meaning": "in a loving, affectionate way",
-      "register": "slang",
-      "note": "slang. Goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "gxiug6ty",
-          "corpus": "cantohok",
-          "line": "gxiug6ty"
-        }
-      ]
+      "word": "affectionately"
     }
   ],
   "traditional": "好有愛咁",
   "jyutping": "hou2 jau5 oi3 gam2",
-  "cantonesePartOfSpeech": "adverb"
+  "register": "slang",
+  "note": "slang. Goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "1padglpc",
+      "corpus": "cantohok",
+      "line": "1padglpc"
+    },
+    {
+      "id": "gxiug6ty",
+      "corpus": "cantohok",
+      "line": "gxiug6ty"
+    }
+  ]
 }

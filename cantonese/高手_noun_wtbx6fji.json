@@ -1,58 +1,50 @@
 {
   "id": "wtbx6fji",
   "partOfSpeech": "noun",
+  "meaning": "highly skilled person",
   "english": [
     {
       "id": "qae9ke3j",
-      "word": "expert",
-      "meaning": "highly skilled person",
-      "note": "for someone who is really good at something, eg. a game, a sport, cooking. A specialist in a professional field is [專家 zyun1 gaa1](8goq41pb)",
-      "exampleSentences": [
-        {
-          "id": "nm02bgrm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142150"
-        },
-        {
-          "id": "hbxmeljw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140892"
-        },
-        {
-          "id": "atlk7bzn",
-          "corpus": "cantohok",
-          "line": "atlk7bzn"
-        }
-      ]
+      "word": "expert"
     },
     {
       "id": "diiutd7b",
-      "word": "master",
-      "meaning": "highly skilled person",
-      "note": "for someone who is really good at something, eg. a game, a sport, cooking. A specialist in a professional field is [專家 zyun1 gaa1](8goq41pb)",
-      "exampleSentences": [
-        {
-          "id": "1d8dzlcm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085837"
-        }
-      ]
+      "word": "master"
     },
     {
       "id": "60a0b24c",
-      "word": "pro",
-      "meaning": "highly skilled person",
-      "note": "for someone who is really good at something, eg. a game, a sport, cooking. A specialist in a professional field is [專家 zyun1 gaa1](8goq41pb)",
-      "exampleSentences": [
-        {
-          "id": "bvtiurgb",
-          "corpus": "cantohok",
-          "line": "bvtiurgb"
-        }
-      ]
+      "word": "pro"
     }
   ],
   "traditional": "高手",
   "jyutping": "gou1 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for someone who is really good at something, eg. a game, a sport, cooking. A specialist in a professional field is [專家 zyun1 gaa1](8goq41pb)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nm02bgrm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142150"
+    },
+    {
+      "id": "hbxmeljw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140892"
+    },
+    {
+      "id": "atlk7bzn",
+      "corpus": "cantohok",
+      "line": "atlk7bzn"
+    },
+    {
+      "id": "1d8dzlcm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085837"
+    },
+    {
+      "id": "bvtiurgb",
+      "corpus": "cantohok",
+      "line": "bvtiurgb"
+    }
+  ]
 }

@@ -1,74 +1,71 @@
 {
   "id": "u2ylkx41",
   "partOfSpeech": "noun",
+  "meaning": "ghost, a supernatural being",
   "english": [
     {
       "id": "7zpxwiva",
-      "word": "ghost",
-      "meaning": "ghost, a supernatural being",
-      "note": "eg. 你信唔信鬼啊 nei5 seon3 m4 seon3 gwai2 aa3 \"do you believe in ghosts?\". Also in slang for Westerners, as in [鬼佬 gwai2 lou2](9h4kli3e) \"Western man\", which can sound rude.",
-      "exampleSentences": [
-        {
-          "id": "2xoegh7q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852295"
-        },
-        {
-          "id": "vv5qa8ws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912932"
-        },
-        {
-          "id": "cl0gfm8u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32447491"
-        },
-        {
-          "id": "0kawp5jb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38923686"
-        },
-        {
-          "id": "1znpj57o",
-          "corpus": "hkcancor",
-          "line": "7a186d10f7ea9855"
-        },
-        {
-          "id": "3u62fqth",
-          "corpus": "tatoeba",
-          "line": "12069137"
-        },
-        {
-          "id": "25ec0p5o",
-          "corpus": "cantohok",
-          "line": "k6yazxhq"
-        },
-        {
-          "id": "mtq9cvts",
-          "corpus": "hambaanglaang",
-          "line": "00230p#0031"
-        },
-        {
-          "id": "2hvh5jhz",
-          "corpus": "tatoeba",
-          "line": "4465825"
-        },
-        {
-          "id": "5r4q99cy",
-          "corpus": "cantohok",
-          "line": "0vlyw4sr"
-        }
-      ]
+      "word": "ghost"
     },
     {
       "id": "v49lawy6",
-      "word": "spirit",
-      "meaning": "ghost, a supernatural being",
-      "note": "eg. 你信唔信鬼啊 nei5 seon3 m4 seon3 gwai2 aa3 \"do you believe in ghosts?\". Also in slang for Westerners, as in [鬼佬 gwai2 lou2](9h4kli3e) \"Western man\", which can sound rude.",
-      "exampleSentences": []
+      "word": "spirit"
     }
   ],
   "traditional": "鬼",
   "jyutping": "gwai2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 你信唔信鬼啊 nei5 seon3 m4 seon3 gwai2 aa3 \"do you believe in ghosts?\". Also in slang for Westerners, as in [鬼佬 gwai2 lou2](9h4kli3e) \"Western man\", which can sound rude.",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2xoegh7q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852295"
+    },
+    {
+      "id": "vv5qa8ws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912932"
+    },
+    {
+      "id": "cl0gfm8u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32447491"
+    },
+    {
+      "id": "0kawp5jb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38923686"
+    },
+    {
+      "id": "1znpj57o",
+      "corpus": "hkcancor",
+      "line": "7a186d10f7ea9855"
+    },
+    {
+      "id": "3u62fqth",
+      "corpus": "tatoeba",
+      "line": "12069137"
+    },
+    {
+      "id": "25ec0p5o",
+      "corpus": "cantohok",
+      "line": "k6yazxhq"
+    },
+    {
+      "id": "mtq9cvts",
+      "corpus": "hambaanglaang",
+      "line": "00230p#0031"
+    },
+    {
+      "id": "2hvh5jhz",
+      "corpus": "tatoeba",
+      "line": "4465825"
+    },
+    {
+      "id": "5r4q99cy",
+      "corpus": "cantohok",
+      "line": "0vlyw4sr"
+    }
+  ]
 }

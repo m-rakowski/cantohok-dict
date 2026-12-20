@@ -1,35 +1,31 @@
 {
   "id": "atqtes3g",
   "partOfSpeech": "adj",
+  "meaning": "the other one, another one",
   "english": [
     {
       "id": "1ysuk63z",
-      "word": "alternative",
-      "meaning": "the other one, another one",
-      "note": "goes before the noun. 個 go3 is the classifier, so it changes to match the noun. For \"other\" meaning all the rest, see: 其他 kei4 taa1",
-      "exampleSentences": [
-        {
-          "id": "1mlpk29e",
-          "corpus": "cantohok",
-          "line": "1mlpk29e"
-        }
-      ]
+      "word": "alternative"
     },
     {
       "id": "auj437ne",
-      "word": "other",
-      "meaning": "the other one, another one",
-      "note": "goes before the noun. 個 go3 is the classifier, so it changes to match the noun. For \"other\" meaning all the rest, see: 其他 kei4 taa1",
-      "exampleSentences": [
-        {
-          "id": "n9k90j6u",
-          "corpus": "cantohok",
-          "line": "n9k90j6u"
-        }
-      ]
+      "word": "other"
     }
   ],
   "traditional": "另一個",
   "jyutping": "ling6 jat1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes before the noun. 個 go3 is the classifier, so it changes to match the noun. For \"other\" meaning all the rest, see: 其他 kei4 taa1",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "1mlpk29e",
+      "corpus": "cantohok",
+      "line": "1mlpk29e"
+    },
+    {
+      "id": "n9k90j6u",
+      "corpus": "cantohok",
+      "line": "n9k90j6u"
+    }
+  ]
 }

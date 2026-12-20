@@ -1,72 +1,65 @@
 {
   "id": "kwl0sfmq",
   "partOfSpeech": "noun",
+  "meaning": "shop worker who serves customers",
   "english": [
     {
       "id": "nuoh74kg",
-      "word": "clerk",
-      "meaning": "shop worker who serves customers",
-      "note": "a similar word is [售貨員 sau6 fo3 jyun4](038z044y) \"salesperson\"",
-      "exampleSentences": [
-        {
-          "id": "u1gydc2v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34041347"
-        },
-        {
-          "id": "pb16yycc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955522"
-        },
-        {
-          "id": "i72rg0m8",
-          "corpus": "cantohok",
-          "line": "i72rg0m8"
-        }
-      ]
+      "word": "clerk"
     },
     {
       "id": "jygvio5o",
-      "word": "salesperson",
-      "meaning": "shop worker who serves customers",
-      "note": "a similar word is [售貨員 sau6 fo3 jyun4](038z044y) \"salesperson\"",
-      "exampleSentences": []
+      "word": "salesperson"
     },
     {
       "id": "4rd6lrcy",
-      "word": "shop assistant",
-      "meaning": "shop worker who serves customers",
-      "note": "a similar word is [售貨員 sau6 fo3 jyun4](038z044y) \"salesperson\"",
-      "exampleSentences": [
-        {
-          "id": "a87e8ta8",
-          "corpus": "cantohok",
-          "line": "a87e8ta8"
-        },
-        {
-          "id": "px6xlrgt",
-          "corpus": "cantohok",
-          "line": "3nab4sr8"
-        },
-        {
-          "id": "0fh9a9hg",
-          "corpus": "cantohok",
-          "line": "yk6acadk"
-        },
-        {
-          "id": "nwqku2i0",
-          "corpus": "cantohok",
-          "line": "x4i4pwgq"
-        },
-        {
-          "id": "4339ip97",
-          "corpus": "cantohok",
-          "line": "4339ip97"
-        }
-      ]
+      "word": "shop assistant"
     }
   ],
   "traditional": "店員",
   "jyutping": "dim3 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a similar word is [售貨員 sau6 fo3 jyun4](038z044y) \"salesperson\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "u1gydc2v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34041347"
+    },
+    {
+      "id": "pb16yycc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955522"
+    },
+    {
+      "id": "i72rg0m8",
+      "corpus": "cantohok",
+      "line": "i72rg0m8"
+    },
+    {
+      "id": "a87e8ta8",
+      "corpus": "cantohok",
+      "line": "a87e8ta8"
+    },
+    {
+      "id": "px6xlrgt",
+      "corpus": "cantohok",
+      "line": "3nab4sr8"
+    },
+    {
+      "id": "0fh9a9hg",
+      "corpus": "cantohok",
+      "line": "yk6acadk"
+    },
+    {
+      "id": "nwqku2i0",
+      "corpus": "cantohok",
+      "line": "x4i4pwgq"
+    },
+    {
+      "id": "4339ip97",
+      "corpus": "cantohok",
+      "line": "4339ip97"
+    }
+  ]
 }

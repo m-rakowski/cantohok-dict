@@ -1,50 +1,46 @@
 {
   "id": "7mwrhjhv",
   "partOfSpeech": "prep",
+  "meaning": "among the members of a group",
   "english": [
     {
       "id": "59jgmzzk",
-      "word": "amongst",
-      "meaning": "among the members of a group",
-      "note": "wraps around the group: the people or things go between 喺 hai2 and [之間 zi1 gaan1](10uw2psy)",
-      "exampleSentences": [
-        {
-          "id": "wuhnfs84",
-          "corpus": "cantohok",
-          "line": "wuhnfs84"
-        }
-      ]
+      "word": "amongst"
     },
     {
       "id": "9ievk589",
-      "word": "among",
-      "meaning": "among the members of a group",
-      "note": "wraps around the group: the people or things go between 喺 hai2 and [之間 zi1 gaan1](10uw2psy)",
-      "exampleSentences": [
-        {
-          "id": "fzoocvgs",
-          "corpus": "cantohok",
-          "line": "fzoocvgs"
-        },
-        {
-          "id": "99lr6y9u",
-          "corpus": "cantohok",
-          "line": "ulopx8uq"
-        },
-        {
-          "id": "mdqvut06",
-          "corpus": "cantohok",
-          "line": "phwfddxu"
-        },
-        {
-          "id": "stxd6d2a",
-          "corpus": "cantohok",
-          "line": "5bpg7oj0"
-        }
-      ]
+      "word": "among"
     }
   ],
   "traditional": "喺…之間",
   "jyutping": "hai2 … zi1 gaan1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "wraps around the group: the people or things go between 喺 hai2 and [之間 zi1 gaan1](10uw2psy)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "wuhnfs84",
+      "corpus": "cantohok",
+      "line": "wuhnfs84"
+    },
+    {
+      "id": "fzoocvgs",
+      "corpus": "cantohok",
+      "line": "fzoocvgs"
+    },
+    {
+      "id": "99lr6y9u",
+      "corpus": "cantohok",
+      "line": "ulopx8uq"
+    },
+    {
+      "id": "mdqvut06",
+      "corpus": "cantohok",
+      "line": "phwfddxu"
+    },
+    {
+      "id": "stxd6d2a",
+      "corpus": "cantohok",
+      "line": "5bpg7oj0"
+    }
+  ]
 }

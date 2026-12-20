@@ -1,74 +1,64 @@
 {
   "id": "5uk68rgg",
   "partOfSpeech": "noun",
+  "meaning": "kind, type or category",
   "english": [
     {
       "id": "2jlhnscs",
-      "word": "variety",
-      "meaning": "kind, type or category",
-      "note": "eg. 好多唔同種類 hou2 do1 m4 tung4 zung2 leoi6 \"many different kinds\". For \"this kind\", use the shorter 種 zung2: 呢種 ni1 zung2",
-      "exampleSentences": [
-        {
-          "id": "2f74ta7o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39231197"
-        },
-        {
-          "id": "jcpjdakp",
-          "corpus": "cantohok",
-          "line": "jcpjdakp"
-        },
-        {
-          "id": "1pvamzok",
-          "corpus": "tatoeba",
-          "line": "395650"
-        },
-        {
-          "id": "68y4h8i0",
-          "corpus": "hambaanglaang",
-          "line": "00181p#0010"
-        },
-        {
-          "id": "73bbaj80",
-          "corpus": "hambaanglaang",
-          "line": "00241p#0024"
-        },
-        {
-          "id": "9j5o8b3z",
-          "corpus": "hambaanglaang",
-          "line": "00165p#0012"
-        }
-      ]
+      "word": "variety"
     },
     {
       "id": "81pf2aur",
-      "word": "category",
-      "meaning": "kind, type or category",
-      "note": "eg. 好多唔同種類 hou2 do1 m4 tung4 zung2 leoi6 \"many different kinds\". For \"this kind\", use the shorter 種 zung2: 呢種 ni1 zung2",
-      "exampleSentences": [
-        {
-          "id": "pwigmm76",
-          "corpus": "cantohok",
-          "line": "pwigmm76"
-        }
-      ]
+      "word": "category"
     },
     {
       "id": "qmdkl636",
-      "word": "kind",
-      "meaning": "kind, type or category",
-      "note": "eg. 好多唔同種類 hou2 do1 m4 tung4 zung2 leoi6 \"many different kinds\". For \"this kind\", use the shorter 種 zung2: 呢種 ni1 zung2",
-      "exampleSentences": []
+      "word": "kind"
     },
     {
       "id": "yow6m40n",
-      "word": "type",
-      "meaning": "kind, type or category",
-      "note": "eg. 好多唔同種類 hou2 do1 m4 tung4 zung2 leoi6 \"many different kinds\". For \"this kind\", use the shorter 種 zung2: 呢種 ni1 zung2",
-      "exampleSentences": []
+      "word": "type"
     }
   ],
   "traditional": "種類",
   "jyutping": "zung2 leoi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 好多唔同種類 hou2 do1 m4 tung4 zung2 leoi6 \"many different kinds\". For \"this kind\", use the shorter 種 zung2: 呢種 ni1 zung2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2f74ta7o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39231197"
+    },
+    {
+      "id": "jcpjdakp",
+      "corpus": "cantohok",
+      "line": "jcpjdakp"
+    },
+    {
+      "id": "1pvamzok",
+      "corpus": "tatoeba",
+      "line": "395650"
+    },
+    {
+      "id": "68y4h8i0",
+      "corpus": "hambaanglaang",
+      "line": "00181p#0010"
+    },
+    {
+      "id": "73bbaj80",
+      "corpus": "hambaanglaang",
+      "line": "00241p#0024"
+    },
+    {
+      "id": "9j5o8b3z",
+      "corpus": "hambaanglaang",
+      "line": "00165p#0012"
+    },
+    {
+      "id": "pwigmm76",
+      "corpus": "cantohok",
+      "line": "pwigmm76"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "wsc8ofxp",
   "partOfSpeech": "noun",
+  "meaning": "raised body temperature",
   "english": [
     {
       "id": "uurzm63t",
-      "word": "fever",
-      "meaning": "raised body temperature",
-      "note": "\"have a fever\" is [發燒 faat3 siu1](a3lru442): 佢發緊燒 keoi5 faat3 gan2 siu1 \"she has a fever right now\"",
-      "exampleSentences": [
-        {
-          "id": "0keczmoo",
-          "corpus": "tatoeba",
-          "line": "587384"
-        },
-        {
-          "id": "yb7omoq4",
-          "corpus": "cantohok",
-          "line": "yb7omoq4"
-        }
-      ]
+      "word": "fever"
     }
   ],
   "traditional": "燒",
   "jyutping": "siu1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"have a fever\" is [發燒 faat3 siu1](a3lru442): 佢發緊燒 keoi5 faat3 gan2 siu1 \"she has a fever right now\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0keczmoo",
+      "corpus": "tatoeba",
+      "line": "587384"
+    },
+    {
+      "id": "yb7omoq4",
+      "corpus": "cantohok",
+      "line": "yb7omoq4"
+    }
+  ]
 }

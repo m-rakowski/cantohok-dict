@@ -1,73 +1,73 @@
 {
   "id": "dhs15tgq",
   "partOfSpeech": "verb",
+  "meaning": "pay attention to sound",
   "english": [
     {
       "id": "v1zde6qg",
-      "word": "listen",
-      "meaning": "pay attention to sound",
-      "note": "聽 (teng1) means \"listen\", while 聽到 (teng1 dou2) means \"hear\" or \"manage to hear\". [到 (dou2)](sbzlzixv) indicates successful perception. Compare: - 你有冇聽？(nei5 jau5 mou5 teng1): Were you listening? - 你有冇聽到？(nei5 jau5 mou5 teng1 dou2): Did you hear it?",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "cjvedixl",
-          "corpus": "tatoeba",
-          "line": "5735140"
-        },
-        {
-          "id": "t9t5z0mj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32867279"
-        },
-        {
-          "id": "2n6rqk6o",
-          "corpus": "tatoeba",
-          "line": "672815"
-        },
-        {
-          "id": "1xd5qdi6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39232049"
-        },
-        {
-          "id": "aozh7dq3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39937872"
-        },
-        {
-          "id": "pqa66ffu",
-          "corpus": "tatoeba",
-          "line": "460482"
-        },
-        {
-          "id": "pfv86ovq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750814"
-        },
-        {
-          "id": "9c2nop7z",
-          "corpus": "tatoeba",
-          "line": "1188094"
-        },
-        {
-          "id": "mvw1kiyp",
-          "corpus": "tatoeba",
-          "line": "5730011"
-        },
-        {
-          "id": "l7uwlz8q",
-          "corpus": "cantohok",
-          "line": "l7uwlz8q"
-        },
-        {
-          "id": "2soxrzx5",
-          "corpus": "wiktionary",
-          "line": "6c097ee1320e"
-        }
-      ]
+      "word": "listen"
     }
   ],
   "traditional": "聽",
   "jyutping": "teng1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "聽 (teng1) means \"listen\", while 聽到 (teng1 dou2) means \"hear\" or \"manage to hear\". [到 (dou2)](sbzlzixv) indicates successful perception. Compare: - 你有冇聽？(nei5 jau5 mou5 teng1): Were you listening? - 你有冇聽到？(nei5 jau5 mou5 teng1 dou2): Did you hear it?",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "cjvedixl",
+      "corpus": "tatoeba",
+      "line": "5735140"
+    },
+    {
+      "id": "t9t5z0mj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32867279"
+    },
+    {
+      "id": "2n6rqk6o",
+      "corpus": "tatoeba",
+      "line": "672815"
+    },
+    {
+      "id": "1xd5qdi6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39232049"
+    },
+    {
+      "id": "aozh7dq3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39937872"
+    },
+    {
+      "id": "pqa66ffu",
+      "corpus": "tatoeba",
+      "line": "460482"
+    },
+    {
+      "id": "pfv86ovq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750814"
+    },
+    {
+      "id": "9c2nop7z",
+      "corpus": "tatoeba",
+      "line": "1188094"
+    },
+    {
+      "id": "mvw1kiyp",
+      "corpus": "tatoeba",
+      "line": "5730011"
+    },
+    {
+      "id": "l7uwlz8q",
+      "corpus": "cantohok",
+      "line": "l7uwlz8q"
+    },
+    {
+      "id": "2soxrzx5",
+      "corpus": "wiktionary",
+      "line": "6c097ee1320e"
+    }
+  ]
 }

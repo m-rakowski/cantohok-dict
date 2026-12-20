@@ -1,26 +1,26 @@
 {
   "id": "f1xtq91l",
   "partOfSpeech": "noun",
+  "meaning": "ability in a language",
   "english": [
     {
       "id": "th2w8ymv",
-      "word": "language competence",
-      "meaning": "ability in a language",
-      "exampleSentences": [
-        {
-          "id": "8f3ngzvt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40829287"
-        },
-        {
-          "id": "72df53mx",
-          "corpus": "cantohok",
-          "line": "72df53mx"
-        }
-      ]
+      "word": "language competence"
     }
   ],
   "traditional": "語言能力",
   "jyutping": "jyu5 jin4 nang4 lik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8f3ngzvt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40829287"
+    },
+    {
+      "id": "72df53mx",
+      "corpus": "cantohok",
+      "line": "72df53mx"
+    }
+  ]
 }

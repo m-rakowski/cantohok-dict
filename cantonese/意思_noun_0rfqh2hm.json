@@ -1,50 +1,46 @@
 {
   "id": "0rfqh2hm",
   "partOfSpeech": "noun",
+  "meaning": "a person's wishes or intention",
   "english": [
     {
       "id": "33updi4t",
-      "word": "will",
-      "meaning": "a person's wishes or intention",
-      "note": "more often means \"meaning\". Careful: a written legal will is [遺囑 wai4 zuk1](1lh2p0jp).",
-      "exampleSentences": [
-        {
-          "id": "82qfj86x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35516663"
-        },
-        {
-          "id": "f4jsl6bp",
-          "corpus": "hkcancor",
-          "line": "ece480d1bdda7034"
-        },
-        {
-          "id": "fi3grqi0",
-          "corpus": "cantohok",
-          "line": "3fa4i27f"
-        },
-        {
-          "id": "yvnstcwp",
-          "corpus": "cantohok",
-          "line": "yvnstcwp"
-        }
-      ]
+      "word": "will"
     },
     {
       "id": "x3xpixfy",
-      "word": "wishes",
-      "meaning": "a person's wishes or intention",
-      "note": "more often means \"meaning\". Careful: a written legal will is [遺囑 wai4 zuk1](1lh2p0jp).",
-      "exampleSentences": [
-        {
-          "id": "ytis2u65",
-          "corpus": "cantohok",
-          "line": "arns4tdu"
-        }
-      ]
+      "word": "wishes"
     }
   ],
   "traditional": "意思",
   "jyutping": "ji3 si1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "more often means \"meaning\". Careful: a written legal will is [遺囑 wai4 zuk1](1lh2p0jp).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "82qfj86x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35516663"
+    },
+    {
+      "id": "f4jsl6bp",
+      "corpus": "hkcancor",
+      "line": "ece480d1bdda7034"
+    },
+    {
+      "id": "fi3grqi0",
+      "corpus": "cantohok",
+      "line": "3fa4i27f"
+    },
+    {
+      "id": "yvnstcwp",
+      "corpus": "cantohok",
+      "line": "yvnstcwp"
+    },
+    {
+      "id": "ytis2u65",
+      "corpus": "cantohok",
+      "line": "arns4tdu"
+    }
+  ]
 }

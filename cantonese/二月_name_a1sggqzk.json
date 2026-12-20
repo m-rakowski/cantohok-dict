@@ -1,37 +1,37 @@
 {
   "id": "a1sggqzk",
   "partOfSpeech": "name",
+  "meaning": "second month of the year",
   "english": [
     {
       "id": "a5h88gtp",
-      "word": "February",
-      "meaning": "second month of the year",
-      "note": "literally \"two month\". For a date, the month comes first, then the day: 二月廿八號 ji6 jyut6 jaa6 baat3 hou6 \"February 28\"",
-      "exampleSentences": [
-        {
-          "id": "wit4g2il",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041539"
-        },
-        {
-          "id": "1lgp76oe",
-          "corpus": "hkcancor",
-          "line": "f65e128ed573907b"
-        },
-        {
-          "id": "tmcgs44u",
-          "corpus": "cantohok",
-          "line": "tmcgs44u"
-        },
-        {
-          "id": "xj7kr1uy",
-          "corpus": "tatoeba",
-          "line": "422026"
-        }
-      ]
+      "word": "February"
     }
   ],
   "traditional": "二月",
   "jyutping": "ji6 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "literally \"two month\". For a date, the month comes first, then the day: 二月廿八號 ji6 jyut6 jaa6 baat3 hou6 \"February 28\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "wit4g2il",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041539"
+    },
+    {
+      "id": "1lgp76oe",
+      "corpus": "hkcancor",
+      "line": "f65e128ed573907b"
+    },
+    {
+      "id": "tmcgs44u",
+      "corpus": "cantohok",
+      "line": "tmcgs44u"
+    },
+    {
+      "id": "xj7kr1uy",
+      "corpus": "tatoeba",
+      "line": "422026"
+    }
+  ]
 }

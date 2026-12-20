@@ -1,47 +1,45 @@
 {
   "id": "7yov3uog",
   "partOfSpeech": "verb",
+  "meaning": "harvest or reap crops",
   "english": [
     {
       "id": "25625wv6",
-      "word": "harvest",
-      "meaning": "harvest or reap crops",
-      "exampleSentences": [
-        {
-          "id": "kl32uxl1",
-          "corpus": "cantohok",
-          "line": "32pa52l2"
-        },
-        {
-          "id": "4xer171x",
-          "corpus": "cantohok",
-          "line": "4xer171x"
-        },
-        {
-          "id": "zx2rpcl7",
-          "corpus": "cantohok",
-          "line": "ot8rwsx4"
-        },
-        {
-          "id": "1yauc5qh",
-          "corpus": "cantohok",
-          "line": "i1j6ran4"
-        },
-        {
-          "id": "cz6j53y7",
-          "corpus": "cantohok",
-          "line": "fxcohtha"
-        }
-      ]
+      "word": "harvest"
     },
     {
       "id": "7m9x4478",
-      "word": "reap",
-      "meaning": "harvest or reap crops",
-      "exampleSentences": []
+      "word": "reap"
     }
   ],
   "traditional": "收割",
   "jyutping": "sau1 got3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kl32uxl1",
+      "corpus": "cantohok",
+      "line": "32pa52l2"
+    },
+    {
+      "id": "4xer171x",
+      "corpus": "cantohok",
+      "line": "4xer171x"
+    },
+    {
+      "id": "zx2rpcl7",
+      "corpus": "cantohok",
+      "line": "ot8rwsx4"
+    },
+    {
+      "id": "1yauc5qh",
+      "corpus": "cantohok",
+      "line": "i1j6ran4"
+    },
+    {
+      "id": "cz6j53y7",
+      "corpus": "cantohok",
+      "line": "fxcohtha"
+    }
+  ]
 }

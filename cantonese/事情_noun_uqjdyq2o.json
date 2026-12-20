@@ -1,36 +1,36 @@
 {
   "id": "uqjdyq2o",
   "partOfSpeech": "noun",
+  "meaning": "a matter, something that happens",
   "english": [
     {
       "id": "praqarqq",
-      "word": "affair",
-      "meaning": "a matter, something that happens",
-      "exampleSentences": [
-        {
-          "id": "nvb99rg9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38903467"
-        },
-        {
-          "id": "rfvs1d3e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39174100"
-        },
-        {
-          "id": "h6qbq9ba",
-          "corpus": "cantohok",
-          "line": "h6qbq9ba"
-        },
-        {
-          "id": "7od1k1tc",
-          "corpus": "hambaanglaang",
-          "line": "00235#0050"
-        }
-      ]
+      "word": "affair"
     }
   ],
   "traditional": "事情",
   "jyutping": "si6 cing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nvb99rg9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38903467"
+    },
+    {
+      "id": "rfvs1d3e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39174100"
+    },
+    {
+      "id": "h6qbq9ba",
+      "corpus": "cantohok",
+      "line": "h6qbq9ba"
+    },
+    {
+      "id": "7od1k1tc",
+      "corpus": "hambaanglaang",
+      "line": "00235#0050"
+    }
+  ]
 }

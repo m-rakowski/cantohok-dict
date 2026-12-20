@@ -1,26 +1,26 @@
 {
   "id": "6g1g3dvw",
   "partOfSpeech": "noun",
+  "meaning": "self-service",
   "english": [
     {
       "id": "tg2q7q3d",
-      "word": "self-service",
-      "meaning": "self-service",
-      "exampleSentences": [
-        {
-          "id": "safjraqg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34941438"
-        },
-        {
-          "id": "zns3ybt3",
-          "corpus": "cantohok",
-          "line": "zns3ybt3"
-        }
-      ]
+      "word": "self-service"
     }
   ],
   "traditional": "自助服務",
   "jyutping": "zi6 zo6 fuk6 mou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "safjraqg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34941438"
+    },
+    {
+      "id": "zns3ybt3",
+      "corpus": "cantohok",
+      "line": "zns3ybt3"
+    }
+  ]
 }

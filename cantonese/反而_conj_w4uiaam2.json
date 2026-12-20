@@ -1,27 +1,27 @@
 {
   "id": "w4uiaam2",
   "partOfSpeech": "conj",
+  "meaning": "but on the contrary",
   "english": [
     {
       "id": "8xrk4dl4",
-      "word": "whereas",
-      "meaning": "but on the contrary",
-      "note": "Careful: not for simply comparing two different things. It marks something that goes against what you'd expect",
-      "exampleSentences": [
-        {
-          "id": "adf2cay6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879925"
-        },
-        {
-          "id": "bpk9f48l",
-          "corpus": "cantohok",
-          "line": "bpk9f48l"
-        }
-      ]
+      "word": "whereas"
     }
   ],
   "traditional": "反而",
   "jyutping": "faan2 ji4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "Careful: not for simply comparing two different things. It marks something that goes against what you'd expect",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "adf2cay6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879925"
+    },
+    {
+      "id": "bpk9f48l",
+      "corpus": "cantohok",
+      "line": "bpk9f48l"
+    }
+  ]
 }

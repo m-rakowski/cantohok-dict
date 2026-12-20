@@ -1,26 +1,26 @@
 {
   "id": "x86engl1",
   "partOfSpeech": "verb",
+  "meaning": "laugh quietly to oneself",
   "english": [
     {
       "id": "5rk6dnmu",
-      "word": "snicker",
-      "meaning": "laugh quietly to oneself",
-      "exampleSentences": [
-        {
-          "id": "g6zetw06",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807911"
-        },
-        {
-          "id": "ogvlr5s6",
-          "corpus": "cantohok",
-          "line": "mnhnpk1e"
-        }
-      ]
+      "word": "snicker"
     }
   ],
   "traditional": "偷笑",
   "jyutping": "tau1 siu3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "g6zetw06",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807911"
+    },
+    {
+      "id": "ogvlr5s6",
+      "corpus": "cantohok",
+      "line": "mnhnpk1e"
+    }
+  ]
 }

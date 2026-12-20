@@ -1,66 +1,60 @@
 {
   "id": "0ngeb1oa",
   "partOfSpeech": "verb",
+  "meaning": "to put something away out of sight, hide it",
   "english": [
     {
       "id": "24s257fd",
-      "word": "hide",
-      "meaning": "to put something away out of sight, hide it",
-      "note": "for things, eg. money or a present: 收埋咗 sau1 maai4 zo2 \"hidden, put away\". For hiding yourself, see: [匿埋 nei1 maai4](bca5liv2)",
-      "exampleSentences": [
-        {
-          "id": "mdgnca99",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228101"
-        },
-        {
-          "id": "y3d82n9k",
-          "corpus": "cantohok",
-          "line": "y3d82n9k"
-        },
-        {
-          "id": "21szde82",
-          "corpus": "tatoeba",
-          "line": "400177"
-        },
-        {
-          "id": "7n2z0gw1",
-          "corpus": "cantohok",
-          "line": "2i2t8cyy"
-        },
-        {
-          "id": "0uk42gl9",
-          "corpus": "hambaanglaang",
-          "line": "00130p#0002"
-        },
-        {
-          "id": "6rh1wehn",
-          "corpus": "cantohok",
-          "line": "6rh1wehn"
-        },
-        {
-          "id": "pi1ilb7z",
-          "corpus": "cantohok",
-          "line": "ndcf3uyv"
-        }
-      ]
+      "word": "hide"
     },
     {
       "id": "xy5uif8j",
-      "word": "conceal",
-      "meaning": "to put something away out of sight, hide it",
-      "note": "for things, eg. money or a present: 收埋咗 sau1 maai4 zo2 \"hidden, put away\". For hiding yourself, see: [匿埋 nei1 maai4](bca5liv2)",
-      "exampleSentences": []
+      "word": "conceal"
     },
     {
       "id": "4dwggjgk",
-      "word": "put away",
-      "meaning": "to put something away out of sight, hide it",
-      "note": "for things, eg. money or a present: 收埋咗 sau1 maai4 zo2 \"hidden, put away\". For hiding yourself, see: [匿埋 nei1 maai4](bca5liv2)",
-      "exampleSentences": []
+      "word": "put away"
     }
   ],
   "traditional": "收埋",
   "jyutping": "sau1 maai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for things, eg. money or a present: 收埋咗 sau1 maai4 zo2 \"hidden, put away\". For hiding yourself, see: [匿埋 nei1 maai4](bca5liv2)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mdgnca99",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228101"
+    },
+    {
+      "id": "y3d82n9k",
+      "corpus": "cantohok",
+      "line": "y3d82n9k"
+    },
+    {
+      "id": "21szde82",
+      "corpus": "tatoeba",
+      "line": "400177"
+    },
+    {
+      "id": "7n2z0gw1",
+      "corpus": "cantohok",
+      "line": "2i2t8cyy"
+    },
+    {
+      "id": "0uk42gl9",
+      "corpus": "hambaanglaang",
+      "line": "00130p#0002"
+    },
+    {
+      "id": "6rh1wehn",
+      "corpus": "cantohok",
+      "line": "6rh1wehn"
+    },
+    {
+      "id": "pi1ilb7z",
+      "corpus": "cantohok",
+      "line": "ndcf3uyv"
+    }
+  ]
 }

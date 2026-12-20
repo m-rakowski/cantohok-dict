@@ -1,60 +1,56 @@
 {
   "id": "zclmoxq1",
   "partOfSpeech": "adj",
+  "meaning": "on time, not late",
   "english": [
     {
       "id": "txxtkr76",
-      "word": "timely",
-      "meaning": "on time, not late",
-      "note": "for people, trains, meetings. Goes before the verb: 準時嚟 zeon2 si4 lai4 \"come on time\". The opposite of arriving on time is [遲到 ci4 dou3](leb8svee) \"be late\".",
-      "exampleSentences": [
-        {
-          "id": "ys9nbt6t",
-          "corpus": "tatoeba",
-          "line": "5794960"
-        },
-        {
-          "id": "purrfs4u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40817950"
-        },
-        {
-          "id": "hjpak7xh",
-          "corpus": "tatoeba",
-          "line": "5794963"
-        },
-        {
-          "id": "mz6ypy7a",
-          "corpus": "tatoeba",
-          "line": "12107596"
-        },
-        {
-          "id": "zqkchchg",
-          "corpus": "tatoeba",
-          "line": "5794972"
-        }
-      ]
+      "word": "timely"
     },
     {
       "id": "7lksj8oa",
-      "word": "punctual",
-      "meaning": "on time, not late",
-      "note": "for people, trains, meetings. Goes before the verb: 準時嚟 zeon2 si4 lai4 \"come on time\". The opposite of arriving on time is [遲到 ci4 dou3](leb8svee) \"be late\".",
-      "exampleSentences": [
-        {
-          "id": "vyj76xdg",
-          "corpus": "tatoeba",
-          "line": "5794984"
-        },
-        {
-          "id": "6o2byent",
-          "corpus": "tatoeba",
-          "line": "5794987"
-        }
-      ]
+      "word": "punctual"
     }
   ],
   "traditional": "準時",
   "jyutping": "zeon2 si4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for people, trains, meetings. Goes before the verb: 準時嚟 zeon2 si4 lai4 \"come on time\". The opposite of arriving on time is [遲到 ci4 dou3](leb8svee) \"be late\".",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ys9nbt6t",
+      "corpus": "tatoeba",
+      "line": "5794960"
+    },
+    {
+      "id": "purrfs4u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40817950"
+    },
+    {
+      "id": "hjpak7xh",
+      "corpus": "tatoeba",
+      "line": "5794963"
+    },
+    {
+      "id": "mz6ypy7a",
+      "corpus": "tatoeba",
+      "line": "12107596"
+    },
+    {
+      "id": "zqkchchg",
+      "corpus": "tatoeba",
+      "line": "5794972"
+    },
+    {
+      "id": "vyj76xdg",
+      "corpus": "tatoeba",
+      "line": "5794984"
+    },
+    {
+      "id": "6o2byent",
+      "corpus": "tatoeba",
+      "line": "5794987"
+    }
+  ]
 }

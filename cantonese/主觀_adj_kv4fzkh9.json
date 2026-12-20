@@ -1,37 +1,37 @@
 {
   "id": "kv4fzkh9",
   "partOfSpeech": "adj",
+  "meaning": "based on personal feelings, not facts",
   "english": [
     {
       "id": "i7omdmdl",
-      "word": "subjective",
-      "meaning": "based on personal feelings, not facts",
-      "note": "opposite: [客觀 haak3 gun1](044n5zzt) \"objective\"",
-      "exampleSentences": [
-        {
-          "id": "p5l9tg8v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37047350"
-        },
-        {
-          "id": "6srnyqyt",
-          "corpus": "cantohok",
-          "line": "6srnyqyt"
-        },
-        {
-          "id": "2a0l4tbr",
-          "corpus": "tatoeba",
-          "line": "389947"
-        },
-        {
-          "id": "a6m0kbz1",
-          "corpus": "hambaanglaang",
-          "line": "00201#0032"
-        }
-      ]
+      "word": "subjective"
     }
   ],
   "traditional": "主觀",
   "jyutping": "zyu2 gun1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [客觀 haak3 gun1](044n5zzt) \"objective\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "p5l9tg8v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37047350"
+    },
+    {
+      "id": "6srnyqyt",
+      "corpus": "cantohok",
+      "line": "6srnyqyt"
+    },
+    {
+      "id": "2a0l4tbr",
+      "corpus": "tatoeba",
+      "line": "389947"
+    },
+    {
+      "id": "a6m0kbz1",
+      "corpus": "hambaanglaang",
+      "line": "00201#0032"
+    }
+  ]
 }

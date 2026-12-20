@@ -1,38 +1,35 @@
 {
   "id": "lhn4czvi",
   "partOfSpeech": "noun",
+  "meaning": "assumption or hypothesis",
   "english": [
     {
       "id": "n2mmgam3",
-      "word": "assumption",
-      "meaning": "assumption or hypothesis",
-      "exampleSentences": [
-        {
-          "id": "21oksg40",
-          "corpus": "cantohok",
-          "line": "21oksg40"
-        },
-        {
-          "id": "o0ycqwf8",
-          "corpus": "cantohok",
-          "line": "o0ycqwf8"
-        }
-      ]
+      "word": "assumption"
     },
     {
       "id": "tp2ofus6",
-      "word": "hypothesis",
-      "meaning": "assumption or hypothesis",
-      "exampleSentences": [
-        {
-          "id": "bsq2cgwr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881716"
-        }
-      ]
+      "word": "hypothesis"
     }
   ],
   "traditional": "假設",
   "jyutping": "gaa2 cit3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "21oksg40",
+      "corpus": "cantohok",
+      "line": "21oksg40"
+    },
+    {
+      "id": "o0ycqwf8",
+      "corpus": "cantohok",
+      "line": "o0ycqwf8"
+    },
+    {
+      "id": "bsq2cgwr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881716"
+    }
+  ]
 }

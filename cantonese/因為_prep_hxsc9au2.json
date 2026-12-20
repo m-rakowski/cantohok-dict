@@ -1,45 +1,41 @@
 {
   "id": "hxsc9au2",
   "partOfSpeech": "prep",
+  "meaning": "because of, due to",
   "english": [
     {
       "id": "z28as8ml",
-      "word": "because of",
-      "meaning": "because of, due to",
-      "note": "goes before the reason. Also means \"because\" before a whole sentence. [由於 jau4 jyu1](yqyn5g1e) is more formal",
-      "exampleSentences": [
-        {
-          "id": "1n36cbdi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31930021"
-        },
-        {
-          "id": "6xliyrqt",
-          "corpus": "cantohok",
-          "line": "6xliyrqt"
-        },
-        {
-          "id": "20j5yi14",
-          "corpus": "cantohok",
-          "line": "w6c62vbt"
-        }
-      ]
+      "word": "because of"
     },
     {
       "id": "1hb80ds2",
-      "word": "owing to",
-      "meaning": "because of, due to",
-      "note": "goes before the reason. Also means \"because\" before a whole sentence. [由於 jau4 jyu1](yqyn5g1e) is more formal",
-      "exampleSentences": [
-        {
-          "id": "sanp5pco",
-          "corpus": "cantohok",
-          "line": "sanp5pco"
-        }
-      ]
+      "word": "owing to"
     }
   ],
   "traditional": "因為",
   "jyutping": "jan1 wai6",
-  "cantonesePartOfSpeech": "preposition"
+  "note": "goes before the reason. Also means \"because\" before a whole sentence. [由於 jau4 jyu1](yqyn5g1e) is more formal",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "1n36cbdi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31930021"
+    },
+    {
+      "id": "6xliyrqt",
+      "corpus": "cantohok",
+      "line": "6xliyrqt"
+    },
+    {
+      "id": "20j5yi14",
+      "corpus": "cantohok",
+      "line": "w6c62vbt"
+    },
+    {
+      "id": "sanp5pco",
+      "corpus": "cantohok",
+      "line": "sanp5pco"
+    }
+  ]
 }

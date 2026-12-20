@@ -1,37 +1,35 @@
 {
   "id": "5xcg2qam",
   "partOfSpeech": "noun",
+  "meaning": "account or portrayal in words",
   "english": [
     {
       "id": "xscnsxge",
-      "word": "description",
-      "meaning": "account or portrayal in words",
-      "exampleSentences": [
-        {
-          "id": "enhjtlwb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671365"
-        },
-        {
-          "id": "7zcccjcc",
-          "corpus": "cantohok",
-          "line": "7zcccjcc"
-        },
-        {
-          "id": "a0yq8d86",
-          "corpus": "cantohok",
-          "line": "p15xuo78"
-        }
-      ]
+      "word": "description"
     },
     {
       "id": "crcyx5ba",
-      "word": "depiction",
-      "meaning": "account or portrayal in words",
-      "exampleSentences": []
+      "word": "depiction"
     }
   ],
   "traditional": "描述",
   "jyutping": "miu4 seot6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "enhjtlwb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671365"
+    },
+    {
+      "id": "7zcccjcc",
+      "corpus": "cantohok",
+      "line": "7zcccjcc"
+    },
+    {
+      "id": "a0yq8d86",
+      "corpus": "cantohok",
+      "line": "p15xuo78"
+    }
+  ]
 }

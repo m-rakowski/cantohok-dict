@@ -1,33 +1,30 @@
 {
   "id": "rhpwjz3b",
   "partOfSpeech": "noun",
+  "meaning": "boasting, big talk",
   "english": [
     {
       "id": "tjxf5m0e",
-      "word": "boast",
-      "meaning": "boasting, big talk",
-      "exampleSentences": [
-        {
-          "id": "y3v9zbvt",
-          "corpus": "cantohok",
-          "line": "y3v9zbvt"
-        }
-      ]
+      "word": "boast"
     },
     {
       "id": "w816y4fv",
-      "word": "brag",
-      "meaning": "boasting, big talk",
-      "exampleSentences": [
-        {
-          "id": "vcer193h",
-          "corpus": "cantohok",
-          "line": "vcer193h"
-        }
-      ]
+      "word": "brag"
     }
   ],
   "traditional": "吹牛",
   "jyutping": "ceoi1 ngau4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "y3v9zbvt",
+      "corpus": "cantohok",
+      "line": "y3v9zbvt"
+    },
+    {
+      "id": "vcer193h",
+      "corpus": "cantohok",
+      "line": "vcer193h"
+    }
+  ]
 }

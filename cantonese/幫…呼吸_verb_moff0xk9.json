@@ -1,37 +1,37 @@
 {
   "id": "moff0xk9",
   "partOfSpeech": "verb",
+  "meaning": "help a patient breathe",
   "english": [
     {
       "id": "028lyv0j",
-      "word": "ventilate",
-      "meaning": "help a patient breathe",
-      "note": "the person being helped goes in the gap, between 幫 bong1 and 呼吸 fu1 kap1",
-      "exampleSentences": [
-        {
-          "id": "fuprbz2c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011295"
-        },
-        {
-          "id": "t5mk0pax",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071498"
-        },
-        {
-          "id": "lyy1lsio",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41010950"
-        },
-        {
-          "id": "4ojk06fd",
-          "corpus": "cantohok",
-          "line": "4ojk06fd"
-        }
-      ]
+      "word": "ventilate"
     }
   ],
   "traditional": "幫…呼吸",
   "jyutping": "bong1 … fu1 kap1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person being helped goes in the gap, between 幫 bong1 and 呼吸 fu1 kap1",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "fuprbz2c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011295"
+    },
+    {
+      "id": "t5mk0pax",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071498"
+    },
+    {
+      "id": "lyy1lsio",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41010950"
+    },
+    {
+      "id": "4ojk06fd",
+      "corpus": "cantohok",
+      "line": "4ojk06fd"
+    }
+  ]
 }

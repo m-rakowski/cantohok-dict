@@ -1,45 +1,41 @@
 {
   "id": "v16zxvml",
   "partOfSpeech": "noun",
+  "meaning": "statement of what is expected to happen",
   "english": [
     {
       "id": "dvvsx7vr",
-      "word": "prediction",
-      "meaning": "statement of what is expected to happen",
-      "note": "a weather forecast is [天氣預報 tin1 hei3 jyu6 bou3](mww837ww)",
-      "exampleSentences": [
-        {
-          "id": "4jaaeibq",
-          "corpus": "cantohok",
-          "line": "v4mt40ay"
-        },
-        {
-          "id": "lzjdi1xq",
-          "corpus": "cantohok",
-          "line": "lzjdi1xq"
-        }
-      ]
+      "word": "prediction"
     },
     {
       "id": "ngklp8dr",
-      "word": "forecast",
-      "meaning": "statement of what is expected to happen",
-      "note": "a weather forecast is [天氣預報 tin1 hei3 jyu6 bou3](mww837ww)",
-      "exampleSentences": [
-        {
-          "id": "h4ltkade",
-          "corpus": "cantohok",
-          "line": "h4ltkade"
-        },
-        {
-          "id": "rzzarcco",
-          "corpus": "cantohok",
-          "line": "04kpla82"
-        }
-      ]
+      "word": "forecast"
     }
   ],
   "traditional": "預測",
   "jyutping": "jyu6 cak1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a weather forecast is [天氣預報 tin1 hei3 jyu6 bou3](mww837ww)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4jaaeibq",
+      "corpus": "cantohok",
+      "line": "v4mt40ay"
+    },
+    {
+      "id": "lzjdi1xq",
+      "corpus": "cantohok",
+      "line": "lzjdi1xq"
+    },
+    {
+      "id": "h4ltkade",
+      "corpus": "cantohok",
+      "line": "h4ltkade"
+    },
+    {
+      "id": "rzzarcco",
+      "corpus": "cantohok",
+      "line": "04kpla82"
+    }
+  ]
 }

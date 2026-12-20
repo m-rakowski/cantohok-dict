@@ -1,37 +1,32 @@
 {
   "id": "1a3l6vk1",
   "partOfSpeech": "noun",
+  "meaning": "traitor who informs on their own side",
   "english": [
     {
       "id": "nge99inv",
-      "word": "snitch",
-      "meaning": "traitor who informs on their own side",
-      "register": "slang",
-      "note": "slang and strongly insulting. The neutral word for an informer is [線人 sin3 jan4](97oaxvsa)",
-      "exampleSentences": [
-        {
-          "id": "pgb5rggh",
-          "corpus": "cantohok",
-          "line": "pgb5rggh"
-        }
-      ]
+      "word": "snitch"
     },
     {
       "id": "gh5pas94",
-      "word": "informer",
-      "meaning": "traitor who informs on their own side",
-      "register": "slang",
-      "note": "slang and strongly insulting. The neutral word for an informer is [線人 sin3 jan4](97oaxvsa)",
-      "exampleSentences": [
-        {
-          "id": "e4lxvs1t",
-          "corpus": "cantohok",
-          "line": "e4lxvs1t"
-        }
-      ]
+      "word": "informer"
     }
   ],
   "traditional": "二五仔",
   "jyutping": "ji6 ng5 zai2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "slang",
+  "note": "slang and strongly insulting. The neutral word for an informer is [線人 sin3 jan4](97oaxvsa)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pgb5rggh",
+      "corpus": "cantohok",
+      "line": "pgb5rggh"
+    },
+    {
+      "id": "e4lxvs1t",
+      "corpus": "cantohok",
+      "line": "e4lxvs1t"
+    }
+  ]
 }

@@ -1,50 +1,44 @@
 {
   "id": "gcu68lob",
   "partOfSpeech": "noun",
+  "meaning": "small house, hut or cabin",
   "english": [
     {
       "id": "p0tpd6mu",
-      "word": "hut",
-      "meaning": "small house, hut or cabin",
-      "exampleSentences": [
-        {
-          "id": "ggh05spq",
-          "corpus": "cantohok",
-          "line": "ggh05spq"
-        }
-      ]
+      "word": "hut"
     },
     {
       "id": "zjbqzr8y",
-      "word": "cottage",
-      "meaning": "small house, hut or cabin",
-      "exampleSentences": [
-        {
-          "id": "lf4jf40h",
-          "corpus": "cantohok",
-          "line": "lf4jf40h"
-        },
-        {
-          "id": "tkb12umw",
-          "corpus": "cantohok",
-          "line": "ux29h9rk"
-        }
-      ]
+      "word": "cottage"
     },
     {
       "id": "8lt69pnq",
-      "word": "lodge",
-      "meaning": "small house, hut or cabin",
-      "exampleSentences": [
-        {
-          "id": "td39wczb",
-          "corpus": "cantohok",
-          "line": "td39wczb"
-        }
-      ]
+      "word": "lodge"
     }
   ],
   "traditional": "小屋",
   "jyutping": "siu2 uk1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ggh05spq",
+      "corpus": "cantohok",
+      "line": "ggh05spq"
+    },
+    {
+      "id": "lf4jf40h",
+      "corpus": "cantohok",
+      "line": "lf4jf40h"
+    },
+    {
+      "id": "tkb12umw",
+      "corpus": "cantohok",
+      "line": "ux29h9rk"
+    },
+    {
+      "id": "td39wczb",
+      "corpus": "cantohok",
+      "line": "td39wczb"
+    }
+  ]
 }

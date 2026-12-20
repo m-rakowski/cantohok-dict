@@ -1,65 +1,61 @@
 {
   "id": "eqihwi38",
   "partOfSpeech": "adj",
+  "meaning": "wretched; terribly sad",
   "english": [
     {
       "id": "omnnr76j",
-      "word": "miserable",
-      "meaning": "wretched; terribly sad",
-      "note": "common in speech as a sympathetic reaction to someone's bad luck, like \"that's awful\"",
-      "exampleSentences": [
-        {
-          "id": "d3g7sx2z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39215036"
-        },
-        {
-          "id": "d66aoqyw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39103144"
-        },
-        {
-          "id": "pjsq65wg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173739"
-        },
-        {
-          "id": "m1iifu3v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272030"
-        },
-        {
-          "id": "mihs6t80",
-          "corpus": "hkcancor",
-          "line": "8f0c8fcf06c7d946"
-        },
-        {
-          "id": "k9nu9cxh",
-          "corpus": "cantohok",
-          "line": "k9nu9cxh"
-        }
-      ]
+      "word": "miserable"
     },
     {
       "id": "151lenw2",
-      "word": "tragic",
-      "meaning": "wretched; terribly sad",
-      "note": "common in speech as a sympathetic reaction to someone's bad luck, like \"that's awful\"",
-      "exampleSentences": [
-        {
-          "id": "9oeuq0wx",
-          "corpus": "hkcancor",
-          "line": "21ab79ff0e485ac0"
-        },
-        {
-          "id": "9l6jllay",
-          "corpus": "cantohok",
-          "line": "9l6jllay"
-        }
-      ]
+      "word": "tragic"
     }
   ],
   "traditional": "慘",
   "jyutping": "caam2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "common in speech as a sympathetic reaction to someone's bad luck, like \"that's awful\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "d3g7sx2z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39215036"
+    },
+    {
+      "id": "d66aoqyw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39103144"
+    },
+    {
+      "id": "pjsq65wg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173739"
+    },
+    {
+      "id": "m1iifu3v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272030"
+    },
+    {
+      "id": "mihs6t80",
+      "corpus": "hkcancor",
+      "line": "8f0c8fcf06c7d946"
+    },
+    {
+      "id": "k9nu9cxh",
+      "corpus": "cantohok",
+      "line": "k9nu9cxh"
+    },
+    {
+      "id": "9oeuq0wx",
+      "corpus": "hkcancor",
+      "line": "21ab79ff0e485ac0"
+    },
+    {
+      "id": "9l6jllay",
+      "corpus": "cantohok",
+      "line": "9l6jllay"
+    }
+  ]
 }

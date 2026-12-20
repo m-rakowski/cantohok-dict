@@ -1,43 +1,40 @@
 {
   "id": "168hyj9t",
   "partOfSpeech": "adj",
+  "meaning": "giving help, doing good",
   "english": [
     {
       "id": "bt8kbbm5",
-      "word": "helpful",
-      "meaning": "giving help, doing good",
-      "exampleSentences": [
-        {
-          "id": "3cmdwm85",
-          "corpus": "cantohok",
-          "line": "3cmdwm85"
-        },
-        {
-          "id": "z0z0iu12",
-          "corpus": "cantohok",
-          "line": "slhq24hh"
-        },
-        {
-          "id": "2yc2emi3",
-          "corpus": "cantohok",
-          "line": "42sx6xju"
-        }
-      ]
+      "word": "helpful"
     },
     {
       "id": "gwffusyg",
-      "word": "beneficial",
-      "meaning": "giving help, doing good",
-      "exampleSentences": [
-        {
-          "id": "etu9n0od",
-          "corpus": "cantohok",
-          "line": "etu9n0od"
-        }
-      ]
+      "word": "beneficial"
     }
   ],
   "traditional": "有幫助",
   "jyutping": "jau5 bong1 zo6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "3cmdwm85",
+      "corpus": "cantohok",
+      "line": "3cmdwm85"
+    },
+    {
+      "id": "z0z0iu12",
+      "corpus": "cantohok",
+      "line": "slhq24hh"
+    },
+    {
+      "id": "2yc2emi3",
+      "corpus": "cantohok",
+      "line": "42sx6xju"
+    },
+    {
+      "id": "etu9n0od",
+      "corpus": "cantohok",
+      "line": "etu9n0od"
+    }
+  ]
 }

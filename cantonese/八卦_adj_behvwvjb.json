@@ -1,35 +1,31 @@
 {
   "id": "behvwvjb",
   "partOfSpeech": "adj",
+  "meaning": "nosy, fond of gossip",
   "english": [
     {
       "id": "7v0pv6r4",
-      "word": "nosy",
-      "meaning": "nosy, fond of gossip",
-      "note": "for someone who pries into other people's business or loves gossip. The verb \"to gossip\" is [講八卦 gong2 baat3 gwaa3](npad53ik)",
-      "exampleSentences": [
-        {
-          "id": "jeew7bco",
-          "corpus": "cantohok",
-          "line": "jeew7bco"
-        }
-      ]
+      "word": "nosy"
     },
     {
       "id": "o35cnfa1",
-      "word": "gossipy",
-      "meaning": "nosy, fond of gossip",
-      "note": "for someone who pries into other people's business or loves gossip. The verb \"to gossip\" is [講八卦 gong2 baat3 gwaa3](npad53ik)",
-      "exampleSentences": [
-        {
-          "id": "gxu1wxg6",
-          "corpus": "cantohok",
-          "line": "gxu1wxg6"
-        }
-      ]
+      "word": "gossipy"
     }
   ],
   "traditional": "八卦",
   "jyutping": "baat3 gwaa3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for someone who pries into other people's business or loves gossip. The verb \"to gossip\" is [講八卦 gong2 baat3 gwaa3](npad53ik)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "jeew7bco",
+      "corpus": "cantohok",
+      "line": "jeew7bco"
+    },
+    {
+      "id": "gxu1wxg6",
+      "corpus": "cantohok",
+      "line": "gxu1wxg6"
+    }
+  ]
 }

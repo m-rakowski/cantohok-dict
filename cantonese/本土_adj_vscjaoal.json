@@ -1,36 +1,36 @@
 {
   "id": "vscjaoal",
   "partOfSpeech": "adj",
+  "meaning": "native to a place, local",
   "english": [
     {
       "id": "adzr0kh9",
-      "word": "native",
-      "meaning": "native to a place, local",
-      "exampleSentences": [
-        {
-          "id": "x8xlbgvw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895866"
-        },
-        {
-          "id": "p05hwnrn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39128511"
-        },
-        {
-          "id": "t6fp9mme",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858424"
-        },
-        {
-          "id": "zdxgfrg1",
-          "corpus": "cantohok",
-          "line": "zdxgfrg1"
-        }
-      ]
+      "word": "native"
     }
   ],
   "traditional": "本土",
   "jyutping": "bun2 tou2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "x8xlbgvw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895866"
+    },
+    {
+      "id": "p05hwnrn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39128511"
+    },
+    {
+      "id": "t6fp9mme",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858424"
+    },
+    {
+      "id": "zdxgfrg1",
+      "corpus": "cantohok",
+      "line": "zdxgfrg1"
+    }
+  ]
 }

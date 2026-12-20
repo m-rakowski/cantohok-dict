@@ -1,60 +1,56 @@
 {
   "id": "fq7jljqf",
   "partOfSpeech": "noun",
+  "meaning": "type or kind, such as of music or film",
   "english": [
     {
       "id": "d2bvnte6",
-      "word": "genre",
-      "meaning": "type or kind, such as of music or film",
-      "note": "to ask \"what kind of\", put 咩類型嘅 before the noun: 咩類型嘅音樂 me1 leoi6 jing4 ge3 jam1 ngok6 \"what kind of music?\"",
-      "exampleSentences": [
-        {
-          "id": "lkp7hck7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956375"
-        },
-        {
-          "id": "nszaqr6z",
-          "corpus": "cantohok",
-          "line": "nszaqr6z"
-        },
-        {
-          "id": "idg92dy0",
-          "corpus": "tatoeba",
-          "line": "3868871"
-        }
-      ]
+      "word": "genre"
     },
     {
       "id": "0ljle6wn",
-      "word": "category",
-      "meaning": "type or kind, such as of music or film",
-      "note": "to ask \"what kind of\", put 咩類型嘅 before the noun: 咩類型嘅音樂 me1 leoi6 jing4 ge3 jam1 ngok6 \"what kind of music?\"",
-      "exampleSentences": [
-        {
-          "id": "ofvlcms8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31372864"
-        },
-        {
-          "id": "0f9ru87p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156393"
-        },
-        {
-          "id": "ls6rwwr5",
-          "corpus": "tatoeba",
-          "line": "12053266"
-        },
-        {
-          "id": "v4mfik39",
-          "corpus": "cantohok",
-          "line": "p3eb373h"
-        }
-      ]
+      "word": "category"
     }
   ],
   "traditional": "類型",
   "jyutping": "leoi6 jing4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "to ask \"what kind of\", put 咩類型嘅 before the noun: 咩類型嘅音樂 me1 leoi6 jing4 ge3 jam1 ngok6 \"what kind of music?\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lkp7hck7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956375"
+    },
+    {
+      "id": "nszaqr6z",
+      "corpus": "cantohok",
+      "line": "nszaqr6z"
+    },
+    {
+      "id": "idg92dy0",
+      "corpus": "tatoeba",
+      "line": "3868871"
+    },
+    {
+      "id": "ofvlcms8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31372864"
+    },
+    {
+      "id": "0f9ru87p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156393"
+    },
+    {
+      "id": "ls6rwwr5",
+      "corpus": "tatoeba",
+      "line": "12053266"
+    },
+    {
+      "id": "v4mfik39",
+      "corpus": "cantohok",
+      "line": "p3eb373h"
+    }
+  ]
 }

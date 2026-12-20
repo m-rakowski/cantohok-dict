@@ -1,26 +1,26 @@
 {
   "id": "butgc0a9",
   "partOfSpeech": "prep",
+  "meaning": "added together, in total",
   "english": [
     {
       "id": "xc76sj4c",
-      "word": "combined",
-      "meaning": "added together, in total",
-      "exampleSentences": [
-        {
-          "id": "5ae2kwt0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924837"
-        },
-        {
-          "id": "bhcwl1ie",
-          "corpus": "cantohok",
-          "line": "bhcwl1ie"
-        }
-      ]
+      "word": "combined"
     }
   ],
   "traditional": "加埋",
   "jyutping": "gaa1 maai4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "5ae2kwt0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924837"
+    },
+    {
+      "id": "bhcwl1ie",
+      "corpus": "cantohok",
+      "line": "bhcwl1ie"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "kpx9mw5o",
   "partOfSpeech": "noun",
+  "meaning": "height above sea level",
   "english": [
     {
       "id": "m4rj99dp",
-      "word": "altitude",
-      "meaning": "height above sea level",
-      "exampleSentences": [
-        {
-          "id": "djm0df39",
-          "corpus": "cantohok",
-          "line": "djm0df39"
-        },
-        {
-          "id": "382ryzjx",
-          "corpus": "tatoeba",
-          "line": "2340476"
-        }
-      ]
+      "word": "altitude"
     }
   ],
   "traditional": "海拔",
   "jyutping": "hoi2 bat6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "djm0df39",
+      "corpus": "cantohok",
+      "line": "djm0df39"
+    },
+    {
+      "id": "382ryzjx",
+      "corpus": "tatoeba",
+      "line": "2340476"
+    }
+  ]
 }

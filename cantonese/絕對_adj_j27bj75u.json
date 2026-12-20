@@ -1,32 +1,32 @@
 {
   "id": "j27bj75u",
   "partOfSpeech": "adj",
+  "meaning": "absolute, without any exception",
   "english": [
     {
       "id": "e5oo2z5v",
-      "word": "absolute",
-      "meaning": "absolute, without any exception",
-      "note": "in speech, often heard before 唔 to mean \"definitely\": 絕對唔得 zyut6 deoi3 m4 dak1 \"absolutely not\"",
-      "exampleSentences": [
-        {
-          "id": "uu6u12je",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948948"
-        },
-        {
-          "id": "6xdf043q",
-          "corpus": "cantohok",
-          "line": "6xdf043q"
-        },
-        {
-          "id": "p1za3ax6",
-          "corpus": "tatoeba",
-          "line": "864572"
-        }
-      ]
+      "word": "absolute"
     }
   ],
   "traditional": "絕對",
   "jyutping": "zyut6 deoi3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "in speech, often heard before 唔 to mean \"definitely\": 絕對唔得 zyut6 deoi3 m4 dak1 \"absolutely not\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "uu6u12je",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948948"
+    },
+    {
+      "id": "6xdf043q",
+      "corpus": "cantohok",
+      "line": "6xdf043q"
+    },
+    {
+      "id": "p1za3ax6",
+      "corpus": "tatoeba",
+      "line": "864572"
+    }
+  ]
 }

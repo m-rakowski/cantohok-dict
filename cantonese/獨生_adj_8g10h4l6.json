@@ -1,37 +1,37 @@
 {
   "id": "8g10h4l6",
   "partOfSpeech": "adj",
+  "meaning": "being an only child, with no brothers or sisters",
   "english": [
     {
       "id": "kdgzref5",
-      "word": "only-child",
-      "meaning": "being an only child, with no brothers or sisters",
-      "note": "usually goes before 仔 or 女: 獨生仔 duk6 sang1 zai2 \"only son\", 獨生女 duk6 sang1 neoi2 \"only daughter\"",
-      "exampleSentences": [
-        {
-          "id": "xwsrpbhh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31449386"
-        },
-        {
-          "id": "lyapq749",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39019252"
-        },
-        {
-          "id": "x756zoph",
-          "corpus": "cantohok",
-          "line": "x756zoph"
-        },
-        {
-          "id": "x1sm7u1t",
-          "corpus": "tatoeba",
-          "line": "5375365"
-        }
-      ]
+      "word": "only-child"
     }
   ],
   "traditional": "獨生",
   "jyutping": "duk6 sang1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "usually goes before 仔 or 女: 獨生仔 duk6 sang1 zai2 \"only son\", 獨生女 duk6 sang1 neoi2 \"only daughter\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "xwsrpbhh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31449386"
+    },
+    {
+      "id": "lyapq749",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39019252"
+    },
+    {
+      "id": "x756zoph",
+      "corpus": "cantohok",
+      "line": "x756zoph"
+    },
+    {
+      "id": "x1sm7u1t",
+      "corpus": "tatoeba",
+      "line": "5375365"
+    }
+  ]
 }

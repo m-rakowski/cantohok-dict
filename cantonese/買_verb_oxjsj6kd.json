@@ -1,76 +1,72 @@
 {
   "id": "oxjsj6kd",
   "partOfSpeech": "verb",
+  "meaning": "purchase",
   "english": [
     {
       "id": "ft9kwa5m",
-      "word": "buy",
-      "meaning": "purchase",
-      "note": "eg. [買嘢 maai5 je5](oq1n8lr6) \"go shopping, buy things\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "b316c8on",
-          "corpus": "tatoeba",
-          "line": "5360900"
-        },
-        {
-          "id": "zn0pjhu5",
-          "corpus": "tatoeba",
-          "line": "6108443"
-        },
-        {
-          "id": "pbzelber",
-          "corpus": "tatoeba",
-          "line": "1692201"
-        },
-        {
-          "id": "0x3n9vwv",
-          "corpus": "tatoeba",
-          "line": "1579581"
-        },
-        {
-          "id": "dzx3krd1",
-          "corpus": "tatoeba",
-          "line": "1359752"
-        },
-        {
-          "id": "f35twcb5",
-          "corpus": "tatoeba",
-          "line": "973650"
-        },
-        {
-          "id": "5qy1saon",
-          "corpus": "tatoeba",
-          "line": "5949255"
-        },
-        {
-          "id": "1ucfmm81",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31753954"
-        },
-        {
-          "id": "70yf4t1r",
-          "corpus": "cantohok",
-          "line": "70yf4t1r"
-        }
-      ]
+      "word": "buy"
     },
     {
       "id": "a8ex4uz2",
-      "word": "purchase",
-      "meaning": "purchase",
-      "note": "eg. [買嘢 maai5 je5](oq1n8lr6) \"go shopping, buy things\"",
-      "exampleSentences": [
-        {
-          "id": "i5qm0x7u",
-          "corpus": "cantohok",
-          "line": "i5qm0x7u"
-        }
-      ]
+      "word": "purchase"
     }
   ],
   "traditional": "買",
   "jyutping": "maai5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. [買嘢 maai5 je5](oq1n8lr6) \"go shopping, buy things\"",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "b316c8on",
+      "corpus": "tatoeba",
+      "line": "5360900"
+    },
+    {
+      "id": "zn0pjhu5",
+      "corpus": "tatoeba",
+      "line": "6108443"
+    },
+    {
+      "id": "pbzelber",
+      "corpus": "tatoeba",
+      "line": "1692201"
+    },
+    {
+      "id": "0x3n9vwv",
+      "corpus": "tatoeba",
+      "line": "1579581"
+    },
+    {
+      "id": "dzx3krd1",
+      "corpus": "tatoeba",
+      "line": "1359752"
+    },
+    {
+      "id": "f35twcb5",
+      "corpus": "tatoeba",
+      "line": "973650"
+    },
+    {
+      "id": "5qy1saon",
+      "corpus": "tatoeba",
+      "line": "5949255"
+    },
+    {
+      "id": "1ucfmm81",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31753954"
+    },
+    {
+      "id": "70yf4t1r",
+      "corpus": "cantohok",
+      "line": "70yf4t1r"
+    },
+    {
+      "id": "i5qm0x7u",
+      "corpus": "cantohok",
+      "line": "i5qm0x7u"
+    }
+  ]
 }

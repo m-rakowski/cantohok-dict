@@ -1,73 +1,65 @@
 {
   "id": "qbsc8vod",
   "partOfSpeech": "noun",
+  "meaning": "chance that something will happen",
   "english": [
     {
       "id": "esfec8rd",
-      "word": "likelihood",
-      "meaning": "chance that something will happen",
-      "note": "also the everyday word for \"opportunity\". [有機會 jau5 gei1 wui6](w3884fz4) means \"likely\" or \"there's a chance\"",
-      "exampleSentences": [
-        {
-          "id": "n25l1lzh",
-          "corpus": "cantohok",
-          "line": "n25l1lzh"
-        },
-        {
-          "id": "hsngpr5p",
-          "corpus": "cantohok",
-          "line": "x0hdr1ll"
-        },
-        {
-          "id": "9792hvjp",
-          "corpus": "cantohok",
-          "line": "21srqzje"
-        }
-      ]
+      "word": "likelihood"
     },
     {
       "id": "80axzoen",
-      "word": "probability",
-      "meaning": "chance that something will happen",
-      "note": "also the everyday word for \"opportunity\". [有機會 jau5 gei1 wui6](w3884fz4) means \"likely\" or \"there's a chance\"",
-      "exampleSentences": [
-        {
-          "id": "c1fxkubl",
-          "corpus": "cantohok",
-          "line": "c1fxkubl"
-        },
-        {
-          "id": "2pdsuma1",
-          "corpus": "cantohok",
-          "line": "jfu2nyc2"
-        }
-      ]
+      "word": "probability"
     },
     {
       "id": "4ptun1q5",
-      "word": "possibility",
-      "meaning": "chance that something will happen",
-      "note": "also the everyday word for \"opportunity\". [有機會 jau5 gei1 wui6](w3884fz4) means \"likely\" or \"there's a chance\"",
-      "exampleSentences": [
-        {
-          "id": "xzb1qksa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966588"
-        },
-        {
-          "id": "hggudm06",
-          "corpus": "cantohok",
-          "line": "hggudm06"
-        },
-        {
-          "id": "qw2917oh",
-          "corpus": "cantohok",
-          "line": "bhjo44hc"
-        }
-      ]
+      "word": "possibility"
     }
   ],
   "traditional": "機會",
   "jyutping": "gei1 wui6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also the everyday word for \"opportunity\". [有機會 jau5 gei1 wui6](w3884fz4) means \"likely\" or \"there's a chance\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n25l1lzh",
+      "corpus": "cantohok",
+      "line": "n25l1lzh"
+    },
+    {
+      "id": "hsngpr5p",
+      "corpus": "cantohok",
+      "line": "x0hdr1ll"
+    },
+    {
+      "id": "9792hvjp",
+      "corpus": "cantohok",
+      "line": "21srqzje"
+    },
+    {
+      "id": "c1fxkubl",
+      "corpus": "cantohok",
+      "line": "c1fxkubl"
+    },
+    {
+      "id": "2pdsuma1",
+      "corpus": "cantohok",
+      "line": "jfu2nyc2"
+    },
+    {
+      "id": "xzb1qksa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966588"
+    },
+    {
+      "id": "hggudm06",
+      "corpus": "cantohok",
+      "line": "hggudm06"
+    },
+    {
+      "id": "qw2917oh",
+      "corpus": "cantohok",
+      "line": "bhjo44hc"
+    }
+  ]
 }

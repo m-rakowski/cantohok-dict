@@ -1,52 +1,52 @@
 {
   "id": "dq1oq57a",
   "partOfSpeech": "conj",
+  "meaning": "from a past point in time until now",
   "english": [
     {
       "id": "yy7s3hyh",
-      "word": "since",
-      "meaning": "from a past point in time until now",
-      "note": "often closed off with 開始 or 之後 after the event: 自從我返工之後 zi6 cung4 ngo5 faan1 gung1 zi1 hau6 \"since I started work\"",
-      "exampleSentences": [
-        {
-          "id": "3ssb6r95",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071632"
-        },
-        {
-          "id": "ozi42y1z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283906"
-        },
-        {
-          "id": "r88lgygg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33163673"
-        },
-        {
-          "id": "1t0kp5id",
-          "corpus": "cantohok",
-          "line": "1t0kp5id"
-        },
-        {
-          "id": "xe8tljhw",
-          "corpus": "cantohok",
-          "line": "gocn6r7m"
-        },
-        {
-          "id": "z4f9zm9f",
-          "corpus": "cantohok",
-          "line": "o0bf9vyc"
-        },
-        {
-          "id": "mrg7kurk",
-          "corpus": "hambaanglaang",
-          "line": "00272#0001"
-        }
-      ]
+      "word": "since"
     }
   ],
   "traditional": "自從",
   "jyutping": "zi6 cung4",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "often closed off with 開始 or 之後 after the event: 自從我返工之後 zi6 cung4 ngo5 faan1 gung1 zi1 hau6 \"since I started work\"",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "3ssb6r95",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071632"
+    },
+    {
+      "id": "ozi42y1z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283906"
+    },
+    {
+      "id": "r88lgygg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33163673"
+    },
+    {
+      "id": "1t0kp5id",
+      "corpus": "cantohok",
+      "line": "1t0kp5id"
+    },
+    {
+      "id": "xe8tljhw",
+      "corpus": "cantohok",
+      "line": "gocn6r7m"
+    },
+    {
+      "id": "z4f9zm9f",
+      "corpus": "cantohok",
+      "line": "o0bf9vyc"
+    },
+    {
+      "id": "mrg7kurk",
+      "corpus": "hambaanglaang",
+      "line": "00272#0001"
+    }
+  ]
 }

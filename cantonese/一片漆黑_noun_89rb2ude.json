@@ -1,26 +1,26 @@
 {
   "id": "89rb2ude",
   "partOfSpeech": "noun",
+  "meaning": "complete darkness, pitch black",
   "english": [
     {
       "id": "6j83d2v9",
-      "word": "darkness",
-      "meaning": "complete darkness, pitch black",
-      "exampleSentences": [
-        {
-          "id": "atjdi3f7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800214"
-        },
-        {
-          "id": "lei21av8",
-          "corpus": "cantohok",
-          "line": "lei21av8"
-        }
-      ]
+      "word": "darkness"
     }
   ],
   "traditional": "一片漆黑",
   "jyutping": "jat1 pin3 cat1 hak1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "atjdi3f7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800214"
+    },
+    {
+      "id": "lei21av8",
+      "corpus": "cantohok",
+      "line": "lei21av8"
+    }
+  ]
 }

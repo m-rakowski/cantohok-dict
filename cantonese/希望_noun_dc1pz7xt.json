@@ -1,60 +1,56 @@
 {
   "id": "dc1pz7xt",
   "partOfSpeech": "noun",
+  "meaning": "a hope, something you wish would happen",
   "english": [
     {
       "id": "mewb4xff",
-      "word": "hope",
-      "meaning": "a hope, something you wish would happen",
-      "note": "\"hopeful\" is [有希望 jau5 hei1 mong6](11yfl29n), \"hopeless\" is [冇希望 mou5 hei1 mong6](ayjuclyu). For a wish such as a birthday wish, use [願望 jyun6 mong6](3svluze8)",
-      "exampleSentences": [
-        {
-          "id": "cr34svqr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947849"
-        },
-        {
-          "id": "lbisyxdu",
-          "corpus": "hkcancor",
-          "line": "8f0c8fcf06c7d946"
-        },
-        {
-          "id": "yakaya2t",
-          "corpus": "tatoeba",
-          "line": "6474294"
-        },
-        {
-          "id": "pyipofe7",
-          "corpus": "cantohok",
-          "line": "pyipofe7"
-        },
-        {
-          "id": "6u7c8i8b",
-          "corpus": "cantohok",
-          "line": "iyq2lj5b"
-        },
-        {
-          "id": "easzlxp3",
-          "corpus": "cantohok",
-          "line": "s1vthldl"
-        }
-      ]
+      "word": "hope"
     },
     {
       "id": "sb08dngj",
-      "word": "wish",
-      "meaning": "a hope, something you wish would happen",
-      "note": "\"hopeful\" is [有希望 jau5 hei1 mong6](11yfl29n), \"hopeless\" is [冇希望 mou5 hei1 mong6](ayjuclyu). For a wish such as a birthday wish, use [願望 jyun6 mong6](3svluze8)",
-      "exampleSentences": [
-        {
-          "id": "jt8b8ja3",
-          "corpus": "cantohok",
-          "line": "jt8b8ja3"
-        }
-      ]
+      "word": "wish"
     }
   ],
   "traditional": "希望",
   "jyutping": "hei1 mong6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"hopeful\" is [有希望 jau5 hei1 mong6](11yfl29n), \"hopeless\" is [冇希望 mou5 hei1 mong6](ayjuclyu). For a wish such as a birthday wish, use [願望 jyun6 mong6](3svluze8)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cr34svqr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947849"
+    },
+    {
+      "id": "lbisyxdu",
+      "corpus": "hkcancor",
+      "line": "8f0c8fcf06c7d946"
+    },
+    {
+      "id": "yakaya2t",
+      "corpus": "tatoeba",
+      "line": "6474294"
+    },
+    {
+      "id": "pyipofe7",
+      "corpus": "cantohok",
+      "line": "pyipofe7"
+    },
+    {
+      "id": "6u7c8i8b",
+      "corpus": "cantohok",
+      "line": "iyq2lj5b"
+    },
+    {
+      "id": "easzlxp3",
+      "corpus": "cantohok",
+      "line": "s1vthldl"
+    },
+    {
+      "id": "jt8b8ja3",
+      "corpus": "cantohok",
+      "line": "jt8b8ja3"
+    }
+  ]
 }

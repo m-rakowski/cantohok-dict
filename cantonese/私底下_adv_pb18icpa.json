@@ -1,37 +1,37 @@
 {
   "id": "pb18icpa",
   "partOfSpeech": "adv",
+  "meaning": "in private, away from others",
   "english": [
     {
       "id": "emxxkaoe",
-      "word": "privately",
-      "meaning": "in private, away from others",
-      "note": "goes before the verb. Also shortened to [私下 si1 haa6](4sl4zbyq)",
-      "exampleSentences": [
-        {
-          "id": "vmbrj3au",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061651"
-        },
-        {
-          "id": "jq3henzi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886066"
-        },
-        {
-          "id": "ipj3lz4g",
-          "corpus": "cantohok",
-          "line": "ipj3lz4g"
-        },
-        {
-          "id": "10ntzaov",
-          "corpus": "cantohok",
-          "line": "743pycb4"
-        }
-      ]
+      "word": "privately"
     }
   ],
   "traditional": "私底下",
   "jyutping": "si1 dai2 haa6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb. Also shortened to [私下 si1 haa6](4sl4zbyq)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "vmbrj3au",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061651"
+    },
+    {
+      "id": "jq3henzi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886066"
+    },
+    {
+      "id": "ipj3lz4g",
+      "corpus": "cantohok",
+      "line": "ipj3lz4g"
+    },
+    {
+      "id": "10ntzaov",
+      "corpus": "cantohok",
+      "line": "743pycb4"
+    }
+  ]
 }

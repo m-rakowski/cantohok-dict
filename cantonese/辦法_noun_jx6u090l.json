@@ -1,75 +1,71 @@
 {
   "id": "jx6u090l",
   "partOfSpeech": "noun",
+  "meaning": "way of solving a problem, method",
   "english": [
     {
       "id": "yka4a7tr",
-      "word": "solution",
-      "meaning": "way of solving a problem, method",
-      "note": "eg. 我有辦法 ngo5 jau5 baan6 faat3 \"I have a way\". [冇辦法 mou5 baan6 faat3](w89rt20r) means \"there's no way, nothing can be done\".",
-      "exampleSentences": [
-        {
-          "id": "lg5esmso",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39115083"
-        },
-        {
-          "id": "ykq0ozhw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33180883"
-        },
-        {
-          "id": "yb5wnwub",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39478331"
-        },
-        {
-          "id": "xawnqap9",
-          "corpus": "hambaanglaang",
-          "line": "00158p#0003"
-        },
-        {
-          "id": "oy17lx75",
-          "corpus": "tatoeba",
-          "line": "12077989"
-        },
-        {
-          "id": "ss7oyae1",
-          "corpus": "cantohok",
-          "line": "ss7oyae1"
-        }
-      ]
+      "word": "solution"
     },
     {
       "id": "vyvco0dv",
-      "word": "method",
-      "meaning": "way of solving a problem, method",
-      "note": "eg. 我有辦法 ngo5 jau5 baan6 faat3 \"I have a way\". [冇辦法 mou5 baan6 faat3](w89rt20r) means \"there's no way, nothing can be done\".",
-      "exampleSentences": [
-        {
-          "id": "tqz0lu5p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31223635"
-        },
-        {
-          "id": "dbf2cucu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38911805"
-        },
-        {
-          "id": "ymmuwb8f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33575794"
-        },
-        {
-          "id": "yzmamk3s",
-          "corpus": "cantohok",
-          "line": "yzmamk3s"
-        }
-      ]
+      "word": "method"
     }
   ],
   "traditional": "辦法",
   "jyutping": "baan6 faat3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 我有辦法 ngo5 jau5 baan6 faat3 \"I have a way\". [冇辦法 mou5 baan6 faat3](w89rt20r) means \"there's no way, nothing can be done\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lg5esmso",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39115083"
+    },
+    {
+      "id": "ykq0ozhw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33180883"
+    },
+    {
+      "id": "yb5wnwub",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39478331"
+    },
+    {
+      "id": "xawnqap9",
+      "corpus": "hambaanglaang",
+      "line": "00158p#0003"
+    },
+    {
+      "id": "oy17lx75",
+      "corpus": "tatoeba",
+      "line": "12077989"
+    },
+    {
+      "id": "ss7oyae1",
+      "corpus": "cantohok",
+      "line": "ss7oyae1"
+    },
+    {
+      "id": "tqz0lu5p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31223635"
+    },
+    {
+      "id": "dbf2cucu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38911805"
+    },
+    {
+      "id": "ymmuwb8f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33575794"
+    },
+    {
+      "id": "yzmamk3s",
+      "corpus": "cantohok",
+      "line": "yzmamk3s"
+    }
+  ]
 }

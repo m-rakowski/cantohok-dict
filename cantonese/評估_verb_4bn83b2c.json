@@ -1,38 +1,35 @@
 {
   "id": "4bn83b2c",
   "partOfSpeech": "verb",
+  "meaning": "judge the value, quality or risk of",
   "english": [
     {
       "id": "kmrafyld",
-      "word": "assess",
-      "meaning": "judge the value, quality or risk of",
-      "exampleSentences": [
-        {
-          "id": "t01kvha8",
-          "corpus": "cantohok",
-          "line": "t01kvha8"
-        },
-        {
-          "id": "p48mpok1",
-          "corpus": "cantohok",
-          "line": "6ouqaa18"
-        }
-      ]
+      "word": "assess"
     },
     {
       "id": "d5rp7la9",
-      "word": "evaluate",
-      "meaning": "judge the value, quality or risk of",
-      "exampleSentences": [
-        {
-          "id": "o9e2pftd",
-          "corpus": "cantohok",
-          "line": "o9e2pftd"
-        }
-      ]
+      "word": "evaluate"
     }
   ],
   "traditional": "評估",
   "jyutping": "ping4 gu2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "t01kvha8",
+      "corpus": "cantohok",
+      "line": "t01kvha8"
+    },
+    {
+      "id": "p48mpok1",
+      "corpus": "cantohok",
+      "line": "6ouqaa18"
+    },
+    {
+      "id": "o9e2pftd",
+      "corpus": "cantohok",
+      "line": "o9e2pftd"
+    }
+  ]
 }

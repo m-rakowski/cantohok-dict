@@ -1,92 +1,85 @@
 {
   "id": "conomrr0",
   "partOfSpeech": "adj",
+  "meaning": "not right, incorrect",
   "english": [
     {
       "id": "ad26a24u",
-      "word": "inaccurate",
-      "meaning": "not right, incorrect",
-      "note": "opposite of [啱 ngaam1](bpgd1no2) \"right\"; [錯 co3](bdugaf4r) also means \"wrong\". Also for doing something the wrong way: 咁樣做唔啱 gam2 joeng2 zou6 m4 ngaam1 \"that's not the right way to do it\"",
-      "exampleSentences": [
-        {
-          "id": "9eunb2ul",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39229828"
-        },
-        {
-          "id": "hexpksl1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765812"
-        },
-        {
-          "id": "hga0ym64",
-          "corpus": "cantohok",
-          "line": "hga0ym64"
-        },
-        {
-          "id": "rc54jztl",
-          "corpus": "cantohok",
-          "line": "lqii71ys"
-        }
-      ]
+      "word": "inaccurate"
     },
     {
       "id": "og4d7mso",
-      "word": "wrong",
-      "meaning": "not right, incorrect",
-      "note": "opposite of [啱 ngaam1](bpgd1no2) \"right\"; [錯 co3](bdugaf4r) also means \"wrong\". Also for doing something the wrong way: 咁樣做唔啱 gam2 joeng2 zou6 m4 ngaam1 \"that's not the right way to do it\"",
-      "exampleSentences": []
+      "word": "wrong"
     },
     {
       "id": "qvnm6m8v",
-      "word": "incorrect",
-      "meaning": "not right, incorrect",
-      "note": "opposite of [啱 ngaam1](bpgd1no2) \"right\"; [錯 co3](bdugaf4r) also means \"wrong\". Also for doing something the wrong way: 咁樣做唔啱 gam2 joeng2 zou6 m4 ngaam1 \"that's not the right way to do it\"",
-      "exampleSentences": [
-        {
-          "id": "43w44xsx",
-          "corpus": "tatoeba",
-          "line": "5953734"
-        },
-        {
-          "id": "xtaumy19",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32352801"
-        },
-        {
-          "id": "5l5pihk7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263446"
-        },
-        {
-          "id": "g8ce7pe5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38897234"
-        },
-        {
-          "id": "l4ncpyfp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39144223"
-        },
-        {
-          "id": "fe4ow51i",
-          "corpus": "tatoeba",
-          "line": "12077969"
-        },
-        {
-          "id": "ixdsry0o",
-          "corpus": "cantohok",
-          "line": "0xpbbw8p"
-        },
-        {
-          "id": "g7y7cy9z",
-          "corpus": "cantohok",
-          "line": "9kpdmqhe"
-        }
-      ]
+      "word": "incorrect"
     }
   ],
   "traditional": "唔啱",
   "jyutping": "m4 ngaam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite of [啱 ngaam1](bpgd1no2) \"right\"; [錯 co3](bdugaf4r) also means \"wrong\". Also for doing something the wrong way: 咁樣做唔啱 gam2 joeng2 zou6 m4 ngaam1 \"that's not the right way to do it\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "9eunb2ul",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39229828"
+    },
+    {
+      "id": "hexpksl1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765812"
+    },
+    {
+      "id": "hga0ym64",
+      "corpus": "cantohok",
+      "line": "hga0ym64"
+    },
+    {
+      "id": "rc54jztl",
+      "corpus": "cantohok",
+      "line": "lqii71ys"
+    },
+    {
+      "id": "43w44xsx",
+      "corpus": "tatoeba",
+      "line": "5953734"
+    },
+    {
+      "id": "xtaumy19",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32352801"
+    },
+    {
+      "id": "5l5pihk7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263446"
+    },
+    {
+      "id": "g8ce7pe5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38897234"
+    },
+    {
+      "id": "l4ncpyfp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39144223"
+    },
+    {
+      "id": "fe4ow51i",
+      "corpus": "tatoeba",
+      "line": "12077969"
+    },
+    {
+      "id": "ixdsry0o",
+      "corpus": "cantohok",
+      "line": "0xpbbw8p"
+    },
+    {
+      "id": "g7y7cy9z",
+      "corpus": "cantohok",
+      "line": "9kpdmqhe"
+    }
+  ]
 }

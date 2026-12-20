@@ -1,43 +1,40 @@
 {
   "id": "1gcf0pl5",
   "partOfSpeech": "verb",
+  "meaning": "to use or take advantage of (a person or thing)",
   "english": [
     {
       "id": "u3ks8bwl",
-      "word": "manipulate",
-      "meaning": "to use or take advantage of (a person or thing)",
-      "exampleSentences": [
-        {
-          "id": "cko9hwhb",
-          "corpus": "cantohok",
-          "line": "cko9hwhb"
-        }
-      ]
+      "word": "manipulate"
     },
     {
       "id": "ycrls1qr",
-      "word": "use",
-      "meaning": "to use or take advantage of (a person or thing)",
-      "exampleSentences": [
-        {
-          "id": "i7jzh1mk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956378"
-        },
-        {
-          "id": "mll107qd",
-          "corpus": "cantohok",
-          "line": "mll107qd"
-        },
-        {
-          "id": "37e20q0p",
-          "corpus": "cantohok",
-          "line": "3np7pwyj"
-        }
-      ]
+      "word": "use"
     }
   ],
   "traditional": "利用",
   "jyutping": "lei6 jung6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "cko9hwhb",
+      "corpus": "cantohok",
+      "line": "cko9hwhb"
+    },
+    {
+      "id": "i7jzh1mk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956378"
+    },
+    {
+      "id": "mll107qd",
+      "corpus": "cantohok",
+      "line": "mll107qd"
+    },
+    {
+      "id": "37e20q0p",
+      "corpus": "cantohok",
+      "line": "3np7pwyj"
+    }
+  ]
 }

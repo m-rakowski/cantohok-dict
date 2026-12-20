@@ -1,42 +1,40 @@
 {
   "id": "lqicrh0r",
   "partOfSpeech": "noun",
+  "meaning": "how much something matters",
   "english": [
     {
       "id": "ro3jqjid",
-      "word": "importance",
-      "meaning": "how much something matters",
-      "exampleSentences": [
-        {
-          "id": "z92ks2hz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32301884"
-        },
-        {
-          "id": "rg2zrkjy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957523"
-        },
-        {
-          "id": "hkkavmqy",
-          "corpus": "cantohok",
-          "line": "hkkavmqy"
-        },
-        {
-          "id": "bwwhvvys",
-          "corpus": "cantohok",
-          "line": "bwwhvvys"
-        }
-      ]
+      "word": "importance"
     },
     {
       "id": "vb3koh46",
-      "word": "significance",
-      "meaning": "how much something matters",
-      "exampleSentences": []
+      "word": "significance"
     }
   ],
   "traditional": "重要性",
   "jyutping": "zung6 jiu3 sing3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z92ks2hz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32301884"
+    },
+    {
+      "id": "rg2zrkjy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957523"
+    },
+    {
+      "id": "hkkavmqy",
+      "corpus": "cantohok",
+      "line": "hkkavmqy"
+    },
+    {
+      "id": "bwwhvvys",
+      "corpus": "cantohok",
+      "line": "bwwhvvys"
+    }
+  ]
 }

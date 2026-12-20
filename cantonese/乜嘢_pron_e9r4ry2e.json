@@ -1,81 +1,77 @@
 {
   "id": "e9r4ry2e",
   "partOfSpeech": "pron",
+  "meaning": "question word \"what\"; also \"anything\"",
   "english": [
     {
       "id": "k7shw6lw",
-      "word": "anything",
-      "meaning": "question word \"what\"; also \"anything\"",
-      "note": "goes where the answer would go, not at the front: 你買咗啲乜嘢呀 nei5 maai5 zo2 di1 mat1 je5 aa3 \"what did you buy?\". 冇乜嘢 mou5 mat1 je5 means \"nothing much\". Also often said as 咩 me1.",
-      "exampleSentences": [
-        {
-          "id": "ksdpstpw",
-          "corpus": "tatoeba",
-          "line": "678112"
-        }
-      ]
+      "word": "anything"
     },
     {
       "id": "de4bfut0",
-      "word": "what",
-      "meaning": "question word \"what\"; also \"anything\"",
-      "note": "goes where the answer would go, not at the front: 你買咗啲乜嘢呀 nei5 maai5 zo2 di1 mat1 je5 aa3 \"what did you buy?\". 冇乜嘢 mou5 mat1 je5 means \"nothing much\". Also often said as 咩 me1.",
-      "exampleSentences": [
-        {
-          "id": "7057nhae",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37072356"
-        },
-        {
-          "id": "ifrz5f0j",
-          "corpus": "tatoeba",
-          "line": "1070710"
-        },
-        {
-          "id": "cdj6xxrf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31713948"
-        },
-        {
-          "id": "2onl3qua",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529433"
-        },
-        {
-          "id": "zfp0gvv9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39116388"
-        },
-        {
-          "id": "75gbe9uk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39101883"
-        },
-        {
-          "id": "c08uudgg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283431"
-        },
-        {
-          "id": "vxf3r5vm",
-          "corpus": "tatoeba",
-          "line": "1359743"
-        },
-        {
-          "id": "i7ib7j8w",
-          "corpus": "tatoeba",
-          "line": "1901836"
-        },
-        {
-          "id": "xt4aslaq",
-          "corpus": "wiktionary",
-          "line": "a46007bc13ae"
-        }
-      ]
+      "word": "what"
     }
   ],
   "traditional": "乜嘢",
   "jyutping": "mat1 je5",
+  "note": "goes where the answer would go, not at the front: 你買咗啲乜嘢呀 nei5 maai5 zo2 di1 mat1 je5 aa3 \"what did you buy?\". 冇乜嘢 mou5 mat1 je5 means \"nothing much\". Also often said as 咩 me1.",
   "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "ksdpstpw",
+      "corpus": "tatoeba",
+      "line": "678112"
+    },
+    {
+      "id": "7057nhae",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37072356"
+    },
+    {
+      "id": "ifrz5f0j",
+      "corpus": "tatoeba",
+      "line": "1070710"
+    },
+    {
+      "id": "cdj6xxrf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31713948"
+    },
+    {
+      "id": "2onl3qua",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529433"
+    },
+    {
+      "id": "zfp0gvv9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39116388"
+    },
+    {
+      "id": "75gbe9uk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39101883"
+    },
+    {
+      "id": "c08uudgg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283431"
+    },
+    {
+      "id": "vxf3r5vm",
+      "corpus": "tatoeba",
+      "line": "1359743"
+    },
+    {
+      "id": "i7ib7j8w",
+      "corpus": "tatoeba",
+      "line": "1901836"
+    },
+    {
+      "id": "xt4aslaq",
+      "corpus": "wiktionary",
+      "line": "a46007bc13ae"
+    }
+  ],
   "variants": ["乜野"]
 }

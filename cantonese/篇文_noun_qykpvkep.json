@@ -1,57 +1,57 @@
 {
   "id": "qykpvkep",
   "partOfSpeech": "noun",
+  "meaning": "a particular article or piece of writing",
   "english": [
     {
       "id": "oa0xyajd",
-      "word": "text",
-      "meaning": "a particular article or piece of writing",
-      "note": "[篇 pin1](a3evmh9p), the classifier for articles, plus 文 man4, so it points to a certain piece: 你篇文 nei5 pin1 man4 \"your article\"",
-      "exampleSentences": [
-        {
-          "id": "tbiat43i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085868"
-        },
-        {
-          "id": "ani9uo8n",
-          "corpus": "cantohok",
-          "line": "b6f7f6dd"
-        },
-        {
-          "id": "6sy0r2u1",
-          "corpus": "cantohok",
-          "line": "6sy0r2u1"
-        },
-        {
-          "id": "upr0m17w",
-          "corpus": "cantohok",
-          "line": "1ejfqbha"
-        },
-        {
-          "id": "9p9bf7y4",
-          "corpus": "cantohok",
-          "line": "id2lq5fk"
-        },
-        {
-          "id": "2au7kjd6",
-          "corpus": "tatoeba",
-          "line": "4646178"
-        },
-        {
-          "id": "k09olrqk",
-          "corpus": "tatoeba",
-          "line": "4320311"
-        },
-        {
-          "id": "jos4lu7k",
-          "corpus": "cantohok",
-          "line": "liiharvx"
-        }
-      ]
+      "word": "text"
     }
   ],
   "traditional": "篇文",
   "jyutping": "pin1 man4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "[篇 pin1](a3evmh9p), the classifier for articles, plus 文 man4, so it points to a certain piece: 你篇文 nei5 pin1 man4 \"your article\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tbiat43i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085868"
+    },
+    {
+      "id": "ani9uo8n",
+      "corpus": "cantohok",
+      "line": "b6f7f6dd"
+    },
+    {
+      "id": "6sy0r2u1",
+      "corpus": "cantohok",
+      "line": "6sy0r2u1"
+    },
+    {
+      "id": "upr0m17w",
+      "corpus": "cantohok",
+      "line": "1ejfqbha"
+    },
+    {
+      "id": "9p9bf7y4",
+      "corpus": "cantohok",
+      "line": "id2lq5fk"
+    },
+    {
+      "id": "2au7kjd6",
+      "corpus": "tatoeba",
+      "line": "4646178"
+    },
+    {
+      "id": "k09olrqk",
+      "corpus": "tatoeba",
+      "line": "4320311"
+    },
+    {
+      "id": "jos4lu7k",
+      "corpus": "cantohok",
+      "line": "liiharvx"
+    }
+  ]
 }

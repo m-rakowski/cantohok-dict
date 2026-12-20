@@ -1,37 +1,37 @@
 {
   "id": "c6d8pwpc",
   "partOfSpeech": "num",
+  "meaning": "the number 14",
   "english": [
     {
       "id": "8eehxtdt",
-      "word": "fourteen",
-      "meaning": "the number 14",
-      "note": "Careful: the order matters. 十四 sap6 sei3 is 14, but [四十 sei3 sap6](mmvqw9q2) is 40",
-      "exampleSentences": [
-        {
-          "id": "ccr2uprr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803981"
-        },
-        {
-          "id": "k0dvrlng",
-          "corpus": "hkcancor",
-          "line": "053c5f3cf3bba4bf"
-        },
-        {
-          "id": "3sbgzftk",
-          "corpus": "cantohok",
-          "line": "3sbgzftk"
-        },
-        {
-          "id": "5qwmo1dt",
-          "corpus": "tatoeba",
-          "line": "6108646"
-        }
-      ]
+      "word": "fourteen"
     }
   ],
   "traditional": "十四",
   "jyutping": "sap6 sei3",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "Careful: the order matters. 十四 sap6 sei3 is 14, but [四十 sei3 sap6](mmvqw9q2) is 40",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "ccr2uprr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803981"
+    },
+    {
+      "id": "k0dvrlng",
+      "corpus": "hkcancor",
+      "line": "053c5f3cf3bba4bf"
+    },
+    {
+      "id": "3sbgzftk",
+      "corpus": "cantohok",
+      "line": "3sbgzftk"
+    },
+    {
+      "id": "5qwmo1dt",
+      "corpus": "tatoeba",
+      "line": "6108646"
+    }
+  ]
 }

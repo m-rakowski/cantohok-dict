@@ -1,56 +1,56 @@
 {
   "id": "nynirqem",
   "partOfSpeech": "verb",
+  "meaning": "to register officially, eg. as a member or student",
   "english": [
     {
       "id": "v15gd58q",
-      "word": "register",
-      "meaning": "to register officially, eg. as a member or student",
-      "exampleSentences": [
-        {
-          "id": "d7n5or7x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32281068"
-        },
-        {
-          "id": "kggmq5k9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31219604"
-        },
-        {
-          "id": "5bwjmi0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035907"
-        },
-        {
-          "id": "d8r7weiy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39219362"
-        },
-        {
-          "id": "q3bncxyk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955535"
-        },
-        {
-          "id": "tjq26qss",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38928628"
-        },
-        {
-          "id": "9p9luqxf",
-          "corpus": "cantohok",
-          "line": "ksj6399r"
-        },
-        {
-          "id": "tgiowt4q",
-          "corpus": "cantohok",
-          "line": "jludaux2"
-        }
-      ]
+      "word": "register"
     }
   ],
   "traditional": "註冊",
   "jyutping": "zyu3 caak3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "d7n5or7x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32281068"
+    },
+    {
+      "id": "kggmq5k9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31219604"
+    },
+    {
+      "id": "5bwjmi0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035907"
+    },
+    {
+      "id": "d8r7weiy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39219362"
+    },
+    {
+      "id": "q3bncxyk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955535"
+    },
+    {
+      "id": "tjq26qss",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38928628"
+    },
+    {
+      "id": "9p9luqxf",
+      "corpus": "cantohok",
+      "line": "ksj6399r"
+    },
+    {
+      "id": "tgiowt4q",
+      "corpus": "cantohok",
+      "line": "jludaux2"
+    }
+  ]
 }

@@ -1,33 +1,33 @@
 {
   "id": "vxjm1am8",
   "partOfSpeech": "noun",
+  "meaning": "proverb, a traditional saying",
   "english": [
     {
       "id": "ohkm7zdo",
-      "word": "proverb",
-      "meaning": "proverb, a traditional saying",
-      "register": "written",
-      "note": "counted with [句 geoi3](aq8o8cin). A close word is [俗語 zuk6 jyu5](me00l2q3), a popular saying",
-      "exampleSentences": [
-        {
-          "id": "6t4qnoce",
-          "corpus": "cantohok",
-          "line": "6t4qnoce"
-        },
-        {
-          "id": "pb7q5548",
-          "corpus": "tatoeba",
-          "line": "6103461"
-        },
-        {
-          "id": "g1uwl73w",
-          "corpus": "tatoeba",
-          "line": "562043"
-        }
-      ]
+      "word": "proverb"
     }
   ],
   "traditional": "諺語",
   "jyutping": "jin6 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "counted with [句 geoi3](aq8o8cin). A close word is [俗語 zuk6 jyu5](me00l2q3), a popular saying",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6t4qnoce",
+      "corpus": "cantohok",
+      "line": "6t4qnoce"
+    },
+    {
+      "id": "pb7q5548",
+      "corpus": "tatoeba",
+      "line": "6103461"
+    },
+    {
+      "id": "g1uwl73w",
+      "corpus": "tatoeba",
+      "line": "562043"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "4dfsp5nn",
   "partOfSpeech": "phrase",
+  "meaning": "fresh and naturally sweet (food)",
   "english": [
     {
       "id": "954r23pi",
-      "word": "fresh and sweet",
-      "meaning": "fresh and naturally sweet (food)",
-      "exampleSentences": [
-        {
-          "id": "tga1eewg",
-          "corpus": "hkcancor",
-          "line": "961df442cd92d8dc"
-        },
-        {
-          "id": "qdsdmx59",
-          "corpus": "cantohok",
-          "line": "1cn41tdf"
-        },
-        {
-          "id": "w01a2chf",
-          "corpus": "cantohok",
-          "line": "27ge3iu7"
-        }
-      ]
+      "word": "fresh and sweet"
     }
   ],
   "traditional": "鮮甜",
   "jyutping": "sin1 tim4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "tga1eewg",
+      "corpus": "hkcancor",
+      "line": "961df442cd92d8dc"
+    },
+    {
+      "id": "qdsdmx59",
+      "corpus": "cantohok",
+      "line": "1cn41tdf"
+    },
+    {
+      "id": "w01a2chf",
+      "corpus": "cantohok",
+      "line": "27ge3iu7"
+    }
+  ]
 }

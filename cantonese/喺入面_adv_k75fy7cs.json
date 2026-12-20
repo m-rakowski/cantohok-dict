@@ -1,50 +1,46 @@
 {
   "id": "k75fy7cs",
   "partOfSpeech": "adv",
+  "meaning": "on the inside, indoors",
   "english": [
     {
       "id": "ig2x84e3",
-      "word": "indoors",
-      "meaning": "on the inside, indoors",
-      "note": "to say what something or someone is inside, put the place between 喺 hai2 and 入面",
-      "exampleSentences": [
-        {
-          "id": "a450bewz",
-          "corpus": "cantohok",
-          "line": "a450bewz"
-        }
-      ]
+      "word": "indoors"
     },
     {
       "id": "o7p2tthe",
-      "word": "inside",
-      "meaning": "on the inside, indoors",
-      "note": "to say what something or someone is inside, put the place between 喺 hai2 and 入面",
-      "exampleSentences": [
-        {
-          "id": "vtfhjgv0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39317223"
-        },
-        {
-          "id": "iq0lko9v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32329238"
-        },
-        {
-          "id": "x0m6lel6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216674"
-        },
-        {
-          "id": "yfw6id4q",
-          "corpus": "cantohok",
-          "line": "yfw6id4q"
-        }
-      ]
+      "word": "inside"
     }
   ],
   "traditional": "喺入面",
   "jyutping": "hai2 jap6 min6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "to say what something or someone is inside, put the place between 喺 hai2 and 入面",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "a450bewz",
+      "corpus": "cantohok",
+      "line": "a450bewz"
+    },
+    {
+      "id": "vtfhjgv0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39317223"
+    },
+    {
+      "id": "iq0lko9v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32329238"
+    },
+    {
+      "id": "x0m6lel6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216674"
+    },
+    {
+      "id": "yfw6id4q",
+      "corpus": "cantohok",
+      "line": "yfw6id4q"
+    }
+  ]
 }

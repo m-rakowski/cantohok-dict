@@ -1,60 +1,56 @@
 {
   "id": "a3axd5yw",
   "partOfSpeech": "noun",
+  "meaning": "a school or formal exam",
   "english": [
     {
       "id": "qt2ky2dl",
-      "word": "test",
-      "meaning": "a school or formal exam",
-      "note": "to pass is [合格 hap6 gaak3](9ef0ncmd): 考試合格 haau2 si5 hap6 gaak3 \"pass the exam\". A smaller class test is usually [測驗 cak1 jim6](iso2f74d)",
-      "exampleSentences": [
-        {
-          "id": "ag1g7z4w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41428799"
-        },
-        {
-          "id": "qrmqr1ul",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042478"
-        },
-        {
-          "id": "8vyf8ftf",
-          "corpus": "cantohok",
-          "line": "8vyf8ftf"
-        },
-        {
-          "id": "mfqfq3u3",
-          "corpus": "tatoeba",
-          "line": "12061589"
-        }
-      ]
+      "word": "test"
     },
     {
       "id": "7p1ahnef",
-      "word": "examination",
-      "meaning": "a school or formal exam",
-      "note": "to pass is [合格 hap6 gaak3](9ef0ncmd): 考試合格 haau2 si5 hap6 gaak3 \"pass the exam\". A smaller class test is usually [測驗 cak1 jim6](iso2f74d)",
-      "exampleSentences": [
-        {
-          "id": "8hpuu5sd",
-          "corpus": "cantohok",
-          "line": "8hpuu5sd"
-        },
-        {
-          "id": "4o9i7v5r",
-          "corpus": "cantohok",
-          "line": "gcfahf8r"
-        },
-        {
-          "id": "k1upwvvo",
-          "corpus": "tatoeba",
-          "line": "1902129"
-        }
-      ]
+      "word": "examination"
     }
   ],
   "traditional": "考試",
   "jyutping": "haau2 si5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "to pass is [合格 hap6 gaak3](9ef0ncmd): 考試合格 haau2 si5 hap6 gaak3 \"pass the exam\". A smaller class test is usually [測驗 cak1 jim6](iso2f74d)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ag1g7z4w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41428799"
+    },
+    {
+      "id": "qrmqr1ul",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042478"
+    },
+    {
+      "id": "8vyf8ftf",
+      "corpus": "cantohok",
+      "line": "8vyf8ftf"
+    },
+    {
+      "id": "mfqfq3u3",
+      "corpus": "tatoeba",
+      "line": "12061589"
+    },
+    {
+      "id": "8hpuu5sd",
+      "corpus": "cantohok",
+      "line": "8hpuu5sd"
+    },
+    {
+      "id": "4o9i7v5r",
+      "corpus": "cantohok",
+      "line": "gcfahf8r"
+    },
+    {
+      "id": "k1upwvvo",
+      "corpus": "tatoeba",
+      "line": "1902129"
+    }
+  ]
 }

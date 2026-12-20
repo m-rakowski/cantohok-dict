@@ -1,65 +1,61 @@
 {
   "id": "ckwgrbci",
   "partOfSpeech": "verb",
+  "meaning": "to put or keep something somewhere",
   "english": [
     {
       "id": "slquxf82",
-      "word": "house",
-      "meaning": "to put or keep something somewhere",
-      "note": "made of [放 fong3](joh9c3sr) \"put\" and [喺 hai2](t9kmwner) \"at, in\". The place goes right after it",
-      "exampleSentences": [
-        {
-          "id": "0yjo7g5a",
-          "corpus": "cantohok",
-          "line": "0yjo7g5a"
-        },
-        {
-          "id": "8nmes16b",
-          "corpus": "cantohok",
-          "line": "fcoip0wx"
-        },
-        {
-          "id": "hqn8mtdc",
-          "corpus": "cantohok",
-          "line": "xmbggob3"
-        }
-      ]
+      "word": "house"
     },
     {
       "id": "oy5xuc2d",
-      "word": "place",
-      "meaning": "to put or keep something somewhere",
-      "note": "made of [放 fong3](joh9c3sr) \"put\" and [喺 hai2](t9kmwner) \"at, in\". The place goes right after it",
-      "exampleSentences": [
-        {
-          "id": "t91ns4m0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41056661"
-        },
-        {
-          "id": "x8lyb1u4",
-          "corpus": "cantohok",
-          "line": "ncjbq6lu"
-        },
-        {
-          "id": "kfn5vpbu",
-          "corpus": "cantohok",
-          "line": "9ank1cy6"
-        },
-        {
-          "id": "kcjx3bbn",
-          "corpus": "cantohok",
-          "line": "mtyf8hzh"
-        },
-        {
-          "id": "5lb9kvma",
-          "corpus": "cantohok",
-          "line": "8i7bmnlt"
-        }
-      ]
+      "word": "place"
     }
   ],
   "traditional": "放喺",
   "jyutping": "fong3 hai2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "made of [放 fong3](joh9c3sr) \"put\" and [喺 hai2](t9kmwner) \"at, in\". The place goes right after it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0yjo7g5a",
+      "corpus": "cantohok",
+      "line": "0yjo7g5a"
+    },
+    {
+      "id": "8nmes16b",
+      "corpus": "cantohok",
+      "line": "fcoip0wx"
+    },
+    {
+      "id": "hqn8mtdc",
+      "corpus": "cantohok",
+      "line": "xmbggob3"
+    },
+    {
+      "id": "t91ns4m0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41056661"
+    },
+    {
+      "id": "x8lyb1u4",
+      "corpus": "cantohok",
+      "line": "ncjbq6lu"
+    },
+    {
+      "id": "kfn5vpbu",
+      "corpus": "cantohok",
+      "line": "9ank1cy6"
+    },
+    {
+      "id": "kcjx3bbn",
+      "corpus": "cantohok",
+      "line": "mtyf8hzh"
+    },
+    {
+      "id": "5lb9kvma",
+      "corpus": "cantohok",
+      "line": "8i7bmnlt"
+    }
+  ]
 }

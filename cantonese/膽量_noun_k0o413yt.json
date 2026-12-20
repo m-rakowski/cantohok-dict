@@ -1,40 +1,36 @@
 {
   "id": "k0o413yt",
   "partOfSpeech": "noun",
+  "meaning": "courage, the nerve to dare",
   "english": [
     {
       "id": "aqm79vqu",
-      "word": "bravery",
-      "meaning": "courage, the nerve to dare",
-      "note": "built on [膽 daam2](vgt99ixr) \"guts\". A near-synonym is [勇氣 jung5 hei3](ky4xotmz) \"courage\".",
-      "exampleSentences": [
-        {
-          "id": "s5pafsp1",
-          "corpus": "cantohok",
-          "line": "s5pafsp1"
-        }
-      ]
+      "word": "bravery"
     },
     {
       "id": "uketd5cs",
-      "word": "courage",
-      "meaning": "courage, the nerve to dare",
-      "note": "built on [膽 daam2](vgt99ixr) \"guts\". A near-synonym is [勇氣 jung5 hei3](ky4xotmz) \"courage\".",
-      "exampleSentences": [
-        {
-          "id": "8y7k2jai",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886610"
-        },
-        {
-          "id": "ii2t4sce",
-          "corpus": "cantohok",
-          "line": "ii2t4sce"
-        }
-      ]
+      "word": "courage"
     }
   ],
   "traditional": "膽量",
   "jyutping": "daam2 loeng6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "built on [膽 daam2](vgt99ixr) \"guts\". A near-synonym is [勇氣 jung5 hei3](ky4xotmz) \"courage\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "s5pafsp1",
+      "corpus": "cantohok",
+      "line": "s5pafsp1"
+    },
+    {
+      "id": "8y7k2jai",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886610"
+    },
+    {
+      "id": "ii2t4sce",
+      "corpus": "cantohok",
+      "line": "ii2t4sce"
+    }
+  ]
 }

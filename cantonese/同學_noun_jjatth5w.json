@@ -1,64 +1,61 @@
 {
   "id": "jjatth5w",
   "partOfSpeech": "noun",
+  "meaning": "school classmate",
   "english": [
     {
       "id": "s0zkkbpf",
-      "word": "classmate",
-      "meaning": "school classmate",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "jlbv7cps",
-          "corpus": "hkcancor",
-          "line": "170e3f5add77ba3c"
-        },
-        {
-          "id": "etyfml5i",
-          "corpus": "hkcancor",
-          "line": "eda9dc145c5e3734"
-        },
-        {
-          "id": "ji5knkxw",
-          "corpus": "cantohok",
-          "line": "ji5knkxw"
-        },
-        {
-          "id": "iqcptcya",
-          "corpus": "cantohok",
-          "line": "heh1svqc"
-        },
-        {
-          "id": "tngnvzh5",
-          "corpus": "hambaanglaang",
-          "line": "00282#0066"
-        },
-        {
-          "id": "8rv02i4l",
-          "corpus": "hambaanglaang",
-          "line": "00207#0002"
-        },
-        {
-          "id": "i7h470yn",
-          "corpus": "tatoeba",
-          "line": "1132252"
-        }
-      ]
+      "word": "classmate"
     },
     {
       "id": "rw7n5ou7",
-      "word": "schoolmate",
-      "meaning": "school classmate",
-      "exampleSentences": [
-        {
-          "id": "1hr3sl99",
-          "corpus": "cantohok",
-          "line": "1hr3sl99"
-        }
-      ]
+      "word": "schoolmate"
     }
   ],
   "traditional": "同學",
   "jyutping": "tung4 hok6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "jlbv7cps",
+      "corpus": "hkcancor",
+      "line": "170e3f5add77ba3c"
+    },
+    {
+      "id": "etyfml5i",
+      "corpus": "hkcancor",
+      "line": "eda9dc145c5e3734"
+    },
+    {
+      "id": "ji5knkxw",
+      "corpus": "cantohok",
+      "line": "ji5knkxw"
+    },
+    {
+      "id": "iqcptcya",
+      "corpus": "cantohok",
+      "line": "heh1svqc"
+    },
+    {
+      "id": "tngnvzh5",
+      "corpus": "hambaanglaang",
+      "line": "00282#0066"
+    },
+    {
+      "id": "8rv02i4l",
+      "corpus": "hambaanglaang",
+      "line": "00207#0002"
+    },
+    {
+      "id": "i7h470yn",
+      "corpus": "tatoeba",
+      "line": "1132252"
+    },
+    {
+      "id": "1hr3sl99",
+      "corpus": "cantohok",
+      "line": "1hr3sl99"
+    }
+  ]
 }

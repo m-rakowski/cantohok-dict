@@ -1,26 +1,26 @@
 {
   "id": "gqcdluqi",
   "partOfSpeech": "verb",
+  "meaning": "to give a blessing, wish someone well",
   "english": [
     {
       "id": "cgvltqo4",
-      "word": "bless",
-      "meaning": "to give a blessing, wish someone well",
-      "exampleSentences": [
-        {
-          "id": "30e10olz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762766"
-        },
-        {
-          "id": "hai8ewx5",
-          "corpus": "cantohok",
-          "line": "hai8ewx5"
-        }
-      ]
+      "word": "bless"
     }
   ],
   "traditional": "祝福",
   "jyutping": "zuk1 fuk1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "30e10olz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762766"
+    },
+    {
+      "id": "hai8ewx5",
+      "corpus": "cantohok",
+      "line": "hai8ewx5"
+    }
+  ]
 }

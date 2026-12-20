@@ -1,32 +1,32 @@
 {
   "id": "55az3bjz",
   "partOfSpeech": "noun",
+  "meaning": "hand or body movement that signals something",
   "english": [
     {
       "id": "fhq1m37u",
-      "word": "gesture",
-      "meaning": "hand or body movement that signals something",
-      "note": "\"make a gesture, signal by hand\" is [打手勢 daa2 sau2 sai3](9wmxgrvd)",
-      "exampleSentences": [
-        {
-          "id": "l3zjmyqw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40978849"
-        },
-        {
-          "id": "ayvu65a2",
-          "corpus": "cantohok",
-          "line": "ayvu65a2"
-        },
-        {
-          "id": "cwqi3dji",
-          "corpus": "cantohok",
-          "line": "aklw2euf"
-        }
-      ]
+      "word": "gesture"
     }
   ],
   "traditional": "手勢",
   "jyutping": "sau2 sai3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"make a gesture, signal by hand\" is [打手勢 daa2 sau2 sai3](9wmxgrvd)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "l3zjmyqw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40978849"
+    },
+    {
+      "id": "ayvu65a2",
+      "corpus": "cantohok",
+      "line": "ayvu65a2"
+    },
+    {
+      "id": "cwqi3dji",
+      "corpus": "cantohok",
+      "line": "aklw2euf"
+    }
+  ]
 }

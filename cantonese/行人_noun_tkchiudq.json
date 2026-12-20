@@ -1,40 +1,36 @@
 {
   "id": "tkchiudq",
   "partOfSpeech": "noun",
+  "meaning": "person walking on the street",
   "english": [
     {
       "id": "j884wxng",
-      "word": "pedestrian",
-      "meaning": "person walking on the street",
-      "note": "the pavement or sidewalk is [行人路 hang4 jan4 lou6](y6b6t42q)",
-      "exampleSentences": [
-        {
-          "id": "lrpekljn",
-          "corpus": "cantohok",
-          "line": "lrpekljn"
-        },
-        {
-          "id": "ubv355hn",
-          "corpus": "cantohok",
-          "line": "r1a8vtab"
-        }
-      ]
+      "word": "pedestrian"
     },
     {
       "id": "ivz85qkt",
-      "word": "walker",
-      "meaning": "person walking on the street",
-      "note": "the pavement or sidewalk is [行人路 hang4 jan4 lou6](y6b6t42q)",
-      "exampleSentences": [
-        {
-          "id": "7f1wovyt",
-          "corpus": "cantohok",
-          "line": "7f1wovyt"
-        }
-      ]
+      "word": "walker"
     }
   ],
   "traditional": "行人",
   "jyutping": "hang4 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the pavement or sidewalk is [行人路 hang4 jan4 lou6](y6b6t42q)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lrpekljn",
+      "corpus": "cantohok",
+      "line": "lrpekljn"
+    },
+    {
+      "id": "ubv355hn",
+      "corpus": "cantohok",
+      "line": "r1a8vtab"
+    },
+    {
+      "id": "7f1wovyt",
+      "corpus": "cantohok",
+      "line": "7f1wovyt"
+    }
+  ]
 }

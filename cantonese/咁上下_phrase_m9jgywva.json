@@ -1,26 +1,26 @@
 {
   "id": "m9jgywva",
   "partOfSpeech": "phrase",
+  "meaning": "much the same, not very different",
   "english": [
     {
       "id": "gv3w9cqd",
-      "word": "about the same",
-      "meaning": "much the same, not very different",
-      "exampleSentences": [
-        {
-          "id": "md4wuu5b",
-          "corpus": "hkcancor",
-          "line": "b89692bfc846e2ec"
-        },
-        {
-          "id": "58as5zsb",
-          "corpus": "hkcancor",
-          "line": "71fa6a6748efff07"
-        }
-      ]
+      "word": "about the same"
     }
   ],
   "traditional": "咁上下",
   "jyutping": "gam3 soeng6 haa2",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "md4wuu5b",
+      "corpus": "hkcancor",
+      "line": "b89692bfc846e2ec"
+    },
+    {
+      "id": "58as5zsb",
+      "corpus": "hkcancor",
+      "line": "71fa6a6748efff07"
+    }
+  ]
 }

@@ -1,28 +1,28 @@
 {
   "id": "qlqf3jvs",
   "partOfSpeech": "noun",
+  "meaning": "length of a piece of writing",
   "english": [
     {
       "id": "vme9g1g0",
-      "word": "length",
-      "meaning": "length of a piece of writing",
-      "register": "written",
-      "note": "written word, for how much space an article or book takes up. For the length of an object, see: [長度 coeng4 dou6](3cw6ze2p)",
-      "exampleSentences": [
-        {
-          "id": "i1g1am0c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37066759"
-        },
-        {
-          "id": "qh0otqb0",
-          "corpus": "cantohok",
-          "line": "qh0otqb0"
-        }
-      ]
+      "word": "length"
     }
   ],
   "traditional": "篇幅",
   "jyutping": "pin1 fuk1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written word, for how much space an article or book takes up. For the length of an object, see: [長度 coeng4 dou6](3cw6ze2p)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "i1g1am0c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37066759"
+    },
+    {
+      "id": "qh0otqb0",
+      "corpus": "cantohok",
+      "line": "qh0otqb0"
+    }
+  ]
 }

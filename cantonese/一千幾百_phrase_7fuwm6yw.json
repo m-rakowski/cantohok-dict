@@ -1,21 +1,21 @@
 {
   "id": "7fuwm6yw",
   "partOfSpeech": "phrase",
+  "meaning": "a thousand and a few hundred, roughly",
   "english": [
     {
       "id": "a074fgof",
-      "word": "around a thousand",
-      "meaning": "a thousand and a few hundred, roughly",
-      "exampleSentences": [
-        {
-          "id": "i33pjua2",
-          "corpus": "hkcancor",
-          "line": "7f4b75562d7d3004"
-        }
-      ]
+      "word": "around a thousand"
     }
   ],
   "traditional": "一千幾百",
   "jyutping": "jat1 cin1 gei2 baak3",
-  "cantonesePartOfSpeech": "numeral"
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "i33pjua2",
+      "corpus": "hkcancor",
+      "line": "7f4b75562d7d3004"
+    }
+  ]
 }

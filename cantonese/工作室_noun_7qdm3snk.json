@@ -1,31 +1,31 @@
 {
   "id": "7qdm3snk",
   "partOfSpeech": "noun",
+  "meaning": "workroom for art or creative work",
   "english": [
     {
       "id": "o9h3u20u",
-      "word": "studio",
-      "meaning": "workroom for art or creative work",
-      "exampleSentences": [
-        {
-          "id": "9df4nxq0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067344"
-        },
-        {
-          "id": "sl8ftp0y",
-          "corpus": "cantohok",
-          "line": "sl8ftp0y"
-        },
-        {
-          "id": "6j7cl8l9",
-          "corpus": "cantohok",
-          "line": "hyd1ibnw"
-        }
-      ]
+      "word": "studio"
     }
   ],
   "traditional": "工作室",
   "jyutping": "gung1 zok3 sat1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9df4nxq0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067344"
+    },
+    {
+      "id": "sl8ftp0y",
+      "corpus": "cantohok",
+      "line": "sl8ftp0y"
+    },
+    {
+      "id": "6j7cl8l9",
+      "corpus": "cantohok",
+      "line": "hyd1ibnw"
+    }
+  ]
 }

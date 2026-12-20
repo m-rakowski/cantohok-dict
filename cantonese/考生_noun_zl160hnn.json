@@ -1,33 +1,30 @@
 {
   "id": "zl160hnn",
   "partOfSpeech": "noun",
+  "meaning": "person sitting an exam",
   "english": [
     {
       "id": "u124u0lm",
-      "word": "examinee",
-      "meaning": "person sitting an exam",
-      "exampleSentences": [
-        {
-          "id": "28zcrl9z",
-          "corpus": "cantohok",
-          "line": "28zcrl9z"
-        }
-      ]
+      "word": "examinee"
     },
     {
       "id": "a0wn3ybi",
-      "word": "candidate",
-      "meaning": "person sitting an exam",
-      "exampleSentences": [
-        {
-          "id": "quh59sv8",
-          "corpus": "cantohok",
-          "line": "quh59sv8"
-        }
-      ]
+      "word": "candidate"
     }
   ],
   "traditional": "考生",
   "jyutping": "haau2 sang1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "28zcrl9z",
+      "corpus": "cantohok",
+      "line": "28zcrl9z"
+    },
+    {
+      "id": "quh59sv8",
+      "corpus": "cantohok",
+      "line": "quh59sv8"
+    }
+  ]
 }

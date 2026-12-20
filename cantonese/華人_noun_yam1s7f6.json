@@ -1,42 +1,42 @@
 {
   "id": "yam1s7f6",
   "partOfSpeech": "noun",
+  "meaning": "ethnic Chinese person",
   "english": [
     {
       "id": "oktduz4x",
-      "word": "Chinese person",
-      "meaning": "ethnic Chinese person",
-      "note": "about ethnic background, so it covers people of Chinese descent living outside China. 中國人 zung1 gwok3 jan4 is a person from China.",
-      "exampleSentences": [
-        {
-          "id": "si9kli5f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31930038"
-        },
-        {
-          "id": "zi384i52",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31233464"
-        },
-        {
-          "id": "e6pzija1",
-          "corpus": "cantohok",
-          "line": "u84d00bk"
-        },
-        {
-          "id": "k7bsfpt9",
-          "corpus": "cantohok",
-          "line": "arjeuxdf"
-        },
-        {
-          "id": "ed58tp06",
-          "corpus": "tatoeba",
-          "line": "10738265"
-        }
-      ]
+      "word": "Chinese person"
     }
   ],
   "traditional": "華人",
   "jyutping": "waa4 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "about ethnic background, so it covers people of Chinese descent living outside China. 中國人 zung1 gwok3 jan4 is a person from China.",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "si9kli5f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31930038"
+    },
+    {
+      "id": "zi384i52",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31233464"
+    },
+    {
+      "id": "e6pzija1",
+      "corpus": "cantohok",
+      "line": "u84d00bk"
+    },
+    {
+      "id": "k7bsfpt9",
+      "corpus": "cantohok",
+      "line": "arjeuxdf"
+    },
+    {
+      "id": "ed58tp06",
+      "corpus": "tatoeba",
+      "line": "10738265"
+    }
+  ]
 }

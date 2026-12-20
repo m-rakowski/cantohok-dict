@@ -1,32 +1,32 @@
 {
   "id": "cww8lmy3",
   "partOfSpeech": "adj",
+  "meaning": "not the only one",
   "english": [
     {
       "id": "a8zoudky",
-      "word": "not the only one",
-      "meaning": "not the only one",
-      "note": "the person goes in the gap. 得 dak1 here means \"only\".",
-      "exampleSentences": [
-        {
-          "id": "o70xdgre",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945256"
-        },
-        {
-          "id": "2riv40ft",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40717135"
-        },
-        {
-          "id": "gr5v9qtv",
-          "corpus": "cantohok",
-          "line": "gr5v9qtv"
-        }
-      ]
+      "word": "not the only one"
     }
   ],
   "traditional": "唔係得…一個",
   "jyutping": "m4 hai6 dak1 … jat1 go3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person goes in the gap. 得 dak1 here means \"only\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "o70xdgre",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945256"
+    },
+    {
+      "id": "2riv40ft",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40717135"
+    },
+    {
+      "id": "gr5v9qtv",
+      "corpus": "cantohok",
+      "line": "gr5v9qtv"
+    }
+  ]
 }

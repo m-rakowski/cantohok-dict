@@ -1,65 +1,61 @@
 {
   "id": "dh3yb77u",
   "partOfSpeech": "det",
+  "meaning": "third person singular possessive, before a noun",
   "english": [
     {
       "id": "d5a3w4a4",
-      "word": "his",
-      "meaning": "third person singular possessive, before a noun",
-      "note": "also \"her\", as 佢 keoi5 has no gender. Goes before the noun: 佢嘅屋企 keoi5 ge3 uk1 kei2 \"his home\". With family, 嘅 is often dropped: 佢媽媽 keoi5 maa4 maa1 \"his mum\"",
-      "exampleSentences": [
-        {
-          "id": "hxffdrtn",
-          "corpus": "tatoeba",
-          "line": "1371631"
-        },
-        {
-          "id": "cltcbupp",
-          "corpus": "cantohok",
-          "line": "cltcbupp"
-        },
-        {
-          "id": "nlwfipio",
-          "corpus": "cantohok",
-          "line": "lpsc9wm6"
-        },
-        {
-          "id": "5c72kb0d",
-          "corpus": "tatoeba",
-          "line": "5795375"
-        },
-        {
-          "id": "twsj1786",
-          "corpus": "tatoeba",
-          "line": "5373697"
-        },
-        {
-          "id": "nyzxwinn",
-          "corpus": "tatoeba",
-          "line": "6318055"
-        },
-        {
-          "id": "az8ytydt",
-          "corpus": "cantohok",
-          "line": "uwwonmju"
-        }
-      ]
+      "word": "his"
     },
     {
       "id": "58c4yoqq",
-      "word": "its",
-      "meaning": "third person singular possessive, before a noun",
-      "note": "also \"her\", as 佢 keoi5 has no gender. Goes before the noun: 佢嘅屋企 keoi5 ge3 uk1 kei2 \"his home\". With family, 嘅 is often dropped: 佢媽媽 keoi5 maa4 maa1 \"his mum\"",
-      "exampleSentences": [
-        {
-          "id": "4uxnwtxh",
-          "corpus": "cantohok",
-          "line": "4uxnwtxh"
-        }
-      ]
+      "word": "its"
     }
   ],
   "traditional": "佢嘅",
   "jyutping": "keoi5 ge3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "also \"her\", as 佢 keoi5 has no gender. Goes before the noun: 佢嘅屋企 keoi5 ge3 uk1 kei2 \"his home\". With family, 嘅 is often dropped: 佢媽媽 keoi5 maa4 maa1 \"his mum\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "hxffdrtn",
+      "corpus": "tatoeba",
+      "line": "1371631"
+    },
+    {
+      "id": "cltcbupp",
+      "corpus": "cantohok",
+      "line": "cltcbupp"
+    },
+    {
+      "id": "nlwfipio",
+      "corpus": "cantohok",
+      "line": "lpsc9wm6"
+    },
+    {
+      "id": "5c72kb0d",
+      "corpus": "tatoeba",
+      "line": "5795375"
+    },
+    {
+      "id": "twsj1786",
+      "corpus": "tatoeba",
+      "line": "5373697"
+    },
+    {
+      "id": "nyzxwinn",
+      "corpus": "tatoeba",
+      "line": "6318055"
+    },
+    {
+      "id": "az8ytydt",
+      "corpus": "cantohok",
+      "line": "uwwonmju"
+    },
+    {
+      "id": "4uxnwtxh",
+      "corpus": "cantohok",
+      "line": "4uxnwtxh"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "wr7mdbeo",
   "partOfSpeech": "noun",
+  "meaning": "number of views on a website",
   "english": [
     {
       "id": "fevczvzq",
-      "word": "hit",
-      "meaning": "number of views on a website",
-      "exampleSentences": [
-        {
-          "id": "0x741jbw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852222"
-        },
-        {
-          "id": "7s7arloo",
-          "corpus": "cantohok",
-          "line": "7s7arloo"
-        }
-      ]
+      "word": "hit"
     }
   ],
   "traditional": "瀏覽量",
   "jyutping": "lau4 laam5 loeng4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "0x741jbw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852222"
+    },
+    {
+      "id": "7s7arloo",
+      "corpus": "cantohok",
+      "line": "7s7arloo"
+    }
+  ]
 }

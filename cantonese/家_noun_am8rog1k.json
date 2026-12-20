@@ -1,56 +1,52 @@
 {
   "id": "am8rog1k",
   "partOfSpeech": "noun",
+  "meaning": "family or household; home",
   "english": [
     {
       "id": "j67ltdac",
-      "word": "family",
-      "meaning": "family or household; home",
-      "note": "for \"home\" as the place you live, in speech usually [屋企 uk1 kei2](6rzbkxrt). 家 shows up in words like [全家 cyun4 gaa1](o72mtozs) \"the whole family\" and [家人 gaa1 jan4](2kvdenlv) \"family member\".",
-      "exampleSentences": [
-        {
-          "id": "w8vxnau0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39465024"
-        },
-        {
-          "id": "zyiqffgc",
-          "corpus": "cantohok",
-          "line": "zyiqffgc"
-        },
-        {
-          "id": "oj9pp6dq",
-          "corpus": "tatoeba",
-          "line": "7045615"
-        },
-        {
-          "id": "8e0730hq",
-          "corpus": "cantohok",
-          "line": "f2bi0w8s"
-        }
-      ]
+      "word": "family"
     },
     {
       "id": "6v1p8x96",
-      "word": "home",
-      "meaning": "family or household; home",
-      "register": "written",
-      "note": "for \"home\" as the place you live, in speech usually [屋企 uk1 kei2](6rzbkxrt). 家 shows up in words like [全家 cyun4 gaa1](o72mtozs) \"the whole family\" and [家人 gaa1 jan4](2kvdenlv) \"family member\".",
-      "exampleSentences": [
-        {
-          "id": "wcgwmpmb",
-          "corpus": "cantohok",
-          "line": "wcgwmpmb"
-        },
-        {
-          "id": "670yd6jd",
-          "corpus": "tatoeba",
-          "line": "419289"
-        }
-      ]
+      "word": "home"
     }
   ],
   "traditional": "家",
   "jyutping": "gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "for \"home\" as the place you live, in speech usually [屋企 uk1 kei2](6rzbkxrt). 家 shows up in words like [全家 cyun4 gaa1](o72mtozs) \"the whole family\" and [家人 gaa1 jan4](2kvdenlv) \"family member\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "w8vxnau0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39465024"
+    },
+    {
+      "id": "zyiqffgc",
+      "corpus": "cantohok",
+      "line": "zyiqffgc"
+    },
+    {
+      "id": "oj9pp6dq",
+      "corpus": "tatoeba",
+      "line": "7045615"
+    },
+    {
+      "id": "8e0730hq",
+      "corpus": "cantohok",
+      "line": "f2bi0w8s"
+    },
+    {
+      "id": "wcgwmpmb",
+      "corpus": "cantohok",
+      "line": "wcgwmpmb"
+    },
+    {
+      "id": "670yd6jd",
+      "corpus": "tatoeba",
+      "line": "419289"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "e7k6e7sc",
   "partOfSpeech": "verb",
+  "meaning": "did regularly in the past",
   "english": [
     {
       "id": "okranosg",
-      "word": "used to",
-      "meaning": "did regularly in the past",
-      "note": "goes before the verb. Built from [以前 ji5 cin4](4bx10vx1) \"before\" and [會 wui5](z0uz4yzt) \"would\"",
-      "exampleSentences": [
-        {
-          "id": "rf5trbv9",
-          "corpus": "cantohok",
-          "line": "rf5trbv9"
-        },
-        {
-          "id": "s18qynbp",
-          "corpus": "cantohok",
-          "line": "y6gxdnwo"
-        }
-      ]
+      "word": "used to"
     }
   ],
   "traditional": "以前會",
   "jyutping": "ji5 cin4 wui5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb. Built from [以前 ji5 cin4](4bx10vx1) \"before\" and [會 wui5](z0uz4yzt) \"would\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "rf5trbv9",
+      "corpus": "cantohok",
+      "line": "rf5trbv9"
+    },
+    {
+      "id": "s18qynbp",
+      "corpus": "cantohok",
+      "line": "y6gxdnwo"
+    }
+  ]
 }

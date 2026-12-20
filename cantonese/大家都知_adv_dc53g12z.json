@@ -1,32 +1,32 @@
 {
   "id": "dc53g12z",
   "partOfSpeech": "adv",
+  "meaning": "as everyone knows",
   "english": [
     {
       "id": "srgfh6sc",
-      "word": "notoriously",
-      "meaning": "as everyone knows",
-      "note": "literally \"everyone knows\". Unlike English \"notoriously\", the thing does not have to be bad",
-      "exampleSentences": [
-        {
-          "id": "ycfwousn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957760"
-        },
-        {
-          "id": "ygl2bk4v",
-          "corpus": "cantohok",
-          "line": "ygl2bk4v"
-        },
-        {
-          "id": "hivs1dzn",
-          "corpus": "cantohok",
-          "line": "ycooc1wt"
-        }
-      ]
+      "word": "notoriously"
     }
   ],
   "traditional": "大家都知",
   "jyutping": "daai6 gaa1 dou1 zi1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "literally \"everyone knows\". Unlike English \"notoriously\", the thing does not have to be bad",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ycfwousn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957760"
+    },
+    {
+      "id": "ygl2bk4v",
+      "corpus": "cantohok",
+      "line": "ygl2bk4v"
+    },
+    {
+      "id": "hivs1dzn",
+      "corpus": "cantohok",
+      "line": "ycooc1wt"
+    }
+  ]
 }

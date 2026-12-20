@@ -1,66 +1,62 @@
 {
   "id": "z4h65gc6",
   "partOfSpeech": "verb",
+  "meaning": "to make someone do something against their will",
   "english": [
     {
       "id": "ymlic9yr",
-      "word": "force",
-      "meaning": "to make someone do something against their will",
-      "note": "the person being forced goes right after it. The same word is also the everyday adjective for \"crowded\", eg. a packed train or shop",
-      "exampleSentences": [
-        {
-          "id": "e2wy5vrn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40706537"
-        },
-        {
-          "id": "njdl4cs1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212085"
-        },
-        {
-          "id": "9z1mn7uc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41036383"
-        },
-        {
-          "id": "bqaoa1ht",
-          "corpus": "cantohok",
-          "line": "bqaoa1ht"
-        },
-        {
-          "id": "6nmok4df",
-          "corpus": "cantohok",
-          "line": "p8wl5yab"
-        },
-        {
-          "id": "lbcguino",
-          "corpus": "cantohok",
-          "line": "0exxgl6r"
-        },
-        {
-          "id": "vlu3jpky",
-          "corpus": "cantohok",
-          "line": "m9v2e7zw"
-        }
-      ]
+      "word": "force"
     },
     {
       "id": "rgtj7d1q",
-      "word": "compel",
-      "meaning": "to make someone do something against their will",
-      "note": "the person being forced goes right after it. The same word is also the everyday adjective for \"crowded\", eg. a packed train or shop",
-      "exampleSentences": [
-        {
-          "id": "ok5uaeio",
-          "corpus": "cantohok",
-          "line": "ok5uaeio"
-        }
-      ]
+      "word": "compel"
     }
   ],
   "traditional": "逼",
   "jyutping": "bik1",
+  "note": "the person being forced goes right after it. The same word is also the everyday adjective for \"crowded\", eg. a packed train or shop",
   "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "e2wy5vrn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40706537"
+    },
+    {
+      "id": "njdl4cs1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212085"
+    },
+    {
+      "id": "9z1mn7uc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41036383"
+    },
+    {
+      "id": "bqaoa1ht",
+      "corpus": "cantohok",
+      "line": "bqaoa1ht"
+    },
+    {
+      "id": "6nmok4df",
+      "corpus": "cantohok",
+      "line": "p8wl5yab"
+    },
+    {
+      "id": "lbcguino",
+      "corpus": "cantohok",
+      "line": "0exxgl6r"
+    },
+    {
+      "id": "vlu3jpky",
+      "corpus": "cantohok",
+      "line": "m9v2e7zw"
+    },
+    {
+      "id": "ok5uaeio",
+      "corpus": "cantohok",
+      "line": "ok5uaeio"
+    }
+  ],
   "variants": ["迫"]
 }

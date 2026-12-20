@@ -1,27 +1,27 @@
 {
   "id": "pe2kd01d",
   "partOfSpeech": "adj",
+  "meaning": "harmless, not cancerous",
   "english": [
     {
       "id": "ext0a9pg",
-      "word": "benign",
-      "meaning": "harmless, not cancerous",
-      "note": "opposite: [惡性 ok3 sing3](prh2jkfr) \"malignant\"",
-      "exampleSentences": [
-        {
-          "id": "orhih8yt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32327288"
-        },
-        {
-          "id": "um8efe28",
-          "corpus": "cantohok",
-          "line": "um8efe28"
-        }
-      ]
+      "word": "benign"
     }
   ],
   "traditional": "良性",
   "jyutping": "loeng4 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [惡性 ok3 sing3](prh2jkfr) \"malignant\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "orhih8yt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32327288"
+    },
+    {
+      "id": "um8efe28",
+      "corpus": "cantohok",
+      "line": "um8efe28"
+    }
+  ]
 }

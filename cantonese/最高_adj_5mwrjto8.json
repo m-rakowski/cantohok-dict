@@ -1,42 +1,42 @@
 {
   "id": "5mwrjto8",
   "partOfSpeech": "adj",
+  "meaning": "highest, top",
   "english": [
     {
       "id": "2uerl6s4",
-      "word": "highest",
-      "meaning": "highest, top",
-      "note": "[最 zeoi3](x8rb6j1n) \"most\" + 高 gou1 \"high, tall\". 最 goes before other adjectives the same way, like English \"-est\"",
-      "exampleSentences": [
-        {
-          "id": "osny6d48",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957314"
-        },
-        {
-          "id": "f4wcoj74",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40997241"
-        },
-        {
-          "id": "bzeomodd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042546"
-        },
-        {
-          "id": "c5dpdawp",
-          "corpus": "cantohok",
-          "line": "c5dpdawp"
-        },
-        {
-          "id": "r5uc9030",
-          "corpus": "cantohok",
-          "line": "jl81ef0f"
-        }
-      ]
+      "word": "highest"
     }
   ],
   "traditional": "最高",
   "jyutping": "zeoi3 gou1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "[最 zeoi3](x8rb6j1n) \"most\" + 高 gou1 \"high, tall\". 最 goes before other adjectives the same way, like English \"-est\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "osny6d48",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957314"
+    },
+    {
+      "id": "f4wcoj74",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40997241"
+    },
+    {
+      "id": "bzeomodd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042546"
+    },
+    {
+      "id": "c5dpdawp",
+      "corpus": "cantohok",
+      "line": "c5dpdawp"
+    },
+    {
+      "id": "r5uc9030",
+      "corpus": "cantohok",
+      "line": "jl81ef0f"
+    }
+  ]
 }

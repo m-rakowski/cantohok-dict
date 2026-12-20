@@ -1,37 +1,37 @@
 {
   "id": "3cooelly",
   "partOfSpeech": "det",
+  "meaning": "any, no matter which",
   "english": [
     {
       "id": "3kmaxywc",
-      "word": "which",
-      "meaning": "any, no matter which",
-      "note": "the classifier or noun goes between 邊 bin1 and 都 dou1. Careful: this is not a question; for asking \"which?\" see: 邊 bin1",
-      "exampleSentences": [
-        {
-          "id": "thn8p07u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913048"
-        },
-        {
-          "id": "pt819m6r",
-          "corpus": "cantohok",
-          "line": "pt819m6r"
-        },
-        {
-          "id": "fs1pq1v7",
-          "corpus": "cantohok",
-          "line": "bdm4999f"
-        },
-        {
-          "id": "musskyjn",
-          "corpus": "cantohok",
-          "line": "0oxiaohu"
-        }
-      ]
+      "word": "which"
     }
   ],
   "traditional": "邊…都",
   "jyutping": "bin1 … dou1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the classifier or noun goes between 邊 bin1 and 都 dou1. Careful: this is not a question; for asking \"which?\" see: 邊 bin1",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "thn8p07u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913048"
+    },
+    {
+      "id": "pt819m6r",
+      "corpus": "cantohok",
+      "line": "pt819m6r"
+    },
+    {
+      "id": "fs1pq1v7",
+      "corpus": "cantohok",
+      "line": "bdm4999f"
+    },
+    {
+      "id": "musskyjn",
+      "corpus": "cantohok",
+      "line": "0oxiaohu"
+    }
+  ]
 }

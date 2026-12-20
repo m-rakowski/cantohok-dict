@@ -1,26 +1,26 @@
 {
   "id": "42hrovn9",
   "partOfSpeech": "adj",
+  "meaning": "basic and essential, at the root of a matter",
   "english": [
     {
       "id": "ik834sfo",
-      "word": "fundamental",
-      "meaning": "basic and essential, at the root of a matter",
-      "exampleSentences": [
-        {
-          "id": "da94r32w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39218714"
-        },
-        {
-          "id": "u48ore3m",
-          "corpus": "cantohok",
-          "line": "u48ore3m"
-        }
-      ]
+      "word": "fundamental"
     }
   ],
   "traditional": "根本",
   "jyutping": "gan1 bun2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "da94r32w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39218714"
+    },
+    {
+      "id": "u48ore3m",
+      "corpus": "cantohok",
+      "line": "u48ore3m"
+    }
+  ]
 }

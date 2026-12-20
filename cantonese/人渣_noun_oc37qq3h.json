@@ -1,37 +1,32 @@
 {
   "id": "oc37qq3h",
   "partOfSpeech": "noun",
+  "meaning": "scumbag, despicable person",
   "english": [
     {
       "id": "hyjvjv4y",
-      "word": "scumbag",
-      "meaning": "scumbag, despicable person",
-      "register": "slang",
-      "note": "a strong insult, do not use it to someone's face",
-      "exampleSentences": [
-        {
-          "id": "682vabzp",
-          "corpus": "cantohok",
-          "line": "682vabzp"
-        }
-      ]
+      "word": "scumbag"
     },
     {
       "id": "zpiyk63e",
-      "word": "contemptible person",
-      "meaning": "scumbag, despicable person",
-      "register": "slang",
-      "note": "a strong insult, do not use it to someone's face",
-      "exampleSentences": [
-        {
-          "id": "sjgp9snb",
-          "corpus": "cantohok",
-          "line": "sjgp9snb"
-        }
-      ]
+      "word": "contemptible person"
     }
   ],
   "traditional": "人渣",
   "jyutping": "jan4 zaa1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "slang",
+  "note": "a strong insult, do not use it to someone's face",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "682vabzp",
+      "corpus": "cantohok",
+      "line": "682vabzp"
+    },
+    {
+      "id": "sjgp9snb",
+      "corpus": "cantohok",
+      "line": "sjgp9snb"
+    }
+  ]
 }

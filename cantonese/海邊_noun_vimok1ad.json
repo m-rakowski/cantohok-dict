@@ -1,83 +1,75 @@
 {
   "id": "vimok1ad",
   "partOfSpeech": "noun",
+  "meaning": "seaside, land beside the sea",
   "english": [
     {
       "id": "kpo9hlnx",
-      "word": "seaside",
-      "meaning": "seaside, land beside the sea",
-      "note": "works as a place: 喺海邊 hai2 hoi2 bin1 \"by the sea\", 去海邊 heoi3 hoi2 bin1 \"go to the seaside\"",
-      "exampleSentences": [
-        {
-          "id": "o6s50htx",
-          "corpus": "cantohok",
-          "line": "o6s50htx"
-        },
-        {
-          "id": "cuegdi70",
-          "corpus": "cantohok",
-          "line": "6kg8j6i8"
-        },
-        {
-          "id": "5y8u4doe",
-          "corpus": "cantohok",
-          "line": "qefczys6"
-        },
-        {
-          "id": "nktak8j9",
-          "corpus": "cantohok",
-          "line": "qw0wj8cv"
-        },
-        {
-          "id": "v2pdo43z",
-          "corpus": "tatoeba",
-          "line": "751166"
-        },
-        {
-          "id": "vt9scjib",
-          "corpus": "cantohok",
-          "line": "1nkwm5vd"
-        },
-        {
-          "id": "bzhdh4e1",
-          "corpus": "tatoeba",
-          "line": "9961269"
-        },
-        {
-          "id": "7izhu6bg",
-          "corpus": "cantohok",
-          "line": "5v5ls3pn"
-        }
-      ]
+      "word": "seaside"
     },
     {
       "id": "sm1a8fux",
-      "word": "coast",
-      "meaning": "seaside, land beside the sea",
-      "note": "works as a place: 喺海邊 hai2 hoi2 bin1 \"by the sea\", 去海邊 heoi3 hoi2 bin1 \"go to the seaside\"",
-      "exampleSentences": [
-        {
-          "id": "bn90hx9y",
-          "corpus": "cantohok",
-          "line": "bn90hx9y"
-        }
-      ]
+      "word": "coast"
     },
     {
       "id": "04q9a7ug",
-      "word": "shore",
-      "meaning": "seaside, land beside the sea",
-      "note": "works as a place: 喺海邊 hai2 hoi2 bin1 \"by the sea\", 去海邊 heoi3 hoi2 bin1 \"go to the seaside\"",
-      "exampleSentences": [
-        {
-          "id": "50djr2o3",
-          "corpus": "cantohok",
-          "line": "50djr2o3"
-        }
-      ]
+      "word": "shore"
     }
   ],
   "traditional": "海邊",
   "jyutping": "hoi2 bin1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "works as a place: 喺海邊 hai2 hoi2 bin1 \"by the sea\", 去海邊 heoi3 hoi2 bin1 \"go to the seaside\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o6s50htx",
+      "corpus": "cantohok",
+      "line": "o6s50htx"
+    },
+    {
+      "id": "cuegdi70",
+      "corpus": "cantohok",
+      "line": "6kg8j6i8"
+    },
+    {
+      "id": "5y8u4doe",
+      "corpus": "cantohok",
+      "line": "qefczys6"
+    },
+    {
+      "id": "nktak8j9",
+      "corpus": "cantohok",
+      "line": "qw0wj8cv"
+    },
+    {
+      "id": "v2pdo43z",
+      "corpus": "tatoeba",
+      "line": "751166"
+    },
+    {
+      "id": "vt9scjib",
+      "corpus": "cantohok",
+      "line": "1nkwm5vd"
+    },
+    {
+      "id": "bzhdh4e1",
+      "corpus": "tatoeba",
+      "line": "9961269"
+    },
+    {
+      "id": "7izhu6bg",
+      "corpus": "cantohok",
+      "line": "5v5ls3pn"
+    },
+    {
+      "id": "bn90hx9y",
+      "corpus": "cantohok",
+      "line": "bn90hx9y"
+    },
+    {
+      "id": "50djr2o3",
+      "corpus": "cantohok",
+      "line": "50djr2o3"
+    }
+  ]
 }

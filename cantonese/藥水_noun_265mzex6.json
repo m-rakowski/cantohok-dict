@@ -1,32 +1,32 @@
 {
   "id": "265mzex6",
   "partOfSpeech": "noun",
+  "meaning": "medicine in liquid form",
   "english": [
     {
       "id": "0u7dofds",
-      "word": "liquid medicine",
-      "meaning": "medicine in liquid form",
-      "note": "eg. [咳藥水 kat1 joek6 seoi2](me51bjud) \"cough syrup\"",
-      "exampleSentences": [
-        {
-          "id": "v6uyzpxk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32302182"
-        },
-        {
-          "id": "apm4zbpn",
-          "corpus": "cantohok",
-          "line": "bnahdqnn"
-        },
-        {
-          "id": "y5oaou85",
-          "corpus": "cantohok",
-          "line": "0q71f443"
-        }
-      ]
+      "word": "liquid medicine"
     }
   ],
   "traditional": "藥水",
   "jyutping": "joek6 seoi2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. [咳藥水 kat1 joek6 seoi2](me51bjud) \"cough syrup\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v6uyzpxk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32302182"
+    },
+    {
+      "id": "apm4zbpn",
+      "corpus": "cantohok",
+      "line": "bnahdqnn"
+    },
+    {
+      "id": "y5oaou85",
+      "corpus": "cantohok",
+      "line": "0q71f443"
+    }
+  ]
 }

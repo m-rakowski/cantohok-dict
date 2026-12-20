@@ -1,42 +1,42 @@
 {
   "id": "pvifhclt",
   "partOfSpeech": "noun",
+  "meaning": "the Chinese language, in short form",
   "english": [
     {
       "id": "e3hxuf6g",
-      "word": "Chinese",
-      "meaning": "the Chinese language, in short form",
-      "note": "on its own, say [中文 zung1 man2](h9r5hxlk). 中 is the short form in combinations: 中英文 zung1 jing1 man2 \"Chinese and English\"",
-      "exampleSentences": [
-        {
-          "id": "ahmi9vxb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272406"
-        },
-        {
-          "id": "hh71rk80",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886050"
-        },
-        {
-          "id": "7xeca0ra",
-          "corpus": "tatoeba",
-          "line": "7045418"
-        },
-        {
-          "id": "3pgtx9df",
-          "corpus": "tatoeba",
-          "line": "11921611"
-        },
-        {
-          "id": "ajdti64q",
-          "corpus": "cantohok",
-          "line": "cfa0e51r"
-        }
-      ]
+      "word": "Chinese"
     }
   ],
   "traditional": "中",
   "jyutping": "zung1",
-  "cantonesePartOfSpeech": "abbreviation"
+  "note": "on its own, say [中文 zung1 man2](h9r5hxlk). 中 is the short form in combinations: 中英文 zung1 jing1 man2 \"Chinese and English\"",
+  "cantonesePartOfSpeech": "abbreviation",
+  "exampleSentences": [
+    {
+      "id": "ahmi9vxb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272406"
+    },
+    {
+      "id": "hh71rk80",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886050"
+    },
+    {
+      "id": "7xeca0ra",
+      "corpus": "tatoeba",
+      "line": "7045418"
+    },
+    {
+      "id": "3pgtx9df",
+      "corpus": "tatoeba",
+      "line": "11921611"
+    },
+    {
+      "id": "ajdti64q",
+      "corpus": "cantohok",
+      "line": "cfa0e51r"
+    }
+  ]
 }

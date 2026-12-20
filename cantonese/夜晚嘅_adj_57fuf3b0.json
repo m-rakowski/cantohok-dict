@@ -1,35 +1,31 @@
 {
   "id": "57fuf3b0",
   "partOfSpeech": "adj",
+  "meaning": "happening at night",
   "english": [
     {
       "id": "vjwkvp20",
-      "word": "overnight",
-      "meaning": "happening at night",
-      "note": "for animals that are active at night: [夜行性 je6 hang4 sing3](xiwwqkc8)",
-      "exampleSentences": [
-        {
-          "id": "ey5p0wdz",
-          "corpus": "cantohok",
-          "line": "ey5p0wdz"
-        }
-      ]
+      "word": "overnight"
     },
     {
       "id": "rvfqdx98",
-      "word": "nocturnal",
-      "meaning": "happening at night",
-      "note": "for animals that are active at night: [夜行性 je6 hang4 sing3](xiwwqkc8)",
-      "exampleSentences": [
-        {
-          "id": "jaye37by",
-          "corpus": "cantohok",
-          "line": "jaye37by"
-        }
-      ]
+      "word": "nocturnal"
     }
   ],
   "traditional": "夜晚嘅",
   "jyutping": "je6 maan5 ge3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "for animals that are active at night: [夜行性 je6 hang4 sing3](xiwwqkc8)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ey5p0wdz",
+      "corpus": "cantohok",
+      "line": "ey5p0wdz"
+    },
+    {
+      "id": "jaye37by",
+      "corpus": "cantohok",
+      "line": "jaye37by"
+    }
+  ]
 }

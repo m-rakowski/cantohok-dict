@@ -1,91 +1,79 @@
 {
   "id": "1l89uk23",
   "partOfSpeech": "adv",
+  "meaning": "in the end; as the last thing",
   "english": [
     {
       "id": "j0reutyp",
-      "word": "finally",
-      "meaning": "in the end; as the last thing",
-      "note": "goes before the verb: 佢最後坐咗監 keoi5 zeoi3 hau6 co5 zo2 gaam1 \"he ended up in jail\". For \"finally, at long last\" there is [終於 zung1 jyu1](epd9nyd2). Careful: \"last time\" is not 最後, it is 上次 soeng6 ci3.",
-      "exampleSentences": [
-        {
-          "id": "737j51ws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998669"
-        },
-        {
-          "id": "e0r4w2iu",
-          "corpus": "cantohok",
-          "line": "3qxk6lms"
-        },
-        {
-          "id": "v3eo70x3",
-          "corpus": "cantohok",
-          "line": "v3eo70x3"
-        },
-        {
-          "id": "c489e172",
-          "corpus": "hambaanglaang",
-          "line": "00284p#0042"
-        }
-      ]
+      "word": "finally"
     },
     {
       "id": "fjrqr641",
-      "word": "eventually",
-      "meaning": "in the end; as the last thing",
-      "note": "goes before the verb: 佢最後坐咗監 keoi5 zeoi3 hau6 co5 zo2 gaam1 \"he ended up in jail\". For \"finally, at long last\" there is [終於 zung1 jyu1](epd9nyd2). Careful: \"last time\" is not 最後, it is 上次 soeng6 ci3.",
-      "exampleSentences": [
-        {
-          "id": "bogmfqrc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889061"
-        },
-        {
-          "id": "epeq849r",
-          "corpus": "cantohok",
-          "line": "epeq849r"
-        },
-        {
-          "id": "qejr8uao",
-          "corpus": "cantohok",
-          "line": "0ybdyr1f"
-        }
-      ]
+      "word": "eventually"
     },
     {
       "id": "etjn80p8",
-      "word": "ultimately",
-      "meaning": "in the end; as the last thing",
-      "note": "goes before the verb: 佢最後坐咗監 keoi5 zeoi3 hau6 co5 zo2 gaam1 \"he ended up in jail\". For \"finally, at long last\" there is [終於 zung1 jyu1](epd9nyd2). Careful: \"last time\" is not 最後, it is 上次 soeng6 ci3.",
-      "exampleSentences": [
-        {
-          "id": "jq1t0icc",
-          "corpus": "tatoeba",
-          "line": "6329741"
-        },
-        {
-          "id": "sdqc6b66",
-          "corpus": "tatoeba",
-          "line": "6329748"
-        }
-      ]
+      "word": "ultimately"
     },
     {
       "id": "gwwa0qgj",
-      "word": "last",
-      "meaning": "in the end; as the last thing",
-      "note": "goes before the verb: 佢最後坐咗監 keoi5 zeoi3 hau6 co5 zo2 gaam1 \"he ended up in jail\". For \"finally, at long last\" there is [終於 zung1 jyu1](epd9nyd2). Careful: \"last time\" is not 最後, it is 上次 soeng6 ci3.",
-      "exampleSentences": [
-        {
-          "id": "jtg69kh1",
-          "corpus": "cantohok",
-          "line": "nad4lp8c"
-        }
-      ]
+      "word": "last"
     }
   ],
   "traditional": "最後",
   "jyutping": "zeoi3 hau6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb: 佢最後坐咗監 keoi5 zeoi3 hau6 co5 zo2 gaam1 \"he ended up in jail\". For \"finally, at long last\" there is [終於 zung1 jyu1](epd9nyd2). Careful: \"last time\" is not 最後, it is 上次 soeng6 ci3.",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "737j51ws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998669"
+    },
+    {
+      "id": "e0r4w2iu",
+      "corpus": "cantohok",
+      "line": "3qxk6lms"
+    },
+    {
+      "id": "v3eo70x3",
+      "corpus": "cantohok",
+      "line": "v3eo70x3"
+    },
+    {
+      "id": "c489e172",
+      "corpus": "hambaanglaang",
+      "line": "00284p#0042"
+    },
+    {
+      "id": "bogmfqrc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889061"
+    },
+    {
+      "id": "epeq849r",
+      "corpus": "cantohok",
+      "line": "epeq849r"
+    },
+    {
+      "id": "qejr8uao",
+      "corpus": "cantohok",
+      "line": "0ybdyr1f"
+    },
+    {
+      "id": "jq1t0icc",
+      "corpus": "tatoeba",
+      "line": "6329741"
+    },
+    {
+      "id": "sdqc6b66",
+      "corpus": "tatoeba",
+      "line": "6329748"
+    },
+    {
+      "id": "jtg69kh1",
+      "corpus": "cantohok",
+      "line": "nad4lp8c"
+    }
+  ]
 }

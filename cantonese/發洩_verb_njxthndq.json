@@ -1,32 +1,30 @@
 {
   "id": "njxthndq",
   "partOfSpeech": "verb",
+  "meaning": "let out pent-up feelings",
   "english": [
     {
       "id": "jkjaniqb",
-      "word": "vent",
-      "meaning": "let out pent-up feelings",
-      "exampleSentences": [
-        {
-          "id": "g4rfm8wz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957195"
-        },
-        {
-          "id": "kb92kwv3",
-          "corpus": "cantohok",
-          "line": "kb92kwv3"
-        }
-      ]
+      "word": "vent"
     },
     {
       "id": "cw3qq44z",
-      "word": "pour out feelings",
-      "meaning": "let out pent-up feelings",
-      "exampleSentences": []
+      "word": "pour out feelings"
     }
   ],
   "traditional": "發洩",
   "jyutping": "faat3 sit3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "g4rfm8wz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957195"
+    },
+    {
+      "id": "kb92kwv3",
+      "corpus": "cantohok",
+      "line": "kb92kwv3"
+    }
+  ]
 }

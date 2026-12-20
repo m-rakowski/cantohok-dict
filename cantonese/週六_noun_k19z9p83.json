@@ -1,33 +1,33 @@
 {
   "id": "k19z9p83",
   "partOfSpeech": "noun",
+  "meaning": "Saturday",
   "english": [
     {
       "id": "ht2mht3g",
-      "word": "Saturday",
-      "meaning": "Saturday",
-      "register": "written",
-      "note": "written, eg. on schedules and notices. In speech, say [星期六 sing1 kei4 luk6](m4y0ig0l) or [禮拜六 lai5 baai3 luk6](fzo0156w)",
-      "exampleSentences": [
-        {
-          "id": "x2ywewni",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300643"
-        },
-        {
-          "id": "9fpkgo6g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39231469"
-        },
-        {
-          "id": "qbwmkz5g",
-          "corpus": "cantohok",
-          "line": "qbwmkz5g"
-        }
-      ]
+      "word": "Saturday"
     }
   ],
   "traditional": "週六",
   "jyutping": "zau1 luk6",
-  "cantonesePartOfSpeech": "time word"
+  "register": "written",
+  "note": "written, eg. on schedules and notices. In speech, say [星期六 sing1 kei4 luk6](m4y0ig0l) or [禮拜六 lai5 baai3 luk6](fzo0156w)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "x2ywewni",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300643"
+    },
+    {
+      "id": "9fpkgo6g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39231469"
+    },
+    {
+      "id": "qbwmkz5g",
+      "corpus": "cantohok",
+      "line": "qbwmkz5g"
+    }
+  ]
 }

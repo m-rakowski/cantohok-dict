@@ -1,70 +1,66 @@
 {
   "id": "cog8orwf",
   "partOfSpeech": "adj",
+  "meaning": "newest, most recent",
   "english": [
     {
       "id": "p99vwqbs",
-      "word": "latest",
-      "meaning": "newest, most recent",
-      "note": "common phrase: [最新消息 zeoi3 san1 siu1 sik1](4jwlj2nt) \"latest news\"",
-      "exampleSentences": [
-        {
-          "id": "z8y4qsob",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38960833"
-        },
-        {
-          "id": "8bb4sbd4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298438"
-        },
-        {
-          "id": "glj8xc3f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39107279"
-        },
-        {
-          "id": "v4rmnk81",
-          "corpus": "cantohok",
-          "line": "9s51534x"
-        },
-        {
-          "id": "coxvh8wd",
-          "corpus": "cantohok",
-          "line": "coxvh8wd"
-        },
-        {
-          "id": "fid3lpk8",
-          "corpus": "cantohok",
-          "line": "yfcec9b9"
-        },
-        {
-          "id": "pb4a5tde",
-          "corpus": "cantohok",
-          "line": "tztnh79v"
-        }
-      ]
+      "word": "latest"
     },
     {
       "id": "54r59tte",
-      "word": "up-to-date",
-      "meaning": "newest, most recent",
-      "note": "common phrase: [最新消息 zeoi3 san1 siu1 sik1](4jwlj2nt) \"latest news\"",
-      "exampleSentences": [
-        {
-          "id": "8gpgiwk3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39217262"
-        },
-        {
-          "id": "1zhtps1u",
-          "corpus": "cantohok",
-          "line": "1zhtps1u"
-        }
-      ]
+      "word": "up-to-date"
     }
   ],
   "traditional": "最新",
   "jyutping": "zeoi3 san1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "common phrase: [最新消息 zeoi3 san1 siu1 sik1](4jwlj2nt) \"latest news\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "z8y4qsob",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38960833"
+    },
+    {
+      "id": "8bb4sbd4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298438"
+    },
+    {
+      "id": "glj8xc3f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39107279"
+    },
+    {
+      "id": "v4rmnk81",
+      "corpus": "cantohok",
+      "line": "9s51534x"
+    },
+    {
+      "id": "coxvh8wd",
+      "corpus": "cantohok",
+      "line": "coxvh8wd"
+    },
+    {
+      "id": "fid3lpk8",
+      "corpus": "cantohok",
+      "line": "yfcec9b9"
+    },
+    {
+      "id": "pb4a5tde",
+      "corpus": "cantohok",
+      "line": "tztnh79v"
+    },
+    {
+      "id": "8gpgiwk3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39217262"
+    },
+    {
+      "id": "1zhtps1u",
+      "corpus": "cantohok",
+      "line": "1zhtps1u"
+    }
+  ]
 }

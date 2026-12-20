@@ -1,33 +1,33 @@
 {
   "id": "09uyg63l",
   "partOfSpeech": "noun",
+  "meaning": "dollar, unit of money",
   "english": [
     {
       "id": "i5hjeeez",
-      "word": "dollar",
-      "meaning": "dollar, unit of money",
-      "register": "written",
-      "note": "written; in speech, say 蚊 man1",
-      "exampleSentences": [
-        {
-          "id": "i3bqpi8p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925364"
-        },
-        {
-          "id": "gxhg3uzs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011085"
-        },
-        {
-          "id": "s0lrmi6s",
-          "corpus": "cantohok",
-          "line": "s0lrmi6s"
-        }
-      ]
+      "word": "dollar"
     }
   ],
   "traditional": "圓",
   "jyutping": "jyun4",
-  "cantonesePartOfSpeech": "measure word"
+  "register": "written",
+  "note": "written; in speech, say 蚊 man1",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "i3bqpi8p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925364"
+    },
+    {
+      "id": "gxhg3uzs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011085"
+    },
+    {
+      "id": "s0lrmi6s",
+      "corpus": "cantohok",
+      "line": "s0lrmi6s"
+    }
+  ]
 }

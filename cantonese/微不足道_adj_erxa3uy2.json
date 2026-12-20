@@ -1,37 +1,32 @@
 {
   "id": "erxa3uy2",
   "partOfSpeech": "adj",
+  "meaning": "too small or unimportant to matter",
   "english": [
     {
       "id": "26dqb587",
-      "word": "negligible",
-      "meaning": "too small or unimportant to matter",
-      "register": "written",
-      "note": "written and formal. In speech, say [唔重要 m4 zung6 jiu3](1v3ui62x) \"not important\"",
-      "exampleSentences": [
-        {
-          "id": "l2ovtazw",
-          "corpus": "cantohok",
-          "line": "l2ovtazw"
-        }
-      ]
+      "word": "negligible"
     },
     {
       "id": "z0i4pmql",
-      "word": "trivial",
-      "meaning": "too small or unimportant to matter",
-      "register": "written",
-      "note": "written and formal. In speech, say [唔重要 m4 zung6 jiu3](1v3ui62x) \"not important\"",
-      "exampleSentences": [
-        {
-          "id": "6nk9j0me",
-          "corpus": "cantohok",
-          "line": "6nk9j0me"
-        }
-      ]
+      "word": "trivial"
     }
   ],
   "traditional": "微不足道",
   "jyutping": "mei4 bat1 zuk1 dou6",
-  "cantonesePartOfSpeech": "idiom"
+  "register": "written",
+  "note": "written and formal. In speech, say [唔重要 m4 zung6 jiu3](1v3ui62x) \"not important\"",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "l2ovtazw",
+      "corpus": "cantohok",
+      "line": "l2ovtazw"
+    },
+    {
+      "id": "6nk9j0me",
+      "corpus": "cantohok",
+      "line": "6nk9j0me"
+    }
+  ]
 }

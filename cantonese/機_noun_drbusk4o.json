@@ -1,70 +1,66 @@
 {
   "id": "drbusk4o",
   "partOfSpeech": "noun",
+  "meaning": "machine or electrical device",
   "english": [
     {
       "id": "vfujsuyu",
-      "word": "machine",
-      "meaning": "machine or electrical device",
-      "note": "counted with [部 bou6](q0nhtyxl). Very often part of a longer word: [飛機 fei1 gei1](c90l7f69) \"plane\", [相機 soeng2 gei1](bb98t0z2) \"camera\", [機器 gei1 hei3](8k9g5wsb) \"machine\".",
-      "exampleSentences": [
-        {
-          "id": "o5exrl90",
-          "corpus": "tatoeba",
-          "line": "532216"
-        },
-        {
-          "id": "8s53nrtu",
-          "corpus": "hkcancor",
-          "line": "b9b092977af3e60d"
-        },
-        {
-          "id": "oyytqcmn",
-          "corpus": "cantohok",
-          "line": "oyytqcmn"
-        },
-        {
-          "id": "vh46fdoi",
-          "corpus": "cantohok",
-          "line": "42ddk4i2"
-        },
-        {
-          "id": "s2grsnv8",
-          "corpus": "cantohok",
-          "line": "qxey4sei"
-        },
-        {
-          "id": "3a6mt00x",
-          "corpus": "cantohok",
-          "line": "1xlacfi6"
-        }
-      ]
+      "word": "machine"
     },
     {
       "id": "owpvs5qy",
-      "word": "device",
-      "meaning": "machine or electrical device",
-      "note": "counted with [部 bou6](q0nhtyxl). Very often part of a longer word: [飛機 fei1 gei1](c90l7f69) \"plane\", [相機 soeng2 gei1](bb98t0z2) \"camera\", [機器 gei1 hei3](8k9g5wsb) \"machine\".",
-      "exampleSentences": [
-        {
-          "id": "i88ni16w",
-          "corpus": "cantohok",
-          "line": "haxbclyy"
-        },
-        {
-          "id": "zb578d0y",
-          "corpus": "cantohok",
-          "line": "zb578d0y"
-        },
-        {
-          "id": "78be2j5g",
-          "corpus": "cantohok",
-          "line": "aillyjhx"
-        }
-      ]
+      "word": "device"
     }
   ],
   "traditional": "機",
   "jyutping": "gei1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [部 bou6](q0nhtyxl). Very often part of a longer word: [飛機 fei1 gei1](c90l7f69) \"plane\", [相機 soeng2 gei1](bb98t0z2) \"camera\", [機器 gei1 hei3](8k9g5wsb) \"machine\".",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o5exrl90",
+      "corpus": "tatoeba",
+      "line": "532216"
+    },
+    {
+      "id": "8s53nrtu",
+      "corpus": "hkcancor",
+      "line": "b9b092977af3e60d"
+    },
+    {
+      "id": "oyytqcmn",
+      "corpus": "cantohok",
+      "line": "oyytqcmn"
+    },
+    {
+      "id": "vh46fdoi",
+      "corpus": "cantohok",
+      "line": "42ddk4i2"
+    },
+    {
+      "id": "s2grsnv8",
+      "corpus": "cantohok",
+      "line": "qxey4sei"
+    },
+    {
+      "id": "3a6mt00x",
+      "corpus": "cantohok",
+      "line": "1xlacfi6"
+    },
+    {
+      "id": "i88ni16w",
+      "corpus": "cantohok",
+      "line": "haxbclyy"
+    },
+    {
+      "id": "zb578d0y",
+      "corpus": "cantohok",
+      "line": "zb578d0y"
+    },
+    {
+      "id": "78be2j5g",
+      "corpus": "cantohok",
+      "line": "aillyjhx"
+    }
+  ]
 }

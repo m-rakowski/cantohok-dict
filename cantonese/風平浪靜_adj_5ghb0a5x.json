@@ -1,26 +1,26 @@
 {
   "id": "5ghb0a5x",
   "partOfSpeech": "adj",
+  "meaning": "calm, with no wind or waves",
   "english": [
     {
       "id": "qe03ndzz",
-      "word": "calm",
-      "meaning": "calm, with no wind or waves",
-      "exampleSentences": [
-        {
-          "id": "xy83y589",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807989"
-        },
-        {
-          "id": "bpwn76eu",
-          "corpus": "cantohok",
-          "line": "bpwn76eu"
-        }
-      ]
+      "word": "calm"
     }
   ],
   "traditional": "風平浪靜",
   "jyutping": "fung1 ping4 long6 zing6",
-  "cantonesePartOfSpeech": "idiom"
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "xy83y589",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807989"
+    },
+    {
+      "id": "bpwn76eu",
+      "corpus": "cantohok",
+      "line": "bpwn76eu"
+    }
+  ]
 }

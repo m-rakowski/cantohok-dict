@@ -1,32 +1,32 @@
 {
   "id": "s823etpk",
   "partOfSpeech": "adv",
+  "meaning": "to an extreme degree",
   "english": [
     {
       "id": "ousdfnlj",
-      "word": "extremely",
-      "meaning": "to an extreme degree",
-      "note": "goes before the word it strengthens. Much stronger than [好 hou2](jt8efkbt) \"very\"",
-      "exampleSentences": [
-        {
-          "id": "95hdzoid",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896425"
-        },
-        {
-          "id": "pujkjhih",
-          "corpus": "cantohok",
-          "line": "47qhvple"
-        },
-        {
-          "id": "7zijphui",
-          "corpus": "cantohok",
-          "line": "yhvrbfcs"
-        }
-      ]
+      "word": "extremely"
     }
   ],
   "traditional": "極度",
   "jyutping": "gik6 dou6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the word it strengthens. Much stronger than [好 hou2](jt8efkbt) \"very\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "95hdzoid",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896425"
+    },
+    {
+      "id": "pujkjhih",
+      "corpus": "cantohok",
+      "line": "47qhvple"
+    },
+    {
+      "id": "7zijphui",
+      "corpus": "cantohok",
+      "line": "yhvrbfcs"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "ta31ibfk",
   "partOfSpeech": "noun",
+  "meaning": "shape, outward form",
   "english": [
     {
       "id": "rq89ntai",
-      "word": "shape",
-      "meaning": "shape, outward form",
-      "note": "on its own, \"shape\" is usually [形狀 jing4 zong6](2remkhq5). 形 jing4 ends many shape names: [圓形 jyun4 jing4](jl0jn6er) \"circle\", [正方形 zing3 fong1 jing4](ezvuacx9) \"square\"",
-      "exampleSentences": [
-        {
-          "id": "2j44qjah",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34960454"
-        },
-        {
-          "id": "pjfofmn6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155258"
-        },
-        {
-          "id": "er4xevz2",
-          "corpus": "hkcancor",
-          "line": "c5ef403497f5278a"
-        },
-        {
-          "id": "iyklp37c",
-          "corpus": "cantohok",
-          "line": "kyzm30hz"
-        },
-        {
-          "id": "f7w6kd12",
-          "corpus": "cantohok",
-          "line": "1dvn304z"
-        }
-      ]
+      "word": "shape"
     }
   ],
   "traditional": "形",
   "jyutping": "jing4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "on its own, \"shape\" is usually [形狀 jing4 zong6](2remkhq5). 形 jing4 ends many shape names: [圓形 jyun4 jing4](jl0jn6er) \"circle\", [正方形 zing3 fong1 jing4](ezvuacx9) \"square\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2j44qjah",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34960454"
+    },
+    {
+      "id": "pjfofmn6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155258"
+    },
+    {
+      "id": "er4xevz2",
+      "corpus": "hkcancor",
+      "line": "c5ef403497f5278a"
+    },
+    {
+      "id": "iyklp37c",
+      "corpus": "cantohok",
+      "line": "kyzm30hz"
+    },
+    {
+      "id": "f7w6kd12",
+      "corpus": "cantohok",
+      "line": "1dvn304z"
+    }
+  ]
 }

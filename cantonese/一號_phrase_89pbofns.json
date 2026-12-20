@@ -1,32 +1,32 @@
 {
   "id": "89pbofns",
   "partOfSpeech": "phrase",
+  "meaning": "the 1st day of a month",
   "english": [
     {
       "id": "zujetnps",
-      "word": "first of the month",
-      "meaning": "the 1st day of a month",
-      "note": "for a full date the month comes first, then the day. 號 hou6 is the spoken word for the day of the month",
-      "exampleSentences": [
-        {
-          "id": "vw0g1fsn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32447487"
-        },
-        {
-          "id": "90f6v3ub",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041368"
-        },
-        {
-          "id": "fy4ju6ts",
-          "corpus": "hkcancor",
-          "line": "7fc47a64e9be873d"
-        }
-      ]
+      "word": "first of the month"
     }
   ],
   "traditional": "一號",
   "jyutping": "jat1 hou6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "for a full date the month comes first, then the day. 號 hou6 is the spoken word for the day of the month",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "vw0g1fsn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32447487"
+    },
+    {
+      "id": "90f6v3ub",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041368"
+    },
+    {
+      "id": "fy4ju6ts",
+      "corpus": "hkcancor",
+      "line": "7fc47a64e9be873d"
+    }
+  ]
 }

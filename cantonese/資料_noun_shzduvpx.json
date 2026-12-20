@@ -1,68 +1,60 @@
 {
   "id": "shzduvpx",
   "partOfSpeech": "noun",
+  "meaning": "information, data or reference material",
   "english": [
     {
       "id": "a9w8nfse",
-      "word": "information",
-      "meaning": "information, data or reference material",
-      "note": "your personal details, as on a form, are [個人資料 go3 jan4 zi1 liu2](qpu7r2y8). Careful: \"material\" for making things is [材料 coi4 liu6](kvd79znb), not this word.",
-      "exampleSentences": [
-        {
-          "id": "eadzysud",
-          "corpus": "cantohok",
-          "line": "eadzysud"
-        },
-        {
-          "id": "7gmul5lz",
-          "corpus": "cantohok",
-          "line": "n37gncle"
-        },
-        {
-          "id": "jwk0bjzf",
-          "corpus": "cantohok",
-          "line": "tt9ew9au"
-        },
-        {
-          "id": "prh4u6jb",
-          "corpus": "cantohok",
-          "line": "cwosuvss"
-        },
-        {
-          "id": "p3jyfpnr",
-          "corpus": "cantohok",
-          "line": "r3mtgb2m"
-        }
-      ]
+      "word": "information"
     },
     {
       "id": "9vcbxo8a",
-      "word": "data",
-      "meaning": "information, data or reference material",
-      "note": "your personal details, as on a form, are [個人資料 go3 jan4 zi1 liu2](qpu7r2y8). Careful: \"material\" for making things is [材料 coi4 liu6](kvd79znb), not this word.",
-      "exampleSentences": [
-        {
-          "id": "xbu60r72",
-          "corpus": "cantohok",
-          "line": "xbu60r72"
-        }
-      ]
+      "word": "data"
     },
     {
       "id": "o6f073x4",
-      "word": "material",
-      "meaning": "information, data or reference material",
-      "note": "your personal details, as on a form, are [個人資料 go3 jan4 zi1 liu2](qpu7r2y8). Careful: \"material\" for making things is [材料 coi4 liu6](kvd79znb), not this word.",
-      "exampleSentences": [
-        {
-          "id": "zayptidg",
-          "corpus": "cantohok",
-          "line": "8pncda38"
-        }
-      ]
+      "word": "material"
     }
   ],
   "traditional": "資料",
   "jyutping": "zi1 liu6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "your personal details, as on a form, are [個人資料 go3 jan4 zi1 liu2](qpu7r2y8). Careful: \"material\" for making things is [材料 coi4 liu6](kvd79znb), not this word.",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "eadzysud",
+      "corpus": "cantohok",
+      "line": "eadzysud"
+    },
+    {
+      "id": "7gmul5lz",
+      "corpus": "cantohok",
+      "line": "n37gncle"
+    },
+    {
+      "id": "jwk0bjzf",
+      "corpus": "cantohok",
+      "line": "tt9ew9au"
+    },
+    {
+      "id": "prh4u6jb",
+      "corpus": "cantohok",
+      "line": "cwosuvss"
+    },
+    {
+      "id": "p3jyfpnr",
+      "corpus": "cantohok",
+      "line": "r3mtgb2m"
+    },
+    {
+      "id": "xbu60r72",
+      "corpus": "cantohok",
+      "line": "xbu60r72"
+    },
+    {
+      "id": "zayptidg",
+      "corpus": "cantohok",
+      "line": "8pncda38"
+    }
+  ]
 }

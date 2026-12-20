@@ -1,37 +1,37 @@
 {
   "id": "ys7fmm3y",
   "partOfSpeech": "noun",
+  "meaning": "knowledge of a subject",
   "english": [
     {
       "id": "6bdnppj1",
-      "word": "understanding",
-      "meaning": "knowledge of a subject",
-      "note": "the subject comes first, after 對: 對呢個城市嘅認識 deoi3 ni1 go3 sing4 si5 ge3 jing6 sik1 \"knowledge of this city\"",
-      "exampleSentences": [
-        {
-          "id": "8vff03w1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881725"
-        },
-        {
-          "id": "adiu82j2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885783"
-        },
-        {
-          "id": "z6yrsyrz",
-          "corpus": "tatoeba",
-          "line": "12574513"
-        },
-        {
-          "id": "7bsvldh3",
-          "corpus": "cantohok",
-          "line": "xogcdy8e"
-        }
-      ]
+      "word": "understanding"
     }
   ],
   "traditional": "認識",
   "jyutping": "jing6 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the subject comes first, after 對: 對呢個城市嘅認識 deoi3 ni1 go3 sing4 si5 ge3 jing6 sik1 \"knowledge of this city\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8vff03w1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881725"
+    },
+    {
+      "id": "adiu82j2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885783"
+    },
+    {
+      "id": "z6yrsyrz",
+      "corpus": "tatoeba",
+      "line": "12574513"
+    },
+    {
+      "id": "7bsvldh3",
+      "corpus": "cantohok",
+      "line": "xogcdy8e"
+    }
+  ]
 }

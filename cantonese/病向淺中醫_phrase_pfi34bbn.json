@@ -1,22 +1,22 @@
 {
   "id": "pfi34bbn",
   "partOfSpeech": "phrase",
+  "meaning": "see a doctor while an illness is still mild",
   "english": [
     {
       "id": "6zc1xsjg",
-      "word": "treat illness early",
-      "meaning": "see a doctor while an illness is still mild",
-      "note": "a proverb, eg. said to someone who keeps putting off seeing a doctor",
-      "exampleSentences": [
-        {
-          "id": "wvmfppe3",
-          "corpus": "hkcancor",
-          "line": "30fbe951b225c345"
-        }
-      ]
+      "word": "treat illness early"
     }
   ],
   "traditional": "病向淺中醫",
   "jyutping": "beng6 hoeng3 cin2 zung1 ji1",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "a proverb, eg. said to someone who keeps putting off seeing a doctor",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "wvmfppe3",
+      "corpus": "hkcancor",
+      "line": "30fbe951b225c345"
+    }
+  ]
 }

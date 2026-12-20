@@ -1,72 +1,70 @@
 {
   "id": "x5cqmnr7",
   "partOfSpeech": "noun",
+  "meaning": "facts or objects showing something is true",
   "english": [
     {
       "id": "stgdy33i",
-      "word": "evidence",
-      "meaning": "facts or objects showing something is true",
-      "exampleSentences": [
-        {
-          "id": "9f7pnoag",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209017"
-        },
-        {
-          "id": "w3amufg1",
-          "corpus": "tatoeba",
-          "line": "6107085"
-        },
-        {
-          "id": "htkxu7iv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41035963"
-        },
-        {
-          "id": "3a6vjplb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38959386"
-        },
-        {
-          "id": "ha411ly6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31990213"
-        },
-        {
-          "id": "oabrd2vi",
-          "corpus": "cantohok",
-          "line": "cin8g8vo"
-        },
-        {
-          "id": "n19dtrq5",
-          "corpus": "cantohok",
-          "line": "n19dtrq5"
-        },
-        {
-          "id": "ltavulzl",
-          "corpus": "cantohok",
-          "line": "d90icryz"
-        },
-        {
-          "id": "o4u2cquq",
-          "corpus": "cantohok",
-          "line": "5m3osptf"
-        },
-        {
-          "id": "2flqc04k",
-          "corpus": "cantohok",
-          "line": "2flqc04k"
-        }
-      ]
+      "word": "evidence"
     },
     {
       "id": "regn25gc",
-      "word": "proof",
-      "meaning": "facts or objects showing something is true",
-      "exampleSentences": []
+      "word": "proof"
     }
   ],
   "traditional": "證據",
   "jyutping": "zing3 geoi3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9f7pnoag",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209017"
+    },
+    {
+      "id": "w3amufg1",
+      "corpus": "tatoeba",
+      "line": "6107085"
+    },
+    {
+      "id": "htkxu7iv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41035963"
+    },
+    {
+      "id": "3a6vjplb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38959386"
+    },
+    {
+      "id": "ha411ly6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31990213"
+    },
+    {
+      "id": "oabrd2vi",
+      "corpus": "cantohok",
+      "line": "cin8g8vo"
+    },
+    {
+      "id": "n19dtrq5",
+      "corpus": "cantohok",
+      "line": "n19dtrq5"
+    },
+    {
+      "id": "ltavulzl",
+      "corpus": "cantohok",
+      "line": "d90icryz"
+    },
+    {
+      "id": "o4u2cquq",
+      "corpus": "cantohok",
+      "line": "5m3osptf"
+    },
+    {
+      "id": "2flqc04k",
+      "corpus": "cantohok",
+      "line": "2flqc04k"
+    }
+  ]
 }

@@ -1,42 +1,42 @@
 {
   "id": "4pwfwvy1",
   "partOfSpeech": "noun",
+  "meaning": "radio broadcasting station",
   "english": [
     {
       "id": "mq3chul3",
-      "word": "radio station",
-      "meaning": "radio broadcasting station",
-      "note": "also what you listen to where English says \"the radio\": 聽電台 teng1 din6 toi4 \"listen to the radio\"",
-      "exampleSentences": [
-        {
-          "id": "62zi3k2s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38956329"
-        },
-        {
-          "id": "coepg7yc",
-          "corpus": "cantohok",
-          "line": "coepg7yc"
-        },
-        {
-          "id": "ljqlrz4v",
-          "corpus": "tatoeba",
-          "line": "1959309"
-        },
-        {
-          "id": "fvy9ptcx",
-          "corpus": "cantohok",
-          "line": "d4i23zgy"
-        },
-        {
-          "id": "fmkdgciv",
-          "corpus": "cantohok",
-          "line": "tt7nhr7i"
-        }
-      ]
+      "word": "radio station"
     }
   ],
   "traditional": "電台",
   "jyutping": "din6 toi4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also what you listen to where English says \"the radio\": 聽電台 teng1 din6 toi4 \"listen to the radio\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "62zi3k2s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38956329"
+    },
+    {
+      "id": "coepg7yc",
+      "corpus": "cantohok",
+      "line": "coepg7yc"
+    },
+    {
+      "id": "ljqlrz4v",
+      "corpus": "tatoeba",
+      "line": "1959309"
+    },
+    {
+      "id": "fvy9ptcx",
+      "corpus": "cantohok",
+      "line": "d4i23zgy"
+    },
+    {
+      "id": "fmkdgciv",
+      "corpus": "cantohok",
+      "line": "tt7nhr7i"
+    }
+  ]
 }

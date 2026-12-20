@@ -1,72 +1,65 @@
 {
   "id": "7stm0ouy",
   "partOfSpeech": "adv",
+  "meaning": "it's a pity that",
   "english": [
     {
       "id": "u1vh85tu",
-      "word": "unfortunately",
-      "meaning": "it's a pity that",
-      "note": "goes before what you're sorry about: 可惜我唔得閒 ho2 sik1 ngo5 m4 dak1 haan4 \"unfortunately I'm not free\". On its own, 好可惜 hou2 ho2 sik1 \"what a pity\"",
-      "exampleSentences": [
-        {
-          "id": "a2iihg12",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057166"
-        },
-        {
-          "id": "8qwxabfw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38887731"
-        },
-        {
-          "id": "atar6rt0",
-          "corpus": "hkcancor",
-          "line": "0815ad7e42b780d5"
-        },
-        {
-          "id": "yom17phd",
-          "corpus": "cantohok",
-          "line": "yom17phd"
-        },
-        {
-          "id": "uaom9jic",
-          "corpus": "cantohok",
-          "line": "e3wyhbnk"
-        },
-        {
-          "id": "2rf6kjpg",
-          "corpus": "hambaanglaang",
-          "line": "00194p#0018"
-        }
-      ]
+      "word": "unfortunately"
     },
     {
       "id": "6gbv4w8j",
-      "word": "sadly",
-      "meaning": "it's a pity that",
-      "note": "goes before what you're sorry about: 可惜我唔得閒 ho2 sik1 ngo5 m4 dak1 haan4 \"unfortunately I'm not free\". On its own, 好可惜 hou2 ho2 sik1 \"what a pity\"",
-      "exampleSentences": [
-        {
-          "id": "yvtjk87g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085874"
-        },
-        {
-          "id": "csjnv4hn",
-          "corpus": "cantohok",
-          "line": "4wyxr5pp"
-        }
-      ]
+      "word": "sadly"
     },
     {
       "id": "ghndrlgs",
-      "word": "regrettably",
-      "meaning": "it's a pity that",
-      "note": "goes before what you're sorry about: 可惜我唔得閒 ho2 sik1 ngo5 m4 dak1 haan4 \"unfortunately I'm not free\". On its own, 好可惜 hou2 ho2 sik1 \"what a pity\"",
-      "exampleSentences": []
+      "word": "regrettably"
     }
   ],
   "traditional": "可惜",
   "jyutping": "ho2 sik1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before what you're sorry about: 可惜我唔得閒 ho2 sik1 ngo5 m4 dak1 haan4 \"unfortunately I'm not free\". On its own, 好可惜 hou2 ho2 sik1 \"what a pity\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "a2iihg12",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057166"
+    },
+    {
+      "id": "8qwxabfw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38887731"
+    },
+    {
+      "id": "atar6rt0",
+      "corpus": "hkcancor",
+      "line": "0815ad7e42b780d5"
+    },
+    {
+      "id": "yom17phd",
+      "corpus": "cantohok",
+      "line": "yom17phd"
+    },
+    {
+      "id": "uaom9jic",
+      "corpus": "cantohok",
+      "line": "e3wyhbnk"
+    },
+    {
+      "id": "2rf6kjpg",
+      "corpus": "hambaanglaang",
+      "line": "00194p#0018"
+    },
+    {
+      "id": "yvtjk87g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085874"
+    },
+    {
+      "id": "csjnv4hn",
+      "corpus": "cantohok",
+      "line": "4wyxr5pp"
+    }
+  ]
 }

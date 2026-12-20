@@ -1,36 +1,32 @@
 {
   "id": "5kxrqy3d",
   "partOfSpeech": "verb",
+  "meaning": "to loom over; to engulf, hanging all around",
   "english": [
     {
       "id": "2s82cz4v",
-      "word": "loom",
-      "meaning": "to loom over; to engulf, hanging all around",
-      "note": "written. For things that hang over a place or person, eg. fog, a shadow, a gloomy mood",
-      "exampleSentences": [
-        {
-          "id": "4b8670ah",
-          "corpus": "cantohok",
-          "line": "4b8670ah"
-        }
-      ]
+      "word": "loom"
     },
     {
       "id": "lyn06vq7",
-      "word": "engulf",
-      "meaning": "to loom over; to engulf, hanging all around",
-      "register": "written",
-      "note": "written. For things that hang over a place or person, eg. fog, a shadow, a gloomy mood",
-      "exampleSentences": [
-        {
-          "id": "ir2ex3ka",
-          "corpus": "cantohok",
-          "line": "ir2ex3ka"
-        }
-      ]
+      "word": "engulf"
     }
   ],
   "traditional": "籠罩",
   "jyutping": "lung5 zaau3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written. For things that hang over a place or person, eg. fog, a shadow, a gloomy mood",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4b8670ah",
+      "corpus": "cantohok",
+      "line": "4b8670ah"
+    },
+    {
+      "id": "ir2ex3ka",
+      "corpus": "cantohok",
+      "line": "ir2ex3ka"
+    }
+  ]
 }

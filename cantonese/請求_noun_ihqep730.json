@@ -1,33 +1,33 @@
 {
   "id": "ihqep730",
   "partOfSpeech": "noun",
+  "meaning": "a formal or polite asking for something",
   "english": [
     {
       "id": "bxe8xina",
-      "word": "request",
-      "meaning": "a formal or polite asking for something",
-      "register": "written",
-      "note": "written and formal, eg. an official request to an office or organisation",
-      "exampleSentences": [
-        {
-          "id": "yh4dpg4z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39133049"
-        },
-        {
-          "id": "4bizm6g1",
-          "corpus": "cantohok",
-          "line": "4bizm6g1"
-        },
-        {
-          "id": "7vqyl6cc",
-          "corpus": "cantohok",
-          "line": "xsf5i50e"
-        }
-      ]
+      "word": "request"
     }
   ],
   "traditional": "請求",
   "jyutping": "cing2 kau4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal, eg. an official request to an office or organisation",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yh4dpg4z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39133049"
+    },
+    {
+      "id": "4bizm6g1",
+      "corpus": "cantohok",
+      "line": "4bizm6g1"
+    },
+    {
+      "id": "7vqyl6cc",
+      "corpus": "cantohok",
+      "line": "xsf5i50e"
+    }
+  ]
 }

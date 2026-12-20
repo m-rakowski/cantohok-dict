@@ -1,31 +1,31 @@
 {
   "id": "7aydkmvp",
   "partOfSpeech": "noun",
+  "meaning": "general rise in prices",
   "english": [
     {
       "id": "02aq52y5",
-      "word": "inflation",
-      "meaning": "general rise in prices",
-      "exampleSentences": [
-        {
-          "id": "rausplen",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39105987"
-        },
-        {
-          "id": "n9cibryj",
-          "corpus": "cantohok",
-          "line": "n9cibryj"
-        },
-        {
-          "id": "dyn0jxx8",
-          "corpus": "cantohok",
-          "line": "tfohebus"
-        }
-      ]
+      "word": "inflation"
     }
   ],
   "traditional": "通脹",
   "jyutping": "tung1 zoeng3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rausplen",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39105987"
+    },
+    {
+      "id": "n9cibryj",
+      "corpus": "cantohok",
+      "line": "n9cibryj"
+    },
+    {
+      "id": "dyn0jxx8",
+      "corpus": "cantohok",
+      "line": "tfohebus"
+    }
+  ]
 }

@@ -1,65 +1,61 @@
 {
   "id": "8ooidsv2",
   "partOfSpeech": "verb",
+  "meaning": "to sound or seem, judging by what you hear",
   "english": [
     {
       "id": "mmiz9ntz",
-      "word": "sound",
-      "meaning": "to sound or seem, judging by what you hear",
-      "note": "goes before the description of how it sounds. For how something looks, use 睇落 tai2 lok6.",
-      "exampleSentences": [
-        {
-          "id": "ncelidin",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852240"
-        },
-        {
-          "id": "09z5v39e",
-          "corpus": "cantohok",
-          "line": "09z5v39e"
-        },
-        {
-          "id": "ui4yfhl5",
-          "corpus": "cantohok",
-          "line": "j79hng5h"
-        },
-        {
-          "id": "uf6q755i",
-          "corpus": "cantohok",
-          "line": "l4w843ya"
-        },
-        {
-          "id": "jk8dinvv",
-          "corpus": "cantohok",
-          "line": "rua5hdjp"
-        },
-        {
-          "id": "ik0z1xic",
-          "corpus": "cantohok",
-          "line": "sjobxhh5"
-        },
-        {
-          "id": "bsiom5r3",
-          "corpus": "cantohok",
-          "line": "4ul3blty"
-        }
-      ]
+      "word": "sound"
     },
     {
       "id": "5ccrjddd",
-      "word": "seem",
-      "meaning": "to sound or seem, judging by what you hear",
-      "note": "goes before the description of how it sounds. For how something looks, use 睇落 tai2 lok6.",
-      "exampleSentences": [
-        {
-          "id": "j153g4h6",
-          "corpus": "cantohok",
-          "line": "j153g4h6"
-        }
-      ]
+      "word": "seem"
     }
   ],
   "traditional": "聽落",
   "jyutping": "teng1 lok6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes before the description of how it sounds. For how something looks, use 睇落 tai2 lok6.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ncelidin",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852240"
+    },
+    {
+      "id": "09z5v39e",
+      "corpus": "cantohok",
+      "line": "09z5v39e"
+    },
+    {
+      "id": "ui4yfhl5",
+      "corpus": "cantohok",
+      "line": "j79hng5h"
+    },
+    {
+      "id": "uf6q755i",
+      "corpus": "cantohok",
+      "line": "l4w843ya"
+    },
+    {
+      "id": "jk8dinvv",
+      "corpus": "cantohok",
+      "line": "rua5hdjp"
+    },
+    {
+      "id": "ik0z1xic",
+      "corpus": "cantohok",
+      "line": "sjobxhh5"
+    },
+    {
+      "id": "bsiom5r3",
+      "corpus": "cantohok",
+      "line": "4ul3blty"
+    },
+    {
+      "id": "j153g4h6",
+      "corpus": "cantohok",
+      "line": "j153g4h6"
+    }
+  ]
 }

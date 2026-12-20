@@ -1,50 +1,46 @@
 {
   "id": "exff1g12",
   "partOfSpeech": "noun",
+  "meaning": "nail on a finger or toe",
   "english": [
     {
       "id": "7sqvij08",
-      "word": "fingernail",
-      "meaning": "nail on a finger or toe",
-      "note": "to be exact, say [手指甲 sau2 zi2 gaap3](kc0x08tr) \"fingernail\" or [腳指甲 goek3 zi2 gaap3](1f6mltgt) \"toenail\". Nail polish is 指甲油 zi2 gaap3 jau4. Careful: a metal nail is [釘 deng1](9hy4oxvm)",
-      "exampleSentences": [
-        {
-          "id": "4n2f3a3a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39311768"
-        },
-        {
-          "id": "1kptk7li",
-          "corpus": "tatoeba",
-          "line": "5735067"
-        },
-        {
-          "id": "vxpocepv",
-          "corpus": "cantohok",
-          "line": "vxpocepv"
-        },
-        {
-          "id": "w3a3u1a7",
-          "corpus": "cantohok",
-          "line": "w3a3u1a7"
-        }
-      ]
+      "word": "fingernail"
     },
     {
       "id": "a2d5rl9o",
-      "word": "nail",
-      "meaning": "nail on a finger or toe",
-      "note": "to be exact, say [手指甲 sau2 zi2 gaap3](kc0x08tr) \"fingernail\" or [腳指甲 goek3 zi2 gaap3](1f6mltgt) \"toenail\". Nail polish is 指甲油 zi2 gaap3 jau4. Careful: a metal nail is [釘 deng1](9hy4oxvm)",
-      "exampleSentences": [
-        {
-          "id": "gptyd8mm",
-          "corpus": "cantohok",
-          "line": "embwnz17"
-        }
-      ]
+      "word": "nail"
     }
   ],
   "traditional": "指甲",
   "jyutping": "zi2 gaap3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "to be exact, say [手指甲 sau2 zi2 gaap3](kc0x08tr) \"fingernail\" or [腳指甲 goek3 zi2 gaap3](1f6mltgt) \"toenail\". Nail polish is 指甲油 zi2 gaap3 jau4. Careful: a metal nail is [釘 deng1](9hy4oxvm)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4n2f3a3a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39311768"
+    },
+    {
+      "id": "1kptk7li",
+      "corpus": "tatoeba",
+      "line": "5735067"
+    },
+    {
+      "id": "vxpocepv",
+      "corpus": "cantohok",
+      "line": "vxpocepv"
+    },
+    {
+      "id": "w3a3u1a7",
+      "corpus": "cantohok",
+      "line": "w3a3u1a7"
+    },
+    {
+      "id": "gptyd8mm",
+      "corpus": "cantohok",
+      "line": "embwnz17"
+    }
+  ]
 }

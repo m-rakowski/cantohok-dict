@@ -1,47 +1,47 @@
 {
   "id": "trzholgs",
   "partOfSpeech": "adv",
+  "meaning": "in the right way, after a verb",
   "english": [
     {
       "id": "hlidgp21",
-      "word": "correctly",
-      "meaning": "in the right way, after a verb",
-      "note": "goes after the verb: 你講得啱 nei5 gong2 dak1 ngaam1 \"you're right\", 佢做得啱 keoi5 zou6 dak1 ngaam1 \"she did the right thing\"",
-      "exampleSentences": [
-        {
-          "id": "opwfpspa",
-          "corpus": "tatoeba",
-          "line": "5374525"
-        },
-        {
-          "id": "jzlpxlzy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37109943"
-        },
-        {
-          "id": "v49zd7zw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885515"
-        },
-        {
-          "id": "1uyodvw5",
-          "corpus": "cantohok",
-          "line": "1uyodvw5"
-        },
-        {
-          "id": "sddi3awl",
-          "corpus": "tatoeba",
-          "line": "1976287"
-        },
-        {
-          "id": "0m4lcrfl",
-          "corpus": "cantohok",
-          "line": "yiuh7o5p"
-        }
-      ]
+      "word": "correctly"
     }
   ],
   "traditional": "得啱",
   "jyutping": "dak1 ngaam1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after the verb: 你講得啱 nei5 gong2 dak1 ngaam1 \"you're right\", 佢做得啱 keoi5 zou6 dak1 ngaam1 \"she did the right thing\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "opwfpspa",
+      "corpus": "tatoeba",
+      "line": "5374525"
+    },
+    {
+      "id": "jzlpxlzy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37109943"
+    },
+    {
+      "id": "v49zd7zw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885515"
+    },
+    {
+      "id": "1uyodvw5",
+      "corpus": "cantohok",
+      "line": "1uyodvw5"
+    },
+    {
+      "id": "sddi3awl",
+      "corpus": "tatoeba",
+      "line": "1976287"
+    },
+    {
+      "id": "0m4lcrfl",
+      "corpus": "cantohok",
+      "line": "yiuh7o5p"
+    }
+  ]
 }

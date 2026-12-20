@@ -1,32 +1,32 @@
 {
   "id": "84xzy95l",
   "partOfSpeech": "pron",
+  "meaning": "not any person, no one",
   "english": [
     {
       "id": "qjkogsmb",
-      "word": "nobody",
-      "meaning": "not any person, no one",
-      "note": "[冇人 mou5 jan4](d6eg2c9z) is a shorter way to say \"nobody\"",
-      "exampleSentences": [
-        {
-          "id": "ltglclwo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173713"
-        },
-        {
-          "id": "ctyvx020",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114039"
-        },
-        {
-          "id": "af26revl",
-          "corpus": "cantohok",
-          "line": "af26revl"
-        }
-      ]
+      "word": "nobody"
     }
   ],
   "traditional": "冇邊個",
   "jyutping": "mou5 bin1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "[冇人 mou5 jan4](d6eg2c9z) is a shorter way to say \"nobody\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "ltglclwo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173713"
+    },
+    {
+      "id": "ctyvx020",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114039"
+    },
+    {
+      "id": "af26revl",
+      "corpus": "cantohok",
+      "line": "af26revl"
+    }
+  ]
 }

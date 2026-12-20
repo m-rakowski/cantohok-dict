@@ -1,47 +1,42 @@
 {
   "id": "8cxohrtq",
   "partOfSpeech": "adj",
+  "meaning": "elaborate and intricate, very complex",
   "english": [
     {
       "id": "knvdyfio",
-      "word": "baroque",
-      "meaning": "elaborate and intricate, very complex",
-      "register": "written",
-      "note": "written. For plain \"complicated\", see: [複雜 fuk1 zaap6](21faeso1)",
-      "exampleSentences": [
-        {
-          "id": "14q6u8j6",
-          "corpus": "cantohok",
-          "line": "14q6u8j6"
-        }
-      ]
+      "word": "baroque"
     },
     {
       "id": "a7fq4v3b",
-      "word": "complex",
-      "meaning": "elaborate and intricate, very complex",
-      "register": "written",
-      "note": "written. For plain \"complicated\", see: [複雜 fuk1 zaap6](21faeso1)",
-      "exampleSentences": [
-        {
-          "id": "8ez2k528",
-          "corpus": "cantohok",
-          "line": "8ez2k528"
-        },
-        {
-          "id": "jwm6fsyq",
-          "corpus": "cantohok",
-          "line": "mabyjcfo"
-        },
-        {
-          "id": "mus65ucs",
-          "corpus": "cantohok",
-          "line": "bgny8s8l"
-        }
-      ]
+      "word": "complex"
     }
   ],
   "traditional": "繁複",
   "jyutping": "faan4 fuk1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "written. For plain \"complicated\", see: [複雜 fuk1 zaap6](21faeso1)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "14q6u8j6",
+      "corpus": "cantohok",
+      "line": "14q6u8j6"
+    },
+    {
+      "id": "8ez2k528",
+      "corpus": "cantohok",
+      "line": "8ez2k528"
+    },
+    {
+      "id": "jwm6fsyq",
+      "corpus": "cantohok",
+      "line": "mabyjcfo"
+    },
+    {
+      "id": "mus65ucs",
+      "corpus": "cantohok",
+      "line": "bgny8s8l"
+    }
+  ]
 }

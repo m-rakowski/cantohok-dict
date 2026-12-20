@@ -1,58 +1,55 @@
 {
   "id": "ne84cn55",
   "partOfSpeech": "noun",
+  "meaning": "plan of action for reaching a goal",
   "english": [
     {
       "id": "bbskhu22",
-      "word": "strategy",
-      "meaning": "plan of action for reaching a goal",
-      "exampleSentences": [
-        {
-          "id": "1ysnknfi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885888"
-        },
-        {
-          "id": "0xm0fre4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38870553"
-        },
-        {
-          "id": "jcali93y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750482"
-        },
-        {
-          "id": "dcp6agrh",
-          "corpus": "cantohok",
-          "line": "rovax3ao"
-        },
-        {
-          "id": "9upl0laa",
-          "corpus": "cantohok",
-          "line": "9upl0laa"
-        },
-        {
-          "id": "6e0r15vr",
-          "corpus": "cantohok",
-          "line": "x48fmiqr"
-        }
-      ]
+      "word": "strategy"
     },
     {
       "id": "j9o16oij",
-      "word": "tactic",
-      "meaning": "plan of action for reaching a goal",
-      "exampleSentences": [
-        {
-          "id": "sqa6pj0h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041182"
-        }
-      ]
+      "word": "tactic"
     }
   ],
   "traditional": "策略",
   "jyutping": "caak3 loek6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1ysnknfi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885888"
+    },
+    {
+      "id": "0xm0fre4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38870553"
+    },
+    {
+      "id": "jcali93y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750482"
+    },
+    {
+      "id": "dcp6agrh",
+      "corpus": "cantohok",
+      "line": "rovax3ao"
+    },
+    {
+      "id": "9upl0laa",
+      "corpus": "cantohok",
+      "line": "9upl0laa"
+    },
+    {
+      "id": "6e0r15vr",
+      "corpus": "cantohok",
+      "line": "x48fmiqr"
+    },
+    {
+      "id": "sqa6pj0h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041182"
+    }
+  ]
 }

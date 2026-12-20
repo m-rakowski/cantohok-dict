@@ -1,40 +1,36 @@
 {
   "id": "ahivwr2l",
   "partOfSpeech": "noun",
+  "meaning": "a particular case or instance",
   "english": [
     {
       "id": "xcol2snr",
-      "word": "instance",
-      "meaning": "a particular case or instance",
-      "note": "eg. a case handled by a doctor or social worker. A police or court case is [案件 on3 gin6](7cgvahkj)",
-      "exampleSentences": [
-        {
-          "id": "k6jnelmd",
-          "corpus": "cantohok",
-          "line": "k6jnelmd"
-        }
-      ]
+      "word": "instance"
     },
     {
       "id": "jllzyz5s",
-      "word": "case",
-      "meaning": "a particular case or instance",
-      "note": "eg. a case handled by a doctor or social worker. A police or court case is [案件 on3 gin6](7cgvahkj)",
-      "exampleSentences": [
-        {
-          "id": "zgza7yh8",
-          "corpus": "cantohok",
-          "line": "zgza7yh8"
-        },
-        {
-          "id": "9fr8kpgl",
-          "corpus": "cantohok",
-          "line": "zn1fmsfq"
-        }
-      ]
+      "word": "case"
     }
   ],
   "traditional": "個案",
   "jyutping": "go3 on3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. a case handled by a doctor or social worker. A police or court case is [案件 on3 gin6](7cgvahkj)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "k6jnelmd",
+      "corpus": "cantohok",
+      "line": "k6jnelmd"
+    },
+    {
+      "id": "zgza7yh8",
+      "corpus": "cantohok",
+      "line": "zgza7yh8"
+    },
+    {
+      "id": "9fr8kpgl",
+      "corpus": "cantohok",
+      "line": "zn1fmsfq"
+    }
+  ]
 }

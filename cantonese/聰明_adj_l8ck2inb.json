@@ -1,67 +1,60 @@
 {
   "id": "l8ck2inb",
   "partOfSpeech": "adj",
+  "meaning": "clever, bright in the mind",
   "english": [
     {
       "id": "obsrvqr9",
-      "word": "intelligent",
-      "meaning": "clever, bright in the mind",
-      "note": "好聰明呀 hou2 cung1 ming4 aa3 \"so clever!\". Also common in speech: [叻 lek1](hb03uhdz), \"smart, capable, good at something\"",
-      "exampleSentences": [
-        {
-          "id": "yu5nw6wp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39317640"
-        },
-        {
-          "id": "mxtk6y67",
-          "corpus": "cantohok",
-          "line": "mxtk6y67"
-        },
-        {
-          "id": "ms49jo5f",
-          "corpus": "tatoeba",
-          "line": "7987873"
-        },
-        {
-          "id": "n5itgtzo",
-          "corpus": "hambaanglaang",
-          "line": "00174#0012"
-        },
-        {
-          "id": "m7u8wvj4",
-          "corpus": "hambaanglaang",
-          "line": "00219#0001"
-        },
-        {
-          "id": "mh9c86yl",
-          "corpus": "hambaanglaang",
-          "line": "00283#0015"
-        }
-      ]
+      "word": "intelligent"
     },
     {
       "id": "oxsiodli",
-      "word": "smart",
-      "meaning": "clever, bright in the mind",
-      "note": "好聰明呀 hou2 cung1 ming4 aa3 \"so clever!\". Also common in speech: [叻 lek1](hb03uhdz), \"smart, capable, good at something\"",
-      "exampleSentences": []
+      "word": "smart"
     },
     {
       "id": "o0qdi3bb",
-      "word": "clever",
-      "meaning": "clever, bright in the mind",
-      "note": "好聰明呀 hou2 cung1 ming4 aa3 \"so clever!\". Also common in speech: [叻 lek1](hb03uhdz), \"smart, capable, good at something\"",
-      "exampleSentences": [
-        {
-          "id": "49ebqu5t",
-          "corpus": "cantohok",
-          "line": "49ebqu5t"
-        }
-      ]
+      "word": "clever"
     }
   ],
   "traditional": "聰明",
   "jyutping": "cung1 ming4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "好聰明呀 hou2 cung1 ming4 aa3 \"so clever!\". Also common in speech: [叻 lek1](hb03uhdz), \"smart, capable, good at something\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "yu5nw6wp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39317640"
+    },
+    {
+      "id": "mxtk6y67",
+      "corpus": "cantohok",
+      "line": "mxtk6y67"
+    },
+    {
+      "id": "ms49jo5f",
+      "corpus": "tatoeba",
+      "line": "7987873"
+    },
+    {
+      "id": "n5itgtzo",
+      "corpus": "hambaanglaang",
+      "line": "00174#0012"
+    },
+    {
+      "id": "m7u8wvj4",
+      "corpus": "hambaanglaang",
+      "line": "00219#0001"
+    },
+    {
+      "id": "mh9c86yl",
+      "corpus": "hambaanglaang",
+      "line": "00283#0015"
+    },
+    {
+      "id": "49ebqu5t",
+      "corpus": "cantohok",
+      "line": "49ebqu5t"
+    }
+  ]
 }

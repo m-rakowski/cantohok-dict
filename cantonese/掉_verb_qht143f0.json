@@ -1,50 +1,46 @@
 {
   "id": "qht143f0",
   "partOfSpeech": "verb",
+  "meaning": "throw away, get rid of",
   "english": [
     {
       "id": "bw9ypfsy",
-      "word": "discard",
-      "meaning": "throw away, get rid of",
-      "note": "eg. 掉咗佢 deu6 zo2 keoi5 \"throw it away\". Also common for throwing things out: [抌 dam2](par0rw41)",
-      "exampleSentences": [
-        {
-          "id": "6q3ymw02",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40844005"
-        },
-        {
-          "id": "lrg0wgzi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800751"
-        },
-        {
-          "id": "bsyfwmip",
-          "corpus": "cantohok",
-          "line": "bsyfwmip"
-        },
-        {
-          "id": "1sepe9bp",
-          "corpus": "wiktionary",
-          "line": "6c6f9fad9d58"
-        }
-      ]
+      "word": "discard"
     },
     {
       "id": "okvdtfz8",
-      "word": "throw",
-      "meaning": "throw away, get rid of",
-      "note": "eg. 掉咗佢 deu6 zo2 keoi5 \"throw it away\". Also common for throwing things out: [抌 dam2](par0rw41)",
-      "exampleSentences": [
-        {
-          "id": "6ec3z91h",
-          "corpus": "cantohok",
-          "line": "6ec3z91h"
-        }
-      ]
+      "word": "throw"
     }
   ],
   "traditional": "掉",
   "jyutping": "deu6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 掉咗佢 deu6 zo2 keoi5 \"throw it away\". Also common for throwing things out: [抌 dam2](par0rw41)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6q3ymw02",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40844005"
+    },
+    {
+      "id": "lrg0wgzi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800751"
+    },
+    {
+      "id": "bsyfwmip",
+      "corpus": "cantohok",
+      "line": "bsyfwmip"
+    },
+    {
+      "id": "1sepe9bp",
+      "corpus": "wiktionary",
+      "line": "6c6f9fad9d58"
+    },
+    {
+      "id": "6ec3z91h",
+      "corpus": "cantohok",
+      "line": "6ec3z91h"
+    }
+  ]
 }

@@ -1,76 +1,70 @@
 {
   "id": "wr3ywpjx",
   "partOfSpeech": "verb",
+  "meaning": "provide, make something available",
   "english": [
     {
       "id": "2blc6i3n",
-      "word": "provide",
-      "meaning": "provide, make something available",
-      "note": "rather formal, eg. a school, company or hotel providing equipment or a service. For simply giving someone something, say 畀 bei2",
-      "exampleSentences": [
-        {
-          "id": "1phu1u32",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931065"
-        },
-        {
-          "id": "aie6gtxi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272128"
-        },
-        {
-          "id": "0yazw54w",
-          "corpus": "tatoeba",
-          "line": "5733415"
-        },
-        {
-          "id": "adkm72yo",
-          "corpus": "cantohok",
-          "line": "adkm72yo"
-        },
-        {
-          "id": "ty8bmjlr",
-          "corpus": "cantohok",
-          "line": "gk34g8w8"
-        },
-        {
-          "id": "yui8wcnv",
-          "corpus": "cantohok",
-          "line": "wj5slcb4"
-        },
-        {
-          "id": "uh0ghkyp",
-          "corpus": "cantohok",
-          "line": "uh0ghkyp"
-        },
-        {
-          "id": "4umyijui",
-          "corpus": "cantohok",
-          "line": "udgvgvpo"
-        },
-        {
-          "id": "zs18gjje",
-          "corpus": "cantohok",
-          "line": "znhjbqkm"
-        }
-      ]
+      "word": "provide"
     },
     {
       "id": "511vwacv",
-      "word": "supply",
-      "meaning": "provide, make something available",
-      "note": "rather formal, eg. a school, company or hotel providing equipment or a service. For simply giving someone something, say 畀 bei2",
-      "exampleSentences": []
+      "word": "supply"
     },
     {
       "id": "z64qccow",
-      "word": "offer",
-      "meaning": "provide, make something available",
-      "note": "rather formal, eg. a school, company or hotel providing equipment or a service. For simply giving someone something, say 畀 bei2",
-      "exampleSentences": []
+      "word": "offer"
     }
   ],
   "traditional": "提供",
   "jyutping": "tai4 gung1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "rather formal, eg. a school, company or hotel providing equipment or a service. For simply giving someone something, say 畀 bei2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1phu1u32",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931065"
+    },
+    {
+      "id": "aie6gtxi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272128"
+    },
+    {
+      "id": "0yazw54w",
+      "corpus": "tatoeba",
+      "line": "5733415"
+    },
+    {
+      "id": "adkm72yo",
+      "corpus": "cantohok",
+      "line": "adkm72yo"
+    },
+    {
+      "id": "ty8bmjlr",
+      "corpus": "cantohok",
+      "line": "gk34g8w8"
+    },
+    {
+      "id": "yui8wcnv",
+      "corpus": "cantohok",
+      "line": "wj5slcb4"
+    },
+    {
+      "id": "uh0ghkyp",
+      "corpus": "cantohok",
+      "line": "uh0ghkyp"
+    },
+    {
+      "id": "4umyijui",
+      "corpus": "cantohok",
+      "line": "udgvgvpo"
+    },
+    {
+      "id": "zs18gjje",
+      "corpus": "cantohok",
+      "line": "znhjbqkm"
+    }
+  ]
 }

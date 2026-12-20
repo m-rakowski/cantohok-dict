@@ -1,73 +1,62 @@
 {
   "id": "cke9555o",
   "partOfSpeech": "adj",
+  "meaning": "surplus, not needed",
   "english": [
     {
       "id": "9yzcjbvl",
-      "word": "needless",
-      "meaning": "surplus, not needed",
-      "exampleSentences": [
-        {
-          "id": "dtzqs72m",
-          "corpus": "cantohok",
-          "line": "dtzqs72m"
-        }
-      ]
+      "word": "needless"
     },
     {
       "id": "gmaurz9k",
-      "word": "redundant",
-      "meaning": "surplus, not needed",
-      "exampleSentences": [
-        {
-          "id": "ib8bsyub",
-          "corpus": "cantohok",
-          "line": "ib8bsyub"
-        }
-      ]
+      "word": "redundant"
     },
     {
       "id": "sut8npyi",
-      "word": "superfluous",
-      "meaning": "surplus, not needed",
-      "exampleSentences": [
-        {
-          "id": "uwnc2s8f",
-          "corpus": "cantohok",
-          "line": "33xmmv2w"
-        },
-        {
-          "id": "d8vf7xkt",
-          "corpus": "cantohok",
-          "line": "d8vf7xkt"
-        }
-      ]
+      "word": "superfluous"
     },
     {
       "id": "f1ulcur1",
-      "word": "unnecessary",
-      "meaning": "surplus, not needed",
-      "exampleSentences": [
-        {
-          "id": "pm8z3nsr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212082"
-        },
-        {
-          "id": "p79iuvon",
-          "corpus": "cantohok",
-          "line": "p79iuvon"
-        }
-      ]
+      "word": "unnecessary"
     },
     {
       "id": "x9j0049t",
-      "word": "extra",
-      "meaning": "surplus, not needed",
-      "exampleSentences": []
+      "word": "extra"
     }
   ],
   "traditional": "多餘",
   "jyutping": "do1 jyu4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "dtzqs72m",
+      "corpus": "cantohok",
+      "line": "dtzqs72m"
+    },
+    {
+      "id": "ib8bsyub",
+      "corpus": "cantohok",
+      "line": "ib8bsyub"
+    },
+    {
+      "id": "uwnc2s8f",
+      "corpus": "cantohok",
+      "line": "33xmmv2w"
+    },
+    {
+      "id": "d8vf7xkt",
+      "corpus": "cantohok",
+      "line": "d8vf7xkt"
+    },
+    {
+      "id": "pm8z3nsr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212082"
+    },
+    {
+      "id": "p79iuvon",
+      "corpus": "cantohok",
+      "line": "p79iuvon"
+    }
+  ]
 }

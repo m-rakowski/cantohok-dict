@@ -1,22 +1,22 @@
 {
   "id": "g4ae948e",
   "partOfSpeech": "verb",
+  "meaning": "to exist; there is",
   "english": [
     {
       "id": "nfy2iwqh",
-      "word": "exist",
-      "meaning": "to exist; there is",
-      "note": "for \"there is\", the thing goes after 有 and any place goes before it. Careful: the opposite is [冇 mou5](jircr0ta), not 唔有 m4 jau5",
-      "exampleSentences": [
-        {
-          "id": "kd3ibhe0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999193"
-        }
-      ]
+      "word": "exist"
     }
   ],
   "traditional": "有",
   "jyutping": "jau5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for \"there is\", the thing goes after 有 and any place goes before it. Careful: the opposite is [冇 mou5](jircr0ta), not 唔有 m4 jau5",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "kd3ibhe0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999193"
+    }
+  ]
 }

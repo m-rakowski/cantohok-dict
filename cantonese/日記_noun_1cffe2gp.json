@@ -1,44 +1,41 @@
 {
   "id": "1cffe2gp",
   "partOfSpeech": "noun",
+  "meaning": "personal record of daily life",
   "english": [
     {
       "id": "gua1gtlr",
-      "word": "diary",
-      "meaning": "personal record of daily life",
-      "note": "counted with [本 bun2](fc97k429). \"keep a diary\" is 寫日記 se2 jat6 gei3",
-      "exampleSentences": [
-        {
-          "id": "mg5otiaj",
-          "corpus": "tatoeba",
-          "line": "7032060"
-        },
-        {
-          "id": "3gohqi6w",
-          "corpus": "tatoeba",
-          "line": "401675"
-        },
-        {
-          "id": "upe39enc",
-          "corpus": "cantohok",
-          "line": "upe39enc"
-        },
-        {
-          "id": "j92ain5k",
-          "corpus": "tatoeba",
-          "line": "410683"
-        }
-      ]
+      "word": "diary"
     },
     {
       "id": "1kz5l2f2",
-      "word": "journal",
-      "meaning": "personal record of daily life",
-      "note": "counted with [本 bun2](fc97k429). \"keep a diary\" is 寫日記 se2 jat6 gei3",
-      "exampleSentences": []
+      "word": "journal"
     }
   ],
   "traditional": "日記",
   "jyutping": "jat6 gei3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [本 bun2](fc97k429). \"keep a diary\" is 寫日記 se2 jat6 gei3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mg5otiaj",
+      "corpus": "tatoeba",
+      "line": "7032060"
+    },
+    {
+      "id": "3gohqi6w",
+      "corpus": "tatoeba",
+      "line": "401675"
+    },
+    {
+      "id": "upe39enc",
+      "corpus": "cantohok",
+      "line": "upe39enc"
+    },
+    {
+      "id": "j92ain5k",
+      "corpus": "tatoeba",
+      "line": "410683"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "k0776jfd",
   "partOfSpeech": "verb",
+  "meaning": "rule out, leave out",
   "english": [
     {
       "id": "7wf8q9sg",
-      "word": "exclude",
-      "meaning": "rule out, leave out",
-      "exampleSentences": [
-        {
-          "id": "241at1as",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907664"
-        },
-        {
-          "id": "g10r4hsz",
-          "corpus": "cantohok",
-          "line": "g10r4hsz"
-        }
-      ]
+      "word": "exclude"
     },
     {
       "id": "tx2cmp6r",
-      "word": "eliminate",
-      "meaning": "rule out, leave out",
-      "exampleSentences": [
-        {
-          "id": "tha31lxx",
-          "corpus": "cantohok",
-          "line": "tha31lxx"
-        }
-      ]
+      "word": "eliminate"
     }
   ],
   "traditional": "排除",
   "jyutping": "paai4 ceoi4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "241at1as",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907664"
+    },
+    {
+      "id": "g10r4hsz",
+      "corpus": "cantohok",
+      "line": "g10r4hsz"
+    },
+    {
+      "id": "tha31lxx",
+      "corpus": "cantohok",
+      "line": "tha31lxx"
+    }
+  ]
 }

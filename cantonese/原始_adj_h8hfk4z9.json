@@ -1,45 +1,41 @@
 {
   "id": "h8hfk4z9",
   "partOfSpeech": "adj",
+  "meaning": "primitive; in its earliest, original state",
   "english": [
     {
       "id": "pajkcft8",
-      "word": "primitive",
-      "meaning": "primitive; in its earliest, original state",
-      "note": "eg. [原始人 jyun4 ci2 jan4](zxon1e7l) \"prehistoric human\"",
-      "exampleSentences": [
-        {
-          "id": "nd2oyx01",
-          "corpus": "cantohok",
-          "line": "nd2oyx01"
-        },
-        {
-          "id": "y64846ip",
-          "corpus": "cantohok",
-          "line": "y64846ip"
-        },
-        {
-          "id": "2z0av43d",
-          "corpus": "cantohok",
-          "line": "ygenbm2f"
-        }
-      ]
+      "word": "primitive"
     },
     {
       "id": "hgidirkg",
-      "word": "original",
-      "meaning": "primitive; in its earliest, original state",
-      "note": "eg. [原始人 jyun4 ci2 jan4](zxon1e7l) \"prehistoric human\"",
-      "exampleSentences": [
-        {
-          "id": "rrztweth",
-          "corpus": "cantohok",
-          "line": "rrztweth"
-        }
-      ]
+      "word": "original"
     }
   ],
   "traditional": "原始",
   "jyutping": "jyun4 ci2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. [原始人 jyun4 ci2 jan4](zxon1e7l) \"prehistoric human\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "nd2oyx01",
+      "corpus": "cantohok",
+      "line": "nd2oyx01"
+    },
+    {
+      "id": "y64846ip",
+      "corpus": "cantohok",
+      "line": "y64846ip"
+    },
+    {
+      "id": "2z0av43d",
+      "corpus": "cantohok",
+      "line": "ygenbm2f"
+    },
+    {
+      "id": "rrztweth",
+      "corpus": "cantohok",
+      "line": "rrztweth"
+    }
+  ]
 }

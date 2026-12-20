@@ -1,40 +1,36 @@
 {
   "id": "icde4e4s",
   "partOfSpeech": "adv",
+  "meaning": "in public, in front of everyone",
   "english": [
     {
       "id": "5ea8fuhe",
-      "word": "publicly",
-      "meaning": "in public, in front of everyone",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "7phdp2fz",
-          "corpus": "cantohok",
-          "line": "7phdp2fz"
-        },
-        {
-          "id": "3c842eyy",
-          "corpus": "cantohok",
-          "line": "p1iapr99"
-        }
-      ]
+      "word": "publicly"
     },
     {
       "id": "41h1pzto",
-      "word": "openly",
-      "meaning": "in public, in front of everyone",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "jalaf1x2",
-          "corpus": "cantohok",
-          "line": "jalaf1x2"
-        }
-      ]
+      "word": "openly"
     }
   ],
   "traditional": "當眾",
   "jyutping": "dong1 zung3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "7phdp2fz",
+      "corpus": "cantohok",
+      "line": "7phdp2fz"
+    },
+    {
+      "id": "3c842eyy",
+      "corpus": "cantohok",
+      "line": "p1iapr99"
+    },
+    {
+      "id": "jalaf1x2",
+      "corpus": "cantohok",
+      "line": "jalaf1x2"
+    }
+  ]
 }

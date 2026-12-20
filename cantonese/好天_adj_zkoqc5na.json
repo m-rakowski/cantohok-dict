@@ -1,39 +1,36 @@
 {
   "id": "zkoqc5na",
   "partOfSpeech": "adj",
+  "meaning": "fine, sunny weather",
   "english": [
     {
       "id": "w5phehvv",
-      "word": "fair weather",
-      "meaning": "fine, sunny weather",
-      "note": "works without a separate word for \"weather\": 聽日會好天 ting1 jat6 wui5 hou2 tin1 \"it'll be fine tomorrow\"",
-      "exampleSentences": [
-        {
-          "id": "k65mi1l1",
-          "corpus": "cantohok",
-          "line": "k65mi1l1"
-        },
-        {
-          "id": "gvv7f8q3",
-          "corpus": "tatoeba",
-          "line": "7988246"
-        },
-        {
-          "id": "76mv065o",
-          "corpus": "tatoeba",
-          "line": "1241877"
-        }
-      ]
+      "word": "fair weather"
     },
     {
       "id": "zpbwznia",
-      "word": "lovely weather",
-      "meaning": "fine, sunny weather",
-      "note": "works without a separate word for \"weather\": 聽日會好天 ting1 jat6 wui5 hou2 tin1 \"it'll be fine tomorrow\"",
-      "exampleSentences": []
+      "word": "lovely weather"
     }
   ],
   "traditional": "好天",
   "jyutping": "hou2 tin1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "works without a separate word for \"weather\": 聽日會好天 ting1 jat6 wui5 hou2 tin1 \"it'll be fine tomorrow\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "k65mi1l1",
+      "corpus": "cantohok",
+      "line": "k65mi1l1"
+    },
+    {
+      "id": "gvv7f8q3",
+      "corpus": "tatoeba",
+      "line": "7988246"
+    },
+    {
+      "id": "76mv065o",
+      "corpus": "tatoeba",
+      "line": "1241877"
+    }
+  ]
 }

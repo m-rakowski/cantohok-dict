@@ -1,26 +1,26 @@
 {
   "id": "2wv0o1p7",
   "partOfSpeech": "noun",
+  "meaning": "cheering on, a morale boost",
   "english": [
     {
       "id": "tasbw0n2",
-      "word": "encouragement",
-      "meaning": "cheering on, a morale boost",
-      "exampleSentences": [
-        {
-          "id": "538ykwoh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890742"
-        },
-        {
-          "id": "wdi1ru36",
-          "corpus": "cantohok",
-          "line": "wdi1ru36"
-        }
-      ]
+      "word": "encouragement"
     }
   ],
   "traditional": "打氣",
   "jyutping": "daa2 hei3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "538ykwoh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890742"
+    },
+    {
+      "id": "wdi1ru36",
+      "corpus": "cantohok",
+      "line": "wdi1ru36"
+    }
+  ]
 }

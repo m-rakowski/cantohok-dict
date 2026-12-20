@@ -1,35 +1,31 @@
 {
   "id": "fwrog1rq",
   "partOfSpeech": "noun",
+  "meaning": "room for trying on clothes in a shop",
   "english": [
     {
       "id": "pspzn82s",
-      "word": "fitting room",
-      "meaning": "room for trying on clothes in a shop",
-      "note": "in a clothes shop: 試身室喺邊㗎 si3 san1 sat1 hai2 bin1 gaa3 \"where is the fitting room?\". A changing room for getting changed, not trying on clothes, is [更衣室 gang1 ji1 sat1](qairyuv2)",
-      "exampleSentences": [
-        {
-          "id": "2dqaosz0",
-          "corpus": "cantohok",
-          "line": "2dqaosz0"
-        }
-      ]
+      "word": "fitting room"
     },
     {
       "id": "j7k9bvdo",
-      "word": "changing room",
-      "meaning": "room for trying on clothes in a shop",
-      "note": "in a clothes shop: 試身室喺邊㗎 si3 san1 sat1 hai2 bin1 gaa3 \"where is the fitting room?\". A changing room for getting changed, not trying on clothes, is [更衣室 gang1 ji1 sat1](qairyuv2)",
-      "exampleSentences": [
-        {
-          "id": "d8q7ctp8",
-          "corpus": "tatoeba",
-          "line": "5359833"
-        }
-      ]
+      "word": "changing room"
     }
   ],
   "traditional": "試身室",
   "jyutping": "si3 san1 sat1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "in a clothes shop: 試身室喺邊㗎 si3 san1 sat1 hai2 bin1 gaa3 \"where is the fitting room?\". A changing room for getting changed, not trying on clothes, is [更衣室 gang1 ji1 sat1](qairyuv2)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2dqaosz0",
+      "corpus": "cantohok",
+      "line": "2dqaosz0"
+    },
+    {
+      "id": "d8q7ctp8",
+      "corpus": "tatoeba",
+      "line": "5359833"
+    }
+  ]
 }

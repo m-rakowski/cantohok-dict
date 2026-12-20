@@ -1,55 +1,51 @@
 {
   "id": "u4o7zeef",
   "partOfSpeech": "noun",
+  "meaning": "being male, female or another gender",
   "english": [
     {
       "id": "49o8f2h9",
-      "word": "gender",
-      "meaning": "being male, female or another gender",
-      "note": "Careful: not sex as an act, which is [性行為 sing3 hang4 wai4](q22a3k7d)",
-      "exampleSentences": [
-        {
-          "id": "53x4dmfo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38896525"
-        },
-        {
-          "id": "9jxqv63x",
-          "corpus": "cantohok",
-          "line": "9jxqv63x"
-        },
-        {
-          "id": "29e8uesp",
-          "corpus": "cantohok",
-          "line": "r52nploy"
-        },
-        {
-          "id": "vu9tug7d",
-          "corpus": "cantohok",
-          "line": "2vvt1obf"
-        },
-        {
-          "id": "11qhgbxm",
-          "corpus": "cantohok",
-          "line": "jaz6aipz"
-        }
-      ]
+      "word": "gender"
     },
     {
       "id": "evbt5jpf",
-      "word": "sex",
-      "meaning": "being male, female or another gender",
-      "note": "Careful: not sex as an act, which is [性行為 sing3 hang4 wai4](q22a3k7d)",
-      "exampleSentences": [
-        {
-          "id": "rabot5xw",
-          "corpus": "cantohok",
-          "line": "rabot5xw"
-        }
-      ]
+      "word": "sex"
     }
   ],
   "traditional": "性別",
   "jyutping": "sing3 bit6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: not sex as an act, which is [性行為 sing3 hang4 wai4](q22a3k7d)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "53x4dmfo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38896525"
+    },
+    {
+      "id": "9jxqv63x",
+      "corpus": "cantohok",
+      "line": "9jxqv63x"
+    },
+    {
+      "id": "29e8uesp",
+      "corpus": "cantohok",
+      "line": "r52nploy"
+    },
+    {
+      "id": "vu9tug7d",
+      "corpus": "cantohok",
+      "line": "2vvt1obf"
+    },
+    {
+      "id": "11qhgbxm",
+      "corpus": "cantohok",
+      "line": "jaz6aipz"
+    },
+    {
+      "id": "rabot5xw",
+      "corpus": "cantohok",
+      "line": "rabot5xw"
+    }
+  ]
 }

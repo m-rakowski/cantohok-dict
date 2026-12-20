@@ -1,27 +1,27 @@
 {
   "id": "z9zzkebi",
   "partOfSpeech": "verb",
+  "meaning": "spend time",
   "english": [
     {
       "id": "o349dluf",
-      "word": "spend",
-      "meaning": "spend time",
-      "note": "words for how much time go in the middle, between 花 and [時間 si4 gaan3](kiabebzo)",
-      "exampleSentences": [
-        {
-          "id": "qhvn87lv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759710"
-        },
-        {
-          "id": "oj7oyems",
-          "corpus": "cantohok",
-          "line": "oj7oyems"
-        }
-      ]
+      "word": "spend"
     }
   ],
   "traditional": "花時間",
   "jyutping": "faa1 si4 gaan3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "words for how much time go in the middle, between 花 and [時間 si4 gaan3](kiabebzo)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qhvn87lv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759710"
+    },
+    {
+      "id": "oj7oyems",
+      "corpus": "cantohok",
+      "line": "oj7oyems"
+    }
+  ]
 }

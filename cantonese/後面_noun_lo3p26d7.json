@@ -1,49 +1,46 @@
 {
   "id": "lo3p26d7",
   "partOfSpeech": "noun",
+  "meaning": "the back part, or the space behind something",
   "english": [
     {
       "id": "w5zn4z3r",
-      "word": "back",
-      "meaning": "the back part, or the space behind something",
-      "note": "goes after the thing it is the back of. Opposite: [前面 cin4 min6](d4uvy545) \"front\". Careful: your back, the body part, is [背脊 bui3 zek3](agc4g7o6)",
-      "exampleSentences": [
-        {
-          "id": "xauegrfm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32967434"
-        },
-        {
-          "id": "pvy2p0um",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39125317"
-        },
-        {
-          "id": "mo50tk0a",
-          "corpus": "cantohok",
-          "line": "mo50tk0a"
-        },
-        {
-          "id": "b12v3fhw",
-          "corpus": "cantohok",
-          "line": "06zxy1vn"
-        },
-        {
-          "id": "m3uj2b2t",
-          "corpus": "cantohok",
-          "line": "0sgfhny5"
-        }
-      ]
+      "word": "back"
     },
     {
       "id": "s50xo0pz",
-      "word": "area behind",
-      "meaning": "the back part, or the space behind something",
-      "note": "goes after the thing it is the back of. Opposite: [前面 cin4 min6](d4uvy545) \"front\". Careful: your back, the body part, is [背脊 bui3 zek3](agc4g7o6)",
-      "exampleSentences": []
+      "word": "area behind"
     }
   ],
   "traditional": "後面",
   "jyutping": "hau6 min6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the thing it is the back of. Opposite: [前面 cin4 min6](d4uvy545) \"front\". Careful: your back, the body part, is [背脊 bui3 zek3](agc4g7o6)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "xauegrfm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32967434"
+    },
+    {
+      "id": "pvy2p0um",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39125317"
+    },
+    {
+      "id": "mo50tk0a",
+      "corpus": "cantohok",
+      "line": "mo50tk0a"
+    },
+    {
+      "id": "b12v3fhw",
+      "corpus": "cantohok",
+      "line": "06zxy1vn"
+    },
+    {
+      "id": "m3uj2b2t",
+      "corpus": "cantohok",
+      "line": "0sgfhny5"
+    }
+  ]
 }

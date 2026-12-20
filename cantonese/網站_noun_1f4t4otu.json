@@ -1,75 +1,71 @@
 {
   "id": "1f4t4otu",
   "partOfSpeech": "noun",
+  "meaning": "website on the internet",
   "english": [
     {
       "id": "j0kb7yh5",
-      "word": "site",
-      "meaning": "website on the internet",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "gcuxpgab",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142397"
-        },
-        {
-          "id": "bomtp105",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37568110"
-        },
-        {
-          "id": "jb40u7wd",
-          "corpus": "cantohok",
-          "line": "jb40u7wd"
-        }
-      ]
+      "word": "site"
     },
     {
       "id": "njttsz8u",
-      "word": "website",
-      "meaning": "website on the internet",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "fb18olvg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263767"
-        },
-        {
-          "id": "tyn70rl5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39117883"
-        },
-        {
-          "id": "5femio80",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32301928"
-        },
-        {
-          "id": "ro32r4t4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33090746"
-        },
-        {
-          "id": "evrjbvxx",
-          "corpus": "cantohok",
-          "line": "evrjbvxx"
-        },
-        {
-          "id": "2ow508d6",
-          "corpus": "cantohok",
-          "line": "29npl8oe"
-        },
-        {
-          "id": "8xz8sk1u",
-          "corpus": "cantohok",
-          "line": "gk1iuuox"
-        }
-      ]
+      "word": "website"
     }
   ],
   "traditional": "網站",
   "jyutping": "mong5 zaam6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gcuxpgab",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142397"
+    },
+    {
+      "id": "bomtp105",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37568110"
+    },
+    {
+      "id": "jb40u7wd",
+      "corpus": "cantohok",
+      "line": "jb40u7wd"
+    },
+    {
+      "id": "fb18olvg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263767"
+    },
+    {
+      "id": "tyn70rl5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39117883"
+    },
+    {
+      "id": "5femio80",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32301928"
+    },
+    {
+      "id": "ro32r4t4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33090746"
+    },
+    {
+      "id": "evrjbvxx",
+      "corpus": "cantohok",
+      "line": "evrjbvxx"
+    },
+    {
+      "id": "2ow508d6",
+      "corpus": "cantohok",
+      "line": "29npl8oe"
+    },
+    {
+      "id": "8xz8sk1u",
+      "corpus": "cantohok",
+      "line": "gk1iuuox"
+    }
+  ]
 }

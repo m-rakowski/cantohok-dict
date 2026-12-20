@@ -1,40 +1,36 @@
 {
   "id": "p58kzrpk",
   "partOfSpeech": "noun",
+  "meaning": "person who helps out",
   "english": [
     {
       "id": "l92s20t6",
-      "word": "assistant",
-      "meaning": "person who helps out",
-      "note": "counted with [個 go3](me4zcwcy). The same word is also a verb, \"to help out\"",
-      "exampleSentences": [
-        {
-          "id": "ha9njbn1",
-          "corpus": "cantohok",
-          "line": "ha9njbn1"
-        }
-      ]
+      "word": "assistant"
     },
     {
       "id": "2dp6arwo",
-      "word": "helper",
-      "meaning": "person who helps out",
-      "note": "counted with [個 go3](me4zcwcy). The same word is also a verb, \"to help out\"",
-      "exampleSentences": [
-        {
-          "id": "sk8999s4",
-          "corpus": "cantohok",
-          "line": "sk8999s4"
-        },
-        {
-          "id": "f09wdl3k",
-          "corpus": "cantohok",
-          "line": "f09wdl3k"
-        }
-      ]
+      "word": "helper"
     }
   ],
   "traditional": "幫手",
   "jyutping": "bong1 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). The same word is also a verb, \"to help out\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ha9njbn1",
+      "corpus": "cantohok",
+      "line": "ha9njbn1"
+    },
+    {
+      "id": "sk8999s4",
+      "corpus": "cantohok",
+      "line": "sk8999s4"
+    },
+    {
+      "id": "f09wdl3k",
+      "corpus": "cantohok",
+      "line": "f09wdl3k"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "0tp3eara",
   "partOfSpeech": "noun",
+  "meaning": "total from adding numbers together",
   "english": [
     {
       "id": "3blrbd8e",
-      "word": "sum",
-      "meaning": "total from adding numbers together",
-      "exampleSentences": [
-        {
-          "id": "b0pxxvgb",
-          "corpus": "cantohok",
-          "line": "b0pxxvgb"
-        },
-        {
-          "id": "uxfw8cr2",
-          "corpus": "tatoeba",
-          "line": "12858508"
-        }
-      ]
+      "word": "sum"
     }
   ],
   "traditional": "總和",
   "jyutping": "zung2 wo4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "b0pxxvgb",
+      "corpus": "cantohok",
+      "line": "b0pxxvgb"
+    },
+    {
+      "id": "uxfw8cr2",
+      "corpus": "tatoeba",
+      "line": "12858508"
+    }
+  ]
 }

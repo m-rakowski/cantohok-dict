@@ -1,26 +1,26 @@
 {
   "id": "lqspol40",
   "partOfSpeech": "noun",
+  "meaning": "computer memory hardware",
   "english": [
     {
       "id": "n18p96gy",
-      "word": "computer memory",
-      "meaning": "computer memory hardware",
-      "exampleSentences": [
-        {
-          "id": "kz8gw763",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111226"
-        },
-        {
-          "id": "rlnax7d6",
-          "corpus": "cantohok",
-          "line": "rlnax7d6"
-        }
-      ]
+      "word": "computer memory"
     }
   ],
   "traditional": "記憶體",
   "jyutping": "gei3 jik1 tai2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kz8gw763",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111226"
+    },
+    {
+      "id": "rlnax7d6",
+      "corpus": "cantohok",
+      "line": "rlnax7d6"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "own1v1q2",
   "partOfSpeech": "noun",
+  "meaning": "horse-drawn carriage or wagon",
   "english": [
     {
       "id": "izad0apw",
-      "word": "carriage",
-      "meaning": "horse-drawn carriage or wagon",
-      "exampleSentences": [
-        {
-          "id": "04enjgwh",
-          "corpus": "cantohok",
-          "line": "04enjgwh"
-        }
-      ]
+      "word": "carriage"
     },
     {
       "id": "vvinajxx",
-      "word": "wagon",
-      "meaning": "horse-drawn carriage or wagon",
-      "exampleSentences": [
-        {
-          "id": "g120qtnw",
-          "corpus": "cantohok",
-          "line": "g120qtnw"
-        }
-      ]
+      "word": "wagon"
     }
   ],
   "traditional": "馬車",
   "jyutping": "maa5 ce1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "04enjgwh",
+      "corpus": "cantohok",
+      "line": "04enjgwh"
+    },
+    {
+      "id": "g120qtnw",
+      "corpus": "cantohok",
+      "line": "g120qtnw"
+    }
+  ]
 }

@@ -1,40 +1,36 @@
 {
   "id": "3up03h8g",
   "partOfSpeech": "noun",
+  "meaning": "school year level",
   "english": [
     {
       "id": "gxewp9q2",
-      "word": "grade",
-      "meaning": "school year level",
-      "note": "the number goes right before it to say which year. Careful: a grade or mark on schoolwork is [成績 sing4 zik1](fq83cyxl)",
-      "exampleSentences": [
-        {
-          "id": "moiy9z73",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35516661"
-        },
-        {
-          "id": "fwqde18s",
-          "corpus": "cantohok",
-          "line": "fwqde18s"
-        }
-      ]
+      "word": "grade"
     },
     {
       "id": "7d40drgx",
-      "word": "year",
-      "meaning": "school year level",
-      "note": "the number goes right before it to say which year. Careful: a grade or mark on schoolwork is [成績 sing4 zik1](fq83cyxl)",
-      "exampleSentences": [
-        {
-          "id": "3fo6uovr",
-          "corpus": "cantohok",
-          "line": "3fo6uovr"
-        }
-      ]
+      "word": "year"
     }
   ],
   "traditional": "年級",
   "jyutping": "nin4 kap1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the number goes right before it to say which year. Careful: a grade or mark on schoolwork is [成績 sing4 zik1](fq83cyxl)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "moiy9z73",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35516661"
+    },
+    {
+      "id": "fwqde18s",
+      "corpus": "cantohok",
+      "line": "fwqde18s"
+    },
+    {
+      "id": "3fo6uovr",
+      "corpus": "cantohok",
+      "line": "3fo6uovr"
+    }
+  ]
 }

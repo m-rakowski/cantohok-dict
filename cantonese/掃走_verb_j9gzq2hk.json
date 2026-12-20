@@ -1,33 +1,30 @@
 {
   "id": "j9gzq2hk",
   "partOfSpeech": "verb",
+  "meaning": "to sweep or brush something away",
   "english": [
     {
       "id": "mdfdn14o",
-      "word": "brush",
-      "meaning": "to sweep or brush something away",
-      "exampleSentences": [
-        {
-          "id": "y47cj7be",
-          "corpus": "cantohok",
-          "line": "y47cj7be"
-        }
-      ]
+      "word": "brush"
     },
     {
       "id": "zow5pc9m",
-      "word": "sweep",
-      "meaning": "to sweep or brush something away",
-      "exampleSentences": [
-        {
-          "id": "jdhg9rvc",
-          "corpus": "cantohok",
-          "line": "jdhg9rvc"
-        }
-      ]
+      "word": "sweep"
     }
   ],
   "traditional": "掃走",
   "jyutping": "sou3 zau2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "y47cj7be",
+      "corpus": "cantohok",
+      "line": "y47cj7be"
+    },
+    {
+      "id": "jdhg9rvc",
+      "corpus": "cantohok",
+      "line": "jdhg9rvc"
+    }
+  ]
 }

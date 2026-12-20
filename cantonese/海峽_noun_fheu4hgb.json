@@ -1,33 +1,30 @@
 {
   "id": "fheu4hgb",
   "partOfSpeech": "noun",
+  "meaning": "strait, a narrow sea channel",
   "english": [
     {
       "id": "wsomkgkg",
-      "word": "strait",
-      "meaning": "strait, a narrow sea channel",
-      "exampleSentences": [
-        {
-          "id": "wnwv9vwr",
-          "corpus": "cantohok",
-          "line": "wnwv9vwr"
-        }
-      ]
+      "word": "strait"
     },
     {
       "id": "8tgl7qge",
-      "word": "channel",
-      "meaning": "strait, a narrow sea channel",
-      "exampleSentences": [
-        {
-          "id": "vizewaqb",
-          "corpus": "cantohok",
-          "line": "vizewaqb"
-        }
-      ]
+      "word": "channel"
     }
   ],
   "traditional": "海峽",
   "jyutping": "hoi2 haap6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "wnwv9vwr",
+      "corpus": "cantohok",
+      "line": "wnwv9vwr"
+    },
+    {
+      "id": "vizewaqb",
+      "corpus": "cantohok",
+      "line": "vizewaqb"
+    }
+  ]
 }

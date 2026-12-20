@@ -1,35 +1,31 @@
 {
   "id": "om0olv64",
   "partOfSpeech": "adj",
+  "meaning": "not honest, untruthful",
   "english": [
     {
       "id": "vabyivrp",
-      "word": "dishonest",
-      "meaning": "not honest, untruthful",
-      "note": "opposite: [老實 lou5 sat6](7edz342r) \"honest\"",
-      "exampleSentences": [
-        {
-          "id": "0bq4bz3o",
-          "corpus": "cantohok",
-          "line": "0bq4bz3o"
-        }
-      ]
+      "word": "dishonest"
     },
     {
       "id": "foyeh9jx",
-      "word": "untruthful",
-      "meaning": "not honest, untruthful",
-      "note": "opposite: [老實 lou5 sat6](7edz342r) \"honest\"",
-      "exampleSentences": [
-        {
-          "id": "afksgjat",
-          "corpus": "cantohok",
-          "line": "afksgjat"
-        }
-      ]
+      "word": "untruthful"
     }
   ],
   "traditional": "唔老實",
   "jyutping": "m4 lou5 sat6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [老實 lou5 sat6](7edz342r) \"honest\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "0bq4bz3o",
+      "corpus": "cantohok",
+      "line": "0bq4bz3o"
+    },
+    {
+      "id": "afksgjat",
+      "corpus": "cantohok",
+      "line": "afksgjat"
+    }
+  ]
 }

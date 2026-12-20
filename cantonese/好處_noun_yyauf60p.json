@@ -1,45 +1,41 @@
 {
   "id": "yyauf60p",
   "partOfSpeech": "noun",
+  "meaning": "a good point or gain from something",
   "english": [
     {
       "id": "t1qimrqe",
-      "word": "benefit",
-      "meaning": "a good point or gain from something",
-      "note": "goes with 有 \"have\" or 冇 \"not have\": 有咩好處 jau5 me1 hou2 cyu3 \"what's the benefit?\". Opposite: [壞處 waai6 cyu3](jvce809n) \"downside\"",
-      "exampleSentences": [
-        {
-          "id": "azpav3k7",
-          "corpus": "cantohok",
-          "line": "azpav3k7"
-        },
-        {
-          "id": "rlzywg1q",
-          "corpus": "tatoeba",
-          "line": "12086693"
-        }
-      ]
+      "word": "benefit"
     },
     {
       "id": "klhk9abs",
-      "word": "advantage",
-      "meaning": "a good point or gain from something",
-      "note": "goes with 有 \"have\" or 冇 \"not have\": 有咩好處 jau5 me1 hou2 cyu3 \"what's the benefit?\". Opposite: [壞處 waai6 cyu3](jvce809n) \"downside\"",
-      "exampleSentences": [
-        {
-          "id": "hz06osk1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604676"
-        },
-        {
-          "id": "w3ke8ns8",
-          "corpus": "cantohok",
-          "line": "w3ke8ns8"
-        }
-      ]
+      "word": "advantage"
     }
   ],
   "traditional": "好處",
   "jyutping": "hou2 cyu3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with 有 \"have\" or 冇 \"not have\": 有咩好處 jau5 me1 hou2 cyu3 \"what's the benefit?\". Opposite: [壞處 waai6 cyu3](jvce809n) \"downside\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "azpav3k7",
+      "corpus": "cantohok",
+      "line": "azpav3k7"
+    },
+    {
+      "id": "rlzywg1q",
+      "corpus": "tatoeba",
+      "line": "12086693"
+    },
+    {
+      "id": "hz06osk1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604676"
+    },
+    {
+      "id": "w3ke8ns8",
+      "corpus": "cantohok",
+      "line": "w3ke8ns8"
+    }
+  ]
 }

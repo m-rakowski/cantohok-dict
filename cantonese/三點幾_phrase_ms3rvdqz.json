@@ -1,32 +1,32 @@
 {
   "id": "ms3rvdqz",
   "partOfSpeech": "phrase",
+  "meaning": "a little past three o'clock",
   "english": [
     {
       "id": "l3j10f29",
-      "word": "just after three",
-      "meaning": "a little past three o'clock",
-      "note": "幾 gei2 after the hour means \"and a bit\"; works the same way with other hours",
-      "exampleSentences": [
-        {
-          "id": "r9d2emvn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40954203"
-        },
-        {
-          "id": "d2fzur8j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040987"
-        },
-        {
-          "id": "9fthe2dz",
-          "corpus": "hkcancor",
-          "line": "ac02449deb448b28"
-        }
-      ]
+      "word": "just after three"
     }
   ],
   "traditional": "三點幾",
   "jyutping": "saam1 dim2 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "幾 gei2 after the hour means \"and a bit\"; works the same way with other hours",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "r9d2emvn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40954203"
+    },
+    {
+      "id": "d2fzur8j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040987"
+    },
+    {
+      "id": "9fthe2dz",
+      "corpus": "hkcancor",
+      "line": "ac02449deb448b28"
+    }
+  ]
 }

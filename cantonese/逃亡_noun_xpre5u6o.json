@@ -1,26 +1,26 @@
 {
   "id": "xpre5u6o",
   "partOfSpeech": "noun",
+  "meaning": "fleeing, running away to escape",
   "english": [
     {
       "id": "xd2sctvc",
-      "word": "fleeing",
-      "meaning": "fleeing, running away to escape",
-      "exampleSentences": [
-        {
-          "id": "hp0z5nk4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957202"
-        },
-        {
-          "id": "g7o64mqw",
-          "corpus": "cantohok",
-          "line": "g7o64mqw"
-        }
-      ]
+      "word": "fleeing"
     }
   ],
   "traditional": "逃亡",
   "jyutping": "tou4 mong4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hp0z5nk4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957202"
+    },
+    {
+      "id": "g7o64mqw",
+      "corpus": "cantohok",
+      "line": "g7o64mqw"
+    }
+  ]
 }

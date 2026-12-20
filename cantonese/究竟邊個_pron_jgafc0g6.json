@@ -1,27 +1,27 @@
 {
   "id": "jgafc0g6",
   "partOfSpeech": "pron",
+  "meaning": "which one exactly, pressing for an answer",
   "english": [
     {
       "id": "ct0b4xff",
-      "word": "which one exactly",
-      "meaning": "which one exactly, pressing for an answer",
-      "note": "[邊個 bin1 go3](d1df5msm) also means \"who\", so this can ask \"who exactly?\". 究竟 gau3 ging2 adds the push for a real answer",
-      "exampleSentences": [
-        {
-          "id": "tgr8q2co",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39005599"
-        },
-        {
-          "id": "dfxx4nbb",
-          "corpus": "cantohok",
-          "line": "dfxx4nbb"
-        }
-      ]
+      "word": "which one exactly"
     }
   ],
   "traditional": "究竟邊個",
   "jyutping": "gau3 ging2 bin1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "[邊個 bin1 go3](d1df5msm) also means \"who\", so this can ask \"who exactly?\". 究竟 gau3 ging2 adds the push for a real answer",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "tgr8q2co",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39005599"
+    },
+    {
+      "id": "dfxx4nbb",
+      "corpus": "cantohok",
+      "line": "dfxx4nbb"
+    }
+  ]
 }

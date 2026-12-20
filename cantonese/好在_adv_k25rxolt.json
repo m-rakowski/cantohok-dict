@@ -1,50 +1,46 @@
 {
   "id": "k25rxolt",
   "partOfSpeech": "adv",
+  "meaning": "luckily, thank goodness",
   "english": [
     {
       "id": "9ruxz5r9",
-      "word": "luckily",
-      "meaning": "luckily, thank goodness",
-      "note": "said with relief that something bad was avoided. 好彩 hou2 coi2 means much the same",
-      "exampleSentences": [
-        {
-          "id": "xla5j4iq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699584"
-        },
-        {
-          "id": "yfx7dtcq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961838"
-        },
-        {
-          "id": "qliit0dn",
-          "corpus": "cantohok",
-          "line": "qliit0dn"
-        }
-      ]
+      "word": "luckily"
     },
     {
       "id": "vmoqgxs8",
-      "word": "fortunately",
-      "meaning": "luckily, thank goodness",
-      "note": "said with relief that something bad was avoided. 好彩 hou2 coi2 means much the same",
-      "exampleSentences": [
-        {
-          "id": "21nj18we",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960731"
-        },
-        {
-          "id": "gdan1qc5",
-          "corpus": "cantohok",
-          "line": "gdan1qc5"
-        }
-      ]
+      "word": "fortunately"
     }
   ],
   "traditional": "好在",
   "jyutping": "hou2 zoi6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "said with relief that something bad was avoided. 好彩 hou2 coi2 means much the same",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "xla5j4iq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699584"
+    },
+    {
+      "id": "yfx7dtcq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961838"
+    },
+    {
+      "id": "qliit0dn",
+      "corpus": "cantohok",
+      "line": "qliit0dn"
+    },
+    {
+      "id": "21nj18we",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960731"
+    },
+    {
+      "id": "gdan1qc5",
+      "corpus": "cantohok",
+      "line": "gdan1qc5"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "gy0qkzxs",
   "partOfSpeech": "noun",
+  "meaning": "\"-person\" who likes something, as in \"dog person\"",
   "english": [
     {
       "id": "te152wma",
-      "word": "person",
-      "meaning": "\"-person\" who likes something, as in \"dog person\"",
-      "note": "the thing liked fills the gap, after 鍾意 zung1 ji3 and before 嘅人 ge3 jan4",
-      "exampleSentences": [
-        {
-          "id": "ilxfl9yc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852285"
-        },
-        {
-          "id": "e5892xn5",
-          "corpus": "cantohok",
-          "line": "e5892xn5"
-        },
-        {
-          "id": "kom2khm1",
-          "corpus": "cantohok",
-          "line": "gc5x0dn0"
-        }
-      ]
+      "word": "person"
     }
   ],
   "traditional": "鍾意…嘅人",
   "jyutping": "zung1 ji3 … ge3 jan4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing liked fills the gap, after 鍾意 zung1 ji3 and before 嘅人 ge3 jan4",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ilxfl9yc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852285"
+    },
+    {
+      "id": "e5892xn5",
+      "corpus": "cantohok",
+      "line": "e5892xn5"
+    },
+    {
+      "id": "kom2khm1",
+      "corpus": "cantohok",
+      "line": "gc5x0dn0"
+    }
+  ]
 }

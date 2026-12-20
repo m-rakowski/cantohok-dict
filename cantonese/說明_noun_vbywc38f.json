@@ -1,32 +1,32 @@
 {
   "id": "vbywc38f",
   "partOfSpeech": "noun",
+  "meaning": "explanation, clarifying statement",
   "english": [
     {
       "id": "4krhl2q3",
-      "word": "explanation",
-      "meaning": "explanation, clarifying statement",
-      "note": "more formal than [解釋 gaai2 sik1](cqaqhbim)",
-      "exampleSentences": [
-        {
-          "id": "fz304ox7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197620"
-        },
-        {
-          "id": "hua703r9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39228241"
-        },
-        {
-          "id": "9oj2ruvo",
-          "corpus": "cantohok",
-          "line": "9oj2ruvo"
-        }
-      ]
+      "word": "explanation"
     }
   ],
   "traditional": "說明",
   "jyutping": "syut3 ming4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "more formal than [解釋 gaai2 sik1](cqaqhbim)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fz304ox7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197620"
+    },
+    {
+      "id": "hua703r9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39228241"
+    },
+    {
+      "id": "9oj2ruvo",
+      "corpus": "cantohok",
+      "line": "9oj2ruvo"
+    }
+  ]
 }

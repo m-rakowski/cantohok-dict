@@ -1,38 +1,35 @@
 {
   "id": "kccyxwzd",
   "partOfSpeech": "adj",
+  "meaning": "broad and not detailed, approximate",
   "english": [
     {
       "id": "p2niicoy",
-      "word": "general",
-      "meaning": "broad and not detailed, approximate",
-      "exampleSentences": [
-        {
-          "id": "vlpsbmjv",
-          "corpus": "cantohok",
-          "line": "vlpsbmjv"
-        }
-      ]
+      "word": "general"
     },
     {
       "id": "9qgregwt",
-      "word": "rough",
-      "meaning": "broad and not detailed, approximate",
-      "exampleSentences": [
-        {
-          "id": "r28lncgg",
-          "corpus": "cantohok",
-          "line": "r28lncgg"
-        },
-        {
-          "id": "zs0p5km5",
-          "corpus": "cantohok",
-          "line": "3ec1koif"
-        }
-      ]
+      "word": "rough"
     }
   ],
   "traditional": "粗略",
   "jyutping": "cou1 loek6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vlpsbmjv",
+      "corpus": "cantohok",
+      "line": "vlpsbmjv"
+    },
+    {
+      "id": "r28lncgg",
+      "corpus": "cantohok",
+      "line": "r28lncgg"
+    },
+    {
+      "id": "zs0p5km5",
+      "corpus": "cantohok",
+      "line": "3ec1koif"
+    }
+  ]
 }

@@ -1,53 +1,50 @@
 {
   "id": "7qegm2gq",
   "partOfSpeech": "noun",
+  "meaning": "the look in someone's eyes",
   "english": [
     {
       "id": "68jxamwf",
-      "word": "gaze",
-      "meaning": "the look in someone's eyes",
-      "exampleSentences": [
-        {
-          "id": "vpnm82ib",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041164"
-        },
-        {
-          "id": "7xqgwnbd",
-          "corpus": "cantohok",
-          "line": "9ky6hgjd"
-        },
-        {
-          "id": "46r537ul",
-          "corpus": "cantohok",
-          "line": "kbfnhj9z"
-        },
-        {
-          "id": "xf5jhznx",
-          "corpus": "tatoeba",
-          "line": "385415"
-        }
-      ]
+      "word": "gaze"
     },
     {
       "id": "fah5uvdm",
-      "word": "look",
-      "meaning": "the look in someone's eyes",
-      "exampleSentences": [
-        {
-          "id": "xvyc57b6",
-          "corpus": "cantohok",
-          "line": "xvyc57b6"
-        },
-        {
-          "id": "rb1ts9hg",
-          "corpus": "cantohok",
-          "line": "4694fwvu"
-        }
-      ]
+      "word": "look"
     }
   ],
   "traditional": "眼神",
   "jyutping": "ngaan5 san4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vpnm82ib",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041164"
+    },
+    {
+      "id": "7xqgwnbd",
+      "corpus": "cantohok",
+      "line": "9ky6hgjd"
+    },
+    {
+      "id": "46r537ul",
+      "corpus": "cantohok",
+      "line": "kbfnhj9z"
+    },
+    {
+      "id": "xf5jhznx",
+      "corpus": "tatoeba",
+      "line": "385415"
+    },
+    {
+      "id": "xvyc57b6",
+      "corpus": "cantohok",
+      "line": "xvyc57b6"
+    },
+    {
+      "id": "rb1ts9hg",
+      "corpus": "cantohok",
+      "line": "4694fwvu"
+    }
+  ]
 }

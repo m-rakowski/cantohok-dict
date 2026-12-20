@@ -1,33 +1,33 @@
 {
   "id": "75edbuga",
   "partOfSpeech": "noun",
+  "meaning": "choice of words",
   "english": [
     {
       "id": "vwqid9l5",
-      "word": "wording",
-      "meaning": "choice of words",
-      "register": "written",
-      "note": "written and formal, about how a text or statement is phrased",
-      "exampleSentences": [
-        {
-          "id": "y2py08e1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34357846"
-        },
-        {
-          "id": "g9x1i0rq",
-          "corpus": "cantohok",
-          "line": "g9x1i0rq"
-        },
-        {
-          "id": "j3u2qs1m",
-          "corpus": "cantohok",
-          "line": "th5ue0ft"
-        }
-      ]
+      "word": "wording"
     }
   ],
   "traditional": "措辭",
   "jyutping": "cou3 ci4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal, about how a text or statement is phrased",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y2py08e1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34357846"
+    },
+    {
+      "id": "g9x1i0rq",
+      "corpus": "cantohok",
+      "line": "g9x1i0rq"
+    },
+    {
+      "id": "j3u2qs1m",
+      "corpus": "cantohok",
+      "line": "th5ue0ft"
+    }
+  ]
 }

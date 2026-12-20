@@ -1,80 +1,69 @@
 {
   "id": "0bdr42c8",
   "partOfSpeech": "verb",
+  "meaning": "to be against or object to",
   "english": [
     {
       "id": "05alf3mp",
-      "word": "contest",
-      "meaning": "to be against or object to",
-      "note": "what you are against goes right after it, with no \"to\": 反對呢個計劃 faan2 deoi3 ni1 go3 gai3 waak6 \"be against this plan\"",
-      "exampleSentences": []
+      "word": "contest"
     },
     {
       "id": "xiyhpe0l",
-      "word": "oppose",
-      "meaning": "to be against or object to",
-      "note": "what you are against goes right after it, with no \"to\": 反對呢個計劃 faan2 deoi3 ni1 go3 gai3 waak6 \"be against this plan\"",
-      "exampleSentences": [
-        {
-          "id": "jphbs5d0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883905"
-        },
-        {
-          "id": "qcf8xsj5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38925208"
-        },
-        {
-          "id": "b63pux3r",
-          "corpus": "cantohok",
-          "line": "b63pux3r"
-        },
-        {
-          "id": "bos6ogkp",
-          "corpus": "cantohok",
-          "line": "jk39361w"
-        },
-        {
-          "id": "gahxtui6",
-          "corpus": "cantohok",
-          "line": "tu4ifq81"
-        },
-        {
-          "id": "ff6pfsjn",
-          "corpus": "tatoeba",
-          "line": "417028"
-        }
-      ]
+      "word": "oppose"
     },
     {
       "id": "fynbw273",
-      "word": "object",
-      "meaning": "to be against or object to",
-      "note": "what you are against goes right after it, with no \"to\": 反對呢個計劃 faan2 deoi3 ni1 go3 gai3 waak6 \"be against this plan\"",
-      "exampleSentences": [
-        {
-          "id": "8mqv5n3i",
-          "corpus": "cantohok",
-          "line": "8mqv5n3i"
-        }
-      ]
+      "word": "object"
     },
     {
       "id": "wwwyukdy",
-      "word": "disapprove",
-      "meaning": "to be against or object to",
-      "note": "what you are against goes right after it, with no \"to\": 反對呢個計劃 faan2 deoi3 ni1 go3 gai3 waak6 \"be against this plan\"",
-      "exampleSentences": [
-        {
-          "id": "87wzix01",
-          "corpus": "cantohok",
-          "line": "87wzix01"
-        }
-      ]
+      "word": "disapprove"
     }
   ],
   "traditional": "反對",
   "jyutping": "faan2 deoi3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what you are against goes right after it, with no \"to\": 反對呢個計劃 faan2 deoi3 ni1 go3 gai3 waak6 \"be against this plan\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jphbs5d0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883905"
+    },
+    {
+      "id": "qcf8xsj5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38925208"
+    },
+    {
+      "id": "b63pux3r",
+      "corpus": "cantohok",
+      "line": "b63pux3r"
+    },
+    {
+      "id": "bos6ogkp",
+      "corpus": "cantohok",
+      "line": "jk39361w"
+    },
+    {
+      "id": "gahxtui6",
+      "corpus": "cantohok",
+      "line": "tu4ifq81"
+    },
+    {
+      "id": "ff6pfsjn",
+      "corpus": "tatoeba",
+      "line": "417028"
+    },
+    {
+      "id": "8mqv5n3i",
+      "corpus": "cantohok",
+      "line": "8mqv5n3i"
+    },
+    {
+      "id": "87wzix01",
+      "corpus": "cantohok",
+      "line": "87wzix01"
+    }
+  ]
 }

@@ -1,43 +1,40 @@
 {
   "id": "50l9djsw",
   "partOfSpeech": "noun",
+  "meaning": "genius, exceptionally gifted person",
   "english": [
     {
       "id": "7mh3r6io",
-      "word": "genius",
-      "meaning": "genius, exceptionally gifted person",
-      "exampleSentences": [
-        {
-          "id": "ldp55pvi",
-          "corpus": "cantohok",
-          "line": "ldp55pvi"
-        },
-        {
-          "id": "hi5smgym",
-          "corpus": "tatoeba",
-          "line": "400441"
-        },
-        {
-          "id": "8liv7zay",
-          "corpus": "cantohok",
-          "line": "x61bo723"
-        }
-      ]
+      "word": "genius"
     },
     {
       "id": "dbaq203m",
-      "word": "prodigy",
-      "meaning": "genius, exceptionally gifted person",
-      "exampleSentences": [
-        {
-          "id": "uzjw0ri2",
-          "corpus": "cantohok",
-          "line": "uzjw0ri2"
-        }
-      ]
+      "word": "prodigy"
     }
   ],
   "traditional": "天才",
   "jyutping": "tin1 coi4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ldp55pvi",
+      "corpus": "cantohok",
+      "line": "ldp55pvi"
+    },
+    {
+      "id": "hi5smgym",
+      "corpus": "tatoeba",
+      "line": "400441"
+    },
+    {
+      "id": "8liv7zay",
+      "corpus": "cantohok",
+      "line": "x61bo723"
+    },
+    {
+      "id": "uzjw0ri2",
+      "corpus": "cantohok",
+      "line": "uzjw0ri2"
+    }
+  ]
 }

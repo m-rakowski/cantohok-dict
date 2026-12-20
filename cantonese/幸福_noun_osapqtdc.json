@@ -1,65 +1,61 @@
 {
   "id": "osapqtdc",
   "partOfSpeech": "noun",
+  "meaning": "lasting happiness, being well off in life",
   "english": [
     {
       "id": "okd7d67c",
-      "word": "happiness",
-      "meaning": "lasting happiness, being well off in life",
-      "note": "also describes a person: 我好幸福呀 ngo5 hou2 hang6 fuk1 aa3 \"I'm so happy!\". For being cheerful or glad in the moment, say [開心 hoi1 sam1](l9kv3shp)",
-      "exampleSentences": [
-        {
-          "id": "v0v4r51v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209968"
-        },
-        {
-          "id": "1rlaxu4m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924330"
-        },
-        {
-          "id": "nnju2w4v",
-          "corpus": "hambaanglaang",
-          "line": "00175p#0019"
-        },
-        {
-          "id": "ot7nn8fz",
-          "corpus": "cantohok",
-          "line": "ot7nn8fz"
-        },
-        {
-          "id": "yua3t67v",
-          "corpus": "tatoeba",
-          "line": "2069390"
-        },
-        {
-          "id": "839bzjr2",
-          "corpus": "cantohok",
-          "line": "iv67wehk"
-        },
-        {
-          "id": "xuus5sk1",
-          "corpus": "hambaanglaang",
-          "line": "00280p#0041"
-        }
-      ]
+      "word": "happiness"
     },
     {
       "id": "djutkgj2",
-      "word": "well-being",
-      "meaning": "lasting happiness, being well off in life",
-      "note": "also describes a person: 我好幸福呀 ngo5 hou2 hang6 fuk1 aa3 \"I'm so happy!\". For being cheerful or glad in the moment, say [開心 hoi1 sam1](l9kv3shp)",
-      "exampleSentences": [
-        {
-          "id": "rwpjcgh2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40918696"
-        }
-      ]
+      "word": "well-being"
     }
   ],
   "traditional": "幸福",
   "jyutping": "hang6 fuk1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "also describes a person: 我好幸福呀 ngo5 hou2 hang6 fuk1 aa3 \"I'm so happy!\". For being cheerful or glad in the moment, say [開心 hoi1 sam1](l9kv3shp)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "v0v4r51v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209968"
+    },
+    {
+      "id": "1rlaxu4m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924330"
+    },
+    {
+      "id": "nnju2w4v",
+      "corpus": "hambaanglaang",
+      "line": "00175p#0019"
+    },
+    {
+      "id": "ot7nn8fz",
+      "corpus": "cantohok",
+      "line": "ot7nn8fz"
+    },
+    {
+      "id": "yua3t67v",
+      "corpus": "tatoeba",
+      "line": "2069390"
+    },
+    {
+      "id": "839bzjr2",
+      "corpus": "cantohok",
+      "line": "iv67wehk"
+    },
+    {
+      "id": "xuus5sk1",
+      "corpus": "hambaanglaang",
+      "line": "00280p#0041"
+    },
+    {
+      "id": "rwpjcgh2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40918696"
+    }
+  ]
 }

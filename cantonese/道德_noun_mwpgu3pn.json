@@ -1,33 +1,30 @@
 {
   "id": "mwpgu3pn",
   "partOfSpeech": "noun",
+  "meaning": "morality, ethics",
   "english": [
     {
       "id": "agxqf106",
-      "word": "ethic",
-      "meaning": "morality, ethics",
-      "exampleSentences": [
-        {
-          "id": "cgo0bwzn",
-          "corpus": "cantohok",
-          "line": "cgo0bwzn"
-        }
-      ]
+      "word": "ethic"
     },
     {
       "id": "gor7m7rt",
-      "word": "morality",
-      "meaning": "morality, ethics",
-      "exampleSentences": [
-        {
-          "id": "etb2zij6",
-          "corpus": "cantohok",
-          "line": "etb2zij6"
-        }
-      ]
+      "word": "morality"
     }
   ],
   "traditional": "道德",
   "jyutping": "dou6 dak1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cgo0bwzn",
+      "corpus": "cantohok",
+      "line": "cgo0bwzn"
+    },
+    {
+      "id": "etb2zij6",
+      "corpus": "cantohok",
+      "line": "etb2zij6"
+    }
+  ]
 }

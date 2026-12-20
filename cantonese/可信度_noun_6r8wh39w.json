@@ -1,32 +1,30 @@
 {
   "id": "6r8wh39w",
   "partOfSpeech": "noun",
+  "meaning": "how believable or credible something is",
   "english": [
     {
       "id": "klxkmto5",
-      "word": "plausibility",
-      "meaning": "how believable or credible something is",
-      "exampleSentences": []
+      "word": "plausibility"
     },
     {
       "id": "9v7b7rxi",
-      "word": "credibility",
-      "meaning": "how believable or credible something is",
-      "exampleSentences": [
-        {
-          "id": "me4beaze",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40900857"
-        },
-        {
-          "id": "18wj4w3q",
-          "corpus": "cantohok",
-          "line": "18wj4w3q"
-        }
-      ]
+      "word": "credibility"
     }
   ],
   "traditional": "可信度",
   "jyutping": "ho2 seon3 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "me4beaze",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40900857"
+    },
+    {
+      "id": "18wj4w3q",
+      "corpus": "cantohok",
+      "line": "18wj4w3q"
+    }
+  ]
 }

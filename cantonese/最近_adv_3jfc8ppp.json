@@ -1,65 +1,61 @@
 {
   "id": "3jfc8ppp",
   "partOfSpeech": "adv",
+  "meaning": "in the recent past, these days",
   "english": [
     {
       "id": "nscr38lm",
-      "word": "recently",
-      "meaning": "in the recent past, these days",
-      "note": "goes before the verb or adjective: 我最近好忙 ngo5 zeoi3 gan6 hou2 mong4 \"I've been busy lately\". Handy for catching up with a friend: 你最近忙唔忙呀 nei5 zeoi3 gan6 mong4 m4 mong4 aa3 \"have you been busy lately?\". Also said [呢排 ni1 paai4](20mqh0e5)",
-      "exampleSentences": [
-        {
-          "id": "yje46p6e",
-          "corpus": "tatoeba",
-          "line": "385677"
-        },
-        {
-          "id": "eh8ikjak",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902763"
-        },
-        {
-          "id": "e1g8ei7c",
-          "corpus": "tatoeba",
-          "line": "669086"
-        },
-        {
-          "id": "vtv1npg8",
-          "corpus": "cantohok",
-          "line": "vtv1npg8"
-        }
-      ]
+      "word": "recently"
     },
     {
       "id": "a59cgu5g",
-      "word": "lately",
-      "meaning": "in the recent past, these days",
-      "note": "goes before the verb or adjective: 我最近好忙 ngo5 zeoi3 gan6 hou2 mong4 \"I've been busy lately\". Handy for catching up with a friend: 你最近忙唔忙呀 nei5 zeoi3 gan6 mong4 m4 mong4 aa3 \"have you been busy lately?\". Also said [呢排 ni1 paai4](20mqh0e5)",
-      "exampleSentences": [
-        {
-          "id": "pnsg6h6u",
-          "corpus": "cantohok",
-          "line": "pnsg6h6u"
-        },
-        {
-          "id": "v19lqawq",
-          "corpus": "cantohok",
-          "line": "gy7goosu"
-        },
-        {
-          "id": "buql7hbx",
-          "corpus": "cantohok",
-          "line": "jv61ej3y"
-        },
-        {
-          "id": "v0owmutp",
-          "corpus": "cantohok",
-          "line": "iy7oscyz"
-        }
-      ]
+      "word": "lately"
     }
   ],
   "traditional": "最近",
   "jyutping": "zeoi3 gan6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes before the verb or adjective: 我最近好忙 ngo5 zeoi3 gan6 hou2 mong4 \"I've been busy lately\". Handy for catching up with a friend: 你最近忙唔忙呀 nei5 zeoi3 gan6 mong4 m4 mong4 aa3 \"have you been busy lately?\". Also said [呢排 ni1 paai4](20mqh0e5)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "yje46p6e",
+      "corpus": "tatoeba",
+      "line": "385677"
+    },
+    {
+      "id": "eh8ikjak",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902763"
+    },
+    {
+      "id": "e1g8ei7c",
+      "corpus": "tatoeba",
+      "line": "669086"
+    },
+    {
+      "id": "vtv1npg8",
+      "corpus": "cantohok",
+      "line": "vtv1npg8"
+    },
+    {
+      "id": "pnsg6h6u",
+      "corpus": "cantohok",
+      "line": "pnsg6h6u"
+    },
+    {
+      "id": "v19lqawq",
+      "corpus": "cantohok",
+      "line": "gy7goosu"
+    },
+    {
+      "id": "buql7hbx",
+      "corpus": "cantohok",
+      "line": "jv61ej3y"
+    },
+    {
+      "id": "v0owmutp",
+      "corpus": "cantohok",
+      "line": "iy7oscyz"
+    }
+  ]
 }

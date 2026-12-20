@@ -1,51 +1,51 @@
 {
   "id": "cwo2angd",
   "partOfSpeech": "noun",
+  "meaning": "staff members, crew",
   "english": [
     {
       "id": "inz9zzgp",
-      "word": "staff",
-      "meaning": "staff members, crew",
-      "exampleSentences": [
-        {
-          "id": "aast94ep",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39937870"
-        },
-        {
-          "id": "f2rn4cg2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37077198"
-        },
-        {
-          "id": "4g1dxxb1",
-          "corpus": "cantohok",
-          "line": "4g1dxxb1"
-        },
-        {
-          "id": "d84xyzxl",
-          "corpus": "cantohok",
-          "line": "eff6bkjg"
-        },
-        {
-          "id": "g9p5juh3",
-          "corpus": "cantohok",
-          "line": "x8evfqkz"
-        },
-        {
-          "id": "qkrex6jk",
-          "corpus": "cantohok",
-          "line": "4vd9en54"
-        },
-        {
-          "id": "btrbpukt",
-          "corpus": "cantohok",
-          "line": "ewddvc1h"
-        }
-      ]
+      "word": "staff"
     }
   ],
   "traditional": "工作人員",
   "jyutping": "gung1 zok3 jan4 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "aast94ep",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39937870"
+    },
+    {
+      "id": "f2rn4cg2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37077198"
+    },
+    {
+      "id": "4g1dxxb1",
+      "corpus": "cantohok",
+      "line": "4g1dxxb1"
+    },
+    {
+      "id": "d84xyzxl",
+      "corpus": "cantohok",
+      "line": "eff6bkjg"
+    },
+    {
+      "id": "g9p5juh3",
+      "corpus": "cantohok",
+      "line": "x8evfqkz"
+    },
+    {
+      "id": "qkrex6jk",
+      "corpus": "cantohok",
+      "line": "4vd9en54"
+    },
+    {
+      "id": "btrbpukt",
+      "corpus": "cantohok",
+      "line": "ewddvc1h"
+    }
+  ]
 }

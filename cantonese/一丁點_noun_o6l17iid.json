@@ -1,33 +1,30 @@
 {
   "id": "o6l17iid",
   "partOfSpeech": "noun",
+  "meaning": "very small amount",
   "english": [
     {
       "id": "60cjv7bm",
-      "word": "tiny bit",
-      "meaning": "very small amount",
-      "exampleSentences": [
-        {
-          "id": "uvygmy6l",
-          "corpus": "cantohok",
-          "line": "uvygmy6l"
-        }
-      ]
+      "word": "tiny bit"
     },
     {
       "id": "byt4p8wr",
-      "word": "speck",
-      "meaning": "very small amount",
-      "exampleSentences": [
-        {
-          "id": "ablyy0qz",
-          "corpus": "cantohok",
-          "line": "ablyy0qz"
-        }
-      ]
+      "word": "speck"
     }
   ],
   "traditional": "一丁點",
   "jyutping": "jat1 ding1 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uvygmy6l",
+      "corpus": "cantohok",
+      "line": "uvygmy6l"
+    },
+    {
+      "id": "ablyy0qz",
+      "corpus": "cantohok",
+      "line": "ablyy0qz"
+    }
+  ]
 }

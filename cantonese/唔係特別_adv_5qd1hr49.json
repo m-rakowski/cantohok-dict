@@ -1,32 +1,32 @@
 {
   "id": "5qd1hr49",
   "partOfSpeech": "adv",
+  "meaning": "not very, not particularly",
   "english": [
     {
       "id": "mwlijctr",
-      "word": "not especially",
-      "meaning": "not very, not particularly",
-      "note": "goes before the word it softens, eg. before \"good\" or \"like\"",
-      "exampleSentences": [
-        {
-          "id": "j4tvf87m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40797600"
-        },
-        {
-          "id": "z6kfzw62",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896055"
-        },
-        {
-          "id": "4h25hzg8",
-          "corpus": "cantohok",
-          "line": "4h25hzg8"
-        }
-      ]
+      "word": "not especially"
     }
   ],
   "traditional": "唔係特別",
   "jyutping": "m4 hai6 dak6 bit6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the word it softens, eg. before \"good\" or \"like\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "j4tvf87m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40797600"
+    },
+    {
+      "id": "z6kfzw62",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896055"
+    },
+    {
+      "id": "4h25hzg8",
+      "corpus": "cantohok",
+      "line": "4h25hzg8"
+    }
+  ]
 }

@@ -1,63 +1,55 @@
 {
   "id": "yd00n8xp",
   "partOfSpeech": "verb",
+  "meaning": "to shake, tremble or vibrate",
   "english": [
     {
       "id": "t2p80clj",
-      "word": "vibrate",
-      "meaning": "to shake, tremble or vibrate",
-      "note": "for people, eg. shaking with cold ([凍到震 dung3 dou3 zan3](0mydsm73)), and for things: 間屋喺度震 gaan1 uk1 hai2 dou6 zan3 \"the house is shaking\". An earthquake is [地震 dei6 zan3](f1546rur)",
-      "exampleSentences": [
-        {
-          "id": "d3uebqwf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173429"
-        },
-        {
-          "id": "u7pkvm6o",
-          "corpus": "cantohok",
-          "line": "u7pkvm6o"
-        }
-      ]
+      "word": "vibrate"
     },
     {
       "id": "9dz7x3dm",
-      "word": "quiver",
-      "meaning": "to shake, tremble or vibrate",
-      "note": "for people, eg. shaking with cold ([凍到震 dung3 dou3 zan3](0mydsm73)), and for things: 間屋喺度震 gaan1 uk1 hai2 dou6 zan3 \"the house is shaking\". An earthquake is [地震 dei6 zan3](f1546rur)",
-      "exampleSentences": [
-        {
-          "id": "fhkdkqdp",
-          "corpus": "hambaanglaang",
-          "line": "00111p#0016"
-        },
-        {
-          "id": "pnei4q4r",
-          "corpus": "cantohok",
-          "line": "pnei4q4r"
-        }
-      ]
+      "word": "quiver"
     },
     {
       "id": "cv0fi4y0",
-      "word": "tremble",
-      "meaning": "to shake, tremble or vibrate",
-      "note": "for people, eg. shaking with cold ([凍到震 dung3 dou3 zan3](0mydsm73)), and for things: 間屋喺度震 gaan1 uk1 hai2 dou6 zan3 \"the house is shaking\". An earthquake is [地震 dei6 zan3](f1546rur)",
-      "exampleSentences": [
-        {
-          "id": "beei6cjm",
-          "corpus": "tatoeba",
-          "line": "1541974"
-        },
-        {
-          "id": "gjcdtzry",
-          "corpus": "tatoeba",
-          "line": "433682"
-        }
-      ]
+      "word": "tremble"
     }
   ],
   "traditional": "震",
   "jyutping": "zan3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for people, eg. shaking with cold ([凍到震 dung3 dou3 zan3](0mydsm73)), and for things: 間屋喺度震 gaan1 uk1 hai2 dou6 zan3 \"the house is shaking\". An earthquake is [地震 dei6 zan3](f1546rur)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "d3uebqwf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173429"
+    },
+    {
+      "id": "u7pkvm6o",
+      "corpus": "cantohok",
+      "line": "u7pkvm6o"
+    },
+    {
+      "id": "fhkdkqdp",
+      "corpus": "hambaanglaang",
+      "line": "00111p#0016"
+    },
+    {
+      "id": "pnei4q4r",
+      "corpus": "cantohok",
+      "line": "pnei4q4r"
+    },
+    {
+      "id": "beei6cjm",
+      "corpus": "tatoeba",
+      "line": "1541974"
+    },
+    {
+      "id": "gjcdtzry",
+      "corpus": "tatoeba",
+      "line": "433682"
+    }
+  ]
 }

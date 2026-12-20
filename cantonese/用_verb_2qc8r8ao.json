@@ -1,64 +1,61 @@
 {
   "id": "2qc8r8ao",
   "partOfSpeech": "verb",
+  "meaning": "to make use of",
   "english": [
     {
       "id": "h9mkt40m",
-      "word": "use",
-      "meaning": "to make use of",
-      "note": "also how to say \"with\" a tool, placed before the main verb: 用筷子食飯 jung6 faai3 zi2 sik6 faan6 \"eat with chopsticks\". 識唔識用？ sik1 m4 sik1 jung6 \"do you know how to use it?\"",
-      "exampleSentences": [
-        {
-          "id": "exwypfbp",
-          "corpus": "tatoeba",
-          "line": "403353"
-        },
-        {
-          "id": "9anljs77",
-          "corpus": "tatoeba",
-          "line": "616222"
-        },
-        {
-          "id": "xn56zt1m",
-          "corpus": "tatoeba",
-          "line": "7032065"
-        },
-        {
-          "id": "wd9cy3ji",
-          "corpus": "tatoeba",
-          "line": "7832934"
-        },
-        {
-          "id": "ab9j67cf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31944974"
-        },
-        {
-          "id": "pymhbbmj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896024"
-        },
-        {
-          "id": "z38a0rz1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39132912"
-        },
-        {
-          "id": "gks452e1",
-          "corpus": "cantohok",
-          "line": "gks452e1"
-        }
-      ]
+      "word": "use"
     },
     {
       "id": "p8zneew5",
-      "word": "utilize",
-      "meaning": "to make use of",
-      "note": "also how to say \"with\" a tool, placed before the main verb: 用筷子食飯 jung6 faai3 zi2 sik6 faan6 \"eat with chopsticks\". 識唔識用？ sik1 m4 sik1 jung6 \"do you know how to use it?\"",
-      "exampleSentences": []
+      "word": "utilize"
     }
   ],
   "traditional": "用",
   "jyutping": "jung6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "also how to say \"with\" a tool, placed before the main verb: 用筷子食飯 jung6 faai3 zi2 sik6 faan6 \"eat with chopsticks\". 識唔識用？ sik1 m4 sik1 jung6 \"do you know how to use it?\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "exwypfbp",
+      "corpus": "tatoeba",
+      "line": "403353"
+    },
+    {
+      "id": "9anljs77",
+      "corpus": "tatoeba",
+      "line": "616222"
+    },
+    {
+      "id": "xn56zt1m",
+      "corpus": "tatoeba",
+      "line": "7032065"
+    },
+    {
+      "id": "wd9cy3ji",
+      "corpus": "tatoeba",
+      "line": "7832934"
+    },
+    {
+      "id": "ab9j67cf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31944974"
+    },
+    {
+      "id": "pymhbbmj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896024"
+    },
+    {
+      "id": "z38a0rz1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39132912"
+    },
+    {
+      "id": "gks452e1",
+      "corpus": "cantohok",
+      "line": "gks452e1"
+    }
+  ]
 }

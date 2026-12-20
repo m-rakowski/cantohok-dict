@@ -1,33 +1,30 @@
 {
   "id": "ouc6ou3i",
   "partOfSpeech": "noun",
+  "meaning": "tropical rainforest",
   "english": [
     {
       "id": "hzd39zs1",
-      "word": "jungle",
-      "meaning": "tropical rainforest",
-      "exampleSentences": [
-        {
-          "id": "veftu4os",
-          "corpus": "cantohok",
-          "line": "veftu4os"
-        }
-      ]
+      "word": "jungle"
     },
     {
       "id": "28zn8rt7",
-      "word": "rainforest",
-      "meaning": "tropical rainforest",
-      "exampleSentences": [
-        {
-          "id": "5nmcf9gr",
-          "corpus": "cantohok",
-          "line": "5nmcf9gr"
-        }
-      ]
+      "word": "rainforest"
     }
   ],
   "traditional": "熱帶雨林",
   "jyutping": "jit6 daai3 jyu5 lam4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "veftu4os",
+      "corpus": "cantohok",
+      "line": "veftu4os"
+    },
+    {
+      "id": "5nmcf9gr",
+      "corpus": "cantohok",
+      "line": "5nmcf9gr"
+    }
+  ]
 }

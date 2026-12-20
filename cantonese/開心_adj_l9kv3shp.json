@@ -1,84 +1,75 @@
 {
   "id": "l9kv3shp",
   "partOfSpeech": "adj",
+  "meaning": "feeling joy/contentment",
   "english": [
     {
       "id": "ynkzehny",
-      "word": "happy",
-      "meaning": "feeling joy/contentment",
-      "note": "everyday word for feeling happy or enjoying oneself. No equivalent of “to be” is needed: 我好開心 (ngo5 hou2 hoi1 sam1) See also: [高興 (gou1 hing3)](thkrnmij) - happy, pleased; less colloquial than 開心.",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "uyr7qyo1",
-          "corpus": "tatoeba",
-          "line": "7987811"
-        },
-        {
-          "id": "p78ehv97",
-          "corpus": "tatoeba",
-          "line": "454806"
-        },
-        {
-          "id": "zymnedqw",
-          "corpus": "tatoeba",
-          "line": "421844"
-        },
-        {
-          "id": "81nicryu",
-          "corpus": "tatoeba",
-          "line": "400070"
-        },
-        {
-          "id": "dt67aedd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39309957"
-        },
-        {
-          "id": "nat7oclg",
-          "corpus": "hambaanglaang",
-          "line": "00146p#0010"
-        },
-        {
-          "id": "mkbiqx61",
-          "corpus": "cantohok",
-          "line": "mkbiqx61"
-        },
-        {
-          "id": "l8ykw8ix",
-          "corpus": "hambaanglaang",
-          "line": "00111p#0027"
-        },
-        {
-          "id": "4r55ys94",
-          "corpus": "hambaanglaang",
-          "line": "00281p#0044"
-        }
-      ]
+      "word": "happy"
     },
     {
       "id": "wk9n8iex",
-      "word": "glad",
-      "meaning": "feeling joy/contentment",
-      "note": "everyday word for feeling happy or enjoying oneself. No equivalent of “to be” is needed: 我好開心 (ngo5 hou2 hoi1 sam1) See also: [高興 (gou1 hing3)](thkrnmij) - happy, pleased; less colloquial than 開心.",
-      "exampleSentences": []
+      "word": "glad"
     },
     {
       "id": "tmbgkmoh",
-      "word": "pleased",
-      "meaning": "feeling joy/contentment",
-      "note": "everyday word for feeling happy or enjoying oneself. No equivalent of “to be” is needed: 我好開心 (ngo5 hou2 hoi1 sam1) See also: [高興 (gou1 hing3)](thkrnmij) - happy, pleased; less colloquial than 開心.",
-      "exampleSentences": []
+      "word": "pleased"
     },
     {
       "id": "13v3pg8g",
-      "word": "cheerful",
-      "meaning": "feeling joy/contentment",
-      "note": "everyday word for feeling happy or enjoying oneself. No equivalent of “to be” is needed: 我好開心 (ngo5 hou2 hoi1 sam1) See also: [高興 (gou1 hing3)](thkrnmij) - happy, pleased; less colloquial than 開心.",
-      "exampleSentences": []
+      "word": "cheerful"
     }
   ],
   "traditional": "開心",
   "jyutping": "hoi1 sam1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "everyday word for feeling happy or enjoying oneself. No equivalent of “to be” is needed: 我好開心 (ngo5 hou2 hoi1 sam1) See also: [高興 (gou1 hing3)](thkrnmij) - happy, pleased; less colloquial than 開心.",
+  "cantonesePartOfSpeech": "adjective",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "uyr7qyo1",
+      "corpus": "tatoeba",
+      "line": "7987811"
+    },
+    {
+      "id": "p78ehv97",
+      "corpus": "tatoeba",
+      "line": "454806"
+    },
+    {
+      "id": "zymnedqw",
+      "corpus": "tatoeba",
+      "line": "421844"
+    },
+    {
+      "id": "81nicryu",
+      "corpus": "tatoeba",
+      "line": "400070"
+    },
+    {
+      "id": "dt67aedd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39309957"
+    },
+    {
+      "id": "nat7oclg",
+      "corpus": "hambaanglaang",
+      "line": "00146p#0010"
+    },
+    {
+      "id": "mkbiqx61",
+      "corpus": "cantohok",
+      "line": "mkbiqx61"
+    },
+    {
+      "id": "l8ykw8ix",
+      "corpus": "hambaanglaang",
+      "line": "00111p#0027"
+    },
+    {
+      "id": "4r55ys94",
+      "corpus": "hambaanglaang",
+      "line": "00281p#0044"
+    }
+  ]
 }

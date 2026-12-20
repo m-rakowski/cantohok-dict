@@ -1,42 +1,42 @@
 {
   "id": "lqnk0if3",
   "partOfSpeech": "adv",
+  "meaning": "obviously, clear at a glance",
   "english": [
     {
       "id": "hckkpso0",
-      "word": "obviously",
-      "meaning": "obviously, clear at a glance",
-      "note": "literally \"one look and you know\": for things you can tell just by looking",
-      "exampleSentences": [
-        {
-          "id": "bguhod12",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907486"
-        },
-        {
-          "id": "zlzlw1ub",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40901810"
-        },
-        {
-          "id": "zjicqih9",
-          "corpus": "cantohok",
-          "line": "zjicqih9"
-        },
-        {
-          "id": "guqhposu",
-          "corpus": "cantohok",
-          "line": "v6vtyu8k"
-        },
-        {
-          "id": "63urcjle",
-          "corpus": "cantohok",
-          "line": "3s8jojyr"
-        }
-      ]
+      "word": "obviously"
     }
   ],
   "traditional": "一睇就知",
   "jyutping": "jat1 tai2 zau6 zi1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "literally \"one look and you know\": for things you can tell just by looking",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "bguhod12",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907486"
+    },
+    {
+      "id": "zlzlw1ub",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40901810"
+    },
+    {
+      "id": "zjicqih9",
+      "corpus": "cantohok",
+      "line": "zjicqih9"
+    },
+    {
+      "id": "guqhposu",
+      "corpus": "cantohok",
+      "line": "v6vtyu8k"
+    },
+    {
+      "id": "63urcjle",
+      "corpus": "cantohok",
+      "line": "3s8jojyr"
+    }
+  ]
 }

@@ -1,48 +1,45 @@
 {
   "id": "9p9wwy2q",
   "partOfSpeech": "noun",
+  "meaning": "campsite, a place where people camp",
   "english": [
     {
       "id": "y2e2ci55",
-      "word": "campsite",
-      "meaning": "campsite, a place where people camp",
-      "exampleSentences": [
-        {
-          "id": "rt2g9nrv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888745"
-        },
-        {
-          "id": "qmi9x23k",
-          "corpus": "cantohok",
-          "line": "qmi9x23k"
-        },
-        {
-          "id": "7lsxp4xw",
-          "corpus": "cantohok",
-          "line": "8xzhgf73"
-        },
-        {
-          "id": "qvxxxypz",
-          "corpus": "cantohok",
-          "line": "od8iljf9"
-        }
-      ]
+      "word": "campsite"
     },
     {
       "id": "5tkt9jks",
-      "word": "camp",
-      "meaning": "campsite, a place where people camp",
-      "exampleSentences": [
-        {
-          "id": "zfpglim3",
-          "corpus": "cantohok",
-          "line": "zfpglim3"
-        }
-      ]
+      "word": "camp"
     }
   ],
   "traditional": "營地",
   "jyutping": "jing4 dei6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "rt2g9nrv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888745"
+    },
+    {
+      "id": "qmi9x23k",
+      "corpus": "cantohok",
+      "line": "qmi9x23k"
+    },
+    {
+      "id": "7lsxp4xw",
+      "corpus": "cantohok",
+      "line": "8xzhgf73"
+    },
+    {
+      "id": "qvxxxypz",
+      "corpus": "cantohok",
+      "line": "od8iljf9"
+    },
+    {
+      "id": "zfpglim3",
+      "corpus": "cantohok",
+      "line": "zfpglim3"
+    }
+  ]
 }

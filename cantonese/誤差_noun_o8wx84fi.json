@@ -1,26 +1,26 @@
 {
   "id": "o8wx84fi",
   "partOfSpeech": "noun",
+  "meaning": "measurement error, the gap from the true value",
   "english": [
     {
       "id": "t54vimyb",
-      "word": "measurement error",
-      "meaning": "measurement error, the gap from the true value",
-      "exampleSentences": [
-        {
-          "id": "vqjqgkiz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011106"
-        },
-        {
-          "id": "c8444oat",
-          "corpus": "cantohok",
-          "line": "c8444oat"
-        }
-      ]
+      "word": "measurement error"
     }
   ],
   "traditional": "誤差",
   "jyutping": "ng6 caa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vqjqgkiz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011106"
+    },
+    {
+      "id": "c8444oat",
+      "corpus": "cantohok",
+      "line": "c8444oat"
+    }
+  ]
 }

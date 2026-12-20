@@ -1,26 +1,26 @@
 {
   "id": "b7edsn8u",
   "partOfSpeech": "adj",
+  "meaning": "initial, at an early stage",
   "english": [
     {
       "id": "nke9bw3i",
-      "word": "preliminary",
-      "meaning": "initial, at an early stage",
-      "exampleSentences": [
-        {
-          "id": "sqycyyy6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39311188"
-        },
-        {
-          "id": "e6ghogva",
-          "corpus": "cantohok",
-          "line": "e6ghogva"
-        }
-      ]
+      "word": "preliminary"
     }
   ],
   "traditional": "初步",
   "jyutping": "co1 bou6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "sqycyyy6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39311188"
+    },
+    {
+      "id": "e6ghogva",
+      "corpus": "cantohok",
+      "line": "e6ghogva"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "2szdbkwx",
   "partOfSpeech": "adj",
+  "meaning": "feeling emotionally insecure",
   "english": [
     {
       "id": "84evgk2i",
-      "word": "insecure",
-      "meaning": "feeling emotionally insecure",
-      "note": "for how a person feels, not for an unsafe place or computer system",
-      "exampleSentences": [
-        {
-          "id": "5vbnao5b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40950061"
-        },
-        {
-          "id": "clfkd5la",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38893235"
-        },
-        {
-          "id": "gj89pedj",
-          "corpus": "cantohok",
-          "line": "gj89pedj"
-        }
-      ]
+      "word": "insecure"
     }
   ],
   "traditional": "冇安全感",
   "jyutping": "mou5 on1 cyun4 gam2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for how a person feels, not for an unsafe place or computer system",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "5vbnao5b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40950061"
+    },
+    {
+      "id": "clfkd5la",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38893235"
+    },
+    {
+      "id": "gj89pedj",
+      "corpus": "cantohok",
+      "line": "gj89pedj"
+    }
+  ]
 }

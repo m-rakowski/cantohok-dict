@@ -1,33 +1,30 @@
 {
   "id": "o3g9h96p",
   "partOfSpeech": "noun",
+  "meaning": "shared feature, something in common",
   "english": [
     {
       "id": "ajowd8c9",
-      "word": "similarity",
-      "meaning": "shared feature, something in common",
-      "exampleSentences": [
-        {
-          "id": "ze2bitbq",
-          "corpus": "cantohok",
-          "line": "ze2bitbq"
-        }
-      ]
+      "word": "similarity"
     },
     {
       "id": "bssyf0b8",
-      "word": "common ground",
-      "meaning": "shared feature, something in common",
-      "exampleSentences": [
-        {
-          "id": "cpd3sobg",
-          "corpus": "cantohok",
-          "line": "cpd3sobg"
-        }
-      ]
+      "word": "common ground"
     }
   ],
   "traditional": "共同點",
   "jyutping": "gung6 tung4 dim2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ze2bitbq",
+      "corpus": "cantohok",
+      "line": "ze2bitbq"
+    },
+    {
+      "id": "cpd3sobg",
+      "corpus": "cantohok",
+      "line": "cpd3sobg"
+    }
+  ]
 }

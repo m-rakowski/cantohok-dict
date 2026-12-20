@@ -1,36 +1,32 @@
 {
   "id": "3e59emxa",
   "partOfSpeech": "noun",
+  "meaning": "go-between or channel for passing something on",
   "english": [
     {
       "id": "tgklm5di",
-      "word": "conduit",
-      "meaning": "go-between or channel for passing something on",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "fzvi1lsk",
-          "corpus": "cantohok",
-          "line": "fzvi1lsk"
-        }
-      ]
+      "word": "conduit"
     },
     {
       "id": "oipzhzbh",
-      "word": "medium",
-      "meaning": "go-between or channel for passing something on",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "m6l4xw4b",
-          "corpus": "cantohok",
-          "line": "m6l4xw4b"
-        }
-      ]
+      "word": "medium"
     }
   ],
   "traditional": "媒介",
   "jyutping": "mui4 gaai3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fzvi1lsk",
+      "corpus": "cantohok",
+      "line": "fzvi1lsk"
+    },
+    {
+      "id": "m6l4xw4b",
+      "corpus": "cantohok",
+      "line": "m6l4xw4b"
+    }
+  ]
 }

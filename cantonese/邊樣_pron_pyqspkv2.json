@@ -1,37 +1,37 @@
 {
   "id": "pyqspkv2",
   "partOfSpeech": "pron",
+  "meaning": "which one, which thing among choices",
   "english": [
     {
       "id": "sktzel3i",
-      "word": "which one",
-      "meaning": "which one, which thing among choices",
-      "note": "for choosing between things, eg. dishes on a menu, goods in a shop: 你要邊樣 nei5 jiu3 bin1 joeng6 \"which one do you want?\"",
-      "exampleSentences": [
-        {
-          "id": "rmoyka9i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949960"
-        },
-        {
-          "id": "ditdibe0",
-          "corpus": "hkcancor",
-          "line": "a4b7fc2e80677f31"
-        },
-        {
-          "id": "eoea6g0l",
-          "corpus": "tatoeba",
-          "line": "6487582"
-        },
-        {
-          "id": "l61l8aq4",
-          "corpus": "cantohok",
-          "line": "5ubb09n9"
-        }
-      ]
+      "word": "which one"
     }
   ],
   "traditional": "邊樣",
   "jyutping": "bin1 joeng6",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "for choosing between things, eg. dishes on a menu, goods in a shop: 你要邊樣 nei5 jiu3 bin1 joeng6 \"which one do you want?\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "rmoyka9i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949960"
+    },
+    {
+      "id": "ditdibe0",
+      "corpus": "hkcancor",
+      "line": "a4b7fc2e80677f31"
+    },
+    {
+      "id": "eoea6g0l",
+      "corpus": "tatoeba",
+      "line": "6487582"
+    },
+    {
+      "id": "l61l8aq4",
+      "corpus": "cantohok",
+      "line": "5ubb09n9"
+    }
+  ]
 }

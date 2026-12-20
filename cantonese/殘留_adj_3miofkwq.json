@@ -1,26 +1,26 @@
 {
   "id": "3miofkwq",
   "partOfSpeech": "adj",
+  "meaning": "left over, still remaining",
   "english": [
     {
       "id": "xn3k0e0z",
-      "word": "residual",
-      "meaning": "left over, still remaining",
-      "exampleSentences": [
-        {
-          "id": "w0yvvj7d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33263225"
-        },
-        {
-          "id": "fz27ylnr",
-          "corpus": "cantohok",
-          "line": "fz27ylnr"
-        }
-      ]
+      "word": "residual"
     }
   ],
   "traditional": "殘留",
   "jyutping": "caan4 lau4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w0yvvj7d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33263225"
+    },
+    {
+      "id": "fz27ylnr",
+      "corpus": "cantohok",
+      "line": "fz27ylnr"
+    }
+  ]
 }

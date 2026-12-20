@@ -1,80 +1,76 @@
 {
   "id": "7m1zdbl9",
   "partOfSpeech": "verb",
+  "meaning": "to shut; to bolt",
   "english": [
     {
       "id": "13get715",
-      "word": "close",
-      "meaning": "to shut; to bolt",
-      "note": "for doors and windows: 唔該閂門 m4 goi1 saan1 mun4 \"please close the door\". Also for shops and restaurants closing: 幾點閂門 gei2 dim2 saan1 mun4 \"what time do you close?\". Opposite: 開 hoi1",
-      "exampleSentences": [
-        {
-          "id": "vvj2dlx8",
-          "corpus": "tatoeba",
-          "line": "1085538"
-        },
-        {
-          "id": "h8h2dp4e",
-          "corpus": "tatoeba",
-          "line": "4826899"
-        },
-        {
-          "id": "bbj5yxeh",
-          "corpus": "tatoeba",
-          "line": "5360915"
-        },
-        {
-          "id": "4f1gxd7y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35565665"
-        },
-        {
-          "id": "nfk9f5of",
-          "corpus": "tatoeba",
-          "line": "410738"
-        },
-        {
-          "id": "4sqemyuw",
-          "corpus": "tatoeba",
-          "line": "851662"
-        },
-        {
-          "id": "7ri30w11",
-          "corpus": "cantohok",
-          "line": "7ri30w11"
-        },
-        {
-          "id": "0zexq69b",
-          "corpus": "tatoeba",
-          "line": "7986194"
-        },
-        {
-          "id": "ras3cvo1",
-          "corpus": "tatoeba",
-          "line": "1531669"
-        },
-        {
-          "id": "upgt7gvb",
-          "corpus": "wiktionary",
-          "line": "03e39f585cff"
-        }
-      ]
+      "word": "close"
     },
     {
       "id": "puekl7yq",
-      "word": "bolt",
-      "meaning": "to shut; to bolt",
-      "note": "for doors and windows: 唔該閂門 m4 goi1 saan1 mun4 \"please close the door\". Also for shops and restaurants closing: 幾點閂門 gei2 dim2 saan1 mun4 \"what time do you close?\". Opposite: 開 hoi1",
-      "exampleSentences": [
-        {
-          "id": "yzes2wbx",
-          "corpus": "cantohok",
-          "line": "0uwq283m"
-        }
-      ]
+      "word": "bolt"
     }
   ],
   "traditional": "閂",
   "jyutping": "saan1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for doors and windows: 唔該閂門 m4 goi1 saan1 mun4 \"please close the door\". Also for shops and restaurants closing: 幾點閂門 gei2 dim2 saan1 mun4 \"what time do you close?\". Opposite: 開 hoi1",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "vvj2dlx8",
+      "corpus": "tatoeba",
+      "line": "1085538"
+    },
+    {
+      "id": "h8h2dp4e",
+      "corpus": "tatoeba",
+      "line": "4826899"
+    },
+    {
+      "id": "bbj5yxeh",
+      "corpus": "tatoeba",
+      "line": "5360915"
+    },
+    {
+      "id": "4f1gxd7y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35565665"
+    },
+    {
+      "id": "nfk9f5of",
+      "corpus": "tatoeba",
+      "line": "410738"
+    },
+    {
+      "id": "4sqemyuw",
+      "corpus": "tatoeba",
+      "line": "851662"
+    },
+    {
+      "id": "7ri30w11",
+      "corpus": "cantohok",
+      "line": "7ri30w11"
+    },
+    {
+      "id": "0zexq69b",
+      "corpus": "tatoeba",
+      "line": "7986194"
+    },
+    {
+      "id": "ras3cvo1",
+      "corpus": "tatoeba",
+      "line": "1531669"
+    },
+    {
+      "id": "upgt7gvb",
+      "corpus": "wiktionary",
+      "line": "03e39f585cff"
+    },
+    {
+      "id": "yzes2wbx",
+      "corpus": "cantohok",
+      "line": "0uwq283m"
+    }
+  ]
 }

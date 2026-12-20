@@ -1,42 +1,42 @@
 {
   "id": "epzb2h9a",
   "partOfSpeech": "noun",
+  "meaning": "percent",
   "english": [
     {
       "id": "x5mb19xp",
-      "word": "percent",
-      "meaning": "percent",
-      "note": "Careful: goes before the number, the reverse of English",
-      "exampleSentences": [
-        {
-          "id": "20tprhux",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31948668"
-        },
-        {
-          "id": "2j9agc9x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924388"
-        },
-        {
-          "id": "uujp5meu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807427"
-        },
-        {
-          "id": "vcrn44pd",
-          "corpus": "cantohok",
-          "line": "vcrn44pd"
-        },
-        {
-          "id": "uojs4vmc",
-          "corpus": "cantohok",
-          "line": "rimdojx1"
-        }
-      ]
+      "word": "percent"
     }
   ],
   "traditional": "百分之",
   "jyutping": "baak3 fan6 zi1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "Careful: goes before the number, the reverse of English",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "20tprhux",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31948668"
+    },
+    {
+      "id": "2j9agc9x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924388"
+    },
+    {
+      "id": "uujp5meu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807427"
+    },
+    {
+      "id": "vcrn44pd",
+      "corpus": "cantohok",
+      "line": "vcrn44pd"
+    },
+    {
+      "id": "uojs4vmc",
+      "corpus": "cantohok",
+      "line": "rimdojx1"
+    }
+  ]
 }

@@ -1,37 +1,37 @@
 {
   "id": "qpu7r2y8",
   "partOfSpeech": "noun",
+  "meaning": "personal information about someone",
   "english": [
     {
       "id": "2u19jpit",
-      "word": "profile",
-      "meaning": "personal information about someone",
-      "note": "also for \"personal details\", eg. on a form or when signing up online",
-      "exampleSentences": [
-        {
-          "id": "v7jylmfk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39173135"
-        },
-        {
-          "id": "uwtf17t1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38897365"
-        },
-        {
-          "id": "j9l82yua",
-          "corpus": "cantohok",
-          "line": "j9l82yua"
-        },
-        {
-          "id": "n5g4f63t",
-          "corpus": "cantohok",
-          "line": "shyqyv59"
-        }
-      ]
+      "word": "profile"
     }
   ],
   "traditional": "個人資料",
   "jyutping": "go3 jan4 zi1 liu2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also for \"personal details\", eg. on a form or when signing up online",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v7jylmfk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39173135"
+    },
+    {
+      "id": "uwtf17t1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38897365"
+    },
+    {
+      "id": "j9l82yua",
+      "corpus": "cantohok",
+      "line": "j9l82yua"
+    },
+    {
+      "id": "n5g4f63t",
+      "corpus": "cantohok",
+      "line": "shyqyv59"
+    }
+  ]
 }

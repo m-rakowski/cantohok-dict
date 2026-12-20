@@ -1,47 +1,47 @@
 {
   "id": "q9pi3s23",
   "partOfSpeech": "adv",
+  "meaning": "speaking for myself, in my own opinion",
   "english": [
     {
       "id": "z40zqiq9",
-      "word": "personally",
-      "meaning": "speaking for myself, in my own opinion",
-      "note": "goes before [覺得 gok3 dak1](vomtrmqa) \"think, feel\" when giving your opinion. It already includes 我 ngo5, so don't add another one.",
-      "exampleSentences": [
-        {
-          "id": "u3bp1ybi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300386"
-        },
-        {
-          "id": "laka550f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39937869"
-        },
-        {
-          "id": "iu229fqf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604770"
-        },
-        {
-          "id": "sv4e1fw7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955515"
-        },
-        {
-          "id": "deee5zii",
-          "corpus": "cantohok",
-          "line": "deee5zii"
-        },
-        {
-          "id": "6qn9554b",
-          "corpus": "cantohok",
-          "line": "9x3paz8z"
-        }
-      ]
+      "word": "personally"
     }
   ],
   "traditional": "我個人",
   "jyutping": "ngo5 go3 jan4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before [覺得 gok3 dak1](vomtrmqa) \"think, feel\" when giving your opinion. It already includes 我 ngo5, so don't add another one.",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "u3bp1ybi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300386"
+    },
+    {
+      "id": "laka550f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39937869"
+    },
+    {
+      "id": "iu229fqf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604770"
+    },
+    {
+      "id": "sv4e1fw7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955515"
+    },
+    {
+      "id": "deee5zii",
+      "corpus": "cantohok",
+      "line": "deee5zii"
+    },
+    {
+      "id": "6qn9554b",
+      "corpus": "cantohok",
+      "line": "9x3paz8z"
+    }
+  ]
 }

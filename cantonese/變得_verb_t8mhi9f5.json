@@ -1,32 +1,32 @@
 {
   "id": "t8mhi9f5",
   "partOfSpeech": "verb",
+  "meaning": "to become (a certain way)",
   "english": [
     {
       "id": "oj29akin",
-      "word": "become",
-      "meaning": "to become (a certain way)",
-      "note": "followed by a description of the new state. For turning into something, see: 變成 bin3 sing4",
-      "exampleSentences": [
-        {
-          "id": "34890231",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011550"
-        },
-        {
-          "id": "jef1xa9u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37121122"
-        },
-        {
-          "id": "n2xu27uv",
-          "corpus": "cantohok",
-          "line": "n2xu27uv"
-        }
-      ]
+      "word": "become"
     }
   ],
   "traditional": "變得",
   "jyutping": "bin3 dak1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "followed by a description of the new state. For turning into something, see: 變成 bin3 sing4",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "34890231",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011550"
+    },
+    {
+      "id": "jef1xa9u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37121122"
+    },
+    {
+      "id": "n2xu27uv",
+      "corpus": "cantohok",
+      "line": "n2xu27uv"
+    }
+  ]
 }

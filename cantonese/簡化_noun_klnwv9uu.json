@@ -1,38 +1,38 @@
 {
   "id": "klnwv9uu",
   "partOfSpeech": "noun",
+  "meaning": "the act of making something simpler",
   "english": [
     {
       "id": "xdy2s0cb",
-      "word": "simplification",
-      "meaning": "the act of making something simpler",
-      "register": "written",
-      "note": "formal, mostly written. A simplified version is [簡化版 gaan2 faa3 baan2](5eeolhid)",
-      "exampleSentences": [
-        {
-          "id": "yxokbxip",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32867762"
-        },
-        {
-          "id": "idzhhxva",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39559735"
-        },
-        {
-          "id": "4cm24ptl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881263"
-        },
-        {
-          "id": "znrn5haq",
-          "corpus": "cantohok",
-          "line": "znrn5haq"
-        }
-      ]
+      "word": "simplification"
     }
   ],
   "traditional": "簡化",
   "jyutping": "gaan2 faa3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, mostly written. A simplified version is [簡化版 gaan2 faa3 baan2](5eeolhid)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yxokbxip",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32867762"
+    },
+    {
+      "id": "idzhhxva",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39559735"
+    },
+    {
+      "id": "4cm24ptl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881263"
+    },
+    {
+      "id": "znrn5haq",
+      "corpus": "cantohok",
+      "line": "znrn5haq"
+    }
+  ]
 }

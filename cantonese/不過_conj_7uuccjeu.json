@@ -1,74 +1,71 @@
 {
   "id": "7uuccjeu",
   "partOfSpeech": "conj",
+  "meaning": "but, however",
   "english": [
     {
       "id": "ga2jw8ta",
-      "word": "but",
-      "meaning": "but, however",
-      "note": "starts the second half of a sentence, handy for agreeing and then adding a catch: 好呀，不過… hou2 aa3, bat1 gwo3 \"sure, but…\". Close to 但係 daan6 hai6",
-      "exampleSentences": [
-        {
-          "id": "ah0n0wda",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40817296"
-        },
-        {
-          "id": "a1qtmtoj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145226"
-        },
-        {
-          "id": "1vk4d54k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38917644"
-        },
-        {
-          "id": "30yjtit4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39200860"
-        },
-        {
-          "id": "f1rpotcn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902852"
-        },
-        {
-          "id": "zxavmx5g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890736"
-        },
-        {
-          "id": "04hqcyqy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38912883"
-        },
-        {
-          "id": "7nrvl16u",
-          "corpus": "cantohok",
-          "line": "7nrvl16u"
-        },
-        {
-          "id": "w15u7kq0",
-          "corpus": "tatoeba",
-          "line": "2057486"
-        },
-        {
-          "id": "pv7vb9kn",
-          "corpus": "tatoeba",
-          "line": "868352"
-        }
-      ]
+      "word": "but"
     },
     {
       "id": "ibqwpyuz",
-      "word": "yet",
-      "meaning": "but, however",
-      "note": "starts the second half of a sentence, handy for agreeing and then adding a catch: 好呀，不過… hou2 aa3, bat1 gwo3 \"sure, but…\". Close to 但係 daan6 hai6",
-      "exampleSentences": []
+      "word": "yet"
     }
   ],
   "traditional": "不過",
   "jyutping": "bat1 gwo3",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "starts the second half of a sentence, handy for agreeing and then adding a catch: 好呀，不過… hou2 aa3, bat1 gwo3 \"sure, but…\". Close to 但係 daan6 hai6",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "ah0n0wda",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40817296"
+    },
+    {
+      "id": "a1qtmtoj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145226"
+    },
+    {
+      "id": "1vk4d54k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38917644"
+    },
+    {
+      "id": "30yjtit4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39200860"
+    },
+    {
+      "id": "f1rpotcn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902852"
+    },
+    {
+      "id": "zxavmx5g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890736"
+    },
+    {
+      "id": "04hqcyqy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38912883"
+    },
+    {
+      "id": "7nrvl16u",
+      "corpus": "cantohok",
+      "line": "7nrvl16u"
+    },
+    {
+      "id": "w15u7kq0",
+      "corpus": "tatoeba",
+      "line": "2057486"
+    },
+    {
+      "id": "pv7vb9kn",
+      "corpus": "tatoeba",
+      "line": "868352"
+    }
+  ]
 }

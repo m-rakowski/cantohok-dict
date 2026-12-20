@@ -1,35 +1,31 @@
 {
   "id": "fj6mri8b",
   "partOfSpeech": "adv",
+  "meaning": "gently, with a light touch",
   "english": [
     {
       "id": "x0gpjgwc",
-      "word": "gently",
-      "meaning": "gently, with a light touch",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "ezhty3jp",
-          "corpus": "cantohok",
-          "line": "ezhty3jp"
-        }
-      ]
+      "word": "gently"
     },
     {
       "id": "06wjtytw",
-      "word": "lightly",
-      "meaning": "gently, with a light touch",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "npio9yy7",
-          "corpus": "cantohok",
-          "line": "npio9yy7"
-        }
-      ]
+      "word": "lightly"
     }
   ],
   "traditional": "輕輕咁",
   "jyutping": "heng6 heng1 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ezhty3jp",
+      "corpus": "cantohok",
+      "line": "ezhty3jp"
+    },
+    {
+      "id": "npio9yy7",
+      "corpus": "cantohok",
+      "line": "npio9yy7"
+    }
+  ]
 }

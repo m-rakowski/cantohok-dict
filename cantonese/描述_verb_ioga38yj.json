@@ -1,33 +1,30 @@
 {
   "id": "ioga38yj",
   "partOfSpeech": "verb",
+  "meaning": "describe or portray, mainly in words",
   "english": [
     {
       "id": "97n9pmi6",
-      "word": "depict",
-      "meaning": "describe or portray, mainly in words",
-      "exampleSentences": [
-        {
-          "id": "p86tmqhn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31220486"
-        }
-      ]
+      "word": "depict"
     },
     {
       "id": "89237n2l",
-      "word": "portray",
-      "meaning": "describe or portray, mainly in words",
-      "exampleSentences": [
-        {
-          "id": "8l16zz6e",
-          "corpus": "cantohok",
-          "line": "5fvh82z3"
-        }
-      ]
+      "word": "portray"
     }
   ],
   "traditional": "描述",
   "jyutping": "miu4 seot6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "p86tmqhn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31220486"
+    },
+    {
+      "id": "8l16zz6e",
+      "corpus": "cantohok",
+      "line": "5fvh82z3"
+    }
+  ]
 }

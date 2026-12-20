@@ -1,37 +1,35 @@
 {
   "id": "e7e8yukg",
   "partOfSpeech": "noun",
+  "meaning": "doubt about something; suspicion of someone",
   "english": [
     {
       "id": "fxw0fdwp",
-      "word": "doubt",
-      "meaning": "doubt about something; suspicion of someone",
-      "exampleSentences": [
-        {
-          "id": "ylgzic65",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067224"
-        },
-        {
-          "id": "xd5dmehr",
-          "corpus": "cantohok",
-          "line": "xd5dmehr"
-        },
-        {
-          "id": "oej4cbod",
-          "corpus": "cantohok",
-          "line": "r0r1wg4b"
-        }
-      ]
+      "word": "doubt"
     },
     {
       "id": "bqxoihcj",
-      "word": "suspicion",
-      "meaning": "doubt about something; suspicion of someone",
-      "exampleSentences": []
+      "word": "suspicion"
     }
   ],
   "traditional": "懷疑",
   "jyutping": "waai4 ji4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ylgzic65",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067224"
+    },
+    {
+      "id": "xd5dmehr",
+      "corpus": "cantohok",
+      "line": "xd5dmehr"
+    },
+    {
+      "id": "oej4cbod",
+      "corpus": "cantohok",
+      "line": "r0r1wg4b"
+    }
+  ]
 }

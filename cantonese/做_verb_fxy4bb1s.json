@@ -1,81 +1,77 @@
 {
   "id": "fxy4bb1s",
   "partOfSpeech": "verb",
+  "meaning": "perform, carry out",
   "english": [
     {
       "id": "htbo0f0q",
-      "word": "do",
-      "meaning": "perform, carry out",
-      "note": "for tasks and jobs: [做嘢 zou6 je5](50o1umiy) \"work\", 做功課 zou6 gung1 fo3 \"do homework\", 你做邊行 nei5 zou6 bin1 hong4 \"what do you do for a living?\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "4aj40eac",
-          "corpus": "tatoeba",
-          "line": "1070710"
-        },
-        {
-          "id": "yy0g2380",
-          "corpus": "tatoeba",
-          "line": "1132200"
-        },
-        {
-          "id": "0ufv8gez",
-          "corpus": "tatoeba",
-          "line": "5792975"
-        },
-        {
-          "id": "7h7uq2q9",
-          "corpus": "tatoeba",
-          "line": "4465833"
-        },
-        {
-          "id": "lvxhil6n",
-          "corpus": "tatoeba",
-          "line": "4675920"
-        },
-        {
-          "id": "yp87xmox",
-          "corpus": "tatoeba",
-          "line": "662793"
-        },
-        {
-          "id": "jplz7pxn",
-          "corpus": "tatoeba",
-          "line": "616138"
-        },
-        {
-          "id": "9nx5pnk5",
-          "corpus": "cantohok",
-          "line": "9nx5pnk5"
-        },
-        {
-          "id": "u49x99bk",
-          "corpus": "wiktionary",
-          "line": "a46007bc13ae"
-        },
-        {
-          "id": "2s5pue79",
-          "corpus": "wiktionary",
-          "line": "a30668e47c96"
-        }
-      ]
+      "word": "do"
     },
     {
       "id": "agtj1rxr",
-      "word": "perform",
-      "meaning": "perform, carry out",
-      "note": "for tasks and jobs: [做嘢 zou6 je5](50o1umiy) \"work\", 做功課 zou6 gung1 fo3 \"do homework\", 你做邊行 nei5 zou6 bin1 hong4 \"what do you do for a living?\"",
-      "exampleSentences": [
-        {
-          "id": "c7e7z3fu",
-          "corpus": "cantohok",
-          "line": "c7e7z3fu"
-        }
-      ]
+      "word": "perform"
     }
   ],
   "traditional": "做",
   "jyutping": "zou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for tasks and jobs: [做嘢 zou6 je5](50o1umiy) \"work\", 做功課 zou6 gung1 fo3 \"do homework\", 你做邊行 nei5 zou6 bin1 hong4 \"what do you do for a living?\"",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "4aj40eac",
+      "corpus": "tatoeba",
+      "line": "1070710"
+    },
+    {
+      "id": "yy0g2380",
+      "corpus": "tatoeba",
+      "line": "1132200"
+    },
+    {
+      "id": "0ufv8gez",
+      "corpus": "tatoeba",
+      "line": "5792975"
+    },
+    {
+      "id": "7h7uq2q9",
+      "corpus": "tatoeba",
+      "line": "4465833"
+    },
+    {
+      "id": "lvxhil6n",
+      "corpus": "tatoeba",
+      "line": "4675920"
+    },
+    {
+      "id": "yp87xmox",
+      "corpus": "tatoeba",
+      "line": "662793"
+    },
+    {
+      "id": "jplz7pxn",
+      "corpus": "tatoeba",
+      "line": "616138"
+    },
+    {
+      "id": "9nx5pnk5",
+      "corpus": "cantohok",
+      "line": "9nx5pnk5"
+    },
+    {
+      "id": "u49x99bk",
+      "corpus": "wiktionary",
+      "line": "a46007bc13ae"
+    },
+    {
+      "id": "2s5pue79",
+      "corpus": "wiktionary",
+      "line": "a30668e47c96"
+    },
+    {
+      "id": "c7e7z3fu",
+      "corpus": "cantohok",
+      "line": "c7e7z3fu"
+    }
+  ]
 }

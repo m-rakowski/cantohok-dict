@@ -1,63 +1,55 @@
 {
   "id": "j1ltb25c",
   "partOfSpeech": "adj",
+  "meaning": "satisfied or pleased with something",
   "english": [
     {
       "id": "bml2aqpo",
-      "word": "content",
-      "meaning": "satisfied or pleased with something",
-      "note": "what you're pleased with usually comes first, after 對 deoi3: 我對間新屋好滿意 ngo5 deoi3 gaan1 san1 uk1 hou2 mun5 ji3 \"I'm very pleased with my new home\". Opposite: [唔滿意 m4 mun5 ji3](svf0cowd)",
-      "exampleSentences": [
-        {
-          "id": "lr6or0z5",
-          "corpus": "tatoeba",
-          "line": "5360901"
-        },
-        {
-          "id": "94m7v9gz",
-          "corpus": "cantohok",
-          "line": "94m7v9gz"
-        }
-      ]
+      "word": "content"
     },
     {
       "id": "o0e27w7r",
-      "word": "satisfied",
-      "meaning": "satisfied or pleased with something",
-      "note": "what you're pleased with usually comes first, after 對 deoi3: 我對間新屋好滿意 ngo5 deoi3 gaan1 san1 uk1 hou2 mun5 ji3 \"I'm very pleased with my new home\". Opposite: [唔滿意 m4 mun5 ji3](svf0cowd)",
-      "exampleSentences": [
-        {
-          "id": "klbdgt7u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699268"
-        },
-        {
-          "id": "689u48xo",
-          "corpus": "cantohok",
-          "line": "689u48xo"
-        },
-        {
-          "id": "39svgpqn",
-          "corpus": "tatoeba",
-          "line": "5374581"
-        }
-      ]
+      "word": "satisfied"
     },
     {
       "id": "bkyi0fm4",
-      "word": "pleased",
-      "meaning": "satisfied or pleased with something",
-      "note": "what you're pleased with usually comes first, after 對 deoi3: 我對間新屋好滿意 ngo5 deoi3 gaan1 san1 uk1 hou2 mun5 ji3 \"I'm very pleased with my new home\". Opposite: [唔滿意 m4 mun5 ji3](svf0cowd)",
-      "exampleSentences": [
-        {
-          "id": "5fc6mc6z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40945280"
-        }
-      ]
+      "word": "pleased"
     }
   ],
   "traditional": "滿意",
   "jyutping": "mun5 ji3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "what you're pleased with usually comes first, after 對 deoi3: 我對間新屋好滿意 ngo5 deoi3 gaan1 san1 uk1 hou2 mun5 ji3 \"I'm very pleased with my new home\". Opposite: [唔滿意 m4 mun5 ji3](svf0cowd)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "lr6or0z5",
+      "corpus": "tatoeba",
+      "line": "5360901"
+    },
+    {
+      "id": "94m7v9gz",
+      "corpus": "cantohok",
+      "line": "94m7v9gz"
+    },
+    {
+      "id": "klbdgt7u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699268"
+    },
+    {
+      "id": "689u48xo",
+      "corpus": "cantohok",
+      "line": "689u48xo"
+    },
+    {
+      "id": "39svgpqn",
+      "corpus": "tatoeba",
+      "line": "5374581"
+    },
+    {
+      "id": "5fc6mc6z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40945280"
+    }
+  ]
 }

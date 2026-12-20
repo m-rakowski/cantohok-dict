@@ -1,42 +1,42 @@
 {
   "id": "a1aeoanb",
   "partOfSpeech": "det",
+  "meaning": "only, nothing but",
   "english": [
     {
       "id": "cecl3c2f",
-      "word": "all",
-      "meaning": "only, nothing but",
-      "note": "\"all\" as in \"all I drink is water\": 我淨係飲水 ngo5 zing6 hai6 jam2 seoi2. Careful: for \"all\" as in every one of them, see 所有 so2 jau5",
-      "exampleSentences": [
-        {
-          "id": "sbu1i9c6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39602192"
-        },
-        {
-          "id": "fet1snbw",
-          "corpus": "hkcancor",
-          "line": "3f3b499aa2fb7a78"
-        },
-        {
-          "id": "tzr9x28d",
-          "corpus": "cantohok",
-          "line": "tzr9x28d"
-        },
-        {
-          "id": "4dntl85k",
-          "corpus": "hambaanglaang",
-          "line": "00282#0065"
-        },
-        {
-          "id": "u47a6y29",
-          "corpus": "tatoeba",
-          "line": "9084363"
-        }
-      ]
+      "word": "all"
     }
   ],
   "traditional": "淨係",
   "jyutping": "zing6 hai6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "\"all\" as in \"all I drink is water\": 我淨係飲水 ngo5 zing6 hai6 jam2 seoi2. Careful: for \"all\" as in every one of them, see 所有 so2 jau5",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "sbu1i9c6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39602192"
+    },
+    {
+      "id": "fet1snbw",
+      "corpus": "hkcancor",
+      "line": "3f3b499aa2fb7a78"
+    },
+    {
+      "id": "tzr9x28d",
+      "corpus": "cantohok",
+      "line": "tzr9x28d"
+    },
+    {
+      "id": "4dntl85k",
+      "corpus": "hambaanglaang",
+      "line": "00282#0065"
+    },
+    {
+      "id": "u47a6y29",
+      "corpus": "tatoeba",
+      "line": "9084363"
+    }
+  ]
 }

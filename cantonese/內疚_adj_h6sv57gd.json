@@ -1,50 +1,46 @@
 {
   "id": "h6sv57gd",
   "partOfSpeech": "adj",
+  "meaning": "feeling guilt or remorse",
   "english": [
     {
       "id": "wj6jd4ia",
-      "word": "remorseful",
-      "meaning": "feeling guilt or remorse",
-      "note": "about how someone feels inside. \"guilty\" of a crime is [有罪 jau5 zeoi6](ibo9oke0)",
-      "exampleSentences": [
-        {
-          "id": "rzvvgfnu",
-          "corpus": "cantohok",
-          "line": "rzvvgfnu"
-        },
-        {
-          "id": "uys1ue5i",
-          "corpus": "cantohok",
-          "line": "alszhz98"
-        }
-      ]
+      "word": "remorseful"
     },
     {
       "id": "hecme31x",
-      "word": "guilty",
-      "meaning": "feeling guilt or remorse",
-      "note": "about how someone feels inside. \"guilty\" of a crime is [有罪 jau5 zeoi6](ibo9oke0)",
-      "exampleSentences": [
-        {
-          "id": "9y4q932p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40463994"
-        },
-        {
-          "id": "ob1pb5jb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39318086"
-        },
-        {
-          "id": "yz4yjg85",
-          "corpus": "cantohok",
-          "line": "yz4yjg85"
-        }
-      ]
+      "word": "guilty"
     }
   ],
   "traditional": "內疚",
   "jyutping": "noi6 gau3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "about how someone feels inside. \"guilty\" of a crime is [有罪 jau5 zeoi6](ibo9oke0)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "rzvvgfnu",
+      "corpus": "cantohok",
+      "line": "rzvvgfnu"
+    },
+    {
+      "id": "uys1ue5i",
+      "corpus": "cantohok",
+      "line": "alszhz98"
+    },
+    {
+      "id": "9y4q932p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40463994"
+    },
+    {
+      "id": "ob1pb5jb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39318086"
+    },
+    {
+      "id": "yz4yjg85",
+      "corpus": "cantohok",
+      "line": "yz4yjg85"
+    }
+  ]
 }

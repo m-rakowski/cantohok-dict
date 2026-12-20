@@ -1,50 +1,46 @@
 {
   "id": "y15e6cnx",
   "partOfSpeech": "verb",
+  "meaning": "hire or recruit staff",
   "english": [
     {
       "id": "o75xx1gu",
-      "word": "hire",
-      "meaning": "hire or recruit staff",
-      "note": "the wording to look for on a \"staff wanted\" sign in a shop or restaurant. 人 jan4 \"person\" is already part of it",
-      "exampleSentences": [
-        {
-          "id": "w3eutzu7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434580"
-        },
-        {
-          "id": "gcgh7oza",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41071587"
-        },
-        {
-          "id": "znb2q86p",
-          "corpus": "cantohok",
-          "line": "znb2q86p"
-        }
-      ]
+      "word": "hire"
     },
     {
       "id": "bol7tlw8",
-      "word": "recruit",
-      "meaning": "hire or recruit staff",
-      "note": "the wording to look for on a \"staff wanted\" sign in a shop or restaurant. 人 jan4 \"person\" is already part of it",
-      "exampleSentences": [
-        {
-          "id": "7tvd8ims",
-          "corpus": "cantohok",
-          "line": "7tvd8ims"
-        },
-        {
-          "id": "lirpytd0",
-          "corpus": "cantohok",
-          "line": "gqflopiu"
-        }
-      ]
+      "word": "recruit"
     }
   ],
   "traditional": "請人",
   "jyutping": "ceng2 jan4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the wording to look for on a \"staff wanted\" sign in a shop or restaurant. 人 jan4 \"person\" is already part of it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "w3eutzu7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434580"
+    },
+    {
+      "id": "gcgh7oza",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41071587"
+    },
+    {
+      "id": "znb2q86p",
+      "corpus": "cantohok",
+      "line": "znb2q86p"
+    },
+    {
+      "id": "7tvd8ims",
+      "corpus": "cantohok",
+      "line": "7tvd8ims"
+    },
+    {
+      "id": "lirpytd0",
+      "corpus": "cantohok",
+      "line": "gqflopiu"
+    }
+  ]
 }

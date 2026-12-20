@@ -1,45 +1,41 @@
 {
   "id": "k158uhyj",
   "partOfSpeech": "verb",
+  "meaning": "to estimate or forecast",
   "english": [
     {
       "id": "kntp6o4b",
-      "word": "predict",
-      "meaning": "to estimate or forecast",
-      "note": "for a simple guess, see: [估 gu2](rgtx8vnn)",
-      "exampleSentences": [
-        {
-          "id": "ccxsnc30",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298139"
-        },
-        {
-          "id": "4dqwayv3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272173"
-        },
-        {
-          "id": "vzu4xccg",
-          "corpus": "cantohok",
-          "line": "vzu4xccg"
-        }
-      ]
+      "word": "predict"
     },
     {
       "id": "4l9q5zan",
-      "word": "estimate",
-      "meaning": "to estimate or forecast",
-      "note": "for a simple guess, see: [估 gu2](rgtx8vnn)",
-      "exampleSentences": [
-        {
-          "id": "ih171jqg",
-          "corpus": "cantohok",
-          "line": "s6wx12dk"
-        }
-      ]
+      "word": "estimate"
     }
   ],
   "traditional": "估計",
   "jyutping": "gu2 gai3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for a simple guess, see: [估 gu2](rgtx8vnn)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ccxsnc30",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298139"
+    },
+    {
+      "id": "4dqwayv3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272173"
+    },
+    {
+      "id": "vzu4xccg",
+      "corpus": "cantohok",
+      "line": "vzu4xccg"
+    },
+    {
+      "id": "ih171jqg",
+      "corpus": "cantohok",
+      "line": "s6wx12dk"
+    }
+  ]
 }

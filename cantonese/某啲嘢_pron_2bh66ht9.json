@@ -1,32 +1,32 @@
 {
   "id": "2bh66ht9",
   "partOfSpeech": "pron",
+  "meaning": "certain unnamed things",
   "english": [
     {
       "id": "gw3bs7cc",
-      "word": "something",
-      "meaning": "certain unnamed things",
-      "note": "for plain \"something\", see: [啲嘢 di1 je5](bwug4npb)",
-      "exampleSentences": [
-        {
-          "id": "ttx8inde",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807974"
-        },
-        {
-          "id": "bk0e7etq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37074688"
-        },
-        {
-          "id": "1f22wvq8",
-          "corpus": "cantohok",
-          "line": "1f22wvq8"
-        }
-      ]
+      "word": "something"
     }
   ],
   "traditional": "某啲嘢",
   "jyutping": "mau5 di1 je5",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "for plain \"something\", see: [啲嘢 di1 je5](bwug4npb)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "ttx8inde",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807974"
+    },
+    {
+      "id": "bk0e7etq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37074688"
+    },
+    {
+      "id": "1f22wvq8",
+      "corpus": "cantohok",
+      "line": "1f22wvq8"
+    }
+  ]
 }

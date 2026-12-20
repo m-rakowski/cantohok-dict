@@ -1,26 +1,26 @@
 {
   "id": "o72mtozs",
   "partOfSpeech": "noun",
+  "meaning": "everyone in the family",
   "english": [
     {
       "id": "i24szut1",
-      "word": "whole family",
-      "meaning": "everyone in the family",
-      "exampleSentences": [
-        {
-          "id": "bpvnekij",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747294"
-        },
-        {
-          "id": "4o4rjddb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40804061"
-        }
-      ]
+      "word": "whole family"
     }
   ],
   "traditional": "全家",
   "jyutping": "cyun4 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bpvnekij",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747294"
+    },
+    {
+      "id": "4o4rjddb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40804061"
+    }
+  ]
 }

@@ -1,33 +1,30 @@
 {
   "id": "pya01drg",
   "partOfSpeech": "adj",
+  "meaning": "without end, never running out",
   "english": [
     {
       "id": "conntfg6",
-      "word": "endless",
-      "meaning": "without end, never running out",
-      "exampleSentences": [
-        {
-          "id": "dt04z7p2",
-          "corpus": "cantohok",
-          "line": "dt04z7p2"
-        }
-      ]
+      "word": "endless"
     },
     {
       "id": "qbd4kq1e",
-      "word": "inexhaustible",
-      "meaning": "without end, never running out",
-      "exampleSentences": [
-        {
-          "id": "gbmiqdaw",
-          "corpus": "cantohok",
-          "line": "gbmiqdaw"
-        }
-      ]
+      "word": "inexhaustible"
     }
   ],
   "traditional": "無窮無盡",
   "jyutping": "mou4 kung4 mou4 zeon6",
-  "cantonesePartOfSpeech": "idiom"
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "dt04z7p2",
+      "corpus": "cantohok",
+      "line": "dt04z7p2"
+    },
+    {
+      "id": "gbmiqdaw",
+      "corpus": "cantohok",
+      "line": "gbmiqdaw"
+    }
+  ]
 }

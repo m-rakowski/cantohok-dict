@@ -1,32 +1,32 @@
 {
   "id": "9dqduxbq",
   "partOfSpeech": "noun",
+  "meaning": "unfair treatment of people, prejudice",
   "english": [
     {
       "id": "u6w8m9v3",
-      "word": "discrimination",
-      "meaning": "unfair treatment of people, prejudice",
-      "note": "goes after the type to name it: [種族歧視 zung2 zuk6 kei4 si6](0moabztv) \"racism\", [性別歧視 sing3 bit6 kei4 si6](efa3iec2) \"sexism\"",
-      "exampleSentences": [
-        {
-          "id": "j9t7db1g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879827"
-        },
-        {
-          "id": "ntav29ci",
-          "corpus": "cantohok",
-          "line": "ntav29ci"
-        },
-        {
-          "id": "7jvcdlw7",
-          "corpus": "cantohok",
-          "line": "9oqbnum2"
-        }
-      ]
+      "word": "discrimination"
     }
   ],
   "traditional": "歧視",
   "jyutping": "kei4 si6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "goes after the type to name it: [種族歧視 zung2 zuk6 kei4 si6](0moabztv) \"racism\", [性別歧視 sing3 bit6 kei4 si6](efa3iec2) \"sexism\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "j9t7db1g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879827"
+    },
+    {
+      "id": "ntav29ci",
+      "corpus": "cantohok",
+      "line": "ntav29ci"
+    },
+    {
+      "id": "7jvcdlw7",
+      "corpus": "cantohok",
+      "line": "9oqbnum2"
+    }
+  ]
 }

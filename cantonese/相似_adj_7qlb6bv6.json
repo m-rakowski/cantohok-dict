@@ -1,46 +1,42 @@
 {
   "id": "7qlb6bv6",
   "partOfSpeech": "adj",
+  "meaning": "similar, alike (also of shapes in maths)",
   "english": [
     {
       "id": "0kty8ovk",
-      "word": "alike",
-      "meaning": "similar, alike (also of shapes in maths)",
-      "register": "written",
-      "note": "rather formal; in everyday speech, [似 ci5](vc6aljuj) \"to look like\" or [差唔多 caa1 m4 do1](rtmr1o83) \"about the same\" are common",
-      "exampleSentences": [
-        {
-          "id": "ttj5b9on",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885916"
-        },
-        {
-          "id": "j696nq1j",
-          "corpus": "tatoeba",
-          "line": "6108437"
-        },
-        {
-          "id": "494ac1wl",
-          "corpus": "cantohok",
-          "line": "494ac1wl"
-        }
-      ]
+      "word": "alike"
     },
     {
       "id": "bohk7y5i",
-      "word": "similar",
-      "meaning": "similar, alike (also of shapes in maths)",
-      "note": "rather formal; in everyday speech, [似 ci5](vc6aljuj) \"to look like\" or [差唔多 caa1 m4 do1](rtmr1o83) \"about the same\" are common",
-      "exampleSentences": [
-        {
-          "id": "5yzynkne",
-          "corpus": "cantohok",
-          "line": "5yzynkne"
-        }
-      ]
+      "word": "similar"
     }
   ],
   "traditional": "相似",
   "jyutping": "soeng1 ci5",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "rather formal; in everyday speech, [似 ci5](vc6aljuj) \"to look like\" or [差唔多 caa1 m4 do1](rtmr1o83) \"about the same\" are common",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ttj5b9on",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885916"
+    },
+    {
+      "id": "j696nq1j",
+      "corpus": "tatoeba",
+      "line": "6108437"
+    },
+    {
+      "id": "494ac1wl",
+      "corpus": "cantohok",
+      "line": "494ac1wl"
+    },
+    {
+      "id": "5yzynkne",
+      "corpus": "cantohok",
+      "line": "5yzynkne"
+    }
+  ]
 }

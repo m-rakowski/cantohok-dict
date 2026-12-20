@@ -1,31 +1,31 @@
 {
   "id": "iuc1mbnl",
   "partOfSpeech": "noun",
+  "meaning": "famous scenic sight",
   "english": [
     {
       "id": "59qc2msy",
-      "word": "scenic spot",
-      "meaning": "famous scenic sight",
-      "exampleSentences": [
-        {
-          "id": "v3pf8qju",
-          "corpus": "hkcancor",
-          "line": "2e7eec10973988f6"
-        },
-        {
-          "id": "yzv22d9q",
-          "corpus": "hkcancor",
-          "line": "1ebe0b0180192eda"
-        },
-        {
-          "id": "gseq7gnp",
-          "corpus": "tatoeba",
-          "line": "1069183"
-        }
-      ]
+      "word": "scenic spot"
     }
   ],
   "traditional": "名勝",
   "jyutping": "ming4 sing3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v3pf8qju",
+      "corpus": "hkcancor",
+      "line": "2e7eec10973988f6"
+    },
+    {
+      "id": "yzv22d9q",
+      "corpus": "hkcancor",
+      "line": "1ebe0b0180192eda"
+    },
+    {
+      "id": "gseq7gnp",
+      "corpus": "tatoeba",
+      "line": "1069183"
+    }
+  ]
 }

@@ -1,38 +1,35 @@
 {
   "id": "8zvs1b8z",
   "partOfSpeech": "adj",
+  "meaning": "not relying on or controlled by others",
   "english": [
     {
       "id": "ld73qpls",
-      "word": "independent",
-      "meaning": "not relying on or controlled by others",
-      "exampleSentences": [
-        {
-          "id": "gybi2bcx",
-          "corpus": "cantohok",
-          "line": "gybi2bcx"
-        },
-        {
-          "id": "vdnox8iz",
-          "corpus": "cantohok",
-          "line": "8acjdpzs"
-        }
-      ]
+      "word": "independent"
     },
     {
       "id": "ouwfyvuh",
-      "word": "autonomous",
-      "meaning": "not relying on or controlled by others",
-      "exampleSentences": [
-        {
-          "id": "rsipfi5o",
-          "corpus": "cantohok",
-          "line": "rsipfi5o"
-        }
-      ]
+      "word": "autonomous"
     }
   ],
   "traditional": "獨立",
   "jyutping": "duk6 lap6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gybi2bcx",
+      "corpus": "cantohok",
+      "line": "gybi2bcx"
+    },
+    {
+      "id": "vdnox8iz",
+      "corpus": "cantohok",
+      "line": "8acjdpzs"
+    },
+    {
+      "id": "rsipfi5o",
+      "corpus": "cantohok",
+      "line": "rsipfi5o"
+    }
+  ]
 }

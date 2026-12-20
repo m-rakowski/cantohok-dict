@@ -1,65 +1,61 @@
 {
   "id": "a9jtwr2a",
   "partOfSpeech": "pron",
+  "meaning": "a large amount or number",
   "english": [
     {
       "id": "mribld3h",
-      "word": "much",
-      "meaning": "a large amount or number",
-      "note": "one word for both \"much\" and \"many\". It can go right before a noun: 好多人 hou2 do1 jan4 \"many people\", 好多水 hou2 do1 seoi2 \"a lot of water\". To ask \"how many\" or \"how much\", use [幾多 gei2 do1](p3p5b9id).",
-      "exampleSentences": [
-        {
-          "id": "ub80m0gt",
-          "corpus": "cantohok",
-          "line": "9jo2ix6c"
-        },
-        {
-          "id": "019uxa8y",
-          "corpus": "cantohok",
-          "line": "019uxa8y"
-        },
-        {
-          "id": "1vu06cqe",
-          "corpus": "hambaanglaang",
-          "line": "00159p#0023"
-        }
-      ]
+      "word": "much"
     },
     {
       "id": "huheanq3",
-      "word": "many",
-      "meaning": "a large amount or number",
-      "note": "one word for both \"much\" and \"many\". It can go right before a noun: 好多人 hou2 do1 jan4 \"many people\", 好多水 hou2 do1 seoi2 \"a lot of water\". To ask \"how many\" or \"how much\", use [幾多 gei2 do1](p3p5b9id).",
-      "exampleSentences": [
-        {
-          "id": "m8z5hzky",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759759"
-        },
-        {
-          "id": "4olezd42",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843640"
-        },
-        {
-          "id": "7is6bxbc",
-          "corpus": "hambaanglaang",
-          "line": "00101p#0009"
-        },
-        {
-          "id": "kui5f9dy",
-          "corpus": "cantohok",
-          "line": "kui5f9dy"
-        },
-        {
-          "id": "4l0ojpi0",
-          "corpus": "tatoeba",
-          "line": "12095722"
-        }
-      ]
+      "word": "many"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "one word for both \"much\" and \"many\". It can go right before a noun: 好多人 hou2 do1 jan4 \"many people\", 好多水 hou2 do1 seoi2 \"a lot of water\". To ask \"how many\" or \"how much\", use [幾多 gei2 do1](p3p5b9id).",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ub80m0gt",
+      "corpus": "cantohok",
+      "line": "9jo2ix6c"
+    },
+    {
+      "id": "019uxa8y",
+      "corpus": "cantohok",
+      "line": "019uxa8y"
+    },
+    {
+      "id": "1vu06cqe",
+      "corpus": "hambaanglaang",
+      "line": "00159p#0023"
+    },
+    {
+      "id": "m8z5hzky",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759759"
+    },
+    {
+      "id": "4olezd42",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843640"
+    },
+    {
+      "id": "7is6bxbc",
+      "corpus": "hambaanglaang",
+      "line": "00101p#0009"
+    },
+    {
+      "id": "kui5f9dy",
+      "corpus": "cantohok",
+      "line": "kui5f9dy"
+    },
+    {
+      "id": "4l0ojpi0",
+      "corpus": "tatoeba",
+      "line": "12095722"
+    }
+  ]
 }

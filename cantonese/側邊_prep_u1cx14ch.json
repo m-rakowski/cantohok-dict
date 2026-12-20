@@ -1,42 +1,42 @@
 {
   "id": "u1cx14ch",
   "partOfSpeech": "prep",
+  "meaning": "beside, next to",
   "english": [
     {
       "id": "ffe1bft3",
-      "word": "beside",
-      "meaning": "beside, next to",
-      "note": "goes after the person or thing: 佢側邊 keoi5 zak1 bin1 \"beside him\"",
-      "exampleSentences": [
-        {
-          "id": "xwra2l2f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885931"
-        },
-        {
-          "id": "97eh9t3l",
-          "corpus": "hkcancor",
-          "line": "c3884c79a79ec630"
-        },
-        {
-          "id": "qojhymlj",
-          "corpus": "cantohok",
-          "line": "rv73tdsb"
-        },
-        {
-          "id": "mrvtwnfg",
-          "corpus": "cantohok",
-          "line": "cgf1zjqu"
-        },
-        {
-          "id": "qdfmsuw6",
-          "corpus": "wiktionary",
-          "line": "243fc79053d4"
-        }
-      ]
+      "word": "beside"
     }
   ],
   "traditional": "側邊",
   "jyutping": "zak1 bin1",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the person or thing: 佢側邊 keoi5 zak1 bin1 \"beside him\"",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "xwra2l2f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885931"
+    },
+    {
+      "id": "97eh9t3l",
+      "corpus": "hkcancor",
+      "line": "c3884c79a79ec630"
+    },
+    {
+      "id": "qojhymlj",
+      "corpus": "cantohok",
+      "line": "rv73tdsb"
+    },
+    {
+      "id": "mrvtwnfg",
+      "corpus": "cantohok",
+      "line": "cgf1zjqu"
+    },
+    {
+      "id": "qdfmsuw6",
+      "corpus": "wiktionary",
+      "line": "243fc79053d4"
+    }
+  ]
 }

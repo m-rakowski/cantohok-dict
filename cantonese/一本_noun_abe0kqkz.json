@@ -1,52 +1,52 @@
 {
   "id": "abe0kqkz",
   "partOfSpeech": "noun",
+  "meaning": "one copy of a book",
   "english": [
     {
       "id": "wz4o1qk6",
-      "word": "copy",
-      "meaning": "one copy of a book",
-      "note": "[本 bun2](fc97k429) is the classifier for books, and the noun goes right after it: 一本書 jat1 bun2 syu1 \"a book\"",
-      "exampleSentences": [
-        {
-          "id": "zej30wr1",
-          "corpus": "tatoeba",
-          "line": "3500963"
-        },
-        {
-          "id": "mr0ggxy5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298180"
-        },
-        {
-          "id": "c24bept7",
-          "corpus": "cantohok",
-          "line": "c24bept7"
-        },
-        {
-          "id": "ecig3deh",
-          "corpus": "cantohok",
-          "line": "2h1xlpir"
-        },
-        {
-          "id": "1ajywtd9",
-          "corpus": "tatoeba",
-          "line": "1448411"
-        },
-        {
-          "id": "xyzc0dys",
-          "corpus": "tatoeba",
-          "line": "5953706"
-        },
-        {
-          "id": "j0o7xhub",
-          "corpus": "cantohok",
-          "line": "cborf1gx"
-        }
-      ]
+      "word": "copy"
     }
   ],
   "traditional": "一本",
   "jyutping": "jat1 bun2",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "[本 bun2](fc97k429) is the classifier for books, and the noun goes right after it: 一本書 jat1 bun2 syu1 \"a book\"",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "zej30wr1",
+      "corpus": "tatoeba",
+      "line": "3500963"
+    },
+    {
+      "id": "mr0ggxy5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298180"
+    },
+    {
+      "id": "c24bept7",
+      "corpus": "cantohok",
+      "line": "c24bept7"
+    },
+    {
+      "id": "ecig3deh",
+      "corpus": "cantohok",
+      "line": "2h1xlpir"
+    },
+    {
+      "id": "1ajywtd9",
+      "corpus": "tatoeba",
+      "line": "1448411"
+    },
+    {
+      "id": "xyzc0dys",
+      "corpus": "tatoeba",
+      "line": "5953706"
+    },
+    {
+      "id": "j0o7xhub",
+      "corpus": "cantohok",
+      "line": "cborf1gx"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "hcs9mxmk",
   "partOfSpeech": "verb",
+  "meaning": "browse websites or online content",
   "english": [
     {
       "id": "p0gwcpha",
-      "word": "browse",
-      "meaning": "browse websites or online content",
-      "exampleSentences": [
-        {
-          "id": "aacmt7ln",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564865"
-        },
-        {
-          "id": "zrtxatpz",
-          "corpus": "cantohok",
-          "line": "zrtxatpz"
-        }
-      ]
+      "word": "browse"
     }
   ],
   "traditional": "瀏覽",
   "jyutping": "lau4 laam5",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "aacmt7ln",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564865"
+    },
+    {
+      "id": "zrtxatpz",
+      "corpus": "cantohok",
+      "line": "zrtxatpz"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "o4m2w9zb",
   "partOfSpeech": "det",
+  "meaning": "a few million",
   "english": [
     {
       "id": "3zc5i4hl",
-      "word": "several million",
-      "meaning": "a few million",
-      "exampleSentences": [
-        {
-          "id": "a562mt64",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38890216"
-        },
-        {
-          "id": "4qitjdsz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31209327"
-        },
-        {
-          "id": "02nudrua",
-          "corpus": "cantohok",
-          "line": "02nudrua"
-        }
-      ]
+      "word": "several million"
     }
   ],
   "traditional": "幾百萬",
   "jyutping": "gei2 baak3 maan6",
-  "cantonesePartOfSpeech": "numeral"
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "a562mt64",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38890216"
+    },
+    {
+      "id": "4qitjdsz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31209327"
+    },
+    {
+      "id": "02nudrua",
+      "corpus": "cantohok",
+      "line": "02nudrua"
+    }
+  ]
 }

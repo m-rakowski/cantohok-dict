@@ -1,50 +1,46 @@
 {
   "id": "7er93fwq",
   "partOfSpeech": "noun",
+  "meaning": "inn or small hotel",
   "english": [
     {
       "id": "h5mprncc",
-      "word": "lodge",
-      "meaning": "inn or small hotel",
-      "note": "for an ordinary hotel, the everyday word is [酒店 zau2 dim3](g3a83rg0)",
-      "exampleSentences": [
-        {
-          "id": "qqozzisr",
-          "corpus": "cantohok",
-          "line": "qqozzisr"
-        },
-        {
-          "id": "b7kudvzx",
-          "corpus": "tatoeba",
-          "line": "759710"
-        }
-      ]
+      "word": "lodge"
     },
     {
       "id": "yld9db84",
-      "word": "hotel",
-      "meaning": "inn or small hotel",
-      "note": "for an ordinary hotel, the everyday word is [酒店 zau2 dim3](g3a83rg0)",
-      "exampleSentences": [
-        {
-          "id": "i8qmkojq",
-          "corpus": "cantohok",
-          "line": "6a0us5d9"
-        },
-        {
-          "id": "lkl2mvm4",
-          "corpus": "cantohok",
-          "line": "lkl2mvm4"
-        },
-        {
-          "id": "rgpynean",
-          "corpus": "hambaanglaang",
-          "line": "00280p#0010"
-        }
-      ]
+      "word": "hotel"
     }
   ],
   "traditional": "旅館",
   "jyutping": "leoi5 gun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for an ordinary hotel, the everyday word is [酒店 zau2 dim3](g3a83rg0)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qqozzisr",
+      "corpus": "cantohok",
+      "line": "qqozzisr"
+    },
+    {
+      "id": "b7kudvzx",
+      "corpus": "tatoeba",
+      "line": "759710"
+    },
+    {
+      "id": "i8qmkojq",
+      "corpus": "cantohok",
+      "line": "6a0us5d9"
+    },
+    {
+      "id": "lkl2mvm4",
+      "corpus": "cantohok",
+      "line": "lkl2mvm4"
+    },
+    {
+      "id": "rgpynean",
+      "corpus": "hambaanglaang",
+      "line": "00280p#0010"
+    }
+  ]
 }

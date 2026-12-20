@@ -1,75 +1,64 @@
 {
   "id": "91ptxpom",
   "partOfSpeech": "adj",
+  "meaning": "gross, revolting to see or experience",
   "english": [
     {
       "id": "rki03y05",
-      "word": "disgusting",
-      "meaning": "gross, revolting to see or experience",
-      "note": "for things that make you go \"eww\", and also for something really ugly, such as someone's clothes",
-      "exampleSentences": [
-        {
-          "id": "hl2fbtei",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040700"
-        },
-        {
-          "id": "xlqho2f1",
-          "corpus": "hkcancor",
-          "line": "521d8cb4268b787f"
-        },
-        {
-          "id": "zihhr76x",
-          "corpus": "cantohok",
-          "line": "zihhr76x"
-        },
-        {
-          "id": "k680v2mq",
-          "corpus": "cantohok",
-          "line": "k680v2mq"
-        },
-        {
-          "id": "vglnfjyi",
-          "corpus": "cantohok",
-          "line": "vglnfjyi"
-        }
-      ]
+      "word": "disgusting"
     },
     {
       "id": "6w2o99jw",
-      "word": "nasty",
-      "meaning": "gross, revolting to see or experience",
-      "note": "for things that make you go \"eww\", and also for something really ugly, such as someone's clothes",
-      "exampleSentences": []
+      "word": "nasty"
     },
     {
       "id": "ocnpx8tf",
-      "word": "gross",
-      "meaning": "gross, revolting to see or experience",
-      "note": "for things that make you go \"eww\", and also for something really ugly, such as someone's clothes",
-      "exampleSentences": [
-        {
-          "id": "rmz8qnip",
-          "corpus": "cantohok",
-          "line": "rmz8qnip"
-        }
-      ]
+      "word": "gross"
     },
     {
       "id": "y9p0hey6",
-      "word": "repulsive",
-      "meaning": "gross, revolting to see or experience",
-      "note": "for things that make you go \"eww\", and also for something really ugly, such as someone's clothes",
-      "exampleSentences": [
-        {
-          "id": "9g5ikki5",
-          "corpus": "tatoeba",
-          "line": "5374501"
-        }
-      ]
+      "word": "repulsive"
     }
   ],
   "traditional": "核突",
   "jyutping": "wat6 dat6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for things that make you go \"eww\", and also for something really ugly, such as someone's clothes",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "hl2fbtei",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040700"
+    },
+    {
+      "id": "xlqho2f1",
+      "corpus": "hkcancor",
+      "line": "521d8cb4268b787f"
+    },
+    {
+      "id": "zihhr76x",
+      "corpus": "cantohok",
+      "line": "zihhr76x"
+    },
+    {
+      "id": "k680v2mq",
+      "corpus": "cantohok",
+      "line": "k680v2mq"
+    },
+    {
+      "id": "vglnfjyi",
+      "corpus": "cantohok",
+      "line": "vglnfjyi"
+    },
+    {
+      "id": "rmz8qnip",
+      "corpus": "cantohok",
+      "line": "rmz8qnip"
+    },
+    {
+      "id": "9g5ikki5",
+      "corpus": "tatoeba",
+      "line": "5374501"
+    }
+  ]
 }

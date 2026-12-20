@@ -1,40 +1,36 @@
 {
   "id": "44v6e8hq",
   "partOfSpeech": "noun",
+  "meaning": "bank cheque for payment",
   "english": [
     {
       "id": "o6migdow",
-      "word": "cheque",
-      "meaning": "bank cheque for payment",
-      "note": "counted with [張 zoeng1](i1s5dex0)",
-      "exampleSentences": [
-        {
-          "id": "euusdjom",
-          "corpus": "cantohok",
-          "line": "euusdjom"
-        },
-        {
-          "id": "gmjamb3k",
-          "corpus": "cantohok",
-          "line": "z26zhrht"
-        }
-      ]
+      "word": "cheque"
     },
     {
       "id": "7xxyr5pl",
-      "word": "check",
-      "meaning": "bank cheque for payment",
-      "note": "counted with [張 zoeng1](i1s5dex0)",
-      "exampleSentences": [
-        {
-          "id": "bvun4avp",
-          "corpus": "cantohok",
-          "line": "bvun4avp"
-        }
-      ]
+      "word": "check"
     }
   ],
   "traditional": "支票",
   "jyutping": "zi1 piu3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "euusdjom",
+      "corpus": "cantohok",
+      "line": "euusdjom"
+    },
+    {
+      "id": "gmjamb3k",
+      "corpus": "cantohok",
+      "line": "z26zhrht"
+    },
+    {
+      "id": "bvun4avp",
+      "corpus": "cantohok",
+      "line": "bvun4avp"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "x6ijjj44",
   "partOfSpeech": "noun",
+  "meaning": "public call for support or action",
   "english": [
     {
       "id": "i6zi3kgt",
-      "word": "appeal",
-      "meaning": "public call for support or action",
-      "exampleSentences": [
-        {
-          "id": "22k1nkkv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272481"
-        },
-        {
-          "id": "klenyinn",
-          "corpus": "cantohok",
-          "line": "klenyinn"
-        }
-      ]
+      "word": "appeal"
     }
   ],
   "traditional": "呼籲",
   "jyutping": "fu1 jyu6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "22k1nkkv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272481"
+    },
+    {
+      "id": "klenyinn",
+      "corpus": "cantohok",
+      "line": "klenyinn"
+    }
+  ]
 }

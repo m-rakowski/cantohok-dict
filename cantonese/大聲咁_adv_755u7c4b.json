@@ -1,27 +1,27 @@
 {
   "id": "755u7c4b",
   "partOfSpeech": "adv",
+  "meaning": "in a loud voice",
   "english": [
     {
       "id": "g64xycwi",
-      "word": "loudly",
-      "meaning": "in a loud voice",
-      "note": "goes before the verb. For \"loud\" as a description, use [大聲 daai6 seng1](bpzgkuzy)",
-      "exampleSentences": [
-        {
-          "id": "ypdav027",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925394"
-        },
-        {
-          "id": "mmcdapdm",
-          "corpus": "cantohok",
-          "line": "mmcdapdm"
-        }
-      ]
+      "word": "loudly"
     }
   ],
   "traditional": "大聲咁",
   "jyutping": "daai6 seng1 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb. For \"loud\" as a description, use [大聲 daai6 seng1](bpzgkuzy)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "ypdav027",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925394"
+    },
+    {
+      "id": "mmcdapdm",
+      "corpus": "cantohok",
+      "line": "mmcdapdm"
+    }
+  ]
 }

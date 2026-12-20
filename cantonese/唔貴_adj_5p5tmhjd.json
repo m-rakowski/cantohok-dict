@@ -1,45 +1,41 @@
 {
   "id": "5p5tmhjd",
   "partOfSpeech": "adj",
+  "meaning": "not expensive, reasonably priced",
   "english": [
     {
       "id": "h2cyp0zx",
-      "word": "affordable",
-      "meaning": "not expensive, reasonably priced",
-      "note": "eg. 呢個唔貴 ni1 go3 m4 gwai3 \"this isn't expensive\". For \"cheap\" say [平 peng4](u2m19xss); the opposite is [貴 gwai3](argfwq8g) \"expensive\".",
-      "exampleSentences": [
-        {
-          "id": "b1vwk795",
-          "corpus": "tatoeba",
-          "line": "520324"
-        },
-        {
-          "id": "boind48t",
-          "corpus": "cantohok",
-          "line": "boind48t"
-        },
-        {
-          "id": "gt33novx",
-          "corpus": "cantohok",
-          "line": "9zxij8or"
-        }
-      ]
+      "word": "affordable"
     },
     {
       "id": "7ozqj77x",
-      "word": "inexpensive",
-      "meaning": "not expensive, reasonably priced",
-      "note": "eg. 呢個唔貴 ni1 go3 m4 gwai3 \"this isn't expensive\". For \"cheap\" say [平 peng4](u2m19xss); the opposite is [貴 gwai3](argfwq8g) \"expensive\".",
-      "exampleSentences": [
-        {
-          "id": "ai4rjidn",
-          "corpus": "cantohok",
-          "line": "ai4rjidn"
-        }
-      ]
+      "word": "inexpensive"
     }
   ],
   "traditional": "唔貴",
   "jyutping": "m4 gwai3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 呢個唔貴 ni1 go3 m4 gwai3 \"this isn't expensive\". For \"cheap\" say [平 peng4](u2m19xss); the opposite is [貴 gwai3](argfwq8g) \"expensive\".",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "b1vwk795",
+      "corpus": "tatoeba",
+      "line": "520324"
+    },
+    {
+      "id": "boind48t",
+      "corpus": "cantohok",
+      "line": "boind48t"
+    },
+    {
+      "id": "gt33novx",
+      "corpus": "cantohok",
+      "line": "9zxij8or"
+    },
+    {
+      "id": "ai4rjidn",
+      "corpus": "cantohok",
+      "line": "ai4rjidn"
+    }
+  ]
 }

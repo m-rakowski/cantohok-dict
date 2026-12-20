@@ -1,44 +1,39 @@
 {
   "id": "gcssxduo",
   "partOfSpeech": "noun",
+  "meaning": "shortage, not enough of something",
   "english": [
     {
       "id": "72xofvd3",
-      "word": "lack",
-      "meaning": "shortage, not enough of something",
-      "exampleSentences": [
-        {
-          "id": "ot844x6h",
-          "corpus": "cantohok",
-          "line": "ot844x6h"
-        }
-      ]
+      "word": "lack"
     },
     {
       "id": "7qer4b4k",
-      "word": "shortage",
-      "meaning": "shortage, not enough of something",
-      "exampleSentences": [
-        {
-          "id": "w91ep5lk",
-          "corpus": "cantohok",
-          "line": "w91ep5lk"
-        },
-        {
-          "id": "ensercj0",
-          "corpus": "cantohok",
-          "line": "ensercj0"
-        }
-      ]
+      "word": "shortage"
     },
     {
       "id": "xtlypv33",
-      "word": "shortfall",
-      "meaning": "shortage, not enough of something",
-      "exampleSentences": []
+      "word": "shortfall"
     }
   ],
   "traditional": "短缺",
   "jyutping": "dyun2 kyut3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ot844x6h",
+      "corpus": "cantohok",
+      "line": "ot844x6h"
+    },
+    {
+      "id": "w91ep5lk",
+      "corpus": "cantohok",
+      "line": "w91ep5lk"
+    },
+    {
+      "id": "ensercj0",
+      "corpus": "cantohok",
+      "line": "ensercj0"
+    }
+  ]
 }

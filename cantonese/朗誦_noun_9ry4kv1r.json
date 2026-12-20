@@ -1,26 +1,26 @@
 {
   "id": "9ry4kv1r",
   "partOfSpeech": "noun",
+  "meaning": "reciting a text aloud",
   "english": [
     {
       "id": "l6ikzkmf",
-      "word": "recitation",
-      "meaning": "reciting a text aloud",
-      "exampleSentences": [
-        {
-          "id": "6ugkids9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40692607"
-        },
-        {
-          "id": "neart3jh",
-          "corpus": "cantohok",
-          "line": "neart3jh"
-        }
-      ]
+      "word": "recitation"
     }
   ],
   "traditional": "朗誦",
   "jyutping": "long5 zung6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6ugkids9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40692607"
+    },
+    {
+      "id": "neart3jh",
+      "corpus": "cantohok",
+      "line": "neart3jh"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "q06xlrdn",
   "partOfSpeech": "noun",
+  "meaning": "something scary",
   "english": [
     {
       "id": "ercwe929",
-      "word": "frightening thing",
-      "meaning": "something scary",
-      "exampleSentences": [
-        {
-          "id": "vng6ro6o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925499"
-        },
-        {
-          "id": "aahqi5c3",
-          "corpus": "cantohok",
-          "line": "aahqi5c3"
-        }
-      ]
+      "word": "frightening thing"
     }
   ],
   "traditional": "恐怖嘢",
   "jyutping": "hung2 bou3 je5",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vng6ro6o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925499"
+    },
+    {
+      "id": "aahqi5c3",
+      "corpus": "cantohok",
+      "line": "aahqi5c3"
+    }
+  ]
 }

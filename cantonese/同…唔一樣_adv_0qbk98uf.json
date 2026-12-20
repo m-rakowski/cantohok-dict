@@ -1,57 +1,57 @@
 {
   "id": "0qbk98uf",
   "partOfSpeech": "adv",
+  "meaning": "differently from, unlike",
   "english": [
     {
       "id": "cqvhu3s2",
-      "word": "differently",
-      "meaning": "differently from, unlike",
-      "note": "what you compare with goes between 同 tung4 and 唔一樣 m4 jat1 joeng6: 同我唔一樣 tung4 ngo5 m4 jat1 joeng6 \"unlike me\"",
-      "exampleSentences": [
-        {
-          "id": "sf0ovpx0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604956"
-        },
-        {
-          "id": "p4glt1hc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37579571"
-        },
-        {
-          "id": "z188on8v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33421718"
-        },
-        {
-          "id": "nit7idyl",
-          "corpus": "cantohok",
-          "line": "nit7idyl"
-        },
-        {
-          "id": "co6znf0n",
-          "corpus": "cantohok",
-          "line": "iv0gms09"
-        },
-        {
-          "id": "vbr7vit3",
-          "corpus": "hambaanglaang",
-          "line": "00041#0002"
-        },
-        {
-          "id": "9oe5cpmt",
-          "corpus": "hambaanglaang",
-          "line": "00041#0006"
-        },
-        {
-          "id": "m8kg4p2j",
-          "corpus": "hambaanglaang",
-          "line": "00002#0020"
-        }
-      ]
+      "word": "differently"
     }
   ],
   "traditional": "同…唔一樣",
   "jyutping": "tung4 … m4 jat1 joeng6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "what you compare with goes between 同 tung4 and 唔一樣 m4 jat1 joeng6: 同我唔一樣 tung4 ngo5 m4 jat1 joeng6 \"unlike me\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "sf0ovpx0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604956"
+    },
+    {
+      "id": "p4glt1hc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37579571"
+    },
+    {
+      "id": "z188on8v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33421718"
+    },
+    {
+      "id": "nit7idyl",
+      "corpus": "cantohok",
+      "line": "nit7idyl"
+    },
+    {
+      "id": "co6znf0n",
+      "corpus": "cantohok",
+      "line": "iv0gms09"
+    },
+    {
+      "id": "vbr7vit3",
+      "corpus": "hambaanglaang",
+      "line": "00041#0002"
+    },
+    {
+      "id": "9oe5cpmt",
+      "corpus": "hambaanglaang",
+      "line": "00041#0006"
+    },
+    {
+      "id": "m8kg4p2j",
+      "corpus": "hambaanglaang",
+      "line": "00002#0020"
+    }
+  ]
 }

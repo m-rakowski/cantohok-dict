@@ -1,36 +1,32 @@
 {
   "id": "a3h0izqk",
   "partOfSpeech": "adj",
+  "meaning": "dear, beloved (affectionate)",
   "english": [
     {
       "id": "f86vhexg",
-      "word": "darling",
-      "meaning": "dear, beloved (affectionate)",
-      "note": "goes before the person as [親愛嘅 can1 oi3 ge3](7ki4d501). Sounds formal, typical of letters and greetings",
-      "exampleSentences": [
-        {
-          "id": "atsp6wwl",
-          "corpus": "cantohok",
-          "line": "atsp6wwl"
-        }
-      ]
+      "word": "darling"
     },
     {
       "id": "qboex839",
-      "word": "dear",
-      "meaning": "dear, beloved (affectionate)",
-      "register": "written",
-      "note": "goes before the person as [親愛嘅 can1 oi3 ge3](7ki4d501). Sounds formal, typical of letters and greetings",
-      "exampleSentences": [
-        {
-          "id": "3593shf5",
-          "corpus": "cantohok",
-          "line": "3593shf5"
-        }
-      ]
+      "word": "dear"
     }
   ],
   "traditional": "親愛",
   "jyutping": "can1 oi3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "goes before the person as [親愛嘅 can1 oi3 ge3](7ki4d501). Sounds formal, typical of letters and greetings",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "atsp6wwl",
+      "corpus": "cantohok",
+      "line": "atsp6wwl"
+    },
+    {
+      "id": "3593shf5",
+      "corpus": "cantohok",
+      "line": "3593shf5"
+    }
+  ]
 }

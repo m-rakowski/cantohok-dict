@@ -1,37 +1,32 @@
 {
   "id": "5mpjy7pr",
   "partOfSpeech": "noun",
+  "meaning": "puzzlement, being confused",
   "english": [
     {
       "id": "h5hrsmzi",
-      "word": "bewilderment",
-      "meaning": "puzzlement, being confused",
-      "register": "written",
-      "note": "written and formal. For \"puzzled\" see the adjective [困惑 kwan3 waak6](42q8h2b0)",
-      "exampleSentences": [
-        {
-          "id": "9na2ghak",
-          "corpus": "cantohok",
-          "line": "9na2ghak"
-        }
-      ]
+      "word": "bewilderment"
     },
     {
       "id": "x93zutla",
-      "word": "confusion",
-      "meaning": "puzzlement, being confused",
-      "register": "written",
-      "note": "written and formal. For \"puzzled\" see the adjective [困惑 kwan3 waak6](42q8h2b0)",
-      "exampleSentences": [
-        {
-          "id": "tysigern",
-          "corpus": "cantohok",
-          "line": "b5ln0djf"
-        }
-      ]
+      "word": "confusion"
     }
   ],
   "traditional": "困惑",
   "jyutping": "kwan3 waak6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. For \"puzzled\" see the adjective [困惑 kwan3 waak6](42q8h2b0)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9na2ghak",
+      "corpus": "cantohok",
+      "line": "9na2ghak"
+    },
+    {
+      "id": "tysigern",
+      "corpus": "cantohok",
+      "line": "b5ln0djf"
+    }
+  ]
 }

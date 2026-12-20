@@ -1,32 +1,32 @@
 {
   "id": "64m5iusu",
   "partOfSpeech": "noun",
+  "meaning": "person buying something in a sale",
   "english": [
     {
       "id": "m7993d3d",
-      "word": "buyer",
-      "meaning": "person buying something in a sale",
-      "note": "opposite: [賣家 maai6 gaa1](p1g2iia8) \"seller\"",
-      "exampleSentences": [
-        {
-          "id": "th878wqn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39312015"
-        },
-        {
-          "id": "qe2bedxf",
-          "corpus": "cantohok",
-          "line": "qe2bedxf"
-        },
-        {
-          "id": "bk7mbrjj",
-          "corpus": "cantohok",
-          "line": "lqxi8613"
-        }
-      ]
+      "word": "buyer"
     }
   ],
   "traditional": "買家",
   "jyutping": "maai5 gaa1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "opposite: [賣家 maai6 gaa1](p1g2iia8) \"seller\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "th878wqn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39312015"
+    },
+    {
+      "id": "qe2bedxf",
+      "corpus": "cantohok",
+      "line": "qe2bedxf"
+    },
+    {
+      "id": "bk7mbrjj",
+      "corpus": "cantohok",
+      "line": "lqxi8613"
+    }
+  ]
 }

@@ -1,70 +1,66 @@
 {
   "id": "hu2p7bhd",
   "partOfSpeech": "noun",
+  "meaning": "page on a website",
   "english": [
     {
       "id": "26jem25g",
-      "word": "page",
-      "meaning": "page on a website",
-      "note": "Careful: only for the internet. A page in a book is [頁 jip6](5zfbwzkw)",
-      "exampleSentences": [
-        {
-          "id": "uktt9u8c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32351676"
-        },
-        {
-          "id": "kcalpjxt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966288"
-        },
-        {
-          "id": "ie4y1v6f",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852380"
-        },
-        {
-          "id": "38q6pa05",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32386591"
-        },
-        {
-          "id": "ib7amd9j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40812646"
-        },
-        {
-          "id": "abgquehx",
-          "corpus": "cantohok",
-          "line": "am0t9klx"
-        },
-        {
-          "id": "uxsobg1s",
-          "corpus": "cantohok",
-          "line": "f7rj3dhy"
-        }
-      ]
+      "word": "page"
     },
     {
       "id": "1skflb7k",
-      "word": "web page",
-      "meaning": "page on a website",
-      "note": "Careful: only for the internet. A page in a book is [頁 jip6](5zfbwzkw)",
-      "exampleSentences": [
-        {
-          "id": "41iw9r5y",
-          "corpus": "cantohok",
-          "line": "vic4mn4s"
-        },
-        {
-          "id": "tkl0m89u",
-          "corpus": "cantohok",
-          "line": "0rngprsd"
-        }
-      ]
+      "word": "web page"
     }
   ],
   "traditional": "網頁",
   "jyutping": "mong5 jip6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: only for the internet. A page in a book is [頁 jip6](5zfbwzkw)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uktt9u8c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32351676"
+    },
+    {
+      "id": "kcalpjxt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966288"
+    },
+    {
+      "id": "ie4y1v6f",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852380"
+    },
+    {
+      "id": "38q6pa05",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32386591"
+    },
+    {
+      "id": "ib7amd9j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40812646"
+    },
+    {
+      "id": "abgquehx",
+      "corpus": "cantohok",
+      "line": "am0t9klx"
+    },
+    {
+      "id": "uxsobg1s",
+      "corpus": "cantohok",
+      "line": "f7rj3dhy"
+    },
+    {
+      "id": "41iw9r5y",
+      "corpus": "cantohok",
+      "line": "vic4mn4s"
+    },
+    {
+      "id": "tkl0m89u",
+      "corpus": "cantohok",
+      "line": "0rngprsd"
+    }
+  ]
 }

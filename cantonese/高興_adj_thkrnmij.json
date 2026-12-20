@@ -1,68 +1,60 @@
 {
   "id": "thkrnmij",
   "partOfSpeech": "adj",
+  "meaning": "glad, pleased",
   "english": [
     {
       "id": "qgeryqq3",
-      "word": "glad",
-      "meaning": "glad, pleased",
-      "note": "eg. 好高興見到你 hou2 gou1 hing3 gin3 dou2 nei5 \"happy to see you\". In everyday chat, [開心 hoi1 sam1](l9kv3shp) is the more usual word for \"happy\"",
-      "exampleSentences": [
-        {
-          "id": "pgv0fhjy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057703"
-        }
-      ]
+      "word": "glad"
     },
     {
       "id": "x7qtstby",
-      "word": "pleased",
-      "meaning": "glad, pleased",
-      "note": "eg. 好高興見到你 hou2 gou1 hing3 gin3 dou2 nei5 \"happy to see you\". In everyday chat, [開心 hoi1 sam1](l9kv3shp) is the more usual word for \"happy\"",
-      "exampleSentences": [
-        {
-          "id": "2xywaw43",
-          "corpus": "cantohok",
-          "line": "2xywaw43"
-        },
-        {
-          "id": "cmmhs01n",
-          "corpus": "tatoeba",
-          "line": "2355740"
-        }
-      ]
+      "word": "pleased"
     },
     {
       "id": "ks9nroih",
-      "word": "happy",
-      "meaning": "glad, pleased",
-      "note": "eg. 好高興見到你 hou2 gou1 hing3 gin3 dou2 nei5 \"happy to see you\". In everyday chat, [開心 hoi1 sam1](l9kv3shp) is the more usual word for \"happy\"",
-      "exampleSentences": [
-        {
-          "id": "9xunz5mj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929066"
-        },
-        {
-          "id": "cs2los0n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925495"
-        },
-        {
-          "id": "du61eoxy",
-          "corpus": "tatoeba",
-          "line": "5375391"
-        },
-        {
-          "id": "xf0cdgq1",
-          "corpus": "cantohok",
-          "line": "xf0cdgq1"
-        }
-      ]
+      "word": "happy"
     }
   ],
   "traditional": "高興",
   "jyutping": "gou1 hing3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 好高興見到你 hou2 gou1 hing3 gin3 dou2 nei5 \"happy to see you\". In everyday chat, [開心 hoi1 sam1](l9kv3shp) is the more usual word for \"happy\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "pgv0fhjy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057703"
+    },
+    {
+      "id": "2xywaw43",
+      "corpus": "cantohok",
+      "line": "2xywaw43"
+    },
+    {
+      "id": "cmmhs01n",
+      "corpus": "tatoeba",
+      "line": "2355740"
+    },
+    {
+      "id": "9xunz5mj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929066"
+    },
+    {
+      "id": "cs2los0n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925495"
+    },
+    {
+      "id": "du61eoxy",
+      "corpus": "tatoeba",
+      "line": "5375391"
+    },
+    {
+      "id": "xf0cdgq1",
+      "corpus": "cantohok",
+      "line": "xf0cdgq1"
+    }
+  ]
 }

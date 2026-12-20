@@ -1,26 +1,26 @@
 {
   "id": "oa9b90hj",
   "partOfSpeech": "noun",
+  "meaning": "position in a ranking",
   "english": [
     {
       "id": "8sk1p1od",
-      "word": "ranking",
-      "meaning": "position in a ranking",
-      "exampleSentences": [
-        {
-          "id": "qyzyo3iq",
-          "corpus": "hkcancor",
-          "line": "e864ac0e3cfdc4a2"
-        },
-        {
-          "id": "djdbl8pa",
-          "corpus": "cantohok",
-          "line": "k4udomsr"
-        }
-      ]
+      "word": "ranking"
     }
   ],
   "traditional": "排位",
   "jyutping": "paai4 wai2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qyzyo3iq",
+      "corpus": "hkcancor",
+      "line": "e864ac0e3cfdc4a2"
+    },
+    {
+      "id": "djdbl8pa",
+      "corpus": "cantohok",
+      "line": "k4udomsr"
+    }
+  ]
 }

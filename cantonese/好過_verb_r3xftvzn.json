@@ -1,27 +1,27 @@
 {
   "id": "r3xftvzn",
   "partOfSpeech": "verb",
+  "meaning": "to be better than",
   "english": [
     {
       "id": "qt6x8hxi",
-      "word": "exceed",
-      "meaning": "to be better than",
-      "note": "\"exceed\" only in the sense of being better. For going over a number or amount see: 超過 ciu1 gwo3",
-      "exampleSentences": [
-        {
-          "id": "t5kiqmw4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38885871"
-        },
-        {
-          "id": "qhh1shxr",
-          "corpus": "cantohok",
-          "line": "tjlhln04"
-        }
-      ]
+      "word": "exceed"
     }
   ],
   "traditional": "好過",
   "jyutping": "hou2 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "\"exceed\" only in the sense of being better. For going over a number or amount see: 超過 ciu1 gwo3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "t5kiqmw4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38885871"
+    },
+    {
+      "id": "qhh1shxr",
+      "corpus": "cantohok",
+      "line": "tjlhln04"
+    }
+  ]
 }

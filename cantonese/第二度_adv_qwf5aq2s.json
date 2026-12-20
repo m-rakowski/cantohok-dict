@@ -1,32 +1,32 @@
 {
   "id": "qwf5aq2s",
   "partOfSpeech": "adv",
+  "meaning": "in or to another place",
   "english": [
     {
       "id": "a881l58k",
-      "word": "elsewhere",
-      "meaning": "in or to another place",
-      "note": "spoken. A more formal choice is [其他地方 kei4 taa1 dei6 fong1](rj1q0xy1)",
-      "exampleSentences": [
-        {
-          "id": "z79o37qp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40762717"
-        },
-        {
-          "id": "unk8sczv",
-          "corpus": "cantohok",
-          "line": "unk8sczv"
-        },
-        {
-          "id": "7s7dn0et",
-          "corpus": "cantohok",
-          "line": "30fwjsbk"
-        }
-      ]
+      "word": "elsewhere"
     }
   ],
   "traditional": "第二度",
   "jyutping": "dai6 ji6 dou6",
-  "cantonesePartOfSpeech": "place word"
+  "note": "spoken. A more formal choice is [其他地方 kei4 taa1 dei6 fong1](rj1q0xy1)",
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "z79o37qp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40762717"
+    },
+    {
+      "id": "unk8sczv",
+      "corpus": "cantohok",
+      "line": "unk8sczv"
+    },
+    {
+      "id": "7s7dn0et",
+      "corpus": "cantohok",
+      "line": "30fwjsbk"
+    }
+  ]
 }

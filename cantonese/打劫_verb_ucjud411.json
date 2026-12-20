@@ -1,50 +1,46 @@
 {
   "id": "ucjud411",
   "partOfSpeech": "verb",
+  "meaning": "rob or mug by force",
   "english": [
     {
       "id": "dii01i6x",
-      "word": "rob",
-      "meaning": "rob or mug by force",
-      "note": "the person or place robbed goes right after it: 打劫銀行 daa2 gip3 ngan4 hong4 \"rob a bank\"",
-      "exampleSentences": [
-        {
-          "id": "3siw7bop",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173649"
-        },
-        {
-          "id": "8y53tu9u",
-          "corpus": "tatoeba",
-          "line": "1363557"
-        },
-        {
-          "id": "csdp9j0o",
-          "corpus": "cantohok",
-          "line": "zfvltx9e"
-        },
-        {
-          "id": "weyqbtg7",
-          "corpus": "cantohok",
-          "line": "weyqbtg7"
-        }
-      ]
+      "word": "rob"
     },
     {
       "id": "nhr488jh",
-      "word": "mug",
-      "meaning": "rob or mug by force",
-      "note": "the person or place robbed goes right after it: 打劫銀行 daa2 gip3 ngan4 hong4 \"rob a bank\"",
-      "exampleSentences": [
-        {
-          "id": "z26lvfyc",
-          "corpus": "cantohok",
-          "line": "z26lvfyc"
-        }
-      ]
+      "word": "mug"
     }
   ],
   "traditional": "打劫",
   "jyutping": "daa2 gip3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person or place robbed goes right after it: 打劫銀行 daa2 gip3 ngan4 hong4 \"rob a bank\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "3siw7bop",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173649"
+    },
+    {
+      "id": "8y53tu9u",
+      "corpus": "tatoeba",
+      "line": "1363557"
+    },
+    {
+      "id": "csdp9j0o",
+      "corpus": "cantohok",
+      "line": "zfvltx9e"
+    },
+    {
+      "id": "weyqbtg7",
+      "corpus": "cantohok",
+      "line": "weyqbtg7"
+    },
+    {
+      "id": "z26lvfyc",
+      "corpus": "cantohok",
+      "line": "z26lvfyc"
+    }
+  ]
 }

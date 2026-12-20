@@ -1,37 +1,37 @@
 {
   "id": "0dx0osx4",
   "partOfSpeech": "pron",
+  "meaning": "most people",
   "english": [
     {
       "id": "aw5vabih",
-      "word": "most",
-      "meaning": "most people",
-      "note": "only for people. For \"most of\" in general see: 大部分 daai6 bou6 fan6",
-      "exampleSentences": [
-        {
-          "id": "26khfqy1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32299549"
-        },
-        {
-          "id": "sozc5qhq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671324"
-        },
-        {
-          "id": "ixc8w5n9",
-          "corpus": "cantohok",
-          "line": "ixc8w5n9"
-        },
-        {
-          "id": "wcf6urpb",
-          "corpus": "cantohok",
-          "line": "nbs8amq1"
-        }
-      ]
+      "word": "most"
     }
   ],
   "traditional": "多數人",
   "jyutping": "do1 sou3 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "only for people. For \"most of\" in general see: 大部分 daai6 bou6 fan6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "26khfqy1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32299549"
+    },
+    {
+      "id": "sozc5qhq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671324"
+    },
+    {
+      "id": "ixc8w5n9",
+      "corpus": "cantohok",
+      "line": "ixc8w5n9"
+    },
+    {
+      "id": "wcf6urpb",
+      "corpus": "cantohok",
+      "line": "nbs8amq1"
+    }
+  ]
 }

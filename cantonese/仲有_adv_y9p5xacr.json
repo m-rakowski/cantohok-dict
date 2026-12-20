@@ -1,83 +1,76 @@
 {
   "id": "y9p5xacr",
   "partOfSpeech": "adv",
+  "meaning": "also, and another thing (adding a point)",
   "english": [
     {
       "id": "pt7p8mtx",
-      "word": "besides",
-      "meaning": "also, and another thing (adding a point)",
-      "note": "goes at the start of the added point: 仲有，我要返工 zung6 jau5, ngo5 jiu3 faan1 gung1 \"also, I have to work\". Careful: for \"too\" as in \"me too\" use 都 dou1: 我都去 ngo5 dou1 heoi3 \"I'm going too\"",
-      "exampleSentences": [
-        {
-          "id": "ck01uuv0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39116388"
-        },
-        {
-          "id": "buh645fk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39016874"
-        },
-        {
-          "id": "20y6z3c1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263581"
-        },
-        {
-          "id": "i6i861js",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800311"
-        },
-        {
-          "id": "wqixpni4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40749911"
-        },
-        {
-          "id": "ybzp5xev",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40650069"
-        },
-        {
-          "id": "gkqa15z6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39311540"
-        },
-        {
-          "id": "9twhaajr",
-          "corpus": "cantohok",
-          "line": "9twhaajr"
-        }
-      ]
+      "word": "besides"
     },
     {
       "id": "yxxwxilh",
-      "word": "moreover",
-      "meaning": "also, and another thing (adding a point)",
-      "note": "goes at the start of the added point: 仲有，我要返工 zung6 jau5, ngo5 jiu3 faan1 gung1 \"also, I have to work\". Careful: for \"too\" as in \"me too\" use 都 dou1: 我都去 ngo5 dou1 heoi3 \"I'm going too\"",
-      "exampleSentences": [
-        {
-          "id": "7myuihxs",
-          "corpus": "cantohok",
-          "line": "7myuihxs"
-        },
-        {
-          "id": "wmg6yxem",
-          "corpus": "hambaanglaang",
-          "line": "00195p#0046"
-        }
-      ]
+      "word": "moreover"
     },
     {
       "id": "585kq937",
-      "word": "also",
-      "meaning": "also, and another thing (adding a point)",
-      "note": "goes at the start of the added point: 仲有，我要返工 zung6 jau5, ngo5 jiu3 faan1 gung1 \"also, I have to work\". Careful: for \"too\" as in \"me too\" use 都 dou1: 我都去 ngo5 dou1 heoi3 \"I'm going too\"",
-      "exampleSentences": []
+      "word": "also"
     }
   ],
   "traditional": "仲有",
   "jyutping": "zung6 jau5",
+  "note": "goes at the start of the added point: 仲有，我要返工 zung6 jau5, ngo5 jiu3 faan1 gung1 \"also, I have to work\". Careful: for \"too\" as in \"me too\" use 都 dou1: 我都去 ngo5 dou1 heoi3 \"I'm going too\"",
   "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "ck01uuv0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39116388"
+    },
+    {
+      "id": "buh645fk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39016874"
+    },
+    {
+      "id": "20y6z3c1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263581"
+    },
+    {
+      "id": "i6i861js",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800311"
+    },
+    {
+      "id": "wqixpni4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40749911"
+    },
+    {
+      "id": "ybzp5xev",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40650069"
+    },
+    {
+      "id": "gkqa15z6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39311540"
+    },
+    {
+      "id": "9twhaajr",
+      "corpus": "cantohok",
+      "line": "9twhaajr"
+    },
+    {
+      "id": "7myuihxs",
+      "corpus": "cantohok",
+      "line": "7myuihxs"
+    },
+    {
+      "id": "wmg6yxem",
+      "corpus": "hambaanglaang",
+      "line": "00195p#0046"
+    }
+  ],
   "variants": ["重有"]
 }

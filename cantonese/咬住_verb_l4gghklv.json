@@ -1,40 +1,36 @@
 {
   "id": "l4gghklv",
   "partOfSpeech": "verb",
+  "meaning": "to hold in the teeth, biting on",
   "english": [
     {
       "id": "ag23lpu8",
-      "word": "gnaw",
-      "meaning": "to hold in the teeth, biting on",
-      "note": "咬 ngaau5 alone is \"bite\"; adding 住 zyu6 means the teeth stay clamped on the thing",
-      "exampleSentences": [
-        {
-          "id": "631n7ubu",
-          "corpus": "cantohok",
-          "line": "631n7ubu"
-        }
-      ]
+      "word": "gnaw"
     },
     {
       "id": "i4mrtp7r",
-      "word": "hold in teeth",
-      "meaning": "to hold in the teeth, biting on",
-      "note": "咬 ngaau5 alone is \"bite\"; adding 住 zyu6 means the teeth stay clamped on the thing",
-      "exampleSentences": [
-        {
-          "id": "m9fgorkl",
-          "corpus": "cantohok",
-          "line": "380tqnhv"
-        },
-        {
-          "id": "xq03uqeq",
-          "corpus": "hambaanglaang",
-          "line": "00247p#0011"
-        }
-      ]
+      "word": "hold in teeth"
     }
   ],
   "traditional": "咬住",
   "jyutping": "ngaau5 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "咬 ngaau5 alone is \"bite\"; adding 住 zyu6 means the teeth stay clamped on the thing",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "631n7ubu",
+      "corpus": "cantohok",
+      "line": "631n7ubu"
+    },
+    {
+      "id": "m9fgorkl",
+      "corpus": "cantohok",
+      "line": "380tqnhv"
+    },
+    {
+      "id": "xq03uqeq",
+      "corpus": "hambaanglaang",
+      "line": "00247p#0011"
+    }
+  ]
 }

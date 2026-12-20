@@ -1,38 +1,35 @@
 {
   "id": "0gypz2cl",
   "partOfSpeech": "noun",
+  "meaning": "the killing of a person; murder",
   "english": [
     {
       "id": "btvfnasm",
-      "word": "murder",
-      "meaning": "the killing of a person; murder",
-      "exampleSentences": [
-        {
-          "id": "3jgq16r0",
-          "corpus": "cantohok",
-          "line": "g7o64mqw"
-        },
-        {
-          "id": "ujjawsai",
-          "corpus": "cantohok",
-          "line": "ujjawsai"
-        }
-      ]
+      "word": "murder"
     },
     {
       "id": "dnofp3tx",
-      "word": "killing",
-      "meaning": "the killing of a person; murder",
-      "exampleSentences": [
-        {
-          "id": "hrpxtlo3",
-          "corpus": "cantohok",
-          "line": "hrpxtlo3"
-        }
-      ]
+      "word": "killing"
     }
   ],
   "traditional": "殺人",
   "jyutping": "saat3 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3jgq16r0",
+      "corpus": "cantohok",
+      "line": "g7o64mqw"
+    },
+    {
+      "id": "ujjawsai",
+      "corpus": "cantohok",
+      "line": "ujjawsai"
+    },
+    {
+      "id": "hrpxtlo3",
+      "corpus": "cantohok",
+      "line": "hrpxtlo3"
+    }
+  ]
 }

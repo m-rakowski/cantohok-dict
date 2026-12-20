@@ -1,99 +1,83 @@
 {
   "id": "xlgsmca0",
   "partOfSpeech": "pron",
+  "meaning": "self, oneself",
   "english": [
     {
       "id": "5b5z7m1x",
-      "word": "yourself",
-      "meaning": "self, oneself",
-      "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
-      "exampleSentences": [
-        {
-          "id": "3yu5myfk",
-          "corpus": "tatoeba",
-          "line": "426242"
-        },
-        {
-          "id": "9rtjjzak",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39513067"
-        },
-        {
-          "id": "pzoea3n9",
-          "corpus": "cantohok",
-          "line": "pzoea3n9"
-        },
-        {
-          "id": "l47ei3uv",
-          "corpus": "tatoeba",
-          "line": "9541320"
-        }
-      ]
+      "word": "yourself"
     },
     {
       "id": "1p9uzwqe",
-      "word": "myself",
-      "meaning": "self, oneself",
-      "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
-      "exampleSentences": [
-        {
-          "id": "hw4hhd7y",
-          "corpus": "tatoeba",
-          "line": "7987787"
-        },
-        {
-          "id": "fst6sjbv",
-          "corpus": "cantohok",
-          "line": "fst6sjbv"
-        }
-      ]
+      "word": "myself"
     },
     {
       "id": "7t00oygu",
-      "word": "himself",
-      "meaning": "self, oneself",
-      "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
-      "exampleSentences": [
-        {
-          "id": "n55wwj56",
-          "corpus": "tatoeba",
-          "line": "6318073"
-        },
-        {
-          "id": "rah3vhu2",
-          "corpus": "cantohok",
-          "line": "rah3vhu2"
-        }
-      ]
+      "word": "himself"
     },
     {
       "id": "vpbopf0k",
-      "word": "themselves",
-      "meaning": "self, oneself",
-      "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
-      "exampleSentences": [
-        {
-          "id": "dhvaamfe",
-          "corpus": "cantohok",
-          "line": "mja6a1fo"
-        }
-      ]
+      "word": "themselves"
     },
     {
       "id": "ddloz70p",
-      "word": "itself",
-      "meaning": "self, oneself",
-      "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
-      "exampleSentences": [
-        {
-          "id": "xecue0xy",
-          "corpus": "cantohok",
-          "line": "xecue0xy"
-        }
-      ]
+      "word": "itself"
     }
   ],
   "traditional": "自己",
   "jyutping": "zi6 gei2",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "same word for every person; put the pronoun in front to say who: [我自己 ngo5 zi6 gei2](8ac2fd97) \"myself\", [佢自己 keoi5 zi6 gei2](cp9zowkt) \"himself, herself\". Before a verb, it means doing it yourself: 你應該自己同老師講 nei5 jing1 goi1 zi6 gei2 tung4 lou5 si1 gong2 \"you should tell the teacher yourself\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "3yu5myfk",
+      "corpus": "tatoeba",
+      "line": "426242"
+    },
+    {
+      "id": "9rtjjzak",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39513067"
+    },
+    {
+      "id": "pzoea3n9",
+      "corpus": "cantohok",
+      "line": "pzoea3n9"
+    },
+    {
+      "id": "l47ei3uv",
+      "corpus": "tatoeba",
+      "line": "9541320"
+    },
+    {
+      "id": "hw4hhd7y",
+      "corpus": "tatoeba",
+      "line": "7987787"
+    },
+    {
+      "id": "fst6sjbv",
+      "corpus": "cantohok",
+      "line": "fst6sjbv"
+    },
+    {
+      "id": "n55wwj56",
+      "corpus": "tatoeba",
+      "line": "6318073"
+    },
+    {
+      "id": "rah3vhu2",
+      "corpus": "cantohok",
+      "line": "rah3vhu2"
+    },
+    {
+      "id": "dhvaamfe",
+      "corpus": "cantohok",
+      "line": "mja6a1fo"
+    },
+    {
+      "id": "xecue0xy",
+      "corpus": "cantohok",
+      "line": "xecue0xy"
+    }
+  ]
 }

@@ -1,26 +1,26 @@
 {
   "id": "7i7kgg46",
   "partOfSpeech": "adj",
+  "meaning": "accepted through long-standing custom",
   "english": [
     {
       "id": "o5ad3dx0",
-      "word": "conventional",
-      "meaning": "accepted through long-standing custom",
-      "exampleSentences": [
-        {
-          "id": "kp5xgfss",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39209652"
-        },
-        {
-          "id": "yaqvhupc",
-          "corpus": "cantohok",
-          "line": "yaqvhupc"
-        }
-      ]
+      "word": "conventional"
     }
   ],
   "traditional": "約定俗成",
   "jyutping": "joek3 ding6 zuk6 sing4",
-  "cantonesePartOfSpeech": "idiom"
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "kp5xgfss",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39209652"
+    },
+    {
+      "id": "yaqvhupc",
+      "corpus": "cantohok",
+      "line": "yaqvhupc"
+    }
+  ]
 }

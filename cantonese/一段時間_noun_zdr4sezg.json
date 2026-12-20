@@ -1,42 +1,42 @@
 {
   "id": "zdr4sezg",
   "partOfSpeech": "noun",
+  "meaning": "a period of time",
   "english": [
     {
       "id": "n9cnp9sa",
-      "word": "while",
-      "meaning": "a period of time",
-      "note": "suggests a longer stretch than [一陣 jat1 zan6](b2d88qqs) \"a moment\"",
-      "exampleSentences": [
-        {
-          "id": "09ea59hr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300601"
-        },
-        {
-          "id": "4ow9gnfd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913105"
-        },
-        {
-          "id": "2ypxjkgw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31203235"
-        },
-        {
-          "id": "5u4vgs0x",
-          "corpus": "cantohok",
-          "line": "5u4vgs0x"
-        },
-        {
-          "id": "pngk8gws",
-          "corpus": "cantohok",
-          "line": "i8cgaejh"
-        }
-      ]
+      "word": "while"
     }
   ],
   "traditional": "一段時間",
   "jyutping": "jat1 dyun6 si4 gaan3",
-  "cantonesePartOfSpeech": "time word"
+  "note": "suggests a longer stretch than [一陣 jat1 zan6](b2d88qqs) \"a moment\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "09ea59hr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300601"
+    },
+    {
+      "id": "4ow9gnfd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913105"
+    },
+    {
+      "id": "2ypxjkgw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31203235"
+    },
+    {
+      "id": "5u4vgs0x",
+      "corpus": "cantohok",
+      "line": "5u4vgs0x"
+    },
+    {
+      "id": "pngk8gws",
+      "corpus": "cantohok",
+      "line": "i8cgaejh"
+    }
+  ]
 }

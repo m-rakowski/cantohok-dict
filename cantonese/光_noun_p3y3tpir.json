@@ -1,55 +1,51 @@
 {
   "id": "p3y3tpir",
   "partOfSpeech": "noun",
+  "meaning": "visible light, glow",
   "english": [
     {
       "id": "b7ii5f03",
-      "word": "glow",
-      "meaning": "visible light, glow",
-      "note": "Careful: a light you switch on, such as a lamp, is [燈 dang1](dbg3afax). Sunlight is [陽光 joeng4 gwong1](be7fa9cq)",
-      "exampleSentences": [
-        {
-          "id": "beoluec8",
-          "corpus": "cantohok",
-          "line": "beoluec8"
-        }
-      ]
+      "word": "glow"
     },
     {
       "id": "g069503l",
-      "word": "light",
-      "meaning": "visible light, glow",
-      "note": "Careful: a light you switch on, such as a lamp, is [燈 dang1](dbg3afax). Sunlight is [陽光 joeng4 gwong1](be7fa9cq)",
-      "exampleSentences": [
-        {
-          "id": "3khl00dv",
-          "corpus": "tatoeba",
-          "line": "503193"
-        },
-        {
-          "id": "sepi09zz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114315"
-        },
-        {
-          "id": "5fagj8hc",
-          "corpus": "cantohok",
-          "line": "5fagj8hc"
-        },
-        {
-          "id": "paw350mt",
-          "corpus": "cantohok",
-          "line": "nq41klau"
-        },
-        {
-          "id": "v38ysd90",
-          "corpus": "cantohok",
-          "line": "zg85k4ry"
-        }
-      ]
+      "word": "light"
     }
   ],
   "traditional": "光",
   "jyutping": "gwong1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: a light you switch on, such as a lamp, is [燈 dang1](dbg3afax). Sunlight is [陽光 joeng4 gwong1](be7fa9cq)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "beoluec8",
+      "corpus": "cantohok",
+      "line": "beoluec8"
+    },
+    {
+      "id": "3khl00dv",
+      "corpus": "tatoeba",
+      "line": "503193"
+    },
+    {
+      "id": "sepi09zz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114315"
+    },
+    {
+      "id": "5fagj8hc",
+      "corpus": "cantohok",
+      "line": "5fagj8hc"
+    },
+    {
+      "id": "paw350mt",
+      "corpus": "cantohok",
+      "line": "nq41klau"
+    },
+    {
+      "id": "v38ysd90",
+      "corpus": "cantohok",
+      "line": "zg85k4ry"
+    }
+  ]
 }

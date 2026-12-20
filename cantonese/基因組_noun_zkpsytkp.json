@@ -1,37 +1,35 @@
 {
   "id": "zkpsytkp",
   "partOfSpeech": "noun",
+  "meaning": "genome, the complete set of genes",
   "english": [
     {
       "id": "hbd1k987",
-      "word": "genome",
-      "meaning": "genome, the complete set of genes",
-      "exampleSentences": [
-        {
-          "id": "srtsem2t",
-          "corpus": "cantohok",
-          "line": "srtsem2t"
-        },
-        {
-          "id": "bbt50ocz",
-          "corpus": "cantohok",
-          "line": "0fnr1knh"
-        },
-        {
-          "id": "ihgtxkfq",
-          "corpus": "cantohok",
-          "line": "srwfkn06"
-        }
-      ]
+      "word": "genome"
     },
     {
       "id": "qgvktemo",
-      "word": "genetic makeup",
-      "meaning": "genome, the complete set of genes",
-      "exampleSentences": []
+      "word": "genetic makeup"
     }
   ],
   "traditional": "基因組",
   "jyutping": "gei1 jan1 zou2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "srtsem2t",
+      "corpus": "cantohok",
+      "line": "srtsem2t"
+    },
+    {
+      "id": "bbt50ocz",
+      "corpus": "cantohok",
+      "line": "0fnr1knh"
+    },
+    {
+      "id": "ihgtxkfq",
+      "corpus": "cantohok",
+      "line": "srwfkn06"
+    }
+  ]
 }

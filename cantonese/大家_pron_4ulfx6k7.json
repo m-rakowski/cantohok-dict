@@ -1,71 +1,67 @@
 {
   "id": "4ulfx6k7",
   "partOfSpeech": "pron",
+  "meaning": "every person",
   "english": [
     {
       "id": "ww48n8dg",
-      "word": "everyone",
-      "meaning": "every person",
-      "note": "everyone present or in your group, eg. greeting a class or a meeting: 大家好 daai6 gaa1 hou2 \"hi everyone\"",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "3dknpyzw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32367216"
-        },
-        {
-          "id": "8wxcwiux",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40724509"
-        },
-        {
-          "id": "oe18ac62",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957877"
-        },
-        {
-          "id": "yf05et6y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32421766"
-        },
-        {
-          "id": "efgi4pem",
-          "corpus": "tatoeba",
-          "line": "3499719"
-        },
-        {
-          "id": "ev40dzmc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40747212"
-        },
-        {
-          "id": "9toh9z0c",
-          "corpus": "hambaanglaang",
-          "line": "00143p#0000"
-        },
-        {
-          "id": "ucp4dcdu",
-          "corpus": "cantohok",
-          "line": "ucp4dcdu"
-        }
-      ]
+      "word": "everyone"
     },
     {
       "id": "pok2py1o",
-      "word": "everybody",
-      "meaning": "every person",
-      "note": "everyone present or in your group, eg. greeting a class or a meeting: 大家好 daai6 gaa1 hou2 \"hi everyone\"",
-      "exampleSentences": [
-        {
-          "id": "exsiw23j",
-          "corpus": "cantohok",
-          "line": "exsiw23j"
-        }
-      ]
+      "word": "everybody"
     }
   ],
   "traditional": "大家",
   "jyutping": "daai6 gaa1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "everyone present or in your group, eg. greeting a class or a meeting: 大家好 daai6 gaa1 hou2 \"hi everyone\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "3dknpyzw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32367216"
+    },
+    {
+      "id": "8wxcwiux",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40724509"
+    },
+    {
+      "id": "oe18ac62",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957877"
+    },
+    {
+      "id": "yf05et6y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32421766"
+    },
+    {
+      "id": "efgi4pem",
+      "corpus": "tatoeba",
+      "line": "3499719"
+    },
+    {
+      "id": "ev40dzmc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40747212"
+    },
+    {
+      "id": "9toh9z0c",
+      "corpus": "hambaanglaang",
+      "line": "00143p#0000"
+    },
+    {
+      "id": "ucp4dcdu",
+      "corpus": "cantohok",
+      "line": "ucp4dcdu"
+    },
+    {
+      "id": "exsiw23j",
+      "corpus": "cantohok",
+      "line": "exsiw23j"
+    }
+  ]
 }

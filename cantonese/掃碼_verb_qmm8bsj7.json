@@ -1,27 +1,27 @@
 {
   "id": "qmm8bsj7",
   "partOfSpeech": "verb",
+  "meaning": "scan a QR code or barcode",
   "english": [
     {
       "id": "n1653i5g",
-      "word": "scan",
-      "meaning": "scan a QR code or barcode",
-      "note": "eg. paying by phone in a shop, ordering from a QR code in a restaurant. For scanning a document, see 掃描 sou3 miu4",
-      "exampleSentences": [
-        {
-          "id": "tatof9oc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38871375"
-        },
-        {
-          "id": "tpfuzk2e",
-          "corpus": "cantohok",
-          "line": "tpfuzk2e"
-        }
-      ]
+      "word": "scan"
     }
   ],
   "traditional": "掃碼",
   "jyutping": "sou3 maa5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. paying by phone in a shop, ordering from a QR code in a restaurant. For scanning a document, see 掃描 sou3 miu4",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tatof9oc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38871375"
+    },
+    {
+      "id": "tpfuzk2e",
+      "corpus": "cantohok",
+      "line": "tpfuzk2e"
+    }
+  ]
 }

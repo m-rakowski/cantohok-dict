@@ -1,27 +1,27 @@
 {
   "id": "oj8395uu",
   "partOfSpeech": "det",
+  "meaning": "no matter what or how, regardless",
   "english": [
     {
       "id": "gnhr9hue",
-      "word": "whatever",
-      "meaning": "no matter what or how, regardless",
-      "note": "usually paired with 都 dou1 later in the sentence. Careful: not the shrugging reply \"whatever\", which is 是但 si6 daan6",
-      "exampleSentences": [
-        {
-          "id": "jzde5bts",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39230101"
-        },
-        {
-          "id": "ex38qrgj",
-          "corpus": "cantohok",
-          "line": "ex38qrgj"
-        }
-      ]
+      "word": "whatever"
     }
   ],
   "traditional": "無論點",
   "jyutping": "mou4 leon6 dim2",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "usually paired with 都 dou1 later in the sentence. Careful: not the shrugging reply \"whatever\", which is 是但 si6 daan6",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "jzde5bts",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39230101"
+    },
+    {
+      "id": "ex38qrgj",
+      "corpus": "cantohok",
+      "line": "ex38qrgj"
+    }
+  ]
 }

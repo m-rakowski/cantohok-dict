@@ -1,42 +1,42 @@
 {
   "id": "49q18voa",
   "partOfSpeech": "det",
+  "meaning": "a certain, some (not saying which)",
   "english": [
     {
       "id": "pwc676g1",
-      "word": "a certain",
-      "meaning": "a certain, some (not saying which)",
-      "note": "goes before a classifier or a time word: 某個同學 mau5 go3 tung4 hok6 \"a certain classmate\", 某日 mau5 jat6 \"one day\"",
-      "exampleSentences": [
-        {
-          "id": "jsshigmz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38891173"
-        },
-        {
-          "id": "9xapk640",
-          "corpus": "hkcancor",
-          "line": "918da3ce2c7d3f32"
-        },
-        {
-          "id": "r8zvldn8",
-          "corpus": "hambaanglaang",
-          "line": "00045#0054"
-        },
-        {
-          "id": "yd4bu6bm",
-          "corpus": "hambaanglaang",
-          "line": "00230p#0001"
-        },
-        {
-          "id": "c52sfpip",
-          "corpus": "hambaanglaang",
-          "line": "00252p#0026"
-        }
-      ]
+      "word": "a certain"
     }
   ],
   "traditional": "某",
   "jyutping": "mau5",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes before a classifier or a time word: 某個同學 mau5 go3 tung4 hok6 \"a certain classmate\", 某日 mau5 jat6 \"one day\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "jsshigmz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38891173"
+    },
+    {
+      "id": "9xapk640",
+      "corpus": "hkcancor",
+      "line": "918da3ce2c7d3f32"
+    },
+    {
+      "id": "r8zvldn8",
+      "corpus": "hambaanglaang",
+      "line": "00045#0054"
+    },
+    {
+      "id": "yd4bu6bm",
+      "corpus": "hambaanglaang",
+      "line": "00230p#0001"
+    },
+    {
+      "id": "c52sfpip",
+      "corpus": "hambaanglaang",
+      "line": "00252p#0026"
+    }
+  ]
 }

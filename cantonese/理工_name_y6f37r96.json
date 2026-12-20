@@ -1,26 +1,26 @@
 {
   "id": "y6f37r96",
   "partOfSpeech": "name",
+  "meaning": "the Hong Kong Polytechnic University",
   "english": [
     {
       "id": "wlv3rj9s",
-      "word": "PolyU",
-      "meaning": "the Hong Kong Polytechnic University",
-      "exampleSentences": [
-        {
-          "id": "yoo2c2o0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40716745"
-        },
-        {
-          "id": "lcn3oz66",
-          "corpus": "hkcancor",
-          "line": "e9d68c89648beed1"
-        }
-      ]
+      "word": "PolyU"
     }
   ],
   "traditional": "理工",
   "jyutping": "lei5 gung1",
-  "cantonesePartOfSpeech": "abbreviation"
+  "cantonesePartOfSpeech": "abbreviation",
+  "exampleSentences": [
+    {
+      "id": "yoo2c2o0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40716745"
+    },
+    {
+      "id": "lcn3oz66",
+      "corpus": "hkcancor",
+      "line": "e9d68c89648beed1"
+    }
+  ]
 }

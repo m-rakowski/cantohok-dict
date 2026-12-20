@@ -1,63 +1,60 @@
 {
   "id": "xzae2ybl",
   "partOfSpeech": "noun",
+  "meaning": "physical spot where something is; place on a team",
   "english": [
     {
       "id": "y6vehz4q",
-      "word": "position",
-      "meaning": "physical spot where something is; place on a team",
-      "exampleSentences": [
-        {
-          "id": "zyjrs1dn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31203381"
-        },
-        {
-          "id": "sxrux0bj",
-          "corpus": "cantohok",
-          "line": "sxrux0bj"
-        },
-        {
-          "id": "7538i6sw",
-          "corpus": "cantohok",
-          "line": "akgpukaz"
-        },
-        {
-          "id": "uohj3t8h",
-          "corpus": "cantohok",
-          "line": "xou911sl"
-        }
-      ]
+      "word": "position"
     },
     {
       "id": "68p77i9q",
-      "word": "location",
-      "meaning": "physical spot where something is; place on a team",
-      "exampleSentences": [
-        {
-          "id": "a5282gfj",
-          "corpus": "cantohok",
-          "line": "a5282gfj"
-        },
-        {
-          "id": "86gxmc2j",
-          "corpus": "cantohok",
-          "line": "61dt9wea"
-        },
-        {
-          "id": "y2qty10q",
-          "corpus": "cantohok",
-          "line": "a7ydov7k"
-        },
-        {
-          "id": "osfaryoc",
-          "corpus": "cantohok",
-          "line": "ldxb5ybk"
-        }
-      ]
+      "word": "location"
     }
   ],
   "traditional": "位置",
   "jyutping": "wai6 zi3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zyjrs1dn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31203381"
+    },
+    {
+      "id": "sxrux0bj",
+      "corpus": "cantohok",
+      "line": "sxrux0bj"
+    },
+    {
+      "id": "7538i6sw",
+      "corpus": "cantohok",
+      "line": "akgpukaz"
+    },
+    {
+      "id": "uohj3t8h",
+      "corpus": "cantohok",
+      "line": "xou911sl"
+    },
+    {
+      "id": "a5282gfj",
+      "corpus": "cantohok",
+      "line": "a5282gfj"
+    },
+    {
+      "id": "86gxmc2j",
+      "corpus": "cantohok",
+      "line": "61dt9wea"
+    },
+    {
+      "id": "y2qty10q",
+      "corpus": "cantohok",
+      "line": "a7ydov7k"
+    },
+    {
+      "id": "osfaryoc",
+      "corpus": "cantohok",
+      "line": "ldxb5ybk"
+    }
+  ]
 }

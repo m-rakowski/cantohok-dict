@@ -1,58 +1,50 @@
 {
   "id": "fckh8hy6",
   "partOfSpeech": "verb",
+  "meaning": "mix things together",
   "english": [
     {
       "id": "4kluxkzp",
-      "word": "blend",
-      "meaning": "mix things together",
-      "note": "often followed by 一齊: 撈埋一齊 lou1 maai4 jat1 cai4 \"mix together\"",
-      "exampleSentences": [
-        {
-          "id": "tdtoz77d",
-          "corpus": "cantohok",
-          "line": "tdtoz77d"
-        }
-      ]
+      "word": "blend"
     },
     {
       "id": "dffzy7im",
-      "word": "mix",
-      "meaning": "mix things together",
-      "note": "often followed by 一齊: 撈埋一齊 lou1 maai4 jat1 cai4 \"mix together\"",
-      "exampleSentences": [
-        {
-          "id": "0jdfbaa6",
-          "corpus": "cantohok",
-          "line": "0jdfbaa6"
-        },
-        {
-          "id": "0sn810ny",
-          "corpus": "tatoeba",
-          "line": "422036"
-        }
-      ]
+      "word": "mix"
     },
     {
       "id": "mkep9c53",
-      "word": "combine",
-      "meaning": "mix things together",
-      "note": "often followed by 一齊: 撈埋一齊 lou1 maai4 jat1 cai4 \"mix together\"",
-      "exampleSentences": [
-        {
-          "id": "bmjhukbu",
-          "corpus": "cantohok",
-          "line": "bmjhukbu"
-        },
-        {
-          "id": "opiok4bf",
-          "corpus": "cantohok",
-          "line": "ljmtf02k"
-        }
-      ]
+      "word": "combine"
     }
   ],
   "traditional": "撈埋",
   "jyutping": "lou1 maai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "often followed by 一齊: 撈埋一齊 lou1 maai4 jat1 cai4 \"mix together\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "tdtoz77d",
+      "corpus": "cantohok",
+      "line": "tdtoz77d"
+    },
+    {
+      "id": "0jdfbaa6",
+      "corpus": "cantohok",
+      "line": "0jdfbaa6"
+    },
+    {
+      "id": "0sn810ny",
+      "corpus": "tatoeba",
+      "line": "422036"
+    },
+    {
+      "id": "bmjhukbu",
+      "corpus": "cantohok",
+      "line": "bmjhukbu"
+    },
+    {
+      "id": "opiok4bf",
+      "corpus": "cantohok",
+      "line": "ljmtf02k"
+    }
+  ]
 }

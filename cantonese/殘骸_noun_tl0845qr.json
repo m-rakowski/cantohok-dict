@@ -1,36 +1,32 @@
 {
   "id": "tl0845qr",
   "partOfSpeech": "noun",
+  "meaning": "wreckage, remains of something destroyed",
   "english": [
     {
       "id": "1hg6kix6",
-      "word": "wreck",
-      "meaning": "wreckage, remains of something destroyed",
-      "note": "rather formal, written",
-      "exampleSentences": [
-        {
-          "id": "zptkd46j",
-          "corpus": "cantohok",
-          "line": "zptkd46j"
-        }
-      ]
+      "word": "wreck"
     },
     {
       "id": "6bf8fabl",
-      "word": "debris",
-      "meaning": "wreckage, remains of something destroyed",
-      "register": "written",
-      "note": "rather formal, written",
-      "exampleSentences": [
-        {
-          "id": "gedndpwt",
-          "corpus": "cantohok",
-          "line": "gedndpwt"
-        }
-      ]
+      "word": "debris"
     }
   ],
   "traditional": "殘骸",
   "jyutping": "caan4 haai4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "rather formal, written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zptkd46j",
+      "corpus": "cantohok",
+      "line": "zptkd46j"
+    },
+    {
+      "id": "gedndpwt",
+      "corpus": "cantohok",
+      "line": "gedndpwt"
+    }
+  ]
 }

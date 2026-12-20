@@ -1,37 +1,32 @@
 {
   "id": "mr6wjlp6",
   "partOfSpeech": "noun",
+  "meaning": "permission or consent, being allowed",
   "english": [
     {
       "id": "1q2sdvip",
-      "word": "consent",
-      "meaning": "permission or consent, being allowed",
-      "register": "written",
-      "note": "written and formal, mostly for official permission",
-      "exampleSentences": [
-        {
-          "id": "g4x33hrv",
-          "corpus": "cantohok",
-          "line": "g4x33hrv"
-        }
-      ]
+      "word": "consent"
     },
     {
       "id": "jyhp5e7q",
-      "word": "permission",
-      "meaning": "permission or consent, being allowed",
-      "register": "written",
-      "note": "written and formal, mostly for official permission",
-      "exampleSentences": [
-        {
-          "id": "ahm17fua",
-          "corpus": "cantohok",
-          "line": "ahm17fua"
-        }
-      ]
+      "word": "permission"
     }
   ],
   "traditional": "許可",
   "jyutping": "heoi2 ho2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal, mostly for official permission",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "g4x33hrv",
+      "corpus": "cantohok",
+      "line": "g4x33hrv"
+    },
+    {
+      "id": "ahm17fua",
+      "corpus": "cantohok",
+      "line": "ahm17fua"
+    }
+  ]
 }

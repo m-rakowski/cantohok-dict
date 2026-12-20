@@ -1,33 +1,30 @@
 {
   "id": "4j7cr5z2",
   "partOfSpeech": "verb",
+  "meaning": "to return something to its earlier state",
   "english": [
     {
       "id": "i0h6n2qh",
-      "word": "undo",
-      "meaning": "to return something to its earlier state",
-      "exampleSentences": [
-        {
-          "id": "gv9bid5y",
-          "corpus": "cantohok",
-          "line": "gv9bid5y"
-        }
-      ]
+      "word": "undo"
     },
     {
       "id": "wg36n2cz",
-      "word": "restore",
-      "meaning": "to return something to its earlier state",
-      "exampleSentences": [
-        {
-          "id": "w5ptit87",
-          "corpus": "cantohok",
-          "line": "w5ptit87"
-        }
-      ]
+      "word": "restore"
     }
   ],
   "traditional": "還原",
   "jyutping": "waan4 jyun4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gv9bid5y",
+      "corpus": "cantohok",
+      "line": "gv9bid5y"
+    },
+    {
+      "id": "w5ptit87",
+      "corpus": "cantohok",
+      "line": "w5ptit87"
+    }
+  ]
 }

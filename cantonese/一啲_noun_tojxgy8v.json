@@ -1,70 +1,66 @@
 {
   "id": "tojxgy8v",
   "partOfSpeech": "noun",
+  "meaning": "a little, a small amount",
   "english": [
     {
       "id": "nwxq388j",
-      "word": "ounce",
-      "meaning": "a little, a small amount",
-      "note": "very common in 一啲都唔 jat1 di1 dou1 m4 \"not at all\": 我一啲都唔緊張 ngo5 jat1 di1 dou1 m4 gan2 zoeng1 \"I'm not nervous at all\"",
-      "exampleSentences": [
-        {
-          "id": "le6uc1lk",
-          "corpus": "cantohok",
-          "line": "le6uc1lk"
-        }
-      ]
+      "word": "ounce"
     },
     {
       "id": "e9ra4821",
-      "word": "bit",
-      "meaning": "a little, a small amount",
-      "note": "very common in 一啲都唔 jat1 di1 dou1 m4 \"not at all\": 我一啲都唔緊張 ngo5 jat1 di1 dou1 m4 gan2 zoeng1 \"I'm not nervous at all\"",
-      "exampleSentences": [
-        {
-          "id": "fyhz30au",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40998811"
-        },
-        {
-          "id": "1ygclxs4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057344"
-        },
-        {
-          "id": "1i5ymz37",
-          "corpus": "hambaanglaang",
-          "line": "00224p#0019"
-        },
-        {
-          "id": "32ztu5h8",
-          "corpus": "hambaanglaang",
-          "line": "00257#0013"
-        },
-        {
-          "id": "abw2gfcs",
-          "corpus": "tatoeba",
-          "line": "1884238"
-        },
-        {
-          "id": "berjlcof",
-          "corpus": "tatoeba",
-          "line": "426982"
-        },
-        {
-          "id": "nbqmea2t",
-          "corpus": "cantohok",
-          "line": "nbqmea2t"
-        },
-        {
-          "id": "1hh93gb3",
-          "corpus": "wiktionary",
-          "line": "1f02d06b34c9"
-        }
-      ]
+      "word": "bit"
     }
   ],
   "traditional": "一啲",
   "jyutping": "jat1 di1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "very common in 一啲都唔 jat1 di1 dou1 m4 \"not at all\": 我一啲都唔緊張 ngo5 jat1 di1 dou1 m4 gan2 zoeng1 \"I'm not nervous at all\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "le6uc1lk",
+      "corpus": "cantohok",
+      "line": "le6uc1lk"
+    },
+    {
+      "id": "fyhz30au",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40998811"
+    },
+    {
+      "id": "1ygclxs4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057344"
+    },
+    {
+      "id": "1i5ymz37",
+      "corpus": "hambaanglaang",
+      "line": "00224p#0019"
+    },
+    {
+      "id": "32ztu5h8",
+      "corpus": "hambaanglaang",
+      "line": "00257#0013"
+    },
+    {
+      "id": "abw2gfcs",
+      "corpus": "tatoeba",
+      "line": "1884238"
+    },
+    {
+      "id": "berjlcof",
+      "corpus": "tatoeba",
+      "line": "426982"
+    },
+    {
+      "id": "nbqmea2t",
+      "corpus": "cantohok",
+      "line": "nbqmea2t"
+    },
+    {
+      "id": "1hh93gb3",
+      "corpus": "wiktionary",
+      "line": "1f02d06b34c9"
+    }
+  ]
 }

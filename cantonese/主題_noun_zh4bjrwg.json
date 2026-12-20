@@ -1,60 +1,54 @@
 {
   "id": "zh4bjrwg",
   "partOfSpeech": "noun",
+  "meaning": "theme or main topic of a work, talk or event",
   "english": [
     {
       "id": "weqcwd2q",
-      "word": "theme",
-      "meaning": "theme or main topic of a work, talk or event",
-      "exampleSentences": [
-        {
-          "id": "3s9qr60h",
-          "corpus": "cantohok",
-          "line": "3s9qr60h"
-        }
-      ]
+      "word": "theme"
     },
     {
       "id": "tpcr3gsm",
-      "word": "topic",
-      "meaning": "theme or main topic of a work, talk or event",
-      "exampleSentences": [
-        {
-          "id": "rut8z73j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750038"
-        },
-        {
-          "id": "khknm191",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960275"
-        },
-        {
-          "id": "gq03zf13",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604914"
-        },
-        {
-          "id": "dkuwf4t9",
-          "corpus": "cantohok",
-          "line": "dkuwf4t9"
-        }
-      ]
+      "word": "topic"
     },
     {
       "id": "31v1owxe",
-      "word": "subject",
-      "meaning": "theme or main topic of a work, talk or event",
-      "exampleSentences": [
-        {
-          "id": "uayawc94",
-          "corpus": "cantohok",
-          "line": "uayawc94"
-        }
-      ]
+      "word": "subject"
     }
   ],
   "traditional": "主題",
   "jyutping": "zyu2 tai4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3s9qr60h",
+      "corpus": "cantohok",
+      "line": "3s9qr60h"
+    },
+    {
+      "id": "rut8z73j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750038"
+    },
+    {
+      "id": "khknm191",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960275"
+    },
+    {
+      "id": "gq03zf13",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604914"
+    },
+    {
+      "id": "dkuwf4t9",
+      "corpus": "cantohok",
+      "line": "dkuwf4t9"
+    },
+    {
+      "id": "uayawc94",
+      "corpus": "cantohok",
+      "line": "uayawc94"
+    }
+  ]
 }

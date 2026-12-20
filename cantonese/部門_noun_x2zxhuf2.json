@@ -1,59 +1,56 @@
 {
   "id": "x2zxhuf2",
   "partOfSpeech": "noun",
+  "meaning": "section of an organisation",
   "english": [
     {
       "id": "wsbu1pqb",
-      "word": "department",
-      "meaning": "section of an organisation",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "mviuki8k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37580221"
-        },
-        {
-          "id": "xbi8joyl",
-          "corpus": "cantohok",
-          "line": "y65uucmx"
-        },
-        {
-          "id": "rne3o2m4",
-          "corpus": "cantohok",
-          "line": "rne3o2m4"
-        },
-        {
-          "id": "9vxfoofi",
-          "corpus": "cantohok",
-          "line": "slyiax2p"
-        },
-        {
-          "id": "j5ij4ap1",
-          "corpus": "cantohok",
-          "line": "e68uciwu"
-        },
-        {
-          "id": "gb0qo068",
-          "corpus": "cantohok",
-          "line": "ksnyimsf"
-        },
-        {
-          "id": "bjp41r58",
-          "corpus": "cantohok",
-          "line": "6r2whndt"
-        }
-      ]
+      "word": "department"
     },
     {
       "id": "rmo3n2cl",
-      "word": "division",
-      "meaning": "section of an organisation",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": []
+      "word": "division"
     }
   ],
   "traditional": "部門",
   "jyutping": "bou6 mun4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mviuki8k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37580221"
+    },
+    {
+      "id": "xbi8joyl",
+      "corpus": "cantohok",
+      "line": "y65uucmx"
+    },
+    {
+      "id": "rne3o2m4",
+      "corpus": "cantohok",
+      "line": "rne3o2m4"
+    },
+    {
+      "id": "9vxfoofi",
+      "corpus": "cantohok",
+      "line": "slyiax2p"
+    },
+    {
+      "id": "j5ij4ap1",
+      "corpus": "cantohok",
+      "line": "e68uciwu"
+    },
+    {
+      "id": "gb0qo068",
+      "corpus": "cantohok",
+      "line": "ksnyimsf"
+    },
+    {
+      "id": "bjp41r58",
+      "corpus": "cantohok",
+      "line": "6r2whndt"
+    }
+  ]
 }

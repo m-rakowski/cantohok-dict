@@ -1,31 +1,31 @@
 {
   "id": "ks8tlh8r",
   "partOfSpeech": "noun",
+  "meaning": "stand-in for a name one can't recall",
   "english": [
     {
       "id": "xfw2kipv",
-      "word": "so-and-so",
-      "meaning": "stand-in for a name one can't recall",
-      "exampleSentences": [
-        {
-          "id": "308w9654",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910299"
-        },
-        {
-          "id": "vvd0x95b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910048"
-        },
-        {
-          "id": "e5igyadi",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040533"
-        }
-      ]
+      "word": "so-and-so"
     }
   ],
   "traditional": "乜乜",
   "jyutping": "mat1 mat1",
-  "cantonesePartOfSpeech": "pronoun"
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "308w9654",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910299"
+    },
+    {
+      "id": "vvd0x95b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910048"
+    },
+    {
+      "id": "e5igyadi",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040533"
+    }
+  ]
 }

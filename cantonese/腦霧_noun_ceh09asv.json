@@ -1,26 +1,26 @@
 {
   "id": "ceh09asv",
   "partOfSpeech": "noun",
+  "meaning": "cloudy, sluggish thinking",
   "english": [
     {
       "id": "5u6peggo",
-      "word": "brain fog",
-      "meaning": "cloudy, sluggish thinking",
-      "exampleSentences": [
-        {
-          "id": "xb3qn150",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40610115"
-        },
-        {
-          "id": "fkx240wm",
-          "corpus": "cantohok",
-          "line": "fkx240wm"
-        }
-      ]
+      "word": "brain fog"
     }
   ],
   "traditional": "腦霧",
   "jyutping": "nou5 mou6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "xb3qn150",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40610115"
+    },
+    {
+      "id": "fkx240wm",
+      "corpus": "cantohok",
+      "line": "fkx240wm"
+    }
+  ]
 }

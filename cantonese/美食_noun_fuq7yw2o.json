@@ -1,31 +1,31 @@
 {
   "id": "fuq7yw2o",
   "partOfSpeech": "noun",
+  "meaning": "fine, delicious food",
   "english": [
     {
       "id": "8oyqo9o5",
-      "word": "delicacy",
-      "meaning": "fine, delicious food",
-      "exampleSentences": [
-        {
-          "id": "g709a3j7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067295"
-        },
-        {
-          "id": "7fk4a648",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40760208"
-        },
-        {
-          "id": "9eyplypj",
-          "corpus": "cantohok",
-          "line": "9eyplypj"
-        }
-      ]
+      "word": "delicacy"
     }
   ],
   "traditional": "美食",
   "jyutping": "mei5 sik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "g709a3j7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067295"
+    },
+    {
+      "id": "7fk4a648",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40760208"
+    },
+    {
+      "id": "9eyplypj",
+      "corpus": "cantohok",
+      "line": "9eyplypj"
+    }
+  ]
 }

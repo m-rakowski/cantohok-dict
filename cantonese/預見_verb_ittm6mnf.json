@@ -1,28 +1,28 @@
 {
   "id": "ittm6mnf",
   "partOfSpeech": "verb",
+  "meaning": "to see something coming in advance",
   "english": [
     {
       "id": "bmvtmjv3",
-      "word": "foresee",
-      "meaning": "to see something coming in advance",
-      "register": "written",
-      "note": "written and formal; in speech, [估到 gu2 dou3](e8xijkfd) is more everyday",
-      "exampleSentences": [
-        {
-          "id": "uqtrmm3k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40941231"
-        },
-        {
-          "id": "d6js7het",
-          "corpus": "cantohok",
-          "line": "d6js7het"
-        }
-      ]
+      "word": "foresee"
     }
   ],
   "traditional": "預見",
   "jyutping": "jyu6 gin3",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal; in speech, [估到 gu2 dou3](e8xijkfd) is more everyday",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "uqtrmm3k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40941231"
+    },
+    {
+      "id": "d6js7het",
+      "corpus": "cantohok",
+      "line": "d6js7het"
+    }
+  ]
 }

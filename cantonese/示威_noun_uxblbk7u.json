@@ -1,43 +1,40 @@
 {
   "id": "uxblbk7u",
   "partOfSpeech": "noun",
+  "meaning": "public protest, political demonstration",
   "english": [
     {
       "id": "i2t3xblo",
-      "word": "demo",
-      "meaning": "public protest, political demonstration",
-      "exampleSentences": [
-        {
-          "id": "egtxx3on",
-          "corpus": "cantohok",
-          "line": "egtxx3on"
-        },
-        {
-          "id": "dvhax2eo",
-          "corpus": "cantohok",
-          "line": "vs0ij06k"
-        }
-      ]
+      "word": "demo"
     },
     {
       "id": "otsk50f2",
-      "word": "demonstration",
-      "meaning": "public protest, political demonstration",
-      "exampleSentences": [
-        {
-          "id": "75ejmjc2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31282275"
-        },
-        {
-          "id": "sn8lrm1a",
-          "corpus": "cantohok",
-          "line": "sn8lrm1a"
-        }
-      ]
+      "word": "demonstration"
     }
   ],
   "traditional": "示威",
   "jyutping": "si6 wai1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "egtxx3on",
+      "corpus": "cantohok",
+      "line": "egtxx3on"
+    },
+    {
+      "id": "dvhax2eo",
+      "corpus": "cantohok",
+      "line": "vs0ij06k"
+    },
+    {
+      "id": "75ejmjc2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31282275"
+    },
+    {
+      "id": "sn8lrm1a",
+      "corpus": "cantohok",
+      "line": "sn8lrm1a"
+    }
+  ]
 }

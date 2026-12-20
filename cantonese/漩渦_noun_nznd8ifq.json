@@ -1,27 +1,25 @@
 {
   "id": "nznd8ifq",
   "partOfSpeech": "noun",
+  "meaning": "whirlpool, swirling vortex",
   "english": [
     {
       "id": "6qcgac21",
-      "word": "maelstrom",
-      "meaning": "whirlpool, swirling vortex",
-      "exampleSentences": []
+      "word": "maelstrom"
     },
     {
       "id": "8t4ooxf6",
-      "word": "vortex",
-      "meaning": "whirlpool, swirling vortex",
-      "exampleSentences": [
-        {
-          "id": "mjkh9kvb",
-          "corpus": "cantohok",
-          "line": "mjkh9kvb"
-        }
-      ]
+      "word": "vortex"
     }
   ],
   "traditional": "漩渦",
   "jyutping": "syun4 wo1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mjkh9kvb",
+      "corpus": "cantohok",
+      "line": "mjkh9kvb"
+    }
+  ]
 }

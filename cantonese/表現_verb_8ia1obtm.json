@@ -1,40 +1,36 @@
 {
   "id": "8ia1obtm",
   "partOfSpeech": "verb",
+  "meaning": "behave, conduct oneself",
   "english": [
     {
       "id": "ip2wjywv",
-      "word": "conduct",
-      "meaning": "behave, conduct oneself",
-      "note": "to say how someone behaves, use [表現得 biu2 jin6 dak1](bnpect8y) followed by the description",
-      "exampleSentences": [
-        {
-          "id": "r0gvhv68",
-          "corpus": "cantohok",
-          "line": "r0gvhv68"
-        }
-      ]
+      "word": "conduct"
     },
     {
       "id": "sxlho9at",
-      "word": "act",
-      "meaning": "behave, conduct oneself",
-      "note": "to say how someone behaves, use [表現得 biu2 jin6 dak1](bnpect8y) followed by the description",
-      "exampleSentences": [
-        {
-          "id": "r8unvrhs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39412515"
-        },
-        {
-          "id": "rh8pj1wt",
-          "corpus": "cantohok",
-          "line": "rh8pj1wt"
-        }
-      ]
+      "word": "act"
     }
   ],
   "traditional": "表現",
   "jyutping": "biu2 jin6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "to say how someone behaves, use [表現得 biu2 jin6 dak1](bnpect8y) followed by the description",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r0gvhv68",
+      "corpus": "cantohok",
+      "line": "r0gvhv68"
+    },
+    {
+      "id": "r8unvrhs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39412515"
+    },
+    {
+      "id": "rh8pj1wt",
+      "corpus": "cantohok",
+      "line": "rh8pj1wt"
+    }
+  ]
 }

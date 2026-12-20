@@ -1,49 +1,41 @@
 {
   "id": "axy9r7ze",
   "partOfSpeech": "noun",
+  "meaning": "severe suffering and hardship",
   "english": [
     {
       "id": "390pzdnz",
-      "word": "suffering",
-      "meaning": "severe suffering and hardship",
-      "note": "a heavy, rather written word. For an everyday difficulty, use [困難 kwan3 naan4](ok7rmf9o)",
-      "exampleSentences": [
-        {
-          "id": "vcogqi7o",
-          "corpus": "cantohok",
-          "line": "ni5owvc4"
-        }
-      ]
+      "word": "suffering"
     },
     {
       "id": "psq8yv65",
-      "word": "hardship",
-      "meaning": "severe suffering and hardship",
-      "register": "written",
-      "note": "a heavy, rather written word. For an everyday difficulty, use [困難 kwan3 naan4](ok7rmf9o)",
-      "exampleSentences": [
-        {
-          "id": "r3ou15kc",
-          "corpus": "cantohok",
-          "line": "r3ou15kc"
-        }
-      ]
+      "word": "hardship"
     },
     {
       "id": "piyky62a",
-      "word": "adversity",
-      "meaning": "severe suffering and hardship",
-      "note": "a heavy, rather written word. For an everyday difficulty, use [困難 kwan3 naan4](ok7rmf9o)",
-      "exampleSentences": [
-        {
-          "id": "6qezlwbi",
-          "corpus": "cantohok",
-          "line": "6qezlwbi"
-        }
-      ]
+      "word": "adversity"
     }
   ],
   "traditional": "苦難",
   "jyutping": "fu2 naan6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a heavy, rather written word. For an everyday difficulty, use [困難 kwan3 naan4](ok7rmf9o)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "vcogqi7o",
+      "corpus": "cantohok",
+      "line": "ni5owvc4"
+    },
+    {
+      "id": "r3ou15kc",
+      "corpus": "cantohok",
+      "line": "r3ou15kc"
+    },
+    {
+      "id": "6qezlwbi",
+      "corpus": "cantohok",
+      "line": "6qezlwbi"
+    }
+  ]
 }

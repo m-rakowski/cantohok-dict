@@ -1,35 +1,31 @@
 {
   "id": "rbk75qkx",
   "partOfSpeech": "noun",
+  "meaning": "a heartfelt, cherished wish",
   "english": [
     {
       "id": "i5jzztip",
-      "word": "aspiration",
-      "meaning": "a heartfelt, cherished wish",
-      "note": "counted with [個 go3](me4zcwcy): 一個心願 jat1 go3 sam1 jyun6 \"one wish\"",
-      "exampleSentences": [
-        {
-          "id": "eidlcjbx",
-          "corpus": "cantohok",
-          "line": "eidlcjbx"
-        }
-      ]
+      "word": "aspiration"
     },
     {
       "id": "2zop7cj1",
-      "word": "wish",
-      "meaning": "a heartfelt, cherished wish",
-      "note": "counted with [個 go3](me4zcwcy): 一個心願 jat1 go3 sam1 jyun6 \"one wish\"",
-      "exampleSentences": [
-        {
-          "id": "4jhed8a3",
-          "corpus": "tatoeba",
-          "line": "1344547"
-        }
-      ]
+      "word": "wish"
     }
   ],
   "traditional": "心願",
   "jyutping": "sam1 jyun6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy): 一個心願 jat1 go3 sam1 jyun6 \"one wish\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "eidlcjbx",
+      "corpus": "cantohok",
+      "line": "eidlcjbx"
+    },
+    {
+      "id": "4jhed8a3",
+      "corpus": "tatoeba",
+      "line": "1344547"
+    }
+  ]
 }

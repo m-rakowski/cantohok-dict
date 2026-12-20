@@ -1,31 +1,31 @@
 {
   "id": "cphk09ul",
   "partOfSpeech": "noun",
+  "meaning": "dividing line, limit",
   "english": [
     {
       "id": "kf9ixdr3",
-      "word": "boundary",
-      "meaning": "dividing line, limit",
-      "exampleSentences": [
-        {
-          "id": "70o643jo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32353062"
-        },
-        {
-          "id": "1cuz8zzu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913104"
-        },
-        {
-          "id": "yi5lnvaq",
-          "corpus": "cantohok",
-          "line": "yi5lnvaq"
-        }
-      ]
+      "word": "boundary"
     }
   ],
   "traditional": "界線",
   "jyutping": "gaai3 sin3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "70o643jo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32353062"
+    },
+    {
+      "id": "1cuz8zzu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913104"
+    },
+    {
+      "id": "yi5lnvaq",
+      "corpus": "cantohok",
+      "line": "yi5lnvaq"
+    }
+  ]
 }

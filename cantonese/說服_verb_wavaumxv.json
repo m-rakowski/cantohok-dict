@@ -1,45 +1,41 @@
 {
   "id": "wavaumxv",
   "partOfSpeech": "verb",
+  "meaning": "to convince or persuade",
   "english": [
     {
       "id": "p0ueh96q",
-      "word": "convince",
-      "meaning": "to convince or persuade",
-      "note": "Careful: 說 is read seoi3 in this word, not its usual syut3",
-      "exampleSentences": [
-        {
-          "id": "k6zjtzkp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800181"
-        },
-        {
-          "id": "tj0fr6c1",
-          "corpus": "cantohok",
-          "line": "tj0fr6c1"
-        }
-      ]
+      "word": "convince"
     },
     {
       "id": "0eqoirmh",
-      "word": "persuade",
-      "meaning": "to convince or persuade",
-      "note": "Careful: 說 is read seoi3 in this word, not its usual syut3",
-      "exampleSentences": [
-        {
-          "id": "7ydd2ehy",
-          "corpus": "cantohok",
-          "line": "7ydd2ehy"
-        },
-        {
-          "id": "8wt4eu4a",
-          "corpus": "cantohok",
-          "line": "e3a3pnqh"
-        }
-      ]
+      "word": "persuade"
     }
   ],
   "traditional": "說服",
   "jyutping": "seoi3 fuk6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: 說 is read seoi3 in this word, not its usual syut3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "k6zjtzkp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800181"
+    },
+    {
+      "id": "tj0fr6c1",
+      "corpus": "cantohok",
+      "line": "tj0fr6c1"
+    },
+    {
+      "id": "7ydd2ehy",
+      "corpus": "cantohok",
+      "line": "7ydd2ehy"
+    },
+    {
+      "id": "8wt4eu4a",
+      "corpus": "cantohok",
+      "line": "e3a3pnqh"
+    }
+  ]
 }

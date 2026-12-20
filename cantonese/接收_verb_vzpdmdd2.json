@@ -1,27 +1,27 @@
 {
   "id": "vzpdmdd2",
   "partOfSpeech": "verb",
+  "meaning": "to receive (a signal or information)",
   "english": [
     {
       "id": "1pnosfxa",
-      "word": "receive",
-      "meaning": "to receive (a signal or information)",
-      "note": "for getting a message in everyday speech, usually [收到 sau1 dou3](50zvegrd)",
-      "exampleSentences": [
-        {
-          "id": "6spch3ra",
-          "corpus": "cantohok",
-          "line": "eg2i19vk"
-        },
-        {
-          "id": "ygl7xk7b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37919564"
-        }
-      ]
+      "word": "receive"
     }
   ],
   "traditional": "接收",
   "jyutping": "zip3 sau1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for getting a message in everyday speech, usually [收到 sau1 dou3](50zvegrd)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6spch3ra",
+      "corpus": "cantohok",
+      "line": "eg2i19vk"
+    },
+    {
+      "id": "ygl7xk7b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37919564"
+    }
+  ]
 }

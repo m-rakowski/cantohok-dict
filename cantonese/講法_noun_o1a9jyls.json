@@ -1,75 +1,64 @@
 {
   "id": "o1a9jyls",
   "partOfSpeech": "noun",
+  "meaning": "what someone says happened or is true; their version",
   "english": [
     {
       "id": "4iu0p1io",
-      "word": "claim",
-      "meaning": "what someone says happened or is true; their version",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "qa3xirtv",
-          "corpus": "cantohok",
-          "line": "qa3xirtv"
-        },
-        {
-          "id": "8rv96rw5",
-          "corpus": "cantohok",
-          "line": "jewm7zew"
-        },
-        {
-          "id": "tb8wqikf",
-          "corpus": "cantohok",
-          "line": "k2kqe247"
-        }
-      ]
+      "word": "claim"
     },
     {
       "id": "vosoxqsb",
-      "word": "statement",
-      "meaning": "what someone says happened or is true; their version",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "21typakv",
-          "corpus": "cantohok",
-          "line": "lqi5tjkn"
-        },
-        {
-          "id": "nskuf4o2",
-          "corpus": "cantohok",
-          "line": "015bkrnw"
-        },
-        {
-          "id": "gij6stru",
-          "corpus": "cantohok",
-          "line": "gij6stru"
-        }
-      ]
+      "word": "statement"
     },
     {
       "id": "vc6zcmtr",
-      "word": "assertion",
-      "meaning": "what someone says happened or is true; their version",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": []
+      "word": "assertion"
     },
     {
       "id": "xqwepqrq",
-      "word": "version",
-      "meaning": "what someone says happened or is true; their version",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "fk9sjze5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145118"
-        }
-      ]
+      "word": "version"
     }
   ],
   "traditional": "講法",
   "jyutping": "gong2 faat3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qa3xirtv",
+      "corpus": "cantohok",
+      "line": "qa3xirtv"
+    },
+    {
+      "id": "8rv96rw5",
+      "corpus": "cantohok",
+      "line": "jewm7zew"
+    },
+    {
+      "id": "tb8wqikf",
+      "corpus": "cantohok",
+      "line": "k2kqe247"
+    },
+    {
+      "id": "21typakv",
+      "corpus": "cantohok",
+      "line": "lqi5tjkn"
+    },
+    {
+      "id": "nskuf4o2",
+      "corpus": "cantohok",
+      "line": "015bkrnw"
+    },
+    {
+      "id": "gij6stru",
+      "corpus": "cantohok",
+      "line": "gij6stru"
+    },
+    {
+      "id": "fk9sjze5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145118"
+    }
+  ]
 }

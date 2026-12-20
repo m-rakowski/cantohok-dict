@@ -1,43 +1,40 @@
 {
   "id": "865ovx97",
   "partOfSpeech": "noun",
+  "meaning": "early period, first stage of something",
   "english": [
     {
       "id": "trah5o6j",
-      "word": "beginning",
-      "meaning": "early period, first stage of something",
-      "exampleSentences": [
-        {
-          "id": "kkmh0h9k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529414"
-        },
-        {
-          "id": "on20gxah",
-          "corpus": "cantohok",
-          "line": "on20gxah"
-        }
-      ]
+      "word": "beginning"
     },
     {
       "id": "n3lb5pe0",
-      "word": "early stage",
-      "meaning": "early period, first stage of something",
-      "exampleSentences": [
-        {
-          "id": "lrvzi1j4",
-          "corpus": "cantohok",
-          "line": "luccffls"
-        },
-        {
-          "id": "rr2qisi0",
-          "corpus": "cantohok",
-          "line": "rr2qisi0"
-        }
-      ]
+      "word": "early stage"
     }
   ],
   "traditional": "初期",
   "jyutping": "co1 kei4",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "kkmh0h9k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529414"
+    },
+    {
+      "id": "on20gxah",
+      "corpus": "cantohok",
+      "line": "on20gxah"
+    },
+    {
+      "id": "lrvzi1j4",
+      "corpus": "cantohok",
+      "line": "luccffls"
+    },
+    {
+      "id": "rr2qisi0",
+      "corpus": "cantohok",
+      "line": "rr2qisi0"
+    }
+  ]
 }

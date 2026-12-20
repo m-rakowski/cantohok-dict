@@ -1,37 +1,37 @@
 {
   "id": "2bnwlrx0",
   "partOfSpeech": "name",
+  "meaning": "sixth month of the year",
   "english": [
     {
       "id": "j920601e",
-      "word": "June",
-      "meaning": "sixth month of the year",
-      "note": "months are simply the number plus [月 jyut6](7oqgo4au), here [六 luk6](t2xdrag3) \"six\"",
-      "exampleSentences": [
-        {
-          "id": "8acppi07",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929265"
-        },
-        {
-          "id": "b4swkj8i",
-          "corpus": "hkcancor",
-          "line": "1088c3d21ecb7036"
-        },
-        {
-          "id": "bn8be79g",
-          "corpus": "cantohok",
-          "line": "bn8be79g"
-        },
-        {
-          "id": "a6t0lpss",
-          "corpus": "cantohok",
-          "line": "q5i1p9zf"
-        }
-      ]
+      "word": "June"
     }
   ],
   "traditional": "六月",
   "jyutping": "luk6 jyut6",
-  "cantonesePartOfSpeech": "time word"
+  "note": "months are simply the number plus [月 jyut6](7oqgo4au), here [六 luk6](t2xdrag3) \"six\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "8acppi07",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929265"
+    },
+    {
+      "id": "b4swkj8i",
+      "corpus": "hkcancor",
+      "line": "1088c3d21ecb7036"
+    },
+    {
+      "id": "bn8be79g",
+      "corpus": "cantohok",
+      "line": "bn8be79g"
+    },
+    {
+      "id": "a6t0lpss",
+      "corpus": "cantohok",
+      "line": "q5i1p9zf"
+    }
+  ]
 }

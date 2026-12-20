@@ -1,57 +1,50 @@
 {
   "id": "j1d0hahs",
   "partOfSpeech": "noun",
+  "meaning": "what someone thinks; an idea or opinion",
   "english": [
     {
       "id": "piq7jgti",
-      "word": "idea",
-      "meaning": "what someone thinks; an idea or opinion",
-      "note": "counted with [個 go3](me4zcwcy). Built on 諗 nam2 \"think\". Close to [睇法 tai2 faat3](xr02evtx) \"opinion, point of view\"",
-      "exampleSentences": [
-        {
-          "id": "5ek764ip",
-          "corpus": "cantohok",
-          "line": "5ek764ip"
-        },
-        {
-          "id": "1o9sq88y",
-          "corpus": "cantohok",
-          "line": "2izlyrja"
-        },
-        {
-          "id": "4esi6sbw",
-          "corpus": "cantohok",
-          "line": "10klhzo3"
-        },
-        {
-          "id": "0ipv0o03",
-          "corpus": "cantohok",
-          "line": "on0fim6t"
-        }
-      ]
+      "word": "idea"
     },
     {
       "id": "ft8nly33",
-      "word": "thought",
-      "meaning": "what someone thinks; an idea or opinion",
-      "note": "counted with [個 go3](me4zcwcy). Built on 諗 nam2 \"think\". Close to [睇法 tai2 faat3](xr02evtx) \"opinion, point of view\"",
-      "exampleSentences": [
-        {
-          "id": "5ehkomy6",
-          "corpus": "cantohok",
-          "line": "5ehkomy6"
-        }
-      ]
+      "word": "thought"
     },
     {
       "id": "czmzlnx4",
-      "word": "view",
-      "meaning": "what someone thinks; an idea or opinion",
-      "note": "counted with [個 go3](me4zcwcy). Built on 諗 nam2 \"think\". Close to [睇法 tai2 faat3](xr02evtx) \"opinion, point of view\"",
-      "exampleSentences": []
+      "word": "view"
     }
   ],
   "traditional": "諗法",
   "jyutping": "nam2 faat3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Built on 諗 nam2 \"think\". Close to [睇法 tai2 faat3](xr02evtx) \"opinion, point of view\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5ek764ip",
+      "corpus": "cantohok",
+      "line": "5ek764ip"
+    },
+    {
+      "id": "1o9sq88y",
+      "corpus": "cantohok",
+      "line": "2izlyrja"
+    },
+    {
+      "id": "4esi6sbw",
+      "corpus": "cantohok",
+      "line": "10klhzo3"
+    },
+    {
+      "id": "0ipv0o03",
+      "corpus": "cantohok",
+      "line": "on0fim6t"
+    },
+    {
+      "id": "5ehkomy6",
+      "corpus": "cantohok",
+      "line": "5ehkomy6"
+    }
+  ]
 }

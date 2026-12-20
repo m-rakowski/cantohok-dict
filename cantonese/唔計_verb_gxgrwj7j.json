@@ -1,26 +1,26 @@
 {
   "id": "gxgrwj7j",
   "partOfSpeech": "verb",
+  "meaning": "not count, leave out",
   "english": [
     {
       "id": "e3v1n7qp",
-      "word": "exclude",
-      "meaning": "not count, leave out",
-      "exampleSentences": [
-        {
-          "id": "or0wd3ww",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907498"
-        },
-        {
-          "id": "bh5sagja",
-          "corpus": "cantohok",
-          "line": "bh5sagja"
-        }
-      ]
+      "word": "exclude"
     }
   ],
   "traditional": "唔計",
   "jyutping": "m4 gai3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "or0wd3ww",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907498"
+    },
+    {
+      "id": "bh5sagja",
+      "corpus": "cantohok",
+      "line": "bh5sagja"
+    }
+  ]
 }

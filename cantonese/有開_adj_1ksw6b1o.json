@@ -1,31 +1,31 @@
 {
   "id": "1ksw6b1o",
   "partOfSpeech": "adj",
+  "meaning": "open for business",
   "english": [
     {
       "id": "nwxtes4i",
-      "word": "open",
-      "meaning": "open for business",
-      "exampleSentences": [
-        {
-          "id": "mvdm1ov2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41062025"
-        },
-        {
-          "id": "cfs9va5a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40797967"
-        },
-        {
-          "id": "ggritzzn",
-          "corpus": "cantohok",
-          "line": "ggritzzn"
-        }
-      ]
+      "word": "open"
     }
   ],
   "traditional": "有開",
   "jyutping": "jau5 hoi1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "mvdm1ov2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41062025"
+    },
+    {
+      "id": "cfs9va5a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40797967"
+    },
+    {
+      "id": "ggritzzn",
+      "corpus": "cantohok",
+      "line": "ggritzzn"
+    }
+  ]
 }

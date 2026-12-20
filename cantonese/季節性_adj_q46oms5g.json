@@ -1,26 +1,26 @@
 {
   "id": "q46oms5g",
   "partOfSpeech": "adj",
+  "meaning": "seasonal",
   "english": [
     {
       "id": "dwtz0wic",
-      "word": "seasonal",
-      "meaning": "seasonal",
-      "exampleSentences": [
-        {
-          "id": "sb283pec",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39310379"
-        },
-        {
-          "id": "a0ngs7p7",
-          "corpus": "cantohok",
-          "line": "a0ngs7p7"
-        }
-      ]
+      "word": "seasonal"
     }
   ],
   "traditional": "季節性",
   "jyutping": "gwai3 zit3 sing3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "sb283pec",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39310379"
+    },
+    {
+      "id": "a0ngs7p7",
+      "corpus": "cantohok",
+      "line": "a0ngs7p7"
+    }
+  ]
 }

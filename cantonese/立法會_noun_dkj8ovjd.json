@@ -1,31 +1,31 @@
 {
   "id": "dkj8ovjd",
   "partOfSpeech": "noun",
+  "meaning": "lawmaking body, such as Hong Kong's Legislative Council",
   "english": [
     {
       "id": "yrtpl33t",
-      "word": "legislature",
-      "meaning": "lawmaking body, such as Hong Kong's Legislative Council",
-      "exampleSentences": [
-        {
-          "id": "v7hzmarn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38900368"
-        },
-        {
-          "id": "rk1892be",
-          "corpus": "cantohok",
-          "line": "rk1892be"
-        },
-        {
-          "id": "pqstq30h",
-          "corpus": "cantohok",
-          "line": "09o5sn6x"
-        }
-      ]
+      "word": "legislature"
     }
   ],
   "traditional": "立法會",
   "jyutping": "laap6 faat3 wui2",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "v7hzmarn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38900368"
+    },
+    {
+      "id": "rk1892be",
+      "corpus": "cantohok",
+      "line": "rk1892be"
+    },
+    {
+      "id": "pqstq30h",
+      "corpus": "cantohok",
+      "line": "09o5sn6x"
+    }
+  ]
 }

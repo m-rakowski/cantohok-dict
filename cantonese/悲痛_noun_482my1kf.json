@@ -1,33 +1,33 @@
 {
   "id": "482my1kf",
   "partOfSpeech": "noun",
+  "meaning": "deep sorrow",
   "english": [
     {
       "id": "g0y4be16",
-      "word": "grief",
-      "meaning": "deep sorrow",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "ktlu2a6m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042367"
-        },
-        {
-          "id": "5vj11ccx",
-          "corpus": "cantohok",
-          "line": "5vj11ccx"
-        },
-        {
-          "id": "51d6i4yg",
-          "corpus": "cantohok",
-          "line": "ir2ex3ka"
-        }
-      ]
+      "word": "grief"
     }
   ],
   "traditional": "悲痛",
   "jyutping": "bei1 tung3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ktlu2a6m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042367"
+    },
+    {
+      "id": "5vj11ccx",
+      "corpus": "cantohok",
+      "line": "5vj11ccx"
+    },
+    {
+      "id": "51d6i4yg",
+      "corpus": "cantohok",
+      "line": "ir2ex3ka"
+    }
+  ]
 }

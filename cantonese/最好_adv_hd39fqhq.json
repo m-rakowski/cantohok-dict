@@ -1,65 +1,61 @@
 {
   "id": "hd39fqhq",
   "partOfSpeech": "adv",
+  "meaning": "if possible, it would be best",
   "english": [
     {
       "id": "9ipdfc8f",
-      "word": "ideally",
-      "meaning": "if possible, it would be best",
-      "note": "goes before the verb, to give advice or say what you'd prefer, like \"you'd better\" or \"it's best to\"",
-      "exampleSentences": [
-        {
-          "id": "zwxltwai",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085834"
-        },
-        {
-          "id": "tc7ld1gd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40954206"
-        },
-        {
-          "id": "dhzx4icy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37059124"
-        },
-        {
-          "id": "z30v9o6m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37111206"
-        },
-        {
-          "id": "1kh3s5y4",
-          "corpus": "cantohok",
-          "line": "1kh3s5y4"
-        },
-        {
-          "id": "fp5hth3p",
-          "corpus": "cantohok",
-          "line": "vwml5y45"
-        },
-        {
-          "id": "7esx3beb",
-          "corpus": "cantohok",
-          "line": "70r0wiva"
-        }
-      ]
+      "word": "ideally"
     },
     {
       "id": "usrlv6ag",
-      "word": "preferably",
-      "meaning": "if possible, it would be best",
-      "note": "goes before the verb, to give advice or say what you'd prefer, like \"you'd better\" or \"it's best to\"",
-      "exampleSentences": [
-        {
-          "id": "isq5eu48",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38958898"
-        }
-      ]
+      "word": "preferably"
     }
   ],
   "traditional": "最好",
   "jyutping": "zeoi3 hou2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb, to give advice or say what you'd prefer, like \"you'd better\" or \"it's best to\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "zwxltwai",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085834"
+    },
+    {
+      "id": "tc7ld1gd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40954206"
+    },
+    {
+      "id": "dhzx4icy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37059124"
+    },
+    {
+      "id": "z30v9o6m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37111206"
+    },
+    {
+      "id": "1kh3s5y4",
+      "corpus": "cantohok",
+      "line": "1kh3s5y4"
+    },
+    {
+      "id": "fp5hth3p",
+      "corpus": "cantohok",
+      "line": "vwml5y45"
+    },
+    {
+      "id": "7esx3beb",
+      "corpus": "cantohok",
+      "line": "70r0wiva"
+    },
+    {
+      "id": "isq5eu48",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38958898"
+    }
+  ]
 }

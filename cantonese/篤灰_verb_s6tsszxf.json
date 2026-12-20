@@ -1,31 +1,27 @@
 {
   "id": "s6tsszxf",
   "partOfSpeech": "verb",
+  "meaning": "rat on someone, report them",
   "english": [
     {
       "id": "xyj0sivq",
-      "word": "inform",
-      "meaning": "rat on someone, report them",
-      "register": "slang",
-      "note": "slang, for telling on someone or pointing them out as the guilty one. Neutral \"inform, let someone know\" is 通知 tung1 zi1.",
-      "exampleSentences": [
-        {
-          "id": "xy4d1k79",
-          "corpus": "cantohok",
-          "line": "xy4d1k79"
-        }
-      ]
+      "word": "inform"
     },
     {
       "id": "ipc4ddfw",
-      "word": "tell on",
-      "meaning": "rat on someone, report them",
-      "register": "slang",
-      "note": "slang, for telling on someone or pointing them out as the guilty one. Neutral \"inform, let someone know\" is 通知 tung1 zi1.",
-      "exampleSentences": []
+      "word": "tell on"
     }
   ],
   "traditional": "篤灰",
   "jyutping": "duk1 fui1",
-  "cantonesePartOfSpeech": "verb"
+  "register": "slang",
+  "note": "slang, for telling on someone or pointing them out as the guilty one. Neutral \"inform, let someone know\" is 通知 tung1 zi1.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xy4d1k79",
+      "corpus": "cantohok",
+      "line": "xy4d1k79"
+    }
+  ]
 }

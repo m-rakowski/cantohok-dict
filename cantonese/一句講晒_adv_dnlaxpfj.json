@@ -1,26 +1,26 @@
 {
   "id": "dnlaxpfj",
   "partOfSpeech": "adv",
+  "meaning": "in short, summed up in one sentence",
   "english": [
     {
       "id": "mpiers76",
-      "word": "in a nutshell",
-      "meaning": "in short, summed up in one sentence",
-      "exampleSentences": [
-        {
-          "id": "qnq0kc41",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39189879"
-        },
-        {
-          "id": "53uyx36u",
-          "corpus": "cantohok",
-          "line": "53uyx36u"
-        }
-      ]
+      "word": "in a nutshell"
     }
   ],
   "traditional": "一句講晒",
   "jyutping": "jat1 geoi3 gong2 saai3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "qnq0kc41",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39189879"
+    },
+    {
+      "id": "53uyx36u",
+      "corpus": "cantohok",
+      "line": "53uyx36u"
+    }
+  ]
 }

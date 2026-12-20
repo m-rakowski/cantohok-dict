@@ -1,65 +1,61 @@
 {
   "id": "1mwgiq6e",
   "partOfSpeech": "noun",
+  "meaning": "set rule that limits or requires",
   "english": [
     {
       "id": "4di3plmi",
-      "word": "restriction",
-      "meaning": "set rule that limits or requires",
-      "note": "counted with [條 tiu4](a04ruioe)",
-      "exampleSentences": [
-        {
-          "id": "pqi739sq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300774"
-        },
-        {
-          "id": "fczqn1at",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39214030"
-        },
-        {
-          "id": "uhhwnj1z",
-          "corpus": "cantohok",
-          "line": "uhhwnj1z"
-        },
-        {
-          "id": "375xws9j",
-          "corpus": "cantohok",
-          "line": "raleftio"
-        },
-        {
-          "id": "qn5qwtrm",
-          "corpus": "cantohok",
-          "line": "bjht4jd2"
-        },
-        {
-          "id": "gid504dx",
-          "corpus": "cantohok",
-          "line": "uu7jl29n"
-        },
-        {
-          "id": "5roc3ap3",
-          "corpus": "cantohok",
-          "line": "6bcc1v69"
-        }
-      ]
+      "word": "restriction"
     },
     {
       "id": "mxt0thuk",
-      "word": "requirement",
-      "meaning": "set rule that limits or requires",
-      "note": "counted with [條 tiu4](a04ruioe)",
-      "exampleSentences": [
-        {
-          "id": "wv6wsma4",
-          "corpus": "cantohok",
-          "line": "wv6wsma4"
-        }
-      ]
+      "word": "requirement"
     }
   ],
   "traditional": "規定",
   "jyutping": "kwai1 ding6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [條 tiu4](a04ruioe)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pqi739sq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300774"
+    },
+    {
+      "id": "fczqn1at",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39214030"
+    },
+    {
+      "id": "uhhwnj1z",
+      "corpus": "cantohok",
+      "line": "uhhwnj1z"
+    },
+    {
+      "id": "375xws9j",
+      "corpus": "cantohok",
+      "line": "raleftio"
+    },
+    {
+      "id": "qn5qwtrm",
+      "corpus": "cantohok",
+      "line": "bjht4jd2"
+    },
+    {
+      "id": "gid504dx",
+      "corpus": "cantohok",
+      "line": "uu7jl29n"
+    },
+    {
+      "id": "5roc3ap3",
+      "corpus": "cantohok",
+      "line": "6bcc1v69"
+    },
+    {
+      "id": "wv6wsma4",
+      "corpus": "cantohok",
+      "line": "wv6wsma4"
+    }
+  ]
 }

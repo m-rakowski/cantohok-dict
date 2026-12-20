@@ -1,55 +1,51 @@
 {
   "id": "zqwafaih",
   "partOfSpeech": "noun",
+  "meaning": "journey; travel itinerary",
   "english": [
     {
       "id": "gd4gu5d0",
-      "word": "journey",
-      "meaning": "journey; travel itinerary",
-      "note": "行 is read hang4 here, not haang4 as in \"walk\". A written-out schedule is a [行程表 hang4 cing4 biu2](fx3i1qt6)",
-      "exampleSentences": [
-        {
-          "id": "69xr95sx",
-          "corpus": "cantohok",
-          "line": "69xr95sx"
-        }
-      ]
+      "word": "journey"
     },
     {
       "id": "sir6xlik",
-      "word": "itinerary",
-      "meaning": "journey; travel itinerary",
-      "note": "行 is read hang4 here, not haang4 as in \"walk\". A written-out schedule is a [行程表 hang4 cing4 biu2](fx3i1qt6)",
-      "exampleSentences": [
-        {
-          "id": "b3mz2ptn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40730991"
-        },
-        {
-          "id": "bx4medx7",
-          "corpus": "cantohok",
-          "line": "nih9uctk"
-        },
-        {
-          "id": "lv89q8e4",
-          "corpus": "cantohok",
-          "line": "pt47gln5"
-        },
-        {
-          "id": "yxtnl0kh",
-          "corpus": "cantohok",
-          "line": "f0p5krfx"
-        },
-        {
-          "id": "uzw4bdoj",
-          "corpus": "cantohok",
-          "line": "0tcs4538"
-        }
-      ]
+      "word": "itinerary"
     }
   ],
   "traditional": "行程",
   "jyutping": "hang4 cing4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "行 is read hang4 here, not haang4 as in \"walk\". A written-out schedule is a [行程表 hang4 cing4 biu2](fx3i1qt6)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "69xr95sx",
+      "corpus": "cantohok",
+      "line": "69xr95sx"
+    },
+    {
+      "id": "b3mz2ptn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40730991"
+    },
+    {
+      "id": "bx4medx7",
+      "corpus": "cantohok",
+      "line": "nih9uctk"
+    },
+    {
+      "id": "lv89q8e4",
+      "corpus": "cantohok",
+      "line": "pt47gln5"
+    },
+    {
+      "id": "yxtnl0kh",
+      "corpus": "cantohok",
+      "line": "f0p5krfx"
+    },
+    {
+      "id": "uzw4bdoj",
+      "corpus": "cantohok",
+      "line": "0tcs4538"
+    }
+  ]
 }

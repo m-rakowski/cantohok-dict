@@ -1,37 +1,37 @@
 {
   "id": "dncl3red",
   "partOfSpeech": "pron",
+  "meaning": "whoever, no matter who",
   "english": [
     {
       "id": "vy4wt4kj",
-      "word": "whoever",
-      "meaning": "whoever, no matter who",
-      "note": "a two-part pattern: 邊個 bin1 go3, then what the person does, then 都 dou1 before what is true of all of them",
-      "exampleSentences": [
-        {
-          "id": "xajqzfsb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39478032"
-        },
-        {
-          "id": "q0g9ukpf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38902706"
-        },
-        {
-          "id": "igvyzy17",
-          "corpus": "cantohok",
-          "line": "igvyzy17"
-        },
-        {
-          "id": "xjtsawu7",
-          "corpus": "cantohok",
-          "line": "uqbry5tm"
-        }
-      ]
+      "word": "whoever"
     }
   ],
   "traditional": "邊個…都",
   "jyutping": "bin1 go3 … dou1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "a two-part pattern: 邊個 bin1 go3, then what the person does, then 都 dou1 before what is true of all of them",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "xajqzfsb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39478032"
+    },
+    {
+      "id": "q0g9ukpf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38902706"
+    },
+    {
+      "id": "igvyzy17",
+      "corpus": "cantohok",
+      "line": "igvyzy17"
+    },
+    {
+      "id": "xjtsawu7",
+      "corpus": "cantohok",
+      "line": "uqbry5tm"
+    }
+  ]
 }

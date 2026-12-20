@@ -1,82 +1,75 @@
 {
   "id": "c528pbsw",
   "partOfSpeech": "adj",
+  "meaning": "identical, alike, equal",
   "english": [
     {
       "id": "lulj5l5j",
-      "word": "same",
-      "meaning": "identical, alike, equal",
-      "note": "goes before an adjective to mean \"equally\": 我哋一樣高 ngo5 dei6 jat1 joeng6 gou1 \"we're the same height\". The opposite is [唔一樣 m4 jat1 joeng6](t8zw2umk) \"different\".",
-      "exampleSentences": [
-        {
-          "id": "2h0smj5w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945864"
-        },
-        {
-          "id": "6rbeui0b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31438867"
-        },
-        {
-          "id": "d7euqbv0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31206410"
-        },
-        {
-          "id": "gnitbw0m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40677160"
-        },
-        {
-          "id": "lepk2ps3",
-          "corpus": "cantohok",
-          "line": "lepk2ps3"
-        },
-        {
-          "id": "4n9axpn2",
-          "corpus": "cantohok",
-          "line": "ipe1lhlp"
-        },
-        {
-          "id": "to02fp56",
-          "corpus": "tatoeba",
-          "line": "12276050"
-        },
-        {
-          "id": "34lfpadg",
-          "corpus": "tatoeba",
-          "line": "12086699"
-        }
-      ]
+      "word": "same"
     },
     {
       "id": "tldmeswq",
-      "word": "alike",
-      "meaning": "identical, alike, equal",
-      "note": "goes before an adjective to mean \"equally\": 我哋一樣高 ngo5 dei6 jat1 joeng6 gou1 \"we're the same height\". The opposite is [唔一樣 m4 jat1 joeng6](t8zw2umk) \"different\".",
-      "exampleSentences": [
-        {
-          "id": "xbrepnfl",
-          "corpus": "cantohok",
-          "line": "22w11hwx"
-        },
-        {
-          "id": "qprixepc",
-          "corpus": "hambaanglaang",
-          "line": "00109p#0033"
-        }
-      ]
+      "word": "alike"
     },
     {
       "id": "dw9gnnp7",
-      "word": "equal",
-      "meaning": "identical, alike, equal",
-      "note": "goes before an adjective to mean \"equally\": 我哋一樣高 ngo5 dei6 jat1 joeng6 gou1 \"we're the same height\". The opposite is [唔一樣 m4 jat1 joeng6](t8zw2umk) \"different\".",
-      "exampleSentences": []
+      "word": "equal"
     }
   ],
   "traditional": "一樣",
   "jyutping": "jat1 joeng6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "goes before an adjective to mean \"equally\": 我哋一樣高 ngo5 dei6 jat1 joeng6 gou1 \"we're the same height\". The opposite is [唔一樣 m4 jat1 joeng6](t8zw2umk) \"different\".",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2h0smj5w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945864"
+    },
+    {
+      "id": "6rbeui0b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31438867"
+    },
+    {
+      "id": "d7euqbv0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31206410"
+    },
+    {
+      "id": "gnitbw0m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40677160"
+    },
+    {
+      "id": "lepk2ps3",
+      "corpus": "cantohok",
+      "line": "lepk2ps3"
+    },
+    {
+      "id": "4n9axpn2",
+      "corpus": "cantohok",
+      "line": "ipe1lhlp"
+    },
+    {
+      "id": "to02fp56",
+      "corpus": "tatoeba",
+      "line": "12276050"
+    },
+    {
+      "id": "34lfpadg",
+      "corpus": "tatoeba",
+      "line": "12086699"
+    },
+    {
+      "id": "xbrepnfl",
+      "corpus": "cantohok",
+      "line": "22w11hwx"
+    },
+    {
+      "id": "qprixepc",
+      "corpus": "hambaanglaang",
+      "line": "00109p#0033"
+    }
+  ]
 }

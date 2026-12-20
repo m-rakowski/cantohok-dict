@@ -1,38 +1,35 @@
 {
   "id": "v2c65emj",
   "partOfSpeech": "adj",
+  "meaning": "haughty, looking down on everyone",
   "english": [
     {
       "id": "aa7gmc13",
-      "word": "haughty",
-      "meaning": "haughty, looking down on everyone",
-      "exampleSentences": [
-        {
-          "id": "dwivjbd1",
-          "corpus": "cantohok",
-          "line": "dwivjbd1"
-        }
-      ]
+      "word": "haughty"
     },
     {
       "id": "nu9s439v",
-      "word": "arrogant",
-      "meaning": "haughty, looking down on everyone",
-      "exampleSentences": [
-        {
-          "id": "hqopx7m4",
-          "corpus": "cantohok",
-          "line": "hqopx7m4"
-        },
-        {
-          "id": "jdkwk16g",
-          "corpus": "tatoeba",
-          "line": "6127159"
-        }
-      ]
+      "word": "arrogant"
     }
   ],
   "traditional": "目中無人",
   "jyutping": "muk6 zung1 mou4 jan4",
-  "cantonesePartOfSpeech": "idiom"
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "dwivjbd1",
+      "corpus": "cantohok",
+      "line": "dwivjbd1"
+    },
+    {
+      "id": "hqopx7m4",
+      "corpus": "cantohok",
+      "line": "hqopx7m4"
+    },
+    {
+      "id": "jdkwk16g",
+      "corpus": "tatoeba",
+      "line": "6127159"
+    }
+  ]
 }

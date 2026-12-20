@@ -1,36 +1,36 @@
 {
   "id": "yu5axql4",
   "partOfSpeech": "verb",
+  "meaning": "to filter a liquid, removing solid bits",
   "english": [
     {
       "id": "tzni9bt0",
-      "word": "strain",
-      "meaning": "to filter a liquid, removing solid bits",
-      "exampleSentences": [
-        {
-          "id": "zbm0p1r9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843446"
-        },
-        {
-          "id": "2mmt9qiw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924353"
-        },
-        {
-          "id": "em7fn9ql",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38973654"
-        },
-        {
-          "id": "aeh2mpa2",
-          "corpus": "cantohok",
-          "line": "aeh2mpa2"
-        }
-      ]
+      "word": "strain"
     }
   ],
   "traditional": "過濾",
   "jyutping": "gwo3 leoi6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zbm0p1r9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843446"
+    },
+    {
+      "id": "2mmt9qiw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924353"
+    },
+    {
+      "id": "em7fn9ql",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38973654"
+    },
+    {
+      "id": "aeh2mpa2",
+      "corpus": "cantohok",
+      "line": "aeh2mpa2"
+    }
+  ]
 }

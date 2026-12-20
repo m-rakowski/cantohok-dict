@@ -1,32 +1,32 @@
 {
   "id": "73jfs6dy",
   "partOfSpeech": "prep",
+  "meaning": "a little after (the hour)",
   "english": [
     {
       "id": "afub83oo",
-      "word": "past",
-      "meaning": "a little after (the hour)",
-      "note": "goes after the number of the hour, as in [十點幾 sap6 dim2 gei2](q11gh7o3) \"a little after ten\". To give the exact minutes, use [點…分 dim2 … fan1](5l8v7rx4)",
-      "exampleSentences": [
-        {
-          "id": "v0y6nxgv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33396457"
-        },
-        {
-          "id": "djg5k78o",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39126424"
-        },
-        {
-          "id": "nhyarkb3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41040987"
-        }
-      ]
+      "word": "past"
     }
   ],
   "traditional": "點幾",
   "jyutping": "dim2 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "goes after the number of the hour, as in [十點幾 sap6 dim2 gei2](q11gh7o3) \"a little after ten\". To give the exact minutes, use [點…分 dim2 … fan1](5l8v7rx4)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "v0y6nxgv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33396457"
+    },
+    {
+      "id": "djg5k78o",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39126424"
+    },
+    {
+      "id": "nhyarkb3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41040987"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "5quknmim",
   "partOfSpeech": "noun",
+  "meaning": "the four limbs, arms and legs",
   "english": [
     {
       "id": "mzq3rxcf",
-      "word": "limb",
-      "meaning": "the four limbs, arms and legs",
-      "note": "means all four together, not a single arm or leg",
-      "exampleSentences": [
-        {
-          "id": "dmbnnpnm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198424"
-        },
-        {
-          "id": "i9b0yx5d",
-          "corpus": "cantohok",
-          "line": "i9b0yx5d"
-        }
-      ]
+      "word": "limb"
     }
   ],
   "traditional": "四肢",
   "jyutping": "sei3 zi1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "means all four together, not a single arm or leg",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dmbnnpnm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198424"
+    },
+    {
+      "id": "i9b0yx5d",
+      "corpus": "cantohok",
+      "line": "i9b0yx5d"
+    }
+  ]
 }

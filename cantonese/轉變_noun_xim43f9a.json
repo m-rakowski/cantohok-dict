@@ -1,48 +1,45 @@
 {
   "id": "xim43f9a",
   "partOfSpeech": "noun",
+  "meaning": "a change from one state to another",
   "english": [
     {
       "id": "3rh1nydy",
-      "word": "conversion",
-      "meaning": "a change from one state to another",
-      "exampleSentences": [
-        {
-          "id": "ijldsvsf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999233"
-        },
-        {
-          "id": "li72uu6y",
-          "corpus": "cantohok",
-          "line": "dskx9973"
-        },
-        {
-          "id": "294ltywr",
-          "corpus": "cantohok",
-          "line": "709q4euc"
-        },
-        {
-          "id": "93twlqrl",
-          "corpus": "cantohok",
-          "line": "93twlqrl"
-        }
-      ]
+      "word": "conversion"
     },
     {
       "id": "lktewm12",
-      "word": "transition",
-      "meaning": "a change from one state to another",
-      "exampleSentences": [
-        {
-          "id": "acsl6iks",
-          "corpus": "cantohok",
-          "line": "acsl6iks"
-        }
-      ]
+      "word": "transition"
     }
   ],
   "traditional": "轉變",
   "jyutping": "zyun2 bin3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ijldsvsf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999233"
+    },
+    {
+      "id": "li72uu6y",
+      "corpus": "cantohok",
+      "line": "dskx9973"
+    },
+    {
+      "id": "294ltywr",
+      "corpus": "cantohok",
+      "line": "709q4euc"
+    },
+    {
+      "id": "93twlqrl",
+      "corpus": "cantohok",
+      "line": "93twlqrl"
+    },
+    {
+      "id": "acsl6iks",
+      "corpus": "cantohok",
+      "line": "acsl6iks"
+    }
+  ]
 }

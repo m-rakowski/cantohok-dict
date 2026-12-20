@@ -1,27 +1,27 @@
 {
   "id": "dlpm630f",
   "partOfSpeech": "adv",
+  "meaning": "not to the same degree as",
   "english": [
     {
       "id": "vii57po0",
-      "word": "not as much",
-      "meaning": "not to the same degree as",
-      "note": "comparison pattern: what you compare with goes after 冇 mou5, then 咁 gam3, then the quality: 我冇佢咁高 ngo5 mou5 keoi5 gam3 gou1 \"I'm not as tall as him\"",
-      "exampleSentences": [
-        {
-          "id": "e9dvfuw8",
-          "corpus": "cantohok",
-          "line": "e9dvfuw8"
-        },
-        {
-          "id": "plbu2sth",
-          "corpus": "tatoeba",
-          "line": "492842"
-        }
-      ]
+      "word": "not as much"
     }
   ],
   "traditional": "冇…咁",
   "jyutping": "mou5 … gam3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "comparison pattern: what you compare with goes after 冇 mou5, then 咁 gam3, then the quality: 我冇佢咁高 ngo5 mou5 keoi5 gam3 gou1 \"I'm not as tall as him\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "e9dvfuw8",
+      "corpus": "cantohok",
+      "line": "e9dvfuw8"
+    },
+    {
+      "id": "plbu2sth",
+      "corpus": "tatoeba",
+      "line": "492842"
+    }
+  ]
 }

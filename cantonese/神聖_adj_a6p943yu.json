@@ -1,45 +1,40 @@
 {
   "id": "a6p943yu",
   "partOfSpeech": "adj",
+  "meaning": "holy, sacred, divine",
   "english": [
     {
       "id": "ljk0u6mh",
-      "word": "holy",
-      "meaning": "holy, sacred, divine",
-      "exampleSentences": [
-        {
-          "id": "evm6rzfp",
-          "corpus": "cantohok",
-          "line": "evm6rzfp"
-        },
-        {
-          "id": "u32vrl48",
-          "corpus": "cantohok",
-          "line": "u32vrl48"
-        }
-      ]
+      "word": "holy"
     },
     {
       "id": "ssos6bgc",
-      "word": "divine",
-      "meaning": "holy, sacred, divine",
-      "exampleSentences": []
+      "word": "divine"
     },
     {
       "id": "gca58hmw",
-      "word": "sacred",
-      "meaning": "holy, sacred, divine",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "4ektp89i",
-          "corpus": "cantohok",
-          "line": "4ektp89i"
-        }
-      ]
+      "word": "sacred"
     }
   ],
   "traditional": "神聖",
   "jyutping": "san4 sing3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "evm6rzfp",
+      "corpus": "cantohok",
+      "line": "evm6rzfp"
+    },
+    {
+      "id": "u32vrl48",
+      "corpus": "cantohok",
+      "line": "u32vrl48"
+    },
+    {
+      "id": "4ektp89i",
+      "corpus": "cantohok",
+      "line": "4ektp89i"
+    }
+  ]
 }

@@ -1,48 +1,48 @@
 {
   "id": "clutgs28",
   "partOfSpeech": "det",
+  "meaning": "a small number, a minority of",
   "english": [
     {
       "id": "zlzamxhv",
-      "word": "few",
-      "meaning": "a small number, a minority of",
-      "register": "written",
-      "note": "on the formal side. For an everyday \"a few\", say [幾 gei2](hsa2lfv6)",
-      "exampleSentences": [
-        {
-          "id": "tx32x0td",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40671325"
-        },
-        {
-          "id": "130dmhr8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31205952"
-        },
-        {
-          "id": "jlbqm684",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057018"
-        },
-        {
-          "id": "4a8xafy7",
-          "corpus": "cantohok",
-          "line": "4a8xafy7"
-        },
-        {
-          "id": "qolg7lev",
-          "corpus": "cantohok",
-          "line": "lwmb46h1"
-        },
-        {
-          "id": "t2005ctm",
-          "corpus": "cantohok",
-          "line": "wnnbolqg"
-        }
-      ]
+      "word": "few"
     }
   ],
   "traditional": "少數",
   "jyutping": "siu2 sou3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "register": "written",
+  "note": "on the formal side. For an everyday \"a few\", say [幾 gei2](hsa2lfv6)",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "tx32x0td",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40671325"
+    },
+    {
+      "id": "130dmhr8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31205952"
+    },
+    {
+      "id": "jlbqm684",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057018"
+    },
+    {
+      "id": "4a8xafy7",
+      "corpus": "cantohok",
+      "line": "4a8xafy7"
+    },
+    {
+      "id": "qolg7lev",
+      "corpus": "cantohok",
+      "line": "lwmb46h1"
+    },
+    {
+      "id": "t2005ctm",
+      "corpus": "cantohok",
+      "line": "wnnbolqg"
+    }
+  ]
 }

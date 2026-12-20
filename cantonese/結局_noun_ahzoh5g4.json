@@ -1,64 +1,61 @@
 {
   "id": "ahzoh5g4",
   "partOfSpeech": "noun",
+  "meaning": "how a story or situation finally turns out",
   "english": [
     {
       "id": "rkb4js6a",
-      "word": "outcome",
-      "meaning": "how a story or situation finally turns out",
-      "note": "eg. 大團圓結局 daai6 tyun4 jyun4 git3 guk6 \"a happy ending\", said of films and dramas",
-      "exampleSentences": []
+      "word": "outcome"
     },
     {
       "id": "5j6dnpi7",
-      "word": "ending",
-      "meaning": "how a story or situation finally turns out",
-      "note": "eg. 大團圓結局 daai6 tyun4 jyun4 git3 guk6 \"a happy ending\", said of films and dramas",
-      "exampleSentences": [
-        {
-          "id": "akej8sq5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40822146"
-        },
-        {
-          "id": "cq7emca3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061712"
-        },
-        {
-          "id": "hmqf7ihr",
-          "corpus": "cantohok",
-          "line": "hmqf7ihr"
-        },
-        {
-          "id": "lw1p34ad",
-          "corpus": "cantohok",
-          "line": "e7aq8nld"
-        },
-        {
-          "id": "3i27p8cx",
-          "corpus": "cantohok",
-          "line": "e5jez81x"
-        },
-        {
-          "id": "v4mg6qpw",
-          "corpus": "tatoeba",
-          "line": "772464"
-        },
-        {
-          "id": "xdy6ua0n",
-          "corpus": "cantohok",
-          "line": "vj7jfls6"
-        },
-        {
-          "id": "4nwdv6ct",
-          "corpus": "cantohok",
-          "line": "snikvzze"
-        }
-      ]
+      "word": "ending"
     }
   ],
   "traditional": "結局",
   "jyutping": "git3 guk6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 大團圓結局 daai6 tyun4 jyun4 git3 guk6 \"a happy ending\", said of films and dramas",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "akej8sq5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40822146"
+    },
+    {
+      "id": "cq7emca3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061712"
+    },
+    {
+      "id": "hmqf7ihr",
+      "corpus": "cantohok",
+      "line": "hmqf7ihr"
+    },
+    {
+      "id": "lw1p34ad",
+      "corpus": "cantohok",
+      "line": "e7aq8nld"
+    },
+    {
+      "id": "3i27p8cx",
+      "corpus": "cantohok",
+      "line": "e5jez81x"
+    },
+    {
+      "id": "v4mg6qpw",
+      "corpus": "tatoeba",
+      "line": "772464"
+    },
+    {
+      "id": "xdy6ua0n",
+      "corpus": "cantohok",
+      "line": "vj7jfls6"
+    },
+    {
+      "id": "4nwdv6ct",
+      "corpus": "cantohok",
+      "line": "snikvzze"
+    }
+  ]
 }

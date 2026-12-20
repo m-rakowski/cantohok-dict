@@ -1,55 +1,51 @@
 {
   "id": "5rkbtjva",
   "partOfSpeech": "verb",
+  "meaning": "to throw or toss",
   "english": [
     {
       "id": "jjwfrzi1",
-      "word": "cast",
-      "meaning": "to throw or toss",
-      "note": "eg. 唔好掟嘢 m4 hou2 deng3 je5 \"don't throw things\", [掟銀仔 deng3 ngan2 zai2](l06hu1fu) \"flip a coin\"",
-      "exampleSentences": [
-        {
-          "id": "fonrws48",
-          "corpus": "tatoeba",
-          "line": "617699"
-        },
-        {
-          "id": "jweh4wmu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925031"
-        },
-        {
-          "id": "jquf4l7v",
-          "corpus": "cantohok",
-          "line": "jquf4l7v"
-        },
-        {
-          "id": "usepmboj",
-          "corpus": "cantohok",
-          "line": "rpg8uoaq"
-        },
-        {
-          "id": "8rueqz35",
-          "corpus": "cantohok",
-          "line": "hwgujcqo"
-        }
-      ]
+      "word": "cast"
     },
     {
       "id": "gvd5wlh7",
-      "word": "toss",
-      "meaning": "to throw or toss",
-      "note": "eg. 唔好掟嘢 m4 hou2 deng3 je5 \"don't throw things\", [掟銀仔 deng3 ngan2 zai2](l06hu1fu) \"flip a coin\"",
-      "exampleSentences": [
-        {
-          "id": "phmqme5f",
-          "corpus": "cantohok",
-          "line": "phmqme5f"
-        }
-      ]
+      "word": "toss"
     }
   ],
   "traditional": "掟",
   "jyutping": "deng3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 唔好掟嘢 m4 hou2 deng3 je5 \"don't throw things\", [掟銀仔 deng3 ngan2 zai2](l06hu1fu) \"flip a coin\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "fonrws48",
+      "corpus": "tatoeba",
+      "line": "617699"
+    },
+    {
+      "id": "jweh4wmu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925031"
+    },
+    {
+      "id": "jquf4l7v",
+      "corpus": "cantohok",
+      "line": "jquf4l7v"
+    },
+    {
+      "id": "usepmboj",
+      "corpus": "cantohok",
+      "line": "rpg8uoaq"
+    },
+    {
+      "id": "8rueqz35",
+      "corpus": "cantohok",
+      "line": "hwgujcqo"
+    },
+    {
+      "id": "phmqme5f",
+      "corpus": "cantohok",
+      "line": "phmqme5f"
+    }
+  ]
 }

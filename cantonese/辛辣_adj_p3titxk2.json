@@ -1,28 +1,28 @@
 {
   "id": "p3titxk2",
   "partOfSpeech": "adj",
+  "meaning": "hot and pungent in taste",
   "english": [
     {
       "id": "g7lx9lz0",
-      "word": "spicy",
-      "meaning": "hot and pungent in taste",
-      "register": "written",
-      "note": "formal, descriptive word. In speech, usually just [辣 laat6](cse67quc)",
-      "exampleSentences": [
-        {
-          "id": "domfpp5w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865918"
-        },
-        {
-          "id": "h75ewfmo",
-          "corpus": "cantohok",
-          "line": "h75ewfmo"
-        }
-      ]
+      "word": "spicy"
     }
   ],
   "traditional": "辛辣",
   "jyutping": "san1 laat6",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "written",
+  "note": "formal, descriptive word. In speech, usually just [辣 laat6](cse67quc)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "domfpp5w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865918"
+    },
+    {
+      "id": "h75ewfmo",
+      "corpus": "cantohok",
+      "line": "h75ewfmo"
+    }
+  ]
 }

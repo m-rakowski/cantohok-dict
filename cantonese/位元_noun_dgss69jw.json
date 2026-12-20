@@ -1,31 +1,31 @@
 {
   "id": "dgss69jw",
   "partOfSpeech": "noun",
+  "meaning": "binary digit in computing",
   "english": [
     {
       "id": "klpkbit4",
-      "word": "bit",
-      "meaning": "binary digit in computing",
-      "exampleSentences": [
-        {
-          "id": "hlf50gyv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37112906"
-        },
-        {
-          "id": "njiw8st8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38900393"
-        },
-        {
-          "id": "24ht6xzq",
-          "corpus": "cantohok",
-          "line": "24ht6xzq"
-        }
-      ]
+      "word": "bit"
     }
   ],
   "traditional": "位元",
   "jyutping": "wai6 jyun4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hlf50gyv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37112906"
+    },
+    {
+      "id": "njiw8st8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38900393"
+    },
+    {
+      "id": "24ht6xzq",
+      "corpus": "cantohok",
+      "line": "24ht6xzq"
+    }
+  ]
 }

@@ -1,56 +1,48 @@
 {
   "id": "wlyz3o8a",
   "partOfSpeech": "adj",
+  "meaning": "vague or ambiguous, not clearly expressed",
   "english": [
     {
       "id": "s9rjv2sd",
-      "word": "ambiguous",
-      "meaning": "vague or ambiguous, not clearly expressed",
-      "exampleSentences": [
-        {
-          "id": "ya93exf4",
-          "corpus": "cantohok",
-          "line": "ya93exf4"
-        }
-      ]
+      "word": "ambiguous"
     },
     {
       "id": "p2avkth4",
-      "word": "vague",
-      "meaning": "vague or ambiguous, not clearly expressed",
-      "exampleSentences": [
-        {
-          "id": "cabamlmq",
-          "corpus": "cantohok",
-          "line": "cabamlmq"
-        },
-        {
-          "id": "9dymqkol",
-          "corpus": "cantohok",
-          "line": "g9x1i0rq"
-        }
-      ]
+      "word": "vague"
     },
     {
       "id": "apf2c9y0",
-      "word": "unclear",
-      "meaning": "vague or ambiguous, not clearly expressed",
-      "exampleSentences": [
-        {
-          "id": "ava4pc4r",
-          "corpus": "cantohok",
-          "line": "ava4pc4r"
-        }
-      ]
+      "word": "unclear"
     },
     {
       "id": "q4fbva3r",
-      "word": "imprecise",
-      "meaning": "vague or ambiguous, not clearly expressed",
-      "exampleSentences": []
+      "word": "imprecise"
     }
   ],
   "traditional": "含糊",
   "jyutping": "ham4 wu4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "ya93exf4",
+      "corpus": "cantohok",
+      "line": "ya93exf4"
+    },
+    {
+      "id": "cabamlmq",
+      "corpus": "cantohok",
+      "line": "cabamlmq"
+    },
+    {
+      "id": "9dymqkol",
+      "corpus": "cantohok",
+      "line": "g9x1i0rq"
+    },
+    {
+      "id": "ava4pc4r",
+      "corpus": "cantohok",
+      "line": "ava4pc4r"
+    }
+  ]
 }

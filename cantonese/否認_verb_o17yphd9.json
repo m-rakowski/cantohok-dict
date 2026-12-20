@@ -1,37 +1,37 @@
 {
   "id": "o17yphd9",
   "partOfSpeech": "verb",
+  "meaning": "declare something untrue",
   "english": [
     {
       "id": "oh7puwyh",
-      "word": "deny",
-      "meaning": "declare something untrue",
-      "note": "opposite: [承認 sing4 jing6](un60u682) \"admit\"",
-      "exampleSentences": [
-        {
-          "id": "l1v0bi7a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066164"
-        },
-        {
-          "id": "joyrzbd0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172351"
-        },
-        {
-          "id": "telethvq",
-          "corpus": "cantohok",
-          "line": "telethvq"
-        },
-        {
-          "id": "hkwranq3",
-          "corpus": "cantohok",
-          "line": "hkwranq3"
-        }
-      ]
+      "word": "deny"
     }
   ],
   "traditional": "否認",
   "jyutping": "fau2 jing6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "opposite: [承認 sing4 jing6](un60u682) \"admit\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "l1v0bi7a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066164"
+    },
+    {
+      "id": "joyrzbd0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172351"
+    },
+    {
+      "id": "telethvq",
+      "corpus": "cantohok",
+      "line": "telethvq"
+    },
+    {
+      "id": "hkwranq3",
+      "corpus": "cantohok",
+      "line": "hkwranq3"
+    }
+  ]
 }

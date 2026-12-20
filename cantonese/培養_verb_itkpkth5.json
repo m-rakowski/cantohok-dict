@@ -1,48 +1,45 @@
 {
   "id": "itkpkth5",
   "partOfSpeech": "verb",
+  "meaning": "to develop over time (an interest, habit or ability)",
   "english": [
     {
       "id": "oejepg9k",
-      "word": "cultivate",
-      "meaning": "to develop over time (an interest, habit or ability)",
-      "exampleSentences": [
-        {
-          "id": "mu3g5w3i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38880115"
-        },
-        {
-          "id": "1cm54kef",
-          "corpus": "cantohok",
-          "line": "1cm54kef"
-        },
-        {
-          "id": "nva9is7o",
-          "corpus": "cantohok",
-          "line": "newnr67k"
-        },
-        {
-          "id": "slbret7i",
-          "corpus": "cantohok",
-          "line": "wef9wjra"
-        }
-      ]
+      "word": "cultivate"
     },
     {
       "id": "9p9qjnhh",
-      "word": "foster",
-      "meaning": "to develop over time (an interest, habit or ability)",
-      "exampleSentences": [
-        {
-          "id": "xm28u6gh",
-          "corpus": "cantohok",
-          "line": "xm28u6gh"
-        }
-      ]
+      "word": "foster"
     }
   ],
   "traditional": "培養",
   "jyutping": "pui4 joeng5",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "mu3g5w3i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38880115"
+    },
+    {
+      "id": "1cm54kef",
+      "corpus": "cantohok",
+      "line": "1cm54kef"
+    },
+    {
+      "id": "nva9is7o",
+      "corpus": "cantohok",
+      "line": "newnr67k"
+    },
+    {
+      "id": "slbret7i",
+      "corpus": "cantohok",
+      "line": "wef9wjra"
+    },
+    {
+      "id": "xm28u6gh",
+      "corpus": "cantohok",
+      "line": "xm28u6gh"
+    }
+  ]
 }

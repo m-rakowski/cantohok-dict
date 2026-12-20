@@ -1,31 +1,31 @@
 {
   "id": "c2e3rzgp",
   "partOfSpeech": "noun",
+  "meaning": "editing software",
   "english": [
     {
       "id": "0lcbn1q2",
-      "word": "editor",
-      "meaning": "editing software",
-      "exampleSentences": [
-        {
-          "id": "8bvqw86z",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624252"
-        },
-        {
-          "id": "gynteu5y",
-          "corpus": "cantohok",
-          "line": "gynteu5y"
-        },
-        {
-          "id": "hgkeya86",
-          "corpus": "tatoeba",
-          "line": "12858497"
-        }
-      ]
+      "word": "editor"
     }
   ],
   "traditional": "編輯器",
   "jyutping": "pin1 cap1 hei3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "8bvqw86z",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624252"
+    },
+    {
+      "id": "gynteu5y",
+      "corpus": "cantohok",
+      "line": "gynteu5y"
+    },
+    {
+      "id": "hgkeya86",
+      "corpus": "tatoeba",
+      "line": "12858497"
+    }
+  ]
 }

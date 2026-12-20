@@ -1,55 +1,51 @@
 {
   "id": "6cosdqta",
   "partOfSpeech": "noun",
+  "meaning": "skill or technique for doing something well",
   "english": [
     {
       "id": "hk9op1pn",
-      "word": "technique",
-      "meaning": "skill or technique for doing something well",
-      "note": "eg. 有技巧 jau5 gei6 haau2 \"takes skill, there's a knack to it\"",
-      "exampleSentences": [
-        {
-          "id": "zg6x2xzk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40692607"
-        },
-        {
-          "id": "uw3nll2n",
-          "corpus": "cantohok",
-          "line": "uw3nll2n"
-        }
-      ]
+      "word": "technique"
     },
     {
       "id": "l1ac18on",
-      "word": "skill",
-      "meaning": "skill or technique for doing something well",
-      "note": "eg. 有技巧 jau5 gei6 haau2 \"takes skill, there's a knack to it\"",
-      "exampleSentences": [
-        {
-          "id": "khgqpc6g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156430"
-        },
-        {
-          "id": "2sg0ykqq",
-          "corpus": "cantohok",
-          "line": "3o2n0bju"
-        },
-        {
-          "id": "xz0nsrgw",
-          "corpus": "cantohok",
-          "line": "xz0nsrgw"
-        },
-        {
-          "id": "9v6fu0h9",
-          "corpus": "hambaanglaang",
-          "line": "00209#0038"
-        }
-      ]
+      "word": "skill"
     }
   ],
   "traditional": "技巧",
   "jyutping": "gei6 haau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 有技巧 jau5 gei6 haau2 \"takes skill, there's a knack to it\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zg6x2xzk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40692607"
+    },
+    {
+      "id": "uw3nll2n",
+      "corpus": "cantohok",
+      "line": "uw3nll2n"
+    },
+    {
+      "id": "khgqpc6g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156430"
+    },
+    {
+      "id": "2sg0ykqq",
+      "corpus": "cantohok",
+      "line": "3o2n0bju"
+    },
+    {
+      "id": "xz0nsrgw",
+      "corpus": "cantohok",
+      "line": "xz0nsrgw"
+    },
+    {
+      "id": "9v6fu0h9",
+      "corpus": "hambaanglaang",
+      "line": "00209#0038"
+    }
+  ]
 }

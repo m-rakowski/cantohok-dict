@@ -1,47 +1,45 @@
 {
   "id": "j2loitv7",
   "partOfSpeech": "adj",
+  "meaning": "lively and actively involved",
   "english": [
     {
       "id": "qcm9nou0",
-      "word": "active",
-      "meaning": "lively and actively involved",
-      "exampleSentences": [
-        {
-          "id": "hv5unjcm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197340"
-        },
-        {
-          "id": "flh8lgwy",
-          "corpus": "cantohok",
-          "line": "flh8lgwy"
-        },
-        {
-          "id": "0he5lvh5",
-          "corpus": "cantohok",
-          "line": "d0m2anpx"
-        },
-        {
-          "id": "uy86h8wv",
-          "corpus": "cantohok",
-          "line": "uy86h8wv"
-        },
-        {
-          "id": "jaxh5hvj",
-          "corpus": "cantohok",
-          "line": "jaxh5hvj"
-        }
-      ]
+      "word": "active"
     },
     {
       "id": "f29b2ctf",
-      "word": "dynamic",
-      "meaning": "lively and actively involved",
-      "exampleSentences": []
+      "word": "dynamic"
     }
   ],
   "traditional": "活躍",
   "jyutping": "wut6 joek3",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "hv5unjcm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197340"
+    },
+    {
+      "id": "flh8lgwy",
+      "corpus": "cantohok",
+      "line": "flh8lgwy"
+    },
+    {
+      "id": "0he5lvh5",
+      "corpus": "cantohok",
+      "line": "d0m2anpx"
+    },
+    {
+      "id": "uy86h8wv",
+      "corpus": "cantohok",
+      "line": "uy86h8wv"
+    },
+    {
+      "id": "jaxh5hvj",
+      "corpus": "cantohok",
+      "line": "jaxh5hvj"
+    }
+  ]
 }

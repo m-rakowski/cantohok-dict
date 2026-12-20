@@ -1,47 +1,47 @@
 {
   "id": "ji0vxrd4",
   "partOfSpeech": "verb",
+  "meaning": "to bring something to its destination",
   "english": [
     {
       "id": "ojd3uw3k",
-      "word": "deliver",
-      "meaning": "to bring something to its destination",
-      "note": "the destination goes right after it, with no extra word for \"to\". Plain 送 sung3 is \"send\"",
-      "exampleSentences": [
-        {
-          "id": "meich7in",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39183635"
-        },
-        {
-          "id": "90qpro8o",
-          "corpus": "cantohok",
-          "line": "90qpro8o"
-        },
-        {
-          "id": "w01lud5b",
-          "corpus": "cantohok",
-          "line": "0x0sbbiv"
-        },
-        {
-          "id": "8dai1zrh",
-          "corpus": "cantohok",
-          "line": "fmdosgpq"
-        },
-        {
-          "id": "2galnfd9",
-          "corpus": "cantohok",
-          "line": "blgtliq6"
-        },
-        {
-          "id": "leixzjdl",
-          "corpus": "cantohok",
-          "line": "eh1aiatw"
-        }
-      ]
+      "word": "deliver"
     }
   ],
   "traditional": "送到",
   "jyutping": "sung3 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the destination goes right after it, with no extra word for \"to\". Plain 送 sung3 is \"send\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "meich7in",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39183635"
+    },
+    {
+      "id": "90qpro8o",
+      "corpus": "cantohok",
+      "line": "90qpro8o"
+    },
+    {
+      "id": "w01lud5b",
+      "corpus": "cantohok",
+      "line": "0x0sbbiv"
+    },
+    {
+      "id": "8dai1zrh",
+      "corpus": "cantohok",
+      "line": "fmdosgpq"
+    },
+    {
+      "id": "2galnfd9",
+      "corpus": "cantohok",
+      "line": "blgtliq6"
+    },
+    {
+      "id": "leixzjdl",
+      "corpus": "cantohok",
+      "line": "eh1aiatw"
+    }
+  ]
 }

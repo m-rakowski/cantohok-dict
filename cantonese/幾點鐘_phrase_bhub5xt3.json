@@ -1,42 +1,42 @@
 {
   "id": "bhub5xt3",
   "partOfSpeech": "phrase",
+  "meaning": "what time on the clock",
   "english": [
     {
       "id": "q5zydkjm",
-      "word": "what time",
-      "meaning": "what time on the clock",
-      "note": "goes where the time would go in the answer: 你幾點鐘起身 nei5 gei2 dim2 zung1 hei2 san1 \"what time do you get up?\". Often shortened to [幾點 gei2 dim2](02hauiy9)",
-      "exampleSentences": [
-        {
-          "id": "enrw9cf4",
-          "corpus": "hkcancor",
-          "line": "84d29f4b908a364c"
-        },
-        {
-          "id": "e08zz42s",
-          "corpus": "tatoeba",
-          "line": "1187985"
-        },
-        {
-          "id": "44p2xm7a",
-          "corpus": "tatoeba",
-          "line": "450352"
-        },
-        {
-          "id": "s5urm57d",
-          "corpus": "tatoeba",
-          "line": "1187979"
-        },
-        {
-          "id": "ju5ekslj",
-          "corpus": "hambaanglaang",
-          "line": "00285p#0030"
-        }
-      ]
+      "word": "what time"
     }
   ],
   "traditional": "幾點鐘",
   "jyutping": "gei2 dim2 zung1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes where the time would go in the answer: 你幾點鐘起身 nei5 gei2 dim2 zung1 hei2 san1 \"what time do you get up?\". Often shortened to [幾點 gei2 dim2](02hauiy9)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "enrw9cf4",
+      "corpus": "hkcancor",
+      "line": "84d29f4b908a364c"
+    },
+    {
+      "id": "e08zz42s",
+      "corpus": "tatoeba",
+      "line": "1187985"
+    },
+    {
+      "id": "44p2xm7a",
+      "corpus": "tatoeba",
+      "line": "450352"
+    },
+    {
+      "id": "s5urm57d",
+      "corpus": "tatoeba",
+      "line": "1187979"
+    },
+    {
+      "id": "ju5ekslj",
+      "corpus": "hambaanglaang",
+      "line": "00285p#0030"
+    }
+  ]
 }

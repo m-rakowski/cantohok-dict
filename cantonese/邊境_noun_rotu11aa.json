@@ -1,40 +1,36 @@
 {
   "id": "rotu11aa",
   "partOfSpeech": "noun",
+  "meaning": "border region between countries",
   "english": [
     {
       "id": "y6uhulwr",
-      "word": "frontier",
-      "meaning": "border region between countries",
-      "note": "the area along a border; [邊界 bin1 gaai3](scct3x41) is the boundary line itself",
-      "exampleSentences": [
-        {
-          "id": "au47vki4",
-          "corpus": "cantohok",
-          "line": "au47vki4"
-        },
-        {
-          "id": "sy7s7y06",
-          "corpus": "cantohok",
-          "line": "2jnhh5or"
-        }
-      ]
+      "word": "frontier"
     },
     {
       "id": "6tvrxyv4",
-      "word": "border",
-      "meaning": "border region between countries",
-      "note": "the area along a border; [邊界 bin1 gaai3](scct3x41) is the boundary line itself",
-      "exampleSentences": [
-        {
-          "id": "tdncpe7b",
-          "corpus": "cantohok",
-          "line": "tdncpe7b"
-        }
-      ]
+      "word": "border"
     }
   ],
   "traditional": "邊境",
   "jyutping": "bin1 ging2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the area along a border; [邊界 bin1 gaai3](scct3x41) is the boundary line itself",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "au47vki4",
+      "corpus": "cantohok",
+      "line": "au47vki4"
+    },
+    {
+      "id": "sy7s7y06",
+      "corpus": "cantohok",
+      "line": "2jnhh5or"
+    },
+    {
+      "id": "tdncpe7b",
+      "corpus": "cantohok",
+      "line": "tdncpe7b"
+    }
+  ]
 }

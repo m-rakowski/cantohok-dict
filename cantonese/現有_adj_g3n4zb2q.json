@@ -1,36 +1,36 @@
 {
   "id": "g3n4zb2q",
   "partOfSpeech": "adj",
+  "meaning": "existing, currently available",
   "english": [
     {
       "id": "4jtsdgcv",
-      "word": "existing",
-      "meaning": "existing, currently available",
-      "exampleSentences": [
-        {
-          "id": "6i99rw4y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38886614"
-        },
-        {
-          "id": "c9q197xg",
-          "corpus": "cantohok",
-          "line": "6xajmgo1"
-        },
-        {
-          "id": "13ebp34w",
-          "corpus": "cantohok",
-          "line": "7ebpx3ql"
-        },
-        {
-          "id": "7bs6z1wf",
-          "corpus": "cantohok",
-          "line": "0ixb34t3"
-        }
-      ]
+      "word": "existing"
     }
   ],
   "traditional": "現有",
   "jyutping": "jin6 jau5",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "6i99rw4y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38886614"
+    },
+    {
+      "id": "c9q197xg",
+      "corpus": "cantohok",
+      "line": "6xajmgo1"
+    },
+    {
+      "id": "13ebp34w",
+      "corpus": "cantohok",
+      "line": "7ebpx3ql"
+    },
+    {
+      "id": "7bs6z1wf",
+      "corpus": "cantohok",
+      "line": "0ixb34t3"
+    }
+  ]
 }

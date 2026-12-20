@@ -1,38 +1,35 @@
 {
   "id": "n3fl6jed",
   "partOfSpeech": "noun",
+  "meaning": "unfair opinion formed in advance, bias",
   "english": [
     {
       "id": "johpwk4h",
-      "word": "prejudice",
-      "meaning": "unfair opinion formed in advance, bias",
-      "exampleSentences": [
-        {
-          "id": "n8kcuxcb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37567190"
-        },
-        {
-          "id": "sdeq8q9u",
-          "corpus": "cantohok",
-          "line": "sdeq8q9u"
-        }
-      ]
+      "word": "prejudice"
     },
     {
       "id": "9gu3xhqo",
-      "word": "preconception",
-      "meaning": "unfair opinion formed in advance, bias",
-      "exampleSentences": [
-        {
-          "id": "dmnnl6to",
-          "corpus": "cantohok",
-          "line": "dmnnl6to"
-        }
-      ]
+      "word": "preconception"
     }
   ],
   "traditional": "偏見",
   "jyutping": "pin1 gin3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n8kcuxcb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37567190"
+    },
+    {
+      "id": "sdeq8q9u",
+      "corpus": "cantohok",
+      "line": "sdeq8q9u"
+    },
+    {
+      "id": "dmnnl6to",
+      "corpus": "cantohok",
+      "line": "dmnnl6to"
+    }
+  ]
 }

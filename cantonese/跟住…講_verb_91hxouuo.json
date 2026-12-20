@@ -1,27 +1,27 @@
 {
   "id": "91hxouuo",
   "partOfSpeech": "verb",
+  "meaning": "say after someone",
   "english": [
     {
       "id": "ccgltoq3",
-      "word": "repeat",
-      "meaning": "say after someone",
-      "note": "the person you copy goes between 跟住 gan1 zyu6 and [講 gong2](mflkr3jo): 跟住我講 gan1 zyu6 ngo5 gong2 \"repeat after me\", eg. a teacher in class",
-      "exampleSentences": [
-        {
-          "id": "b1zsjx99",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947645"
-        },
-        {
-          "id": "ebqvm1xp",
-          "corpus": "cantohok",
-          "line": "ebqvm1xp"
-        }
-      ]
+      "word": "repeat"
     }
   ],
   "traditional": "跟住…講",
   "jyutping": "gan1 zyu6 … gong2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person you copy goes between 跟住 gan1 zyu6 and [講 gong2](mflkr3jo): 跟住我講 gan1 zyu6 ngo5 gong2 \"repeat after me\", eg. a teacher in class",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "b1zsjx99",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947645"
+    },
+    {
+      "id": "ebqvm1xp",
+      "corpus": "cantohok",
+      "line": "ebqvm1xp"
+    }
+  ]
 }

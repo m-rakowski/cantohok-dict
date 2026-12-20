@@ -1,46 +1,46 @@
 {
   "id": "7udfnpzf",
   "partOfSpeech": "noun",
+  "meaning": "a download of a file",
   "english": [
     {
       "id": "6zbyly51",
-      "word": "download",
-      "meaning": "a download of a file",
-      "exampleSentences": [
-        {
-          "id": "re00u5ww",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32448602"
-        },
-        {
-          "id": "6k6fwm5v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37623558"
-        },
-        {
-          "id": "qmg4inni",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057093"
-        },
-        {
-          "id": "4s6y3m4p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38958720"
-        },
-        {
-          "id": "vjrltov8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624374"
-        },
-        {
-          "id": "be1taqre",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39104138"
-        }
-      ]
+      "word": "download"
     }
   ],
   "traditional": "下載",
   "jyutping": "haa6 zoi3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "re00u5ww",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32448602"
+    },
+    {
+      "id": "6k6fwm5v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37623558"
+    },
+    {
+      "id": "qmg4inni",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057093"
+    },
+    {
+      "id": "4s6y3m4p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38958720"
+    },
+    {
+      "id": "vjrltov8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624374"
+    },
+    {
+      "id": "be1taqre",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39104138"
+    }
+  ]
 }

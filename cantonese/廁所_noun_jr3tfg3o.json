@@ -1,72 +1,65 @@
 {
   "id": "jr3tfg3o",
   "partOfSpeech": "noun",
+  "meaning": "toilet or restroom",
   "english": [
     {
       "id": "akxl7477",
-      "word": "bathroom",
-      "meaning": "toilet or restroom",
-      "note": "the everyday word: 廁所喺邊呀 ci3 so2 hai2 bin1 aa3 \"where is the toilet?\", 去廁所 heoi3 ci3 so2 \"go to the toilet\". More polite, eg. in a restaurant or someone's home: [洗手間 sai2 sau2 gaan1](0oja5dbp)",
-      "exampleSentences": [
-        {
-          "id": "uffejikz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800051"
-        },
-        {
-          "id": "io55umib",
-          "corpus": "cantohok",
-          "line": "phpqpsg4"
-        },
-        {
-          "id": "vy3anyjb",
-          "corpus": "cantohok",
-          "line": "vy3anyjb"
-        },
-        {
-          "id": "woitf5ho",
-          "corpus": "tatoeba",
-          "line": "5734113"
-        }
-      ]
+      "word": "bathroom"
     },
     {
       "id": "4rd48rpj",
-      "word": "toilet",
-      "meaning": "toilet or restroom",
-      "note": "the everyday word: 廁所喺邊呀 ci3 so2 hai2 bin1 aa3 \"where is the toilet?\", 去廁所 heoi3 ci3 so2 \"go to the toilet\". More polite, eg. in a restaurant or someone's home: [洗手間 sai2 sau2 gaan1](0oja5dbp)",
-      "exampleSentences": [
-        {
-          "id": "pfwfi6bg",
-          "corpus": "tatoeba",
-          "line": "386747"
-        },
-        {
-          "id": "0j3uc77c",
-          "corpus": "tatoeba",
-          "line": "750845"
-        },
-        {
-          "id": "tah6ow8s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39681887"
-        },
-        {
-          "id": "nygpz4kd",
-          "corpus": "cantohok",
-          "line": "xrwxysbp"
-        }
-      ]
+      "word": "toilet"
     },
     {
       "id": "7r4m6nss",
-      "word": "lavatory",
-      "meaning": "toilet or restroom",
-      "note": "the everyday word: 廁所喺邊呀 ci3 so2 hai2 bin1 aa3 \"where is the toilet?\", 去廁所 heoi3 ci3 so2 \"go to the toilet\". More polite, eg. in a restaurant or someone's home: [洗手間 sai2 sau2 gaan1](0oja5dbp)",
-      "exampleSentences": []
+      "word": "lavatory"
     }
   ],
   "traditional": "廁所",
   "jyutping": "ci3 so2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "the everyday word: 廁所喺邊呀 ci3 so2 hai2 bin1 aa3 \"where is the toilet?\", 去廁所 heoi3 ci3 so2 \"go to the toilet\". More polite, eg. in a restaurant or someone's home: [洗手間 sai2 sau2 gaan1](0oja5dbp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "uffejikz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800051"
+    },
+    {
+      "id": "io55umib",
+      "corpus": "cantohok",
+      "line": "phpqpsg4"
+    },
+    {
+      "id": "vy3anyjb",
+      "corpus": "cantohok",
+      "line": "vy3anyjb"
+    },
+    {
+      "id": "woitf5ho",
+      "corpus": "tatoeba",
+      "line": "5734113"
+    },
+    {
+      "id": "pfwfi6bg",
+      "corpus": "tatoeba",
+      "line": "386747"
+    },
+    {
+      "id": "0j3uc77c",
+      "corpus": "tatoeba",
+      "line": "750845"
+    },
+    {
+      "id": "tah6ow8s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39681887"
+    },
+    {
+      "id": "nygpz4kd",
+      "corpus": "cantohok",
+      "line": "xrwxysbp"
+    }
+  ]
 }

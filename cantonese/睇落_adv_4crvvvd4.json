@@ -1,35 +1,31 @@
 {
   "id": "4crvvvd4",
   "partOfSpeech": "adv",
+  "meaning": "by the look of it, in appearance",
   "english": [
     {
       "id": "eyvhwkbf",
-      "word": "visually",
-      "meaning": "by the look of it, in appearance",
-      "note": "goes before the description, like English \"looks\" in \"looks nice\"",
-      "exampleSentences": [
-        {
-          "id": "1h185sph",
-          "corpus": "cantohok",
-          "line": "1h185sph"
-        }
-      ]
+      "word": "visually"
     },
     {
       "id": "d7nbib3q",
-      "word": "apparently",
-      "meaning": "by the look of it, in appearance",
-      "note": "goes before the description, like English \"looks\" in \"looks nice\"",
-      "exampleSentences": [
-        {
-          "id": "y0l9kf1d",
-          "corpus": "cantohok",
-          "line": "y0l9kf1d"
-        }
-      ]
+      "word": "apparently"
     }
   ],
   "traditional": "睇落",
   "jyutping": "tai2 lok6",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the description, like English \"looks\" in \"looks nice\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "1h185sph",
+      "corpus": "cantohok",
+      "line": "1h185sph"
+    },
+    {
+      "id": "y0l9kf1d",
+      "corpus": "cantohok",
+      "line": "y0l9kf1d"
+    }
+  ]
 }

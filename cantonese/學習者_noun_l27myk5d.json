@@ -1,26 +1,26 @@
 {
   "id": "l27myk5d",
   "partOfSpeech": "noun",
+  "meaning": "person who is learning",
   "english": [
     {
       "id": "w47e9bh4",
-      "word": "learner",
-      "meaning": "person who is learning",
-      "exampleSentences": [
-        {
-          "id": "bz5d6z1r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39183719"
-        },
-        {
-          "id": "is7ld0vy",
-          "corpus": "cantohok",
-          "line": "is7ld0vy"
-        }
-      ]
+      "word": "learner"
     }
   ],
   "traditional": "學習者",
   "jyutping": "hok6 zaap6 ze2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "bz5d6z1r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39183719"
+    },
+    {
+      "id": "is7ld0vy",
+      "corpus": "cantohok",
+      "line": "is7ld0vy"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "nl1qrjwk",
   "partOfSpeech": "adv",
+  "meaning": "exactly, just right (time or amount)",
   "english": [
     {
       "id": "1d97drey",
-      "word": "exactly",
-      "meaning": "exactly, just right (time or amount)",
-      "note": "goes before a time: 啱啱好九點 ngaam1 ngaam1 hou2 gau2 dim2 \"exactly nine o'clock\". To agree with someone (\"exactly!\"), say [冇錯 mou5 co3](gcyytzg3)",
-      "exampleSentences": [
-        {
-          "id": "gyxgedhe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067423"
-        },
-        {
-          "id": "t12vhreo",
-          "corpus": "cantohok",
-          "line": "t12vhreo"
-        },
-        {
-          "id": "rvonqsq5",
-          "corpus": "tatoeba",
-          "line": "5375344"
-        }
-      ]
+      "word": "exactly"
     }
   ],
   "traditional": "啱啱好",
   "jyutping": "ngaam1 ngaam1 hou2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before a time: 啱啱好九點 ngaam1 ngaam1 hou2 gau2 dim2 \"exactly nine o'clock\". To agree with someone (\"exactly!\"), say [冇錯 mou5 co3](gcyytzg3)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "gyxgedhe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067423"
+    },
+    {
+      "id": "t12vhreo",
+      "corpus": "cantohok",
+      "line": "t12vhreo"
+    },
+    {
+      "id": "rvonqsq5",
+      "corpus": "tatoeba",
+      "line": "5375344"
+    }
+  ]
 }

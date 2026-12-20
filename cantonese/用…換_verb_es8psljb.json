@@ -1,27 +1,27 @@
 {
   "id": "es8psljb",
   "partOfSpeech": "verb",
+  "meaning": "to give one thing in exchange for another",
   "english": [
     {
       "id": "uai21pql",
-      "word": "trade",
-      "meaning": "to give one thing in exchange for another",
-      "note": "a two-part pattern: what you give goes between 用 jung6 and 換 wun6, and what you get goes after 換",
-      "exampleSentences": [
-        {
-          "id": "s12ekivc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39216937"
-        },
-        {
-          "id": "3ix4f8xn",
-          "corpus": "cantohok",
-          "line": "3ix4f8xn"
-        }
-      ]
+      "word": "trade"
     }
   ],
   "traditional": "用…換",
   "jyutping": "jung6 … wun6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "a two-part pattern: what you give goes between 用 jung6 and 換 wun6, and what you get goes after 換",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "s12ekivc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39216937"
+    },
+    {
+      "id": "3ix4f8xn",
+      "corpus": "cantohok",
+      "line": "3ix4f8xn"
+    }
+  ]
 }

@@ -1,38 +1,38 @@
 {
   "id": "aspdae0f",
   "partOfSpeech": "noun",
+  "meaning": "traditional Chinese set phrase, often four characters",
   "english": [
     {
       "id": "y1993az2",
-      "word": "idiom",
-      "meaning": "traditional Chinese set phrase, often four characters",
-      "register": "written",
-      "note": "written and classical in flavour. Narrower than [慣用語 gwaan3 jung6 jyu5](d3ni93wd), which covers idiomatic expressions more generally",
-      "exampleSentences": [
-        {
-          "id": "kykzu7gd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807548"
-        },
-        {
-          "id": "hin2gus7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889266"
-        },
-        {
-          "id": "aaj1ez9n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31180317"
-        },
-        {
-          "id": "hbqt3vk2",
-          "corpus": "cantohok",
-          "line": "hbqt3vk2"
-        }
-      ]
+      "word": "idiom"
     }
   ],
   "traditional": "成語",
   "jyutping": "sing4 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and classical in flavour. Narrower than [慣用語 gwaan3 jung6 jyu5](d3ni93wd), which covers idiomatic expressions more generally",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kykzu7gd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807548"
+    },
+    {
+      "id": "hin2gus7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889266"
+    },
+    {
+      "id": "aaj1ez9n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31180317"
+    },
+    {
+      "id": "hbqt3vk2",
+      "corpus": "cantohok",
+      "line": "hbqt3vk2"
+    }
+  ]
 }

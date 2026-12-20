@@ -1,69 +1,59 @@
 {
   "id": "ts2vozab",
   "partOfSpeech": "noun",
+  "meaning": "progress, a change for the better",
   "english": [
     {
       "id": "quomy8hl",
-      "word": "advance",
-      "meaning": "progress, a change for the better",
-      "note": "eg. a teacher or coach commenting on your work: 有進步 jau5 zeon3 bou6 \"you've improved\"",
-      "exampleSentences": []
+      "word": "advance"
     },
     {
       "id": "7zvy5ivo",
-      "word": "progress",
-      "meaning": "progress, a change for the better",
-      "note": "eg. a teacher or coach commenting on your work: 有進步 jau5 zeon3 bou6 \"you've improved\"",
-      "exampleSentences": [
-        {
-          "id": "6xtrgc40",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300850"
-        },
-        {
-          "id": "idhemv95",
-          "corpus": "cantohok",
-          "line": "idhemv95"
-        },
-        {
-          "id": "mo4lg8pr",
-          "corpus": "cantohok",
-          "line": "dh4oi45q"
-        }
-      ]
+      "word": "progress"
     },
     {
       "id": "ag2247k6",
-      "word": "advancement",
-      "meaning": "progress, a change for the better",
-      "note": "eg. a teacher or coach commenting on your work: 有進步 jau5 zeon3 bou6 \"you've improved\"",
-      "exampleSentences": []
+      "word": "advancement"
     },
     {
       "id": "3y3113s1",
-      "word": "improvement",
-      "meaning": "progress, a change for the better",
-      "note": "eg. a teacher or coach commenting on your work: 有進步 jau5 zeon3 bou6 \"you've improved\"",
-      "exampleSentences": [
-        {
-          "id": "pmy52hog",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011151"
-        },
-        {
-          "id": "fs20bymc",
-          "corpus": "cantohok",
-          "line": "fs20bymc"
-        },
-        {
-          "id": "ps0790fz",
-          "corpus": "tatoeba",
-          "line": "12065344"
-        }
-      ]
+      "word": "improvement"
     }
   ],
   "traditional": "進步",
   "jyutping": "zeon3 bou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. a teacher or coach commenting on your work: 有進步 jau5 zeon3 bou6 \"you've improved\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6xtrgc40",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300850"
+    },
+    {
+      "id": "idhemv95",
+      "corpus": "cantohok",
+      "line": "idhemv95"
+    },
+    {
+      "id": "mo4lg8pr",
+      "corpus": "cantohok",
+      "line": "dh4oi45q"
+    },
+    {
+      "id": "pmy52hog",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011151"
+    },
+    {
+      "id": "fs20bymc",
+      "corpus": "cantohok",
+      "line": "fs20bymc"
+    },
+    {
+      "id": "ps0790fz",
+      "corpus": "tatoeba",
+      "line": "12065344"
+    }
+  ]
 }

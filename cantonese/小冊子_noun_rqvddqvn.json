@@ -1,35 +1,31 @@
 {
   "id": "rqvddqvn",
   "partOfSpeech": "noun",
+  "meaning": "booklet or brochure",
   "english": [
     {
       "id": "3liifo6n",
-      "word": "booklet",
-      "meaning": "booklet or brochure",
-      "note": "counted with [本 bun2](fc97k429)",
-      "exampleSentences": [
-        {
-          "id": "fcdh8usp",
-          "corpus": "cantohok",
-          "line": "fcdh8usp"
-        }
-      ]
+      "word": "booklet"
     },
     {
       "id": "g709ho3q",
-      "word": "brochure",
-      "meaning": "booklet or brochure",
-      "note": "counted with [本 bun2](fc97k429)",
-      "exampleSentences": [
-        {
-          "id": "p6lvwi9n",
-          "corpus": "cantohok",
-          "line": "p6lvwi9n"
-        }
-      ]
+      "word": "brochure"
     }
   ],
   "traditional": "小冊子",
   "jyutping": "siu2 caak3 zi2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [本 bun2](fc97k429)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "fcdh8usp",
+      "corpus": "cantohok",
+      "line": "fcdh8usp"
+    },
+    {
+      "id": "p6lvwi9n",
+      "corpus": "cantohok",
+      "line": "p6lvwi9n"
+    }
+  ]
 }

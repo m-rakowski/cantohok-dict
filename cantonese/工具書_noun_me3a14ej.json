@@ -1,31 +1,31 @@
 {
   "id": "me3a14ej",
   "partOfSpeech": "noun",
+  "meaning": "book for looking things up",
   "english": [
     {
       "id": "mlr9hlew",
-      "word": "reference book",
-      "meaning": "book for looking things up",
-      "exampleSentences": [
-        {
-          "id": "5epos9uj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172820"
-        },
-        {
-          "id": "hbnz8yel",
-          "corpus": "hkcancor",
-          "line": "9faafe150144b6bd"
-        },
-        {
-          "id": "zoin5tki",
-          "corpus": "hkcancor",
-          "line": "273d5113a8026226"
-        }
-      ]
+      "word": "reference book"
     }
   ],
   "traditional": "工具書",
   "jyutping": "gung1 geoi6 syu1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5epos9uj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172820"
+    },
+    {
+      "id": "hbnz8yel",
+      "corpus": "hkcancor",
+      "line": "9faafe150144b6bd"
+    },
+    {
+      "id": "zoin5tki",
+      "corpus": "hkcancor",
+      "line": "273d5113a8026226"
+    }
+  ]
 }

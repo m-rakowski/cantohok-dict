@@ -1,65 +1,61 @@
 {
   "id": "medajam7",
   "partOfSpeech": "adj",
+  "meaning": "connected to the matter at hand",
   "english": [
     {
       "id": "rn5xgx65",
-      "word": "related",
-      "meaning": "connected to the matter at hand",
-      "note": "\"related to something\" is [同…有關 tung4 … jau5 gwaan1](dcsccybv), with the thing in the gap",
-      "exampleSentences": [
-        {
-          "id": "b3xddjo8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40653545"
-        },
-        {
-          "id": "qx6hsv02",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272605"
-        },
-        {
-          "id": "31n04a17",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39140860"
-        },
-        {
-          "id": "8bha93qt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38884843"
-        },
-        {
-          "id": "kcu1guec",
-          "corpus": "hkcancor",
-          "line": "bd1e56ada4ef3898"
-        },
-        {
-          "id": "ezd8c8lr",
-          "corpus": "cantohok",
-          "line": "ezd8c8lr"
-        }
-      ]
+      "word": "related"
     },
     {
       "id": "5bcxahn4",
-      "word": "relevant",
-      "meaning": "connected to the matter at hand",
-      "note": "\"related to something\" is [同…有關 tung4 … jau5 gwaan1](dcsccybv), with the thing in the gap",
-      "exampleSentences": [
-        {
-          "id": "47u676jz",
-          "corpus": "cantohok",
-          "line": "47u676jz"
-        },
-        {
-          "id": "to0zmegl",
-          "corpus": "cantohok",
-          "line": "pxwuvzpe"
-        }
-      ]
+      "word": "relevant"
     }
   ],
   "traditional": "有關",
   "jyutping": "jau5 gwaan1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "\"related to something\" is [同…有關 tung4 … jau5 gwaan1](dcsccybv), with the thing in the gap",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "b3xddjo8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40653545"
+    },
+    {
+      "id": "qx6hsv02",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272605"
+    },
+    {
+      "id": "31n04a17",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39140860"
+    },
+    {
+      "id": "8bha93qt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38884843"
+    },
+    {
+      "id": "kcu1guec",
+      "corpus": "hkcancor",
+      "line": "bd1e56ada4ef3898"
+    },
+    {
+      "id": "ezd8c8lr",
+      "corpus": "cantohok",
+      "line": "ezd8c8lr"
+    },
+    {
+      "id": "47u676jz",
+      "corpus": "cantohok",
+      "line": "47u676jz"
+    },
+    {
+      "id": "to0zmegl",
+      "corpus": "cantohok",
+      "line": "pxwuvzpe"
+    }
+  ]
 }

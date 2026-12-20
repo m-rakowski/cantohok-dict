@@ -1,70 +1,66 @@
 {
   "id": "x07zquwx",
   "partOfSpeech": "noun",
+  "meaning": "reaction, response to something",
   "english": [
     {
       "id": "sxqapoh7",
-      "word": "reaction",
-      "meaning": "reaction, response to something",
-      "note": "\"no reaction, not responding\" is 冇反應 mou5 faan2 jing3, eg. when you call someone and get nothing back. 好大反應 hou2 daai6 faan2 jing3 means reacting strongly, or overreacting",
-      "exampleSentences": [
-        {
-          "id": "h636c9kw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39156544"
-        },
-        {
-          "id": "q8x7ny14",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32366995"
-        },
-        {
-          "id": "kcky61xq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011507"
-        },
-        {
-          "id": "faquwdxr",
-          "corpus": "cantohok",
-          "line": "faquwdxr"
-        },
-        {
-          "id": "xicw3ko1",
-          "corpus": "cantohok",
-          "line": "cp8olyxz"
-        },
-        {
-          "id": "vuec6heh",
-          "corpus": "tatoeba",
-          "line": "12276062"
-        }
-      ]
+      "word": "reaction"
     },
     {
       "id": "54y5k6r3",
-      "word": "response",
-      "meaning": "reaction, response to something",
-      "note": "\"no reaction, not responding\" is 冇反應 mou5 faan2 jing3, eg. when you call someone and get nothing back. 好大反應 hou2 daai6 faan2 jing3 means reacting strongly, or overreacting",
-      "exampleSentences": [
-        {
-          "id": "1y01rmex",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120541"
-        },
-        {
-          "id": "18aqwo0m",
-          "corpus": "hambaanglaang",
-          "line": "00031#0015"
-        },
-        {
-          "id": "cmo0yzym",
-          "corpus": "cantohok",
-          "line": "hd9npmvt"
-        }
-      ]
+      "word": "response"
     }
   ],
   "traditional": "反應",
   "jyutping": "faan2 jing3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"no reaction, not responding\" is 冇反應 mou5 faan2 jing3, eg. when you call someone and get nothing back. 好大反應 hou2 daai6 faan2 jing3 means reacting strongly, or overreacting",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h636c9kw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39156544"
+    },
+    {
+      "id": "q8x7ny14",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32366995"
+    },
+    {
+      "id": "kcky61xq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011507"
+    },
+    {
+      "id": "faquwdxr",
+      "corpus": "cantohok",
+      "line": "faquwdxr"
+    },
+    {
+      "id": "xicw3ko1",
+      "corpus": "cantohok",
+      "line": "cp8olyxz"
+    },
+    {
+      "id": "vuec6heh",
+      "corpus": "tatoeba",
+      "line": "12276062"
+    },
+    {
+      "id": "1y01rmex",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120541"
+    },
+    {
+      "id": "18aqwo0m",
+      "corpus": "hambaanglaang",
+      "line": "00031#0015"
+    },
+    {
+      "id": "cmo0yzym",
+      "corpus": "cantohok",
+      "line": "hd9npmvt"
+    }
+  ]
 }

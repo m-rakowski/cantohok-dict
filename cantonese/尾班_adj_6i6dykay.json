@@ -1,52 +1,52 @@
 {
   "id": "6i6dykay",
   "partOfSpeech": "adj",
+  "meaning": "last run of the day, for buses or trains",
   "english": [
     {
       "id": "0ubzfj65",
-      "word": "last of the day",
-      "meaning": "last run of the day, for buses or trains",
-      "note": "goes before the transport word: 尾班車 mei5 baan1 ce1 \"the last bus or train\", 尾班巴士 mei5 baan1 baa1 si2 \"the last bus\"",
-      "exampleSentences": [
-        {
-          "id": "pbj0tf82",
-          "corpus": "hkcancor",
-          "line": "fe5f74aff4356e71"
-        },
-        {
-          "id": "e0gzp207",
-          "corpus": "cantohok",
-          "line": "ccigv7mm"
-        },
-        {
-          "id": "xor8rsnj",
-          "corpus": "cantohok",
-          "line": "kwykvkbt"
-        },
-        {
-          "id": "bet1xlei",
-          "corpus": "cantohok",
-          "line": "skzqd7lm"
-        },
-        {
-          "id": "smscm7sm",
-          "corpus": "cantohok",
-          "line": "8f6fffuq"
-        },
-        {
-          "id": "2jljqc12",
-          "corpus": "cantohok",
-          "line": "gzgtw9up"
-        },
-        {
-          "id": "jy1go2k6",
-          "corpus": "tatoeba",
-          "line": "618180"
-        }
-      ]
+      "word": "last of the day"
     }
   ],
   "traditional": "尾班",
   "jyutping": "mei5 baan1",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the transport word: 尾班車 mei5 baan1 ce1 \"the last bus or train\", 尾班巴士 mei5 baan1 baa1 si2 \"the last bus\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "pbj0tf82",
+      "corpus": "hkcancor",
+      "line": "fe5f74aff4356e71"
+    },
+    {
+      "id": "e0gzp207",
+      "corpus": "cantohok",
+      "line": "ccigv7mm"
+    },
+    {
+      "id": "xor8rsnj",
+      "corpus": "cantohok",
+      "line": "kwykvkbt"
+    },
+    {
+      "id": "bet1xlei",
+      "corpus": "cantohok",
+      "line": "skzqd7lm"
+    },
+    {
+      "id": "smscm7sm",
+      "corpus": "cantohok",
+      "line": "8f6fffuq"
+    },
+    {
+      "id": "2jljqc12",
+      "corpus": "cantohok",
+      "line": "gzgtw9up"
+    },
+    {
+      "id": "jy1go2k6",
+      "corpus": "tatoeba",
+      "line": "618180"
+    }
+  ]
 }

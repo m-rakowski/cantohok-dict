@@ -1,67 +1,67 @@
 {
   "id": "excacove",
   "partOfSpeech": "adj",
+  "meaning": "right-hand side, opposite of left",
   "english": [
     {
       "id": "itp0naf1",
-      "word": "right",
-      "meaning": "right-hand side, opposite of left",
-      "note": "eg. 右手 jau6 sau2 \"right hand\", [右邊 jau6 bin1](fskmei8u) \"the right side\", and in a taxi 轉右 zyun2 jau6 \"turn right\". Careful: \"right\" meaning correct is 啱 ngaam1",
-      "exampleSentences": [
-        {
-          "id": "xkrzbavf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32288497"
-        },
-        {
-          "id": "cqfgt708",
-          "corpus": "cantohok",
-          "line": "cqfgt708"
-        },
-        {
-          "id": "0a6ga9v6",
-          "corpus": "cantohok",
-          "line": "mjdje4is"
-        },
-        {
-          "id": "xek6v5pm",
-          "corpus": "cantohok",
-          "line": "dlnxm4bk"
-        },
-        {
-          "id": "00fyyqe7",
-          "corpus": "cantohok",
-          "line": "f6rca90x"
-        },
-        {
-          "id": "r81pnluq",
-          "corpus": "cantohok",
-          "line": "wfhklqmm"
-        },
-        {
-          "id": "86g5c48x",
-          "corpus": "tatoeba",
-          "line": "10645915"
-        },
-        {
-          "id": "o1up4bwf",
-          "corpus": "hambaanglaang",
-          "line": "00024#0007"
-        },
-        {
-          "id": "g60ssuwd",
-          "corpus": "hambaanglaang",
-          "line": "00043p#0007"
-        },
-        {
-          "id": "hphhrvn2",
-          "corpus": "cantohok",
-          "line": "bq68iu70"
-        }
-      ]
+      "word": "right"
     }
   ],
   "traditional": "右",
   "jyutping": "jau6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "eg. 右手 jau6 sau2 \"right hand\", [右邊 jau6 bin1](fskmei8u) \"the right side\", and in a taxi 轉右 zyun2 jau6 \"turn right\". Careful: \"right\" meaning correct is 啱 ngaam1",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "xkrzbavf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32288497"
+    },
+    {
+      "id": "cqfgt708",
+      "corpus": "cantohok",
+      "line": "cqfgt708"
+    },
+    {
+      "id": "0a6ga9v6",
+      "corpus": "cantohok",
+      "line": "mjdje4is"
+    },
+    {
+      "id": "xek6v5pm",
+      "corpus": "cantohok",
+      "line": "dlnxm4bk"
+    },
+    {
+      "id": "00fyyqe7",
+      "corpus": "cantohok",
+      "line": "f6rca90x"
+    },
+    {
+      "id": "r81pnluq",
+      "corpus": "cantohok",
+      "line": "wfhklqmm"
+    },
+    {
+      "id": "86g5c48x",
+      "corpus": "tatoeba",
+      "line": "10645915"
+    },
+    {
+      "id": "o1up4bwf",
+      "corpus": "hambaanglaang",
+      "line": "00024#0007"
+    },
+    {
+      "id": "g60ssuwd",
+      "corpus": "hambaanglaang",
+      "line": "00043p#0007"
+    },
+    {
+      "id": "hphhrvn2",
+      "corpus": "cantohok",
+      "line": "bq68iu70"
+    }
+  ]
 }

@@ -1,53 +1,45 @@
 {
   "id": "eve1v2yg",
   "partOfSpeech": "noun",
+  "meaning": "buying and selling, trade",
   "english": [
     {
       "id": "7c26tggm",
-      "word": "sale",
-      "meaning": "buying and selling, trade",
-      "note": "Careful: built from [買 maai5](oxjsj6kd) \"buy\" and [賣 maai6](upz5sx63) \"sell\", which differ only in tone",
-      "exampleSentences": [
-        {
-          "id": "l63jjf1d",
-          "corpus": "cantohok",
-          "line": "l63jjf1d"
-        }
-      ]
+      "word": "sale"
     },
     {
       "id": "stgzq4um",
-      "word": "trade",
-      "meaning": "buying and selling, trade",
-      "note": "Careful: built from [買 maai5](oxjsj6kd) \"buy\" and [賣 maai6](upz5sx63) \"sell\", which differ only in tone",
-      "exampleSentences": [
-        {
-          "id": "aw0r5xef",
-          "corpus": "cantohok",
-          "line": "kd0oepl3"
-        },
-        {
-          "id": "p3vbrfde",
-          "corpus": "cantohok",
-          "line": "p3vbrfde"
-        }
-      ]
+      "word": "trade"
     },
     {
       "id": "hzpdvymq",
-      "word": "commerce",
-      "meaning": "buying and selling, trade",
-      "note": "Careful: built from [買 maai5](oxjsj6kd) \"buy\" and [賣 maai6](upz5sx63) \"sell\", which differ only in tone",
-      "exampleSentences": [
-        {
-          "id": "98eizu5v",
-          "corpus": "cantohok",
-          "line": "98eizu5v"
-        }
-      ]
+      "word": "commerce"
     }
   ],
   "traditional": "買賣",
   "jyutping": "maai5 maai6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: built from [買 maai5](oxjsj6kd) \"buy\" and [賣 maai6](upz5sx63) \"sell\", which differ only in tone",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "l63jjf1d",
+      "corpus": "cantohok",
+      "line": "l63jjf1d"
+    },
+    {
+      "id": "aw0r5xef",
+      "corpus": "cantohok",
+      "line": "kd0oepl3"
+    },
+    {
+      "id": "p3vbrfde",
+      "corpus": "cantohok",
+      "line": "p3vbrfde"
+    },
+    {
+      "id": "98eizu5v",
+      "corpus": "cantohok",
+      "line": "98eizu5v"
+    }
+  ]
 }

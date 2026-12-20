@@ -1,33 +1,30 @@
 {
   "id": "3pj2k5sj",
   "partOfSpeech": "verb",
+  "meaning": "to split into factions; to divide a group",
   "english": [
     {
       "id": "f32qucrt",
-      "word": "splinter",
-      "meaning": "to split into factions; to divide a group",
-      "exampleSentences": [
-        {
-          "id": "v1garezk",
-          "corpus": "cantohok",
-          "line": "dvco159x"
-        }
-      ]
+      "word": "splinter"
     },
     {
       "id": "qd1uw4a0",
-      "word": "divide",
-      "meaning": "to split into factions; to divide a group",
-      "exampleSentences": [
-        {
-          "id": "beac4cc5",
-          "corpus": "cantohok",
-          "line": "beac4cc5"
-        }
-      ]
+      "word": "divide"
     }
   ],
   "traditional": "分裂",
   "jyutping": "fan1 lit6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "v1garezk",
+      "corpus": "cantohok",
+      "line": "dvco159x"
+    },
+    {
+      "id": "beac4cc5",
+      "corpus": "cantohok",
+      "line": "beac4cc5"
+    }
+  ]
 }

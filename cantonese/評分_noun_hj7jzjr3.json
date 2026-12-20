@@ -1,31 +1,31 @@
 {
   "id": "hj7jzjr3",
   "partOfSpeech": "noun",
+  "meaning": "score given in judging someone or something",
   "english": [
     {
       "id": "mt61tuva",
-      "word": "rating",
-      "meaning": "score given in judging someone or something",
-      "exampleSentences": [
-        {
-          "id": "z2170ywv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960643"
-        },
-        {
-          "id": "3u6mc57a",
-          "corpus": "cantohok",
-          "line": "3u6mc57a"
-        },
-        {
-          "id": "mxej3ne2",
-          "corpus": "cantohok",
-          "line": "06fwu5yg"
-        }
-      ]
+      "word": "rating"
     }
   ],
   "traditional": "評分",
   "jyutping": "ping4 fan1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "z2170ywv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960643"
+    },
+    {
+      "id": "3u6mc57a",
+      "corpus": "cantohok",
+      "line": "3u6mc57a"
+    },
+    {
+      "id": "mxej3ne2",
+      "corpus": "cantohok",
+      "line": "06fwu5yg"
+    }
+  ]
 }

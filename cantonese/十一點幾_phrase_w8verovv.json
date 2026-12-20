@@ -1,22 +1,22 @@
 {
   "id": "w8verovv",
   "partOfSpeech": "phrase",
+  "meaning": "some time past eleven o'clock",
   "english": [
     {
       "id": "1zxoupkj",
-      "word": "a little after eleven",
-      "meaning": "some time past eleven o'clock",
-      "note": "幾 gei2 after the hour means \"a bit past\", and works with other hours too",
-      "exampleSentences": [
-        {
-          "id": "ms62azda",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957264"
-        }
-      ]
+      "word": "a little after eleven"
     }
   ],
   "traditional": "十一點幾",
   "jyutping": "sap6 jat1 dim2 gei2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "幾 gei2 after the hour means \"a bit past\", and works with other hours too",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "ms62azda",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957264"
+    }
+  ]
 }

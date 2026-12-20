@@ -1,45 +1,41 @@
 {
   "id": "eebzna0u",
   "partOfSpeech": "verb",
+  "meaning": "put forward a plan or idea",
   "english": [
     {
       "id": "nl4ogpqv",
-      "word": "propose",
-      "meaning": "put forward a plan or idea",
-      "note": "the person and the action can go right after it: 我提議去食飯 ngo5 tai4 ji5 heoi3 sik6 faan6 \"I suggest we go eat\"",
-      "exampleSentences": [
-        {
-          "id": "9icx94oz",
-          "corpus": "cantohok",
-          "line": "9icx94oz"
-        }
-      ]
+      "word": "propose"
     },
     {
       "id": "s7t66ay5",
-      "word": "suggest",
-      "meaning": "put forward a plan or idea",
-      "note": "the person and the action can go right after it: 我提議去食飯 ngo5 tai4 ji5 heoi3 sik6 faan6 \"I suggest we go eat\"",
-      "exampleSentences": [
-        {
-          "id": "n0y64g70",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750038"
-        },
-        {
-          "id": "43drrxpx",
-          "corpus": "tatoeba",
-          "line": "683236"
-        },
-        {
-          "id": "f9c91zb7",
-          "corpus": "cantohok",
-          "line": "f9c91zb7"
-        }
-      ]
+      "word": "suggest"
     }
   ],
   "traditional": "提議",
   "jyutping": "tai4 ji5",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person and the action can go right after it: 我提議去食飯 ngo5 tai4 ji5 heoi3 sik6 faan6 \"I suggest we go eat\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9icx94oz",
+      "corpus": "cantohok",
+      "line": "9icx94oz"
+    },
+    {
+      "id": "n0y64g70",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750038"
+    },
+    {
+      "id": "43drrxpx",
+      "corpus": "tatoeba",
+      "line": "683236"
+    },
+    {
+      "id": "f9c91zb7",
+      "corpus": "cantohok",
+      "line": "f9c91zb7"
+    }
+  ]
 }

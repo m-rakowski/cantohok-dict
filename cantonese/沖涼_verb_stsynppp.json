@@ -1,63 +1,55 @@
 {
   "id": "stsynppp",
   "partOfSpeech": "verb",
+  "meaning": "to take a shower or bath",
   "english": [
     {
       "id": "co010yn5",
-      "word": "shower",
-      "meaning": "to take a shower or bath",
-      "note": "the everyday word, for hot water too, though [涼 loeng4](n7xlz4vp) means \"cool\". It splits in the middle: 我沖緊涼 ngo5 cung1 gan2 loeng4 \"I'm in the shower\". To bathe someone, use 幫 bong1: 幫個仔沖涼 bong1 go3 zai2 cung1 loeng4 \"bathe my son\"",
-      "exampleSentences": [
-        {
-          "id": "od141ktr",
-          "corpus": "cantohok",
-          "line": "od141ktr"
-        },
-        {
-          "id": "1aw89a77",
-          "corpus": "tatoeba",
-          "line": "1329554"
-        },
-        {
-          "id": "gyuflj3n",
-          "corpus": "tatoeba",
-          "line": "1404408"
-        },
-        {
-          "id": "divbeztz",
-          "corpus": "cantohok",
-          "line": "4q248rzu"
-        }
-      ]
+      "word": "shower"
     },
     {
       "id": "jaqpubwp",
-      "word": "bathe",
-      "meaning": "to take a shower or bath",
-      "note": "the everyday word, for hot water too, though [涼 loeng4](n7xlz4vp) means \"cool\". It splits in the middle: 我沖緊涼 ngo5 cung1 gan2 loeng4 \"I'm in the shower\". To bathe someone, use 幫 bong1: 幫個仔沖涼 bong1 go3 zai2 cung1 loeng4 \"bathe my son\"",
-      "exampleSentences": [
-        {
-          "id": "fmp7z610",
-          "corpus": "cantohok",
-          "line": "fmp7z610"
-        }
-      ]
+      "word": "bathe"
     },
     {
       "id": "b4llliew",
-      "word": "wash oneself",
-      "meaning": "to take a shower or bath",
-      "note": "the everyday word, for hot water too, though [涼 loeng4](n7xlz4vp) means \"cool\". It splits in the middle: 我沖緊涼 ngo5 cung1 gan2 loeng4 \"I'm in the shower\". To bathe someone, use 幫 bong1: 幫個仔沖涼 bong1 go3 zai2 cung1 loeng4 \"bathe my son\"",
-      "exampleSentences": [
-        {
-          "id": "dibc77rf",
-          "corpus": "cantohok",
-          "line": "dibc77rf"
-        }
-      ]
+      "word": "wash oneself"
     }
   ],
   "traditional": "沖涼",
   "jyutping": "cung1 loeng4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the everyday word, for hot water too, though [涼 loeng4](n7xlz4vp) means \"cool\". It splits in the middle: 我沖緊涼 ngo5 cung1 gan2 loeng4 \"I'm in the shower\". To bathe someone, use 幫 bong1: 幫個仔沖涼 bong1 go3 zai2 cung1 loeng4 \"bathe my son\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "od141ktr",
+      "corpus": "cantohok",
+      "line": "od141ktr"
+    },
+    {
+      "id": "1aw89a77",
+      "corpus": "tatoeba",
+      "line": "1329554"
+    },
+    {
+      "id": "gyuflj3n",
+      "corpus": "tatoeba",
+      "line": "1404408"
+    },
+    {
+      "id": "divbeztz",
+      "corpus": "cantohok",
+      "line": "4q248rzu"
+    },
+    {
+      "id": "fmp7z610",
+      "corpus": "cantohok",
+      "line": "fmp7z610"
+    },
+    {
+      "id": "dibc77rf",
+      "corpus": "cantohok",
+      "line": "dibc77rf"
+    }
+  ]
 }

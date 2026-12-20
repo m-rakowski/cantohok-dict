@@ -1,84 +1,76 @@
 {
   "id": "d1df5msm",
   "partOfSpeech": "pron",
+  "meaning": "which person",
   "english": [
     {
       "id": "din0az4r",
-      "word": "who",
-      "meaning": "which person",
-      "note": "eg. 你係邊個 nei5 hai6 bin1 go3 \"who are you?\", 邊個打嚟 bin1 go3 daa2 lai4 \"who's calling?\" on the phone",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "2mhnr2bv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39682069"
-        },
-        {
-          "id": "zxqarzm8",
-          "corpus": "tatoeba",
-          "line": "9536289"
-        },
-        {
-          "id": "fty4cqtk",
-          "corpus": "tatoeba",
-          "line": "795411"
-        },
-        {
-          "id": "8pcmf2cd",
-          "corpus": "tatoeba",
-          "line": "6109487"
-        },
-        {
-          "id": "mx6awl5p",
-          "corpus": "cantohok",
-          "line": "mx6awl5p"
-        },
-        {
-          "id": "bfu1z0ij",
-          "corpus": "tatoeba",
-          "line": "4626738"
-        },
-        {
-          "id": "szhqpnaq",
-          "corpus": "wiktionary",
-          "line": "4b2a8d6057b9"
-        }
-      ]
+      "word": "who"
     },
     {
       "id": "xuclf66j",
-      "word": "whom",
-      "meaning": "which person",
-      "note": "eg. 你係邊個 nei5 hai6 bin1 go3 \"who are you?\", 邊個打嚟 bin1 go3 daa2 lai4 \"who's calling?\" on the phone",
-      "exampleSentences": [
-        {
-          "id": "wmfzg3jk",
-          "corpus": "cantohok",
-          "line": "wmfzg3jk"
-        }
-      ]
+      "word": "whom"
     },
     {
       "id": "oovh6qvt",
-      "word": "which",
-      "meaning": "which person",
-      "note": "eg. 你係邊個 nei5 hai6 bin1 go3 \"who are you?\", 邊個打嚟 bin1 go3 daa2 lai4 \"who's calling?\" on the phone",
-      "exampleSentences": [
-        {
-          "id": "acrjbtmn",
-          "corpus": "tatoeba",
-          "line": "6103554"
-        },
-        {
-          "id": "nkd6w2oz",
-          "corpus": "wiktionary",
-          "line": "46301ef6ecda"
-        }
-      ]
+      "word": "which"
     }
   ],
   "traditional": "邊個",
   "jyutping": "bin1 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "eg. 你係邊個 nei5 hai6 bin1 go3 \"who are you?\", 邊個打嚟 bin1 go3 daa2 lai4 \"who's calling?\" on the phone",
+  "cantonesePartOfSpeech": "pronoun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "2mhnr2bv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39682069"
+    },
+    {
+      "id": "zxqarzm8",
+      "corpus": "tatoeba",
+      "line": "9536289"
+    },
+    {
+      "id": "fty4cqtk",
+      "corpus": "tatoeba",
+      "line": "795411"
+    },
+    {
+      "id": "8pcmf2cd",
+      "corpus": "tatoeba",
+      "line": "6109487"
+    },
+    {
+      "id": "mx6awl5p",
+      "corpus": "cantohok",
+      "line": "mx6awl5p"
+    },
+    {
+      "id": "bfu1z0ij",
+      "corpus": "tatoeba",
+      "line": "4626738"
+    },
+    {
+      "id": "szhqpnaq",
+      "corpus": "wiktionary",
+      "line": "4b2a8d6057b9"
+    },
+    {
+      "id": "wmfzg3jk",
+      "corpus": "cantohok",
+      "line": "wmfzg3jk"
+    },
+    {
+      "id": "acrjbtmn",
+      "corpus": "tatoeba",
+      "line": "6103554"
+    },
+    {
+      "id": "nkd6w2oz",
+      "corpus": "wiktionary",
+      "line": "46301ef6ecda"
+    }
+  ]
 }

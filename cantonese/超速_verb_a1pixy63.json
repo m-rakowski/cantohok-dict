@@ -1,27 +1,27 @@
 {
   "id": "a1pixy63",
   "partOfSpeech": "verb",
+  "meaning": "to drive over the speed limit",
   "english": [
     {
       "id": "js8nmyw3",
-      "word": "speed",
-      "meaning": "to drive over the speed limit",
-      "note": "only for breaking the speed limit, eg. 佢超速駕駛 keoi5 ciu1 cuk1 gaa3 sai2 \"he was speeding\". \"Speed\" as how fast something goes is [速度 cuk1 dou6](u8puwftf)",
-      "exampleSentences": [
-        {
-          "id": "6k7x7met",
-          "corpus": "cantohok",
-          "line": "6k7x7met"
-        },
-        {
-          "id": "8cl4ektd",
-          "corpus": "tatoeba",
-          "line": "396393"
-        }
-      ]
+      "word": "speed"
     }
   ],
   "traditional": "超速",
   "jyutping": "ciu1 cuk1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "only for breaking the speed limit, eg. 佢超速駕駛 keoi5 ciu1 cuk1 gaa3 sai2 \"he was speeding\". \"Speed\" as how fast something goes is [速度 cuk1 dou6](u8puwftf)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6k7x7met",
+      "corpus": "cantohok",
+      "line": "6k7x7met"
+    },
+    {
+      "id": "8cl4ektd",
+      "corpus": "tatoeba",
+      "line": "396393"
+    }
+  ]
 }

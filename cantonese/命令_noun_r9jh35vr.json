@@ -1,37 +1,35 @@
 {
   "id": "r9jh35vr",
   "partOfSpeech": "noun",
+  "meaning": "instruction that must be obeyed",
   "english": [
     {
       "id": "grjplpaq",
-      "word": "command",
-      "meaning": "instruction that must be obeyed",
-      "exampleSentences": [
-        {
-          "id": "t3z2e724",
-          "corpus": "cantohok",
-          "line": "t3z2e724"
-        },
-        {
-          "id": "35gw8ov0",
-          "corpus": "cantohok",
-          "line": "venwz2gk"
-        },
-        {
-          "id": "gxseh0dp",
-          "corpus": "cantohok",
-          "line": "gxseh0dp"
-        }
-      ]
+      "word": "command"
     },
     {
       "id": "xbhj3q5a",
-      "word": "order",
-      "meaning": "instruction that must be obeyed",
-      "exampleSentences": []
+      "word": "order"
     }
   ],
   "traditional": "命令",
   "jyutping": "ming6 ling6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "t3z2e724",
+      "corpus": "cantohok",
+      "line": "t3z2e724"
+    },
+    {
+      "id": "35gw8ov0",
+      "corpus": "cantohok",
+      "line": "venwz2gk"
+    },
+    {
+      "id": "gxseh0dp",
+      "corpus": "cantohok",
+      "line": "gxseh0dp"
+    }
+  ]
 }

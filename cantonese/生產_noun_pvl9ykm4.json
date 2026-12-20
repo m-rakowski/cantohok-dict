@@ -1,43 +1,40 @@
 {
   "id": "pvl9ykm4",
   "partOfSpeech": "noun",
+  "meaning": "the making of goods",
   "english": [
     {
       "id": "skm9pmiq",
-      "word": "production",
-      "meaning": "the making of goods",
-      "exampleSentences": [
-        {
-          "id": "d1ly4ows",
-          "corpus": "cantohok",
-          "line": "d1ly4ows"
-        },
-        {
-          "id": "wam38fyo",
-          "corpus": "cantohok",
-          "line": "eivq9iw9"
-        }
-      ]
+      "word": "production"
     },
     {
       "id": "yyddcfya",
-      "word": "manufacturing",
-      "meaning": "the making of goods",
-      "exampleSentences": [
-        {
-          "id": "uyqrvvy6",
-          "corpus": "cantohok",
-          "line": "x7zcqzzd"
-        },
-        {
-          "id": "8k61ct69",
-          "corpus": "cantohok",
-          "line": "8k61ct69"
-        }
-      ]
+      "word": "manufacturing"
     }
   ],
   "traditional": "生產",
   "jyutping": "sang1 caan2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "d1ly4ows",
+      "corpus": "cantohok",
+      "line": "d1ly4ows"
+    },
+    {
+      "id": "wam38fyo",
+      "corpus": "cantohok",
+      "line": "eivq9iw9"
+    },
+    {
+      "id": "uyqrvvy6",
+      "corpus": "cantohok",
+      "line": "x7zcqzzd"
+    },
+    {
+      "id": "8k61ct69",
+      "corpus": "cantohok",
+      "line": "8k61ct69"
+    }
+  ]
 }

@@ -1,43 +1,40 @@
 {
   "id": "nv0xo70w",
   "partOfSpeech": "verb",
+  "meaning": "to forsake, leave behind for good",
   "english": [
     {
       "id": "wn0x7j55",
-      "word": "desert",
-      "meaning": "to forsake, leave behind for good",
-      "exampleSentences": [
-        {
-          "id": "4btwa3z4",
-          "corpus": "cantohok",
-          "line": "4btwa3z4"
-        }
-      ]
+      "word": "desert"
     },
     {
       "id": "pbr3ty41",
-      "word": "abandon",
-      "meaning": "to forsake, leave behind for good",
-      "exampleSentences": [
-        {
-          "id": "2qy8hh23",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39928843"
-        },
-        {
-          "id": "4kdvq45y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865741"
-        },
-        {
-          "id": "jknf8z9i",
-          "corpus": "cantohok",
-          "line": "jknf8z9i"
-        }
-      ]
+      "word": "abandon"
     }
   ],
   "traditional": "拋棄",
   "jyutping": "paau1 hei3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "4btwa3z4",
+      "corpus": "cantohok",
+      "line": "4btwa3z4"
+    },
+    {
+      "id": "2qy8hh23",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39928843"
+    },
+    {
+      "id": "4kdvq45y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865741"
+    },
+    {
+      "id": "jknf8z9i",
+      "corpus": "cantohok",
+      "line": "jknf8z9i"
+    }
+  ]
 }

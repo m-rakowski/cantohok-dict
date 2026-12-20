@@ -1,40 +1,36 @@
 {
   "id": "fw1qsge4",
   "partOfSpeech": "adj",
+  "meaning": "opposite, contrary",
   "english": [
     {
       "id": "dfs61ef5",
-      "word": "contrary",
-      "meaning": "opposite, contrary",
-      "note": "eg. [相反方向 soeng1 faan2 fong1 hoeng3](erlr7ivp) \"opposite direction\". Careful: \"opposite\" as in across from a place is [對面 deoi3 min6](cc8cutbn)",
-      "exampleSentences": [
-        {
-          "id": "vx9i3omx",
-          "corpus": "cantohok",
-          "line": "vx9i3omx"
-        }
-      ]
+      "word": "contrary"
     },
     {
       "id": "odqgwz9p",
-      "word": "opposite",
-      "meaning": "opposite, contrary",
-      "note": "eg. [相反方向 soeng1 faan2 fong1 hoeng3](erlr7ivp) \"opposite direction\". Careful: \"opposite\" as in across from a place is [對面 deoi3 min6](cc8cutbn)",
-      "exampleSentences": [
-        {
-          "id": "qnp2zm2b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263579"
-        },
-        {
-          "id": "xe6lrt9f",
-          "corpus": "cantohok",
-          "line": "xe6lrt9f"
-        }
-      ]
+      "word": "opposite"
     }
   ],
   "traditional": "相反",
   "jyutping": "soeng1 faan2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. [相反方向 soeng1 faan2 fong1 hoeng3](erlr7ivp) \"opposite direction\". Careful: \"opposite\" as in across from a place is [對面 deoi3 min6](cc8cutbn)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vx9i3omx",
+      "corpus": "cantohok",
+      "line": "vx9i3omx"
+    },
+    {
+      "id": "qnp2zm2b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263579"
+    },
+    {
+      "id": "xe6lrt9f",
+      "corpus": "cantohok",
+      "line": "xe6lrt9f"
+    }
+  ]
 }

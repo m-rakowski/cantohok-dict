@@ -1,32 +1,32 @@
 {
   "id": "rsurrknm",
   "partOfSpeech": "noun",
+  "meaning": "luck, a matter of chance",
   "english": [
     {
       "id": "k4vb0lgz",
-      "word": "matter of chance",
-      "meaning": "luck, a matter of chance",
-      "note": "eg. 靠彩數 kaau3 coi2 sou3 \"rely on luck\"",
-      "exampleSentences": [
-        {
-          "id": "ltdnebtm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40978829"
-        },
-        {
-          "id": "381f0v1c",
-          "corpus": "cantohok",
-          "line": "381f0v1c"
-        },
-        {
-          "id": "6szodun1",
-          "corpus": "tatoeba",
-          "line": "9084461"
-        }
-      ]
+      "word": "matter of chance"
     }
   ],
   "traditional": "彩數",
   "jyutping": "coi2 sou3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 靠彩數 kaau3 coi2 sou3 \"rely on luck\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "ltdnebtm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40978829"
+    },
+    {
+      "id": "381f0v1c",
+      "corpus": "cantohok",
+      "line": "381f0v1c"
+    },
+    {
+      "id": "6szodun1",
+      "corpus": "tatoeba",
+      "line": "9084461"
+    }
+  ]
 }

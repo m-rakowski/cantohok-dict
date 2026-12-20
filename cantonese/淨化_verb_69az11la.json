@@ -1,26 +1,26 @@
 {
   "id": "69az11la",
   "partOfSpeech": "verb",
+  "meaning": "to remove impurities from",
   "english": [
     {
       "id": "dmsbvub3",
-      "word": "purify",
-      "meaning": "to remove impurities from",
-      "exampleSentences": [
-        {
-          "id": "zvf21nfy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011645"
-        },
-        {
-          "id": "uawh0wxd",
-          "corpus": "cantohok",
-          "line": "uawh0wxd"
-        }
-      ]
+      "word": "purify"
     }
   ],
   "traditional": "淨化",
   "jyutping": "zing6 faa3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zvf21nfy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011645"
+    },
+    {
+      "id": "uawh0wxd",
+      "corpus": "cantohok",
+      "line": "uawh0wxd"
+    }
+  ]
 }

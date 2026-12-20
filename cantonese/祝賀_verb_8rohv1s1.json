@@ -1,33 +1,33 @@
 {
   "id": "8rohv1s1",
   "partOfSpeech": "verb",
+  "meaning": "to congratulate (formal)",
   "english": [
     {
       "id": "60egm9do",
-      "word": "congratulate",
-      "meaning": "to congratulate (formal)",
-      "register": "written",
-      "note": "written and formal; in speech, usually [恭喜 gung1 hei2](xgzumzrg)",
-      "exampleSentences": [
-        {
-          "id": "r11kk7ix",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40949972"
-        },
-        {
-          "id": "04p59ji3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39172461"
-        },
-        {
-          "id": "u5u8cqbu",
-          "corpus": "cantohok",
-          "line": "u5u8cqbu"
-        }
-      ]
+      "word": "congratulate"
     }
   ],
   "traditional": "祝賀",
   "jyutping": "zuk1 ho6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "written and formal; in speech, usually [恭喜 gung1 hei2](xgzumzrg)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r11kk7ix",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40949972"
+    },
+    {
+      "id": "04p59ji3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39172461"
+    },
+    {
+      "id": "u5u8cqbu",
+      "corpus": "cantohok",
+      "line": "u5u8cqbu"
+    }
+  ]
 }

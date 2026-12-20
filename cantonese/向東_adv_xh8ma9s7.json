@@ -1,35 +1,31 @@
 {
   "id": "xh8ma9s7",
   "partOfSpeech": "adv",
+  "meaning": "eastward, toward the east",
   "english": [
     {
       "id": "wqnrp3rb",
-      "word": "east",
-      "meaning": "eastward, toward the east",
-      "note": "goes before the verb of movement, the reverse of English \"go east\"",
-      "exampleSentences": [
-        {
-          "id": "lq8gxlzx",
-          "corpus": "cantohok",
-          "line": "lq8gxlzx"
-        }
-      ]
+      "word": "east"
     },
     {
       "id": "qi0zwwgh",
-      "word": "eastward",
-      "meaning": "eastward, toward the east",
-      "note": "goes before the verb of movement, the reverse of English \"go east\"",
-      "exampleSentences": [
-        {
-          "id": "z9m48f1y",
-          "corpus": "cantohok",
-          "line": "z9m48f1y"
-        }
-      ]
+      "word": "eastward"
     }
   ],
   "traditional": "向東",
   "jyutping": "hoeng3 dung1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb of movement, the reverse of English \"go east\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "lq8gxlzx",
+      "corpus": "cantohok",
+      "line": "lq8gxlzx"
+    },
+    {
+      "id": "z9m48f1y",
+      "corpus": "cantohok",
+      "line": "z9m48f1y"
+    }
+  ]
 }

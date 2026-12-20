@@ -1,42 +1,42 @@
 {
   "id": "drlvfld5",
   "partOfSpeech": "conj",
+  "meaning": "up to a certain point or time",
   "english": [
     {
       "id": "dmhg5uce",
-      "word": "until",
-      "meaning": "up to a certain point or time",
-      "note": "goes after the end point, usually with 到 or 直到 before it, see: [直到…為止 zik6 dou3 … wai4 zi2](e505y5r6). Common phrases: 到目前為止 dou3 muk6 cin4 wai4 zi2 \"so far\", 到此為止 dou3 ci2 wai4 zi2 \"it ends here\"",
-      "exampleSentences": [
-        {
-          "id": "sood0dnf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39588052"
-        },
-        {
-          "id": "j7sqsnxh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173636"
-        },
-        {
-          "id": "ek03sq5v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40797620"
-        },
-        {
-          "id": "ss0iimhe",
-          "corpus": "tatoeba",
-          "line": "5734145"
-        },
-        {
-          "id": "e1m7tyjq",
-          "corpus": "hambaanglaang",
-          "line": "00173#0030"
-        }
-      ]
+      "word": "until"
     }
   ],
   "traditional": "為止",
   "jyutping": "wai4 zi2",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes after the end point, usually with 到 or 直到 before it, see: [直到…為止 zik6 dou3 … wai4 zi2](e505y5r6). Common phrases: 到目前為止 dou3 muk6 cin4 wai4 zi2 \"so far\", 到此為止 dou3 ci2 wai4 zi2 \"it ends here\"",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "sood0dnf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39588052"
+    },
+    {
+      "id": "j7sqsnxh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173636"
+    },
+    {
+      "id": "ek03sq5v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40797620"
+    },
+    {
+      "id": "ss0iimhe",
+      "corpus": "tatoeba",
+      "line": "5734145"
+    },
+    {
+      "id": "e1m7tyjq",
+      "corpus": "hambaanglaang",
+      "line": "00173#0030"
+    }
+  ]
 }

@@ -1,31 +1,31 @@
 {
   "id": "y4t7jjfm",
   "partOfSpeech": "adj",
+  "meaning": "not healthy",
   "english": [
     {
       "id": "iv9ecpiw",
-      "word": "unhealthy",
-      "meaning": "not healthy",
-      "exampleSentences": [
-        {
-          "id": "zizi2c2e",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070430"
-        },
-        {
-          "id": "mb1yc9l4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40821995"
-        },
-        {
-          "id": "gcvms3us",
-          "corpus": "cantohok",
-          "line": "gcvms3us"
-        }
-      ]
+      "word": "unhealthy"
     }
   ],
   "traditional": "唔健康",
   "jyutping": "m4 gin6 hong1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "zizi2c2e",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070430"
+    },
+    {
+      "id": "mb1yc9l4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40821995"
+    },
+    {
+      "id": "gcvms3us",
+      "corpus": "cantohok",
+      "line": "gcvms3us"
+    }
+  ]
 }

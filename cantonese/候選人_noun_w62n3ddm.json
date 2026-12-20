@@ -1,38 +1,35 @@
 {
   "id": "w62n3ddm",
   "partOfSpeech": "noun",
+  "meaning": "person running or nominated for a position",
   "english": [
     {
       "id": "peak3fcd",
-      "word": "candidate",
-      "meaning": "person running or nominated for a position",
-      "exampleSentences": [
-        {
-          "id": "582swqy3",
-          "corpus": "cantohok",
-          "line": "582swqy3"
-        },
-        {
-          "id": "q33ca4ir",
-          "corpus": "tatoeba",
-          "line": "410730"
-        }
-      ]
+      "word": "candidate"
     },
     {
       "id": "mku5i5rq",
-      "word": "nominee",
-      "meaning": "person running or nominated for a position",
-      "exampleSentences": [
-        {
-          "id": "4cmq0c8a",
-          "corpus": "cantohok",
-          "line": "4cmq0c8a"
-        }
-      ]
+      "word": "nominee"
     }
   ],
   "traditional": "候選人",
   "jyutping": "hau6 syun2 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "582swqy3",
+      "corpus": "cantohok",
+      "line": "582swqy3"
+    },
+    {
+      "id": "q33ca4ir",
+      "corpus": "tatoeba",
+      "line": "410730"
+    },
+    {
+      "id": "4cmq0c8a",
+      "corpus": "cantohok",
+      "line": "4cmq0c8a"
+    }
+  ]
 }

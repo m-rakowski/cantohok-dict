@@ -1,32 +1,32 @@
 {
   "id": "a73l05py",
   "partOfSpeech": "noun",
+  "meaning": "being born",
   "english": [
     {
       "id": "l3auj8tz",
-      "word": "birth",
-      "meaning": "being born",
-      "note": "出生 ceot1 sang1 is also used as \"be born\": 喺香港出生 hai2 hoeng1 gong2 ceot1 sang1 \"born in Hong Kong\", with the place before it",
-      "exampleSentences": [
-        {
-          "id": "5i9kmx6m",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40847091"
-        },
-        {
-          "id": "x1343o4s",
-          "corpus": "cantohok",
-          "line": "x1343o4s"
-        },
-        {
-          "id": "hz29uxx8",
-          "corpus": "hambaanglaang",
-          "line": "00283#0027"
-        }
-      ]
+      "word": "birth"
     }
   ],
   "traditional": "出生",
   "jyutping": "ceot1 sang1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "出生 ceot1 sang1 is also used as \"be born\": 喺香港出生 hai2 hoeng1 gong2 ceot1 sang1 \"born in Hong Kong\", with the place before it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5i9kmx6m",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40847091"
+    },
+    {
+      "id": "x1343o4s",
+      "corpus": "cantohok",
+      "line": "x1343o4s"
+    },
+    {
+      "id": "hz29uxx8",
+      "corpus": "hambaanglaang",
+      "line": "00283#0027"
+    }
+  ]
 }

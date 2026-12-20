@@ -1,67 +1,60 @@
 {
   "id": "9w4so1to",
   "partOfSpeech": "verb",
+  "meaning": "to encourage or motivate someone",
   "english": [
     {
       "id": "tq68h0xf",
-      "word": "encourage",
-      "meaning": "to encourage or motivate someone",
-      "note": "the person goes right after it, then what you encourage them to do. For cheering someone on, see: 打氣 daa2 hei3",
-      "exampleSentences": [
-        {
-          "id": "5adfbkuw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058266"
-        },
-        {
-          "id": "78mo7dne",
-          "corpus": "hkcancor",
-          "line": "45baba72b6436d13"
-        },
-        {
-          "id": "4hzc5ppg",
-          "corpus": "tatoeba",
-          "line": "1132252"
-        },
-        {
-          "id": "bmes0ua7",
-          "corpus": "cantohok",
-          "line": "bmes0ua7"
-        },
-        {
-          "id": "mp5k4h71",
-          "corpus": "cantohok",
-          "line": "uliwarc1"
-        },
-        {
-          "id": "o3qd99ru",
-          "corpus": "cantohok",
-          "line": "2wtd9wgo"
-        }
-      ]
+      "word": "encourage"
     },
     {
       "id": "0803mqvh",
-      "word": "motivate",
-      "meaning": "to encourage or motivate someone",
-      "note": "the person goes right after it, then what you encourage them to do. For cheering someone on, see: 打氣 daa2 hei3",
-      "exampleSentences": [
-        {
-          "id": "xasku6jj",
-          "corpus": "cantohok",
-          "line": "xasku6jj"
-        }
-      ]
+      "word": "motivate"
     },
     {
       "id": "4djkcg02",
-      "word": "spur on",
-      "meaning": "to encourage or motivate someone",
-      "note": "the person goes right after it, then what you encourage them to do. For cheering someone on, see: 打氣 daa2 hei3",
-      "exampleSentences": []
+      "word": "spur on"
     }
   ],
   "traditional": "鼓勵",
   "jyutping": "gu2 lai6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person goes right after it, then what you encourage them to do. For cheering someone on, see: 打氣 daa2 hei3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "5adfbkuw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058266"
+    },
+    {
+      "id": "78mo7dne",
+      "corpus": "hkcancor",
+      "line": "45baba72b6436d13"
+    },
+    {
+      "id": "4hzc5ppg",
+      "corpus": "tatoeba",
+      "line": "1132252"
+    },
+    {
+      "id": "bmes0ua7",
+      "corpus": "cantohok",
+      "line": "bmes0ua7"
+    },
+    {
+      "id": "mp5k4h71",
+      "corpus": "cantohok",
+      "line": "uliwarc1"
+    },
+    {
+      "id": "o3qd99ru",
+      "corpus": "cantohok",
+      "line": "2wtd9wgo"
+    },
+    {
+      "id": "xasku6jj",
+      "corpus": "cantohok",
+      "line": "xasku6jj"
+    }
+  ]
 }

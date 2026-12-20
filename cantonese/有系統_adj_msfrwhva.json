@@ -1,45 +1,39 @@
 {
   "id": "msfrwhva",
   "partOfSpeech": "adj",
+  "meaning": "orderly, following a planned method",
   "english": [
     {
       "id": "b6375cu9",
-      "word": "systematic",
-      "meaning": "orderly, following a planned method",
-      "exampleSentences": [
-        {
-          "id": "fl1b8z5j",
-          "corpus": "cantohok",
-          "line": "fl1b8z5j"
-        }
-      ]
+      "word": "systematic"
     },
     {
       "id": "skeovbd0",
-      "word": "methodical",
-      "meaning": "orderly, following a planned method",
-      "exampleSentences": [
-        {
-          "id": "5mlvldq1",
-          "corpus": "cantohok",
-          "line": "5mlvldq1"
-        }
-      ]
+      "word": "methodical"
     },
     {
       "id": "ia00r0oy",
-      "word": "organized",
-      "meaning": "orderly, following a planned method",
-      "exampleSentences": [
-        {
-          "id": "1c08ex9p",
-          "corpus": "cantohok",
-          "line": "1c08ex9p"
-        }
-      ]
+      "word": "organized"
     }
   ],
   "traditional": "有系統",
   "jyutping": "jau5 hai6 tung2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "fl1b8z5j",
+      "corpus": "cantohok",
+      "line": "fl1b8z5j"
+    },
+    {
+      "id": "5mlvldq1",
+      "corpus": "cantohok",
+      "line": "5mlvldq1"
+    },
+    {
+      "id": "1c08ex9p",
+      "corpus": "cantohok",
+      "line": "1c08ex9p"
+    }
+  ]
 }

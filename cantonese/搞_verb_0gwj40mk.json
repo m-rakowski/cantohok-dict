@@ -1,45 +1,41 @@
 {
   "id": "0gwj40mk",
   "partOfSpeech": "verb",
+  "meaning": "to fiddle, tinker or tamper with something",
   "english": [
     {
       "id": "u3ukyzi6",
-      "word": "fiddle",
-      "meaning": "to fiddle, tinker or tamper with something",
-      "note": "the thing goes right after it: 唔好搞佢 m4 hou2 gaau2 keoi5 \"don't mess with it\". 搞亂 gaau2 lyun6 is to mess things up",
-      "exampleSentences": [
-        {
-          "id": "hmbqz8c0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999973"
-        },
-        {
-          "id": "2w8t6oxg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889314"
-        }
-      ]
+      "word": "fiddle"
     },
     {
       "id": "g037ovt0",
-      "word": "tinker",
-      "meaning": "to fiddle, tinker or tamper with something",
-      "note": "the thing goes right after it: 唔好搞佢 m4 hou2 gaau2 keoi5 \"don't mess with it\". 搞亂 gaau2 lyun6 is to mess things up",
-      "exampleSentences": [
-        {
-          "id": "zg07y00u",
-          "corpus": "tatoeba",
-          "line": "4646227"
-        },
-        {
-          "id": "teu3k8i2",
-          "corpus": "cantohok",
-          "line": "teu3k8i2"
-        }
-      ]
+      "word": "tinker"
     }
   ],
   "traditional": "搞",
   "jyutping": "gaau2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the thing goes right after it: 唔好搞佢 m4 hou2 gaau2 keoi5 \"don't mess with it\". 搞亂 gaau2 lyun6 is to mess things up",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hmbqz8c0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999973"
+    },
+    {
+      "id": "2w8t6oxg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889314"
+    },
+    {
+      "id": "zg07y00u",
+      "corpus": "tatoeba",
+      "line": "4646227"
+    },
+    {
+      "id": "teu3k8i2",
+      "corpus": "cantohok",
+      "line": "teu3k8i2"
+    }
+  ]
 }

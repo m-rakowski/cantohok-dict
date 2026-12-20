@@ -1,27 +1,27 @@
 {
   "id": "snfsmvl5",
   "partOfSpeech": "noun",
+  "meaning": "a gloomy, sad mood",
   "english": [
     {
       "id": "gh5ryz37",
-      "word": "melancholy",
-      "meaning": "a gloomy, sad mood",
-      "register": "written",
-      "exampleSentences": [
-        {
-          "id": "j5vnjl52",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895826"
-        },
-        {
-          "id": "qqwnkn7k",
-          "corpus": "cantohok",
-          "line": "qqwnkn7k"
-        }
-      ]
+      "word": "melancholy"
     }
   ],
   "traditional": "憂鬱",
   "jyutping": "jau1 wat1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "j5vnjl52",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895826"
+    },
+    {
+      "id": "qqwnkn7k",
+      "corpus": "cantohok",
+      "line": "qqwnkn7k"
+    }
+  ]
 }

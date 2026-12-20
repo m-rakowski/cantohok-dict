@@ -1,32 +1,32 @@
 {
   "id": "znsw19q6",
   "partOfSpeech": "adj",
+  "meaning": "equal in amount or size",
   "english": [
     {
       "id": "0qj7bhof",
-      "word": "equal",
-      "meaning": "equal in amount or size",
-      "note": "common in maths, eg. 長度相等 coeng4 dou6 soeng1 dang2 \"equal in length\". For everyday \"the same\", use [一樣 jat1 joeng6](c528pbsw)",
-      "exampleSentences": [
-        {
-          "id": "o0iqr2do",
-          "corpus": "cantohok",
-          "line": "o0iqr2do"
-        },
-        {
-          "id": "o8y0hlar",
-          "corpus": "cantohok",
-          "line": "qb56joph"
-        },
-        {
-          "id": "681kf3hb",
-          "corpus": "hambaanglaang",
-          "line": "00287p#0015"
-        }
-      ]
+      "word": "equal"
     }
   ],
   "traditional": "相等",
   "jyutping": "soeng1 dang2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "common in maths, eg. 長度相等 coeng4 dou6 soeng1 dang2 \"equal in length\". For everyday \"the same\", use [一樣 jat1 joeng6](c528pbsw)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "o0iqr2do",
+      "corpus": "cantohok",
+      "line": "o0iqr2do"
+    },
+    {
+      "id": "o8y0hlar",
+      "corpus": "cantohok",
+      "line": "qb56joph"
+    },
+    {
+      "id": "681kf3hb",
+      "corpus": "hambaanglaang",
+      "line": "00287p#0015"
+    }
+  ]
 }

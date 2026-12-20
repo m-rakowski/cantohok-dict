@@ -1,35 +1,31 @@
 {
   "id": "umcx9bly",
   "partOfSpeech": "noun",
+  "meaning": "prime minister or chancellor, head of government",
   "english": [
     {
       "id": "1zgvsavk",
-      "word": "chancellor",
-      "meaning": "prime minister or chancellor, head of government",
-      "note": "for the British or Japanese prime minister, usually [首相 sau2 soeng3](2pbie40t)",
-      "exampleSentences": [
-        {
-          "id": "trcnw85w",
-          "corpus": "cantohok",
-          "line": "trcnw85w"
-        }
-      ]
+      "word": "chancellor"
     },
     {
       "id": "vyhlawpd",
-      "word": "prime minister",
-      "meaning": "prime minister or chancellor, head of government",
-      "note": "for the British or Japanese prime minister, usually [首相 sau2 soeng3](2pbie40t)",
-      "exampleSentences": [
-        {
-          "id": "ow7ufgbi",
-          "corpus": "cantohok",
-          "line": "sndh2vv8"
-        }
-      ]
+      "word": "prime minister"
     }
   ],
   "traditional": "總理",
   "jyutping": "zung2 lei5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for the British or Japanese prime minister, usually [首相 sau2 soeng3](2pbie40t)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "trcnw85w",
+      "corpus": "cantohok",
+      "line": "trcnw85w"
+    },
+    {
+      "id": "ow7ufgbi",
+      "corpus": "cantohok",
+      "line": "sndh2vv8"
+    }
+  ]
 }

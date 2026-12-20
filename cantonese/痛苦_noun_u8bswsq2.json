@@ -1,53 +1,45 @@
 {
   "id": "u8bswsq2",
   "partOfSpeech": "noun",
+  "meaning": "great physical or emotional suffering",
   "english": [
     {
       "id": "65twhnyp",
-      "word": "misery",
-      "meaning": "great physical or emotional suffering",
-      "note": "a strong word. For an ordinary ache or pain, use 痛 tung3",
-      "exampleSentences": [
-        {
-          "id": "7lmi6iqu",
-          "corpus": "cantohok",
-          "line": "7lmi6iqu"
-        }
-      ]
+      "word": "misery"
     },
     {
       "id": "icdn0hqq",
-      "word": "suffering",
-      "meaning": "great physical or emotional suffering",
-      "note": "a strong word. For an ordinary ache or pain, use 痛 tung3",
-      "exampleSentences": [
-        {
-          "id": "p6sj3q6t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38870718"
-        },
-        {
-          "id": "tmzkt9zn",
-          "corpus": "cantohok",
-          "line": "tmzkt9zn"
-        }
-      ]
+      "word": "suffering"
     },
     {
       "id": "r9qfxcn4",
-      "word": "pain",
-      "meaning": "great physical or emotional suffering",
-      "note": "a strong word. For an ordinary ache or pain, use 痛 tung3",
-      "exampleSentences": [
-        {
-          "id": "k5od3363",
-          "corpus": "cantohok",
-          "line": "k5od3363"
-        }
-      ]
+      "word": "pain"
     }
   ],
   "traditional": "痛苦",
   "jyutping": "tung3 fu2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "a strong word. For an ordinary ache or pain, use 痛 tung3",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "7lmi6iqu",
+      "corpus": "cantohok",
+      "line": "7lmi6iqu"
+    },
+    {
+      "id": "p6sj3q6t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38870718"
+    },
+    {
+      "id": "tmzkt9zn",
+      "corpus": "cantohok",
+      "line": "tmzkt9zn"
+    },
+    {
+      "id": "k5od3363",
+      "corpus": "cantohok",
+      "line": "k5od3363"
+    }
+  ]
 }

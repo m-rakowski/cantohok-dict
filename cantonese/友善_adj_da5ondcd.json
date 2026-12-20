@@ -1,53 +1,45 @@
 {
   "id": "da5ondcd",
   "partOfSpeech": "adj",
+  "meaning": "friendly and kind towards others",
   "english": [
     {
       "id": "9kwlnkyb",
-      "word": "friendly",
-      "meaning": "friendly and kind towards others",
-      "note": "opposite: [唔友善 m4 jau5 sin6](1kvn9ige) \"unfriendly\"",
-      "exampleSentences": [
-        {
-          "id": "24wpd5js",
-          "corpus": "cantohok",
-          "line": "24wpd5js"
-        }
-      ]
+      "word": "friendly"
     },
     {
       "id": "tvxf867c",
-      "word": "kind",
-      "meaning": "friendly and kind towards others",
-      "note": "opposite: [唔友善 m4 jau5 sin6](1kvn9ige) \"unfriendly\"",
-      "exampleSentences": [
-        {
-          "id": "ji57s5kg",
-          "corpus": "cantohok",
-          "line": "ji57s5kg"
-        }
-      ]
+      "word": "kind"
     },
     {
       "id": "9wjofvn5",
-      "word": "nice",
-      "meaning": "friendly and kind towards others",
-      "note": "opposite: [唔友善 m4 jau5 sin6](1kvn9ige) \"unfriendly\"",
-      "exampleSentences": [
-        {
-          "id": "dm3uxspy",
-          "corpus": "cantohok",
-          "line": "l7ven8lw"
-        },
-        {
-          "id": "rw9990w3",
-          "corpus": "cantohok",
-          "line": "rw9990w3"
-        }
-      ]
+      "word": "nice"
     }
   ],
   "traditional": "友善",
   "jyutping": "jau5 sin6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [唔友善 m4 jau5 sin6](1kvn9ige) \"unfriendly\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "24wpd5js",
+      "corpus": "cantohok",
+      "line": "24wpd5js"
+    },
+    {
+      "id": "ji57s5kg",
+      "corpus": "cantohok",
+      "line": "ji57s5kg"
+    },
+    {
+      "id": "dm3uxspy",
+      "corpus": "cantohok",
+      "line": "l7ven8lw"
+    },
+    {
+      "id": "rw9990w3",
+      "corpus": "cantohok",
+      "line": "rw9990w3"
+    }
+  ]
 }

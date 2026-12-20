@@ -1,57 +1,57 @@
 {
   "id": "mgmobove",
   "partOfSpeech": "pron",
+  "meaning": "the particular one being picked out",
   "english": [
     {
       "id": "v64ay2xk",
-      "word": "the one",
-      "meaning": "the particular one being picked out",
-      "note": "goes after the words that say which one: 黑色嗰個 hak1 sik1 go2 go3 \"the black one\", 我嗰個 ngo5 go2 go3 \"mine\". On its own it can mean \"that one\"",
-      "exampleSentences": [
-        {
-          "id": "caqxs4w4",
-          "corpus": "tatoeba",
-          "line": "7988188"
-        },
-        {
-          "id": "ly9b0j2t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32342184"
-        },
-        {
-          "id": "9ad4z899",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39128671"
-        },
-        {
-          "id": "c5c2bz5f",
-          "corpus": "cantohok",
-          "line": "cq22110x"
-        },
-        {
-          "id": "8krzuucr",
-          "corpus": "cantohok",
-          "line": "ste9xy32"
-        },
-        {
-          "id": "p1183nr0",
-          "corpus": "tatoeba",
-          "line": "616142"
-        },
-        {
-          "id": "1fgz03ka",
-          "corpus": "tatoeba",
-          "line": "5729985"
-        },
-        {
-          "id": "2kmyrhy7",
-          "corpus": "cantohok",
-          "line": "mokmpbwt"
-        }
-      ]
+      "word": "the one"
     }
   ],
   "traditional": "嗰個",
   "jyutping": "go2 go3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes after the words that say which one: 黑色嗰個 hak1 sik1 go2 go3 \"the black one\", 我嗰個 ngo5 go2 go3 \"mine\". On its own it can mean \"that one\"",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "caqxs4w4",
+      "corpus": "tatoeba",
+      "line": "7988188"
+    },
+    {
+      "id": "ly9b0j2t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32342184"
+    },
+    {
+      "id": "9ad4z899",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39128671"
+    },
+    {
+      "id": "c5c2bz5f",
+      "corpus": "cantohok",
+      "line": "cq22110x"
+    },
+    {
+      "id": "8krzuucr",
+      "corpus": "cantohok",
+      "line": "ste9xy32"
+    },
+    {
+      "id": "p1183nr0",
+      "corpus": "tatoeba",
+      "line": "616142"
+    },
+    {
+      "id": "1fgz03ka",
+      "corpus": "tatoeba",
+      "line": "5729985"
+    },
+    {
+      "id": "2kmyrhy7",
+      "corpus": "cantohok",
+      "line": "mokmpbwt"
+    }
+  ]
 }

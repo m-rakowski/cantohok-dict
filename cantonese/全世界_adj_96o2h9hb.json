@@ -1,26 +1,26 @@
 {
   "id": "96o2h9hb",
   "partOfSpeech": "adj",
+  "meaning": "across the whole world",
   "english": [
     {
       "id": "11ule8wp",
-      "word": "worldwide",
-      "meaning": "across the whole world",
-      "exampleSentences": [
-        {
-          "id": "mm09k60j",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40807699"
-        },
-        {
-          "id": "19b9y9uy",
-          "corpus": "cantohok",
-          "line": "19b9y9uy"
-        }
-      ]
+      "word": "worldwide"
     }
   ],
   "traditional": "全世界",
   "jyutping": "cyun4 sai3 gaai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mm09k60j",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40807699"
+    },
+    {
+      "id": "19b9y9uy",
+      "corpus": "cantohok",
+      "line": "19b9y9uy"
+    }
+  ]
 }

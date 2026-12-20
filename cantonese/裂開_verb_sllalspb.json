@@ -1,44 +1,39 @@
 {
   "id": "sllalspb",
   "partOfSpeech": "verb",
+  "meaning": "to split or crack apart",
   "english": [
     {
       "id": "xyk090dr",
-      "word": "splinter",
-      "meaning": "to split or crack apart",
-      "exampleSentences": []
+      "word": "splinter"
     },
     {
       "id": "pfavpoky",
-      "word": "split",
-      "meaning": "to split or crack apart",
-      "exampleSentences": [
-        {
-          "id": "secxwxl4",
-          "corpus": "cantohok",
-          "line": "secxwxl4"
-        }
-      ]
+      "word": "split"
     },
     {
       "id": "9k37nd4z",
-      "word": "crack",
-      "meaning": "to split or crack apart",
-      "exampleSentences": [
-        {
-          "id": "deb1wg2f",
-          "corpus": "cantohok",
-          "line": "deb1wg2f"
-        },
-        {
-          "id": "aepyw7rr",
-          "corpus": "cantohok",
-          "line": "aepyw7rr"
-        }
-      ]
+      "word": "crack"
     }
   ],
   "traditional": "裂開",
   "jyutping": "lit6 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "secxwxl4",
+      "corpus": "cantohok",
+      "line": "secxwxl4"
+    },
+    {
+      "id": "deb1wg2f",
+      "corpus": "cantohok",
+      "line": "deb1wg2f"
+    },
+    {
+      "id": "aepyw7rr",
+      "corpus": "cantohok",
+      "line": "aepyw7rr"
+    }
+  ]
 }

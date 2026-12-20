@@ -1,75 +1,71 @@
 {
   "id": "zwfqqw5f",
   "partOfSpeech": "verb",
+  "meaning": "can or may, in a yes-no question",
   "english": [
     {
       "id": "o23iz0hn",
-      "word": "could",
-      "meaning": "can or may, in a yes-no question",
-      "note": "goes before the verb. 你可唔可以 asks a favor, 我可唔可以 asks permission: 你可唔可以講慢少少 nei5 ho2 m4 ho2 ji5 gong2 maan6 siu2 siu2 \"could you speak a bit slower?\". Answer 可以 ho2 ji5 or [唔可以 m4 ho2 ji5](emwsanov)",
-      "exampleSentences": [
-        {
-          "id": "2bxismom",
-          "corpus": "tatoeba",
-          "line": "4676026"
-        },
-        {
-          "id": "ue7e3m79",
-          "corpus": "tatoeba",
-          "line": "1343697"
-        },
-        {
-          "id": "dh3xc0z1",
-          "corpus": "tatoeba",
-          "line": "431587"
-        },
-        {
-          "id": "q337dnaj",
-          "corpus": "tatoeba",
-          "line": "692053"
-        }
-      ]
+      "word": "could"
     },
     {
       "id": "f0rj8r7f",
-      "word": "can",
-      "meaning": "can or may, in a yes-no question",
-      "note": "goes before the verb. 你可唔可以 asks a favor, 我可唔可以 asks permission: 你可唔可以講慢少少 nei5 ho2 m4 ho2 ji5 gong2 maan6 siu2 siu2 \"could you speak a bit slower?\". Answer 可以 ho2 ji5 or [唔可以 m4 ho2 ji5](emwsanov)",
-      "exampleSentences": [
-        {
-          "id": "kraw0xja",
-          "corpus": "tatoeba",
-          "line": "6479127"
-        },
-        {
-          "id": "3tidtkiq",
-          "corpus": "tatoeba",
-          "line": "386571"
-        },
-        {
-          "id": "58x62tox",
-          "corpus": "tatoeba",
-          "line": "7986234"
-        },
-        {
-          "id": "qu204gs5",
-          "corpus": "tatoeba",
-          "line": "1069549"
-        },
-        {
-          "id": "qkwzg47k",
-          "corpus": "tatoeba",
-          "line": "6005118"
-        },
-        {
-          "id": "4peu4gjm",
-          "corpus": "cantohok",
-          "line": "4peu4gjm"
-        }
-      ]
+      "word": "can"
     }
   ],
   "traditional": "可唔可以",
   "jyutping": "ho2 m4 ho2 ji5",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes before the verb. 你可唔可以 asks a favor, 我可唔可以 asks permission: 你可唔可以講慢少少 nei5 ho2 m4 ho2 ji5 gong2 maan6 siu2 siu2 \"could you speak a bit slower?\". Answer 可以 ho2 ji5 or [唔可以 m4 ho2 ji5](emwsanov)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "2bxismom",
+      "corpus": "tatoeba",
+      "line": "4676026"
+    },
+    {
+      "id": "ue7e3m79",
+      "corpus": "tatoeba",
+      "line": "1343697"
+    },
+    {
+      "id": "dh3xc0z1",
+      "corpus": "tatoeba",
+      "line": "431587"
+    },
+    {
+      "id": "q337dnaj",
+      "corpus": "tatoeba",
+      "line": "692053"
+    },
+    {
+      "id": "kraw0xja",
+      "corpus": "tatoeba",
+      "line": "6479127"
+    },
+    {
+      "id": "3tidtkiq",
+      "corpus": "tatoeba",
+      "line": "386571"
+    },
+    {
+      "id": "58x62tox",
+      "corpus": "tatoeba",
+      "line": "7986234"
+    },
+    {
+      "id": "qu204gs5",
+      "corpus": "tatoeba",
+      "line": "1069549"
+    },
+    {
+      "id": "qkwzg47k",
+      "corpus": "tatoeba",
+      "line": "6005118"
+    },
+    {
+      "id": "4peu4gjm",
+      "corpus": "cantohok",
+      "line": "4peu4gjm"
+    }
+  ]
 }

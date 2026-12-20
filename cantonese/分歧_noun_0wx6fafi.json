@@ -1,44 +1,39 @@
 {
   "id": "0wx6fafi",
   "partOfSpeech": "noun",
+  "meaning": "difference of opinion, or a point people disagree on",
   "english": [
     {
       "id": "i0k0kuar",
-      "word": "difference of views",
-      "meaning": "difference of opinion, or a point people disagree on",
-      "exampleSentences": [
-        {
-          "id": "trr9s8ao",
-          "corpus": "cantohok",
-          "line": "trr9s8ao"
-        }
-      ]
+      "word": "difference of views"
     },
     {
       "id": "z09klygg",
-      "word": "point of disagreement",
-      "meaning": "difference of opinion, or a point people disagree on",
-      "exampleSentences": []
+      "word": "point of disagreement"
     },
     {
       "id": "1l11bqqo",
-      "word": "disagreement",
-      "meaning": "difference of opinion, or a point people disagree on",
-      "exampleSentences": [
-        {
-          "id": "g1xhxxra",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37558452"
-        },
-        {
-          "id": "umwt8yoc",
-          "corpus": "cantohok",
-          "line": "umwt8yoc"
-        }
-      ]
+      "word": "disagreement"
     }
   ],
   "traditional": "分歧",
   "jyutping": "fan1 kei4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "trr9s8ao",
+      "corpus": "cantohok",
+      "line": "trr9s8ao"
+    },
+    {
+      "id": "g1xhxxra",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37558452"
+    },
+    {
+      "id": "umwt8yoc",
+      "corpus": "cantohok",
+      "line": "umwt8yoc"
+    }
+  ]
 }

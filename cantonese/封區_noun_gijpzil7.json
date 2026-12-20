@@ -1,26 +1,26 @@
 {
   "id": "gijpzil7",
   "partOfSpeech": "noun",
+  "meaning": "lockdown of a local area",
   "english": [
     {
       "id": "e56mymyp",
-      "word": "local lockdown",
-      "meaning": "lockdown of a local area",
-      "exampleSentences": [
-        {
-          "id": "xn7u5pzl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40763002"
-        },
-        {
-          "id": "6m1uugfj",
-          "corpus": "cantohok",
-          "line": "6m1uugfj"
-        }
-      ]
+      "word": "local lockdown"
     }
   ],
   "traditional": "封區",
   "jyutping": "fung1 keoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xn7u5pzl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40763002"
+    },
+    {
+      "id": "6m1uugfj",
+      "corpus": "cantohok",
+      "line": "6m1uugfj"
+    }
+  ]
 }

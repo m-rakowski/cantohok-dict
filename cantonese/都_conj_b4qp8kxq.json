@@ -1,42 +1,42 @@
 {
   "id": "b4qp8kxq",
   "partOfSpeech": "conj",
+  "meaning": "nor, also not (after an earlier negative)",
   "english": [
     {
       "id": "yfk4iobc",
-      "word": "nor",
-      "meaning": "nor, also not (after an earlier negative)",
-      "note": "goes after the subject and before the negative word, such as 唔 m4 or 冇 mou5: [都唔 dou1 m4](t87pu5nf)",
-      "exampleSentences": [
-        {
-          "id": "gpfx3827",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699177"
-        },
-        {
-          "id": "wzbo4204",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843892"
-        },
-        {
-          "id": "hpts3tlm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40962805"
-        },
-        {
-          "id": "5zsv9tii",
-          "corpus": "hkcancor",
-          "line": "af095801e5e408c0"
-        },
-        {
-          "id": "u5waiso4",
-          "corpus": "cantohok",
-          "line": "u5waiso4"
-        }
-      ]
+      "word": "nor"
     }
   ],
   "traditional": "都",
   "jyutping": "dou1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after the subject and before the negative word, such as 唔 m4 or 冇 mou5: [都唔 dou1 m4](t87pu5nf)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "gpfx3827",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699177"
+    },
+    {
+      "id": "wzbo4204",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843892"
+    },
+    {
+      "id": "hpts3tlm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40962805"
+    },
+    {
+      "id": "5zsv9tii",
+      "corpus": "hkcancor",
+      "line": "af095801e5e408c0"
+    },
+    {
+      "id": "u5waiso4",
+      "corpus": "cantohok",
+      "line": "u5waiso4"
+    }
+  ]
 }

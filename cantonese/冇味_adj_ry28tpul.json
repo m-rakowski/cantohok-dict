@@ -1,26 +1,26 @@
 {
   "id": "ry28tpul",
   "partOfSpeech": "adj",
+  "meaning": "bland, having no flavour",
   "english": [
     {
       "id": "44h728kr",
-      "word": "tasteless",
-      "meaning": "bland, having no flavour",
-      "exampleSentences": [
-        {
-          "id": "eb2hitkr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018344"
-        },
-        {
-          "id": "hk9aciad",
-          "corpus": "cantohok",
-          "line": "hk9aciad"
-        }
-      ]
+      "word": "tasteless"
     }
   ],
   "traditional": "冇味",
   "jyutping": "mou5 mei6",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "eb2hitkr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018344"
+    },
+    {
+      "id": "hk9aciad",
+      "corpus": "cantohok",
+      "line": "hk9aciad"
+    }
+  ]
 }

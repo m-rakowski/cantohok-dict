@@ -1,37 +1,37 @@
 {
   "id": "yjd995kl",
   "partOfSpeech": "pron",
+  "meaning": "she herself, in person",
   "english": [
     {
       "id": "emylcjkx",
-      "word": "herself",
-      "meaning": "she herself, in person",
-      "note": "stresses that it is her and nobody else. 佢 is also \"he\", so context tells which. For the ordinary \"herself\", as in hurting herself, use [佢自己 keoi5 zi6 gei2](cp9zowkt)",
-      "exampleSentences": [
-        {
-          "id": "9srv0l7q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41065727"
-        },
-        {
-          "id": "n8wqkz0c",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40925083"
-        },
-        {
-          "id": "9rl61wh7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879358"
-        },
-        {
-          "id": "5cdarx8o",
-          "corpus": "cantohok",
-          "line": "5cdarx8o"
-        }
-      ]
+      "word": "herself"
     }
   ],
   "traditional": "佢本人",
   "jyutping": "keoi5 bun2 jan4",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "stresses that it is her and nobody else. 佢 is also \"he\", so context tells which. For the ordinary \"herself\", as in hurting herself, use [佢自己 keoi5 zi6 gei2](cp9zowkt)",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "9srv0l7q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41065727"
+    },
+    {
+      "id": "n8wqkz0c",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40925083"
+    },
+    {
+      "id": "9rl61wh7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879358"
+    },
+    {
+      "id": "5cdarx8o",
+      "corpus": "cantohok",
+      "line": "5cdarx8o"
+    }
+  ]
 }

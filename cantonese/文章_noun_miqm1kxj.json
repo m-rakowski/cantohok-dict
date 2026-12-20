@@ -1,60 +1,56 @@
 {
   "id": "miqm1kxj",
   "partOfSpeech": "noun",
+  "meaning": "article or piece of writing",
   "english": [
     {
       "id": "yoprugy3",
-      "word": "article",
-      "meaning": "article or piece of writing",
-      "note": "counted with [篇 pin1](a3evmh9p): 呢篇文章 ni1 pin1 man4 zoeng1 \"this article\"",
-      "exampleSentences": [
-        {
-          "id": "yj7aa7eb",
-          "corpus": "tatoeba",
-          "line": "469122"
-        },
-        {
-          "id": "sqe342qz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173710"
-        },
-        {
-          "id": "5g4vpz0m",
-          "corpus": "cantohok",
-          "line": "5g4vpz0m"
-        },
-        {
-          "id": "uvc772kk",
-          "corpus": "cantohok",
-          "line": "bvngp0fw"
-        },
-        {
-          "id": "3zvue1ch",
-          "corpus": "cantohok",
-          "line": "uayawc94"
-        }
-      ]
+      "word": "article"
     },
     {
       "id": "8z3uomf2",
-      "word": "writing",
-      "meaning": "article or piece of writing",
-      "note": "counted with [篇 pin1](a3evmh9p): 呢篇文章 ni1 pin1 man4 zoeng1 \"this article\"",
-      "exampleSentences": [
-        {
-          "id": "p2xg4ak6",
-          "corpus": "cantohok",
-          "line": "aava0okj"
-        },
-        {
-          "id": "7grorb1j",
-          "corpus": "cantohok",
-          "line": "7grorb1j"
-        }
-      ]
+      "word": "writing"
     }
   ],
   "traditional": "文章",
   "jyutping": "man4 zoeng1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [篇 pin1](a3evmh9p): 呢篇文章 ni1 pin1 man4 zoeng1 \"this article\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "yj7aa7eb",
+      "corpus": "tatoeba",
+      "line": "469122"
+    },
+    {
+      "id": "sqe342qz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173710"
+    },
+    {
+      "id": "5g4vpz0m",
+      "corpus": "cantohok",
+      "line": "5g4vpz0m"
+    },
+    {
+      "id": "uvc772kk",
+      "corpus": "cantohok",
+      "line": "bvngp0fw"
+    },
+    {
+      "id": "3zvue1ch",
+      "corpus": "cantohok",
+      "line": "uayawc94"
+    },
+    {
+      "id": "p2xg4ak6",
+      "corpus": "cantohok",
+      "line": "aava0okj"
+    },
+    {
+      "id": "7grorb1j",
+      "corpus": "cantohok",
+      "line": "7grorb1j"
+    }
+  ]
 }

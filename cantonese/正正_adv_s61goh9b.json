@@ -1,35 +1,31 @@
 {
   "id": "s61goh9b",
   "partOfSpeech": "adv",
+  "meaning": "exactly, the very one (for emphasis)",
   "english": [
     {
       "id": "zqbah9x9",
-      "word": "exactly",
-      "meaning": "exactly, the very one (for emphasis)",
-      "note": "stresses that something is the very thing in question, often before 係 hai6",
-      "exampleSentences": [
-        {
-          "id": "02pcfxjc",
-          "corpus": "cantohok",
-          "line": "02pcfxjc"
-        }
-      ]
+      "word": "exactly"
     },
     {
       "id": "06fftmza",
-      "word": "precisely",
-      "meaning": "exactly, the very one (for emphasis)",
-      "note": "stresses that something is the very thing in question, often before 係 hai6",
-      "exampleSentences": [
-        {
-          "id": "8p0u9i5a",
-          "corpus": "cantohok",
-          "line": "8p0u9i5a"
-        }
-      ]
+      "word": "precisely"
     }
   ],
   "traditional": "正正",
   "jyutping": "zing3 zing3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "stresses that something is the very thing in question, often before 係 hai6",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "02pcfxjc",
+      "corpus": "cantohok",
+      "line": "02pcfxjc"
+    },
+    {
+      "id": "8p0u9i5a",
+      "corpus": "cantohok",
+      "line": "8p0u9i5a"
+    }
+  ]
 }

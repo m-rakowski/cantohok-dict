@@ -1,49 +1,46 @@
 {
   "id": "7j4gyghn",
   "partOfSpeech": "noun",
+  "meaning": "cutlery and dishes used for eating",
   "english": [
     {
       "id": "0i5z80fc",
-      "word": "silverware",
-      "meaning": "cutlery and dishes used for eating",
-      "note": "a collective word. For just knives, forks and spoons, see: [刀叉匙羹 dou1 caa1 ci4 gang1](6c6e1nyf)",
-      "exampleSentences": [
-        {
-          "id": "dltthuiz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38883216"
-        },
-        {
-          "id": "a5x40742",
-          "corpus": "cantohok",
-          "line": "a5x40742"
-        },
-        {
-          "id": "yz2k08gy",
-          "corpus": "cantohok",
-          "line": "n8le5m4t"
-        },
-        {
-          "id": "4am28b21",
-          "corpus": "cantohok",
-          "line": "9tj0pe5f"
-        },
-        {
-          "id": "wwwc3cen",
-          "corpus": "cantohok",
-          "line": "wwwc3cen"
-        }
-      ]
+      "word": "silverware"
     },
     {
       "id": "okio8o73",
-      "word": "tableware",
-      "meaning": "cutlery and dishes used for eating",
-      "note": "a collective word. For just knives, forks and spoons, see: [刀叉匙羹 dou1 caa1 ci4 gang1](6c6e1nyf)",
-      "exampleSentences": []
+      "word": "tableware"
     }
   ],
   "traditional": "餐具",
   "jyutping": "caan1 geoi6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a collective word. For just knives, forks and spoons, see: [刀叉匙羹 dou1 caa1 ci4 gang1](6c6e1nyf)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "dltthuiz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38883216"
+    },
+    {
+      "id": "a5x40742",
+      "corpus": "cantohok",
+      "line": "a5x40742"
+    },
+    {
+      "id": "yz2k08gy",
+      "corpus": "cantohok",
+      "line": "n8le5m4t"
+    },
+    {
+      "id": "4am28b21",
+      "corpus": "cantohok",
+      "line": "9tj0pe5f"
+    },
+    {
+      "id": "wwwc3cen",
+      "corpus": "cantohok",
+      "line": "wwwc3cen"
+    }
+  ]
 }

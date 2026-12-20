@@ -1,37 +1,35 @@
 {
   "id": "2pyexu3y",
   "partOfSpeech": "adj",
+  "meaning": "oval or elliptical in shape",
   "english": [
     {
       "id": "2acrwoof",
-      "word": "oval",
-      "meaning": "oval or elliptical in shape",
-      "exampleSentences": [
-        {
-          "id": "lmyp4ag3",
-          "corpus": "cantohok",
-          "line": "lmyp4ag3"
-        },
-        {
-          "id": "ctj7jqze",
-          "corpus": "hambaanglaang",
-          "line": "00287p#0028"
-        },
-        {
-          "id": "8660p5z5",
-          "corpus": "hambaanglaang",
-          "line": "00225p#0014"
-        }
-      ]
+      "word": "oval"
     },
     {
       "id": "o45upyoo",
-      "word": "elliptical",
-      "meaning": "oval or elliptical in shape",
-      "exampleSentences": []
+      "word": "elliptical"
     }
   ],
   "traditional": "橢圓形",
   "jyutping": "to5 jyun4 jing4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "lmyp4ag3",
+      "corpus": "cantohok",
+      "line": "lmyp4ag3"
+    },
+    {
+      "id": "ctj7jqze",
+      "corpus": "hambaanglaang",
+      "line": "00287p#0028"
+    },
+    {
+      "id": "8660p5z5",
+      "corpus": "hambaanglaang",
+      "line": "00225p#0014"
+    }
+  ]
 }

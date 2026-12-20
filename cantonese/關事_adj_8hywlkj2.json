@@ -1,27 +1,27 @@
 {
   "id": "8hywlkj2",
   "partOfSpeech": "adj",
+  "meaning": "relevant, having to do with the matter",
   "english": [
     {
       "id": "oznvwexw",
-      "word": "relevant",
-      "meaning": "relevant, having to do with the matter",
-      "note": "often negated: 唔關事 m4 gwaan1 si6 \"that's got nothing to do with it\"",
-      "exampleSentences": [
-        {
-          "id": "8c198qfa",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945817"
-        },
-        {
-          "id": "6ro09tso",
-          "corpus": "hkcancor",
-          "line": "c79a8b4bb8a1d08c"
-        }
-      ]
+      "word": "relevant"
     }
   ],
   "traditional": "關事",
   "jyutping": "gwaan1 si6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "often negated: 唔關事 m4 gwaan1 si6 \"that's got nothing to do with it\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "8c198qfa",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945817"
+    },
+    {
+      "id": "6ro09tso",
+      "corpus": "hkcancor",
+      "line": "c79a8b4bb8a1d08c"
+    }
+  ]
 }

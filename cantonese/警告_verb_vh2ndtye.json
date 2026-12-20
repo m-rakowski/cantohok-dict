@@ -1,39 +1,36 @@
 {
   "id": "vh2ndtye",
   "partOfSpeech": "verb",
+  "meaning": "to warn, to give a serious caution",
   "english": [
     {
       "id": "rcsimire",
-      "word": "alert",
-      "meaning": "to warn, to give a serious caution",
-      "note": "sounds serious. For a friendly reminder, use 提醒 tai4 sing2",
-      "exampleSentences": []
+      "word": "alert"
     },
     {
       "id": "bu9iewik",
-      "word": "warn",
-      "meaning": "to warn, to give a serious caution",
-      "note": "sounds serious. For a friendly reminder, use 提醒 tai4 sing2",
-      "exampleSentences": [
-        {
-          "id": "jfwyzku4",
-          "corpus": "cantohok",
-          "line": "jfwyzku4"
-        },
-        {
-          "id": "j52qtxmh",
-          "corpus": "cantohok",
-          "line": "j52qtxmh"
-        },
-        {
-          "id": "b0mfvn6i",
-          "corpus": "cantohok",
-          "line": "66kx1kv6"
-        }
-      ]
+      "word": "warn"
     }
   ],
   "traditional": "警告",
   "jyutping": "ging2 gou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "sounds serious. For a friendly reminder, use 提醒 tai4 sing2",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "jfwyzku4",
+      "corpus": "cantohok",
+      "line": "jfwyzku4"
+    },
+    {
+      "id": "j52qtxmh",
+      "corpus": "cantohok",
+      "line": "j52qtxmh"
+    },
+    {
+      "id": "b0mfvn6i",
+      "corpus": "cantohok",
+      "line": "66kx1kv6"
+    }
+  ]
 }

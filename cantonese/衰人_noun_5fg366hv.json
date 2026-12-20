@@ -1,36 +1,32 @@
 {
   "id": "5fg366hv",
   "partOfSpeech": "noun",
+  "meaning": "nasty person; ungrateful person",
   "english": [
     {
       "id": "58frytr7",
-      "word": "ingrate",
-      "meaning": "nasty person; ungrateful person",
-      "register": "slang",
-      "note": "a slang insult, do not use it with strangers",
-      "exampleSentences": [
-        {
-          "id": "hkvt5tyg",
-          "corpus": "cantohok",
-          "line": "hkvt5tyg"
-        }
-      ]
+      "word": "ingrate"
     },
     {
       "id": "fdbt950j",
-      "word": "nasty person",
-      "meaning": "nasty person; ungrateful person",
-      "note": "a slang insult, do not use it with strangers",
-      "exampleSentences": [
-        {
-          "id": "8ai0chk4",
-          "corpus": "cantohok",
-          "line": "8ai0chk4"
-        }
-      ]
+      "word": "nasty person"
     }
   ],
   "traditional": "衰人",
   "jyutping": "seoi1 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "register": "slang",
+  "note": "a slang insult, do not use it with strangers",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hkvt5tyg",
+      "corpus": "cantohok",
+      "line": "hkvt5tyg"
+    },
+    {
+      "id": "8ai0chk4",
+      "corpus": "cantohok",
+      "line": "8ai0chk4"
+    }
+  ]
 }

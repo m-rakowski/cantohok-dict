@@ -1,26 +1,26 @@
 {
   "id": "50brac3s",
   "partOfSpeech": "noun",
+  "meaning": "the making of movies",
   "english": [
     {
       "id": "rqgw0kwe",
-      "word": "filmmaking",
-      "meaning": "the making of movies",
-      "exampleSentences": [
-        {
-          "id": "neic8a5r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38945752"
-        },
-        {
-          "id": "ebqleslr",
-          "corpus": "cantohok",
-          "line": "ebqleslr"
-        }
-      ]
+      "word": "filmmaking"
     }
   ],
   "traditional": "拍電影",
   "jyutping": "paak3 din6 jing2",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "neic8a5r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38945752"
+    },
+    {
+      "id": "ebqleslr",
+      "corpus": "cantohok",
+      "line": "ebqleslr"
+    }
+  ]
 }

@@ -1,62 +1,62 @@
 {
   "id": "8jr8gm9u",
   "partOfSpeech": "pron",
+  "meaning": "the person whom, after a description",
   "english": [
     {
       "id": "wtjgnx22",
-      "word": "whom",
-      "meaning": "the person whom, after a description",
-      "note": "the description goes before it, the reverse of English: 我信任嘅人 ngo5 seon3 jam6 ge3 jan4 \"a person whom I trust\". To ask \"whom?\", use [邊個 bin1 go3](d1df5msm)",
-      "exampleSentences": [
-        {
-          "id": "ct0uisvh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39602329"
-        },
-        {
-          "id": "p9lmpofj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999869"
-        },
-        {
-          "id": "mgx18r22",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41058369"
-        },
-        {
-          "id": "59nugk1w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999203"
-        },
-        {
-          "id": "013huiii",
-          "corpus": "tatoeba",
-          "line": "5774595"
-        },
-        {
-          "id": "2aenw993",
-          "corpus": "tatoeba",
-          "line": "2104069"
-        },
-        {
-          "id": "lld761e8",
-          "corpus": "cantohok",
-          "line": "lld761e8"
-        },
-        {
-          "id": "8kdhs2f8",
-          "corpus": "tatoeba",
-          "line": "2962039"
-        },
-        {
-          "id": "n1cwtv0f",
-          "corpus": "tatoeba",
-          "line": "1707498"
-        }
-      ]
+      "word": "whom"
     }
   ],
   "traditional": "嘅人",
   "jyutping": "ge3 jan4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the description goes before it, the reverse of English: 我信任嘅人 ngo5 seon3 jam6 ge3 jan4 \"a person whom I trust\". To ask \"whom?\", use [邊個 bin1 go3](d1df5msm)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ct0uisvh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39602329"
+    },
+    {
+      "id": "p9lmpofj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999869"
+    },
+    {
+      "id": "mgx18r22",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41058369"
+    },
+    {
+      "id": "59nugk1w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999203"
+    },
+    {
+      "id": "013huiii",
+      "corpus": "tatoeba",
+      "line": "5774595"
+    },
+    {
+      "id": "2aenw993",
+      "corpus": "tatoeba",
+      "line": "2104069"
+    },
+    {
+      "id": "lld761e8",
+      "corpus": "cantohok",
+      "line": "lld761e8"
+    },
+    {
+      "id": "8kdhs2f8",
+      "corpus": "tatoeba",
+      "line": "2962039"
+    },
+    {
+      "id": "n1cwtv0f",
+      "corpus": "tatoeba",
+      "line": "1707498"
+    }
+  ]
 }

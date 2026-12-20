@@ -1,26 +1,26 @@
 {
   "id": "my3tbury",
   "partOfSpeech": "noun",
+  "meaning": "one issue of a magazine or periodical",
   "english": [
     {
       "id": "vyl1zng9",
-      "word": "issue",
-      "meaning": "one issue of a magazine or periodical",
-      "exampleSentences": [
-        {
-          "id": "wmkk8nxh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41067290"
-        },
-        {
-          "id": "zu4taw1z",
-          "corpus": "cantohok",
-          "line": "zu4taw1z"
-        }
-      ]
+      "word": "issue"
     }
   ],
   "traditional": "一期",
   "jyutping": "jat1 kei4",
-  "cantonesePartOfSpeech": "measure word"
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "wmkk8nxh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41067290"
+    },
+    {
+      "id": "zu4taw1z",
+      "corpus": "cantohok",
+      "line": "zu4taw1z"
+    }
+  ]
 }

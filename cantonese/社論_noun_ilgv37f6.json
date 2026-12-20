@@ -1,28 +1,28 @@
 {
   "id": "ilgv37f6",
   "partOfSpeech": "noun",
+  "meaning": "newspaper editorial article",
   "english": [
     {
       "id": "3iklohz6",
-      "word": "editorial",
-      "meaning": "newspaper editorial article",
-      "register": "written",
-      "note": "a formal, written-style word",
-      "exampleSentences": [
-        {
-          "id": "nrkr8ymk",
-          "corpus": "cantohok",
-          "line": "nrkr8ymk"
-        },
-        {
-          "id": "9lzttqvl",
-          "corpus": "cantohok",
-          "line": "nyyajy7f"
-        }
-      ]
+      "word": "editorial"
     }
   ],
   "traditional": "社論",
   "jyutping": "se5 leon6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "a formal, written-style word",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "nrkr8ymk",
+      "corpus": "cantohok",
+      "line": "nrkr8ymk"
+    },
+    {
+      "id": "9lzttqvl",
+      "corpus": "cantohok",
+      "line": "nyyajy7f"
+    }
+  ]
 }

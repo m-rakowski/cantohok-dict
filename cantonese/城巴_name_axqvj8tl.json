@@ -1,26 +1,26 @@
 {
   "id": "axqvj8tl",
   "partOfSpeech": "name",
+  "meaning": "Hong Kong bus company",
   "english": [
     {
       "id": "g7zxwz0x",
-      "word": "Citybus",
-      "meaning": "Hong Kong bus company",
-      "exampleSentences": [
-        {
-          "id": "1xg3zmt7",
-          "corpus": "hkcancor",
-          "line": "4157b7d0d7b266fc"
-        },
-        {
-          "id": "leg93fdk",
-          "corpus": "hkcancor",
-          "line": "e1251363e6886605"
-        }
-      ]
+      "word": "Citybus"
     }
   ],
   "traditional": "城巴",
   "jyutping": "sing4 baa1",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "1xg3zmt7",
+      "corpus": "hkcancor",
+      "line": "4157b7d0d7b266fc"
+    },
+    {
+      "id": "leg93fdk",
+      "corpus": "hkcancor",
+      "line": "e1251363e6886605"
+    }
+  ]
 }

@@ -1,67 +1,67 @@
 {
   "id": "edlx7bf3",
   "partOfSpeech": "verb",
+  "meaning": "finish doing something",
   "english": [
     {
       "id": "8gg7reo2",
-      "word": "finish",
-      "meaning": "finish doing something",
-      "note": "goes right after another verb: 食完飯 sik6 jyun4 faan6 \"finish eating\", 睇完本書 tai2 jyun4 bun2 syu1 \"finish reading the book\". \"haven't finished yet\" puts 未 mei6 first: 我仲未睇完 ngo5 zung6 mei6 tai2 jyun4 \"I haven't finished reading\".",
-      "exampleSentences": [
-        {
-          "id": "6wtblo7n",
-          "corpus": "tatoeba",
-          "line": "1253080"
-        },
-        {
-          "id": "rj4ieycv",
-          "corpus": "tatoeba",
-          "line": "5761197"
-        },
-        {
-          "id": "qrqyizl9",
-          "corpus": "tatoeba",
-          "line": "6005138"
-        },
-        {
-          "id": "qiocv0jx",
-          "corpus": "tatoeba",
-          "line": "1070710"
-        },
-        {
-          "id": "0niz9xha",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39223567"
-        },
-        {
-          "id": "w0brq0m2",
-          "corpus": "cantohok",
-          "line": "w0brq0m2"
-        },
-        {
-          "id": "kxa0t5cp",
-          "corpus": "cantohok",
-          "line": "xbljc7po"
-        },
-        {
-          "id": "mahyotbd",
-          "corpus": "cantohok",
-          "line": "scxwj87d"
-        },
-        {
-          "id": "og8a4o5a",
-          "corpus": "cantohok",
-          "line": "8d3tm8zo"
-        },
-        {
-          "id": "fsj67d4a",
-          "corpus": "cantohok",
-          "line": "pkpzaw8y"
-        }
-      ]
+      "word": "finish"
     }
   ],
   "traditional": "完",
   "jyutping": "jyun4",
-  "cantonesePartOfSpeech": "particle"
+  "note": "goes right after another verb: 食完飯 sik6 jyun4 faan6 \"finish eating\", 睇完本書 tai2 jyun4 bun2 syu1 \"finish reading the book\". \"haven't finished yet\" puts 未 mei6 first: 我仲未睇完 ngo5 zung6 mei6 tai2 jyun4 \"I haven't finished reading\".",
+  "cantonesePartOfSpeech": "particle",
+  "exampleSentences": [
+    {
+      "id": "6wtblo7n",
+      "corpus": "tatoeba",
+      "line": "1253080"
+    },
+    {
+      "id": "rj4ieycv",
+      "corpus": "tatoeba",
+      "line": "5761197"
+    },
+    {
+      "id": "qrqyizl9",
+      "corpus": "tatoeba",
+      "line": "6005138"
+    },
+    {
+      "id": "qiocv0jx",
+      "corpus": "tatoeba",
+      "line": "1070710"
+    },
+    {
+      "id": "0niz9xha",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39223567"
+    },
+    {
+      "id": "w0brq0m2",
+      "corpus": "cantohok",
+      "line": "w0brq0m2"
+    },
+    {
+      "id": "kxa0t5cp",
+      "corpus": "cantohok",
+      "line": "xbljc7po"
+    },
+    {
+      "id": "mahyotbd",
+      "corpus": "cantohok",
+      "line": "scxwj87d"
+    },
+    {
+      "id": "og8a4o5a",
+      "corpus": "cantohok",
+      "line": "8d3tm8zo"
+    },
+    {
+      "id": "fsj67d4a",
+      "corpus": "cantohok",
+      "line": "pkpzaw8y"
+    }
+  ]
 }

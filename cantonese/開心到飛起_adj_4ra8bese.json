@@ -1,35 +1,31 @@
 {
   "id": "4ra8bese",
   "partOfSpeech": "adj",
+  "meaning": "extremely happy, overjoyed",
   "english": [
     {
       "id": "vz52icrd",
-      "word": "ecstatic",
-      "meaning": "extremely happy, overjoyed",
-      "note": "casual and vivid, literally \"so happy you take off flying\"",
-      "exampleSentences": [
-        {
-          "id": "nb3gh32k",
-          "corpus": "cantohok",
-          "line": "nb3gh32k"
-        }
-      ]
+      "word": "ecstatic"
     },
     {
       "id": "p62pqjnm",
-      "word": "elated",
-      "meaning": "extremely happy, overjoyed",
-      "note": "casual and vivid, literally \"so happy you take off flying\"",
-      "exampleSentences": [
-        {
-          "id": "hym0tas5",
-          "corpus": "cantohok",
-          "line": "hym0tas5"
-        }
-      ]
+      "word": "elated"
     }
   ],
   "traditional": "開心到飛起",
   "jyutping": "hoi1 sam1 dou3 fei1 hei2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "casual and vivid, literally \"so happy you take off flying\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "nb3gh32k",
+      "corpus": "cantohok",
+      "line": "nb3gh32k"
+    },
+    {
+      "id": "hym0tas5",
+      "corpus": "cantohok",
+      "line": "hym0tas5"
+    }
+  ]
 }

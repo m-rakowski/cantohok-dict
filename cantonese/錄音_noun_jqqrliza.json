@@ -1,52 +1,52 @@
 {
   "id": "jqqrliza",
   "partOfSpeech": "noun",
+  "meaning": "audio recording",
   "english": [
     {
       "id": "rahbex0q",
-      "word": "recording",
-      "meaning": "audio recording",
-      "note": "sound only. A video recording is 錄影 luk6 jing2",
-      "exampleSentences": [
-        {
-          "id": "2xt3uh2p",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496141"
-        },
-        {
-          "id": "e0n9z2bb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283568"
-        },
-        {
-          "id": "0znkvapc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39128443"
-        },
-        {
-          "id": "142btb6l",
-          "corpus": "cantohok",
-          "line": "5uz6vv8n"
-        },
-        {
-          "id": "icdoglx9",
-          "corpus": "cantohok",
-          "line": "icdoglx9"
-        },
-        {
-          "id": "7htla3n9",
-          "corpus": "cantohok",
-          "line": "bqsb4mem"
-        },
-        {
-          "id": "a3hhfedi",
-          "corpus": "cantohok",
-          "line": "v08najgi"
-        }
-      ]
+      "word": "recording"
     }
   ],
   "traditional": "錄音",
   "jyutping": "luk6 jam1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "sound only. A video recording is 錄影 luk6 jing2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2xt3uh2p",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496141"
+    },
+    {
+      "id": "e0n9z2bb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283568"
+    },
+    {
+      "id": "0znkvapc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39128443"
+    },
+    {
+      "id": "142btb6l",
+      "corpus": "cantohok",
+      "line": "5uz6vv8n"
+    },
+    {
+      "id": "icdoglx9",
+      "corpus": "cantohok",
+      "line": "icdoglx9"
+    },
+    {
+      "id": "7htla3n9",
+      "corpus": "cantohok",
+      "line": "bqsb4mem"
+    },
+    {
+      "id": "a3hhfedi",
+      "corpus": "cantohok",
+      "line": "v08najgi"
+    }
+  ]
 }

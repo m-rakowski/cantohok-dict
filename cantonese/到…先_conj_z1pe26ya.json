@@ -1,47 +1,47 @@
 {
   "id": "z1pe26ya",
   "partOfSpeech": "conj",
+  "meaning": "not until, only then",
   "english": [
     {
       "id": "m3ki7br2",
-      "word": "till",
-      "meaning": "not until, only then",
-      "note": "goes around the time or event, with 先 before what happens next: 我到四點先瞓 ngo5 dou3 sei3 dim2 sin1 fan3 \"I didn't go to sleep till four\". Careful: no \"not\" is needed.",
-      "exampleSentences": [
-        {
-          "id": "abs01i4g",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834587"
-        },
-        {
-          "id": "vbkbvdog",
-          "corpus": "cantohok",
-          "line": "vbkbvdog"
-        },
-        {
-          "id": "ju2o7s8i",
-          "corpus": "cantohok",
-          "line": "wx9yzp2u"
-        },
-        {
-          "id": "2q23scgs",
-          "corpus": "cantohok",
-          "line": "f9s7ofk6"
-        },
-        {
-          "id": "3yupj622",
-          "corpus": "cantohok",
-          "line": "ms504omu"
-        },
-        {
-          "id": "nj710c8h",
-          "corpus": "hambaanglaang",
-          "line": "00204#0006"
-        }
-      ]
+      "word": "till"
     }
   ],
   "traditional": "到…先",
   "jyutping": "dou3 … sin1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes around the time or event, with 先 before what happens next: 我到四點先瞓 ngo5 dou3 sei3 dim2 sin1 fan3 \"I didn't go to sleep till four\". Careful: no \"not\" is needed.",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "abs01i4g",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834587"
+    },
+    {
+      "id": "vbkbvdog",
+      "corpus": "cantohok",
+      "line": "vbkbvdog"
+    },
+    {
+      "id": "ju2o7s8i",
+      "corpus": "cantohok",
+      "line": "wx9yzp2u"
+    },
+    {
+      "id": "2q23scgs",
+      "corpus": "cantohok",
+      "line": "f9s7ofk6"
+    },
+    {
+      "id": "3yupj622",
+      "corpus": "cantohok",
+      "line": "ms504omu"
+    },
+    {
+      "id": "nj710c8h",
+      "corpus": "hambaanglaang",
+      "line": "00204#0006"
+    }
+  ]
 }

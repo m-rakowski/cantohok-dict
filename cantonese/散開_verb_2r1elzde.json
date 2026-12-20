@@ -1,38 +1,35 @@
 {
   "id": "2r1elzde",
   "partOfSpeech": "verb",
+  "meaning": "to spread apart in different directions",
   "english": [
     {
       "id": "agi8wi56",
-      "word": "scatter",
-      "meaning": "to spread apart in different directions",
-      "exampleSentences": [
-        {
-          "id": "9rx4e4s6",
-          "corpus": "cantohok",
-          "line": "9rx4e4s6"
-        },
-        {
-          "id": "trdydtqv",
-          "corpus": "cantohok",
-          "line": "k3rv6bch"
-        }
-      ]
+      "word": "scatter"
     },
     {
       "id": "oiglotx0",
-      "word": "disperse",
-      "meaning": "to spread apart in different directions",
-      "exampleSentences": [
-        {
-          "id": "pcvwqwvq",
-          "corpus": "cantohok",
-          "line": "pcvwqwvq"
-        }
-      ]
+      "word": "disperse"
     }
   ],
   "traditional": "散開",
   "jyutping": "saan3 hoi1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "9rx4e4s6",
+      "corpus": "cantohok",
+      "line": "9rx4e4s6"
+    },
+    {
+      "id": "trdydtqv",
+      "corpus": "cantohok",
+      "line": "k3rv6bch"
+    },
+    {
+      "id": "pcvwqwvq",
+      "corpus": "cantohok",
+      "line": "pcvwqwvq"
+    }
+  ]
 }

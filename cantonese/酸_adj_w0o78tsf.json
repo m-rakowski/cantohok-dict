@@ -1,50 +1,46 @@
 {
   "id": "w0o78tsf",
   "partOfSpeech": "adj",
+  "meaning": "sharp or acid in taste",
   "english": [
     {
       "id": "92e989rz",
-      "word": "sour",
-      "meaning": "sharp or acid in taste",
-      "note": "eg. 呢粒蘋果好酸 ni1 lap1 ping4 gwo2 hou2 syun1 \"this apple is sour\". On menus: [酸辣湯 syun1 laat6 tong1](iubq5lcd) \"hot and sour soup\". Opposite of sweet, [甜 tim4](ijwc8vzk)",
-      "exampleSentences": [
-        {
-          "id": "mvw8joje",
-          "corpus": "tatoeba",
-          "line": "423898"
-        },
-        {
-          "id": "ah64vu55",
-          "corpus": "cantohok",
-          "line": "ah64vu55"
-        },
-        {
-          "id": "8v0ct2hb",
-          "corpus": "cantohok",
-          "line": "8v0ct2hb"
-        },
-        {
-          "id": "j43hofw1",
-          "corpus": "cantohok",
-          "line": "oi4pvrjb"
-        }
-      ]
+      "word": "sour"
     },
     {
       "id": "a0vdezvo",
-      "word": "acidic",
-      "meaning": "sharp or acid in taste",
-      "note": "eg. 呢粒蘋果好酸 ni1 lap1 ping4 gwo2 hou2 syun1 \"this apple is sour\". On menus: [酸辣湯 syun1 laat6 tong1](iubq5lcd) \"hot and sour soup\". Opposite of sweet, [甜 tim4](ijwc8vzk)",
-      "exampleSentences": [
-        {
-          "id": "p1ypbzut",
-          "corpus": "hkcancor",
-          "line": "6ddba57ebc0f3122"
-        }
-      ]
+      "word": "acidic"
     }
   ],
   "traditional": "酸",
   "jyutping": "syun1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "eg. 呢粒蘋果好酸 ni1 lap1 ping4 gwo2 hou2 syun1 \"this apple is sour\". On menus: [酸辣湯 syun1 laat6 tong1](iubq5lcd) \"hot and sour soup\". Opposite of sweet, [甜 tim4](ijwc8vzk)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "mvw8joje",
+      "corpus": "tatoeba",
+      "line": "423898"
+    },
+    {
+      "id": "ah64vu55",
+      "corpus": "cantohok",
+      "line": "ah64vu55"
+    },
+    {
+      "id": "8v0ct2hb",
+      "corpus": "cantohok",
+      "line": "8v0ct2hb"
+    },
+    {
+      "id": "j43hofw1",
+      "corpus": "cantohok",
+      "line": "oi4pvrjb"
+    },
+    {
+      "id": "p1ypbzut",
+      "corpus": "hkcancor",
+      "line": "6ddba57ebc0f3122"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "waqcrnxi",
   "partOfSpeech": "verb",
+  "meaning": "to knock or rap on a door or surface",
   "english": [
     {
       "id": "wvpoxqdz",
-      "word": "knock",
-      "meaning": "to knock or rap on a door or surface",
-      "note": "eg. 敲門 haau1 mun4 \"knock on the door\"",
-      "exampleSentences": [
-        {
-          "id": "36udzwg0",
-          "corpus": "tatoeba",
-          "line": "851679"
-        },
-        {
-          "id": "1exc9ngh",
-          "corpus": "cantohok",
-          "line": "1exc9ngh"
-        },
-        {
-          "id": "xj4f7ivw",
-          "corpus": "cantohok",
-          "line": "56udolts"
-        },
-        {
-          "id": "t7liq07z",
-          "corpus": "cantohok",
-          "line": "j4o66xjj"
-        },
-        {
-          "id": "rvgggt9q",
-          "corpus": "cantohok",
-          "line": "ojy5lpoo"
-        }
-      ]
+      "word": "knock"
     },
     {
       "id": "i5vttcpu",
-      "word": "rap",
-      "meaning": "to knock or rap on a door or surface",
-      "note": "eg. 敲門 haau1 mun4 \"knock on the door\"",
-      "exampleSentences": [
-        {
-          "id": "7y8ip653",
-          "corpus": "cantohok",
-          "line": "7y8ip653"
-        }
-      ]
+      "word": "rap"
     }
   ],
   "traditional": "敲",
   "jyutping": "haau1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 敲門 haau1 mun4 \"knock on the door\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "36udzwg0",
+      "corpus": "tatoeba",
+      "line": "851679"
+    },
+    {
+      "id": "1exc9ngh",
+      "corpus": "cantohok",
+      "line": "1exc9ngh"
+    },
+    {
+      "id": "xj4f7ivw",
+      "corpus": "cantohok",
+      "line": "56udolts"
+    },
+    {
+      "id": "t7liq07z",
+      "corpus": "cantohok",
+      "line": "j4o66xjj"
+    },
+    {
+      "id": "rvgggt9q",
+      "corpus": "cantohok",
+      "line": "ojy5lpoo"
+    },
+    {
+      "id": "7y8ip653",
+      "corpus": "cantohok",
+      "line": "7y8ip653"
+    }
+  ]
 }

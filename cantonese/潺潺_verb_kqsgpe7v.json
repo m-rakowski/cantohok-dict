@@ -1,28 +1,28 @@
 {
   "id": "kqsgpe7v",
   "partOfSpeech": "verb",
+  "meaning": "to babble or murmur, as a stream does",
   "english": [
     {
       "id": "izcf4eyt",
-      "word": "babble (of a stream)",
-      "meaning": "to babble or murmur, as a stream does",
-      "register": "written",
-      "note": "written. For the sound of running water, not for people talking",
-      "exampleSentences": [
-        {
-          "id": "evf035yh",
-          "corpus": "cantohok",
-          "line": "evf035yh"
-        },
-        {
-          "id": "em2umv48",
-          "corpus": "hkcancor",
-          "line": "06fe1e07ecf82c88"
-        }
-      ]
+      "word": "babble (of a stream)"
     }
   ],
   "traditional": "潺潺",
   "jyutping": "saan4 saan4",
-  "cantonesePartOfSpeech": "descriptive word"
+  "register": "written",
+  "note": "written. For the sound of running water, not for people talking",
+  "cantonesePartOfSpeech": "descriptive word",
+  "exampleSentences": [
+    {
+      "id": "evf035yh",
+      "corpus": "cantohok",
+      "line": "evf035yh"
+    },
+    {
+      "id": "em2umv48",
+      "corpus": "hkcancor",
+      "line": "06fe1e07ecf82c88"
+    }
+  ]
 }

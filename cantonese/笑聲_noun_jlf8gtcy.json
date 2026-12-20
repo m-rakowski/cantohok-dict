@@ -1,31 +1,31 @@
 {
   "id": "jlf8gtcy",
   "partOfSpeech": "noun",
+  "meaning": "sound of laughing",
   "english": [
     {
       "id": "uje046sl",
-      "word": "laughter",
-      "meaning": "sound of laughing",
-      "exampleSentences": [
-        {
-          "id": "t8vog814",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604501"
-        },
-        {
-          "id": "cc1aucw7",
-          "corpus": "cantohok",
-          "line": "cc1aucw7"
-        },
-        {
-          "id": "ietyu5yt",
-          "corpus": "cantohok",
-          "line": "22w11hwx"
-        }
-      ]
+      "word": "laughter"
     }
   ],
   "traditional": "笑聲",
   "jyutping": "siu3 seng1",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "t8vog814",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604501"
+    },
+    {
+      "id": "cc1aucw7",
+      "corpus": "cantohok",
+      "line": "cc1aucw7"
+    },
+    {
+      "id": "ietyu5yt",
+      "corpus": "cantohok",
+      "line": "22w11hwx"
+    }
+  ]
 }

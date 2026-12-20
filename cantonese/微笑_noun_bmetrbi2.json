@@ -1,28 +1,28 @@
 {
   "id": "bmetrbi2",
   "partOfSpeech": "noun",
+  "meaning": "slight, gentle smile",
   "english": [
     {
       "id": "pq1wkaje",
-      "word": "smile",
-      "meaning": "slight, gentle smile",
-      "register": "written",
-      "note": "in speech, a smile is often [笑容 siu3 jung4](sp80c16g)",
-      "exampleSentences": [
-        {
-          "id": "5twafqp9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32249606"
-        },
-        {
-          "id": "ga4q3c5m",
-          "corpus": "cantohok",
-          "line": "ga4q3c5m"
-        }
-      ]
+      "word": "smile"
     }
   ],
   "traditional": "微笑",
   "jyutping": "mei4 siu3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "in speech, a smile is often [笑容 siu3 jung4](sp80c16g)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5twafqp9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32249606"
+    },
+    {
+      "id": "ga4q3c5m",
+      "corpus": "cantohok",
+      "line": "ga4q3c5m"
+    }
+  ]
 }

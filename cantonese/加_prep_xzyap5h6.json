@@ -1,32 +1,32 @@
 {
   "id": "xzyap5h6",
   "partOfSpeech": "prep",
+  "meaning": "plus, added to",
   "english": [
     {
       "id": "bjwlkhdm",
-      "word": "plus",
-      "meaning": "plus, added to",
-      "note": "goes between the two things, as in sums: 一加一等於二 jat1 gaa1 jat1 dang2 jyu1 ji6 \"one plus one equals two\"",
-      "exampleSentences": [
-        {
-          "id": "mzies3lp",
-          "corpus": "cantohok",
-          "line": "z63b9l90"
-        },
-        {
-          "id": "tb7fokxq",
-          "corpus": "cantohok",
-          "line": "dphyr0ca"
-        },
-        {
-          "id": "r0q9ar7g",
-          "corpus": "hambaanglaang",
-          "line": "00064#0017"
-        }
-      ]
+      "word": "plus"
     }
   ],
   "traditional": "加",
   "jyutping": "gaa1",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes between the two things, as in sums: 一加一等於二 jat1 gaa1 jat1 dang2 jyu1 ji6 \"one plus one equals two\"",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "mzies3lp",
+      "corpus": "cantohok",
+      "line": "z63b9l90"
+    },
+    {
+      "id": "tb7fokxq",
+      "corpus": "cantohok",
+      "line": "dphyr0ca"
+    },
+    {
+      "id": "r0q9ar7g",
+      "corpus": "hambaanglaang",
+      "line": "00064#0017"
+    }
+  ]
 }

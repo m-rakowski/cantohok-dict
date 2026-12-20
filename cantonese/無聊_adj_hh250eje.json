@@ -1,67 +1,60 @@
 {
   "id": "hh250eje",
   "partOfSpeech": "adj",
+  "meaning": "boring or bored; pointless",
   "english": [
     {
       "id": "9ohctph8",
-      "word": "boring",
-      "meaning": "boring or bored; pointless",
-      "note": "both the thing and the person can be 無聊: 我好無聊 ngo5 hou2 mou4 liu4 \"I'm so bored\". Also \"silly\": 你好無聊 nei5 hou2 mou4 liu4, said to someone playing a silly joke. See also 悶 mun6",
-      "exampleSentences": [
-        {
-          "id": "2pq86gc2",
-          "corpus": "tatoeba",
-          "line": "4465846"
-        },
-        {
-          "id": "rhx8uj95",
-          "corpus": "hkcancor",
-          "line": "a24726786dad35ab"
-        },
-        {
-          "id": "qurvxj23",
-          "corpus": "hkcancor",
-          "line": "d01d1224c6a2cb09"
-        },
-        {
-          "id": "49612g3c",
-          "corpus": "cantohok",
-          "line": "49612g3c"
-        }
-      ]
+      "word": "boring"
     },
     {
       "id": "ux39t1tj",
-      "word": "uninteresting",
-      "meaning": "boring or bored; pointless",
-      "note": "both the thing and the person can be 無聊: 我好無聊 ngo5 hou2 mou4 liu4 \"I'm so bored\". Also \"silly\": 你好無聊 nei5 hou2 mou4 liu4, said to someone playing a silly joke. See also 悶 mun6",
-      "exampleSentences": []
+      "word": "uninteresting"
     },
     {
       "id": "fd5yohyo",
-      "word": "bored",
-      "meaning": "boring or bored; pointless",
-      "note": "both the thing and the person can be 無聊: 我好無聊 ngo5 hou2 mou4 liu4 \"I'm so bored\". Also \"silly\": 你好無聊 nei5 hou2 mou4 liu4, said to someone playing a silly joke. See also 悶 mun6",
-      "exampleSentences": [
-        {
-          "id": "rc1hnx3d",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31912926"
-        },
-        {
-          "id": "20fzjb1a",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39189722"
-        },
-        {
-          "id": "7vrj9ydb",
-          "corpus": "cantohok",
-          "line": "7vrj9ydb"
-        }
-      ]
+      "word": "bored"
     }
   ],
   "traditional": "無聊",
   "jyutping": "mou4 liu4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "both the thing and the person can be 無聊: 我好無聊 ngo5 hou2 mou4 liu4 \"I'm so bored\". Also \"silly\": 你好無聊 nei5 hou2 mou4 liu4, said to someone playing a silly joke. See also 悶 mun6",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2pq86gc2",
+      "corpus": "tatoeba",
+      "line": "4465846"
+    },
+    {
+      "id": "rhx8uj95",
+      "corpus": "hkcancor",
+      "line": "a24726786dad35ab"
+    },
+    {
+      "id": "qurvxj23",
+      "corpus": "hkcancor",
+      "line": "d01d1224c6a2cb09"
+    },
+    {
+      "id": "49612g3c",
+      "corpus": "cantohok",
+      "line": "49612g3c"
+    },
+    {
+      "id": "rc1hnx3d",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31912926"
+    },
+    {
+      "id": "20fzjb1a",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39189722"
+    },
+    {
+      "id": "7vrj9ydb",
+      "corpus": "cantohok",
+      "line": "7vrj9ydb"
+    }
+  ]
 }

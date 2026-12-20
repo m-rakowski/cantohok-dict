@@ -1,27 +1,27 @@
 {
   "id": "229adt3z",
   "partOfSpeech": "name",
+  "meaning": "the Hong Kong Jockey Club",
   "english": [
     {
       "id": "8hmd4qua",
-      "word": "Jockey Club",
-      "meaning": "the Hong Kong Jockey Club",
-      "note": "short for 香港賽馬會 hoeng1 gong2 coi3 maa5 wui2",
-      "exampleSentences": [
-        {
-          "id": "8krfkwnq",
-          "corpus": "hkcancor",
-          "line": "258e926128131d33"
-        },
-        {
-          "id": "psizx118",
-          "corpus": "hkcancor",
-          "line": "543ffff3a65758a2"
-        }
-      ]
+      "word": "Jockey Club"
     }
   ],
   "traditional": "馬會",
   "jyutping": "maa5 wui2",
-  "cantonesePartOfSpeech": "name"
+  "note": "short for 香港賽馬會 hoeng1 gong2 coi3 maa5 wui2",
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "8krfkwnq",
+      "corpus": "hkcancor",
+      "line": "258e926128131d33"
+    },
+    {
+      "id": "psizx118",
+      "corpus": "hkcancor",
+      "line": "543ffff3a65758a2"
+    }
+  ]
 }

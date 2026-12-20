@@ -1,37 +1,37 @@
 {
   "id": "x6wwopg5",
   "partOfSpeech": "noun",
+  "meaning": "a few people or things",
   "english": [
     {
       "id": "ysmmxbju",
-      "word": "several",
-      "meaning": "a few people or things",
-      "note": "個 go3 is a classifier, so nouns counted with a different one swap it in after 幾 gei2. In a question it can also mean \"how many?\"",
-      "exampleSentences": [
-        {
-          "id": "0091zsym",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924306"
-        },
-        {
-          "id": "1aqx9feb",
-          "corpus": "cantohok",
-          "line": "1aqx9feb"
-        },
-        {
-          "id": "f6xlw8fw",
-          "corpus": "cantohok",
-          "line": "o06hu7nj"
-        },
-        {
-          "id": "mw8l0a76",
-          "corpus": "cantohok",
-          "line": "d51tmock"
-        }
-      ]
+      "word": "several"
     }
   ],
   "traditional": "幾個",
   "jyutping": "gei2 go3",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "個 go3 is a classifier, so nouns counted with a different one swap it in after 幾 gei2. In a question it can also mean \"how many?\"",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "0091zsym",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924306"
+    },
+    {
+      "id": "1aqx9feb",
+      "corpus": "cantohok",
+      "line": "1aqx9feb"
+    },
+    {
+      "id": "f6xlw8fw",
+      "corpus": "cantohok",
+      "line": "o06hu7nj"
+    },
+    {
+      "id": "mw8l0a76",
+      "corpus": "cantohok",
+      "line": "d51tmock"
+    }
+  ]
 }

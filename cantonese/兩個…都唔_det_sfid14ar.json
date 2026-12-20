@@ -1,32 +1,32 @@
 {
   "id": "sfid14ar",
   "partOfSpeech": "det",
+  "meaning": "not either of two",
   "english": [
     {
       "id": "ou94g3od",
-      "word": "neither",
-      "meaning": "not either of two",
-      "note": "the noun goes in the gap, and the verb or adjective goes after 唔. 個 go3 changes to match the noun's classifier",
-      "exampleSentences": [
-        {
-          "id": "ht7txvab",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39145227"
-        },
-        {
-          "id": "appw7zpl",
-          "corpus": "cantohok",
-          "line": "appw7zpl"
-        },
-        {
-          "id": "a8f3vbtf",
-          "corpus": "cantohok",
-          "line": "8qm9mha0"
-        }
-      ]
+      "word": "neither"
     }
   ],
   "traditional": "兩個…都唔",
   "jyutping": "loeng5 go3 … dou1 m4",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the noun goes in the gap, and the verb or adjective goes after 唔. 個 go3 changes to match the noun's classifier",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "ht7txvab",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39145227"
+    },
+    {
+      "id": "appw7zpl",
+      "corpus": "cantohok",
+      "line": "appw7zpl"
+    },
+    {
+      "id": "a8f3vbtf",
+      "corpus": "cantohok",
+      "line": "8qm9mha0"
+    }
+  ]
 }

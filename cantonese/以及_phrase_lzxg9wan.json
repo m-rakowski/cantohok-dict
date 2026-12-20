@@ -1,32 +1,32 @@
 {
   "id": "lzxg9wan",
   "partOfSpeech": "phrase",
+  "meaning": "and also, joining items",
   "english": [
     {
       "id": "gdhtotnw",
-      "word": "as well as",
-      "meaning": "and also, joining items",
-      "note": "formal; in speech, usually 同埋 tung4 maai4",
-      "exampleSentences": [
-        {
-          "id": "3rz8uw02",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564924"
-        },
-        {
-          "id": "f6vltrsw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624305"
-        },
-        {
-          "id": "ovzxlivd",
-          "corpus": "cantohok",
-          "line": "v7klsqor"
-        }
-      ]
+      "word": "as well as"
     }
   ],
   "traditional": "以及",
   "jyutping": "ji5 kap6",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "formal; in speech, usually 同埋 tung4 maai4",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "3rz8uw02",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564924"
+    },
+    {
+      "id": "f6vltrsw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624305"
+    },
+    {
+      "id": "ovzxlivd",
+      "corpus": "cantohok",
+      "line": "v7klsqor"
+    }
+  ]
 }

@@ -1,32 +1,32 @@
 {
   "id": "u5unh15f",
   "partOfSpeech": "noun",
+  "meaning": "game tile, eg. in mahjong",
   "english": [
     {
       "id": "vsz0i6di",
-      "word": "tile",
-      "meaning": "game tile, eg. in mahjong",
-      "note": "mahjong is 麻雀 maa4 zoek3. Tiles are counted with 隻 zek3",
-      "exampleSentences": [
-        {
-          "id": "pbns6e9c",
-          "corpus": "cantohok",
-          "line": "pbns6e9c"
-        },
-        {
-          "id": "cg0c1kxo",
-          "corpus": "cantohok",
-          "line": "alwljwuv"
-        },
-        {
-          "id": "0cmpiuh1",
-          "corpus": "cantohok",
-          "line": "ika2h57s"
-        }
-      ]
+      "word": "tile"
     }
   ],
   "traditional": "牌",
   "jyutping": "paai4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "mahjong is 麻雀 maa4 zoek3. Tiles are counted with 隻 zek3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pbns6e9c",
+      "corpus": "cantohok",
+      "line": "pbns6e9c"
+    },
+    {
+      "id": "cg0c1kxo",
+      "corpus": "cantohok",
+      "line": "alwljwuv"
+    },
+    {
+      "id": "0cmpiuh1",
+      "corpus": "cantohok",
+      "line": "ika2h57s"
+    }
+  ]
 }

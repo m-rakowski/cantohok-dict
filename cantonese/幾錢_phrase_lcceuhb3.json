@@ -1,63 +1,63 @@
 {
   "id": "lcceuhb3",
   "partOfSpeech": "phrase",
+  "meaning": "how much (price)",
   "english": [
     {
       "id": "mbqhqrry",
-      "word": "how much",
-      "meaning": "how much (price)",
-      "note": "only for prices: 幾錢 gei2 cin2 \"how much is it?\". for other amounts see: [幾多 gei2 do1](p3p5b9id)",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "9a53xn9q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066079"
-        },
-        {
-          "id": "iw4a8yp9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263823"
-        },
-        {
-          "id": "d2ubhxai",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834388"
-        },
-        {
-          "id": "hijm35kr",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38889734"
-        },
-        {
-          "id": "c0026b6l",
-          "corpus": "cantohok",
-          "line": "c0026b6l"
-        },
-        {
-          "id": "vyysoc24",
-          "corpus": "tatoeba",
-          "line": "12056890"
-        },
-        {
-          "id": "3ttuavno",
-          "corpus": "cantohok",
-          "line": "0ros6hs0"
-        },
-        {
-          "id": "31mp7mkt",
-          "corpus": "cantohok",
-          "line": "zdu5w6an"
-        },
-        {
-          "id": "8u2cda8k",
-          "corpus": "wiktionary",
-          "line": "be0d287316ed"
-        }
-      ]
+      "word": "how much"
     }
   ],
   "traditional": "幾錢",
   "jyutping": "gei2 cin2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "only for prices: 幾錢 gei2 cin2 \"how much is it?\". for other amounts see: [幾多 gei2 do1](p3p5b9id)",
+  "cantonesePartOfSpeech": "fixed expression",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "9a53xn9q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066079"
+    },
+    {
+      "id": "iw4a8yp9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263823"
+    },
+    {
+      "id": "d2ubhxai",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834388"
+    },
+    {
+      "id": "hijm35kr",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38889734"
+    },
+    {
+      "id": "c0026b6l",
+      "corpus": "cantohok",
+      "line": "c0026b6l"
+    },
+    {
+      "id": "vyysoc24",
+      "corpus": "tatoeba",
+      "line": "12056890"
+    },
+    {
+      "id": "3ttuavno",
+      "corpus": "cantohok",
+      "line": "0ros6hs0"
+    },
+    {
+      "id": "31mp7mkt",
+      "corpus": "cantohok",
+      "line": "zdu5w6an"
+    },
+    {
+      "id": "8u2cda8k",
+      "corpus": "wiktionary",
+      "line": "be0d287316ed"
+    }
+  ]
 }

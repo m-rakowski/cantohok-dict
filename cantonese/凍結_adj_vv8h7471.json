@@ -1,32 +1,32 @@
 {
   "id": "vv8h7471",
   "partOfSpeech": "adj",
+  "meaning": "frozen (funds or accounts), blocked from use",
   "english": [
     {
       "id": "rb9282h1",
-      "word": "frozen",
-      "meaning": "frozen (funds or accounts), blocked from use",
-      "note": "Careful: for something frozen into ice, see [冰凍 bing1 dung3](bcogikwa)",
-      "exampleSentences": [
-        {
-          "id": "wtbfa04e",
-          "corpus": "hkcancor",
-          "line": "1eab21a0c2b5a59b"
-        },
-        {
-          "id": "aj76ukey",
-          "corpus": "cantohok",
-          "line": "aj76ukey"
-        },
-        {
-          "id": "fdkmstu0",
-          "corpus": "cantohok",
-          "line": "g04kk5ty"
-        }
-      ]
+      "word": "frozen"
     }
   ],
   "traditional": "凍結",
   "jyutping": "dung3 git3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: for something frozen into ice, see [冰凍 bing1 dung3](bcogikwa)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "wtbfa04e",
+      "corpus": "hkcancor",
+      "line": "1eab21a0c2b5a59b"
+    },
+    {
+      "id": "aj76ukey",
+      "corpus": "cantohok",
+      "line": "aj76ukey"
+    },
+    {
+      "id": "fdkmstu0",
+      "corpus": "cantohok",
+      "line": "g04kk5ty"
+    }
+  ]
 }

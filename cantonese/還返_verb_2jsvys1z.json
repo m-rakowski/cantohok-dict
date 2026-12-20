@@ -1,45 +1,41 @@
 {
   "id": "2jsvys1z",
   "partOfSpeech": "verb",
+  "meaning": "return or pay back what you owe or borrowed",
   "english": [
     {
       "id": "bwwk4dut",
-      "word": "give back",
-      "meaning": "return or pay back what you owe or borrowed",
-      "note": "the thing goes right after it, then [俾 bei2](r1hp4yae) and the person: 還返錢俾你 waan4 faan1 cin2 bei2 nei5 \"pay you back\"",
-      "exampleSentences": [
-        {
-          "id": "c8rmte4w",
-          "corpus": "cantohok",
-          "line": "c8rmte4w"
-        },
-        {
-          "id": "5zepsu1f",
-          "corpus": "cantohok",
-          "line": "okxkhhud"
-        }
-      ]
+      "word": "give back"
     },
     {
       "id": "73wehs1z",
-      "word": "repay",
-      "meaning": "return or pay back what you owe or borrowed",
-      "note": "the thing goes right after it, then [俾 bei2](r1hp4yae) and the person: 還返錢俾你 waan4 faan1 cin2 bei2 nei5 \"pay you back\"",
-      "exampleSentences": [
-        {
-          "id": "b2108uo4",
-          "corpus": "tatoeba",
-          "line": "6487562"
-        },
-        {
-          "id": "3lenor93",
-          "corpus": "cantohok",
-          "line": "3lenor93"
-        }
-      ]
+      "word": "repay"
     }
   ],
   "traditional": "還返",
   "jyutping": "waan4 faan1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the thing goes right after it, then [俾 bei2](r1hp4yae) and the person: 還返錢俾你 waan4 faan1 cin2 bei2 nei5 \"pay you back\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "c8rmte4w",
+      "corpus": "cantohok",
+      "line": "c8rmte4w"
+    },
+    {
+      "id": "5zepsu1f",
+      "corpus": "cantohok",
+      "line": "okxkhhud"
+    },
+    {
+      "id": "b2108uo4",
+      "corpus": "tatoeba",
+      "line": "6487562"
+    },
+    {
+      "id": "3lenor93",
+      "corpus": "cantohok",
+      "line": "3lenor93"
+    }
+  ]
 }

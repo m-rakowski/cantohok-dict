@@ -1,26 +1,26 @@
 {
   "id": "a5jkey72",
   "partOfSpeech": "verb",
+  "meaning": "give an example",
   "english": [
     {
       "id": "7viphjwp",
-      "word": "give an example",
-      "meaning": "give an example",
-      "exampleSentences": [
-        {
-          "id": "227eacnd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31372335"
-        },
-        {
-          "id": "uo6fh8em",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37564417"
-        }
-      ]
+      "word": "give an example"
     }
   ],
   "traditional": "舉例",
   "jyutping": "geoi2 lai6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "227eacnd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31372335"
+    },
+    {
+      "id": "uo6fh8em",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37564417"
+    }
+  ]
 }

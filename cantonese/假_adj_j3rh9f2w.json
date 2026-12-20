@@ -1,67 +1,60 @@
 {
   "id": "j3rh9f2w",
   "partOfSpeech": "adj",
+  "meaning": "not real or not true",
   "english": [
     {
       "id": "0y2fdjwg",
-      "word": "false",
-      "meaning": "not real or not true",
-      "note": "opposite: [真 zan1](38pwoxxb). Eg. 係假嘅 hai6 gaa2 ge3 \"it's fake\". Careful: read [假 gaa3](213u39ll), the same character means a holiday, as in [放假 fong3 gaa3](sbh8ytn2) \"have time off\"",
-      "exampleSentences": [
-        {
-          "id": "fkb57enz",
-          "corpus": "cantohok",
-          "line": "fkb57enz"
-        },
-        {
-          "id": "62b7vv7t",
-          "corpus": "cantohok",
-          "line": "k23k5zou"
-        },
-        {
-          "id": "fow77oln",
-          "corpus": "hambaanglaang",
-          "line": "00211#0032"
-        }
-      ]
+      "word": "false"
     },
     {
       "id": "m7q5v04v",
-      "word": "fake",
-      "meaning": "not real or not true",
-      "note": "opposite: [真 zan1](38pwoxxb). Eg. 係假嘅 hai6 gaa2 ge3 \"it's fake\". Careful: read [假 gaa3](213u39ll), the same character means a holiday, as in [放假 fong3 gaa3](sbh8ytn2) \"have time off\"",
-      "exampleSentences": [
-        {
-          "id": "fqg7kf8q",
-          "corpus": "cantohok",
-          "line": "fqg7kf8q"
-        },
-        {
-          "id": "o603impp",
-          "corpus": "cantohok",
-          "line": "o603impp"
-        },
-        {
-          "id": "22fbmal8",
-          "corpus": "cantohok",
-          "line": "22fbmal8"
-        },
-        {
-          "id": "65x9q1wk",
-          "corpus": "cantohok",
-          "line": "2rhq5a5u"
-        }
-      ]
+      "word": "fake"
     },
     {
       "id": "r0fk3ba8",
-      "word": "imitation",
-      "meaning": "not real or not true",
-      "note": "opposite: [真 zan1](38pwoxxb). Eg. 係假嘅 hai6 gaa2 ge3 \"it's fake\". Careful: read [假 gaa3](213u39ll), the same character means a holiday, as in [放假 fong3 gaa3](sbh8ytn2) \"have time off\"",
-      "exampleSentences": []
+      "word": "imitation"
     }
   ],
   "traditional": "假",
   "jyutping": "gaa2",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [真 zan1](38pwoxxb). Eg. 係假嘅 hai6 gaa2 ge3 \"it's fake\". Careful: read [假 gaa3](213u39ll), the same character means a holiday, as in [放假 fong3 gaa3](sbh8ytn2) \"have time off\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "fkb57enz",
+      "corpus": "cantohok",
+      "line": "fkb57enz"
+    },
+    {
+      "id": "62b7vv7t",
+      "corpus": "cantohok",
+      "line": "k23k5zou"
+    },
+    {
+      "id": "fow77oln",
+      "corpus": "hambaanglaang",
+      "line": "00211#0032"
+    },
+    {
+      "id": "fqg7kf8q",
+      "corpus": "cantohok",
+      "line": "fqg7kf8q"
+    },
+    {
+      "id": "o603impp",
+      "corpus": "cantohok",
+      "line": "o603impp"
+    },
+    {
+      "id": "22fbmal8",
+      "corpus": "cantohok",
+      "line": "22fbmal8"
+    },
+    {
+      "id": "65x9q1wk",
+      "corpus": "cantohok",
+      "line": "2rhq5a5u"
+    }
+  ]
 }

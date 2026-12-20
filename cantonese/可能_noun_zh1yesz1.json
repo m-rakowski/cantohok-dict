@@ -1,70 +1,66 @@
 {
   "id": "zh1yesz1",
   "partOfSpeech": "noun",
+  "meaning": "possibility of something happening or being true",
   "english": [
     {
       "id": "hmep2kaw",
-      "word": "chance",
-      "meaning": "possibility of something happening or being true",
-      "note": "very common in 冇可能 mou5 ho2 nang4 \"no way, impossible\", eg. when you hear news you can't believe. Careful: a chance to do something (an opportunity) is 機會 gei1 wui6",
-      "exampleSentences": [
-        {
-          "id": "r5027rbi",
-          "corpus": "tatoeba",
-          "line": "5355340"
-        },
-        {
-          "id": "6vg8nu0h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999004"
-        },
-        {
-          "id": "0k2cu9mg",
-          "corpus": "cantohok",
-          "line": "0k2cu9mg"
-        },
-        {
-          "id": "6986al0s",
-          "corpus": "tatoeba",
-          "line": "2065161"
-        },
-        {
-          "id": "eym9jxxz",
-          "corpus": "hambaanglaang",
-          "line": "00059#0017"
-        },
-        {
-          "id": "tdbf994k",
-          "corpus": "tatoeba",
-          "line": "7032017"
-        },
-        {
-          "id": "pfl9fxke",
-          "corpus": "hambaanglaang",
-          "line": "00147p#0010"
-        }
-      ]
+      "word": "chance"
     },
     {
       "id": "a548kde4",
-      "word": "possibility",
-      "meaning": "possibility of something happening or being true",
-      "note": "very common in 冇可能 mou5 ho2 nang4 \"no way, impossible\", eg. when you hear news you can't believe. Careful: a chance to do something (an opportunity) is 機會 gei1 wui6",
-      "exampleSentences": [
-        {
-          "id": "v86atlgt",
-          "corpus": "hkcancor",
-          "line": "3c6c180d90a6004b"
-        },
-        {
-          "id": "4t8pfc8d",
-          "corpus": "cantohok",
-          "line": "4t8pfc8d"
-        }
-      ]
+      "word": "possibility"
     }
   ],
   "traditional": "可能",
   "jyutping": "ho2 nang4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "very common in 冇可能 mou5 ho2 nang4 \"no way, impossible\", eg. when you hear news you can't believe. Careful: a chance to do something (an opportunity) is 機會 gei1 wui6",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "r5027rbi",
+      "corpus": "tatoeba",
+      "line": "5355340"
+    },
+    {
+      "id": "6vg8nu0h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999004"
+    },
+    {
+      "id": "0k2cu9mg",
+      "corpus": "cantohok",
+      "line": "0k2cu9mg"
+    },
+    {
+      "id": "6986al0s",
+      "corpus": "tatoeba",
+      "line": "2065161"
+    },
+    {
+      "id": "eym9jxxz",
+      "corpus": "hambaanglaang",
+      "line": "00059#0017"
+    },
+    {
+      "id": "tdbf994k",
+      "corpus": "tatoeba",
+      "line": "7032017"
+    },
+    {
+      "id": "pfl9fxke",
+      "corpus": "hambaanglaang",
+      "line": "00147p#0010"
+    },
+    {
+      "id": "v86atlgt",
+      "corpus": "hkcancor",
+      "line": "3c6c180d90a6004b"
+    },
+    {
+      "id": "4t8pfc8d",
+      "corpus": "cantohok",
+      "line": "4t8pfc8d"
+    }
+  ]
 }

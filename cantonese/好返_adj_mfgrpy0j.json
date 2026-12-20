@@ -1,65 +1,61 @@
 {
   "id": "mfgrpy0j",
   "partOfSpeech": "adj",
+  "meaning": "recovered or getting better, after illness",
   "english": [
     {
       "id": "tqm0pen9",
-      "word": "well",
-      "meaning": "recovered or getting better, after illness",
-      "note": "eg. 我好返啲嘞 ngo5 hou2 faan1 di1 laak3 \"I'm feeling a bit better\". Careful: for \"better\" when comparing things, use [好啲 hou2 di1](jzld1ql0).",
-      "exampleSentences": [
-        {
-          "id": "hlbr8sbc",
-          "corpus": "cantohok",
-          "line": "01wdja8t"
-        },
-        {
-          "id": "7njaypjd",
-          "corpus": "tatoeba",
-          "line": "779846"
-        }
-      ]
+      "word": "well"
     },
     {
       "id": "zm4ombry",
-      "word": "better",
-      "meaning": "recovered or getting better, after illness",
-      "note": "eg. 我好返啲嘞 ngo5 hou2 faan1 di1 laak3 \"I'm feeling a bit better\". Careful: for \"better\" when comparing things, use [好啲 hou2 di1](jzld1ql0).",
-      "exampleSentences": [
-        {
-          "id": "r0k440l6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37604863"
-        },
-        {
-          "id": "mvt6enbp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31913100"
-        },
-        {
-          "id": "1rohvh22",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41042585"
-        },
-        {
-          "id": "o7yodr1w",
-          "corpus": "cantohok",
-          "line": "o7yodr1w"
-        },
-        {
-          "id": "kwkpwjle",
-          "corpus": "tatoeba",
-          "line": "12093400"
-        },
-        {
-          "id": "lpac7qwx",
-          "corpus": "tatoeba",
-          "line": "6103456"
-        }
-      ]
+      "word": "better"
     }
   ],
   "traditional": "好返",
   "jyutping": "hou2 faan1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "eg. 我好返啲嘞 ngo5 hou2 faan1 di1 laak3 \"I'm feeling a bit better\". Careful: for \"better\" when comparing things, use [好啲 hou2 di1](jzld1ql0).",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "hlbr8sbc",
+      "corpus": "cantohok",
+      "line": "01wdja8t"
+    },
+    {
+      "id": "7njaypjd",
+      "corpus": "tatoeba",
+      "line": "779846"
+    },
+    {
+      "id": "r0k440l6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37604863"
+    },
+    {
+      "id": "mvt6enbp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31913100"
+    },
+    {
+      "id": "1rohvh22",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41042585"
+    },
+    {
+      "id": "o7yodr1w",
+      "corpus": "cantohok",
+      "line": "o7yodr1w"
+    },
+    {
+      "id": "kwkpwjle",
+      "corpus": "tatoeba",
+      "line": "12093400"
+    },
+    {
+      "id": "lpac7qwx",
+      "corpus": "tatoeba",
+      "line": "6103456"
+    }
+  ]
 }

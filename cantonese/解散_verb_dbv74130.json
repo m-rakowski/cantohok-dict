@@ -1,31 +1,31 @@
 {
   "id": "dbv74130",
   "partOfSpeech": "verb",
+  "meaning": "disband a group or organization",
   "english": [
     {
       "id": "v11yfkri",
-      "word": "dissolve",
-      "meaning": "disband a group or organization",
-      "exampleSentences": [
-        {
-          "id": "zm03pzj1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39104269"
-        },
-        {
-          "id": "lt3ck0ek",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38937468"
-        },
-        {
-          "id": "k952l5ns",
-          "corpus": "cantohok",
-          "line": "k952l5ns"
-        }
-      ]
+      "word": "dissolve"
     }
   ],
   "traditional": "解散",
   "jyutping": "gaai2 saan3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zm03pzj1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39104269"
+    },
+    {
+      "id": "lt3ck0ek",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38937468"
+    },
+    {
+      "id": "k952l5ns",
+      "corpus": "cantohok",
+      "line": "k952l5ns"
+    }
+  ]
 }

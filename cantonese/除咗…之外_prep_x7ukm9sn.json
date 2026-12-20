@@ -1,70 +1,59 @@
 {
   "id": "x7ukm9sn",
   "partOfSpeech": "prep",
+  "meaning": "except; in addition to",
   "english": [
     {
       "id": "o5zaqp84",
-      "word": "but",
-      "meaning": "except; in addition to",
-      "note": "the thing goes in the middle: 我除咗洋葱之外咩都食 ngo5 ceoi4 zo2 joeng4 cung1 zi1 ngoi6 me1 dou1 sik6 \"I eat anything but onions\". With 仲 zung6 \"also\" in the second half, it means \"besides\" instead of \"except\".",
-      "exampleSentences": [
-        {
-          "id": "msthv9bz",
-          "corpus": "cantohok",
-          "line": "msthv9bz"
-        },
-        {
-          "id": "1v0c90u2",
-          "corpus": "tatoeba",
-          "line": "519835"
-        }
-      ]
+      "word": "but"
     },
     {
       "id": "w2j2wlge",
-      "word": "except",
-      "meaning": "except; in addition to",
-      "note": "the thing goes in the middle: 我除咗洋葱之外咩都食 ngo5 ceoi4 zo2 joeng4 cung1 zi1 ngoi6 me1 dou1 sik6 \"I eat anything but onions\". With 仲 zung6 \"also\" in the second half, it means \"besides\" instead of \"except\".",
-      "exampleSentences": [
-        {
-          "id": "a04xnt7y",
-          "corpus": "tatoeba",
-          "line": "708524"
-        },
-        {
-          "id": "6wcti9qq",
-          "corpus": "cantohok",
-          "line": "6wcti9qq"
-        }
-      ]
+      "word": "except"
     },
     {
       "id": "r6iuy5c4",
-      "word": "besides",
-      "meaning": "except; in addition to",
-      "note": "the thing goes in the middle: 我除咗洋葱之外咩都食 ngo5 ceoi4 zo2 joeng4 cung1 zi1 ngoi6 me1 dou1 sik6 \"I eat anything but onions\". With 仲 zung6 \"also\" in the second half, it means \"besides\" instead of \"except\".",
-      "exampleSentences": [
-        {
-          "id": "j4pdyy13",
-          "corpus": "cantohok",
-          "line": "j4pdyy13"
-        },
-        {
-          "id": "s18uwkwn",
-          "corpus": "cantohok",
-          "line": "qil3iohz"
-        }
-      ]
+      "word": "besides"
     },
     {
       "id": "i3mhs6va",
-      "word": "apart from",
-      "meaning": "except; in addition to",
-      "note": "the thing goes in the middle: 我除咗洋葱之外咩都食 ngo5 ceoi4 zo2 joeng4 cung1 zi1 ngoi6 me1 dou1 sik6 \"I eat anything but onions\". With 仲 zung6 \"also\" in the second half, it means \"besides\" instead of \"except\".",
-      "exampleSentences": []
+      "word": "apart from"
     }
   ],
   "traditional": "除咗…之外",
   "jyutping": "ceoi4 zo2 … zi1 ngoi6",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the thing goes in the middle: 我除咗洋葱之外咩都食 ngo5 ceoi4 zo2 joeng4 cung1 zi1 ngoi6 me1 dou1 sik6 \"I eat anything but onions\". With 仲 zung6 \"also\" in the second half, it means \"besides\" instead of \"except\".",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "msthv9bz",
+      "corpus": "cantohok",
+      "line": "msthv9bz"
+    },
+    {
+      "id": "1v0c90u2",
+      "corpus": "tatoeba",
+      "line": "519835"
+    },
+    {
+      "id": "a04xnt7y",
+      "corpus": "tatoeba",
+      "line": "708524"
+    },
+    {
+      "id": "6wcti9qq",
+      "corpus": "cantohok",
+      "line": "6wcti9qq"
+    },
+    {
+      "id": "j4pdyy13",
+      "corpus": "cantohok",
+      "line": "j4pdyy13"
+    },
+    {
+      "id": "s18uwkwn",
+      "corpus": "cantohok",
+      "line": "qil3iohz"
+    }
+  ]
 }

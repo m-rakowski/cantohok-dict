@@ -1,26 +1,26 @@
 {
   "id": "17a06y7d",
   "partOfSpeech": "adj",
+  "meaning": "happening at the same time",
   "english": [
     {
       "id": "n6pd19ic",
-      "word": "simultaneous",
-      "meaning": "happening at the same time",
-      "exampleSentences": [
-        {
-          "id": "gec95inc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41069980"
-        },
-        {
-          "id": "wtxrd7wt",
-          "corpus": "cantohok",
-          "line": "wtxrd7wt"
-        }
-      ]
+      "word": "simultaneous"
     }
   ],
   "traditional": "同時",
   "jyutping": "tung4 si4",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "gec95inc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41069980"
+    },
+    {
+      "id": "wtxrd7wt",
+      "corpus": "cantohok",
+      "line": "wtxrd7wt"
+    }
+  ]
 }

@@ -1,44 +1,41 @@
 {
   "id": "6uedxppa",
   "partOfSpeech": "noun",
+  "meaning": "section of a poem, text or music",
   "english": [
     {
       "id": "01xy43vz",
-      "word": "stanza",
-      "meaning": "section of a poem, text or music",
-      "note": "goes straight after 呢 or a number to count a section: 呢段音樂 ni1 dyun6 jam1 ngok6 \"this passage of music\"",
-      "exampleSentences": []
+      "word": "stanza"
     },
     {
       "id": "bmzcwj6w",
-      "word": "passage",
-      "meaning": "section of a poem, text or music",
-      "note": "goes straight after 呢 or a number to count a section: 呢段音樂 ni1 dyun6 jam1 ngok6 \"this passage of music\"",
-      "exampleSentences": [
-        {
-          "id": "sd09p5je",
-          "corpus": "tatoeba",
-          "line": "1956457"
-        },
-        {
-          "id": "fddwmj68",
-          "corpus": "cantohok",
-          "line": "fddwmj68"
-        },
-        {
-          "id": "9ze9a3i4",
-          "corpus": "cantohok",
-          "line": "grdtekft"
-        },
-        {
-          "id": "5q3j81br",
-          "corpus": "cantohok",
-          "line": "mz92fnir"
-        }
-      ]
+      "word": "passage"
     }
   ],
   "traditional": "段",
   "jyutping": "dyun6",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes straight after 呢 or a number to count a section: 呢段音樂 ni1 dyun6 jam1 ngok6 \"this passage of music\"",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "sd09p5je",
+      "corpus": "tatoeba",
+      "line": "1956457"
+    },
+    {
+      "id": "fddwmj68",
+      "corpus": "cantohok",
+      "line": "fddwmj68"
+    },
+    {
+      "id": "9ze9a3i4",
+      "corpus": "cantohok",
+      "line": "grdtekft"
+    },
+    {
+      "id": "5q3j81br",
+      "corpus": "cantohok",
+      "line": "mz92fnir"
+    }
+  ]
 }

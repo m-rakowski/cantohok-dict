@@ -1,56 +1,52 @@
 {
   "id": "d8n9v9d5",
   "partOfSpeech": "prep",
+  "meaning": "by way of (a person, channel or method)",
   "english": [
     {
       "id": "lsm9bfl0",
-      "word": "through",
-      "meaning": "by way of (a person, channel or method)",
-      "note": "on the formal side. For the means of getting something done, eg. through a friend, via a website, not for physically moving through a place",
-      "exampleSentences": [
-        {
-          "id": "wbo1o4bn",
-          "corpus": "cantohok",
-          "line": "wbo1o4bn"
-        }
-      ]
+      "word": "through"
     },
     {
       "id": "bxkr3c9w",
-      "word": "via",
-      "meaning": "by way of (a person, channel or method)",
-      "register": "written",
-      "note": "on the formal side. For the means of getting something done, eg. through a friend, via a website, not for physically moving through a place",
-      "exampleSentences": [
-        {
-          "id": "mxz1supt",
-          "corpus": "cantohok",
-          "line": "mxz1supt"
-        },
-        {
-          "id": "jwjhbszr",
-          "corpus": "cantohok",
-          "line": "oth3t46n"
-        },
-        {
-          "id": "t98ml8ja",
-          "corpus": "cantohok",
-          "line": "5voo7l63"
-        },
-        {
-          "id": "1mdm93mn",
-          "corpus": "cantohok",
-          "line": "y67l3q1m"
-        },
-        {
-          "id": "h4o2s5ya",
-          "corpus": "cantohok",
-          "line": "c6zwllop"
-        }
-      ]
+      "word": "via"
     }
   ],
   "traditional": "透過",
   "jyutping": "tau3 gwo3",
-  "cantonesePartOfSpeech": "preposition"
+  "register": "written",
+  "note": "on the formal side. For the means of getting something done, eg. through a friend, via a website, not for physically moving through a place",
+  "cantonesePartOfSpeech": "preposition",
+  "exampleSentences": [
+    {
+      "id": "wbo1o4bn",
+      "corpus": "cantohok",
+      "line": "wbo1o4bn"
+    },
+    {
+      "id": "mxz1supt",
+      "corpus": "cantohok",
+      "line": "mxz1supt"
+    },
+    {
+      "id": "jwjhbszr",
+      "corpus": "cantohok",
+      "line": "oth3t46n"
+    },
+    {
+      "id": "t98ml8ja",
+      "corpus": "cantohok",
+      "line": "5voo7l63"
+    },
+    {
+      "id": "1mdm93mn",
+      "corpus": "cantohok",
+      "line": "y67l3q1m"
+    },
+    {
+      "id": "h4o2s5ya",
+      "corpus": "cantohok",
+      "line": "c6zwllop"
+    }
+  ]
 }

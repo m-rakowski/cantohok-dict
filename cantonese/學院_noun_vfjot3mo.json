@@ -1,45 +1,41 @@
 {
   "id": "vfjot3mo",
   "partOfSpeech": "noun",
+  "meaning": "college or specialised school",
   "english": [
     {
       "id": "klak0r0d",
-      "word": "academy",
-      "meaning": "college or specialised school",
-      "note": "used for places teaching a particular field, eg. 飛行學院 fei1 hang4 hok6 jyun2 \"flight school\"",
-      "exampleSentences": [
-        {
-          "id": "3aiig40m",
-          "corpus": "hkcancor",
-          "line": "9b44189b7ba2d7ab"
-        },
-        {
-          "id": "4m8ls92t",
-          "corpus": "cantohok",
-          "line": "4m8ls92t"
-        },
-        {
-          "id": "n1gu12ba",
-          "corpus": "hambaanglaang",
-          "line": "00284p#0040"
-        }
-      ]
+      "word": "academy"
     },
     {
       "id": "q0s60l2q",
-      "word": "institute",
-      "meaning": "college or specialised school",
-      "note": "used for places teaching a particular field, eg. 飛行學院 fei1 hang4 hok6 jyun2 \"flight school\"",
-      "exampleSentences": [
-        {
-          "id": "aitmlb79",
-          "corpus": "cantohok",
-          "line": "aitmlb79"
-        }
-      ]
+      "word": "institute"
     }
   ],
   "traditional": "學院",
   "jyutping": "hok6 jyun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "used for places teaching a particular field, eg. 飛行學院 fei1 hang4 hok6 jyun2 \"flight school\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "3aiig40m",
+      "corpus": "hkcancor",
+      "line": "9b44189b7ba2d7ab"
+    },
+    {
+      "id": "4m8ls92t",
+      "corpus": "cantohok",
+      "line": "4m8ls92t"
+    },
+    {
+      "id": "n1gu12ba",
+      "corpus": "hambaanglaang",
+      "line": "00284p#0040"
+    },
+    {
+      "id": "aitmlb79",
+      "corpus": "cantohok",
+      "line": "aitmlb79"
+    }
+  ]
 }

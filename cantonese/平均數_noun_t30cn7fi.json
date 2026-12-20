@@ -1,33 +1,30 @@
 {
   "id": "t30cn7fi",
   "partOfSpeech": "noun",
+  "meaning": "mathematical average (the mean)",
   "english": [
     {
       "id": "23myg3pb",
-      "word": "mean",
-      "meaning": "mathematical average (the mean)",
-      "exampleSentences": [
-        {
-          "id": "1ar0phb5",
-          "corpus": "cantohok",
-          "line": "1ar0phb5"
-        }
-      ]
+      "word": "mean"
     },
     {
       "id": "vmvtqcev",
-      "word": "average",
-      "meaning": "mathematical average (the mean)",
-      "exampleSentences": [
-        {
-          "id": "s4tjhk57",
-          "corpus": "cantohok",
-          "line": "s4tjhk57"
-        }
-      ]
+      "word": "average"
     }
   ],
   "traditional": "平均數",
   "jyutping": "ping4 gwan1 sou3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1ar0phb5",
+      "corpus": "cantohok",
+      "line": "1ar0phb5"
+    },
+    {
+      "id": "s4tjhk57",
+      "corpus": "cantohok",
+      "line": "s4tjhk57"
+    }
+  ]
 }

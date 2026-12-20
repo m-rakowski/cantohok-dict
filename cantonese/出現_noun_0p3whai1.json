@@ -1,38 +1,35 @@
 {
   "id": "0p3whai1",
   "partOfSpeech": "noun",
+  "meaning": "coming into view or into being",
   "english": [
     {
       "id": "xydtlyjh",
-      "word": "emergence",
-      "meaning": "coming into view or into being",
-      "exampleSentences": [
-        {
-          "id": "qpvza2l5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39347990"
-        },
-        {
-          "id": "kuetlspa",
-          "corpus": "cantohok",
-          "line": "sdssg1jw"
-        }
-      ]
+      "word": "emergence"
     },
     {
       "id": "gq1njst3",
-      "word": "appearance",
-      "meaning": "coming into view or into being",
-      "exampleSentences": [
-        {
-          "id": "wtqzbyd4",
-          "corpus": "cantohok",
-          "line": "wtqzbyd4"
-        }
-      ]
+      "word": "appearance"
     }
   ],
   "traditional": "出現",
   "jyutping": "ceot1 jin6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "qpvza2l5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39347990"
+    },
+    {
+      "id": "kuetlspa",
+      "corpus": "cantohok",
+      "line": "sdssg1jw"
+    },
+    {
+      "id": "wtqzbyd4",
+      "corpus": "cantohok",
+      "line": "wtqzbyd4"
+    }
+  ]
 }

@@ -1,64 +1,61 @@
 {
   "id": "365blvcn",
   "partOfSpeech": "noun",
+  "meaning": "evening meal",
   "english": [
     {
       "id": "g3dyq77t",
-      "word": "dinner",
-      "meaning": "evening meal",
-      "note": "goes with 食 sik6 and [煮 zyu2](pzmcw4zn): 食晚飯 sik6 maan5 faan6 \"have dinner\", 煮晚飯 zyu2 maan5 faan6 \"cook dinner\". Also called [晚餐 maan5 caan1](p5vkwo1i).",
-      "exampleSentences": [
-        {
-          "id": "g6sb6vf2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39105958"
-        },
-        {
-          "id": "3sqli0ov",
-          "corpus": "tatoeba",
-          "line": "1070710"
-        },
-        {
-          "id": "ncfrz9ll",
-          "corpus": "cantohok",
-          "line": "ncfrz9ll"
-        },
-        {
-          "id": "ayn0fvvk",
-          "corpus": "tatoeba",
-          "line": "1957724"
-        },
-        {
-          "id": "o79vp0pv",
-          "corpus": "tatoeba",
-          "line": "12109771"
-        },
-        {
-          "id": "rgn09srp",
-          "corpus": "tatoeba",
-          "line": "616293"
-        },
-        {
-          "id": "whfezgid",
-          "corpus": "hambaanglaang",
-          "line": "00285p#0032"
-        },
-        {
-          "id": "z44axjl0",
-          "corpus": "tatoeba",
-          "line": "12053203"
-        }
-      ]
+      "word": "dinner"
     },
     {
       "id": "22ot0f9t",
-      "word": "supper",
-      "meaning": "evening meal",
-      "note": "goes with 食 sik6 and [煮 zyu2](pzmcw4zn): 食晚飯 sik6 maan5 faan6 \"have dinner\", 煮晚飯 zyu2 maan5 faan6 \"cook dinner\". Also called [晚餐 maan5 caan1](p5vkwo1i).",
-      "exampleSentences": []
+      "word": "supper"
     }
   ],
   "traditional": "晚飯",
   "jyutping": "maan5 faan6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with 食 sik6 and [煮 zyu2](pzmcw4zn): 食晚飯 sik6 maan5 faan6 \"have dinner\", 煮晚飯 zyu2 maan5 faan6 \"cook dinner\". Also called [晚餐 maan5 caan1](p5vkwo1i).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "g6sb6vf2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39105958"
+    },
+    {
+      "id": "3sqli0ov",
+      "corpus": "tatoeba",
+      "line": "1070710"
+    },
+    {
+      "id": "ncfrz9ll",
+      "corpus": "cantohok",
+      "line": "ncfrz9ll"
+    },
+    {
+      "id": "ayn0fvvk",
+      "corpus": "tatoeba",
+      "line": "1957724"
+    },
+    {
+      "id": "o79vp0pv",
+      "corpus": "tatoeba",
+      "line": "12109771"
+    },
+    {
+      "id": "rgn09srp",
+      "corpus": "tatoeba",
+      "line": "616293"
+    },
+    {
+      "id": "whfezgid",
+      "corpus": "hambaanglaang",
+      "line": "00285p#0032"
+    },
+    {
+      "id": "z44axjl0",
+      "corpus": "tatoeba",
+      "line": "12053203"
+    }
+  ]
 }

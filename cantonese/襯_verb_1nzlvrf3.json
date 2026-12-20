@@ -1,65 +1,61 @@
 {
   "id": "1nzlvrf3",
   "partOfSpeech": "verb",
+  "meaning": "to suit someone's looks; to match in colour or style",
   "english": [
     {
       "id": "ot0ictr2",
-      "word": "suit",
-      "meaning": "to suit someone's looks; to match in colour or style",
-      "note": "for clothes and colours, eg. asking a friend while shopping: 襯唔襯我呀 can3 m4 can3 ngo5 aa3 \"does it suit me?\". What you wear comes first, the person after: 綠色好襯你 luk6 sik1 hou2 can3 nei5 \"green really suits you\"",
-      "exampleSentences": [
-        {
-          "id": "2xcgljg6",
-          "corpus": "tatoeba",
-          "line": "1327461"
-        },
-        {
-          "id": "x19g8ire",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881867"
-        },
-        {
-          "id": "11sbdu1l",
-          "corpus": "cantohok",
-          "line": "11sbdu1l"
-        },
-        {
-          "id": "bo1m4xde",
-          "corpus": "tatoeba",
-          "line": "575537"
-        },
-        {
-          "id": "qjvyjvdc",
-          "corpus": "tatoeba",
-          "line": "12027497"
-        }
-      ]
+      "word": "suit"
     },
     {
       "id": "lldg8x1z",
-      "word": "match",
-      "meaning": "to suit someone's looks; to match in colour or style",
-      "note": "for clothes and colours, eg. asking a friend while shopping: 襯唔襯我呀 can3 m4 can3 ngo5 aa3 \"does it suit me?\". What you wear comes first, the person after: 綠色好襯你 luk6 sik1 hou2 can3 nei5 \"green really suits you\"",
-      "exampleSentences": [
-        {
-          "id": "mwj3fz25",
-          "corpus": "cantohok",
-          "line": "mwj3fz25"
-        },
-        {
-          "id": "5ezrvo2z",
-          "corpus": "tatoeba",
-          "line": "403477"
-        },
-        {
-          "id": "qyp2tef4",
-          "corpus": "tatoeba",
-          "line": "393204"
-        }
-      ]
+      "word": "match"
     }
   ],
   "traditional": "襯",
   "jyutping": "can3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for clothes and colours, eg. asking a friend while shopping: 襯唔襯我呀 can3 m4 can3 ngo5 aa3 \"does it suit me?\". What you wear comes first, the person after: 綠色好襯你 luk6 sik1 hou2 can3 nei5 \"green really suits you\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "2xcgljg6",
+      "corpus": "tatoeba",
+      "line": "1327461"
+    },
+    {
+      "id": "x19g8ire",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881867"
+    },
+    {
+      "id": "11sbdu1l",
+      "corpus": "cantohok",
+      "line": "11sbdu1l"
+    },
+    {
+      "id": "bo1m4xde",
+      "corpus": "tatoeba",
+      "line": "575537"
+    },
+    {
+      "id": "qjvyjvdc",
+      "corpus": "tatoeba",
+      "line": "12027497"
+    },
+    {
+      "id": "mwj3fz25",
+      "corpus": "cantohok",
+      "line": "mwj3fz25"
+    },
+    {
+      "id": "5ezrvo2z",
+      "corpus": "tatoeba",
+      "line": "403477"
+    },
+    {
+      "id": "qyp2tef4",
+      "corpus": "tatoeba",
+      "line": "393204"
+    }
+  ]
 }

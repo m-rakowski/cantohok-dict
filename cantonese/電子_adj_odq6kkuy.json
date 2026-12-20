@@ -1,55 +1,51 @@
 {
   "id": "odq6kkuy",
   "partOfSpeech": "adj",
+  "meaning": "electronic, digital",
   "english": [
     {
       "id": "qooee9cw",
-      "word": "electronic",
-      "meaning": "electronic, digital",
-      "note": "goes before the noun: 電子遊戲 din6 zi2 jau4 hei3 \"video game\", 電子書 din6 zi2 syu1 \"e-book\"",
-      "exampleSentences": [
-        {
-          "id": "ybc11bci",
-          "corpus": "cantohok",
-          "line": "ybc11bci"
-        },
-        {
-          "id": "y2iolk65",
-          "corpus": "cantohok",
-          "line": "mufcjz76"
-        },
-        {
-          "id": "w6keq6xs",
-          "corpus": "hambaanglaang",
-          "line": "00226p#0001"
-        },
-        {
-          "id": "kfg0b2ao",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843925"
-        },
-        {
-          "id": "uhfpsu41",
-          "corpus": "cantohok",
-          "line": "uhfpsu41"
-        }
-      ]
+      "word": "electronic"
     },
     {
       "id": "vkgoscen",
-      "word": "digital",
-      "meaning": "electronic, digital",
-      "note": "goes before the noun: 電子遊戲 din6 zi2 jau4 hei3 \"video game\", 電子書 din6 zi2 syu1 \"e-book\"",
-      "exampleSentences": [
-        {
-          "id": "zio17nso",
-          "corpus": "tatoeba",
-          "line": "5953709"
-        }
-      ]
+      "word": "digital"
     }
   ],
   "traditional": "電子",
   "jyutping": "din6 zi2",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "note": "goes before the noun: 電子遊戲 din6 zi2 jau4 hei3 \"video game\", 電子書 din6 zi2 syu1 \"e-book\"",
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "ybc11bci",
+      "corpus": "cantohok",
+      "line": "ybc11bci"
+    },
+    {
+      "id": "y2iolk65",
+      "corpus": "cantohok",
+      "line": "mufcjz76"
+    },
+    {
+      "id": "w6keq6xs",
+      "corpus": "hambaanglaang",
+      "line": "00226p#0001"
+    },
+    {
+      "id": "kfg0b2ao",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843925"
+    },
+    {
+      "id": "uhfpsu41",
+      "corpus": "cantohok",
+      "line": "uhfpsu41"
+    },
+    {
+      "id": "zio17nso",
+      "corpus": "tatoeba",
+      "line": "5953709"
+    }
+  ]
 }

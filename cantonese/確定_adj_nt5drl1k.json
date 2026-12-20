@@ -1,40 +1,36 @@
 {
   "id": "nt5drl1k",
   "partOfSpeech": "adj",
+  "meaning": "settled, not in doubt",
   "english": [
     {
       "id": "v6j8h6kt",
-      "word": "definite",
-      "meaning": "settled, not in doubt",
-      "note": "opposite: [唔確定 m4 kok3 ding6](bs552r2l) \"uncertain\"",
-      "exampleSentences": [
-        {
-          "id": "f7lmi3t5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34941187"
-        },
-        {
-          "id": "xmcr8xgg",
-          "corpus": "cantohok",
-          "line": "xmcr8xgg"
-        }
-      ]
+      "word": "definite"
     },
     {
       "id": "mp5ebztg",
-      "word": "certain",
-      "meaning": "settled, not in doubt",
-      "note": "opposite: [唔確定 m4 kok3 ding6](bs552r2l) \"uncertain\"",
-      "exampleSentences": [
-        {
-          "id": "vchh8ukl",
-          "corpus": "cantohok",
-          "line": "vchh8ukl"
-        }
-      ]
+      "word": "certain"
     }
   ],
   "traditional": "確定",
   "jyutping": "kok3 ding6",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [唔確定 m4 kok3 ding6](bs552r2l) \"uncertain\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "f7lmi3t5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34941187"
+    },
+    {
+      "id": "xmcr8xgg",
+      "corpus": "cantohok",
+      "line": "xmcr8xgg"
+    },
+    {
+      "id": "vchh8ukl",
+      "corpus": "cantohok",
+      "line": "vchh8ukl"
+    }
+  ]
 }

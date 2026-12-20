@@ -1,27 +1,27 @@
 {
   "id": "vm9saw4s",
   "partOfSpeech": "verb",
+  "meaning": "tell someone to be careful",
   "english": [
     {
       "id": "9n5z7j6c",
-      "word": "warn",
-      "meaning": "tell someone to be careful",
-      "note": "the person being warned goes in the middle, between 叫 giu3 and 小心 siu2 sam1",
-      "exampleSentences": [
-        {
-          "id": "0tbeg7rd",
-          "corpus": "hkcancor",
-          "line": "7bdfaeecce5d8208"
-        },
-        {
-          "id": "ncgid9jl",
-          "corpus": "cantohok",
-          "line": "ncgid9jl"
-        }
-      ]
+      "word": "warn"
     }
   ],
   "traditional": "叫…小心",
   "jyutping": "giu3 … siu2 sam1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the person being warned goes in the middle, between 叫 giu3 and 小心 siu2 sam1",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "0tbeg7rd",
+      "corpus": "hkcancor",
+      "line": "7bdfaeecce5d8208"
+    },
+    {
+      "id": "ncgid9jl",
+      "corpus": "cantohok",
+      "line": "ncgid9jl"
+    }
+  ]
 }

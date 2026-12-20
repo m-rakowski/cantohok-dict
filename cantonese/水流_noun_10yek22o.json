@@ -1,43 +1,40 @@
 {
   "id": "10yek22o",
   "partOfSpeech": "noun",
+  "meaning": "flow or current of water",
   "english": [
     {
       "id": "q2gjhwc9",
-      "word": "stream",
-      "meaning": "flow or current of water",
-      "exampleSentences": [
-        {
-          "id": "l0g3h2ro",
-          "corpus": "cantohok",
-          "line": "l0g3h2ro"
-        },
-        {
-          "id": "772kz096",
-          "corpus": "cantohok",
-          "line": "xtgizgtp"
-        }
-      ]
+      "word": "stream"
     },
     {
       "id": "zbs63b8f",
-      "word": "current",
-      "meaning": "flow or current of water",
-      "exampleSentences": [
-        {
-          "id": "r6069m8c",
-          "corpus": "cantohok",
-          "line": "r6069m8c"
-        },
-        {
-          "id": "htaf5zmn",
-          "corpus": "cantohok",
-          "line": "z75q5ff0"
-        }
-      ]
+      "word": "current"
     }
   ],
   "traditional": "水流",
   "jyutping": "seoi2 lau4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "l0g3h2ro",
+      "corpus": "cantohok",
+      "line": "l0g3h2ro"
+    },
+    {
+      "id": "772kz096",
+      "corpus": "cantohok",
+      "line": "xtgizgtp"
+    },
+    {
+      "id": "r6069m8c",
+      "corpus": "cantohok",
+      "line": "r6069m8c"
+    },
+    {
+      "id": "htaf5zmn",
+      "corpus": "cantohok",
+      "line": "z75q5ff0"
+    }
+  ]
 }

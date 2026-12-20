@@ -1,40 +1,36 @@
 {
   "id": "4z1nv74d",
   "partOfSpeech": "verb",
+  "meaning": "to be caused by, to result from",
   "english": [
     {
       "id": "dn8jveyl",
-      "word": "stem",
-      "meaning": "to be caused by, to result from",
-      "note": "the cause goes in the gap between 由 jau4 and [引起 jan5 hei2](pkffhfg8); the thing that results is named before 由",
-      "exampleSentences": [
-        {
-          "id": "94cl0f31",
-          "corpus": "cantohok",
-          "line": "94cl0f31"
-        },
-        {
-          "id": "zzk4cj5c",
-          "corpus": "cantohok",
-          "line": "htimfpcn"
-        }
-      ]
+      "word": "stem"
     },
     {
       "id": "c2532s7k",
-      "word": "result",
-      "meaning": "to be caused by, to result from",
-      "note": "the cause goes in the gap between 由 jau4 and [引起 jan5 hei2](pkffhfg8); the thing that results is named before 由",
-      "exampleSentences": [
-        {
-          "id": "msgoyj2j",
-          "corpus": "cantohok",
-          "line": "msgoyj2j"
-        }
-      ]
+      "word": "result"
     }
   ],
   "traditional": "由…引起",
   "jyutping": "jau4 … jan5 hei2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the cause goes in the gap between 由 jau4 and [引起 jan5 hei2](pkffhfg8); the thing that results is named before 由",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "94cl0f31",
+      "corpus": "cantohok",
+      "line": "94cl0f31"
+    },
+    {
+      "id": "zzk4cj5c",
+      "corpus": "cantohok",
+      "line": "htimfpcn"
+    },
+    {
+      "id": "msgoyj2j",
+      "corpus": "cantohok",
+      "line": "msgoyj2j"
+    }
+  ]
 }

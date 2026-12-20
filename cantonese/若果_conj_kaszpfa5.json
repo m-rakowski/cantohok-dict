@@ -1,52 +1,52 @@
 {
   "id": "kaszpfa5",
   "partOfSpeech": "conj",
+  "meaning": "if, introducing a condition",
   "english": [
     {
       "id": "72kgxjw3",
-      "word": "if",
-      "meaning": "if, introducing a condition",
-      "note": "same meaning as [如果 jyu4 gwo2](jns0hjya). Goes in the condition part of the sentence, the \"if\" half",
-      "exampleSentences": [
-        {
-          "id": "6m9ut93r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40955357"
-        },
-        {
-          "id": "jt6blqh0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40895796"
-        },
-        {
-          "id": "huxdmfjd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41065927"
-        },
-        {
-          "id": "p3dxqibq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40835013"
-        },
-        {
-          "id": "iinmthdb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40808979"
-        },
-        {
-          "id": "womnvcy7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41011680"
-        },
-        {
-          "id": "7x1mlngp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40836589"
-        }
-      ]
+      "word": "if"
     }
   ],
   "traditional": "若果",
   "jyutping": "joek6 gwo2",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "same meaning as [如果 jyu4 gwo2](jns0hjya). Goes in the condition part of the sentence, the \"if\" half",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "6m9ut93r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40955357"
+    },
+    {
+      "id": "jt6blqh0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40895796"
+    },
+    {
+      "id": "huxdmfjd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41065927"
+    },
+    {
+      "id": "p3dxqibq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40835013"
+    },
+    {
+      "id": "iinmthdb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40808979"
+    },
+    {
+      "id": "womnvcy7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41011680"
+    },
+    {
+      "id": "7x1mlngp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40836589"
+    }
+  ]
 }

@@ -1,27 +1,27 @@
 {
   "id": "61y39uhq",
   "partOfSpeech": "prep",
+  "meaning": "farther than",
   "english": [
     {
       "id": "y5yjd6d1",
-      "word": "beyond",
-      "meaning": "farther than",
-      "note": "about distance, built from [遠 jyun5](0h0vw095) \"far\". Careful: not for \"beyond\" as in \"beyond belief\"",
-      "exampleSentences": [
-        {
-          "id": "bs33t8a9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40508621"
-        },
-        {
-          "id": "3u2mjf18",
-          "corpus": "cantohok",
-          "line": "3u2mjf18"
-        }
-      ]
+      "word": "beyond"
     }
   ],
   "traditional": "遠過",
   "jyutping": "jyun5 gwo3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "about distance, built from [遠 jyun5](0h0vw095) \"far\". Careful: not for \"beyond\" as in \"beyond belief\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "bs33t8a9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40508621"
+    },
+    {
+      "id": "3u2mjf18",
+      "corpus": "cantohok",
+      "line": "3u2mjf18"
+    }
+  ]
 }

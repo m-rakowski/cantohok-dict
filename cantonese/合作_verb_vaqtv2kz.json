@@ -1,60 +1,56 @@
 {
   "id": "vaqtv2kz",
   "partOfSpeech": "verb",
+  "meaning": "to work together",
   "english": [
     {
       "id": "rfrx002e",
-      "word": "cooperate",
-      "meaning": "to work together",
-      "note": "to work with someone, put 同 tung4 and the person before it",
-      "exampleSentences": [
-        {
-          "id": "xjw6ytuf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057703"
-        },
-        {
-          "id": "o01yz72b",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34040750"
-        },
-        {
-          "id": "xemz3o2y",
-          "corpus": "cantohok",
-          "line": "xemz3o2y"
-        },
-        {
-          "id": "i21ywcrk",
-          "corpus": "cantohok",
-          "line": "ts9db3qg"
-        },
-        {
-          "id": "2c8tm8bc",
-          "corpus": "cantohok",
-          "line": "ix67jxwz"
-        },
-        {
-          "id": "eezod1s8",
-          "corpus": "cantohok",
-          "line": "x2xrtonn"
-        }
-      ]
+      "word": "cooperate"
     },
     {
       "id": "wsjoct5f",
-      "word": "collaborate",
-      "meaning": "to work together",
-      "note": "to work with someone, put 同 tung4 and the person before it",
-      "exampleSentences": [
-        {
-          "id": "7ie1cf7d",
-          "corpus": "cantohok",
-          "line": "7ie1cf7d"
-        }
-      ]
+      "word": "collaborate"
     }
   ],
   "traditional": "合作",
   "jyutping": "hap6 zok3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "to work with someone, put 同 tung4 and the person before it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xjw6ytuf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057703"
+    },
+    {
+      "id": "o01yz72b",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34040750"
+    },
+    {
+      "id": "xemz3o2y",
+      "corpus": "cantohok",
+      "line": "xemz3o2y"
+    },
+    {
+      "id": "i21ywcrk",
+      "corpus": "cantohok",
+      "line": "ts9db3qg"
+    },
+    {
+      "id": "2c8tm8bc",
+      "corpus": "cantohok",
+      "line": "ix67jxwz"
+    },
+    {
+      "id": "eezod1s8",
+      "corpus": "cantohok",
+      "line": "x2xrtonn"
+    },
+    {
+      "id": "7ie1cf7d",
+      "corpus": "cantohok",
+      "line": "7ie1cf7d"
+    }
+  ]
 }

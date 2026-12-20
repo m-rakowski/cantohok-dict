@@ -1,57 +1,57 @@
 {
   "id": "katngrt1",
   "partOfSpeech": "det",
+  "meaning": "this, pointing to something near",
   "english": [
     {
       "id": "l52vapsz",
-      "word": "this",
-      "meaning": "this, pointing to something near",
-      "note": "goes before the classifier, then the noun: 呢本書 nei1 bun2 syu1 \"this book\". 呢個幾多錢 nei1 go3 gei2 do1 cin2 \"how much is this?\" Often said ni1. Opposite: 嗰 go2 \"that\".",
-      "exampleSentences": [
-        {
-          "id": "3q1v877j",
-          "corpus": "tatoeba",
-          "line": "388133"
-        },
-        {
-          "id": "uictnl51",
-          "corpus": "tatoeba",
-          "line": "5942692"
-        },
-        {
-          "id": "qddyazbj",
-          "corpus": "tatoeba",
-          "line": "1363609"
-        },
-        {
-          "id": "ipo3qn95",
-          "corpus": "tatoeba",
-          "line": "469122"
-        },
-        {
-          "id": "b1l4swcr",
-          "corpus": "tatoeba",
-          "line": "1870360"
-        },
-        {
-          "id": "zkv6gclj",
-          "corpus": "cantohok",
-          "line": "omonvla0"
-        },
-        {
-          "id": "ggpxo0kz",
-          "corpus": "tatoeba",
-          "line": "5761094"
-        },
-        {
-          "id": "8ervsft7",
-          "corpus": "tatoeba",
-          "line": "5738660"
-        }
-      ]
+      "word": "this"
     }
   ],
   "traditional": "呢",
   "jyutping": "nei1",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "goes before the classifier, then the noun: 呢本書 nei1 bun2 syu1 \"this book\". 呢個幾多錢 nei1 go3 gei2 do1 cin2 \"how much is this?\" Often said ni1. Opposite: 嗰 go2 \"that\".",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "3q1v877j",
+      "corpus": "tatoeba",
+      "line": "388133"
+    },
+    {
+      "id": "uictnl51",
+      "corpus": "tatoeba",
+      "line": "5942692"
+    },
+    {
+      "id": "qddyazbj",
+      "corpus": "tatoeba",
+      "line": "1363609"
+    },
+    {
+      "id": "ipo3qn95",
+      "corpus": "tatoeba",
+      "line": "469122"
+    },
+    {
+      "id": "b1l4swcr",
+      "corpus": "tatoeba",
+      "line": "1870360"
+    },
+    {
+      "id": "zkv6gclj",
+      "corpus": "cantohok",
+      "line": "omonvla0"
+    },
+    {
+      "id": "ggpxo0kz",
+      "corpus": "tatoeba",
+      "line": "5761094"
+    },
+    {
+      "id": "8ervsft7",
+      "corpus": "tatoeba",
+      "line": "5738660"
+    }
+  ]
 }

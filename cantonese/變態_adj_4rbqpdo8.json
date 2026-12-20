@@ -1,42 +1,36 @@
 {
   "id": "4rbqpdo8",
   "partOfSpeech": "adj",
+  "meaning": "creepy, perverted, twisted",
   "english": [
     {
       "id": "nk89oowb",
-      "word": "creepy",
-      "meaning": "creepy, perverted, twisted",
-      "note": "a strong insult when said of a person, suggesting they are a pervert or sick in the head. Do not use it lightly",
-      "exampleSentences": []
+      "word": "creepy"
     },
     {
       "id": "i6qx5g9e",
-      "word": "twisted",
-      "meaning": "creepy, perverted, twisted",
-      "note": "a strong insult when said of a person, suggesting they are a pervert or sick in the head. Do not use it lightly",
-      "exampleSentences": [
-        {
-          "id": "lcb5hwdn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39142391"
-        },
-        {
-          "id": "cnek157x",
-          "corpus": "cantohok",
-          "line": "cnek157x"
-        }
-      ]
+      "word": "twisted"
     },
     {
       "id": "p5cv4q8z",
-      "word": "deviant",
-      "meaning": "creepy, perverted, twisted",
-      "register": "slang",
-      "note": "a strong insult when said of a person, suggesting they are a pervert or sick in the head. Do not use it lightly",
-      "exampleSentences": []
+      "word": "deviant"
     }
   ],
   "traditional": "變態",
   "jyutping": "bin3 taai3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "a strong insult when said of a person, suggesting they are a pervert or sick in the head. Do not use it lightly",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "lcb5hwdn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39142391"
+    },
+    {
+      "id": "cnek157x",
+      "corpus": "cantohok",
+      "line": "cnek157x"
+    }
+  ]
 }

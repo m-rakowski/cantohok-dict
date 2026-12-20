@@ -1,47 +1,40 @@
 {
   "id": "e0lcnzyr",
   "partOfSpeech": "noun",
+  "meaning": "height, altitude (as a measurement)",
   "english": [
     {
       "id": "669qjup7",
-      "word": "altitude",
-      "meaning": "height, altitude (as a measurement)",
-      "note": "for how tall a person is, use [身高 san1 gou1](g6oss01x)",
-      "exampleSentences": [
-        {
-          "id": "o1758xld",
-          "corpus": "cantohok",
-          "line": "o1758xld"
-        }
-      ]
+      "word": "altitude"
     },
     {
       "id": "pcqudcrf",
-      "word": "elevation",
-      "meaning": "height, altitude (as a measurement)",
-      "note": "for how tall a person is, use [身高 san1 gou1](g6oss01x)",
-      "exampleSentences": []
+      "word": "elevation"
     },
     {
       "id": "cxauwpw2",
-      "word": "height",
-      "meaning": "height, altitude (as a measurement)",
-      "note": "for how tall a person is, use [身高 san1 gou1](g6oss01x)",
-      "exampleSentences": [
-        {
-          "id": "5iyxaw5n",
-          "corpus": "cantohok",
-          "line": "5iyxaw5n"
-        },
-        {
-          "id": "za88wdqx",
-          "corpus": "cantohok",
-          "line": "xq6mluz9"
-        }
-      ]
+      "word": "height"
     }
   ],
   "traditional": "高度",
   "jyutping": "gou1 dou6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for how tall a person is, use [身高 san1 gou1](g6oss01x)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o1758xld",
+      "corpus": "cantohok",
+      "line": "o1758xld"
+    },
+    {
+      "id": "5iyxaw5n",
+      "corpus": "cantohok",
+      "line": "5iyxaw5n"
+    },
+    {
+      "id": "za88wdqx",
+      "corpus": "cantohok",
+      "line": "xq6mluz9"
+    }
+  ]
 }

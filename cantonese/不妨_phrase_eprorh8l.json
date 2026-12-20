@@ -1,32 +1,32 @@
 {
   "id": "eprorh8l",
   "partOfSpeech": "phrase",
+  "meaning": "might as well, no harm in doing",
   "english": [
     {
       "id": "4np1iqs3",
-      "word": "might as well",
-      "meaning": "might as well, no harm in doing",
-      "note": "goes before the verb. For suggestions in everyday speech, 不如 bat1 jyu4 is common",
-      "exampleSentences": [
-        {
-          "id": "2osmwfpl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957229"
-        },
-        {
-          "id": "4j19dwbs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37120056"
-        },
-        {
-          "id": "vtp4l1tx",
-          "corpus": "hkcancor",
-          "line": "53b17915a159533e"
-        }
-      ]
+      "word": "might as well"
     }
   ],
   "traditional": "不妨",
   "jyutping": "bat1 fong4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb. For suggestions in everyday speech, 不如 bat1 jyu4 is common",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "2osmwfpl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957229"
+    },
+    {
+      "id": "4j19dwbs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37120056"
+    },
+    {
+      "id": "vtp4l1tx",
+      "corpus": "hkcancor",
+      "line": "53b17915a159533e"
+    }
+  ]
 }

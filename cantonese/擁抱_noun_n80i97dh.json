@@ -1,36 +1,32 @@
 {
   "id": "n80i97dh",
   "partOfSpeech": "noun",
+  "meaning": "an embrace, a hug",
   "english": [
     {
       "id": "1chnjltj",
-      "word": "hug",
-      "meaning": "an embrace, a hug",
-      "register": "written",
-      "note": "formal, mostly written. In speech, usually a verb: [攬 laam2](v5vbih3v) or [抱 pou5](38ozl0ya)",
-      "exampleSentences": [
-        {
-          "id": "hwjcb3fy",
-          "corpus": "cantohok",
-          "line": "hwjcb3fy"
-        }
-      ]
+      "word": "hug"
     },
     {
       "id": "8k0hlvk5",
-      "word": "embrace",
-      "meaning": "an embrace, a hug",
-      "note": "formal, mostly written. In speech, usually a verb: [攬 laam2](v5vbih3v) or [抱 pou5](38ozl0ya)",
-      "exampleSentences": [
-        {
-          "id": "9sg43mas",
-          "corpus": "cantohok",
-          "line": "9sg43mas"
-        }
-      ]
+      "word": "embrace"
     }
   ],
   "traditional": "擁抱",
   "jyutping": "jung2 pou5",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, mostly written. In speech, usually a verb: [攬 laam2](v5vbih3v) or [抱 pou5](38ozl0ya)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "hwjcb3fy",
+      "corpus": "cantohok",
+      "line": "hwjcb3fy"
+    },
+    {
+      "id": "9sg43mas",
+      "corpus": "cantohok",
+      "line": "9sg43mas"
+    }
+  ]
 }

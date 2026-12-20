@@ -1,55 +1,51 @@
 {
   "id": "h0dv37pc",
   "partOfSpeech": "verb",
+  "meaning": "put or bring something down",
   "english": [
     {
       "id": "h1xbp1vu",
-      "word": "lay",
-      "meaning": "put or bring something down",
-      "note": "for something you are holding or raising, eg. a bag, a phone, your hands: 放低手 fong3 dai1 sau2 \"put your hands down\"",
-      "exampleSentences": [
-        {
-          "id": "365smfm0",
-          "corpus": "tatoeba",
-          "line": "595090"
-        },
-        {
-          "id": "olg2qbv6",
-          "corpus": "tatoeba",
-          "line": "1570044"
-        },
-        {
-          "id": "9jmrgbvw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33344846"
-        },
-        {
-          "id": "muo8ijez",
-          "corpus": "cantohok",
-          "line": "muo8ijez"
-        },
-        {
-          "id": "6xbijq0c",
-          "corpus": "cantohok",
-          "line": "qkcj8lr9"
-        }
-      ]
+      "word": "lay"
     },
     {
       "id": "cle13pg2",
-      "word": "lower",
-      "meaning": "put or bring something down",
-      "note": "for something you are holding or raising, eg. a bag, a phone, your hands: 放低手 fong3 dai1 sau2 \"put your hands down\"",
-      "exampleSentences": [
-        {
-          "id": "pp9qlcjq",
-          "corpus": "cantohok",
-          "line": "pp9qlcjq"
-        }
-      ]
+      "word": "lower"
     }
   ],
   "traditional": "放低",
   "jyutping": "fong3 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for something you are holding or raising, eg. a bag, a phone, your hands: 放低手 fong3 dai1 sau2 \"put your hands down\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "365smfm0",
+      "corpus": "tatoeba",
+      "line": "595090"
+    },
+    {
+      "id": "olg2qbv6",
+      "corpus": "tatoeba",
+      "line": "1570044"
+    },
+    {
+      "id": "9jmrgbvw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33344846"
+    },
+    {
+      "id": "muo8ijez",
+      "corpus": "cantohok",
+      "line": "muo8ijez"
+    },
+    {
+      "id": "6xbijq0c",
+      "corpus": "cantohok",
+      "line": "qkcj8lr9"
+    },
+    {
+      "id": "pp9qlcjq",
+      "corpus": "cantohok",
+      "line": "pp9qlcjq"
+    }
+  ]
 }

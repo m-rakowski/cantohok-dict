@@ -1,55 +1,49 @@
 {
   "id": "bq6hgh45",
   "partOfSpeech": "noun",
+  "meaning": "condition or state of a person or thing",
   "english": [
     {
       "id": "et5inqj1",
-      "word": "state",
-      "meaning": "condition or state of a person or thing",
-      "exampleSentences": [
-        {
-          "id": "o252ht24",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529819"
-        },
-        {
-          "id": "7osyib2w",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40910120"
-        },
-        {
-          "id": "1zzfrdln",
-          "corpus": "cantohok",
-          "line": "1zzfrdln"
-        }
-      ]
+      "word": "state"
     },
     {
       "id": "jkdhfpcg",
-      "word": "condition",
-      "meaning": "condition or state of a person or thing",
-      "exampleSentences": [
-        {
-          "id": "n685l8un",
-          "corpus": "cantohok",
-          "line": "n685l8un"
-        }
-      ]
+      "word": "condition"
     },
     {
       "id": "o8q29pcs",
-      "word": "status",
-      "meaning": "condition or state of a person or thing",
-      "exampleSentences": [
-        {
-          "id": "yiaik7is",
-          "corpus": "cantohok",
-          "line": "yiaik7is"
-        }
-      ]
+      "word": "status"
     }
   ],
   "traditional": "狀態",
   "jyutping": "zong6 taai3",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "o252ht24",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529819"
+    },
+    {
+      "id": "7osyib2w",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40910120"
+    },
+    {
+      "id": "1zzfrdln",
+      "corpus": "cantohok",
+      "line": "1zzfrdln"
+    },
+    {
+      "id": "n685l8un",
+      "corpus": "cantohok",
+      "line": "n685l8un"
+    },
+    {
+      "id": "yiaik7is",
+      "corpus": "cantohok",
+      "line": "yiaik7is"
+    }
+  ]
 }

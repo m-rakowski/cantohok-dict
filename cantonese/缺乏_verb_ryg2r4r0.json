@@ -1,53 +1,53 @@
 {
   "id": "ryg2r4r0",
   "partOfSpeech": "verb",
+  "meaning": "to be short of something needed",
   "english": [
     {
       "id": "o2k9414i",
-      "word": "lack",
-      "meaning": "to be short of something needed",
-      "register": "written",
-      "note": "formal, mostly written. In speech, usually [冇 mou5](jircr0ta) \"not have\" or [唔夠 m4 gau3](oh7jls75) \"not enough\"",
-      "exampleSentences": [
-        {
-          "id": "yx64vxi6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155258"
-        },
-        {
-          "id": "os1nveoe",
-          "corpus": "cantohok",
-          "line": "os1nveoe"
-        },
-        {
-          "id": "xhrobxd8",
-          "corpus": "cantohok",
-          "line": "bcfi79ix"
-        },
-        {
-          "id": "fex164ar",
-          "corpus": "cantohok",
-          "line": "o582tg3v"
-        },
-        {
-          "id": "xv8upmn3",
-          "corpus": "cantohok",
-          "line": "f3v6d1zk"
-        },
-        {
-          "id": "eh3ce306",
-          "corpus": "cantohok",
-          "line": "ng49wkpx"
-        },
-        {
-          "id": "od76f7km",
-          "corpus": "cantohok",
-          "line": "73f0iz4d"
-        }
-      ]
+      "word": "lack"
     }
   ],
   "traditional": "缺乏",
   "jyutping": "kyut3 fat6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "formal, mostly written. In speech, usually [冇 mou5](jircr0ta) \"not have\" or [唔夠 m4 gau3](oh7jls75) \"not enough\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "yx64vxi6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155258"
+    },
+    {
+      "id": "os1nveoe",
+      "corpus": "cantohok",
+      "line": "os1nveoe"
+    },
+    {
+      "id": "xhrobxd8",
+      "corpus": "cantohok",
+      "line": "bcfi79ix"
+    },
+    {
+      "id": "fex164ar",
+      "corpus": "cantohok",
+      "line": "o582tg3v"
+    },
+    {
+      "id": "xv8upmn3",
+      "corpus": "cantohok",
+      "line": "f3v6d1zk"
+    },
+    {
+      "id": "eh3ce306",
+      "corpus": "cantohok",
+      "line": "ng49wkpx"
+    },
+    {
+      "id": "od76f7km",
+      "corpus": "cantohok",
+      "line": "73f0iz4d"
+    }
+  ]
 }

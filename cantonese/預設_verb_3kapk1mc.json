@@ -1,31 +1,31 @@
 {
   "id": "3kapk1mc",
   "partOfSpeech": "verb",
+  "meaning": "presuppose, assume in advance",
   "english": [
     {
       "id": "ggu1w4ot",
-      "word": "presuppose",
-      "meaning": "presuppose, assume in advance",
-      "exampleSentences": [
-        {
-          "id": "gvbcm4ze",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947567"
-        },
-        {
-          "id": "loz21ywk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40923650"
-        },
-        {
-          "id": "2szf702w",
-          "corpus": "cantohok",
-          "line": "2szf702w"
-        }
-      ]
+      "word": "presuppose"
     }
   ],
   "traditional": "預設",
   "jyutping": "jyu6 cit3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "gvbcm4ze",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947567"
+    },
+    {
+      "id": "loz21ywk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40923650"
+    },
+    {
+      "id": "2szf702w",
+      "corpus": "cantohok",
+      "line": "2szf702w"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "vajkyepj",
   "partOfSpeech": "noun",
+  "meaning": "question in a test or exercise",
   "english": [
     {
       "id": "j3gu0cwy",
-      "word": "problem",
-      "meaning": "question in a test or exercise",
-      "note": "counted with [條 tiu4](a04ruioe): 嗰條題目 go2 tiu4 tai4 muk6 \"that question\". Careful: a problem in real life, like trouble at work, is 問題 man6 tai4",
-      "exampleSentences": [
-        {
-          "id": "er6nos7s",
-          "corpus": "cantohok",
-          "line": "er6nos7s"
-        },
-        {
-          "id": "eg5v9l50",
-          "corpus": "cantohok",
-          "line": "gp303a9q"
-        }
-      ]
+      "word": "problem"
     },
     {
       "id": "duflfcws",
-      "word": "test question",
-      "meaning": "question in a test or exercise",
-      "note": "counted with [條 tiu4](a04ruioe): 嗰條題目 go2 tiu4 tai4 muk6 \"that question\". Careful: a problem in real life, like trouble at work, is 問題 man6 tai4",
-      "exampleSentences": [
-        {
-          "id": "6rwnij5b",
-          "corpus": "cantohok",
-          "line": "6rwnij5b"
-        },
-        {
-          "id": "hi5u0l5z",
-          "corpus": "cantohok",
-          "line": "h03piuvw"
-        },
-        {
-          "id": "4f547g1b",
-          "corpus": "tatoeba",
-          "line": "459768"
-        },
-        {
-          "id": "htcflks3",
-          "corpus": "cantohok",
-          "line": "8die454t"
-        }
-      ]
+      "word": "test question"
     }
   ],
   "traditional": "題目",
   "jyutping": "tai4 muk6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [條 tiu4](a04ruioe): 嗰條題目 go2 tiu4 tai4 muk6 \"that question\". Careful: a problem in real life, like trouble at work, is 問題 man6 tai4",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "er6nos7s",
+      "corpus": "cantohok",
+      "line": "er6nos7s"
+    },
+    {
+      "id": "eg5v9l50",
+      "corpus": "cantohok",
+      "line": "gp303a9q"
+    },
+    {
+      "id": "6rwnij5b",
+      "corpus": "cantohok",
+      "line": "6rwnij5b"
+    },
+    {
+      "id": "hi5u0l5z",
+      "corpus": "cantohok",
+      "line": "h03piuvw"
+    },
+    {
+      "id": "4f547g1b",
+      "corpus": "tatoeba",
+      "line": "459768"
+    },
+    {
+      "id": "htcflks3",
+      "corpus": "cantohok",
+      "line": "8die454t"
+    }
+  ]
 }

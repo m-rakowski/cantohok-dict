@@ -1,26 +1,26 @@
 {
   "id": "84d3t482",
   "partOfSpeech": "pron",
+  "meaning": "one … the other",
   "english": [
     {
       "id": "xesp3ike",
-      "word": "one",
-      "meaning": "one … the other",
-      "exampleSentences": [
-        {
-          "id": "okhksepj",
-          "corpus": "cantohok",
-          "line": "okhksepj"
-        },
-        {
-          "id": "huk3ifcl",
-          "corpus": "cantohok",
-          "line": "diux1m7y"
-        }
-      ]
+      "word": "one"
     }
   ],
   "traditional": "一個…另一個",
   "jyutping": "jat1 go3 … ling6 jat1 go3",
-  "cantonesePartOfSpeech": "fixed expression"
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "okhksepj",
+      "corpus": "cantohok",
+      "line": "okhksepj"
+    },
+    {
+      "id": "huk3ifcl",
+      "corpus": "cantohok",
+      "line": "diux1m7y"
+    }
+  ]
 }

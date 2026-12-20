@@ -1,27 +1,27 @@
 {
   "id": "v2bblede",
   "partOfSpeech": "prep",
+  "meaning": "apart from, in addition to",
   "english": [
     {
       "id": "u3w3hddv",
-      "word": "besides",
-      "meaning": "apart from, in addition to",
-      "note": "goes after the thing, not before it as in English. Usually paired with 除咗 in front: 除咗…之外 ceoi4 zo2 … zi1 ngoi6",
-      "exampleSentences": [
-        {
-          "id": "i4byv5gb",
-          "corpus": "hkcancor",
-          "line": "827471c280b83e32"
-        },
-        {
-          "id": "bltbubul",
-          "corpus": "hkcancor",
-          "line": "395d7109eb13ec76"
-        }
-      ]
+      "word": "besides"
     }
   ],
   "traditional": "之外",
   "jyutping": "zi1 ngoi6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the thing, not before it as in English. Usually paired with 除咗 in front: 除咗…之外 ceoi4 zo2 … zi1 ngoi6",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "i4byv5gb",
+      "corpus": "hkcancor",
+      "line": "827471c280b83e32"
+    },
+    {
+      "id": "bltbubul",
+      "corpus": "hkcancor",
+      "line": "395d7109eb13ec76"
+    }
+  ]
 }

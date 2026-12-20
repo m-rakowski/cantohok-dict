@@ -1,27 +1,27 @@
 {
   "id": "sm4apdnz",
   "partOfSpeech": "adv",
+  "meaning": "the least, in the smallest amount",
   "english": [
     {
       "id": "ybm2ffpw",
-      "word": "least",
-      "meaning": "the least, in the smallest amount",
-      "note": "opposite: [最多 zeoi3 do1](mxhm4dwd) \"the most\"",
-      "exampleSentences": [
-        {
-          "id": "k8301za3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057125"
-        },
-        {
-          "id": "qd9yjfo8",
-          "corpus": "cantohok",
-          "line": "qd9yjfo8"
-        }
-      ]
+      "word": "least"
     }
   ],
   "traditional": "最少",
   "jyutping": "zeoi3 siu2",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "opposite: [最多 zeoi3 do1](mxhm4dwd) \"the most\"",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "k8301za3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057125"
+    },
+    {
+      "id": "qd9yjfo8",
+      "corpus": "cantohok",
+      "line": "qd9yjfo8"
+    }
+  ]
 }

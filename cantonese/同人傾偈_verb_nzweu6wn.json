@@ -1,37 +1,37 @@
 {
   "id": "nzweu6wn",
   "partOfSpeech": "verb",
+  "meaning": "to chat with people",
   "english": [
     {
       "id": "6dzcmi22",
-      "word": "interact",
-      "meaning": "to chat with people",
-      "note": "built on 傾偈 king1 gai2 \"to chat\", so it is about talking. For interacting in general see: 互動 wu6 dung6",
-      "exampleSentences": [
-        {
-          "id": "8xjlrsgx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40888792"
-        },
-        {
-          "id": "c91jdjo0",
-          "corpus": "cantohok",
-          "line": "c91jdjo0"
-        },
-        {
-          "id": "dilck8xd",
-          "corpus": "cantohok",
-          "line": "bwp7ri0b"
-        },
-        {
-          "id": "h6g0q1v1",
-          "corpus": "cantohok",
-          "line": "tbbgtitp"
-        }
-      ]
+      "word": "interact"
     }
   ],
   "traditional": "同人傾偈",
   "jyutping": "tung4 jan4 king1 gai2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "built on 傾偈 king1 gai2 \"to chat\", so it is about talking. For interacting in general see: 互動 wu6 dung6",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "8xjlrsgx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40888792"
+    },
+    {
+      "id": "c91jdjo0",
+      "corpus": "cantohok",
+      "line": "c91jdjo0"
+    },
+    {
+      "id": "dilck8xd",
+      "corpus": "cantohok",
+      "line": "bwp7ri0b"
+    },
+    {
+      "id": "h6g0q1v1",
+      "corpus": "cantohok",
+      "line": "tbbgtitp"
+    }
+  ]
 }

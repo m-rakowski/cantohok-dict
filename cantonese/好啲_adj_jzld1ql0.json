@@ -1,60 +1,56 @@
 {
   "id": "jzld1ql0",
   "partOfSpeech": "adj",
+  "meaning": "better, the preferable one",
   "english": [
     {
       "id": "yh1hsifk",
-      "word": "better",
-      "meaning": "better, the preferable one",
-      "note": "comes after what you are judging: 呢個好啲 ni1 go3 hou2 di1 \"this one is better\". To say \"better than\" something, use 好過 hou2 gwo3",
-      "exampleSentences": [
-        {
-          "id": "8ru1p2sl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39189819"
-        },
-        {
-          "id": "cudreocw",
-          "corpus": "tatoeba",
-          "line": "5774675"
-        },
-        {
-          "id": "i0mh8pco",
-          "corpus": "tatoeba",
-          "line": "1079301"
-        },
-        {
-          "id": "7pa7buc9",
-          "corpus": "cantohok",
-          "line": "7pa7buc9"
-        }
-      ]
+      "word": "better"
     },
     {
       "id": "ll67x2dy",
-      "word": "preferable",
-      "meaning": "better, the preferable one",
-      "note": "comes after what you are judging: 呢個好啲 ni1 go3 hou2 di1 \"this one is better\". To say \"better than\" something, use 好過 hou2 gwo3",
-      "exampleSentences": [
-        {
-          "id": "vtpebqb0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40947847"
-        },
-        {
-          "id": "6fg0f2gj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39537154"
-        },
-        {
-          "id": "r5ydd9be",
-          "corpus": "cantohok",
-          "line": "r5ydd9be"
-        }
-      ]
+      "word": "preferable"
     }
   ],
   "traditional": "好啲",
   "jyutping": "hou2 di1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "comes after what you are judging: 呢個好啲 ni1 go3 hou2 di1 \"this one is better\". To say \"better than\" something, use 好過 hou2 gwo3",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "8ru1p2sl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39189819"
+    },
+    {
+      "id": "cudreocw",
+      "corpus": "tatoeba",
+      "line": "5774675"
+    },
+    {
+      "id": "i0mh8pco",
+      "corpus": "tatoeba",
+      "line": "1079301"
+    },
+    {
+      "id": "7pa7buc9",
+      "corpus": "cantohok",
+      "line": "7pa7buc9"
+    },
+    {
+      "id": "vtpebqb0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40947847"
+    },
+    {
+      "id": "6fg0f2gj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39537154"
+    },
+    {
+      "id": "r5ydd9be",
+      "corpus": "cantohok",
+      "line": "r5ydd9be"
+    }
+  ]
 }

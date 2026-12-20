@@ -1,45 +1,41 @@
 {
   "id": "onbwvlj7",
   "partOfSpeech": "adj",
+  "meaning": "completely baffled, with no idea what is going on",
   "english": [
     {
       "id": "wgskjioc",
-      "word": "puzzled",
-      "meaning": "completely baffled, with no idea what is going on",
-      "note": "the picture is a head full of fog. For simply not understanding, [唔明 m4 ming4](yb2hzfzi) is plainer",
-      "exampleSentences": [
-        {
-          "id": "cmfqztiz",
-          "corpus": "cantohok",
-          "line": "cmfqztiz"
-        },
-        {
-          "id": "qsae3itc",
-          "corpus": "cantohok",
-          "line": "5pxfp2gc"
-        },
-        {
-          "id": "slcnubdn",
-          "corpus": "cantohok",
-          "line": "6vbp8cm7"
-        }
-      ]
+      "word": "puzzled"
     },
     {
       "id": "3xjhl16z",
-      "word": "confused",
-      "meaning": "completely baffled, with no idea what is going on",
-      "note": "the picture is a head full of fog. For simply not understanding, [唔明 m4 ming4](yb2hzfzi) is plainer",
-      "exampleSentences": [
-        {
-          "id": "3i2a48fa",
-          "corpus": "cantohok",
-          "line": "3i2a48fa"
-        }
-      ]
+      "word": "confused"
     }
   ],
   "traditional": "一頭霧水",
   "jyutping": "jat1 tau4 mou6 seoi2",
-  "cantonesePartOfSpeech": "idiom"
+  "note": "the picture is a head full of fog. For simply not understanding, [唔明 m4 ming4](yb2hzfzi) is plainer",
+  "cantonesePartOfSpeech": "idiom",
+  "exampleSentences": [
+    {
+      "id": "cmfqztiz",
+      "corpus": "cantohok",
+      "line": "cmfqztiz"
+    },
+    {
+      "id": "qsae3itc",
+      "corpus": "cantohok",
+      "line": "5pxfp2gc"
+    },
+    {
+      "id": "slcnubdn",
+      "corpus": "cantohok",
+      "line": "6vbp8cm7"
+    },
+    {
+      "id": "3i2a48fa",
+      "corpus": "cantohok",
+      "line": "3i2a48fa"
+    }
+  ]
 }

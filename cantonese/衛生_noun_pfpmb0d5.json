@@ -1,39 +1,36 @@
 {
   "id": "pfpmb0d5",
   "partOfSpeech": "noun",
+  "meaning": "cleanliness that protects health",
   "english": [
     {
       "id": "7psr7bmy",
-      "word": "hygiene",
-      "meaning": "cleanliness that protects health",
-      "note": "also works as an adjective, \"hygienic\": 唔衛生 m4 wai6 sang1 \"unhygienic\". 注重衛生 zyu3 zung6 wai6 sang1 \"care about hygiene\"",
-      "exampleSentences": [
-        {
-          "id": "5kufet1t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803311"
-        },
-        {
-          "id": "3773vcix",
-          "corpus": "cantohok",
-          "line": "3773vcix"
-        },
-        {
-          "id": "8xoylg4n",
-          "corpus": "hambaanglaang",
-          "line": "00287p#0026"
-        }
-      ]
+      "word": "hygiene"
     },
     {
       "id": "0zuqze99",
-      "word": "sanitation",
-      "meaning": "cleanliness that protects health",
-      "note": "also works as an adjective, \"hygienic\": 唔衛生 m4 wai6 sang1 \"unhygienic\". 注重衛生 zyu3 zung6 wai6 sang1 \"care about hygiene\"",
-      "exampleSentences": []
+      "word": "sanitation"
     }
   ],
   "traditional": "衛生",
   "jyutping": "wai6 sang1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "also works as an adjective, \"hygienic\": 唔衛生 m4 wai6 sang1 \"unhygienic\". 注重衛生 zyu3 zung6 wai6 sang1 \"care about hygiene\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5kufet1t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803311"
+    },
+    {
+      "id": "3773vcix",
+      "corpus": "cantohok",
+      "line": "3773vcix"
+    },
+    {
+      "id": "8xoylg4n",
+      "corpus": "hambaanglaang",
+      "line": "00287p#0026"
+    }
+  ]
 }

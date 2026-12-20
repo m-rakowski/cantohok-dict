@@ -1,75 +1,69 @@
 {
   "id": "i9js38ww",
   "partOfSpeech": "noun",
+  "meaning": "capacity or skill to do something",
   "english": [
     {
       "id": "jt6qt8qk",
-      "word": "ability",
-      "meaning": "capacity or skill to do something",
-      "exampleSentences": [
-        {
-          "id": "zda54ogj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31947639"
-        },
-        {
-          "id": "ge9qo55n",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38958894"
-        },
-        {
-          "id": "fvjf2cva",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32440906"
-        },
-        {
-          "id": "o789wgu4",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40890596"
-        },
-        {
-          "id": "z3tlq7pl",
-          "corpus": "cantohok",
-          "line": "z3tlq7pl"
-        },
-        {
-          "id": "zr1s9oi6",
-          "corpus": "cantohok",
-          "line": "1rfugl64"
-        },
-        {
-          "id": "8o9zn7kt",
-          "corpus": "cantohok",
-          "line": "s7tgq0qv"
-        }
-      ]
+      "word": "ability"
     },
     {
       "id": "p3gy78rs",
-      "word": "capability",
-      "meaning": "capacity or skill to do something",
-      "exampleSentences": [
-        {
-          "id": "is9j3pn9",
-          "corpus": "cantohok",
-          "line": "is9j3pn9"
-        }
-      ]
+      "word": "capability"
     },
     {
       "id": "twhz1amh",
-      "word": "competence",
-      "meaning": "capacity or skill to do something",
-      "exampleSentences": [
-        {
-          "id": "gnspvqen",
-          "corpus": "cantohok",
-          "line": "gnspvqen"
-        }
-      ]
+      "word": "competence"
     }
   ],
   "traditional": "能力",
   "jyutping": "nang4 lik6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "zda54ogj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31947639"
+    },
+    {
+      "id": "ge9qo55n",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38958894"
+    },
+    {
+      "id": "fvjf2cva",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32440906"
+    },
+    {
+      "id": "o789wgu4",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40890596"
+    },
+    {
+      "id": "z3tlq7pl",
+      "corpus": "cantohok",
+      "line": "z3tlq7pl"
+    },
+    {
+      "id": "zr1s9oi6",
+      "corpus": "cantohok",
+      "line": "1rfugl64"
+    },
+    {
+      "id": "8o9zn7kt",
+      "corpus": "cantohok",
+      "line": "s7tgq0qv"
+    },
+    {
+      "id": "is9j3pn9",
+      "corpus": "cantohok",
+      "line": "is9j3pn9"
+    },
+    {
+      "id": "gnspvqen",
+      "corpus": "cantohok",
+      "line": "gnspvqen"
+    }
+  ]
 }

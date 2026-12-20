@@ -1,32 +1,32 @@
 {
   "id": "y0rltygk",
   "partOfSpeech": "verb",
+  "meaning": "to come or happen earlier than",
   "english": [
     {
       "id": "rt9cigqy",
-      "word": "precede",
-      "meaning": "to come or happen earlier than",
-      "note": "the earlier thing goes before 早過, the later thing right after it",
-      "exampleSentences": [
-        {
-          "id": "01fgln0h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957470"
-        },
-        {
-          "id": "bwsyut9h",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40821749"
-        },
-        {
-          "id": "zwy1ra4w",
-          "corpus": "cantohok",
-          "line": "zwy1ra4w"
-        }
-      ]
+      "word": "precede"
     }
   ],
   "traditional": "早過",
   "jyutping": "zou2 gwo3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the earlier thing goes before 早過, the later thing right after it",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "01fgln0h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957470"
+    },
+    {
+      "id": "bwsyut9h",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40821749"
+    },
+    {
+      "id": "zwy1ra4w",
+      "corpus": "cantohok",
+      "line": "zwy1ra4w"
+    }
+  ]
 }

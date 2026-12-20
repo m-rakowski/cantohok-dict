@@ -1,44 +1,41 @@
 {
   "id": "hw2mzf8d",
   "partOfSpeech": "adj",
+  "meaning": "harshly demanding, severe",
   "english": [
     {
       "id": "1e2htse7",
-      "word": "stringent",
-      "meaning": "harshly demanding, severe",
-      "note": "for rules, terms or treatment that go too far. Plain \"strict\" is [嚴格 jim4 gaak3](9ppbr5eb)",
-      "exampleSentences": [
-        {
-          "id": "cw2nyhwc",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40765938"
-        },
-        {
-          "id": "xoo9yvcn",
-          "corpus": "cantohok",
-          "line": "xoo9yvcn"
-        },
-        {
-          "id": "tnq87i4o",
-          "corpus": "cantohok",
-          "line": "tnq87i4o"
-        },
-        {
-          "id": "dtb60bw9",
-          "corpus": "cantohok",
-          "line": "1fzm3rkg"
-        }
-      ]
+      "word": "stringent"
     },
     {
       "id": "9jfaisw2",
-      "word": "harsh",
-      "meaning": "harshly demanding, severe",
-      "note": "for rules, terms or treatment that go too far. Plain \"strict\" is [嚴格 jim4 gaak3](9ppbr5eb)",
-      "exampleSentences": []
+      "word": "harsh"
     }
   ],
   "traditional": "苛刻",
   "jyutping": "ho1 hak1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for rules, terms or treatment that go too far. Plain \"strict\" is [嚴格 jim4 gaak3](9ppbr5eb)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "cw2nyhwc",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40765938"
+    },
+    {
+      "id": "xoo9yvcn",
+      "corpus": "cantohok",
+      "line": "xoo9yvcn"
+    },
+    {
+      "id": "tnq87i4o",
+      "corpus": "cantohok",
+      "line": "tnq87i4o"
+    },
+    {
+      "id": "dtb60bw9",
+      "corpus": "cantohok",
+      "line": "1fzm3rkg"
+    }
+  ]
 }

@@ -1,32 +1,30 @@
 {
   "id": "yafhlbqr",
   "partOfSpeech": "verb",
+  "meaning": "to charge a fee",
   "english": [
     {
       "id": "06pd6wyz",
-      "word": "bill",
-      "meaning": "to charge a fee",
-      "exampleSentences": []
+      "word": "bill"
     },
     {
       "id": "o1uj7zjr",
-      "word": "charge",
-      "meaning": "to charge a fee",
-      "exampleSentences": [
-        {
-          "id": "1eq9sn0x",
-          "corpus": "cantohok",
-          "line": "1eq9sn0x"
-        },
-        {
-          "id": "fsmgc5ad",
-          "corpus": "cantohok",
-          "line": "dj5u4tz6"
-        }
-      ]
+      "word": "charge"
     }
   ],
   "traditional": "收費",
   "jyutping": "sau1 fai3",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1eq9sn0x",
+      "corpus": "cantohok",
+      "line": "1eq9sn0x"
+    },
+    {
+      "id": "fsmgc5ad",
+      "corpus": "cantohok",
+      "line": "dj5u4tz6"
+    }
+  ]
 }

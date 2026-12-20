@@ -1,40 +1,36 @@
 {
   "id": "vfexcmcr",
   "partOfSpeech": "adj",
+  "meaning": "nonsensical, making no sense",
   "english": [
     {
       "id": "nfrbjxuf",
-      "word": "absurd",
-      "meaning": "nonsensical, making no sense",
-      "note": "slang. Also the name for the silly, random humour of Stephen Chow's comedy films",
-      "exampleSentences": [
-        {
-          "id": "bkc0637l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624142"
-        },
-        {
-          "id": "zze7xuvg",
-          "corpus": "cantohok",
-          "line": "zze7xuvg"
-        }
-      ]
+      "word": "absurd"
     },
     {
       "id": "dhll9sog",
-      "word": "nonsensical",
-      "meaning": "nonsensical, making no sense",
-      "note": "slang. Also the name for the silly, random humour of Stephen Chow's comedy films",
-      "exampleSentences": [
-        {
-          "id": "mo7uzuwd",
-          "corpus": "cantohok",
-          "line": "mo7uzuwd"
-        }
-      ]
+      "word": "nonsensical"
     }
   ],
   "traditional": "無厘頭",
   "jyutping": "mou4 lei4 tau4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "slang. Also the name for the silly, random humour of Stephen Chow's comedy films",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "bkc0637l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624142"
+    },
+    {
+      "id": "zze7xuvg",
+      "corpus": "cantohok",
+      "line": "zze7xuvg"
+    },
+    {
+      "id": "mo7uzuwd",
+      "corpus": "cantohok",
+      "line": "mo7uzuwd"
+    }
+  ]
 }

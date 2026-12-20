@@ -1,39 +1,36 @@
 {
   "id": "em18j91i",
   "partOfSpeech": "verb",
+  "meaning": "to make goods, as in a factory",
   "english": [
     {
       "id": "iykv74vc",
-      "word": "produce",
-      "meaning": "to make goods, as in a factory",
-      "note": "the country goes before it for \"made in\": 中國製造 zung1 gwok3 zai3 zou6 \"made in China\"",
-      "exampleSentences": [
-        {
-          "id": "lhmfisc8",
-          "corpus": "cantohok",
-          "line": "lhmfisc8"
-        },
-        {
-          "id": "ytznallh",
-          "corpus": "tatoeba",
-          "line": "5734119"
-        },
-        {
-          "id": "jf3a6ctu",
-          "corpus": "cantohok",
-          "line": "x39rvj8k"
-        }
-      ]
+      "word": "produce"
     },
     {
       "id": "rr5vrzj7",
-      "word": "manufacture",
-      "meaning": "to make goods, as in a factory",
-      "note": "the country goes before it for \"made in\": 中國製造 zung1 gwok3 zai3 zou6 \"made in China\"",
-      "exampleSentences": []
+      "word": "manufacture"
     }
   ],
   "traditional": "製造",
   "jyutping": "zai3 zou6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the country goes before it for \"made in\": 中國製造 zung1 gwok3 zai3 zou6 \"made in China\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "lhmfisc8",
+      "corpus": "cantohok",
+      "line": "lhmfisc8"
+    },
+    {
+      "id": "ytznallh",
+      "corpus": "tatoeba",
+      "line": "5734119"
+    },
+    {
+      "id": "jf3a6ctu",
+      "corpus": "cantohok",
+      "line": "x39rvj8k"
+    }
+  ]
 }

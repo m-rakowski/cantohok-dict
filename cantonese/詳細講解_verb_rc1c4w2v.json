@@ -1,27 +1,27 @@
 {
   "id": "rc1c4w2v",
   "partOfSpeech": "verb",
+  "meaning": "to explain in detail",
   "english": [
     {
       "id": "fsgahzsd",
-      "word": "elaborate",
-      "meaning": "to explain in detail",
-      "note": "in speech, to ask for or give more detail, there is also [講多啲 gong2 do1 di1](7d1lznxh) \"say more\"",
-      "exampleSentences": [
-        {
-          "id": "934342lt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40843897"
-        },
-        {
-          "id": "l6moz0pv",
-          "corpus": "cantohok",
-          "line": "l6moz0pv"
-        }
-      ]
+      "word": "elaborate"
     }
   ],
   "traditional": "詳細講解",
   "jyutping": "coeng4 sai3 gong2 gaai2",
-  "cantonesePartOfSpeech": "verb"
+  "note": "in speech, to ask for or give more detail, there is also [講多啲 gong2 do1 di1](7d1lznxh) \"say more\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "934342lt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40843897"
+    },
+    {
+      "id": "l6moz0pv",
+      "corpus": "cantohok",
+      "line": "l6moz0pv"
+    }
+  ]
 }

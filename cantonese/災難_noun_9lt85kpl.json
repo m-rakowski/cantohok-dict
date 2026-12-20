@@ -1,54 +1,49 @@
 {
   "id": "9lt85kpl",
   "partOfSpeech": "noun",
+  "meaning": "event causing great harm or loss",
   "english": [
     {
       "id": "z5ksmb53",
-      "word": "disaster",
-      "meaning": "event causing great harm or loss",
-      "exampleSentences": [
-        {
-          "id": "d0lcd2ro",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197809"
-        },
-        {
-          "id": "lrs8tac8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39266434"
-        },
-        {
-          "id": "z8gph7jo",
-          "corpus": "cantohok",
-          "line": "z8gph7jo"
-        },
-        {
-          "id": "dpw4gw0c",
-          "corpus": "cantohok",
-          "line": "02chbuig"
-        }
-      ]
+      "word": "disaster"
     },
     {
       "id": "a8wx5kvk",
-      "word": "catastrophe",
-      "meaning": "event causing great harm or loss",
-      "exampleSentences": [
-        {
-          "id": "vu5x1fut",
-          "corpus": "cantohok",
-          "line": "vu5x1fut"
-        }
-      ]
+      "word": "catastrophe"
     },
     {
       "id": "mzrmos44",
-      "word": "calamity",
-      "meaning": "event causing great harm or loss",
-      "exampleSentences": []
+      "word": "calamity"
     }
   ],
   "traditional": "災難",
   "jyutping": "zoi1 naan6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "d0lcd2ro",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197809"
+    },
+    {
+      "id": "lrs8tac8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39266434"
+    },
+    {
+      "id": "z8gph7jo",
+      "corpus": "cantohok",
+      "line": "z8gph7jo"
+    },
+    {
+      "id": "dpw4gw0c",
+      "corpus": "cantohok",
+      "line": "02chbuig"
+    },
+    {
+      "id": "vu5x1fut",
+      "corpus": "cantohok",
+      "line": "vu5x1fut"
+    }
+  ]
 }

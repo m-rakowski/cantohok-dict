@@ -1,27 +1,27 @@
 {
   "id": "ze7b33bf",
   "partOfSpeech": "prep",
+  "meaning": "under, below something",
   "english": [
     {
       "id": "37ums9k7",
-      "word": "underneath",
-      "meaning": "under, below something",
-      "note": "goes after the thing, unlike English \"underneath\". For \"under something\", see the pattern [喺…底下 hai2 … dai2 haa6](wpomerq1)",
-      "exampleSentences": [
-        {
-          "id": "66b1wobs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32342386"
-        },
-        {
-          "id": "7v73ytlq",
-          "corpus": "hkcancor",
-          "line": "8719454e224520e5"
-        }
-      ]
+      "word": "underneath"
     }
   ],
   "traditional": "底下",
   "jyutping": "dai2 haa6",
-  "cantonesePartOfSpeech": "direction word"
+  "note": "goes after the thing, unlike English \"underneath\". For \"under something\", see the pattern [喺…底下 hai2 … dai2 haa6](wpomerq1)",
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "66b1wobs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32342386"
+    },
+    {
+      "id": "7v73ytlq",
+      "corpus": "hkcancor",
+      "line": "8719454e224520e5"
+    }
+  ]
 }

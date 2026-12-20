@@ -1,57 +1,57 @@
 {
   "id": "mzt3lu6t",
   "partOfSpeech": "verb",
+  "meaning": "to murder, to kill a person",
   "english": [
     {
       "id": "sqje125y",
-      "word": "murder",
-      "meaning": "to murder, to kill a person",
-      "note": "人 jan4 \"person\" is already the object, so the victim does not go after it. To say who was killed, use [殺死 saat3 sei2](pg1t0buo)",
-      "exampleSentences": [
-        {
-          "id": "d6n9z9l9",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858145"
-        },
-        {
-          "id": "2wxvd6jp",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957747"
-        },
-        {
-          "id": "ytk0xzq1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31212144"
-        },
-        {
-          "id": "top43yp0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41043095"
-        },
-        {
-          "id": "w854m1op",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37623227"
-        },
-        {
-          "id": "5u1debhz",
-          "corpus": "cantohok",
-          "line": "5u1debhz"
-        },
-        {
-          "id": "gw4xxacn",
-          "corpus": "cantohok",
-          "line": "dezr43s5"
-        },
-        {
-          "id": "idjl2gpm",
-          "corpus": "cantohok",
-          "line": "pvgj42g3"
-        }
-      ]
+      "word": "murder"
     }
   ],
   "traditional": "殺人",
   "jyutping": "saat3 jan4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "人 jan4 \"person\" is already the object, so the victim does not go after it. To say who was killed, use [殺死 saat3 sei2](pg1t0buo)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "d6n9z9l9",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858145"
+    },
+    {
+      "id": "2wxvd6jp",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957747"
+    },
+    {
+      "id": "ytk0xzq1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31212144"
+    },
+    {
+      "id": "top43yp0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41043095"
+    },
+    {
+      "id": "w854m1op",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37623227"
+    },
+    {
+      "id": "5u1debhz",
+      "corpus": "cantohok",
+      "line": "5u1debhz"
+    },
+    {
+      "id": "gw4xxacn",
+      "corpus": "cantohok",
+      "line": "dezr43s5"
+    },
+    {
+      "id": "idjl2gpm",
+      "corpus": "cantohok",
+      "line": "pvgj42g3"
+    }
+  ]
 }

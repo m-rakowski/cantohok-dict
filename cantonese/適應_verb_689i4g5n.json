@@ -1,60 +1,56 @@
 {
   "id": "689i4g5n",
   "partOfSpeech": "verb",
+  "meaning": "get used to new conditions",
   "english": [
     {
       "id": "iw0hdqzy",
-      "word": "adjust",
-      "meaning": "get used to new conditions",
-      "note": "what you get used to goes right after it, no \"to\": 適應新環境 sik1 jing3 san1 waan4 ging2 \"get used to new surroundings\"",
-      "exampleSentences": [
-        {
-          "id": "flhuawru",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41009485"
-        },
-        {
-          "id": "dh7k2lop",
-          "corpus": "cantohok",
-          "line": "dh7k2lop"
-        },
-        {
-          "id": "os8wzu6y",
-          "corpus": "cantohok",
-          "line": "8r0qlel8"
-        }
-      ]
+      "word": "adjust"
     },
     {
       "id": "uzz09z4d",
-      "word": "adapt",
-      "meaning": "get used to new conditions",
-      "note": "what you get used to goes right after it, no \"to\": 適應新環境 sik1 jing3 san1 waan4 ging2 \"get used to new surroundings\"",
-      "exampleSentences": [
-        {
-          "id": "7ylm9vxh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32524872"
-        },
-        {
-          "id": "lb3g6ulu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34960518"
-        },
-        {
-          "id": "vgvd5spf",
-          "corpus": "tatoeba",
-          "line": "1891379"
-        },
-        {
-          "id": "fm3jwqwm",
-          "corpus": "tatoeba",
-          "line": "523646"
-        }
-      ]
+      "word": "adapt"
     }
   ],
   "traditional": "適應",
   "jyutping": "sik1 jing3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "what you get used to goes right after it, no \"to\": 適應新環境 sik1 jing3 san1 waan4 ging2 \"get used to new surroundings\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "flhuawru",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41009485"
+    },
+    {
+      "id": "dh7k2lop",
+      "corpus": "cantohok",
+      "line": "dh7k2lop"
+    },
+    {
+      "id": "os8wzu6y",
+      "corpus": "cantohok",
+      "line": "8r0qlel8"
+    },
+    {
+      "id": "7ylm9vxh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32524872"
+    },
+    {
+      "id": "lb3g6ulu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34960518"
+    },
+    {
+      "id": "vgvd5spf",
+      "corpus": "tatoeba",
+      "line": "1891379"
+    },
+    {
+      "id": "fm3jwqwm",
+      "corpus": "tatoeba",
+      "line": "523646"
+    }
+  ]
 }

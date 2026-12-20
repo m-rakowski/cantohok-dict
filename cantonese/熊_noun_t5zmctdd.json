@@ -1,48 +1,48 @@
 {
   "id": "t5zmctdd",
   "partOfSpeech": "noun",
+  "meaning": "animal",
   "english": [
     {
       "id": "hhzuj3wh",
-      "word": "bear",
-      "meaning": "animal",
-      "note": "This is the all-purpose noun for the animal itself.",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "qcrc113s",
-          "corpus": "cantohok",
-          "line": "qcrc113s"
-        },
-        {
-          "id": "fna47nrx",
-          "corpus": "hambaanglaang",
-          "line": "00105p#0000"
-        },
-        {
-          "id": "svtq8h47",
-          "corpus": "hambaanglaang",
-          "line": "00105p#0027"
-        },
-        {
-          "id": "0opzwc8n",
-          "corpus": "tatoeba",
-          "line": "12065356"
-        },
-        {
-          "id": "zhryj18e",
-          "corpus": "hambaanglaang",
-          "line": "00105p#0023"
-        },
-        {
-          "id": "ub10776r",
-          "corpus": "hambaanglaang",
-          "line": "00220#0009"
-        }
-      ]
+      "word": "bear"
     }
   ],
   "traditional": "熊",
   "jyutping": "hung4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "This is the all-purpose noun for the animal itself.",
+  "cantonesePartOfSpeech": "noun",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "qcrc113s",
+      "corpus": "cantohok",
+      "line": "qcrc113s"
+    },
+    {
+      "id": "fna47nrx",
+      "corpus": "hambaanglaang",
+      "line": "00105p#0000"
+    },
+    {
+      "id": "svtq8h47",
+      "corpus": "hambaanglaang",
+      "line": "00105p#0027"
+    },
+    {
+      "id": "0opzwc8n",
+      "corpus": "tatoeba",
+      "line": "12065356"
+    },
+    {
+      "id": "zhryj18e",
+      "corpus": "hambaanglaang",
+      "line": "00105p#0023"
+    },
+    {
+      "id": "ub10776r",
+      "corpus": "hambaanglaang",
+      "line": "00220#0009"
+    }
+  ]
 }

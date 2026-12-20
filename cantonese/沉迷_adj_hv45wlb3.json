@@ -1,41 +1,37 @@
 {
   "id": "hv45wlb3",
   "partOfSpeech": "adj",
+  "meaning": "hooked on or absorbed in something, to an unhealthy degree",
   "english": [
     {
       "id": "hraxut0g",
-      "word": "obsessive",
-      "meaning": "hooked on or absorbed in something, to an unhealthy degree",
-      "note": "for activities such as games or gambling. For \"addicted\" there is also 上癮 soeng5 jan5",
-      "exampleSentences": [
-        {
-          "id": "m86affln",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40920942"
-        },
-        {
-          "id": "a50v4tdo",
-          "corpus": "cantohok",
-          "line": "a50v4tdo"
-        }
-      ]
+      "word": "obsessive"
     },
     {
       "id": "jxu9dn2d",
-      "word": "addicted",
-      "meaning": "hooked on or absorbed in something, to an unhealthy degree",
-      "note": "for activities such as games or gambling. For \"addicted\" there is also 上癮 soeng5 jan5",
-      "exampleSentences": [
-        {
-          "id": "9mmvvw19",
-          "corpus": "cantohok",
-          "line": "9mmvvw19"
-        }
-      ]
+      "word": "addicted"
     }
   ],
   "traditional": "沉迷",
   "jyutping": "cam4 mai4",
+  "note": "for activities such as games or gambling. For \"addicted\" there is also 上癮 soeng5 jan5",
   "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "m86affln",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40920942"
+    },
+    {
+      "id": "a50v4tdo",
+      "corpus": "cantohok",
+      "line": "a50v4tdo"
+    },
+    {
+      "id": "9mmvvw19",
+      "corpus": "cantohok",
+      "line": "9mmvvw19"
+    }
+  ],
   "variants": ["沈迷"]
 }

@@ -1,55 +1,51 @@
 {
   "id": "2gec1mw2",
   "partOfSpeech": "noun",
+  "meaning": "letter of an alphabet, such as A or B",
   "english": [
     {
       "id": "q0su1wj1",
-      "word": "letter",
-      "meaning": "letter of an alphabet, such as A or B",
-      "note": "for a letter you send, see 信 seon3",
-      "exampleSentences": [
-        {
-          "id": "5vo3ixwh",
-          "corpus": "cantohok",
-          "line": "5vo3ixwh"
-        },
-        {
-          "id": "q6913xip",
-          "corpus": "cantohok",
-          "line": "nlyokoxj"
-        },
-        {
-          "id": "b46fhuq3",
-          "corpus": "cantohok",
-          "line": "fuypdef3"
-        }
-      ]
+      "word": "letter"
     },
     {
       "id": "3rp133v2",
-      "word": "alphabet",
-      "meaning": "letter of an alphabet, such as A or B",
-      "note": "for a letter you send, see 信 seon3",
-      "exampleSentences": [
-        {
-          "id": "mwi04aim",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32353042"
-        },
-        {
-          "id": "sboika7r",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263510"
-        },
-        {
-          "id": "vxo0wdik",
-          "corpus": "cantohok",
-          "line": "vxo0wdik"
-        }
-      ]
+      "word": "alphabet"
     }
   ],
   "traditional": "字母",
   "jyutping": "zi6 mou5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "for a letter you send, see 信 seon3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "5vo3ixwh",
+      "corpus": "cantohok",
+      "line": "5vo3ixwh"
+    },
+    {
+      "id": "q6913xip",
+      "corpus": "cantohok",
+      "line": "nlyokoxj"
+    },
+    {
+      "id": "b46fhuq3",
+      "corpus": "cantohok",
+      "line": "fuypdef3"
+    },
+    {
+      "id": "mwi04aim",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32353042"
+    },
+    {
+      "id": "sboika7r",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263510"
+    },
+    {
+      "id": "vxo0wdik",
+      "corpus": "cantohok",
+      "line": "vxo0wdik"
+    }
+  ]
 }

@@ -1,47 +1,40 @@
 {
   "id": "nm1j9qls",
   "partOfSpeech": "noun",
+  "meaning": "person who assists in a job or task",
   "english": [
     {
       "id": "m5qfn3yd",
-      "word": "helper",
-      "meaning": "person who assists in a job or task",
-      "note": "Careful: a domestic helper who works in the home is usually called [工人姐姐 gung1 jan4 ze4 ze1](11osqgi6)",
-      "exampleSentences": [
-        {
-          "id": "mr2kywhu",
-          "corpus": "cantohok",
-          "line": "mr2kywhu"
-        }
-      ]
+      "word": "helper"
     },
     {
       "id": "3j94efuk",
-      "word": "assistant",
-      "meaning": "person who assists in a job or task",
-      "note": "Careful: a domestic helper who works in the home is usually called [工人姐姐 gung1 jan4 ze4 ze1](11osqgi6)",
-      "exampleSentences": [
-        {
-          "id": "ybq30vkf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32967652"
-        },
-        {
-          "id": "0ffhsmwh",
-          "corpus": "cantohok",
-          "line": "0ffhsmwh"
-        }
-      ]
+      "word": "assistant"
     },
     {
       "id": "u9p4wu83",
-      "word": "aide",
-      "meaning": "person who assists in a job or task",
-      "note": "Careful: a domestic helper who works in the home is usually called [工人姐姐 gung1 jan4 ze4 ze1](11osqgi6)",
-      "exampleSentences": []
+      "word": "aide"
     }
   ],
   "traditional": "助手",
   "jyutping": "zo6 sau2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "Careful: a domestic helper who works in the home is usually called [工人姐姐 gung1 jan4 ze4 ze1](11osqgi6)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "mr2kywhu",
+      "corpus": "cantohok",
+      "line": "mr2kywhu"
+    },
+    {
+      "id": "ybq30vkf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32967652"
+    },
+    {
+      "id": "0ffhsmwh",
+      "corpus": "cantohok",
+      "line": "0ffhsmwh"
+    }
+  ]
 }

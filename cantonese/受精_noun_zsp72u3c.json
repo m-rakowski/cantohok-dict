@@ -1,26 +1,26 @@
 {
   "id": "zsp72u3c",
   "partOfSpeech": "noun",
+  "meaning": "joining of sperm and egg",
   "english": [
     {
       "id": "bg19dh2f",
-      "word": "fertilization",
-      "meaning": "joining of sperm and egg",
-      "exampleSentences": [
-        {
-          "id": "pw32cszx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_35518872"
-        },
-        {
-          "id": "istbliyl",
-          "corpus": "cantohok",
-          "line": "istbliyl"
-        }
-      ]
+      "word": "fertilization"
     }
   ],
   "traditional": "受精",
   "jyutping": "sau6 zing1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "pw32cszx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_35518872"
+    },
+    {
+      "id": "istbliyl",
+      "corpus": "cantohok",
+      "line": "istbliyl"
+    }
+  ]
 }

@@ -1,41 +1,37 @@
 {
   "id": "ujnv3fdd",
   "partOfSpeech": "adj",
+  "meaning": "cocky and arrogant; sarcastic",
   "english": [
     {
       "id": "t28ydqaa",
-      "word": "sarcastic",
-      "meaning": "cocky and arrogant; sarcastic",
-      "note": "slang, for a rude attitude or way of talking",
-      "exampleSentences": [
-        {
-          "id": "z06m1qoe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916525"
-        },
-        {
-          "id": "px44crc5",
-          "corpus": "cantohok",
-          "line": "px44crc5"
-        }
-      ]
+      "word": "sarcastic"
     },
     {
       "id": "20g6x0po",
-      "word": "arrogant",
-      "meaning": "cocky and arrogant; sarcastic",
-      "register": "slang",
-      "note": "slang, for a rude attitude or way of talking",
-      "exampleSentences": [
-        {
-          "id": "jexwl8yq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31852557"
-        }
-      ]
+      "word": "arrogant"
     }
   ],
   "traditional": "串",
   "jyutping": "cyun3",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, for a rude attitude or way of talking",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "z06m1qoe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916525"
+    },
+    {
+      "id": "px44crc5",
+      "corpus": "cantohok",
+      "line": "px44crc5"
+    },
+    {
+      "id": "jexwl8yq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31852557"
+    }
+  ]
 }

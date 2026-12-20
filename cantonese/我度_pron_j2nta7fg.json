@@ -1,47 +1,47 @@
 {
   "id": "j2nta7fg",
   "partOfSpeech": "pron",
+  "meaning": "my place, where I am",
   "english": [
     {
       "id": "u37es9rg",
-      "word": "my place",
-      "meaning": "my place, where I am",
-      "note": "turns \"me\" into a place, eg. after 喺 hai2 \"at\" or 嚟 lai4 \"come\": 喺我度 hai2 ngo5 dou6 \"with me, at my place\". For \"my home\", 屋企 uk1 kei2 is clearer.",
-      "exampleSentences": [
-        {
-          "id": "vfrmbqka",
-          "corpus": "tatoeba",
-          "line": "4544317"
-        },
-        {
-          "id": "x123srg1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38878020"
-        },
-        {
-          "id": "g5ftzss5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39333027"
-        },
-        {
-          "id": "awpylak3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34941242"
-        },
-        {
-          "id": "amr9nn25",
-          "corpus": "cantohok",
-          "line": "amr9nn25"
-        },
-        {
-          "id": "b1ls1gyi",
-          "corpus": "cantohok",
-          "line": "bsbfn4rp"
-        }
-      ]
+      "word": "my place"
     }
   ],
   "traditional": "我度",
   "jyutping": "ngo5 dou6",
-  "cantonesePartOfSpeech": "place word"
+  "note": "turns \"me\" into a place, eg. after 喺 hai2 \"at\" or 嚟 lai4 \"come\": 喺我度 hai2 ngo5 dou6 \"with me, at my place\". For \"my home\", 屋企 uk1 kei2 is clearer.",
+  "cantonesePartOfSpeech": "place word",
+  "exampleSentences": [
+    {
+      "id": "vfrmbqka",
+      "corpus": "tatoeba",
+      "line": "4544317"
+    },
+    {
+      "id": "x123srg1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38878020"
+    },
+    {
+      "id": "g5ftzss5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39333027"
+    },
+    {
+      "id": "awpylak3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34941242"
+    },
+    {
+      "id": "amr9nn25",
+      "corpus": "cantohok",
+      "line": "amr9nn25"
+    },
+    {
+      "id": "b1ls1gyi",
+      "corpus": "cantohok",
+      "line": "bsbfn4rp"
+    }
+  ]
 }

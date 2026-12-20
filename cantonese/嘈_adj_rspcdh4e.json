@@ -1,74 +1,71 @@
 {
   "id": "rspcdh4e",
   "partOfSpeech": "adj",
+  "meaning": "noisy, disturbingly loud",
   "english": [
     {
       "id": "elierca8",
-      "word": "noisy",
-      "meaning": "noisy, disturbingly loud",
-      "note": "for noise that bothers you, eg. at home: 好嘈 hou2 cou4 \"so noisy\". 唔好嘈啦 m4 hou2 cou4 laa1 means \"be quiet!\" or \"shut up!\". For a loud voice or sound, see also [大聲 daai6 seng1](bpzgkuzy)",
-      "exampleSentences": [
-        {
-          "id": "abdhxa97",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39106113"
-        },
-        {
-          "id": "2jif2ohg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40885928"
-        },
-        {
-          "id": "xmk6iol6",
-          "corpus": "cantohok",
-          "line": "xmk6iol6"
-        },
-        {
-          "id": "zkkmxbjw",
-          "corpus": "hambaanglaang",
-          "line": "00033#0007"
-        },
-        {
-          "id": "13j12eed",
-          "corpus": "hambaanglaang",
-          "line": "00104p#0005"
-        },
-        {
-          "id": "m1fs1vua",
-          "corpus": "tatoeba",
-          "line": "633888"
-        },
-        {
-          "id": "rfp9ahmw",
-          "corpus": "cantohok",
-          "line": "h9ju1by0"
-        },
-        {
-          "id": "8b0ltbwe",
-          "corpus": "cantohok",
-          "line": "4noj684s"
-        },
-        {
-          "id": "962ax9wq",
-          "corpus": "wiktionary",
-          "line": "1702e5ec8c69"
-        },
-        {
-          "id": "e538vjbi",
-          "corpus": "wiktionary",
-          "line": "f3cf229ac829"
-        }
-      ]
+      "word": "noisy"
     },
     {
       "id": "1x4cpp5i",
-      "word": "loud",
-      "meaning": "noisy, disturbingly loud",
-      "note": "for noise that bothers you, eg. at home: 好嘈 hou2 cou4 \"so noisy\". 唔好嘈啦 m4 hou2 cou4 laa1 means \"be quiet!\" or \"shut up!\". For a loud voice or sound, see also [大聲 daai6 seng1](bpzgkuzy)",
-      "exampleSentences": []
+      "word": "loud"
     }
   ],
   "traditional": "嘈",
   "jyutping": "cou4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "for noise that bothers you, eg. at home: 好嘈 hou2 cou4 \"so noisy\". 唔好嘈啦 m4 hou2 cou4 laa1 means \"be quiet!\" or \"shut up!\". For a loud voice or sound, see also [大聲 daai6 seng1](bpzgkuzy)",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "abdhxa97",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39106113"
+    },
+    {
+      "id": "2jif2ohg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40885928"
+    },
+    {
+      "id": "xmk6iol6",
+      "corpus": "cantohok",
+      "line": "xmk6iol6"
+    },
+    {
+      "id": "zkkmxbjw",
+      "corpus": "hambaanglaang",
+      "line": "00033#0007"
+    },
+    {
+      "id": "13j12eed",
+      "corpus": "hambaanglaang",
+      "line": "00104p#0005"
+    },
+    {
+      "id": "m1fs1vua",
+      "corpus": "tatoeba",
+      "line": "633888"
+    },
+    {
+      "id": "rfp9ahmw",
+      "corpus": "cantohok",
+      "line": "h9ju1by0"
+    },
+    {
+      "id": "8b0ltbwe",
+      "corpus": "cantohok",
+      "line": "4noj684s"
+    },
+    {
+      "id": "962ax9wq",
+      "corpus": "wiktionary",
+      "line": "1702e5ec8c69"
+    },
+    {
+      "id": "e538vjbi",
+      "corpus": "wiktionary",
+      "line": "f3cf229ac829"
+    }
+  ]
 }

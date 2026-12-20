@@ -1,45 +1,41 @@
 {
   "id": "swkpm97v",
   "partOfSpeech": "noun",
+  "meaning": "distinguishing feature or trait",
   "english": [
     {
       "id": "s3pmokhg",
-      "word": "trait",
-      "meaning": "distinguishing feature or trait",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "1r2l1a98",
-          "corpus": "cantohok",
-          "line": "1r2l1a98"
-        }
-      ]
+      "word": "trait"
     },
     {
       "id": "f54ujbcl",
-      "word": "characteristic",
-      "meaning": "distinguishing feature or trait",
-      "note": "counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "33w7ljym",
-          "corpus": "cantohok",
-          "line": "33w7ljym"
-        },
-        {
-          "id": "w3kiv63u",
-          "corpus": "cantohok",
-          "line": "8yad42m0"
-        },
-        {
-          "id": "1clgswtr",
-          "corpus": "tatoeba",
-          "line": "5946696"
-        }
-      ]
+      "word": "characteristic"
     }
   ],
   "traditional": "特徵",
   "jyutping": "dak6 zing1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "1r2l1a98",
+      "corpus": "cantohok",
+      "line": "1r2l1a98"
+    },
+    {
+      "id": "33w7ljym",
+      "corpus": "cantohok",
+      "line": "33w7ljym"
+    },
+    {
+      "id": "w3kiv63u",
+      "corpus": "cantohok",
+      "line": "8yad42m0"
+    },
+    {
+      "id": "1clgswtr",
+      "corpus": "tatoeba",
+      "line": "5946696"
+    }
+  ]
 }

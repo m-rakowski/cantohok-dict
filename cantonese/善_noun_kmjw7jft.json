@@ -1,33 +1,33 @@
 {
   "id": "kmjw7jft",
   "partOfSpeech": "noun",
+  "meaning": "moral goodness, the opposite of evil",
   "english": [
     {
       "id": "0oj3vtj3",
-      "word": "good",
-      "meaning": "moral goodness, the opposite of evil",
-      "register": "written",
-      "note": "written and formal. For everyday \"good\", say 好 hou2",
-      "exampleSentences": [
-        {
-          "id": "v7y88ej8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957624"
-        },
-        {
-          "id": "jsis5nlo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40957203"
-        },
-        {
-          "id": "perkyfsr",
-          "corpus": "cantohok",
-          "line": "perkyfsr"
-        }
-      ]
+      "word": "good"
     }
   ],
   "traditional": "善",
   "jyutping": "sin6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal. For everyday \"good\", say 好 hou2",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "v7y88ej8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957624"
+    },
+    {
+      "id": "jsis5nlo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40957203"
+    },
+    {
+      "id": "perkyfsr",
+      "corpus": "cantohok",
+      "line": "perkyfsr"
+    }
+  ]
 }

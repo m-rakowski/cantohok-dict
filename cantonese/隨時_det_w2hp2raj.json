@@ -1,27 +1,27 @@
 {
   "id": "w2hp2raj",
   "partOfSpeech": "det",
+  "meaning": "at any time, possibly very soon",
   "english": [
     {
       "id": "w60qujyg",
-      "word": "at any moment",
-      "meaning": "at any time, possibly very soon",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "226l0dzw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40886036"
-        },
-        {
-          "id": "o03rbz9i",
-          "corpus": "cantohok",
-          "line": "o03rbz9i"
-        }
-      ]
+      "word": "at any moment"
     }
   ],
   "traditional": "隨時",
   "jyutping": "ceoi4 si4",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "226l0dzw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40886036"
+    },
+    {
+      "id": "o03rbz9i",
+      "corpus": "cantohok",
+      "line": "o03rbz9i"
+    }
+  ]
 }

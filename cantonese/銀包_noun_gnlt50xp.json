@@ -1,75 +1,71 @@
 {
   "id": "gnlt50xp",
   "partOfSpeech": "noun",
+  "meaning": "small money holder carried on you",
   "english": [
     {
       "id": "ol3w7cng",
-      "word": "wallet",
-      "meaning": "small money holder carried on you",
-      "note": "counted with [個 go3](me4zcwcy). Eg. 我唔記得帶銀包 ngo5 m4 gei3 dak1 daai3 ngan4 baau1 \"I forgot my wallet\". Also called [錢包 cin2 baau1](nu48p5ia)",
-      "exampleSentences": [
-        {
-          "id": "cc6spdks",
-          "corpus": "tatoeba",
-          "line": "6082290"
-        },
-        {
-          "id": "35bb44k4",
-          "corpus": "tatoeba",
-          "line": "4676020"
-        },
-        {
-          "id": "gy32f4sl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39154820"
-        },
-        {
-          "id": "q9eqgth7",
-          "corpus": "hambaanglaang",
-          "line": "00045#0021"
-        },
-        {
-          "id": "p6emu87o",
-          "corpus": "cantohok",
-          "line": "p6emu87o"
-        },
-        {
-          "id": "2esrdkzf",
-          "corpus": "cantohok",
-          "line": "ybc11bci"
-        },
-        {
-          "id": "wovwukwo",
-          "corpus": "cantohok",
-          "line": "nrvomv65"
-        },
-        {
-          "id": "xb1qoqt9",
-          "corpus": "cantohok",
-          "line": "8z4va6yf"
-        }
-      ]
+      "word": "wallet"
     },
     {
       "id": "olp3mrej",
-      "word": "purse",
-      "meaning": "small money holder carried on you",
-      "note": "counted with [個 go3](me4zcwcy). Eg. 我唔記得帶銀包 ngo5 m4 gei3 dak1 daai3 ngan4 baau1 \"I forgot my wallet\". Also called [錢包 cin2 baau1](nu48p5ia)",
-      "exampleSentences": [
-        {
-          "id": "hrczz4xi",
-          "corpus": "cantohok",
-          "line": "hrczz4xi"
-        },
-        {
-          "id": "waavj7jr",
-          "corpus": "tatoeba",
-          "line": "616142"
-        }
-      ]
+      "word": "purse"
     }
   ],
   "traditional": "銀包",
   "jyutping": "ngan4 baau1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). Eg. 我唔記得帶銀包 ngo5 m4 gei3 dak1 daai3 ngan4 baau1 \"I forgot my wallet\". Also called [錢包 cin2 baau1](nu48p5ia)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "cc6spdks",
+      "corpus": "tatoeba",
+      "line": "6082290"
+    },
+    {
+      "id": "35bb44k4",
+      "corpus": "tatoeba",
+      "line": "4676020"
+    },
+    {
+      "id": "gy32f4sl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39154820"
+    },
+    {
+      "id": "q9eqgth7",
+      "corpus": "hambaanglaang",
+      "line": "00045#0021"
+    },
+    {
+      "id": "p6emu87o",
+      "corpus": "cantohok",
+      "line": "p6emu87o"
+    },
+    {
+      "id": "2esrdkzf",
+      "corpus": "cantohok",
+      "line": "ybc11bci"
+    },
+    {
+      "id": "wovwukwo",
+      "corpus": "cantohok",
+      "line": "nrvomv65"
+    },
+    {
+      "id": "xb1qoqt9",
+      "corpus": "cantohok",
+      "line": "8z4va6yf"
+    },
+    {
+      "id": "hrczz4xi",
+      "corpus": "cantohok",
+      "line": "hrczz4xi"
+    },
+    {
+      "id": "waavj7jr",
+      "corpus": "tatoeba",
+      "line": "616142"
+    }
+  ]
 }

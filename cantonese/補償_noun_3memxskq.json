@@ -1,31 +1,31 @@
 {
   "id": "3memxskq",
   "partOfSpeech": "noun",
+  "meaning": "something given to make up for a loss",
   "english": [
     {
       "id": "1fsvqu62",
-      "word": "compensation",
-      "meaning": "something given to make up for a loss",
-      "exampleSentences": [
-        {
-          "id": "gcquwdci",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999356"
-        },
-        {
-          "id": "gy0anigf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37624937"
-        },
-        {
-          "id": "ovi40ezd",
-          "corpus": "cantohok",
-          "line": "ovi40ezd"
-        }
-      ]
+      "word": "compensation"
     }
   ],
   "traditional": "補償",
   "jyutping": "bou2 soeng4",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "gcquwdci",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999356"
+    },
+    {
+      "id": "gy0anigf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37624937"
+    },
+    {
+      "id": "ovi40ezd",
+      "corpus": "cantohok",
+      "line": "ovi40ezd"
+    }
+  ]
 }

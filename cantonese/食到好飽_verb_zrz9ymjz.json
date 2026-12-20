@@ -1,27 +1,27 @@
 {
   "id": "zrz9ymjz",
   "partOfSpeech": "verb",
+  "meaning": "to have eaten until very full",
   "english": [
     {
       "id": "nc7vlffm",
-      "word": "be stuffed",
-      "meaning": "to have eaten until very full",
-      "note": "eg. after a big meal or when turning down more food: 我食到好飽 ngo5 sik6 dou3 hou2 baau2 \"I'm stuffed\"",
-      "exampleSentences": [
-        {
-          "id": "98vaye2j",
-          "corpus": "cantohok",
-          "line": "98vaye2j"
-        },
-        {
-          "id": "d927rmvm",
-          "corpus": "tatoeba",
-          "line": "1572637"
-        }
-      ]
+      "word": "be stuffed"
     }
   ],
   "traditional": "食到好飽",
   "jyutping": "sik6 dou3 hou2 baau2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "eg. after a big meal or when turning down more food: 我食到好飽 ngo5 sik6 dou3 hou2 baau2 \"I'm stuffed\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "98vaye2j",
+      "corpus": "cantohok",
+      "line": "98vaye2j"
+    },
+    {
+      "id": "d927rmvm",
+      "corpus": "tatoeba",
+      "line": "1572637"
+    }
+  ]
 }

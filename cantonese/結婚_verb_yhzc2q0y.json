@@ -1,75 +1,72 @@
 {
   "id": "yhzc2q0y",
   "partOfSpeech": "verb",
+  "meaning": "enter marriage",
   "english": [
     {
       "id": "2gjgg9n6",
-      "word": "marry",
-      "meaning": "enter marriage",
-      "note": "This is the all-purpose choice for entering marriage.",
-      "checked": true,
-      "exampleSentences": [
-        {
-          "id": "x9v433ue",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38881654"
-        },
-        {
-          "id": "hlhdnd1z",
-          "corpus": "tatoeba",
-          "line": "5355353"
-        },
-        {
-          "id": "6lwlpgi5",
-          "corpus": "tatoeba",
-          "line": "5774659"
-        },
-        {
-          "id": "o3ulvtsj",
-          "corpus": "tatoeba",
-          "line": "4329760"
-        },
-        {
-          "id": "69xsxag2",
-          "corpus": "cantohok",
-          "line": "69xsxag2"
-        },
-        {
-          "id": "57cagxwx",
-          "corpus": "cantohok",
-          "line": "4ja4xh6b"
-        },
-        {
-          "id": "uif8zqbr",
-          "corpus": "cantohok",
-          "line": "titpq01h"
-        },
-        {
-          "id": "3o2w0ty3",
-          "corpus": "cantohok",
-          "line": "84wid2o8"
-        },
-        {
-          "id": "1pqjope1",
-          "corpus": "tatoeba",
-          "line": "4544239"
-        },
-        {
-          "id": "uesqq1u9",
-          "corpus": "tatoeba",
-          "line": "5729990"
-        }
-      ]
+      "word": "marry"
     },
     {
       "id": "1eku7dnr",
-      "word": "get married",
-      "meaning": "enter marriage",
-      "note": "This is the all-purpose choice for entering marriage.",
-      "exampleSentences": []
+      "word": "get married"
     }
   ],
   "traditional": "結婚",
   "jyutping": "git3 fan1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "This is the all-purpose choice for entering marriage.",
+  "cantonesePartOfSpeech": "verb",
+  "checked": true,
+  "exampleSentences": [
+    {
+      "id": "x9v433ue",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38881654"
+    },
+    {
+      "id": "hlhdnd1z",
+      "corpus": "tatoeba",
+      "line": "5355353"
+    },
+    {
+      "id": "6lwlpgi5",
+      "corpus": "tatoeba",
+      "line": "5774659"
+    },
+    {
+      "id": "o3ulvtsj",
+      "corpus": "tatoeba",
+      "line": "4329760"
+    },
+    {
+      "id": "69xsxag2",
+      "corpus": "cantohok",
+      "line": "69xsxag2"
+    },
+    {
+      "id": "57cagxwx",
+      "corpus": "cantohok",
+      "line": "4ja4xh6b"
+    },
+    {
+      "id": "uif8zqbr",
+      "corpus": "cantohok",
+      "line": "titpq01h"
+    },
+    {
+      "id": "3o2w0ty3",
+      "corpus": "cantohok",
+      "line": "84wid2o8"
+    },
+    {
+      "id": "1pqjope1",
+      "corpus": "tatoeba",
+      "line": "4544239"
+    },
+    {
+      "id": "uesqq1u9",
+      "corpus": "tatoeba",
+      "line": "5729990"
+    }
+  ]
 }

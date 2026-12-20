@@ -1,26 +1,26 @@
 {
   "id": "55stov14",
   "partOfSpeech": "adj",
+  "meaning": "proprietary, exclusively owned",
   "english": [
     {
       "id": "wrj064ef",
-      "word": "proprietary",
-      "meaning": "proprietary, exclusively owned",
-      "exampleSentences": [
-        {
-          "id": "araq4tkw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40896468"
-        },
-        {
-          "id": "0hp9x2vr",
-          "corpus": "cantohok",
-          "line": "0hp9x2vr"
-        }
-      ]
+      "word": "proprietary"
     }
   ],
   "traditional": "專有",
   "jyutping": "zyun1 jau5",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "araq4tkw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40896468"
+    },
+    {
+      "id": "0hp9x2vr",
+      "corpus": "cantohok",
+      "line": "0hp9x2vr"
+    }
+  ]
 }

@@ -1,41 +1,37 @@
 {
   "id": "3iqsi172",
   "partOfSpeech": "verb",
+  "meaning": "to long for intensely",
   "english": [
     {
       "id": "v87uvgeh",
-      "word": "crave",
-      "meaning": "to long for intensely",
-      "note": "formal, more for writing. In speech, usually [好想 hou2 soeng2](7m0nfjh7)",
-      "exampleSentences": [
-        {
-          "id": "krmntvzk",
-          "corpus": "cantohok",
-          "line": "krmntvzk"
-        },
-        {
-          "id": "cgikcyq2",
-          "corpus": "cantohok",
-          "line": "q6wplqmf"
-        }
-      ]
+      "word": "crave"
     },
     {
       "id": "vd6mz93x",
-      "word": "yearn",
-      "meaning": "to long for intensely",
-      "register": "written",
-      "note": "formal, more for writing. In speech, usually [好想 hou2 soeng2](7m0nfjh7)",
-      "exampleSentences": [
-        {
-          "id": "7b6jl3ba",
-          "corpus": "cantohok",
-          "line": "7b6jl3ba"
-        }
-      ]
+      "word": "yearn"
     }
   ],
   "traditional": "渴望",
   "jyutping": "hot3 mong6",
-  "cantonesePartOfSpeech": "verb"
+  "register": "written",
+  "note": "formal, more for writing. In speech, usually [好想 hou2 soeng2](7m0nfjh7)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "krmntvzk",
+      "corpus": "cantohok",
+      "line": "krmntvzk"
+    },
+    {
+      "id": "cgikcyq2",
+      "corpus": "cantohok",
+      "line": "q6wplqmf"
+    },
+    {
+      "id": "7b6jl3ba",
+      "corpus": "cantohok",
+      "line": "7b6jl3ba"
+    }
+  ]
 }

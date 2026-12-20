@@ -1,35 +1,31 @@
 {
   "id": "exj7vyom",
   "partOfSpeech": "adv",
+  "meaning": "by nature, from birth",
   "english": [
     {
       "id": "6xqhk05v",
-      "word": "inherently",
-      "meaning": "by nature, from birth",
-      "note": "goes before the word it describes",
-      "exampleSentences": [
-        {
-          "id": "9753cawc",
-          "corpus": "cantohok",
-          "line": "9753cawc"
-        }
-      ]
+      "word": "inherently"
     },
     {
       "id": "8n9thzkz",
-      "word": "naturally",
-      "meaning": "by nature, from birth",
-      "note": "goes before the word it describes",
-      "exampleSentences": [
-        {
-          "id": "bqeqe8nd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33529617"
-        }
-      ]
+      "word": "naturally"
     }
   ],
   "traditional": "天生",
   "jyutping": "tin1 saang1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the word it describes",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "9753cawc",
+      "corpus": "cantohok",
+      "line": "9753cawc"
+    },
+    {
+      "id": "bqeqe8nd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33529617"
+    }
+  ]
 }

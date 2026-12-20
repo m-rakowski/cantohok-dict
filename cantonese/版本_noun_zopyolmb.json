@@ -1,75 +1,71 @@
 {
   "id": "zopyolmb",
   "partOfSpeech": "noun",
+  "meaning": "a particular version or edition of something",
   "english": [
     {
       "id": "4wlqlw9e",
-      "word": "edition",
-      "meaning": "a particular version or edition of something",
-      "note": "counted with [個 go3](me4zcwcy). A new one is a [新版本 san1 baan2 bun2](gt0qsu7h)",
-      "exampleSentences": [
-        {
-          "id": "m9q7wakm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40907387"
-        },
-        {
-          "id": "afi953i8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966407"
-        },
-        {
-          "id": "tt60eo3k",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41070318"
-        },
-        {
-          "id": "bqgc9xrx",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39180592"
-        },
-        {
-          "id": "huqpwu08",
-          "corpus": "cantohok",
-          "line": "huqpwu08"
-        },
-        {
-          "id": "dr3094mh",
-          "corpus": "cantohok",
-          "line": "rvpsqphv"
-        }
-      ]
+      "word": "edition"
     },
     {
       "id": "uwjyttci",
-      "word": "version",
-      "meaning": "a particular version or edition of something",
-      "note": "counted with [個 go3](me4zcwcy). A new one is a [新版本 san1 baan2 bun2](gt0qsu7h)",
-      "exampleSentences": [
-        {
-          "id": "20u3y11u",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879948"
-        },
-        {
-          "id": "cc7va5tw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32448602"
-        },
-        {
-          "id": "76esknd8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39129801"
-        },
-        {
-          "id": "9s51534x",
-          "corpus": "cantohok",
-          "line": "9s51534x"
-        }
-      ]
+      "word": "version"
     }
   ],
   "traditional": "版本",
   "jyutping": "baan2 bun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy). A new one is a [新版本 san1 baan2 bun2](gt0qsu7h)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "m9q7wakm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40907387"
+    },
+    {
+      "id": "afi953i8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966407"
+    },
+    {
+      "id": "tt60eo3k",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41070318"
+    },
+    {
+      "id": "bqgc9xrx",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39180592"
+    },
+    {
+      "id": "huqpwu08",
+      "corpus": "cantohok",
+      "line": "huqpwu08"
+    },
+    {
+      "id": "dr3094mh",
+      "corpus": "cantohok",
+      "line": "rvpsqphv"
+    },
+    {
+      "id": "20u3y11u",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879948"
+    },
+    {
+      "id": "cc7va5tw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32448602"
+    },
+    {
+      "id": "76esknd8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39129801"
+    },
+    {
+      "id": "9s51534x",
+      "corpus": "cantohok",
+      "line": "9s51534x"
+    }
+  ]
 }

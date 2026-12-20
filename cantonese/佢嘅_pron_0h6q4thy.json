@@ -1,53 +1,45 @@
 {
   "id": "0h6q4thy",
   "partOfSpeech": "pron",
+  "meaning": "third person singular possessive: his, hers, its",
   "english": [
     {
       "id": "ul4z5exn",
-      "word": "his",
-      "meaning": "third person singular possessive: his, hers, its",
-      "note": "can stand alone with no noun after it: 呢個係佢嘅 ni1 go3 hai6 keoi5 ge3 \"this is his\". 佢 keoi5 covers \"he\", \"she\" and \"it\", so context tells you whose it is",
-      "exampleSentences": [
-        {
-          "id": "oaorufs9",
-          "corpus": "cantohok",
-          "line": "oaorufs9"
-        },
-        {
-          "id": "i86gxcg9",
-          "corpus": "tatoeba",
-          "line": "1892589"
-        }
-      ]
+      "word": "his"
     },
     {
       "id": "l3mkg44f",
-      "word": "its",
-      "meaning": "third person singular possessive: his, hers, its",
-      "note": "can stand alone with no noun after it: 呢個係佢嘅 ni1 go3 hai6 keoi5 ge3 \"this is his\". 佢 keoi5 covers \"he\", \"she\" and \"it\", so context tells you whose it is",
-      "exampleSentences": [
-        {
-          "id": "othytjyp",
-          "corpus": "cantohok",
-          "line": "othytjyp"
-        }
-      ]
+      "word": "its"
     },
     {
       "id": "z94v2y5t",
-      "word": "hers",
-      "meaning": "third person singular possessive: his, hers, its",
-      "note": "can stand alone with no noun after it: 呢個係佢嘅 ni1 go3 hai6 keoi5 ge3 \"this is his\". 佢 keoi5 covers \"he\", \"she\" and \"it\", so context tells you whose it is",
-      "exampleSentences": [
-        {
-          "id": "xu1l182s",
-          "corpus": "cantohok",
-          "line": "xu1l182s"
-        }
-      ]
+      "word": "hers"
     }
   ],
   "traditional": "佢嘅",
   "jyutping": "keoi5 ge3",
-  "cantonesePartOfSpeech": "pronoun"
+  "note": "can stand alone with no noun after it: 呢個係佢嘅 ni1 go3 hai6 keoi5 ge3 \"this is his\". 佢 keoi5 covers \"he\", \"she\" and \"it\", so context tells you whose it is",
+  "cantonesePartOfSpeech": "pronoun",
+  "exampleSentences": [
+    {
+      "id": "oaorufs9",
+      "corpus": "cantohok",
+      "line": "oaorufs9"
+    },
+    {
+      "id": "i86gxcg9",
+      "corpus": "tatoeba",
+      "line": "1892589"
+    },
+    {
+      "id": "othytjyp",
+      "corpus": "cantohok",
+      "line": "othytjyp"
+    },
+    {
+      "id": "xu1l182s",
+      "corpus": "cantohok",
+      "line": "xu1l182s"
+    }
+  ]
 }

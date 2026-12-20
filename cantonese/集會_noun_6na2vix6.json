@@ -1,33 +1,30 @@
 {
   "id": "6na2vix6",
   "partOfSpeech": "noun",
+  "meaning": "organised gathering; public rally",
   "english": [
     {
       "id": "m80dhtzb",
-      "word": "assembly",
-      "meaning": "organised gathering; public rally",
-      "exampleSentences": [
-        {
-          "id": "aakeyn0z",
-          "corpus": "cantohok",
-          "line": "aakeyn0z"
-        }
-      ]
+      "word": "assembly"
     },
     {
       "id": "1exxbxnf",
-      "word": "rally",
-      "meaning": "organised gathering; public rally",
-      "exampleSentences": [
-        {
-          "id": "sekucx30",
-          "corpus": "cantohok",
-          "line": "sekucx30"
-        }
-      ]
+      "word": "rally"
     }
   ],
   "traditional": "集會",
   "jyutping": "zaap6 wui2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "aakeyn0z",
+      "corpus": "cantohok",
+      "line": "aakeyn0z"
+    },
+    {
+      "id": "sekucx30",
+      "corpus": "cantohok",
+      "line": "sekucx30"
+    }
+  ]
 }

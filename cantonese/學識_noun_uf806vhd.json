@@ -1,39 +1,36 @@
 {
   "id": "uf806vhd",
   "partOfSpeech": "noun",
+  "meaning": "a person's learning and knowledge",
   "english": [
     {
       "id": "fwumxfo5",
-      "word": "learning",
-      "meaning": "a person's learning and knowledge",
-      "note": "\"knowledgeable\" is [有學識 jau5 hok6 sik1](sm3skplr). For knowledge in general see: [知識 zi1 sik1](9o0mbagp)",
-      "exampleSentences": [
-        {
-          "id": "h8mqsd4y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31865724"
-        },
-        {
-          "id": "1pi0j0uj",
-          "corpus": "cantohok",
-          "line": "1pi0j0uj"
-        },
-        {
-          "id": "pntlee8n",
-          "corpus": "tatoeba",
-          "line": "6127138"
-        }
-      ]
+      "word": "learning"
     },
     {
       "id": "4yo3tyud",
-      "word": "knowledge",
-      "meaning": "a person's learning and knowledge",
-      "note": "\"knowledgeable\" is [有學識 jau5 hok6 sik1](sm3skplr). For knowledge in general see: [知識 zi1 sik1](9o0mbagp)",
-      "exampleSentences": []
+      "word": "knowledge"
     }
   ],
   "traditional": "學識",
   "jyutping": "hok6 sik1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "\"knowledgeable\" is [有學識 jau5 hok6 sik1](sm3skplr). For knowledge in general see: [知識 zi1 sik1](9o0mbagp)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "h8mqsd4y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31865724"
+    },
+    {
+      "id": "1pi0j0uj",
+      "corpus": "cantohok",
+      "line": "1pi0j0uj"
+    },
+    {
+      "id": "pntlee8n",
+      "corpus": "tatoeba",
+      "line": "6127138"
+    }
+  ]
 }

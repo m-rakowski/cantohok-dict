@@ -1,50 +1,46 @@
 {
   "id": "f8rzyhs3",
   "partOfSpeech": "adj",
+  "meaning": "very small in size",
   "english": [
     {
       "id": "241xcovg",
-      "word": "tiny",
-      "meaning": "very small in size",
-      "note": "好 hou2 here means \"very\". Careful: for a very small amount or number, use [少 siu2](gv0zuodt), not 細 sai3",
-      "exampleSentences": [
-        {
-          "id": "fjr0tfej",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39177983"
-        },
-        {
-          "id": "7snv5jah",
-          "corpus": "cantohok",
-          "line": "7snv5jah"
-        },
-        {
-          "id": "fyn35kto",
-          "corpus": "cantohok",
-          "line": "x96ygbc1"
-        },
-        {
-          "id": "sczoq9tn",
-          "corpus": "cantohok",
-          "line": "sczoq9tn"
-        }
-      ]
+      "word": "tiny"
     },
     {
       "id": "grmunmvw",
-      "word": "very small",
-      "meaning": "very small in size",
-      "note": "好 hou2 here means \"very\". Careful: for a very small amount or number, use [少 siu2](gv0zuodt), not 細 sai3",
-      "exampleSentences": [
-        {
-          "id": "ilgtzia4",
-          "corpus": "cantohok",
-          "line": "ug3y36og"
-        }
-      ]
+      "word": "very small"
     }
   ],
   "traditional": "好細",
   "jyutping": "hou2 sai3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "好 hou2 here means \"very\". Careful: for a very small amount or number, use [少 siu2](gv0zuodt), not 細 sai3",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "fjr0tfej",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39177983"
+    },
+    {
+      "id": "7snv5jah",
+      "corpus": "cantohok",
+      "line": "7snv5jah"
+    },
+    {
+      "id": "fyn35kto",
+      "corpus": "cantohok",
+      "line": "x96ygbc1"
+    },
+    {
+      "id": "sczoq9tn",
+      "corpus": "cantohok",
+      "line": "sczoq9tn"
+    },
+    {
+      "id": "ilgtzia4",
+      "corpus": "cantohok",
+      "line": "ug3y36og"
+    }
+  ]
 }

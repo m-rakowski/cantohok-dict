@@ -1,42 +1,37 @@
 {
   "id": "nk263uu6",
   "partOfSpeech": "noun",
+  "meaning": "rubble from broken or collapsed buildings",
   "english": [
     {
       "id": "t1rwetcy",
-      "word": "rubble",
-      "meaning": "rubble from broken or collapsed buildings",
-      "register": "written",
-      "note": "written and formal, eg. for a building that comes down in an earthquake",
-      "exampleSentences": [
-        {
-          "id": "d58unybe",
-          "corpus": "cantohok",
-          "line": "d58unybe"
-        }
-      ]
+      "word": "rubble"
     },
     {
       "id": "id4kcwrf",
-      "word": "debris",
-      "meaning": "rubble from broken or collapsed buildings",
-      "register": "written",
-      "note": "written and formal, eg. for a building that comes down in an earthquake",
-      "exampleSentences": [
-        {
-          "id": "l6502z90",
-          "corpus": "cantohok",
-          "line": "l6502z90"
-        },
-        {
-          "id": "e5l0vqav",
-          "corpus": "tatoeba",
-          "line": "12154498"
-        }
-      ]
+      "word": "debris"
     }
   ],
   "traditional": "瓦礫",
   "jyutping": "ngaa5 lik1",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal, eg. for a building that comes down in an earthquake",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "d58unybe",
+      "corpus": "cantohok",
+      "line": "d58unybe"
+    },
+    {
+      "id": "l6502z90",
+      "corpus": "cantohok",
+      "line": "l6502z90"
+    },
+    {
+      "id": "e5l0vqav",
+      "corpus": "tatoeba",
+      "line": "12154498"
+    }
+  ]
 }

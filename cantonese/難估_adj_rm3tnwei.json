@@ -1,26 +1,26 @@
 {
   "id": "rm3tnwei",
   "partOfSpeech": "adj",
+  "meaning": "hard to predict",
   "english": [
     {
       "id": "57buvuac",
-      "word": "unpredictable",
-      "meaning": "hard to predict",
-      "exampleSentences": [
-        {
-          "id": "fmkymnhj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803828"
-        },
-        {
-          "id": "o3ag44aq",
-          "corpus": "cantohok",
-          "line": "o3ag44aq"
-        }
-      ]
+      "word": "unpredictable"
     }
   ],
   "traditional": "難估",
   "jyutping": "naan4 gu2",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "fmkymnhj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803828"
+    },
+    {
+      "id": "o3ag44aq",
+      "corpus": "cantohok",
+      "line": "o3ag44aq"
+    }
+  ]
 }

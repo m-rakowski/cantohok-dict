@@ -1,42 +1,42 @@
 {
   "id": "7qk48kn6",
   "partOfSpeech": "noun",
+  "meaning": "unit of time, a sixtieth of a minute",
   "english": [
     {
       "id": "kqvmr3n2",
-      "word": "second",
-      "meaning": "unit of time, a sixtieth of a minute",
-      "note": "goes right after the number, no classifier: 十秒 sap6 miu5 \"ten seconds\"",
-      "exampleSentences": [
-        {
-          "id": "yagxwm54",
-          "corpus": "tatoeba",
-          "line": "5374523"
-        },
-        {
-          "id": "k6kcesmm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33496273"
-        },
-        {
-          "id": "5wjy172c",
-          "corpus": "tatoeba",
-          "line": "385613"
-        },
-        {
-          "id": "lh9bja06",
-          "corpus": "cantohok",
-          "line": "lh9bja06"
-        },
-        {
-          "id": "4iva3t2h",
-          "corpus": "cantohok",
-          "line": "5p7qvpc9"
-        }
-      ]
+      "word": "second"
     }
   ],
   "traditional": "秒",
   "jyutping": "miu5",
-  "cantonesePartOfSpeech": "measure word"
+  "note": "goes right after the number, no classifier: 十秒 sap6 miu5 \"ten seconds\"",
+  "cantonesePartOfSpeech": "measure word",
+  "exampleSentences": [
+    {
+      "id": "yagxwm54",
+      "corpus": "tatoeba",
+      "line": "5374523"
+    },
+    {
+      "id": "k6kcesmm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33496273"
+    },
+    {
+      "id": "5wjy172c",
+      "corpus": "tatoeba",
+      "line": "385613"
+    },
+    {
+      "id": "lh9bja06",
+      "corpus": "cantohok",
+      "line": "lh9bja06"
+    },
+    {
+      "id": "4iva3t2h",
+      "corpus": "cantohok",
+      "line": "5p7qvpc9"
+    }
+  ]
 }

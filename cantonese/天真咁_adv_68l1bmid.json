@@ -1,35 +1,31 @@
 {
   "id": "68l1bmid",
   "partOfSpeech": "adv",
+  "meaning": "in a naive, childlike way",
   "english": [
     {
       "id": "jlm8o4ay",
-      "word": "innocently",
-      "meaning": "in a naive, childlike way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "vmlospqy",
-          "corpus": "cantohok",
-          "line": "vmlospqy"
-        }
-      ]
+      "word": "innocently"
     },
     {
       "id": "f45ushgz",
-      "word": "naively",
-      "meaning": "in a naive, childlike way",
-      "note": "goes before the verb",
-      "exampleSentences": [
-        {
-          "id": "nsu7jw7c",
-          "corpus": "cantohok",
-          "line": "nsu7jw7c"
-        }
-      ]
+      "word": "naively"
     }
   ],
   "traditional": "天真咁",
   "jyutping": "tin1 zan1 gam3",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes before the verb",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "vmlospqy",
+      "corpus": "cantohok",
+      "line": "vmlospqy"
+    },
+    {
+      "id": "nsu7jw7c",
+      "corpus": "cantohok",
+      "line": "nsu7jw7c"
+    }
+  ]
 }

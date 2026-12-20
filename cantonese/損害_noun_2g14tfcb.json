@@ -1,36 +1,32 @@
 {
   "id": "2g14tfcb",
   "partOfSpeech": "noun",
+  "meaning": "damage or harm, eg. to property, interests or reputation",
   "english": [
     {
       "id": "t6etbqrj",
-      "word": "detriment",
-      "meaning": "damage or harm, eg. to property, interests or reputation",
-      "register": "written",
-      "note": "formal, suited to writing",
-      "exampleSentences": [
-        {
-          "id": "c4ly2cxr",
-          "corpus": "cantohok",
-          "line": "cwghjnlk"
-        }
-      ]
+      "word": "detriment"
     },
     {
       "id": "gjpbuglf",
-      "word": "harm",
-      "meaning": "damage or harm, eg. to property, interests or reputation",
-      "note": "formal, suited to writing",
-      "exampleSentences": [
-        {
-          "id": "6upnlcgi",
-          "corpus": "cantohok",
-          "line": "6upnlcgi"
-        }
-      ]
+      "word": "harm"
     }
   ],
   "traditional": "損害",
   "jyutping": "syun2 hoi6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, suited to writing",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "c4ly2cxr",
+      "corpus": "cantohok",
+      "line": "cwghjnlk"
+    },
+    {
+      "id": "6upnlcgi",
+      "corpus": "cantohok",
+      "line": "6upnlcgi"
+    }
+  ]
 }

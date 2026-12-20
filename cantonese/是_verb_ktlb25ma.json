@@ -1,27 +1,27 @@
 {
   "id": "ktlb25ma",
   "partOfSpeech": "verb",
+  "meaning": "to be, in written Chinese",
   "english": [
     {
       "id": "1cgrcktn",
-      "word": "be",
-      "meaning": "to be, in written Chinese",
-      "note": "written, not used to say \"be\" in everyday speech: say [係 hai6](851afamj). You will still hear it inside words like [是但 si6 daan6](t7if0kwm) \"whatever, any\"",
-      "exampleSentences": [
-        {
-          "id": "t0vgcmkg",
-          "corpus": "tatoeba",
-          "line": "12496906"
-        },
-        {
-          "id": "nssadstm",
-          "corpus": "hambaanglaang",
-          "line": "00285p#0043"
-        }
-      ]
+      "word": "be"
     }
   ],
   "traditional": "是",
   "jyutping": "si6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "written, not used to say \"be\" in everyday speech: say [係 hai6](851afamj). You will still hear it inside words like [是但 si6 daan6](t7if0kwm) \"whatever, any\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "t0vgcmkg",
+      "corpus": "tatoeba",
+      "line": "12496906"
+    },
+    {
+      "id": "nssadstm",
+      "corpus": "hambaanglaang",
+      "line": "00285p#0043"
+    }
+  ]
 }

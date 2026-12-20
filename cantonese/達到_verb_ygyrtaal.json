@@ -1,50 +1,46 @@
 {
   "id": "ygyrtaal",
   "partOfSpeech": "verb",
+  "meaning": "reach a goal, level or standard",
   "english": [
     {
       "id": "6zx2pk51",
-      "word": "attain",
-      "meaning": "reach a goal, level or standard",
-      "note": "for things like a target or a standard. For arriving at a place see: 到 dou3",
-      "exampleSentences": [
-        {
-          "id": "zklpj4uc",
-          "corpus": "cantohok",
-          "line": "zklpj4uc"
-        },
-        {
-          "id": "bxypi5ps",
-          "corpus": "cantohok",
-          "line": "ls2salwb"
-        }
-      ]
+      "word": "attain"
     },
     {
       "id": "8gvpdmse",
-      "word": "achieve",
-      "meaning": "reach a goal, level or standard",
-      "note": "for things like a target or a standard. For arriving at a place see: 到 dou3",
-      "exampleSentences": [
-        {
-          "id": "skasx2mk",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41018471"
-        },
-        {
-          "id": "j5eq4tcf",
-          "corpus": "cantohok",
-          "line": "j5eq4tcf"
-        },
-        {
-          "id": "9gkus46q",
-          "corpus": "cantohok",
-          "line": "o5xmzwgh"
-        }
-      ]
+      "word": "achieve"
     }
   ],
   "traditional": "達到",
   "jyutping": "daat6 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for things like a target or a standard. For arriving at a place see: 到 dou3",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "zklpj4uc",
+      "corpus": "cantohok",
+      "line": "zklpj4uc"
+    },
+    {
+      "id": "bxypi5ps",
+      "corpus": "cantohok",
+      "line": "ls2salwb"
+    },
+    {
+      "id": "skasx2mk",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41018471"
+    },
+    {
+      "id": "j5eq4tcf",
+      "corpus": "cantohok",
+      "line": "j5eq4tcf"
+    },
+    {
+      "id": "9gkus46q",
+      "corpus": "cantohok",
+      "line": "o5xmzwgh"
+    }
+  ]
 }

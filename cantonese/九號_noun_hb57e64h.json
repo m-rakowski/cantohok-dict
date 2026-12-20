@@ -1,31 +1,31 @@
 {
   "id": "hb57e64h",
   "partOfSpeech": "noun",
+  "meaning": "the ninth day of the month",
   "english": [
     {
       "id": "lghgwo4h",
-      "word": "9th",
-      "meaning": "the ninth day of the month",
-      "exampleSentences": [
-        {
-          "id": "2lj0y2dw",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40858095"
-        },
-        {
-          "id": "07j9gchn",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41041368"
-        },
-        {
-          "id": "qytt85t1",
-          "corpus": "hkcancor",
-          "line": "646b5c998011a792"
-        }
-      ]
+      "word": "9th"
     }
   ],
   "traditional": "九號",
   "jyutping": "gau2 hou6",
-  "cantonesePartOfSpeech": "time word"
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "2lj0y2dw",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40858095"
+    },
+    {
+      "id": "07j9gchn",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41041368"
+    },
+    {
+      "id": "qytt85t1",
+      "corpus": "hkcancor",
+      "line": "646b5c998011a792"
+    }
+  ]
 }

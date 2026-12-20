@@ -1,53 +1,46 @@
 {
   "id": "hs9ldmo8",
   "partOfSpeech": "noun",
+  "meaning": "an answer or reply",
   "english": [
     {
       "id": "m0yywkju",
-      "word": "reply",
-      "meaning": "an answer or reply",
-      "note": "for the answer to a test question or a puzzle, use [答案 daap3 on3](tty2qkqa)",
-      "exampleSentences": [
-        {
-          "id": "t9wmghke",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085785"
-        },
-        {
-          "id": "bul8ugrh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198368"
-        },
-        {
-          "id": "ky0an372",
-          "corpus": "cantohok",
-          "line": "ky0an372"
-        }
-      ]
+      "word": "reply"
     },
     {
       "id": "gumx2xc4",
-      "word": "answer",
-      "meaning": "an answer or reply",
-      "note": "for the answer to a test question or a puzzle, use [答案 daap3 on3](tty2qkqa)",
-      "exampleSentences": [
-        {
-          "id": "rs9xfvvo",
-          "corpus": "cantohok",
-          "line": "rs9xfvvo"
-        }
-      ]
+      "word": "answer"
     },
     {
       "id": "lgbse4m0",
-      "word": "response",
-      "meaning": "an answer or reply",
-      "register": "written",
-      "note": "for the answer to a test question or a puzzle, use [答案 daap3 on3](tty2qkqa)",
-      "exampleSentences": []
+      "word": "response"
     }
   ],
   "traditional": "回答",
   "jyutping": "wui4 daap3",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "for the answer to a test question or a puzzle, use [答案 daap3 on3](tty2qkqa)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "t9wmghke",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085785"
+    },
+    {
+      "id": "bul8ugrh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198368"
+    },
+    {
+      "id": "ky0an372",
+      "corpus": "cantohok",
+      "line": "ky0an372"
+    },
+    {
+      "id": "rs9xfvvo",
+      "corpus": "cantohok",
+      "line": "rs9xfvvo"
+    }
+  ]
 }

@@ -1,40 +1,36 @@
 {
   "id": "mngqkywe",
   "partOfSpeech": "noun",
+  "meaning": "printed flyer that is handed out",
   "english": [
     {
       "id": "4eb106u5",
-      "word": "handout",
-      "meaning": "printed flyer that is handed out",
-      "note": "counted with [張 zoeng1](i1s5dex0). Handing them out is [派 paai3](jx4sas94)",
-      "exampleSentences": [
-        {
-          "id": "pb1z733x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40692590"
-        },
-        {
-          "id": "23ld2ly7",
-          "corpus": "cantohok",
-          "line": "23ld2ly7"
-        }
-      ]
+      "word": "handout"
     },
     {
       "id": "4uxllu66",
-      "word": "leaflet",
-      "meaning": "printed flyer that is handed out",
-      "note": "counted with [張 zoeng1](i1s5dex0). Handing them out is [派 paai3](jx4sas94)",
-      "exampleSentences": [
-        {
-          "id": "tt23a5mi",
-          "corpus": "cantohok",
-          "line": "tt23a5mi"
-        }
-      ]
+      "word": "leaflet"
     }
   ],
   "traditional": "傳單",
   "jyutping": "cyun4 daan1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0). Handing them out is [派 paai3](jx4sas94)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pb1z733x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40692590"
+    },
+    {
+      "id": "23ld2ly7",
+      "corpus": "cantohok",
+      "line": "23ld2ly7"
+    },
+    {
+      "id": "tt23a5mi",
+      "corpus": "cantohok",
+      "line": "tt23a5mi"
+    }
+  ]
 }

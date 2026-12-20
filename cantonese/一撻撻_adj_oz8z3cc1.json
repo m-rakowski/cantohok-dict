@@ -1,38 +1,35 @@
 {
   "id": "oz8z3cc1",
   "partOfSpeech": "adj",
+  "meaning": "covered in irregular patches or blotches",
   "english": [
     {
       "id": "ni4ye976",
-      "word": "mottled",
-      "meaning": "covered in irregular patches or blotches",
-      "exampleSentences": [
-        {
-          "id": "sjj3g9um",
-          "corpus": "cantohok",
-          "line": "sjj3g9um"
-        }
-      ]
+      "word": "mottled"
     },
     {
       "id": "v6r7cpjw",
-      "word": "patchy",
-      "meaning": "covered in irregular patches or blotches",
-      "exampleSentences": [
-        {
-          "id": "ia1juqn2",
-          "corpus": "cantohok",
-          "line": "ia1juqn2"
-        },
-        {
-          "id": "gi1tmroy",
-          "corpus": "cantohok",
-          "line": "9l14eakn"
-        }
-      ]
+      "word": "patchy"
     }
   ],
   "traditional": "一撻撻",
   "jyutping": "jat1 taat3 taat3",
-  "cantonesePartOfSpeech": "descriptive word"
+  "cantonesePartOfSpeech": "descriptive word",
+  "exampleSentences": [
+    {
+      "id": "sjj3g9um",
+      "corpus": "cantohok",
+      "line": "sjj3g9um"
+    },
+    {
+      "id": "ia1juqn2",
+      "corpus": "cantohok",
+      "line": "ia1juqn2"
+    },
+    {
+      "id": "gi1tmroy",
+      "corpus": "cantohok",
+      "line": "9l14eakn"
+    }
+  ]
 }

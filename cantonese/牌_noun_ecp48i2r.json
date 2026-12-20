@@ -1,27 +1,27 @@
 {
   "id": "ecp48i2r",
   "partOfSpeech": "noun",
+  "meaning": "playing card or mahjong tile",
   "english": [
     {
       "id": "dmpt61qb",
-      "word": "playing card",
-      "meaning": "playing card or mahjong tile",
-      "note": "counted with [張 zoeng1](i1s5dex0). For Western playing cards in particular, say [啤牌 pe1 paai2](fxeh3yvh)",
-      "exampleSentences": [
-        {
-          "id": "w7dkvfbs",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41066922"
-        },
-        {
-          "id": "q6gqhqd8",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39197919"
-        }
-      ]
+      "word": "playing card"
     }
   ],
   "traditional": "牌",
   "jyutping": "paai2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [張 zoeng1](i1s5dex0). For Western playing cards in particular, say [啤牌 pe1 paai2](fxeh3yvh)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "w7dkvfbs",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41066922"
+    },
+    {
+      "id": "q6gqhqd8",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39197919"
+    }
+  ]
 }

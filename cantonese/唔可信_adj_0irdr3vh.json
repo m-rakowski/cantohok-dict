@@ -1,40 +1,36 @@
 {
   "id": "0irdr3vh",
   "partOfSpeech": "adj",
+  "meaning": "not believable, not convincing",
   "english": [
     {
       "id": "cyqrjckq",
-      "word": "unbelievable",
-      "meaning": "not believable, not convincing",
-      "note": "opposite: [可信 ho2 seon3](ya13jbg4) \"credible\"",
-      "exampleSentences": [
-        {
-          "id": "vew3scdx",
-          "corpus": "cantohok",
-          "line": "7pql4dh5"
-        },
-        {
-          "id": "uk9nius6",
-          "corpus": "cantohok",
-          "line": "uk9nius6"
-        }
-      ]
+      "word": "unbelievable"
     },
     {
       "id": "t9xzh5uv",
-      "word": "unconvincing",
-      "meaning": "not believable, not convincing",
-      "note": "opposite: [可信 ho2 seon3](ya13jbg4) \"credible\"",
-      "exampleSentences": [
-        {
-          "id": "sk1olchv",
-          "corpus": "cantohok",
-          "line": "sk1olchv"
-        }
-      ]
+      "word": "unconvincing"
     }
   ],
   "traditional": "唔可信",
   "jyutping": "m4 ho2 seon3",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [可信 ho2 seon3](ya13jbg4) \"credible\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vew3scdx",
+      "corpus": "cantohok",
+      "line": "7pql4dh5"
+    },
+    {
+      "id": "uk9nius6",
+      "corpus": "cantohok",
+      "line": "uk9nius6"
+    },
+    {
+      "id": "sk1olchv",
+      "corpus": "cantohok",
+      "line": "sk1olchv"
+    }
+  ]
 }

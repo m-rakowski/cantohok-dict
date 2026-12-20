@@ -1,60 +1,56 @@
 {
   "id": "i9rm0k1m",
   "partOfSpeech": "verb",
+  "meaning": "agree with a view; identify with",
   "english": [
     {
       "id": "vybfcyqv",
-      "word": "concur",
-      "meaning": "agree with a view; identify with",
-      "note": "the person or idea goes right after it, with no \"with\": 我認同你 ngo5 jing6 tung4 nei5 \"I agree with you\"",
-      "exampleSentences": [
-        {
-          "id": "6sthgmaf",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434572"
-        },
-        {
-          "id": "t2k3k6yy",
-          "corpus": "hkcancor",
-          "line": "a5d6cedf40c6447f"
-        },
-        {
-          "id": "5e4spjq1",
-          "corpus": "cantohok",
-          "line": "5e4spjq1"
-        },
-        {
-          "id": "5978jvp4",
-          "corpus": "cantohok",
-          "line": "on0fim6t"
-        },
-        {
-          "id": "v8bc4108",
-          "corpus": "hambaanglaang",
-          "line": "00279p#0045"
-        },
-        {
-          "id": "zzee7aka",
-          "corpus": "cantohok",
-          "line": "xvoue9fy"
-        }
-      ]
+      "word": "concur"
     },
     {
       "id": "j5ryg2zo",
-      "word": "identify with",
-      "meaning": "agree with a view; identify with",
-      "note": "the person or idea goes right after it, with no \"with\": 我認同你 ngo5 jing6 tung4 nei5 \"I agree with you\"",
-      "exampleSentences": [
-        {
-          "id": "su8sobpe",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40889343"
-        }
-      ]
+      "word": "identify with"
     }
   ],
   "traditional": "認同",
   "jyutping": "jing6 tung4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the person or idea goes right after it, with no \"with\": 我認同你 ngo5 jing6 tung4 nei5 \"I agree with you\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "6sthgmaf",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434572"
+    },
+    {
+      "id": "t2k3k6yy",
+      "corpus": "hkcancor",
+      "line": "a5d6cedf40c6447f"
+    },
+    {
+      "id": "5e4spjq1",
+      "corpus": "cantohok",
+      "line": "5e4spjq1"
+    },
+    {
+      "id": "5978jvp4",
+      "corpus": "cantohok",
+      "line": "on0fim6t"
+    },
+    {
+      "id": "v8bc4108",
+      "corpus": "hambaanglaang",
+      "line": "00279p#0045"
+    },
+    {
+      "id": "zzee7aka",
+      "corpus": "cantohok",
+      "line": "xvoue9fy"
+    },
+    {
+      "id": "su8sobpe",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40889343"
+    }
+  ]
 }

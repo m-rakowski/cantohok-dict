@@ -1,52 +1,52 @@
 {
   "id": "9vxjz6y1",
   "partOfSpeech": "adj",
+  "meaning": "first in order",
   "english": [
     {
       "id": "rcr88ajc",
-      "word": "initial",
-      "meaning": "first in order",
-      "note": "also \"the first one\". 個 go3 is a classifier, so swap it to fit what you count: 第一次 dai6 jat1 ci3 \"the first time\".",
-      "exampleSentences": [
-        {
-          "id": "2s7sanut",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40834826"
-        },
-        {
-          "id": "y8n1mb58",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39235733"
-        },
-        {
-          "id": "nlyokoxj",
-          "corpus": "cantohok",
-          "line": "nlyokoxj"
-        },
-        {
-          "id": "citdgle1",
-          "corpus": "cantohok",
-          "line": "22dii3xz"
-        },
-        {
-          "id": "8yi3ioyw",
-          "corpus": "cantohok",
-          "line": "aid5fsbf"
-        },
-        {
-          "id": "sl7nsp88",
-          "corpus": "cantohok",
-          "line": "sxmnpbra"
-        },
-        {
-          "id": "xsw7vl6d",
-          "corpus": "tatoeba",
-          "line": "633885"
-        }
-      ]
+      "word": "initial"
     }
   ],
   "traditional": "第一個",
   "jyutping": "dai6 jat1 go3",
-  "cantonesePartOfSpeech": "numeral"
+  "note": "also \"the first one\". 個 go3 is a classifier, so swap it to fit what you count: 第一次 dai6 jat1 ci3 \"the first time\".",
+  "cantonesePartOfSpeech": "numeral",
+  "exampleSentences": [
+    {
+      "id": "2s7sanut",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40834826"
+    },
+    {
+      "id": "y8n1mb58",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39235733"
+    },
+    {
+      "id": "nlyokoxj",
+      "corpus": "cantohok",
+      "line": "nlyokoxj"
+    },
+    {
+      "id": "citdgle1",
+      "corpus": "cantohok",
+      "line": "22dii3xz"
+    },
+    {
+      "id": "8yi3ioyw",
+      "corpus": "cantohok",
+      "line": "aid5fsbf"
+    },
+    {
+      "id": "sl7nsp88",
+      "corpus": "cantohok",
+      "line": "sxmnpbra"
+    },
+    {
+      "id": "xsw7vl6d",
+      "corpus": "tatoeba",
+      "line": "633885"
+    }
+  ]
 }

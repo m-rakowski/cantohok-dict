@@ -1,26 +1,26 @@
 {
   "id": "fecy83ag",
   "partOfSpeech": "name",
+  "meaning": "South Asia",
   "english": [
     {
       "id": "vkf539kl",
-      "word": "South Asia",
-      "meaning": "South Asia",
-      "exampleSentences": [
-        {
-          "id": "nf23e1fb",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40876169"
-        },
-        {
-          "id": "z4azrfjn",
-          "corpus": "cantohok",
-          "line": "z4azrfjn"
-        }
-      ]
+      "word": "South Asia"
     }
   ],
   "traditional": "南亞",
   "jyutping": "naam4 aa3",
-  "cantonesePartOfSpeech": "name"
+  "cantonesePartOfSpeech": "name",
+  "exampleSentences": [
+    {
+      "id": "nf23e1fb",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40876169"
+    },
+    {
+      "id": "z4azrfjn",
+      "corpus": "cantohok",
+      "line": "z4azrfjn"
+    }
+  ]
 }

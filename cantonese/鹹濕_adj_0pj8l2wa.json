@@ -1,36 +1,32 @@
 {
   "id": "0pj8l2wa",
   "partOfSpeech": "adj",
+  "meaning": "lewd, sexually dirty",
   "english": [
     {
       "id": "v1ed7tos",
-      "word": "raunchy",
-      "meaning": "lewd, sexually dirty",
-      "note": "slang, for people, jokes or pictures; calling someone this is an insult. Careful: not for unwashed or grubby things, which are 污糟 wu1 zou1.",
-      "exampleSentences": [
-        {
-          "id": "zg2y5hzv",
-          "corpus": "cantohok",
-          "line": "zg2y5hzv"
-        }
-      ]
+      "word": "raunchy"
     },
     {
       "id": "w00tj6k2",
-      "word": "dirty",
-      "meaning": "lewd, sexually dirty",
-      "register": "slang",
-      "note": "slang, for people, jokes or pictures; calling someone this is an insult. Careful: not for unwashed or grubby things, which are 污糟 wu1 zou1.",
-      "exampleSentences": [
-        {
-          "id": "81lfxhil",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40916721"
-        }
-      ]
+      "word": "dirty"
     }
   ],
   "traditional": "鹹濕",
   "jyutping": "haam4 sap1",
-  "cantonesePartOfSpeech": "adjective"
+  "register": "slang",
+  "note": "slang, for people, jokes or pictures; calling someone this is an insult. Careful: not for unwashed or grubby things, which are 污糟 wu1 zou1.",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "zg2y5hzv",
+      "corpus": "cantohok",
+      "line": "zg2y5hzv"
+    },
+    {
+      "id": "81lfxhil",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40916721"
+    }
+  ]
 }

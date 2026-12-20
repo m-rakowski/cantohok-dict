@@ -1,49 +1,44 @@
 {
   "id": "i5foev63",
   "partOfSpeech": "noun",
+  "meaning": "physical vibration, shaking or tremor",
   "english": [
     {
       "id": "3rkvypra",
-      "word": "vibration",
-      "meaning": "physical vibration, shaking or tremor",
-      "exampleSentences": [
-        {
-          "id": "ynqynueg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38889552"
-        },
-        {
-          "id": "fzr4wg2x",
-          "corpus": "cantohok",
-          "line": "fzr4wg2x"
-        },
-        {
-          "id": "levghkwo",
-          "corpus": "cantohok",
-          "line": "levghkwo"
-        }
-      ]
+      "word": "vibration"
     },
     {
       "id": "1w1hn0iu",
-      "word": "shake",
-      "meaning": "physical vibration, shaking or tremor",
-      "exampleSentences": [
-        {
-          "id": "23840gjl",
-          "corpus": "cantohok",
-          "line": "23840gjl"
-        }
-      ]
+      "word": "shake"
     },
     {
       "id": "dgai8rop",
-      "word": "tremor",
-      "meaning": "physical vibration, shaking or tremor",
-      "exampleSentences": []
+      "word": "tremor"
     }
   ],
   "traditional": "震動",
   "jyutping": "zan3 dung6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ynqynueg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38889552"
+    },
+    {
+      "id": "fzr4wg2x",
+      "corpus": "cantohok",
+      "line": "fzr4wg2x"
+    },
+    {
+      "id": "levghkwo",
+      "corpus": "cantohok",
+      "line": "levghkwo"
+    },
+    {
+      "id": "23840gjl",
+      "corpus": "cantohok",
+      "line": "23840gjl"
+    }
+  ]
 }

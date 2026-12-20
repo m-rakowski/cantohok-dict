@@ -1,32 +1,32 @@
 {
   "id": "b7oyfttz",
   "partOfSpeech": "noun",
+  "meaning": "physical contact, touching",
   "english": [
     {
       "id": "2u9hxj0i",
-      "word": "touch",
-      "meaning": "physical contact, touching",
-      "note": "for the verb \"to touch\" in speech, see: 掂 dim6 or [摸 mo2](crkav5be)",
-      "exampleSentences": [
-        {
-          "id": "r1rlf0s7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40999919"
-        },
-        {
-          "id": "yp5qi4xo",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40960214"
-        },
-        {
-          "id": "uwaqrp8n",
-          "corpus": "cantohok",
-          "line": "uwaqrp8n"
-        }
-      ]
+      "word": "touch"
     }
   ],
   "traditional": "觸碰",
   "jyutping": "zuk1 pung3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for the verb \"to touch\" in speech, see: 掂 dim6 or [摸 mo2](crkav5be)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "r1rlf0s7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40999919"
+    },
+    {
+      "id": "yp5qi4xo",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40960214"
+    },
+    {
+      "id": "uwaqrp8n",
+      "corpus": "cantohok",
+      "line": "uwaqrp8n"
+    }
+  ]
 }

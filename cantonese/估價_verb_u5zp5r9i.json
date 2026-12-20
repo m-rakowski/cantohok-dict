@@ -1,35 +1,31 @@
 {
   "id": "u5zp5r9i",
   "partOfSpeech": "verb",
+  "meaning": "estimate the price or worth of something",
   "english": [
     {
       "id": "rysso60e",
-      "word": "value",
-      "meaning": "estimate the price or worth of something",
-      "note": "about money value. For guessing in general, use [估 gu2](rgtx8vnn)",
-      "exampleSentences": [
-        {
-          "id": "x6x2gjqx",
-          "corpus": "cantohok",
-          "line": "x6x2gjqx"
-        }
-      ]
+      "word": "value"
     },
     {
       "id": "1oz92urt",
-      "word": "estimate",
-      "meaning": "estimate the price or worth of something",
-      "note": "about money value. For guessing in general, use [估 gu2](rgtx8vnn)",
-      "exampleSentences": [
-        {
-          "id": "65xixzzq",
-          "corpus": "cantohok",
-          "line": "65xixzzq"
-        }
-      ]
+      "word": "estimate"
     }
   ],
   "traditional": "估價",
   "jyutping": "gu2 gaa3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "about money value. For guessing in general, use [估 gu2](rgtx8vnn)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "x6x2gjqx",
+      "corpus": "cantohok",
+      "line": "x6x2gjqx"
+    },
+    {
+      "id": "65xixzzq",
+      "corpus": "cantohok",
+      "line": "65xixzzq"
+    }
+  ]
 }

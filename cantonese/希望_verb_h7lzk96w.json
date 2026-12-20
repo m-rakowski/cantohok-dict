@@ -1,65 +1,61 @@
 {
   "id": "h7lzk96w",
   "partOfSpeech": "verb",
+  "meaning": "to want something to happen",
   "english": [
     {
       "id": "9jp86wwj",
-      "word": "hope",
-      "meaning": "to want something to happen",
-      "note": "can start a sentence with no \"I\": 希望你鍾意食辣啦 hei1 mong6 nei5 zung1 ji3 sik6 laat6 laa1 \"I hope you like spicy food\". To wish someone well, eg. for a birthday, use [祝 zuk1](jtdh4r73)",
-      "exampleSentences": [
-        {
-          "id": "c0eiv4lg",
-          "corpus": "tatoeba",
-          "line": "5374520"
-        },
-        {
-          "id": "84csx8e7",
-          "corpus": "tatoeba",
-          "line": "5730013"
-        },
-        {
-          "id": "j0chsk19",
-          "corpus": "tatoeba",
-          "line": "6477969"
-        },
-        {
-          "id": "3kp98ux0",
-          "corpus": "tatoeba",
-          "line": "4778628"
-        },
-        {
-          "id": "ut466751",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38870786"
-        },
-        {
-          "id": "zadrkdyv",
-          "corpus": "cantohok",
-          "line": "dywoz0c4"
-        },
-        {
-          "id": "8na01prh",
-          "corpus": "cantohok",
-          "line": "bquy0aki"
-        }
-      ]
+      "word": "hope"
     },
     {
       "id": "diq96qy0",
-      "word": "wish",
-      "meaning": "to want something to happen",
-      "note": "can start a sentence with no \"I\": 希望你鍾意食辣啦 hei1 mong6 nei5 zung1 ji3 sik6 laat6 laa1 \"I hope you like spicy food\". To wish someone well, eg. for a birthday, use [祝 zuk1](jtdh4r73)",
-      "exampleSentences": [
-        {
-          "id": "igvzl4th",
-          "corpus": "tatoeba",
-          "line": "6107238"
-        }
-      ]
+      "word": "wish"
     }
   ],
   "traditional": "希望",
   "jyutping": "hei1 mong6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "can start a sentence with no \"I\": 希望你鍾意食辣啦 hei1 mong6 nei5 zung1 ji3 sik6 laat6 laa1 \"I hope you like spicy food\". To wish someone well, eg. for a birthday, use [祝 zuk1](jtdh4r73)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "c0eiv4lg",
+      "corpus": "tatoeba",
+      "line": "5374520"
+    },
+    {
+      "id": "84csx8e7",
+      "corpus": "tatoeba",
+      "line": "5730013"
+    },
+    {
+      "id": "j0chsk19",
+      "corpus": "tatoeba",
+      "line": "6477969"
+    },
+    {
+      "id": "3kp98ux0",
+      "corpus": "tatoeba",
+      "line": "4778628"
+    },
+    {
+      "id": "ut466751",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38870786"
+    },
+    {
+      "id": "zadrkdyv",
+      "corpus": "cantohok",
+      "line": "dywoz0c4"
+    },
+    {
+      "id": "8na01prh",
+      "corpus": "cantohok",
+      "line": "bquy0aki"
+    },
+    {
+      "id": "igvzl4th",
+      "corpus": "tatoeba",
+      "line": "6107238"
+    }
+  ]
 }

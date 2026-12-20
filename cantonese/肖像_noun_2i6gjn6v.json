@@ -1,36 +1,32 @@
 {
   "id": "2i6gjn6v",
   "partOfSpeech": "noun",
+  "meaning": "portrait or likeness of a person",
   "english": [
     {
       "id": "lm62nk7y",
-      "word": "likeness",
-      "meaning": "portrait or likeness of a person",
-      "register": "written",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "2zdu2pow",
-          "corpus": "cantohok",
-          "line": "2zdu2pow"
-        }
-      ]
+      "word": "likeness"
     },
     {
       "id": "zrf3gdb2",
-      "word": "portrait",
-      "meaning": "portrait or likeness of a person",
-      "note": "written and formal",
-      "exampleSentences": [
-        {
-          "id": "199kao3n",
-          "corpus": "cantohok",
-          "line": "199kao3n"
-        }
-      ]
+      "word": "portrait"
     }
   ],
   "traditional": "肖像",
   "jyutping": "ciu3 zoeng6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and formal",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2zdu2pow",
+      "corpus": "cantohok",
+      "line": "2zdu2pow"
+    },
+    {
+      "id": "199kao3n",
+      "corpus": "cantohok",
+      "line": "199kao3n"
+    }
+  ]
 }

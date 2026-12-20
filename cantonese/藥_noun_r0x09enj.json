@@ -1,81 +1,75 @@
 {
   "id": "r0x09enj",
   "partOfSpeech": "noun",
+  "meaning": "medicine for treating illness",
   "english": [
     {
       "id": "6i8l92in",
-      "word": "medicine",
-      "meaning": "medicine for treating illness",
-      "note": "you \"eat\" it: [食藥 sik6 joek6](kk10o2gn) \"take medicine\". Buy it at a [藥房 joek6 fong4](en1t89g3) \"pharmacy\". For illegal drugs, say [毒品 duk6 ban2](6s4ld9vy).",
-      "exampleSentences": [
-        {
-          "id": "6itryl0y",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39412041"
-        },
-        {
-          "id": "v4jxcmy7",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40859157"
-        },
-        {
-          "id": "gofwq46s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39588108"
-        },
-        {
-          "id": "inwjgsxe",
-          "corpus": "cantohok",
-          "line": "inwjgsxe"
-        },
-        {
-          "id": "2riv7u5g",
-          "corpus": "cantohok",
-          "line": "2riv7u5g"
-        },
-        {
-          "id": "szae8n5y",
-          "corpus": "tatoeba",
-          "line": "7996176"
-        },
-        {
-          "id": "t8lovjsn",
-          "corpus": "cantohok",
-          "line": "yotb6mlo"
-        },
-        {
-          "id": "j7g4h6fm",
-          "corpus": "tatoeba",
-          "line": "585677"
-        },
-        {
-          "id": "sknvitxa",
-          "corpus": "tatoeba",
-          "line": "3500970"
-        },
-        {
-          "id": "zar2bd8h",
-          "corpus": "hambaanglaang",
-          "line": "00004#0013"
-        }
-      ]
+      "word": "medicine"
     },
     {
       "id": "uf79ysx4",
-      "word": "medication",
-      "meaning": "medicine for treating illness",
-      "note": "you \"eat\" it: [食藥 sik6 joek6](kk10o2gn) \"take medicine\". Buy it at a [藥房 joek6 fong4](en1t89g3) \"pharmacy\". For illegal drugs, say [毒品 duk6 ban2](6s4ld9vy).",
-      "exampleSentences": []
+      "word": "medication"
     },
     {
       "id": "4pbsxygr",
-      "word": "drug",
-      "meaning": "medicine for treating illness",
-      "note": "you \"eat\" it: [食藥 sik6 joek6](kk10o2gn) \"take medicine\". Buy it at a [藥房 joek6 fong4](en1t89g3) \"pharmacy\". For illegal drugs, say [毒品 duk6 ban2](6s4ld9vy).",
-      "exampleSentences": []
+      "word": "drug"
     }
   ],
   "traditional": "藥",
   "jyutping": "joek6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "you \"eat\" it: [食藥 sik6 joek6](kk10o2gn) \"take medicine\". Buy it at a [藥房 joek6 fong4](en1t89g3) \"pharmacy\". For illegal drugs, say [毒品 duk6 ban2](6s4ld9vy).",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "6itryl0y",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39412041"
+    },
+    {
+      "id": "v4jxcmy7",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40859157"
+    },
+    {
+      "id": "gofwq46s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39588108"
+    },
+    {
+      "id": "inwjgsxe",
+      "corpus": "cantohok",
+      "line": "inwjgsxe"
+    },
+    {
+      "id": "2riv7u5g",
+      "corpus": "cantohok",
+      "line": "2riv7u5g"
+    },
+    {
+      "id": "szae8n5y",
+      "corpus": "tatoeba",
+      "line": "7996176"
+    },
+    {
+      "id": "t8lovjsn",
+      "corpus": "cantohok",
+      "line": "yotb6mlo"
+    },
+    {
+      "id": "j7g4h6fm",
+      "corpus": "tatoeba",
+      "line": "585677"
+    },
+    {
+      "id": "sknvitxa",
+      "corpus": "tatoeba",
+      "line": "3500970"
+    },
+    {
+      "id": "zar2bd8h",
+      "corpus": "hambaanglaang",
+      "line": "00004#0013"
+    }
+  ]
 }

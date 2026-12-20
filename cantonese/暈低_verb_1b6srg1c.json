@@ -1,55 +1,51 @@
 {
   "id": "1b6srg1c",
   "partOfSpeech": "verb",
+  "meaning": "to faint, pass out and collapse",
   "english": [
     {
       "id": "mtbv9y0e",
-      "word": "faint",
-      "meaning": "to faint, pass out and collapse",
-      "note": "Careful: [暈 wan4](lnbzayfz) on its own is \"dizzy\"; 暈低 wan4 dai1 means actually passing out",
-      "exampleSentences": [
-        {
-          "id": "qwrsjxqd",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39198417"
-        },
-        {
-          "id": "p7irqxpo",
-          "corpus": "cantohok",
-          "line": "p7irqxpo"
-        },
-        {
-          "id": "vbkykt0h",
-          "corpus": "cantohok",
-          "line": "duin2x4b"
-        },
-        {
-          "id": "wyo3uwoe",
-          "corpus": "cantohok",
-          "line": "lg1fsh6l"
-        },
-        {
-          "id": "za0cxfh5",
-          "corpus": "cantohok",
-          "line": "ievewvx7"
-        }
-      ]
+      "word": "faint"
     },
     {
       "id": "gsqskk0z",
-      "word": "collapse",
-      "meaning": "to faint, pass out and collapse",
-      "note": "Careful: [暈 wan4](lnbzayfz) on its own is \"dizzy\"; 暈低 wan4 dai1 means actually passing out",
-      "exampleSentences": [
-        {
-          "id": "s35hbgp9",
-          "corpus": "cantohok",
-          "line": "s35hbgp9"
-        }
-      ]
+      "word": "collapse"
     }
   ],
   "traditional": "暈低",
   "jyutping": "wan4 dai1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "Careful: [暈 wan4](lnbzayfz) on its own is \"dizzy\"; 暈低 wan4 dai1 means actually passing out",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "qwrsjxqd",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39198417"
+    },
+    {
+      "id": "p7irqxpo",
+      "corpus": "cantohok",
+      "line": "p7irqxpo"
+    },
+    {
+      "id": "vbkykt0h",
+      "corpus": "cantohok",
+      "line": "duin2x4b"
+    },
+    {
+      "id": "wyo3uwoe",
+      "corpus": "cantohok",
+      "line": "lg1fsh6l"
+    },
+    {
+      "id": "za0cxfh5",
+      "corpus": "cantohok",
+      "line": "ievewvx7"
+    },
+    {
+      "id": "s35hbgp9",
+      "corpus": "cantohok",
+      "line": "s35hbgp9"
+    }
+  ]
 }

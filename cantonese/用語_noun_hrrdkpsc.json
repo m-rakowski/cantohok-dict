@@ -1,31 +1,31 @@
 {
   "id": "hrrdkpsc",
   "partOfSpeech": "noun",
+  "meaning": "terms and wording used in a field",
   "english": [
     {
       "id": "x0t0x7q1",
-      "word": "terminology",
-      "meaning": "terms and wording used in a field",
-      "exampleSentences": [
-        {
-          "id": "kbioiruq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155999"
-        },
-        {
-          "id": "zscd7bir",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40924807"
-        },
-        {
-          "id": "4r1zfdpq",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40997312"
-        }
-      ]
+      "word": "terminology"
     }
   ],
   "traditional": "用語",
   "jyutping": "jung6 jyu5",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "kbioiruq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155999"
+    },
+    {
+      "id": "zscd7bir",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40924807"
+    },
+    {
+      "id": "4r1zfdpq",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40997312"
+    }
+  ]
 }

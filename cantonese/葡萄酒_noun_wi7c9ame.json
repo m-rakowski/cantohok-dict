@@ -1,33 +1,33 @@
 {
   "id": "wi7c9ame",
   "partOfSpeech": "noun",
+  "meaning": "alcoholic drink made from grapes",
   "english": [
     {
       "id": "bu5b6bon",
-      "word": "wine",
-      "meaning": "alcoholic drink made from grapes",
-      "register": "written",
-      "note": "written and more formal; in speech people often name the kind, eg. [紅酒 hung4 zau2](lemmbr53) \"red wine\"",
-      "exampleSentences": [
-        {
-          "id": "n4nbf4ri",
-          "corpus": "cantohok",
-          "line": "n4nbf4ri"
-        },
-        {
-          "id": "0uk3qjej",
-          "corpus": "tatoeba",
-          "line": "417747"
-        },
-        {
-          "id": "zszrrv2c",
-          "corpus": "tatoeba",
-          "line": "5761096"
-        }
-      ]
+      "word": "wine"
     }
   ],
   "traditional": "葡萄酒",
   "jyutping": "pou4 tou4 zau2",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "written and more formal; in speech people often name the kind, eg. [紅酒 hung4 zau2](lemmbr53) \"red wine\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "n4nbf4ri",
+      "corpus": "cantohok",
+      "line": "n4nbf4ri"
+    },
+    {
+      "id": "0uk3qjej",
+      "corpus": "tatoeba",
+      "line": "417747"
+    },
+    {
+      "id": "zszrrv2c",
+      "corpus": "tatoeba",
+      "line": "5761096"
+    }
+  ]
 }

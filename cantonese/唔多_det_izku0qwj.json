@@ -1,27 +1,27 @@
 {
   "id": "izku0qwj",
   "partOfSpeech": "det",
+  "meaning": "not much, not many",
   "english": [
     {
       "id": "p7hqbi7w",
-      "word": "little",
-      "meaning": "not much, not many",
-      "note": "can come after the thing: 我識嘅嘢唔多 ngo5 sik1 ge3 je5 m4 do1 \"I don't know much\". For \"a little\" in the sense of \"some\", use 少少 siu2 siu2.",
-      "exampleSentences": [
-        {
-          "id": "2yldwhjk",
-          "corpus": "cantohok",
-          "line": "2yldwhjk"
-        },
-        {
-          "id": "setb2011",
-          "corpus": "tatoeba",
-          "line": "6127128"
-        }
-      ]
+      "word": "little"
     }
   ],
   "traditional": "唔多",
   "jyutping": "m4 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "can come after the thing: 我識嘅嘢唔多 ngo5 sik1 ge3 je5 m4 do1 \"I don't know much\". For \"a little\" in the sense of \"some\", use 少少 siu2 siu2.",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "2yldwhjk",
+      "corpus": "cantohok",
+      "line": "2yldwhjk"
+    },
+    {
+      "id": "setb2011",
+      "corpus": "tatoeba",
+      "line": "6127128"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "qlgzsabu",
   "partOfSpeech": "noun",
+  "meaning": "the start, the first part",
   "english": [
     {
       "id": "ao67xap8",
-      "word": "beginning",
-      "meaning": "the start, the first part",
-      "note": "eg. 一開頭 jat1 hoi1 tau4 \"at first\": 我一開頭唔係好鍾意佢 ngo5 jat1 hoi1 tau4 m4 hai6 hou2 zung1 ji3 keoi5 \"at first I didn't really like him\"",
-      "exampleSentences": [
-        {
-          "id": "au96d3ts",
-          "corpus": "cantohok",
-          "line": "0oq2m3v8"
-        },
-        {
-          "id": "npxnrveo",
-          "corpus": "cantohok",
-          "line": "331mgmqf"
-        },
-        {
-          "id": "mmhttm2u",
-          "corpus": "cantohok",
-          "line": "f1go3ijo"
-        }
-      ]
+      "word": "beginning"
     },
     {
       "id": "84yjdexk",
-      "word": "outset",
-      "meaning": "the start, the first part",
-      "note": "eg. 一開頭 jat1 hoi1 tau4 \"at first\": 我一開頭唔係好鍾意佢 ngo5 jat1 hoi1 tau4 m4 hai6 hou2 zung1 ji3 keoi5 \"at first I didn't really like him\"",
-      "exampleSentences": [
-        {
-          "id": "p7g0ns4o",
-          "corpus": "hkcancor",
-          "line": "fa34c16bba6af4dd"
-        },
-        {
-          "id": "0sjzefkm",
-          "corpus": "tatoeba",
-          "line": "466297"
-        },
-        {
-          "id": "0sgfhny5",
-          "corpus": "cantohok",
-          "line": "0sgfhny5"
-        }
-      ]
+      "word": "outset"
     }
   ],
   "traditional": "開頭",
   "jyutping": "hoi1 tau4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "eg. 一開頭 jat1 hoi1 tau4 \"at first\": 我一開頭唔係好鍾意佢 ngo5 jat1 hoi1 tau4 m4 hai6 hou2 zung1 ji3 keoi5 \"at first I didn't really like him\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "au96d3ts",
+      "corpus": "cantohok",
+      "line": "0oq2m3v8"
+    },
+    {
+      "id": "npxnrveo",
+      "corpus": "cantohok",
+      "line": "331mgmqf"
+    },
+    {
+      "id": "mmhttm2u",
+      "corpus": "cantohok",
+      "line": "f1go3ijo"
+    },
+    {
+      "id": "p7g0ns4o",
+      "corpus": "hkcancor",
+      "line": "fa34c16bba6af4dd"
+    },
+    {
+      "id": "0sjzefkm",
+      "corpus": "tatoeba",
+      "line": "466297"
+    },
+    {
+      "id": "0sgfhny5",
+      "corpus": "cantohok",
+      "line": "0sgfhny5"
+    }
+  ]
 }

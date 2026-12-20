@@ -1,27 +1,27 @@
 {
   "id": "647lqz8e",
   "partOfSpeech": "conj",
+  "meaning": "not until; only after",
   "english": [
     {
       "id": "a6mlqj9q",
-      "word": "till",
-      "meaning": "not until; only after",
-      "note": "the \"until\" part goes first, between 等到 and 先, and the action comes after 先: 等到放工先食飯 dang2 dou3 fong3 gung1 sin1 sik6 faan6 \"not eat until after work\"",
-      "exampleSentences": [
-        {
-          "id": "97kmkizt",
-          "corpus": "cantohok",
-          "line": "97kmkizt"
-        },
-        {
-          "id": "v5ell66f",
-          "corpus": "tatoeba",
-          "line": "3364674"
-        }
-      ]
+      "word": "till"
     }
   ],
   "traditional": "等到…先",
   "jyutping": "dang2 dou3 … sin1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "the \"until\" part goes first, between 等到 and 先, and the action comes after 先: 等到放工先食飯 dang2 dou3 fong3 gung1 sin1 sik6 faan6 \"not eat until after work\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "97kmkizt",
+      "corpus": "cantohok",
+      "line": "97kmkizt"
+    },
+    {
+      "id": "v5ell66f",
+      "corpus": "tatoeba",
+      "line": "3364674"
+    }
+  ]
 }

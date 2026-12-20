@@ -1,27 +1,27 @@
 {
   "id": "jmafhnwp",
   "partOfSpeech": "verb",
+  "meaning": "send by email",
   "english": [
     {
       "id": "ri0mtb5y",
-      "word": "email",
-      "meaning": "send by email",
-      "note": "the same word is also the noun [電郵 din6 jau4](a9x5rhnp) \"an email\"",
-      "exampleSentences": [
-        {
-          "id": "q2fmn9rg",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40909989"
-        },
-        {
-          "id": "a75dyjyq",
-          "corpus": "cantohok",
-          "line": "a75dyjyq"
-        }
-      ]
+      "word": "email"
     }
   ],
   "traditional": "電郵",
   "jyutping": "din6 jau4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the same word is also the noun [電郵 din6 jau4](a9x5rhnp) \"an email\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "q2fmn9rg",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40909989"
+    },
+    {
+      "id": "a75dyjyq",
+      "corpus": "cantohok",
+      "line": "a75dyjyq"
+    }
+  ]
 }

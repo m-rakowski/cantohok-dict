@@ -1,27 +1,27 @@
 {
   "id": "r9z8dsnb",
   "partOfSpeech": "verb",
+  "meaning": "come up, towards the speaker",
   "english": [
     {
       "id": "2rho96lf",
-      "word": "come up",
-      "meaning": "come up, towards the speaker",
-      "note": "in Cantonese usually written 上嚟, said the same way. Going up away from the speaker is [上去 soeng5 heoi3](zd18e3rc)",
-      "exampleSentences": [
-        {
-          "id": "0vsm37mn",
-          "corpus": "hkcancor",
-          "line": "950844a4d05abd61"
-        },
-        {
-          "id": "m7gg8f3x",
-          "corpus": "hkcancor",
-          "line": "df5cd785cf390b18"
-        }
-      ]
+      "word": "come up"
     }
   ],
   "traditional": "上來",
   "jyutping": "soeng5 lai4",
-  "cantonesePartOfSpeech": "verb"
+  "note": "in Cantonese usually written 上嚟, said the same way. Going up away from the speaker is [上去 soeng5 heoi3](zd18e3rc)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0vsm37mn",
+      "corpus": "hkcancor",
+      "line": "950844a4d05abd61"
+    },
+    {
+      "id": "m7gg8f3x",
+      "corpus": "hkcancor",
+      "line": "df5cd785cf390b18"
+    }
+  ]
 }

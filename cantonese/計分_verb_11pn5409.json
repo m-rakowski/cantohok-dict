@@ -1,26 +1,26 @@
 {
   "id": "11pn5409",
   "partOfSpeech": "verb",
+  "meaning": "to keep or work out the score",
   "english": [
     {
       "id": "h8l16srq",
-      "word": "score",
-      "meaning": "to keep or work out the score",
-      "exampleSentences": [
-        {
-          "id": "xvoflqrh",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33504771"
-        },
-        {
-          "id": "zprupnas",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966352"
-        }
-      ]
+      "word": "score"
     }
   ],
   "traditional": "計分",
   "jyutping": "gai3 fan1",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xvoflqrh",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33504771"
+    },
+    {
+      "id": "zprupnas",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966352"
+    }
+  ]
 }

@@ -1,35 +1,31 @@
 {
   "id": "78sn9baf",
   "partOfSpeech": "adj",
+  "meaning": "underage, not yet a legal adult",
   "english": [
     {
       "id": "4m6qk8cz",
-      "word": "minor",
-      "meaning": "underage, not yet a legal adult",
-      "note": "opposite: [成年 sing4 nin4](voae0lwy) \"adult\"",
-      "exampleSentences": [
-        {
-          "id": "qj0amp1o",
-          "corpus": "cantohok",
-          "line": "qj0amp1o"
-        }
-      ]
+      "word": "minor"
     },
     {
       "id": "1fiv4wen",
-      "word": "underage",
-      "meaning": "underage, not yet a legal adult",
-      "note": "opposite: [成年 sing4 nin4](voae0lwy) \"adult\"",
-      "exampleSentences": [
-        {
-          "id": "t95ln8dw",
-          "corpus": "cantohok",
-          "line": "t95ln8dw"
-        }
-      ]
+      "word": "underage"
     }
   ],
   "traditional": "未成年",
   "jyutping": "mei6 sing4 nin4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "opposite: [成年 sing4 nin4](voae0lwy) \"adult\"",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "qj0amp1o",
+      "corpus": "cantohok",
+      "line": "qj0amp1o"
+    },
+    {
+      "id": "t95ln8dw",
+      "corpus": "cantohok",
+      "line": "t95ln8dw"
+    }
+  ]
 }

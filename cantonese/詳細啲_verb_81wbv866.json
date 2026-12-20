@@ -1,27 +1,27 @@
 {
   "id": "81wbv866",
   "partOfSpeech": "verb",
+  "meaning": "expand on something, give more detail",
   "english": [
     {
       "id": "t1x6rcn8",
-      "word": "expand",
-      "meaning": "expand on something, give more detail",
-      "note": "goes after a verb such as [講 gong2](mflkr3jo) \"speak\" or [寫 se2](1dtt96xn) \"write\"",
-      "exampleSentences": [
-        {
-          "id": "hnfitni5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40759807"
-        },
-        {
-          "id": "wf9gw64f",
-          "corpus": "cantohok",
-          "line": "wf9gw64f"
-        }
-      ]
+      "word": "expand"
     }
   ],
   "traditional": "詳細啲",
   "jyutping": "coeng4 sai3 di1",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes after a verb such as [講 gong2](mflkr3jo) \"speak\" or [寫 se2](1dtt96xn) \"write\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "hnfitni5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40759807"
+    },
+    {
+      "id": "wf9gw64f",
+      "corpus": "cantohok",
+      "line": "wf9gw64f"
+    }
+  ]
 }

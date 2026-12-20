@@ -1,64 +1,61 @@
 {
   "id": "bxuo09q2",
   "partOfSpeech": "noun",
+  "meaning": "place where films are shown",
   "english": [
     {
       "id": "uttfmc7m",
-      "word": "cinema",
-      "meaning": "place where films are shown",
-      "note": "counted with [間 gaan1](3e6cwqp4). Eg. 去戲院睇戲 heoi3 hei3 jyun2 tai2 hei3 \"go to the cinema to see a film\"",
-      "exampleSentences": [
-        {
-          "id": "tlfyawh6",
-          "corpus": "tatoeba",
-          "line": "7988224"
-        },
-        {
-          "id": "b0kdwtfl",
-          "corpus": "tatoeba",
-          "line": "470960"
-        },
-        {
-          "id": "8gcvdq1t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32867081"
-        },
-        {
-          "id": "n2v92mcp",
-          "corpus": "cantohok",
-          "line": "n2v92mcp"
-        },
-        {
-          "id": "qshryn93",
-          "corpus": "cantohok",
-          "line": "qshryn93"
-        },
-        {
-          "id": "jblkp436",
-          "corpus": "cantohok",
-          "line": "tepw6f8s"
-        },
-        {
-          "id": "6sqyb3qa",
-          "corpus": "cantohok",
-          "line": "qzxnj53b"
-        },
-        {
-          "id": "4hymyuh0",
-          "corpus": "cantohok",
-          "line": "oplx3314"
-        }
-      ]
+      "word": "cinema"
     },
     {
       "id": "e4jyj2yk",
-      "word": "movie theater",
-      "meaning": "place where films are shown",
-      "note": "counted with [間 gaan1](3e6cwqp4). Eg. 去戲院睇戲 heoi3 hei3 jyun2 tai2 hei3 \"go to the cinema to see a film\"",
-      "exampleSentences": []
+      "word": "movie theater"
     }
   ],
   "traditional": "戲院",
   "jyutping": "hei3 jyun2",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [間 gaan1](3e6cwqp4). Eg. 去戲院睇戲 heoi3 hei3 jyun2 tai2 hei3 \"go to the cinema to see a film\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "tlfyawh6",
+      "corpus": "tatoeba",
+      "line": "7988224"
+    },
+    {
+      "id": "b0kdwtfl",
+      "corpus": "tatoeba",
+      "line": "470960"
+    },
+    {
+      "id": "8gcvdq1t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32867081"
+    },
+    {
+      "id": "n2v92mcp",
+      "corpus": "cantohok",
+      "line": "n2v92mcp"
+    },
+    {
+      "id": "qshryn93",
+      "corpus": "cantohok",
+      "line": "qshryn93"
+    },
+    {
+      "id": "jblkp436",
+      "corpus": "cantohok",
+      "line": "tepw6f8s"
+    },
+    {
+      "id": "6sqyb3qa",
+      "corpus": "cantohok",
+      "line": "qzxnj53b"
+    },
+    {
+      "id": "4hymyuh0",
+      "corpus": "cantohok",
+      "line": "oplx3314"
+    }
+  ]
 }

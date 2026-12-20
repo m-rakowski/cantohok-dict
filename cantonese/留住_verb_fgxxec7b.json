@@ -1,43 +1,40 @@
 {
   "id": "fgxxec7b",
   "partOfSpeech": "verb",
+  "meaning": "keep, stop from leaving or being lost",
   "english": [
     {
       "id": "fld4dpck",
-      "word": "retain",
-      "meaning": "keep, stop from leaving or being lost",
-      "exampleSentences": [
-        {
-          "id": "xka3h4t0",
-          "corpus": "cantohok",
-          "line": "xka3h4t0"
-        }
-      ]
+      "word": "retain"
     },
     {
       "id": "kauroa57",
-      "word": "keep",
-      "meaning": "keep, stop from leaving or being lost",
-      "exampleSentences": [
-        {
-          "id": "2vvhet7d",
-          "corpus": "cantohok",
-          "line": "2vvhet7d"
-        },
-        {
-          "id": "dbvniphp",
-          "corpus": "cantohok",
-          "line": "xgjeixfr"
-        },
-        {
-          "id": "s4011rv5",
-          "corpus": "cantohok",
-          "line": "lfe9hxzd"
-        }
-      ]
+      "word": "keep"
     }
   ],
   "traditional": "留住",
   "jyutping": "lau4 zyu6",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "xka3h4t0",
+      "corpus": "cantohok",
+      "line": "xka3h4t0"
+    },
+    {
+      "id": "2vvhet7d",
+      "corpus": "cantohok",
+      "line": "2vvhet7d"
+    },
+    {
+      "id": "dbvniphp",
+      "corpus": "cantohok",
+      "line": "xgjeixfr"
+    },
+    {
+      "id": "s4011rv5",
+      "corpus": "cantohok",
+      "line": "lfe9hxzd"
+    }
+  ]
 }

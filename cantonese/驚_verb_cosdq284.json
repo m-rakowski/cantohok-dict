@@ -1,45 +1,41 @@
 {
   "id": "cosdq284",
   "partOfSpeech": "verb",
+  "meaning": "to be scared of, to fear",
   "english": [
     {
       "id": "qdwqzc9x",
-      "word": "fear",
-      "meaning": "to be scared of, to fear",
-      "note": "in speech, \"be afraid\" is usually read [驚 geng1](zx192huh). The ging1 reading is mostly heard inside longer words, eg. [驚喜 ging1 hei2](vjy5l2ga) \"surprise\"",
-      "exampleSentences": [
-        {
-          "id": "up67io22",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38884693"
-        },
-        {
-          "id": "053kujwv",
-          "corpus": "cantohok",
-          "line": "053kujwv"
-        },
-        {
-          "id": "jg8afut3",
-          "corpus": "cantohok",
-          "line": "i1juu9xr"
-        }
-      ]
+      "word": "fear"
     },
     {
       "id": "iz1qwx3n",
-      "word": "be afraid",
-      "meaning": "to be scared of, to fear",
-      "note": "in speech, \"be afraid\" is usually read [驚 geng1](zx192huh). The ging1 reading is mostly heard inside longer words, eg. [驚喜 ging1 hei2](vjy5l2ga) \"surprise\"",
-      "exampleSentences": [
-        {
-          "id": "w92e9hzz",
-          "corpus": "cantohok",
-          "line": "w92e9hzz"
-        }
-      ]
+      "word": "be afraid"
     }
   ],
   "traditional": "驚",
   "jyutping": "ging1",
-  "cantonesePartOfSpeech": "verb"
+  "note": "in speech, \"be afraid\" is usually read [驚 geng1](zx192huh). The ging1 reading is mostly heard inside longer words, eg. [驚喜 ging1 hei2](vjy5l2ga) \"surprise\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "up67io22",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38884693"
+    },
+    {
+      "id": "053kujwv",
+      "corpus": "cantohok",
+      "line": "053kujwv"
+    },
+    {
+      "id": "jg8afut3",
+      "corpus": "cantohok",
+      "line": "i1juu9xr"
+    },
+    {
+      "id": "w92e9hzz",
+      "corpus": "cantohok",
+      "line": "w92e9hzz"
+    }
+  ]
 }

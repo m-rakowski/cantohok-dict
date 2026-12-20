@@ -1,26 +1,26 @@
 {
   "id": "v93nyxxz",
   "partOfSpeech": "noun",
+  "meaning": "southeast",
   "english": [
     {
       "id": "o9l9g5ue",
-      "word": "southeast",
-      "meaning": "southeast",
-      "exampleSentences": [
-        {
-          "id": "pidt20zv",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40876169"
-        },
-        {
-          "id": "lpcuatcf",
-          "corpus": "cantohok",
-          "line": "lpcuatcf"
-        }
-      ]
+      "word": "southeast"
     }
   ],
   "traditional": "東南",
   "jyutping": "dung1 naam4",
-  "cantonesePartOfSpeech": "direction word"
+  "cantonesePartOfSpeech": "direction word",
+  "exampleSentences": [
+    {
+      "id": "pidt20zv",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40876169"
+    },
+    {
+      "id": "lpcuatcf",
+      "corpus": "cantohok",
+      "line": "lpcuatcf"
+    }
+  ]
 }

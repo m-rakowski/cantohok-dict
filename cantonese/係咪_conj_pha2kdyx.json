@@ -1,42 +1,42 @@
 {
   "id": "pha2kdyx",
   "partOfSpeech": "conj",
+  "meaning": "whether, in a yes-or-no question",
   "english": [
     {
       "id": "parkiu5u",
-      "word": "if",
-      "meaning": "whether, in a yes-or-no question",
-      "note": "for \"ask if\": 佢問我係咪好忙 keoi5 man6 ngo5 hai6 mai6 hou2 mong4 \"he asked me if I was busy\". Careful: for \"if\" meaning \"supposing\", use [如果 jyu4 gwo2](jns0hjya)",
-      "exampleSentences": [
-        {
-          "id": "wuvbbly2",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_33373543"
-        },
-        {
-          "id": "n00tmban",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057973"
-        },
-        {
-          "id": "d1972mae",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40800118"
-        },
-        {
-          "id": "lyqpmyg5",
-          "corpus": "tatoeba",
-          "line": "5373620"
-        },
-        {
-          "id": "bnbpwwzw",
-          "corpus": "cantohok",
-          "line": "bnbpwwzw"
-        }
-      ]
+      "word": "if"
     }
   ],
   "traditional": "係咪",
   "jyutping": "hai6 mai6",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "for \"ask if\": 佢問我係咪好忙 keoi5 man6 ngo5 hai6 mai6 hou2 mong4 \"he asked me if I was busy\". Careful: for \"if\" meaning \"supposing\", use [如果 jyu4 gwo2](jns0hjya)",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "wuvbbly2",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_33373543"
+    },
+    {
+      "id": "n00tmban",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057973"
+    },
+    {
+      "id": "d1972mae",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40800118"
+    },
+    {
+      "id": "lyqpmyg5",
+      "corpus": "tatoeba",
+      "line": "5373620"
+    },
+    {
+      "id": "bnbpwwzw",
+      "corpus": "cantohok",
+      "line": "bnbpwwzw"
+    }
+  ]
 }

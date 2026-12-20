@@ -1,74 +1,71 @@
 {
   "id": "k9vkt5eh",
   "partOfSpeech": "adj",
+  "meaning": "having something wrong with it",
   "english": [
     {
       "id": "e8s37rxk",
-      "word": "faulty",
-      "meaning": "having something wrong with it",
-      "note": "the same words also mean \"have a question\" or \"have a problem\", eg. in class. For something broken or out of order see: 壞 waai6",
-      "exampleSentences": [
-        {
-          "id": "vc6gva6i",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39005640"
-        },
-        {
-          "id": "pxjge8xm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_34300658"
-        },
-        {
-          "id": "snro8vns",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39155345"
-        },
-        {
-          "id": "m2iym2tl",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085761"
-        },
-        {
-          "id": "xhymqryj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39192661"
-        },
-        {
-          "id": "mp5ct5ln",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32298449"
-        },
-        {
-          "id": "kvpictb5",
-          "corpus": "cantohok",
-          "line": "3ae773zb"
-        },
-        {
-          "id": "4zs68ue3",
-          "corpus": "cantohok",
-          "line": "hjvfhtob"
-        },
-        {
-          "id": "kyivjdcu",
-          "corpus": "cantohok",
-          "line": "4a9ektia"
-        },
-        {
-          "id": "zectgcst",
-          "corpus": "cantohok",
-          "line": "zectgcst"
-        }
-      ]
+      "word": "faulty"
     },
     {
       "id": "dnbywnt6",
-      "word": "defective",
-      "meaning": "having something wrong with it",
-      "note": "the same words also mean \"have a question\" or \"have a problem\", eg. in class. For something broken or out of order see: 壞 waai6",
-      "exampleSentences": []
+      "word": "defective"
     }
   ],
   "traditional": "有問題",
   "jyutping": "jau5 man6 tai4",
-  "cantonesePartOfSpeech": "adjective"
+  "note": "the same words also mean \"have a question\" or \"have a problem\", eg. in class. For something broken or out of order see: 壞 waai6",
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "vc6gva6i",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39005640"
+    },
+    {
+      "id": "pxjge8xm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_34300658"
+    },
+    {
+      "id": "snro8vns",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39155345"
+    },
+    {
+      "id": "m2iym2tl",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085761"
+    },
+    {
+      "id": "xhymqryj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39192661"
+    },
+    {
+      "id": "mp5ct5ln",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32298449"
+    },
+    {
+      "id": "kvpictb5",
+      "corpus": "cantohok",
+      "line": "3ae773zb"
+    },
+    {
+      "id": "4zs68ue3",
+      "corpus": "cantohok",
+      "line": "hjvfhtob"
+    },
+    {
+      "id": "kyivjdcu",
+      "corpus": "cantohok",
+      "line": "4a9ektia"
+    },
+    {
+      "id": "zectgcst",
+      "corpus": "cantohok",
+      "line": "zectgcst"
+    }
+  ]
 }

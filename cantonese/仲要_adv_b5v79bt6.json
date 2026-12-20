@@ -1,47 +1,47 @@
 {
   "id": "b5v79bt6",
   "partOfSpeech": "adv",
+  "meaning": "what's more, on top of that",
   "english": [
     {
       "id": "a3cvdl50",
-      "word": "moreover",
-      "meaning": "what's more, on top of that",
-      "note": "Careful: can also mean \"still need to\", from [仲 zung6](hvc04qxf) \"still\" and [要 jiu3](ud1x9mop) \"need\", so go by the context",
-      "exampleSentences": [
-        {
-          "id": "qplxd7ro",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40803618"
-        },
-        {
-          "id": "6iq5gt2x",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38931065"
-        },
-        {
-          "id": "jlsn86l1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41061971"
-        },
-        {
-          "id": "ro9v4zd8",
-          "corpus": "cantohok",
-          "line": "ro9v4zd8"
-        },
-        {
-          "id": "x7e2p8it",
-          "corpus": "cantohok",
-          "line": "5biuqb69"
-        },
-        {
-          "id": "h7igamsi",
-          "corpus": "cantohok",
-          "line": "zyka4dxh"
-        }
-      ]
+      "word": "moreover"
     }
   ],
   "traditional": "仲要",
   "jyutping": "zung6 jiu3",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "Careful: can also mean \"still need to\", from [仲 zung6](hvc04qxf) \"still\" and [要 jiu3](ud1x9mop) \"need\", so go by the context",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "qplxd7ro",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40803618"
+    },
+    {
+      "id": "6iq5gt2x",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38931065"
+    },
+    {
+      "id": "jlsn86l1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41061971"
+    },
+    {
+      "id": "ro9v4zd8",
+      "corpus": "cantohok",
+      "line": "ro9v4zd8"
+    },
+    {
+      "id": "x7e2p8it",
+      "corpus": "cantohok",
+      "line": "5biuqb69"
+    },
+    {
+      "id": "h7igamsi",
+      "corpus": "cantohok",
+      "line": "zyka4dxh"
+    }
+  ]
 }

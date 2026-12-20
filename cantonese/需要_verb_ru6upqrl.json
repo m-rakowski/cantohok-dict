@@ -1,70 +1,66 @@
 {
   "id": "ru6upqrl",
   "partOfSpeech": "verb",
+  "meaning": "to need or require",
   "english": [
     {
       "id": "ppghakde",
-      "word": "need",
-      "meaning": "to need or require",
-      "note": "takes a thing or an action: 我需要時間 ngo5 seoi1 jiu3 si4 gaan3 \"I need time\". To offer help, ask 需唔需要 seoi1 m4 seoi1 jiu3 \"do you need…?\". For \"need to\", everyday speech often uses just 要 jiu3.",
-      "exampleSentences": [
-        {
-          "id": "8kjsc2w0",
-          "corpus": "tatoeba",
-          "line": "5238147"
-        },
-        {
-          "id": "r60n4e57",
-          "corpus": "tatoeba",
-          "line": "1895356"
-        },
-        {
-          "id": "j6z4q46z",
-          "corpus": "cantohok",
-          "line": "79nqr4tl"
-        },
-        {
-          "id": "pne6k88s",
-          "corpus": "cantohok",
-          "line": "0bxfp28x"
-        },
-        {
-          "id": "u1pppyku",
-          "corpus": "hambaanglaang",
-          "line": "00004#0026"
-        },
-        {
-          "id": "go7kmnsy",
-          "corpus": "tatoeba",
-          "line": "2479074"
-        },
-        {
-          "id": "ateqr7nb",
-          "corpus": "tatoeba",
-          "line": "10645845"
-        },
-        {
-          "id": "etatj2z5",
-          "corpus": "cantohok",
-          "line": "0czbuqmy"
-        }
-      ]
+      "word": "need"
     },
     {
       "id": "7iz708rr",
-      "word": "require",
-      "meaning": "to need or require",
-      "note": "takes a thing or an action: 我需要時間 ngo5 seoi1 jiu3 si4 gaan3 \"I need time\". To offer help, ask 需唔需要 seoi1 m4 seoi1 jiu3 \"do you need…?\". For \"need to\", everyday speech often uses just 要 jiu3.",
-      "exampleSentences": [
-        {
-          "id": "e75k9z9o",
-          "corpus": "cantohok",
-          "line": "e75k9z9o"
-        }
-      ]
+      "word": "require"
     }
   ],
   "traditional": "需要",
   "jyutping": "seoi1 jiu3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "takes a thing or an action: 我需要時間 ngo5 seoi1 jiu3 si4 gaan3 \"I need time\". To offer help, ask 需唔需要 seoi1 m4 seoi1 jiu3 \"do you need…?\". For \"need to\", everyday speech often uses just 要 jiu3.",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "8kjsc2w0",
+      "corpus": "tatoeba",
+      "line": "5238147"
+    },
+    {
+      "id": "r60n4e57",
+      "corpus": "tatoeba",
+      "line": "1895356"
+    },
+    {
+      "id": "j6z4q46z",
+      "corpus": "cantohok",
+      "line": "79nqr4tl"
+    },
+    {
+      "id": "pne6k88s",
+      "corpus": "cantohok",
+      "line": "0bxfp28x"
+    },
+    {
+      "id": "u1pppyku",
+      "corpus": "hambaanglaang",
+      "line": "00004#0026"
+    },
+    {
+      "id": "go7kmnsy",
+      "corpus": "tatoeba",
+      "line": "2479074"
+    },
+    {
+      "id": "ateqr7nb",
+      "corpus": "tatoeba",
+      "line": "10645845"
+    },
+    {
+      "id": "etatj2z5",
+      "corpus": "cantohok",
+      "line": "0czbuqmy"
+    },
+    {
+      "id": "e75k9z9o",
+      "corpus": "cantohok",
+      "line": "e75k9z9o"
+    }
+  ]
 }

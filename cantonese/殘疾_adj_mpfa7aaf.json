@@ -1,38 +1,35 @@
 {
   "id": "mpfa7aaf",
   "partOfSpeech": "adj",
+  "meaning": "having a physical or mental disability",
   "english": [
     {
       "id": "qak77bkd",
-      "word": "handicapped",
-      "meaning": "having a physical or mental disability",
-      "exampleSentences": [
-        {
-          "id": "lcjnaa1l",
-          "corpus": "cantohok",
-          "line": "lcjnaa1l"
-        }
-      ]
+      "word": "handicapped"
     },
     {
       "id": "ueena9lc",
-      "word": "disabled",
-      "meaning": "having a physical or mental disability",
-      "exampleSentences": [
-        {
-          "id": "vd2bk1gw",
-          "corpus": "cantohok",
-          "line": "vd2bk1gw"
-        },
-        {
-          "id": "cim6u9p3",
-          "corpus": "cantohok",
-          "line": "ktje8hsq"
-        }
-      ]
+      "word": "disabled"
     }
   ],
   "traditional": "殘疾",
   "jyutping": "caan4 zat6",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "lcjnaa1l",
+      "corpus": "cantohok",
+      "line": "lcjnaa1l"
+    },
+    {
+      "id": "vd2bk1gw",
+      "corpus": "cantohok",
+      "line": "vd2bk1gw"
+    },
+    {
+      "id": "cim6u9p3",
+      "corpus": "cantohok",
+      "line": "ktje8hsq"
+    }
+  ]
 }

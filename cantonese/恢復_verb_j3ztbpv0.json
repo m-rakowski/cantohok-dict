@@ -1,40 +1,36 @@
 {
   "id": "j3ztbpv0",
   "partOfSpeech": "verb",
+  "meaning": "to regain health or strength",
   "english": [
     {
       "id": "z1s954oe",
-      "word": "rally",
-      "meaning": "to regain health or strength",
-      "note": "for getting better after being ill, 好返 hou2 faan1 is a handy spoken choice",
-      "exampleSentences": [
-        {
-          "id": "0d0zocad",
-          "corpus": "cantohok",
-          "line": "0d0zocad"
-        }
-      ]
+      "word": "rally"
     },
     {
       "id": "4b4yndwc",
-      "word": "recover",
-      "meaning": "to regain health or strength",
-      "note": "for getting better after being ill, 好返 hou2 faan1 is a handy spoken choice",
-      "exampleSentences": [
-        {
-          "id": "2j3x4mki",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_37567980"
-        },
-        {
-          "id": "yzzldgdh",
-          "corpus": "cantohok",
-          "line": "yzzldgdh"
-        }
-      ]
+      "word": "recover"
     }
   ],
   "traditional": "恢復",
   "jyutping": "fui1 fuk6",
-  "cantonesePartOfSpeech": "verb"
+  "note": "for getting better after being ill, 好返 hou2 faan1 is a handy spoken choice",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "0d0zocad",
+      "corpus": "cantohok",
+      "line": "0d0zocad"
+    },
+    {
+      "id": "2j3x4mki",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_37567980"
+    },
+    {
+      "id": "yzzldgdh",
+      "corpus": "cantohok",
+      "line": "yzzldgdh"
+    }
+  ]
 }

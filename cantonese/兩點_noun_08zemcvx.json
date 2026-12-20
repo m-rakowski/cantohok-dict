@@ -1,52 +1,52 @@
 {
   "id": "08zemcvx",
   "partOfSpeech": "noun",
+  "meaning": "2:00, the time",
   "english": [
     {
       "id": "vxury70x",
-      "word": "two o'clock",
-      "meaning": "2:00, the time",
-      "note": "Careful: \"two\" here is [兩 loeng5](utyxhpom), not [二 ji6](zoa8c1pc). Add 半 bun3 for half past: [兩點半 loeng5 dim2 bun3](i44cz9i3) \"half past two\"",
-      "exampleSentences": [
-        {
-          "id": "65jofdd1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32434455"
-        },
-        {
-          "id": "0nwr5q67",
-          "corpus": "hkcancor",
-          "line": "f6676bc61838aaa1"
-        },
-        {
-          "id": "iiadlm9y",
-          "corpus": "hkcancor",
-          "line": "2d05bd1fc342af18"
-        },
-        {
-          "id": "pkvuj2uy",
-          "corpus": "cantohok",
-          "line": "rvispm1b"
-        },
-        {
-          "id": "6dzeef4g",
-          "corpus": "cantohok",
-          "line": "8lgpa44w"
-        },
-        {
-          "id": "ru4kt397",
-          "corpus": "cantohok",
-          "line": "l12iafe8"
-        },
-        {
-          "id": "l4dq1aad",
-          "corpus": "tatoeba",
-          "line": "12080070"
-        }
-      ]
+      "word": "two o'clock"
     }
   ],
   "traditional": "兩點",
   "jyutping": "loeng5 dim2",
-  "cantonesePartOfSpeech": "time word"
+  "note": "Careful: \"two\" here is [兩 loeng5](utyxhpom), not [二 ji6](zoa8c1pc). Add 半 bun3 for half past: [兩點半 loeng5 dim2 bun3](i44cz9i3) \"half past two\"",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "65jofdd1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32434455"
+    },
+    {
+      "id": "0nwr5q67",
+      "corpus": "hkcancor",
+      "line": "f6676bc61838aaa1"
+    },
+    {
+      "id": "iiadlm9y",
+      "corpus": "hkcancor",
+      "line": "2d05bd1fc342af18"
+    },
+    {
+      "id": "pkvuj2uy",
+      "corpus": "cantohok",
+      "line": "rvispm1b"
+    },
+    {
+      "id": "6dzeef4g",
+      "corpus": "cantohok",
+      "line": "8lgpa44w"
+    },
+    {
+      "id": "ru4kt397",
+      "corpus": "cantohok",
+      "line": "l12iafe8"
+    },
+    {
+      "id": "l4dq1aad",
+      "corpus": "tatoeba",
+      "line": "12080070"
+    }
+  ]
 }

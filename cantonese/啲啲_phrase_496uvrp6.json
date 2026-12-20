@@ -1,37 +1,37 @@
 {
   "id": "496uvrp6",
   "partOfSpeech": "phrase",
+  "meaning": "a very small amount",
   "english": [
     {
       "id": "kwqpn7mr",
-      "word": "a tiny bit",
-      "meaning": "a very small amount",
-      "note": "goes after the verb: 食啲啲 sik6 di1 di1 \"eat a tiny bit\". Also said [一啲啲 jat1 di1 di1](nvke4fdo)",
-      "exampleSentences": [
-        {
-          "id": "nmfe79pj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31173710"
-        },
-        {
-          "id": "a4qk3dou",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_39114073"
-        },
-        {
-          "id": "bud8ymii",
-          "corpus": "hkcancor",
-          "line": "76f87197cd55a78a"
-        },
-        {
-          "id": "79jm4vfq",
-          "corpus": "hambaanglaang",
-          "line": "00038#0012"
-        }
-      ]
+      "word": "a tiny bit"
     }
   ],
   "traditional": "啲啲",
   "jyutping": "di1 di1",
-  "cantonesePartOfSpeech": "adverb"
+  "note": "goes after the verb: 食啲啲 sik6 di1 di1 \"eat a tiny bit\". Also said [一啲啲 jat1 di1 di1](nvke4fdo)",
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "nmfe79pj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31173710"
+    },
+    {
+      "id": "a4qk3dou",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_39114073"
+    },
+    {
+      "id": "bud8ymii",
+      "corpus": "hkcancor",
+      "line": "76f87197cd55a78a"
+    },
+    {
+      "id": "79jm4vfq",
+      "corpus": "hambaanglaang",
+      "line": "00038#0012"
+    }
+  ]
 }

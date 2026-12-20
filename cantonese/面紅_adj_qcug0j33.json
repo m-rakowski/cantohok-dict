@@ -1,26 +1,26 @@
 {
   "id": "qcug0j33",
   "partOfSpeech": "adj",
+  "meaning": "red in the face",
   "english": [
     {
       "id": "c71sxq3y",
-      "word": "flushed",
-      "meaning": "red in the face",
-      "exampleSentences": [
-        {
-          "id": "khvprm18",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272562"
-        },
-        {
-          "id": "vp3ex1sq",
-          "corpus": "cantohok",
-          "line": "vp3ex1sq"
-        }
-      ]
+      "word": "flushed"
     }
   ],
   "traditional": "面紅",
   "jyutping": "min6 hung4",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "khvprm18",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272562"
+    },
+    {
+      "id": "vp3ex1sq",
+      "corpus": "cantohok",
+      "line": "vp3ex1sq"
+    }
+  ]
 }

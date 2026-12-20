@@ -1,37 +1,37 @@
 {
   "id": "fbelzfsq",
   "partOfSpeech": "phrase",
+  "meaning": "that is what it means, said after an explanation",
   "english": [
     {
       "id": "2334c35q",
-      "word": "that means",
-      "meaning": "that is what it means, said after an explanation",
-      "note": "goes at the end, after the explanation, often with 即係 zik1 hai6 \"that is\": 即係人噉解 zik1 hai6 jan4 gam2 gaai2 \"it means 'person'\"",
-      "exampleSentences": [
-        {
-          "id": "yp9xggtz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31283676"
-        },
-        {
-          "id": "g0eghpur",
-          "corpus": "tatoeba",
-          "line": "402887"
-        },
-        {
-          "id": "hn3ipqs6",
-          "corpus": "wiktionary",
-          "line": "6d430f51637d"
-        },
-        {
-          "id": "xmmqy4r5",
-          "corpus": "wiktionary",
-          "line": "f8b132d7c8d8"
-        }
-      ]
+      "word": "that means"
     }
   ],
   "traditional": "噉解",
   "jyutping": "gam2 gaai2",
-  "cantonesePartOfSpeech": "fixed expression"
+  "note": "goes at the end, after the explanation, often with 即係 zik1 hai6 \"that is\": 即係人噉解 zik1 hai6 jan4 gam2 gaai2 \"it means 'person'\"",
+  "cantonesePartOfSpeech": "fixed expression",
+  "exampleSentences": [
+    {
+      "id": "yp9xggtz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31283676"
+    },
+    {
+      "id": "g0eghpur",
+      "corpus": "tatoeba",
+      "line": "402887"
+    },
+    {
+      "id": "hn3ipqs6",
+      "corpus": "wiktionary",
+      "line": "6d430f51637d"
+    },
+    {
+      "id": "xmmqy4r5",
+      "corpus": "wiktionary",
+      "line": "f8b132d7c8d8"
+    }
+  ]
 }

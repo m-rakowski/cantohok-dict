@@ -1,90 +1,79 @@
 {
   "id": "b4sjkg0e",
   "partOfSpeech": "noun",
+  "meaning": "a proposed idea, plan or piece of advice",
   "english": [
     {
       "id": "mi0l7nl5",
-      "word": "suggestion",
-      "meaning": "a proposed idea, plan or piece of advice",
-      "note": "counted with [個 go3](me4zcwcy): 我有一個建議 ngo5 jau5 jat1 go3 gin3 ji5 \"I have a suggestion\". Also the verb \"suggest\"",
-      "exampleSentences": [
-        {
-          "id": "i2afdyqj",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31885604"
-        },
-        {
-          "id": "ytk02cxi",
-          "corpus": "tatoeba",
-          "line": "5774648"
-        },
-        {
-          "id": "h5am5yy3",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38879833"
-        },
-        {
-          "id": "nx2jvfg0",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38921220"
-        },
-        {
-          "id": "jk9i6r1n",
-          "corpus": "cantohok",
-          "line": "jk9i6r1n"
-        },
-        {
-          "id": "i9hzcubd",
-          "corpus": "tatoeba",
-          "line": "5761192"
-        },
-        {
-          "id": "f541goi5",
-          "corpus": "cantohok",
-          "line": "uwlndl5n"
-        }
-      ]
+      "word": "suggestion"
     },
     {
       "id": "th5zk443",
-      "word": "advice",
-      "meaning": "a proposed idea, plan or piece of advice",
-      "note": "counted with [個 go3](me4zcwcy): 我有一個建議 ngo5 jau5 jat1 go3 gin3 ji5 \"I have a suggestion\". Also the verb \"suggest\"",
-      "exampleSentences": [
-        {
-          "id": "hu6fvu8q",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41036445"
-        },
-        {
-          "id": "uv548gu1",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32365900"
-        }
-      ]
+      "word": "advice"
     },
     {
       "id": "0cej54k6",
-      "word": "proposal",
-      "meaning": "a proposed idea, plan or piece of advice",
-      "note": "counted with [個 go3](me4zcwcy): 我有一個建議 ngo5 jau5 jat1 go3 gin3 ji5 \"I have a suggestion\". Also the verb \"suggest\"",
-      "exampleSentences": [
-        {
-          "id": "nerj8jiv",
-          "corpus": "cantohok",
-          "line": "nerj8jiv"
-        }
-      ]
+      "word": "proposal"
     },
     {
       "id": "76751fa2",
-      "word": "recommendation",
-      "meaning": "a proposed idea, plan or piece of advice",
-      "note": "counted with [個 go3](me4zcwcy): 我有一個建議 ngo5 jau5 jat1 go3 gin3 ji5 \"I have a suggestion\". Also the verb \"suggest\"",
-      "exampleSentences": []
+      "word": "recommendation"
     }
   ],
   "traditional": "建議",
   "jyutping": "gin3 ji5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "counted with [個 go3](me4zcwcy): 我有一個建議 ngo5 jau5 jat1 go3 gin3 ji5 \"I have a suggestion\". Also the verb \"suggest\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "i2afdyqj",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31885604"
+    },
+    {
+      "id": "ytk02cxi",
+      "corpus": "tatoeba",
+      "line": "5774648"
+    },
+    {
+      "id": "h5am5yy3",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38879833"
+    },
+    {
+      "id": "nx2jvfg0",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38921220"
+    },
+    {
+      "id": "jk9i6r1n",
+      "corpus": "cantohok",
+      "line": "jk9i6r1n"
+    },
+    {
+      "id": "i9hzcubd",
+      "corpus": "tatoeba",
+      "line": "5761192"
+    },
+    {
+      "id": "f541goi5",
+      "corpus": "cantohok",
+      "line": "uwlndl5n"
+    },
+    {
+      "id": "hu6fvu8q",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41036445"
+    },
+    {
+      "id": "uv548gu1",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32365900"
+    },
+    {
+      "id": "nerj8jiv",
+      "corpus": "cantohok",
+      "line": "nerj8jiv"
+    }
+  ]
 }

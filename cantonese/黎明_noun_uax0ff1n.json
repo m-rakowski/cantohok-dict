@@ -1,28 +1,28 @@
 {
   "id": "uax0ff1n",
   "partOfSpeech": "noun",
+  "meaning": "daybreak, just before sunrise",
   "english": [
     {
       "id": "itb18r28",
-      "word": "dawn",
-      "meaning": "daybreak, just before sunrise",
-      "register": "written",
-      "note": "formal or literary; in speech, usually [天光 tin1 gwong1](8mv51w7h)",
-      "exampleSentences": [
-        {
-          "id": "g473w6uu",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32288427"
-        },
-        {
-          "id": "87usmd62",
-          "corpus": "cantohok",
-          "line": "87usmd62"
-        }
-      ]
+      "word": "dawn"
     }
   ],
   "traditional": "黎明",
   "jyutping": "lai4 ming4",
-  "cantonesePartOfSpeech": "time word"
+  "register": "written",
+  "note": "formal or literary; in speech, usually [天光 tin1 gwong1](8mv51w7h)",
+  "cantonesePartOfSpeech": "time word",
+  "exampleSentences": [
+    {
+      "id": "g473w6uu",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32288427"
+    },
+    {
+      "id": "87usmd62",
+      "corpus": "cantohok",
+      "line": "87usmd62"
+    }
+  ]
 }

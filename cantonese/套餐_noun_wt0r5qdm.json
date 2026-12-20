@@ -1,44 +1,41 @@
 {
   "id": "wt0r5qdm",
   "partOfSpeech": "noun",
+  "meaning": "meal of several items sold together",
   "english": [
     {
       "id": "5x1nu7l7",
-      "word": "set meal",
-      "meaning": "meal of several items sold together",
-      "note": "look for it on menus when ordering, eg. at a fast food shop or a café. Counted with [個 go3](me4zcwcy)",
-      "exampleSentences": [
-        {
-          "id": "a90rsyo6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38966976"
-        },
-        {
-          "id": "dq4084ut",
-          "corpus": "cantohok",
-          "line": "37r4uzui"
-        },
-        {
-          "id": "918xoahw",
-          "corpus": "cantohok",
-          "line": "1ywylpax"
-        },
-        {
-          "id": "9vsqlesw",
-          "corpus": "cantohok",
-          "line": "dl0nw3m6"
-        }
-      ]
+      "word": "set meal"
     },
     {
       "id": "byn9wa0s",
-      "word": "combo",
-      "meaning": "meal of several items sold together",
-      "note": "look for it on menus when ordering, eg. at a fast food shop or a café. Counted with [個 go3](me4zcwcy)",
-      "exampleSentences": []
+      "word": "combo"
     }
   ],
   "traditional": "套餐",
   "jyutping": "tou3 caan1",
-  "cantonesePartOfSpeech": "noun"
+  "note": "look for it on menus when ordering, eg. at a fast food shop or a café. Counted with [個 go3](me4zcwcy)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "a90rsyo6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38966976"
+    },
+    {
+      "id": "dq4084ut",
+      "corpus": "cantohok",
+      "line": "37r4uzui"
+    },
+    {
+      "id": "918xoahw",
+      "corpus": "cantohok",
+      "line": "1ywylpax"
+    },
+    {
+      "id": "9vsqlesw",
+      "corpus": "cantohok",
+      "line": "dl0nw3m6"
+    }
+  ]
 }

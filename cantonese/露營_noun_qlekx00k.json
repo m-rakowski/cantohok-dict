@@ -1,36 +1,36 @@
 {
   "id": "qlekx00k",
   "partOfSpeech": "noun",
+  "meaning": "camping, the outdoor activity",
   "english": [
     {
       "id": "at53g63d",
-      "word": "camping",
-      "meaning": "camping, the outdoor activity",
-      "exampleSentences": [
-        {
-          "id": "ztjdgcsy",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40640297"
-        },
-        {
-          "id": "3xlzz58q",
-          "corpus": "cantohok",
-          "line": "3xlzz58q"
-        },
-        {
-          "id": "a58khbwu",
-          "corpus": "cantohok",
-          "line": "mlmrognt"
-        },
-        {
-          "id": "43r05g6c",
-          "corpus": "cantohok",
-          "line": "ynreulsk"
-        }
-      ]
+      "word": "camping"
     }
   ],
   "traditional": "露營",
   "jyutping": "lou6 jing4",
-  "cantonesePartOfSpeech": "verb"
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "ztjdgcsy",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40640297"
+    },
+    {
+      "id": "3xlzz58q",
+      "corpus": "cantohok",
+      "line": "3xlzz58q"
+    },
+    {
+      "id": "a58khbwu",
+      "corpus": "cantohok",
+      "line": "mlmrognt"
+    },
+    {
+      "id": "43r05g6c",
+      "corpus": "cantohok",
+      "line": "ynreulsk"
+    }
+  ]
 }

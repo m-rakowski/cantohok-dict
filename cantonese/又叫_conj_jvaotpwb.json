@@ -1,27 +1,27 @@
 {
   "id": "jvaotpwb",
   "partOfSpeech": "conj",
+  "meaning": "also known as",
   "english": [
     {
       "id": "4r05dpfi",
-      "word": "also called",
-      "meaning": "also known as",
-      "note": "goes between the two names of the same person, place or thing",
-      "exampleSentences": [
-        {
-          "id": "hbj68mvz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31263487"
-        },
-        {
-          "id": "gtyce3pn",
-          "corpus": "cantohok",
-          "line": "gtyce3pn"
-        }
-      ]
+      "word": "also called"
     }
   ],
   "traditional": "又叫",
   "jyutping": "jau6 giu3",
-  "cantonesePartOfSpeech": "conjunction"
+  "note": "goes between the two names of the same person, place or thing",
+  "cantonesePartOfSpeech": "conjunction",
+  "exampleSentences": [
+    {
+      "id": "hbj68mvz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31263487"
+    },
+    {
+      "id": "gtyce3pn",
+      "corpus": "cantohok",
+      "line": "gtyce3pn"
+    }
+  ]
 }

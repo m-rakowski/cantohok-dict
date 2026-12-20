@@ -1,34 +1,31 @@
 {
   "id": "xfu2mvzi",
   "partOfSpeech": "noun",
+  "meaning": "adult, a person who has come of age",
   "english": [
     {
       "id": "rhvemi4g",
-      "word": "adult",
-      "meaning": "adult, a person who has come of age",
-      "note": "a bit formal, stresses age. For \"grown-ups\" as opposed to kids, everyday speech often uses [大人 daai6 jan4](q62amga0)",
-      "exampleSentences": [
-        {
-          "id": "4pb03ue6",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38929207"
-        },
-        {
-          "id": "h3dvkrz1",
-          "corpus": "cantohok",
-          "line": "h3dvkrz1"
-        }
-      ]
+      "word": "adult"
     },
     {
       "id": "pzasedrv",
-      "word": "grown-up",
-      "meaning": "adult, a person who has come of age",
-      "note": "a bit formal, stresses age. For \"grown-ups\" as opposed to kids, everyday speech often uses [大人 daai6 jan4](q62amga0)",
-      "exampleSentences": []
+      "word": "grown-up"
     }
   ],
   "traditional": "成年人",
   "jyutping": "sing4 nin4 jan4",
-  "cantonesePartOfSpeech": "noun"
+  "note": "a bit formal, stresses age. For \"grown-ups\" as opposed to kids, everyday speech often uses [大人 daai6 jan4](q62amga0)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "4pb03ue6",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38929207"
+    },
+    {
+      "id": "h3dvkrz1",
+      "corpus": "cantohok",
+      "line": "h3dvkrz1"
+    }
+  ]
 }

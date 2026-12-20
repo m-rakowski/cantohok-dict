@@ -1,26 +1,26 @@
 {
   "id": "xvzi0znb",
   "partOfSpeech": "adj",
+  "meaning": "wireless, without cables",
   "english": [
     {
       "id": "a2iq7qdh",
-      "word": "wireless",
-      "meaning": "wireless, without cables",
-      "exampleSentences": [
-        {
-          "id": "3dhym20t",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32085866"
-        },
-        {
-          "id": "pzca1hy2",
-          "corpus": "hkcancor",
-          "line": "8ff8801735a06f22"
-        }
-      ]
+      "word": "wireless"
     }
   ],
   "traditional": "無線",
   "jyutping": "mou4 sin3",
-  "cantonesePartOfSpeech": "non-predicate adjective"
+  "cantonesePartOfSpeech": "non-predicate adjective",
+  "exampleSentences": [
+    {
+      "id": "3dhym20t",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32085866"
+    },
+    {
+      "id": "pzca1hy2",
+      "corpus": "hkcancor",
+      "line": "8ff8801735a06f22"
+    }
+  ]
 }

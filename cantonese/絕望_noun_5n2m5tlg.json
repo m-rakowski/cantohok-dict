@@ -1,38 +1,35 @@
 {
   "id": "5n2m5tlg",
   "partOfSpeech": "noun",
+  "meaning": "complete loss of hope",
   "english": [
     {
       "id": "mejefn3k",
-      "word": "despair",
-      "meaning": "complete loss of hope",
-      "exampleSentences": [
-        {
-          "id": "t8jjle9l",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31272385"
-        },
-        {
-          "id": "oyu52j52",
-          "corpus": "cantohok",
-          "line": "oyu52j52"
-        }
-      ]
+      "word": "despair"
     },
     {
       "id": "ptfnzs5h",
-      "word": "desperation",
-      "meaning": "complete loss of hope",
-      "exampleSentences": [
-        {
-          "id": "k9dhrq1x",
-          "corpus": "cantohok",
-          "line": "k9dhrq1x"
-        }
-      ]
+      "word": "desperation"
     }
   ],
   "traditional": "絕望",
   "jyutping": "zyut6 mong6",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "t8jjle9l",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31272385"
+    },
+    {
+      "id": "oyu52j52",
+      "corpus": "cantohok",
+      "line": "oyu52j52"
+    },
+    {
+      "id": "k9dhrq1x",
+      "corpus": "cantohok",
+      "line": "k9dhrq1x"
+    }
+  ]
 }

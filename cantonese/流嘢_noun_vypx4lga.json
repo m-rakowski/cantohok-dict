@@ -1,27 +1,27 @@
 {
   "id": "vypx4lga",
   "partOfSpeech": "noun",
+  "meaning": "fake or poor-quality stuff",
   "english": [
     {
       "id": "z6nks0zc",
-      "word": "shoddy goods",
-      "meaning": "fake or poor-quality stuff",
-      "note": "casual spoken word, covering both fakes and junk. Built on [流 lau4](nrh3bjo9) \"bogus\"",
-      "exampleSentences": [
-        {
-          "id": "y00md5fm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32386615"
-        },
-        {
-          "id": "m2h584u1",
-          "corpus": "cantohok",
-          "line": "m2h584u1"
-        }
-      ]
+      "word": "shoddy goods"
     }
   ],
   "traditional": "流嘢",
   "jyutping": "lau4 je5",
-  "cantonesePartOfSpeech": "noun"
+  "note": "casual spoken word, covering both fakes and junk. Built on [流 lau4](nrh3bjo9) \"bogus\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "y00md5fm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32386615"
+    },
+    {
+      "id": "m2h584u1",
+      "corpus": "cantohok",
+      "line": "m2h584u1"
+    }
+  ]
 }

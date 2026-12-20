@@ -1,31 +1,31 @@
 {
   "id": "98k3nqn6",
   "partOfSpeech": "noun",
+  "meaning": "a large amount",
   "english": [
     {
       "id": "iip3yi0v",
-      "word": "plenty",
-      "meaning": "a large amount",
-      "exampleSentences": [
-        {
-          "id": "isfa7ib5",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31203766"
-        },
-        {
-          "id": "cj9t80hd",
-          "corpus": "hkcancor",
-          "line": "6db3dbe200dede27"
-        },
-        {
-          "id": "5rmhohiq",
-          "corpus": "cantohok",
-          "line": "5rmhohiq"
-        }
-      ]
+      "word": "plenty"
     }
   ],
   "traditional": "好多",
   "jyutping": "hou2 do1",
-  "cantonesePartOfSpeech": "adjective"
+  "cantonesePartOfSpeech": "adjective",
+  "exampleSentences": [
+    {
+      "id": "isfa7ib5",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31203766"
+    },
+    {
+      "id": "cj9t80hd",
+      "corpus": "hkcancor",
+      "line": "6db3dbe200dede27"
+    },
+    {
+      "id": "5rmhohiq",
+      "corpus": "cantohok",
+      "line": "5rmhohiq"
+    }
+  ]
 }

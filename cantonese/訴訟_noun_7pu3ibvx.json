@@ -1,28 +1,28 @@
 {
   "id": "7pu3ibvx",
   "partOfSpeech": "noun",
+  "meaning": "lawsuit, legal action in court",
   "english": [
     {
       "id": "rh8mirnr",
-      "word": "lawsuit",
-      "meaning": "lawsuit, legal action in court",
-      "register": "written",
-      "note": "formal, legal word; in speech, usually [官司 gun1 si1](orbbw4ac)",
-      "exampleSentences": [
-        {
-          "id": "pm93zt92",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_31851874"
-        },
-        {
-          "id": "wcbix1gg",
-          "corpus": "cantohok",
-          "line": "wcbix1gg"
-        }
-      ]
+      "word": "lawsuit"
     }
   ],
   "traditional": "訴訟",
   "jyutping": "sou3 zung6",
-  "cantonesePartOfSpeech": "noun"
+  "register": "written",
+  "note": "formal, legal word; in speech, usually [官司 gun1 si1](orbbw4ac)",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "pm93zt92",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_31851874"
+    },
+    {
+      "id": "wcbix1gg",
+      "corpus": "cantohok",
+      "line": "wcbix1gg"
+    }
+  ]
 }

@@ -1,55 +1,51 @@
 {
   "id": "of07zqmu",
   "partOfSpeech": "noun",
+  "meaning": "personal taste, what you like (especially food)",
   "english": [
     {
       "id": "6dcrl83r",
-      "word": "preference",
-      "meaning": "personal taste, what you like (especially food)",
-      "note": "啱口味 ngaam1 hau2 mei6 means \"suit someone's taste\": 啱唔啱你口味 ngaam1 m4 ngaam1 nei5 hau2 mei6 \"is it to your taste?\". 轉吓口味 zyun2 haa5 hau2 mei6 is \"try something different for a change\"",
-      "exampleSentences": [
-        {
-          "id": "9glgugws",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40750845"
-        },
-        {
-          "id": "smv245ux",
-          "corpus": "tatoeba",
-          "line": "519747"
-        },
-        {
-          "id": "rrpwx9ax",
-          "corpus": "cantohok",
-          "line": "rrpwx9ax"
-        },
-        {
-          "id": "wkdcmyj8",
-          "corpus": "tatoeba",
-          "line": "349726"
-        }
-      ]
+      "word": "preference"
     },
     {
       "id": "3slceoyk",
-      "word": "taste",
-      "meaning": "personal taste, what you like (especially food)",
-      "note": "啱口味 ngaam1 hau2 mei6 means \"suit someone's taste\": 啱唔啱你口味 ngaam1 m4 ngaam1 nei5 hau2 mei6 \"is it to your taste?\". 轉吓口味 zyun2 haa5 hau2 mei6 is \"try something different for a change\"",
-      "exampleSentences": [
-        {
-          "id": "z6104i4v",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40699194"
-        },
-        {
-          "id": "1w9ane5h",
-          "corpus": "cantohok",
-          "line": "1w9ane5h"
-        }
-      ]
+      "word": "taste"
     }
   ],
   "traditional": "口味",
   "jyutping": "hau2 mei6",
-  "cantonesePartOfSpeech": "noun"
+  "note": "啱口味 ngaam1 hau2 mei6 means \"suit someone's taste\": 啱唔啱你口味 ngaam1 m4 ngaam1 nei5 hau2 mei6 \"is it to your taste?\". 轉吓口味 zyun2 haa5 hau2 mei6 is \"try something different for a change\"",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "9glgugws",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40750845"
+    },
+    {
+      "id": "smv245ux",
+      "corpus": "tatoeba",
+      "line": "519747"
+    },
+    {
+      "id": "rrpwx9ax",
+      "corpus": "cantohok",
+      "line": "rrpwx9ax"
+    },
+    {
+      "id": "wkdcmyj8",
+      "corpus": "tatoeba",
+      "line": "349726"
+    },
+    {
+      "id": "z6104i4v",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40699194"
+    },
+    {
+      "id": "1w9ane5h",
+      "corpus": "cantohok",
+      "line": "1w9ane5h"
+    }
+  ]
 }

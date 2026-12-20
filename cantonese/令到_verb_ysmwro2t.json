@@ -1,60 +1,56 @@
 {
   "id": "ysmwro2t",
   "partOfSpeech": "verb",
+  "meaning": "to make something happen or make someone become a certain way",
   "english": [
     {
       "id": "707yia33",
-      "word": "cause",
-      "meaning": "to make something happen or make someone become a certain way",
-      "note": "put who or what is affected after it, then the result: 令到空氣好啲 ling6 dou3 hung1 hei3 hou2 di1 \"make the air better\"",
-      "exampleSentences": [
-        {
-          "id": "1vwimtfm",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40798454"
-        },
-        {
-          "id": "9ccdboam",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_41057193"
-        },
-        {
-          "id": "i46r3bjz",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40968782"
-        },
-        {
-          "id": "s187mcko",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_38890858"
-        },
-        {
-          "id": "ihhnxdco",
-          "corpus": "cantohok",
-          "line": "ihhnxdco"
-        },
-        {
-          "id": "5f3y88a6",
-          "corpus": "hambaanglaang",
-          "line": "00253p#0005"
-        }
-      ]
+      "word": "cause"
     },
     {
       "id": "48v07fie",
-      "word": "bring about",
-      "meaning": "to make something happen or make someone become a certain way",
-      "note": "put who or what is affected after it, then the result: 令到空氣好啲 ling6 dou3 hung1 hei3 hou2 di1 \"make the air better\"",
-      "exampleSentences": [
-        {
-          "id": "6ay5p93u",
-          "corpus": "cantohok",
-          "line": "6ay5p93u"
-        }
-      ]
+      "word": "bring about"
     }
   ],
   "traditional": "令到",
   "jyutping": "ling6 dou3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "put who or what is affected after it, then the result: 令到空氣好啲 ling6 dou3 hung1 hei3 hou2 di1 \"make the air better\"",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "1vwimtfm",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40798454"
+    },
+    {
+      "id": "9ccdboam",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_41057193"
+    },
+    {
+      "id": "i46r3bjz",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40968782"
+    },
+    {
+      "id": "s187mcko",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_38890858"
+    },
+    {
+      "id": "ihhnxdco",
+      "corpus": "cantohok",
+      "line": "ihhnxdco"
+    },
+    {
+      "id": "5f3y88a6",
+      "corpus": "hambaanglaang",
+      "line": "00253p#0005"
+    },
+    {
+      "id": "6ay5p93u",
+      "corpus": "cantohok",
+      "line": "6ay5p93u"
+    }
+  ]
 }

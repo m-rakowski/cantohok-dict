@@ -1,27 +1,27 @@
 {
   "id": "w1hrzkwq",
   "partOfSpeech": "verb",
+  "meaning": "send a letter by post",
   "english": [
     {
       "id": "6zvvitm6",
-      "word": "mail a letter",
-      "meaning": "send a letter by post",
-      "note": "the letter itself is 信 seon3, counted with [封 fung1](hgb9bt60)",
-      "exampleSentences": [
-        {
-          "id": "nrr6v8nx",
-          "corpus": "hkcancor",
-          "line": "65a4b649e51c162b"
-        },
-        {
-          "id": "shlulp5f",
-          "corpus": "cantohok",
-          "line": "j07xzw5c"
-        }
-      ]
+      "word": "mail a letter"
     }
   ],
   "traditional": "寄信",
   "jyutping": "gei3 seon3",
-  "cantonesePartOfSpeech": "verb"
+  "note": "the letter itself is 信 seon3, counted with [封 fung1](hgb9bt60)",
+  "cantonesePartOfSpeech": "verb",
+  "exampleSentences": [
+    {
+      "id": "nrr6v8nx",
+      "corpus": "hkcancor",
+      "line": "65a4b649e51c162b"
+    },
+    {
+      "id": "shlulp5f",
+      "corpus": "cantohok",
+      "line": "j07xzw5c"
+    }
+  ]
 }

@@ -1,70 +1,64 @@
 {
   "id": "1zim8gzs",
   "partOfSpeech": "noun",
+  "meaning": "a created work, eg. of art, writing or music",
   "english": [
     {
       "id": "manng2df",
-      "word": "composition",
-      "meaning": "a created work, eg. of art, writing or music",
-      "exampleSentences": [
-        {
-          "id": "k9u3jtzz",
-          "corpus": "cantohok",
-          "line": "k9u3jtzz"
-        }
-      ]
+      "word": "composition"
     },
     {
       "id": "yblj1pqr",
-      "word": "creation",
-      "meaning": "a created work, eg. of art, writing or music",
-      "exampleSentences": [
-        {
-          "id": "1r4xl13q",
-          "corpus": "cantohok",
-          "line": "1r4xl13q"
-        }
-      ]
+      "word": "creation"
     },
     {
       "id": "w1o8o9g2",
-      "word": "work",
-      "meaning": "a created work, eg. of art, writing or music",
-      "exampleSentences": [
-        {
-          "id": "e2xcdk0s",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_40961736"
-        },
-        {
-          "id": "iqy7kdqt",
-          "corpus": "commonvoice",
-          "line": "common_voice_yue_32684661"
-        },
-        {
-          "id": "kve9y58n",
-          "corpus": "cantohok",
-          "line": "iku3rrvy"
-        },
-        {
-          "id": "deahazof",
-          "corpus": "cantohok",
-          "line": "deahazof"
-        },
-        {
-          "id": "nnsjydvx",
-          "corpus": "cantohok",
-          "line": "dkz4j0cs"
-        },
-        {
-          "id": "i68ffv3l",
-          "corpus": "cantohok",
-          "line": "00sqc3ub"
-        }
-      ]
+      "word": "work"
     }
   ],
   "traditional": "作品",
   "jyutping": "zok3 ban2",
-  "cantonesePartOfSpeech": "noun"
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "k9u3jtzz",
+      "corpus": "cantohok",
+      "line": "k9u3jtzz"
+    },
+    {
+      "id": "1r4xl13q",
+      "corpus": "cantohok",
+      "line": "1r4xl13q"
+    },
+    {
+      "id": "e2xcdk0s",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_40961736"
+    },
+    {
+      "id": "iqy7kdqt",
+      "corpus": "commonvoice",
+      "line": "common_voice_yue_32684661"
+    },
+    {
+      "id": "kve9y58n",
+      "corpus": "cantohok",
+      "line": "iku3rrvy"
+    },
+    {
+      "id": "deahazof",
+      "corpus": "cantohok",
+      "line": "deahazof"
+    },
+    {
+      "id": "nnsjydvx",
+      "corpus": "cantohok",
+      "line": "dkz4j0cs"
+    },
+    {
+      "id": "i68ffv3l",
+      "corpus": "cantohok",
+      "line": "00sqc3ub"
+    }
+  ]
 }

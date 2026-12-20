@@ -1,33 +1,30 @@
 {
   "id": "ct7y00oe",
   "partOfSpeech": "adj",
+  "meaning": "apart, not together",
   "english": [
     {
       "id": "l2agok9u",
-      "word": "separate",
-      "meaning": "apart, not together",
-      "exampleSentences": [
-        {
-          "id": "3qkl0v2l",
-          "corpus": "cantohok",
-          "line": "3qkl0v2l"
-        }
-      ]
+      "word": "separate"
     },
     {
       "id": "pzcmqjt7",
-      "word": "divided",
-      "meaning": "apart, not together",
-      "exampleSentences": [
-        {
-          "id": "5nv2tqd2",
-          "corpus": "cantohok",
-          "line": "f0i0msbw"
-        }
-      ]
+      "word": "divided"
     }
   ],
   "traditional": "分開",
   "jyutping": "fan1 hoi1",
-  "cantonesePartOfSpeech": "adverb"
+  "cantonesePartOfSpeech": "adverb",
+  "exampleSentences": [
+    {
+      "id": "3qkl0v2l",
+      "corpus": "cantohok",
+      "line": "3qkl0v2l"
+    },
+    {
+      "id": "5nv2tqd2",
+      "corpus": "cantohok",
+      "line": "f0i0msbw"
+    }
+  ]
 }

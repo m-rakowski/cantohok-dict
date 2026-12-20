@@ -1,69 +1,66 @@
 {
   "id": "hglzx8jo",
   "partOfSpeech": "noun",
+  "meaning": "short daytime sleep, usually after lunch",
   "english": [
     {
       "id": "ai0dr6j5",
-      "word": "nap",
-      "meaning": "short daytime sleep, usually after lunch",
-      "note": "goes with the verb 瞓: 瞓晏覺 fan3 aan3 gaau3 \"take a nap\". Careful: 覺 is read gaau3 here, not gok3",
-      "exampleSentences": [
-        {
-          "id": "2zq1yrqe",
-          "corpus": "tatoeba",
-          "line": "5798504"
-        },
-        {
-          "id": "fbb127y0",
-          "corpus": "tatoeba",
-          "line": "5798502"
-        },
-        {
-          "id": "rw5n2q95",
-          "corpus": "tatoeba",
-          "line": "5798500"
-        },
-        {
-          "id": "pxyrcbui",
-          "corpus": "tatoeba",
-          "line": "5798532"
-        },
-        {
-          "id": "36ty7jml",
-          "corpus": "cantohok",
-          "line": "36ty7jml"
-        },
-        {
-          "id": "hs8ht25o",
-          "corpus": "cantohok",
-          "line": "hs8ht25o"
-        },
-        {
-          "id": "pr98mm0m",
-          "corpus": "tatoeba",
-          "line": "5798541"
-        },
-        {
-          "id": "3mjiizit",
-          "corpus": "tatoeba",
-          "line": "5798542"
-        },
-        {
-          "id": "3f3ntqlz",
-          "corpus": "tatoeba",
-          "line": "5798522"
-        }
-      ]
+      "word": "nap"
     },
     {
       "id": "3fubo69r",
-      "word": "afternoon nap",
-      "meaning": "short daytime sleep, usually after lunch",
-      "note": "goes with the verb 瞓: 瞓晏覺 fan3 aan3 gaau3 \"take a nap\". Careful: 覺 is read gaau3 here, not gok3",
-      "exampleSentences": []
+      "word": "afternoon nap"
     }
   ],
   "traditional": "晏覺",
   "jyutping": "aan3 gaau3",
-  "cantonesePartOfSpeech": "noun"
+  "note": "goes with the verb 瞓: 瞓晏覺 fan3 aan3 gaau3 \"take a nap\". Careful: 覺 is read gaau3 here, not gok3",
+  "cantonesePartOfSpeech": "noun",
+  "exampleSentences": [
+    {
+      "id": "2zq1yrqe",
+      "corpus": "tatoeba",
+      "line": "5798504"
+    },
+    {
+      "id": "fbb127y0",
+      "corpus": "tatoeba",
+      "line": "5798502"
+    },
+    {
+      "id": "rw5n2q95",
+      "corpus": "tatoeba",
+      "line": "5798500"
+    },
+    {
+      "id": "pxyrcbui",
+      "corpus": "tatoeba",
+      "line": "5798532"
+    },
+    {
+      "id": "36ty7jml",
+      "corpus": "cantohok",
+      "line": "36ty7jml"
+    },
+    {
+      "id": "hs8ht25o",
+      "corpus": "cantohok",
+      "line": "hs8ht25o"
+    },
+    {
+      "id": "pr98mm0m",
+      "corpus": "tatoeba",
+      "line": "5798541"
+    },
+    {
+      "id": "3mjiizit",
+      "corpus": "tatoeba",
+      "line": "5798542"
+    },
+    {
+      "id": "3f3ntqlz",
+      "corpus": "tatoeba",
+      "line": "5798522"
+    }
+  ]
 }
