@@ -8,15 +8,16 @@
 // - Every Cantonese page file (cantonese/<traditional>_<partOfSpeech>_<id>.json, or
 //   cantonese/<traditional>_<id>.json for a page with no English word)
 //   must be valid JSON and match schema/page.schema.json: at least one
-//   English word, no "boxes" key, and no meaning, note or register of the
-//   page's own (each English entry carries its own).
+//   English word, no "boxes" key, one "meaning" and one "exampleSentences"
+//   list for the page (and optionally one "note", "register" and "checked"),
+//   and no text of an English entry's own.
 // - A page's "partOfSpeech" must be null (no English word) or one of 13 values: noun, verb, adj
 //   (adjective), adv (adverb), prep (preposition), pron (pronoun), det
 //   (determiner), conj (conjunction), num (number), name (a proper noun),
 //   intj (interjection), phrase, postp (postposition). It is the English word's
 //   type, so it is null exactly when no English entry has a word: a word English
-//   has no word for (the sentence-final particle 啊) is a page whose entries have
-//   "word": null and a "meaning" saying what it does.
+//   has no word for (the sentence-final particle 啊) is a page whose one entry has
+//   "word": null and whose "meaning" says what it does.
 // - A page may say what kind of word it is in Cantonese, "cantonesePartOfSpeech",
 //   one of the names in the schema (noun, time word, measure word,
 //   sentence-final particle...). Its "partOfSpeech" stays the English word's.
@@ -32,16 +33,16 @@
 // - No two pages may share an "id".
 // - A page has one reading, in its "jyutping", compared exactly as stored, and
 //   one sense. Two pages may not have the same characters, part of speech,
-//   reading, and English words with the same meanings (in any order); they
+//   reading, English words (in any order) and meaning; they
 //   would be the same page twice. A second sense of the same word is a second
 //   page file.
 // - pages-by-id.json (the link lookup) is required once any page file
 //   exists, and must match schema/pages-by-id.schema.json. Every value must
 //   be an existing page id; every page id must map to itself.
-// - The note and example rules below also apply on a page (an English
-//   entry's note is judged against that entry's word and meaning).
-// - A page lists its English words as entries ({ "word": ..., "meaning": ...,
-//   and optionally "id", "note", "register" }). No two entries may share an "id",
+// - The note and example rules below apply to a page's note and sentences (the
+//   note is judged against the page's words together and its meaning).
+// - A page lists its English words as entries ({ "word": ..., and optionally
+//   "id" }). No two entries may share an "id",
 //   no entry id may equal a page id, and every entry id must be a key in
 //   pages-by-id.json that maps to the page holding the entry.
 // - frequency.json and aliases.json must exist.

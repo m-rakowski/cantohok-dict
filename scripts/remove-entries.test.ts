@@ -124,7 +124,7 @@ test("a replacing page that has photos keeps its own, and the removed page's are
 test('removing one meaning of a page that keeps others: its frequency row goes, its old link still opens the page', () => {
   const files = dictionary()
   const page = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json']!)
-  page.english.push({ id: 'bbbbbbb2', word: 'Thurs', meaning: 'day of the week, short', exampleSentences: [] })
+  page.english.push({ id: 'bbbbbbb2', word: 'Thurs' })
   files['cantonese/星期四_noun_ppppppp3.json'] = `${JSON.stringify(page, null, 2)}\n`
   const lookup = JSON.parse(files['pages-by-id.json']!)
   files['pages-by-id.json'] = JSON.stringify({ ...lookup, bbbbbbb2: 'ppppppp3' })
@@ -193,7 +193,7 @@ test('a refusal sees every id that would stop existing, and nothing is written',
 test('with a replacing page, a meaning that leaves a page that stays sends its old link to the replacing page', () => {
   const files = dictionary()
   const page = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json']!)
-  page.english.push({ id: 'bbbbbbb2', word: 'Thurs', meaning: 'day of the week, short', exampleSentences: [] })
+  page.english.push({ id: 'bbbbbbb2', word: 'Thurs' })
   files['cantonese/星期四_noun_ppppppp3.json'] = `${JSON.stringify(page, null, 2)}\n`
   files['pages-by-id.json'] = JSON.stringify({ ...JSON.parse(files['pages-by-id.json']!), bbbbbbb2: 'ppppppp3' })
   const root = writeTree(files)
@@ -217,25 +217,30 @@ function linkedDictionary() {
   files['cantonese/的士_verb_ppppppp4.json'] = `{
   "id": "ppppppp4",
   "partOfSpeech": "verb",
-  "english": [{ "id": "ccccccc1", "word": "taxi", "meaning": "go by cab", "exampleSentences": [] }],
+  "meaning": "go by cab",
+  "english": [{ "id": "ccccccc1", "word": "taxi" }],
   "traditional": "的士",
-  "jyutping": "dik1 si2"
+  "jyutping": "dik1 si2",
+  "exampleSentences": []
 }
 `
   const byId = JSON.parse(files['pages-by-id.json']) as Record<string, string>
   files['pages-by-id.json'] = `${JSON.stringify({ ...byId, ccccccc1: 'ppppppp4', ppppppp4: 'ppppppp4' }, null, 2)}\n`
   return files
 }
-const thursdayNote = (root: string) => json(root, THURSDAY).english[0].note
+const thursdayNote = (root: string) => json(root, THURSDAY).note
 
 test('a merge never leaves the replacing page linking to itself: its link becomes its words', () => {
   const files = linkedDictionary()
   const OTHER = 'cantonese/的士_verb_ppppppp4.json'
-  files[OTHER] = files[OTHER].replace('"word": "taxi",', '"word": "taxi", "note": "Also [的士 dik1 si2](ppppppp1).",')
+  files[OTHER] = files[OTHER].replace(
+    '"meaning": "go by cab",',
+    '"meaning": "go by cab", "note": "Also [的士 dik1 si2](ppppppp1).",',
+  )
   const root = writeTree(files)
   assert.deepStrictEqual(checkRepo(root), [], 'before')
   removeEntries(root, ['ppppppp1'], { into: 'ppppppp4' })
-  assert.equal(json(root, OTHER).english[0].note, 'Also 的士 dik1 si2.')
+  assert.equal(json(root, OTHER).note, 'Also 的士 dik1 si2.')
   assert.equal(thursdayNote(root), 'Not [的士 dik1 si2](ppppppp4), a cab.')
   assert.deepStrictEqual(checkRepo(root), [])
 })
