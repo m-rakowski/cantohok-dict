@@ -87,6 +87,28 @@ it; a Pexels photo is under the [Pexels License](https://www.pexels.com/license/
 This dictionary's license does not cover them. The repo holds only each photo's
 id and its credit, not the photo itself.
 
+## Recordings
+
+`recordings.jsonl` lists the Cantonese recordings on
+[Wikimedia Commons](https://commons.wikimedia.org) that cantohok.com keeps a
+copy of, one line per recording and word: the file's name, its Commons page (`page`) and its
+address (`media`), its author and license, the word it says and the reading
+(`jyutping`). `from` says what settled the reading: `wiktionary` (the word's
+English Wiktionary pronunciation box names the file and gives one reading),
+`only-reading` (the word has one reading there), `file-name` (the file is named
+by its sound) or `listener` (a native listener picked it by ear, on the date in
+`judged`). cantohok.com plays a recording only where its line has both `word` and
+`jyutping`. A line with `candidates` and neither `jyutping` nor `verdict` is a
+recording nothing settles yet; the readings it could be are listed. `verdict`
+is a listener's answer that it is none of them (`neither`) or not usable
+(`bad-clip`). A line with no `word` is a recording of something longer than a
+word: a sentence, a news item, a spoken article. `recordings-judged.jsonl`
+holds the listener's answers.
+
+Each recording belongs to its author and is under its own license, listed beside
+it. This dictionary's license does not cover them. The repo holds only each
+recording's name, links and credit, not the sound itself.
+
 ## License
 
 The dictionary data is CC BY-SA 4.0 (`LICENSE`); the scripts are MIT
