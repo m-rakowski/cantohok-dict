@@ -150,8 +150,9 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.
-- An English entry is an object holding its `word`. Every entry carries an `id` from `pnpm run new-id`
-  and a `pages-by-id.json` line pointing it at its page; `id` stays optional in
+- An English entry is an object holding its `word`. Every entry with a word carries an `id` from `pnpm run new-id`
+  and a `pages-by-id.json` line pointing it at its page (a page with no English word keeps its one
+  `{ "word": null }` entry with no id: the page's own id is its link); `id` stays optional in
   the schema only so an older reviewed suggestion still passes `check`. The page files are what the site shows
   and can be edited freely. A page's `note` gives context in short, plain words. It may start with a lowercase word, and a sentence after a full stop starts with a capital. It says when the word is used (the situation, and for social words the culture around it), what it combines with (its classifier, its usual verb, the everyday phrase), and which other word to use instead. Write `eg.` before an example, `Careful:` before a warning and `see: 字 jyutping` to point at another word, and put the jyutping beside every Cantonese word in it. A word the note names can be a link to its page, written `[字 jyutping](pageId)`: the words a reader sees in the brackets (they must start with that page's `traditional`), the page's 8-character `id` after them. Link only a page other than this one that exists. CantoHok draws a link; the exports and every other reader show the words alone. A lone `[` or `]` is text. It must read on its own. Leave out what the meaning already says: "This is the all-purpose word for…" tells a learner nothing. Only add `register` when
   leaving it out would let someone use the word in the wrong situation, and only one of three values:
