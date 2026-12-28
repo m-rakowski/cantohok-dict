@@ -77,8 +77,11 @@ export function readCorpusIndex(root: string): CorpusIndex {
   return indexCorpusLines(corpusLines(root))
 }
 
-/** Who translated a Wiktionary sentence that came with no English. */
-const WIKTIONARY_ENGLISH_WRITER = 'claude-opus-5.5'
+/** The model that translated a source's sentences here: a Wiktionary sentence that came with no English, every Wikipedia one. */
+const ENGLISH_WRITER: Partial<Record<string, string>> = {
+  wiktionary: 'claude-opus-5.5',
+  wikipedia: 'claude-sonnet-5.5',
+}
 
 /** The sentence a pointer names, as a page shows it; null when its line is not in the corpus. */
 export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | null {
@@ -99,14 +102,15 @@ export function resolveExample(pointer: Pointer, index: CorpusIndex): Example | 
   const source = { corpus: pointer.corpus, line: pointer.line }
   // Our English is the model's, or a contributor's who corrected it. A Tatoeba translation (it carries Tatoeba's id)
   // names a Tatoeba user, never ours; one a contributor wrote here carries no id.
-  // A Wiktionary sentence that came with no English was translated here, by the model its line names.
+  // A Wiktionary sentence that came with no English, and every Wikipedia sentence, was translated here, by the model
+  // its line names.
   const englishBy =
     english.by === 'machine'
       ? MACHINE_ENGLISH_WRITER
       : english.by === CONTRIBUTOR && (pointer.corpus !== 'tatoeba' || english.id === undefined)
         ? CONTRIBUTOR
-        : pointer.corpus === 'wiktionary' && english.by === WIKTIONARY_ENGLISH_WRITER
-          ? WIKTIONARY_ENGLISH_WRITER
+        : english.by === ENGLISH_WRITER[pointer.corpus]
+          ? ENGLISH_WRITER[pointer.corpus]
           : undefined
   return { ...base, source: englishBy ? { ...source, englishBy } : source }
 }

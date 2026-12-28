@@ -112,8 +112,16 @@ export type PicturePhoto = CommonsPhoto | PexelsPhoto | GeneratedPicture
 /** pictures.json: a page id → that page's photos, in display order. */
 export type PicturesFile = Record<string, PicturePhoto[]>
 
-/** The corpora under corpus/, one folder each: five open sources and the sentences written for this dictionary. */
-export const CORPUS_SOURCES = ['tatoeba', 'hkcancor', 'hambaanglaang', 'commonvoice', 'cantohok', 'wiktionary'] as const
+/** The corpora under corpus/, one folder each: the open sources and the sentences written for this dictionary. */
+export const CORPUS_SOURCES = [
+  'tatoeba',
+  'hkcancor',
+  'hambaanglaang',
+  'commonvoice',
+  'cantohok',
+  'wiktionary',
+  'wikipedia',
+] as const
 export type CorpusSource = (typeof CORPUS_SOURCES)[number]
 
 export const ID_PATTERN = /^[a-z0-9]{8}$/

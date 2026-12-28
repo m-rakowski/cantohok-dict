@@ -9,6 +9,7 @@ const HAMBAANGLAANG = 'corpus/hambaanglaang/0a.jsonl'
 const CANTOHOK = 'corpus/cantohok/dc.jsonl'
 const COMMONVOICE = 'corpus/commonvoice/08.jsonl'
 const WIKTIONARY = 'corpus/wiktionary/52.jsonl'
+const WIKIPEDIA = 'corpus/wikipedia/51.jsonl'
 
 const parse = (files: Record<string, string>, path: string) => JSON.parse(files[path] as string)
 const line = (value: unknown) => `${JSON.stringify(value)}\n`
@@ -268,7 +269,7 @@ test('an unknown folder under corpus/, a folder inside a source, and an empty En
       files[TATOEBA] = line({ ...parse(files, TATOEBA), english: [] })
     }),
     [
-      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok, wiktionary)',
+      'corpus/wiki: not a corpus source (expected README.md or one of tatoeba, hkcancor, hambaanglaang, commonvoice, cantohok, wiktionary, wikipedia)',
       'corpus/tatoeba/08.jsonl:1: /english must NOT have fewer than 1 items',
       'corpus/tatoeba/0b.jsonl: not a corpus file (expected <two hex digits>.jsonl)',
     ],
@@ -663,5 +664,47 @@ test('a Wiktionary quotation keeps its citation, and Opus may write its English'
         `${canonicalLine({ ...parse(files, WIKTIONARY), citation: 'From: 2023, a song', english: [{ by: 'claude-opus-5.5', text: 'Take a cab to the airport.' }] })}\n`
     }),
     [],
+  )
+})
+
+// Cantonese Wikipedia's sentences: one line per text, the articles that hold it, an English translated here by the
+// model the line names, and a reading built from the entries its words are tied to.
+test('a Wikipedia line with an unknown field, another reading source, no pages or another English writer is refused', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKIPEDIA] = line({ ...parse(files, WIKIPEDIA), citation: 'x' })
+    }),
+    ['corpus/wikipedia/51.jsonl:1: (root) must NOT have additional properties "citation"'],
+  )
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKIPEDIA] = line({ ...parse(files, WIKIPEDIA), jyutpingBy: 'corpus' })
+    }),
+    ['corpus/wikipedia/51.jsonl:1: /jyutpingBy must be equal to one of the allowed values: entries, contributor'],
+  )
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKIPEDIA] = line({ ...parse(files, WIKIPEDIA), pages: [] })
+    }),
+    ['corpus/wikipedia/51.jsonl:1: /pages must NOT have fewer than 1 items'],
+  )
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKIPEDIA] = line({ ...parse(files, WIKIPEDIA), english: [{ by: 'machine', text: 'x' }] })
+    }),
+    [
+      'corpus/wikipedia/51.jsonl:1: /english/0/by must be equal to one of the allowed values: claude-sonnet-5.5, contributor',
+    ],
+  )
+})
+
+test('a Wikipedia reading has one syllable per Han character, like every reading made here', () => {
+  assert.deepEqual(
+    checkWith(files => {
+      files[WIKIPEDIA] = line({ ...parse(files, WIKIPEDIA), jyutping: 'keoi5 jau5 go3。' })
+    }),
+    [
+      'corpus/wikipedia/51.jsonl:1: jyutping has 3 syllables for 5 (one per Han character, plus each toned Latin run in the text)',
+    ],
   )
 })

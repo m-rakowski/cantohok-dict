@@ -1668,6 +1668,15 @@ test('a sentence pointing at a Wiktionary line is that line', () => {
   )
 })
 
+test('a sentence pointing at a Wikipedia line is that line', () => {
+  assert.deepEqual(
+    checkWith(
+      editCabPageSentences(sentences => sentences.push({ id: 'sssssss2', corpus: 'wikipedia', line: '4f9dec3c4057' })),
+    ),
+    [],
+  )
+})
+
 test("a cantohok line that is a corrected line's old text word for word is refused: that sentence is the corrected line", () => {
   assert.deepEqual(
     checkWith(files => {
