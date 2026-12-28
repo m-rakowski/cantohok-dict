@@ -2,7 +2,7 @@
   "$defs": {
     "writer": {
       "description": "Who wrote a sentence or its English: a model by its name, \"claude\" for a Claude model whose name was not recorded, \"contributor\" for a person: a reader who suggested it, or the dictionary's maintainer.",
-      "enum": ["gpt-5.6-luna", "cantonesellm-v2.0-30b", "claude-opus-5.5", "claude", "contributor"]
+      "enum": ["gpt-5.6-luna", "cantonesellm-v2.0-30b", "claude-opus-5.5", "claude-sonnet-5.5", "claude", "contributor"]
     }
   },
   "$schema": "https://json-schema.org/draft/2020-12/schema",
