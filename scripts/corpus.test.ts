@@ -463,7 +463,7 @@ test('a cantohok line names its writer from the list of writers', () => {
       files[CANTOHOK] = line({ ...parse(files, CANTOHOK), by: 'someone' })
     }),
     [
-      'corpus/cantohok/dc.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude-sonnet-5.5, claude, contributor',
+      'corpus/cantohok/dc.jsonl:1: /by must be equal to one of the allowed values: gpt-5.6-luna, cantonesellm-v2.0-30b, claude-opus-5.5, claude, contributor',
     ],
   )
 })
