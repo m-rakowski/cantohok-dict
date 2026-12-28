@@ -1,0 +1,11 @@
+The sentences in this folder are from Cantonese Wikipedia and are licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+Source: https://zh-yue.wikipedia.org, the articles each line's `pages` names
+(https://zh-yue.wikipedia.org/wiki/<page>), as of the dump of 2026-12-01. Credit: Wikipedia contributors;
+each article's history names its authors.
+
+Changes: each sentence was taken out of its article and stands alone here, with the article's links and markup
+removed. The English translation (`"by": "claude-sonnet-5.5"`), the reading (`jyutping`) and the division into words
+(`cut`) were added here by machine, and are under this repository's license. A text, reading or English may have been
+corrected here (each line's git history shows what changed and when).

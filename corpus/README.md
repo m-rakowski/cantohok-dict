@@ -1,6 +1,6 @@
 # Example sentences from open corpora
 
-Real Cantonese sentences, each with its Jyutping and English, from five open sources, and the sentences
+Real Cantonese sentences, each with its Jyutping and English, from open sources, and the sentences
 written for this dictionary (`cantohok/`). Each source keeps its own license, in the `LICENSE` file of its
 folder. A page shows a sentence by pointing to its line here, so every sentence is stored once.
 
@@ -11,6 +11,7 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
 | `hambaanglaang/` | [Hambaanglaang graded readers](https://github.com/hblhk/stories)                       | CC BY 4.0                |
 | `commonvoice/`   | [Mozilla Common Voice, Cantonese](https://commonvoice.mozilla.org/yue)                 | CC0 1.0                  |
 | `wiktionary/`    | [Wiktionary](https://en.wiktionary.org): the Cantonese sentences its pages quote       | CC BY-SA 4.0             |
+| `wikipedia/`     | [Cantonese Wikipedia](https://zh-yue.wikipedia.org): short sentences from its articles | CC BY-SA 4.0             |
 | `cantohok/`      | Written for this dictionary; `by` names the writer (a model, or `contributor`)         | CC BY-SA 4.0             |
 
 ## Which license covers which field
@@ -29,6 +30,12 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
   sounds (Wiktionary's `si6-2` is stored as `si2`). Where Wiktionary gives no English, the English was translated here
   (`"by": "claude-opus-5.5"`). A line is named by the first 12 hex digits of the SHA-1 of its text, since Wiktionary
   gives a sentence no id, and one text quoted on several pages is one line listing them all.
+- Wikipedia (`wikipedia/`): `text` and `pages` (the articles that hold the sentence) are Cantonese Wikipedia's, under
+  CC BY-SA 4.0. Everything else was added here by machine: the English (`"by": "claude-sonnet-5.5"`), the division
+  into words (`cut`) and the `jyutping` (`"jyutpingBy": "entries"`), which is the reading of the entry each word is
+  tied to in `cut`, and a romanizer's reading (ToJyutping) for a word tied to none. The sentences were picked by
+  machine too: short ones (6 to 20 characters) that two model checks judged to be ordinary Cantonese a learner could
+  meet. Some are more formal than speech. A line is named like a Wiktionary one, by its text's SHA-1.
 - `jyutping`: the source's own syllables for HKCanCor and Hambaanglaang (`"jyutpingBy": "corpus"`),
   with the sentence's punctuation copied in between them here.
   For Tatoeba and Common Voice it was added here: by ToJyutping (`"tojyutping"`), or chosen
@@ -55,7 +62,7 @@ The shape of each source's lines is in `schema/corpus-<source>.schema.json`. `pn
 also refuses a line in the wrong file, out of order, not in that exact form, or with a reading
 that does not fit:
 
-- on Tatoeba and Common Voice, a generated reading (`"picker"`, `"tojyutping"`), and a
+- on Tatoeba, Common Voice and Wikipedia, a generated reading (`"picker"`, `"tojyutping"`, `"entries"`), and a
   contributor's correction of one (`"contributor"`), has one lowercase syllable per Han
   character, plus one for each lowercase letter-and-tone run the text itself contains (a chess
   square written `c5` stays `c5`). The check counts syllables; it does not know which is right.
@@ -73,7 +80,7 @@ that does not fit:
 - **A line a person has checked**: `"checked": true` says someone read its machine-made parts (its reading, its
   English, or both) and confirmed them as they stand. It is absent until then and never `false`. When you fix a
   checked line's reading or English, remove `"checked"` too: nobody has checked the new text yet.
-- **A Tatoeba or Common Voice reading**: edit `jyutping`, one syllable per character, and set
+- **A Tatoeba, Common Voice or Wikipedia reading**: edit `jyutping`, one syllable per character, and set
   `jyutpingBy` to `"contributor"`, so it is no longer shown as made by machine.
 - **One word's reading changed across many lines** (a rule such as "魚 on its own is `jyu2`", applied by
   script): edit only that word's syllables, and leave each line's `jyutpingBy` as it was. `"contributor"`
@@ -82,7 +89,7 @@ that does not fit:
 - **An HKCanCor or Hambaanglaang reading**: edit the word's own reading in `words`, then the
   top-level `jyutping` to match (the check compares the two), and set `jyutpingBy` to
   `"contributor"`.
-- **An English translation we added** (`"by": "machine"`: HKCanCor, Common Voice, Hambaanglaang): edit its `text`,
+- **An English translation we added** (`"by": "machine"`: HKCanCor, Common Voice, Hambaanglaang; a model's name: Wiktionary, Wikipedia): edit its `text`,
   and set its `by` to `"contributor"`.
 - **A Tatoeba sentence's English**: leave Tatoeba's own translations as they are, and put yours
   first in `english`, as `{"by":"contributor","text":"…"}` with no `id`. A page then shows yours.

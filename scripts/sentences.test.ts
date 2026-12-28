@@ -87,6 +87,22 @@ test("a Wiktionary sentence's own English names nobody; one translated here name
   )
 })
 
+test("a Wikipedia sentence's English names the model that translated it", () => {
+  assert.deepEqual(
+    resolveExample(
+      { id: 'aaaaaaa4', corpus: 'wikipedia', line: '4f9dec3c4057' },
+      readCorpusIndex(writeTree(withLuna())),
+    ),
+    {
+      id: 'aaaaaaa4',
+      traditional: '佢有個細佬。',
+      jyutping: 'keoi5 jau5 go3 sai3 lou2。',
+      english: 'He has a younger brother.',
+      source: { corpus: 'wikipedia', line: '4f9dec3c4057', englishBy: 'claude-sonnet-5.5' },
+    },
+  )
+})
+
 test("an English a contributor corrected is the contributor's, not the model's", () => {
   const files: Record<string, string> = withLuna()
   files['corpus/commonvoice/08.jsonl'] = (files['corpus/commonvoice/08.jsonl'] as string).replace(

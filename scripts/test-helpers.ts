@@ -107,6 +107,9 @@ export function validFixture(): Record<string, string> {
     'corpus/wiktionary/LICENSE': 'license text\n',
     'corpus/wiktionary/52.jsonl':
       '{"english":[{"by":"wiktionary","text":"to take a taxi to the airport"}],"id":"b652307dc074","jyutping":"daap3 dik1 si2 heoi3 gei1 coeng4.","jyutpingBy":"corpus","pages":["的士"],"text":"搭的士去機場。"}\n',
+    'corpus/wikipedia/LICENSE': 'license text\n',
+    'corpus/wikipedia/51.jsonl':
+      '{"english":[{"by":"claude-sonnet-5.5","text":"He has a younger brother."}],"id":"4f9dec3c4057","jyutping":"keoi5 jau5 go3 sai3 lou2。","jyutpingBy":"entries","pages":["拿破崙"],"text":"佢有個細佬。"}\n',
   }
 }
 

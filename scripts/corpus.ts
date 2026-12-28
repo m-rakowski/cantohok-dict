@@ -7,7 +7,7 @@
 // - A line lives in the file named by the first two hex digits of sha1(id), so adding or removing
 //   a sentence never moves another; inside a file, lines are sorted by id (Tatoeba numerically).
 // - An id appears once per source.
-// - A generated reading (jyutpingBy "picker" or "tojyutping") has one syllable per Han character
+// - A generated reading (jyutpingBy "picker", "tojyutping" or, on a Wikipedia line, "entries") has one syllable per Han character
 //   in the text, plus one for each lowercase letter-and-tone run the text itself contains (a
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
@@ -29,6 +29,7 @@ import hambaanglaangSchema from '../schema/corpus-hambaanglaang.schema.json' wit
 import commonvoiceSchema from '../schema/corpus-commonvoice.schema.json' with { type: 'json' }
 import cantohokSchema from '../schema/corpus-cantohok.schema.json' with { type: 'json' }
 import wiktionarySchema from '../schema/corpus-wiktionary.schema.json' with { type: 'json' }
+import wikipediaSchema from '../schema/corpus-wikipedia.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
@@ -72,6 +73,7 @@ const validators = {
   commonvoice: ajv.compile(commonvoiceSchema),
   cantohok: ajv.compile(cantohokSchema),
   wiktionary: ajv.compile(wiktionarySchema),
+  wikipedia: ajv.compile(wikipediaSchema),
 }
 
 export const HAN = /\p{Script=Han}/gu

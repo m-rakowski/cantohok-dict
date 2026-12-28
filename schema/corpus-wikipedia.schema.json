@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "One Cantonese sentence from Cantonese Wikipedia (zh-yue.wikipedia.org, CC BY-SA 4.0), named by the first 12 hex digits of the SHA-1 of its text. pages lists the articles that hold it. The English was translated here by the model it names. The reading was built here: each word of cut reads as the entry it is tied to, and a word tied to none is read by a romanizer.",
+  "properties": {
+    "id": {
+      "pattern": "^[0-9a-f]{12}$",
+      "type": "string"
+    },
+    "english": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "by": {
+            "description": "\"claude-sonnet-5.5\": translated here by that model; \"contributor\": corrected by a person.",
+            "enum": ["claude-sonnet-5.5", "contributor"]
+          },
+          "text": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": ["by", "text"],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "jyutping": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "checked": {
+      "const": true,
+      "description": "A person has read this line's machine-made parts (its reading, its English, or both) and confirmed them. Absent until then; false is never written."
+    },
+    "cut": {
+      "$ref": "corpus-cut.schema.json"
+    },
+    "jyutpingBy": {
+      "description": "\"entries\": the readings of the entries the sentence's words are tied to in cut, and a romanizer's for a word tied to none; \"contributor\": corrected by a person.",
+      "enum": ["entries", "contributor"]
+    },
+    "pages": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "sourceText": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "text": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": ["english", "id", "jyutping", "jyutpingBy", "pages", "text"],
+  "title": "corpus/wikipedia line",
+  "type": "object"
+}

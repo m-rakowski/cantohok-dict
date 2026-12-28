@@ -70,6 +70,8 @@ The sentences in `corpus/` come from, and keep the licenses of:
 - [Mozilla Common Voice](https://commonvoice.mozilla.org/yue), Cantonese (CC0 1.0)
 - [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0): the Cantonese sentences its pages quote, each
   line naming the pages (`pages`), credited to Wiktionary's contributors
+- [Cantonese Wikipedia](https://zh-yue.wikipedia.org) (CC BY-SA 4.0): short sentences from its articles, each
+  line naming the articles (`pages`), credited to Wikipedia's contributors
 
 A page shows a sentence from one of these corpora by pointing at its line, which keeps that corpus's
 license.
