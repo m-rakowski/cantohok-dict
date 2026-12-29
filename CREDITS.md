@@ -9,6 +9,8 @@ The Cantonese words and most of their Jyutping come from these sources:
 
 - [Wiktionary](https://en.wiktionary.org) (CC BY-SA 4.0)
 - [CC-Canto](https://cantonese.org) (CC BY-SA 3.0)
+- [Cantonese Wikipedia](https://zh-yue.wikipedia.org) (CC BY-SA 4.0): the readings its editors typed beside a
+  word, used for a word Wiktionary gives no reading for
 - CC-CEDICT Cantonese Readings, copyright (c) 2015 Pleco Software
   Incorporated, via https://cccanto.org/ (CC BY-SA 3.0)
 
