@@ -5,6 +5,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
+import { marksOf } from './sentence-text.ts'
 import { CORPUS_SOURCES, type CorpusLine, type CorpusSource, type Example, type PageFile } from './types.ts'
 export type { CorpusLine }
 
@@ -244,12 +245,12 @@ export function toPointerPage(
   alsoHolds?: AlsoHolds,
 ): {
   page: PointerPage
-  newLines: (CorpusLine & { jyutpingBy: 'writer' })[]
+  newLines: (CorpusLine & { jyutpingBy: 'writer' | 'contributor' })[]
   changes: LineChange[]
   replaced: string[]
 } {
   const before = new Map(previous?.exampleSentences.map(p => [p.id, p] as const) ?? [])
-  const newLines: (CorpusLine & { jyutpingBy: 'writer' })[] = []
+  const newLines: (CorpusLine & { jyutpingBy: 'writer' | 'contributor' })[] = []
   const changes: LineChange[] = []
   const replaced: string[] = []
   // With a writer (a suggestion's), every new line and every reworded English is theirs, whatever the sentence says.
@@ -303,12 +304,15 @@ export function toPointerPage(
       if (!mintId) throw new Error(`cantohok line ${lineId} already holds another sentence; a new line needs a new id`)
       lineId = mintId()
     }
+    // An edit brought back a model's sentence whose reading a person had retyped: a model's own has the text's marks.
+    const retyped =
+      previous !== undefined && by !== CONTRIBUTOR && marksOf(sentence.jyutping) !== marksOf(sentence.traditional)
     const line = {
       by,
       english: [{ by: englishWriter(attributed(sentence), 'cantohok'), text: sentence.english }],
       id: lineId,
       jyutping: sentence.jyutping,
-      jyutpingBy: 'writer' as const,
+      jyutpingBy: retyped ? ('contributor' as const) : ('writer' as const),
       text: sentence.traditional,
     }
     newLines.push(line)

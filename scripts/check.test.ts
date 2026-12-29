@@ -1592,11 +1592,11 @@ test('a sentence reading with a syllable that is not Cantonese', () => {
   assert.deepEqual(
     checkWith(
       editResolved(CAB_PAGE, page => {
-        page.exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4'
+        page.exampleSentences[0].jyutping = 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4。'
       }),
     ),
     [
-      `${CAB_PAGE}: sentence reading "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4" has "geot3", which is not a Cantonese syllable (syllables.txt) nor in "我哋叫咗部的士去機場。"`,
+      `${CAB_PAGE}: sentence reading "ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 geot3 coeng4。" has "geot3", which is not a Cantonese syllable (syllables.txt) nor in "我哋叫咗部的士去機場。"`,
     ],
   )
 })

@@ -354,6 +354,25 @@ test("a written sentence that names no source is a contributor's, English includ
   ])
 })
 
+// An edit can bring back a model's sentence whose reading a person had retyped. A model's own reading has the
+// sentence's marks, so one without them is that person's, and the check leaves it as typed.
+test("an edit's new line of a model's sentence, its reading without the marks, is a contributor's reading", () => {
+  const typed = {
+    id: 'nnnnnnn3',
+    traditional: '呢個BB瞓緊覺。',
+    jyutping: 'ni1 go3 bi4 bi1 fan3 gan2 gaau3',
+    english: 'The baby is sleeping.',
+    source: { by: 'gpt-5.6-luna' },
+  }
+  const by = (sentence: object, previous?: PointerPage) =>
+    toPointerPage(pageWith([sentence]), index(), previous).newLines.map(line => line.jyutpingBy)
+  const previous = pageWith([]) as unknown as PointerPage
+  assert.deepEqual(by(typed, previous), ['contributor'])
+  assert.deepEqual(by({ ...typed, jyutping: `${typed.jyutping}。` }, previous), ['writer'])
+  // A new page has no edit behind it: its reading is the model's, and the check refuses it.
+  assert.deepEqual(by(typed), ['writer'])
+})
+
 test('rewriting the Chinese of a written sentence makes a new line, leaving the old one for any page that shows it', () => {
   const previous = pageWith([{ id: 'dma35t3g', corpus: 'cantohok', line: 'dma35t3g' }]) as unknown as PointerPage
   const rewritten = { ...LUNA_SENTENCE, traditional: '我搬嚟香港之前去過台灣。', source: { by: 'contributor' } }

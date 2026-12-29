@@ -12,6 +12,7 @@
 //   chess square written c5 stays c5). It counts; it does not check which syllable is which. A corpus reading ("corpus") is the corpus's own words' readings
 //   with the sentence's marks copied in between (corpusReading), because these corpora read
 //   digits and Latin letters aloud too (323 is saam1 ji6 saam1).
+//   A written reading ("writer") has the sentence's own marks, in order, unless a contributor wrote the sentence.
 //   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` it is, like
 //   the corpus's own, those words' readings.
 // - A line's `sourceText` (the text as the source wrote it, kept when `text` was corrected here) is never the text itself.
@@ -33,7 +34,7 @@ import wikipediaSchema from '../schema/corpus-wikipedia.schema.json' with { type
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
-import { normalizeSentenceText } from './sentence-text.ts'
+import { marksOf, normalizeSentenceText } from './sentence-text.ts'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
 export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
 
@@ -93,10 +94,17 @@ export function readingProblem(source: CorpusSource, line: Line): string | null 
       ? null
       : `jyutping is not its words' readings with the sentence's marks ("${expected}")`
   }
-  // A written reading reads Latin aloud as its writer heard it (Uber is jau1 baa4): only its syllables are checked,
-  // against syllables.txt, by the page check. So may a contributor's correction of one. A contributor's correction of
+  // A written reading reads Latin aloud as its writer heard it (Uber is jau1 baa4), so its syllables are not counted:
+  // they are checked against syllables.txt, by the page check. Its marks are the sentence's own, unless a contributor
+  // wrote the sentence: what they typed is kept.
+  if (line.jyutpingBy === 'writer') {
+    if (line.by === 'contributor') return null
+    const [found, expected] = [marksOf(line.jyutping), marksOf(line.text)]
+    return found === expected ? null : `jyutping has the marks "${found}" for the sentence's "${expected}"`
+  }
+  // A contributor's correction of a written reading may read Latin aloud too, and is kept as typed. Their correction of
   // a copied line's reading is counted like the generated reading it replaced.
-  if (line.jyutpingBy === 'writer' || (source === 'cantohok' && line.jyutpingBy === 'contributor')) return null
+  if (source === 'cantohok' && line.jyutpingBy === 'contributor') return null
   const expected = (line.text.match(HAN) ?? []).length + (line.text.match(TONED) ?? []).length
   const found = (line.jyutping.match(TONED) ?? []).length
   return found === expected
