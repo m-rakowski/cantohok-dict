@@ -364,6 +364,10 @@ test("a written reading carries the sentence's own punctuation, in order", () =>
     read('一齊去，好唔好？', 'jat1 cai4 heoi3, hou2 m4 hou2?'),
     'jyutping has the marks ",?" for the sentence\'s "，？"',
   )
+  assert.equal(
+    read('一齊去，好唔好？', 'jat1 cai4 heoi3？hou2 m4 hou2，'),
+    'jyutping has the marks "？，" for the sentence\'s "，？"',
+  )
   // A person's sentence or correction comes from a form that keeps what they typed.
   assert.equal(read('OK，五點鐘。', 'ou1 kei1 ng5 dim2 zung1', 'writer', 'contributor'), null)
   assert.equal(read('OK，五點鐘。', 'ou1 kei1 ng5 dim2 zung1', 'contributor'), null)

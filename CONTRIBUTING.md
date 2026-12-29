@@ -213,8 +213,8 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   punctuation copied with no space around it unless the sentence has one there.
   So `遲少少交都得，唔緊要。` reads `ci4 siu2 siu2 gaau1 dou1 dak1，m4 gan2 jiu3。`,
   and `我同Tom食飯。` reads `ngo5 tung4 Tom sik6 faan6。`. `pnpm check` refuses a
-  written reading whose punctuation is not the sentence's, unless the sentence is a
-  contributor's (`"by": "contributor"`). A line from another
+  written reading whose punctuation is not the sentence's, unless a
+  contributor wrote the sentence or the reading (`"by"` or `"jyutpingBy"` is `"contributor"`). A line from another
   corpus keeps that corpus's reading (corpus/README.md says how each is made).
 - A page's `note` must read on its own (no "sense 2", no "the side of
   the meaning"), and an English example must name real people and things rather than

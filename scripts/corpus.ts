@@ -34,7 +34,7 @@ import wikipediaSchema from '../schema/corpus-wikipedia.schema.json' with { type
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
 import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
-import { normalizeSentenceText } from './sentence-text.ts'
+import { marksOf, normalizeSentenceText } from './sentence-text.ts'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
 export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
 
@@ -80,10 +80,6 @@ const validators = {
 export const HAN = /\p{Script=Han}/gu
 // Lowercase only: a syllable is written in lowercase, and an uppercase run (C5) is Latin left as is.
 export const TONED = /[a-z]+[1-6]/gu
-
-/** Punctuation and symbols: what a reading copies from its sentence as it is. */
-const MARKS = /[\p{P}\p{S}]/gu
-const marksOf = (text: string) => (text.match(MARKS) ?? []).join('')
 
 const WORDS_DO_NOT_COVER = "words do not cover the text's Han characters, in order"
 
