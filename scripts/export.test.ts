@@ -27,7 +27,7 @@ test('toCsv: BOM, header, rank order, quoting', () => {
     [
       '\u{FEFF}id,term,partOfSpeech,meaning,traditional,jyutping,register,note,exampleEnglish,exampleTraditional,exampleJyutping,exampleSource,basedOn,checked',
       'bbbbbbb1,Thursday,noun,day of the week,星期四,sing1 kei4 sei3,,This is the all-purpose word for Thursday.,,,,,,',
-      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
+      'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4。,gpt-5.6-luna,,',
       'aaaaaaa2,cab,noun,taxi,車頭,ce1 tau4,slang,Use this colloquial term for the cab or front section of a truck.,,,,,,',
       '',
     ].join('\n'),
@@ -117,7 +117,7 @@ test('toJsonl: one object per row with term, rank and shares', () => {
       example: {
         english: 'We called a cab to the airport.',
         traditional: '我哋叫咗部的士去機場。',
-        jyutping: 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4',
+        jyutping: 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4。',
         source: { by: 'gpt-5.6-luna' },
       },
     },
@@ -185,7 +185,7 @@ test('toPleco: BOM, one entry per row, Pleco line breaks and formatting', () => 
     '\u{FEFF}' +
       [
         `Thursday\t${B('星期四')}  sing¹ kei⁴ sei³  ${I('n.')}${NL}day of the week${NL}This is the all-purpose word for Thursday.${NL}${AI_WRITTEN_LINE}`,
-        `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}`,
+        `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴。${NL}${I('We called a cab to the airport.')}`,
         `cab\t${B('車頭')}  ce¹ tau⁴  ${I('n., slang')}${NL}taxi${NL}Use this colloquial term for the cab or front section of a truck.${NL}${AI_WRITTEN_LINE}`,
         '',
       ].join('\n'),
@@ -231,7 +231,7 @@ function pagesFixture(): Record<string, string> {
   const files = validFixture()
   const write = (path: string, value: unknown) => (files[path] = JSON.stringify(value, null, 2) + '\n')
   const thursday = JSON.parse(files['cantonese/星期四_noun_ppppppp3.json'])
-  thursday.exampleSentences = [ex('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3')]
+  thursday.exampleSentences = [ex('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3。')]
   write('cantonese/星期四_noun_ppppppp3.json', thursday)
   write('cantonese/星期四_noun_ppppppp4.json', {
     id: 'ppppppp4',
@@ -243,8 +243,8 @@ function pagesFixture(): Record<string, string> {
     note: 'Short for Thursday.',
     english: [{ word: 'Thurs' }, { word: 'Thursday' }],
     exampleSentences: [
-      ex('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
-      ex('Thursday is busy.', '星期四好忙。', 'sing1 kei4 sei3 hou2 mong4'),
+      ex('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3。'),
+      ex('Thursday is busy.', '星期四好忙。', 'sing1 kei4 sei3 hou2 mong4。'),
     ],
   })
   write('cantonese/週四_noun_ppppppp0.json', {
@@ -287,7 +287,7 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the page te
       jyutping: 'sing1 kei4 sei3',
       share: 100,
       note: 'This is the all-purpose word for Thursday.',
-      example: shown('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3'),
+      example: shown('See you on Thursday.', '星期四見。', 'sing1 kei4 sei3 gin3。'),
     },
     {
       // no order: sorted by page id (ppppppp0 before ppppppp3); composite id, zero shares
@@ -311,7 +311,11 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the page te
       share: 0,
       register: 'written',
       note: 'Short for Thursday.',
-      example: shown('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
+      example: shown(
+        'Thurs and Thursday are the same day.',
+        '星期四就係週四。',
+        'sing1 kei4 sei3 zau6 hai6 zau1 sei3。',
+      ),
     },
     {
       id: 'aaaaaaa2',
@@ -340,7 +344,7 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the page te
       example: shown(
         'We called a cab to the airport.',
         '我哋叫咗部的士去機場。',
-        'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4',
+        'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4。',
       ),
     },
     {
@@ -355,7 +359,11 @@ test('toJsonl reads the pages: order, id-less entries, fallbacks and the page te
       share: 0,
       register: 'written',
       note: 'Short for Thursday.',
-      example: shown('Thurs and Thursday are the same day.', '星期四就係週四。', 'sing1 kei4 sei3 zau6 hai6 zau1 sei3'),
+      example: shown(
+        'Thurs and Thursday are the same day.',
+        '星期四就係週四。',
+        'sing1 kei4 sei3 zau6 hai6 zau1 sei3。',
+      ),
     },
   ])
 })
@@ -394,11 +402,11 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
   page.exampleSentences.push(
     // 的士 twice: only the first is bolded, in the text and in the reading. Nothing says which
     // copy is the word (in 呢套戲好好睇 only the first 好 means "very"), and the first usually is.
-    ex('Cab after cab went by.', '的士一架架的士過。', 'dik1 si2 jat1 gaa3 gaa3 dik1 si2 gwo3'),
+    ex('Cab after cab went by.', '的士一架架的士過。', 'dik1 si2 jat1 gaa3 gaa3 dik1 si2 gwo3。'),
     // The same sounds as 的士 but not the word: nothing is bolded.
-    ex('He just died.', '佢啱啱的死咗。', 'keoi5 ngaam1 ngaam1 dik1 si2 zo2'),
+    ex('He just died.', '佢啱啱的死咗。', 'keoi5 ngaam1 ngaam1 dik1 si2 zo2。'),
     // The same sounds come first, the word second: the reading is bolded where the word is.
-    ex('After he died, a cab came.', '的死咗之後嚟咗架的士。', 'dik1 si2 zo2 zi1 hau6 lai4 zo2 gaa3 dik1 si2'),
+    ex('After he died, a cab came.', '的死咗之後嚟咗架的士。', 'dik1 si2 zo2 zi1 hau6 lai4 zo2 gaa3 dik1 si2。'),
   )
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const cab = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
@@ -407,10 +415,10 @@ test('toPleco shows every sentence of the entry, bolding the word only where the
   assert.equal(
     cab,
     `cab\t${B('的士')}  dik¹ si²  ${I('n.')}${NL}taxi${NL}This is the all-purpose Cantonese noun for a taxi or cab.${NL}${AI_WRITTEN_LINE}` +
-      `${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴${NL}${I('We called a cab to the airport.')}` +
-      `${NL}${NL}${B('的士')}一架架的士過。${NL}${B('dik¹ si²')} jat¹ gaa³ gaa³ dik¹ si² gwo³${NL}${I('Cab after cab went by.')}` +
-      `${NL}${NL}佢啱啱的死咗。${NL}keoi⁵ ngaam¹ ngaam¹ dik¹ si² zo²${NL}${I('He just died.')}` +
-      `${NL}${NL}的死咗之後嚟咗架${B('的士')}。${NL}dik¹ si² zo² zi¹ hau⁶ lai⁴ zo² gaa³ ${B('dik¹ si²')}${NL}${I('After he died, a cab came.')}`,
+      `${NL}${NL}我哋叫咗部${B('的士')}去機場。${NL}ngo⁵ dei⁶ giu³ zo² bou⁶ ${B('dik¹ si²')} heoi³ gei¹ coeng⁴。${NL}${I('We called a cab to the airport.')}` +
+      `${NL}${NL}${B('的士')}一架架的士過。${NL}${B('dik¹ si²')} jat¹ gaa³ gaa³ dik¹ si² gwo³。${NL}${I('Cab after cab went by.')}` +
+      `${NL}${NL}佢啱啱的死咗。${NL}keoi⁵ ngaam¹ ngaam¹ dik¹ si² zo²。${NL}${I('He just died.')}` +
+      `${NL}${NL}的死咗之後嚟咗架${B('的士')}。${NL}dik¹ si² zo² zi¹ hau⁶ lai⁴ zo² gaa³ ${B('dik¹ si²')}。${NL}${I('After he died, a cab came.')}`,
   )
 })
 
@@ -433,7 +441,7 @@ test('toCsv shows the first sentence of the page on every row of the page', () =
   const cab = rows.find(line => line.startsWith('aaaaaaa1,'))
   assert.equal(
     cab,
-    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4,gpt-5.6-luna,,',
+    'aaaaaaa1,cab,noun,taxi,的士,dik1 si2,,This is the all-purpose Cantonese noun for a taxi or cab.,We called a cab to the airport.,我哋叫咗部的士去機場。,ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4。,gpt-5.6-luna,,',
   )
   const off = rows.find(line => line.startsWith('ppppppp1:off,'))
   // The page's second word: the same meaning, note and sentence, under its own id and word.
@@ -501,10 +509,10 @@ test('toPleco bolds the first run that sounds like the word when characters and 
   const path = 'cantonese/的士_noun_ppppppp1.json'
   const page = JSON.parse(files[path])
   // "Uber" is read as two syllables: 4 Chinese characters, 6 syllables, so positions cannot be lined up.
-  page.exampleSentences = [ex('I took an Uber taxi.', '我搭Uber的士。', 'ngo5 daap3 jau1 baa4 dik1 si2')]
+  page.exampleSentences = [ex('I took an Uber taxi.', '我搭Uber的士。', 'ngo5 daap3 jau1 baa4 dik1 si2。')]
   files[path] = JSON.stringify(page, null, 2) + '\n'
   const cab = toPleco(loadValidRepo(writeTree(storeAllPages(files))))
     .split('\n')
     .find(line => line.startsWith(`cab\t${B('的士')}`))
-  assert.ok(cab?.includes(`我搭Uber${B('的士')}。\u{EAB1}ngo⁵ daap³ jau¹ baa⁴ ${B('dik¹ si²')}\u{EAB1}`), cab)
+  assert.ok(cab?.includes(`我搭Uber${B('的士')}。\u{EAB1}ngo⁵ daap³ jau¹ baa⁴ ${B('dik¹ si²')}。\u{EAB1}`), cab)
 })

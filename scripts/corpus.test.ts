@@ -1,6 +1,6 @@
 import { strict as assert } from 'node:assert'
 import test from 'node:test'
-import { canonicalLine, checkCorpus, lineFile } from './corpus.ts'
+import { canonicalLine, checkCorpus, lineFile, readingProblem } from './corpus.ts'
 import { validFixture, writeTree } from './test-helpers.ts'
 
 const TATOEBA = 'corpus/tatoeba/08.jsonl'
@@ -349,6 +349,24 @@ test('a written reading may read Latin aloud: its syllables are not counted agai
     }),
     [],
   )
+})
+
+test("a written reading carries the sentence's own punctuation, in order", () => {
+  const read = (text: string, jyutping: string, jyutpingBy = 'writer', by = 'gpt-5.6-luna') =>
+    readingProblem('cantohok', { id: 'x', text, jyutping, jyutpingBy, by, english: [] } as never)
+  assert.equal(read('一齊去，好唔好？', 'jat1 cai4 heoi3，hou2 m4 hou2？'), null)
+  assert.equal(read('OK，五點鐘。', 'ou1 kei1，ng5 dim2 zung1。'), null)
+  assert.equal(
+    read('一齊去，好唔好？', 'jat1 cai4 heoi3 hou2 m4 hou2'),
+    'jyutping has the marks "" for the sentence\'s "，？"',
+  )
+  assert.equal(
+    read('一齊去，好唔好？', 'jat1 cai4 heoi3, hou2 m4 hou2?'),
+    'jyutping has the marks ",?" for the sentence\'s "，？"',
+  )
+  // A person's sentence or correction comes from a form that keeps what they typed.
+  assert.equal(read('OK，五點鐘。', 'ou1 kei1 ng5 dim2 zung1', 'writer', 'contributor'), null)
+  assert.equal(read('OK，五點鐘。', 'ou1 kei1 ng5 dim2 zung1', 'contributor'), null)
 })
 
 // A person who corrected a reading or an English is recorded as its writer, `contributor`, so the label stops calling

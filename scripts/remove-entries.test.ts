@@ -10,7 +10,7 @@ const CAB_LINE = {
   by: 'gpt-5.6-luna',
   english: [{ by: 'gpt-5.6-luna', text: 'We called a cab to the airport.' }],
   id: 'sssssss1',
-  jyutping: 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4',
+  jyutping: 'ngo5 dei6 giu3 zo2 bou6 dik1 si2 heoi3 gei1 coeng4。',
   jyutpingBy: 'writer',
   text: '我哋叫咗部的士去機場。',
 }
