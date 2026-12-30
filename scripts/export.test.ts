@@ -53,7 +53,7 @@ test('every export credits the dictionary a page was based on', () => {
     toPleco(based).split('\n')[0],
     '\u{FEFF}Thursday\t\u{EAB2}星期四\u{EAB3}  sing¹ kei⁴ sei³  \u{EAB4}n.\u{EAB5}\u{EAB1}day of the week\u{EAB1}This is the all-purpose word for Thursday.\u{EAB1}' +
       AI_WRITTEN_LINE +
-      '\u{EAB1}Based on CC-Canto',
+      '\u{EAB1}Adapted from CC-Canto',
   )
 })
 

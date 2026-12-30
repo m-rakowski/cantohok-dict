@@ -207,7 +207,7 @@ export function toPleco(repo: Repo): string {
     const lines = [plecoHeader(row.traditional, row.jyutping, row.partOfSpeech, row.register), flat(row.meaning)]
     if (row.note) lines.push(flat(row.note))
     if (!row.checked) lines.push(AI_WRITTEN_LINE)
-    if (row.basedOn) lines.push(`Based on ${BASED_ON_NAMES[row.basedOn]}`)
+    if (row.basedOn) lines.push(`Adapted from ${BASED_ON_NAMES[row.basedOn]}`)
     for (const example of row.examples) lines.push('', ...plecoSentence(example, row.traditional, row.jyutping))
     return plecoEntry(row.term, lines)
   })
