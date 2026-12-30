@@ -264,3 +264,18 @@ test('a note link to a removed page keeps its words, unlinked; with a page of th
     assert.deepStrictEqual(checkRepo(root), [], into)
   }
 })
+
+test('removing a page keeps the places of the word that named it', () => {
+  const placed = (page: string | null) => [
+    { at: [0], page: null, w: '我' },
+    { at: [1, 3], page, w: '瞓著' },
+    { at: [2], page: null, w: '唔' },
+  ]
+  const files = validFixture()
+  const line = { ...CAB_LINE, text: '我瞓唔著。', jyutping: 'ngo5 fan3 m4 zoek6。', cutBy: 'contributor' }
+  putLine(files, 'cantohok', { ...line, cut: placed('ppppppp1') } as { id: string })
+  const root = writeTree(files)
+  removeEntries(root, ['ppppppp1'], {})
+  assert.deepStrictEqual(cabLine(root), { ...line, cut: placed(null) })
+  assert.deepStrictEqual(checkRepo(root), [])
+})

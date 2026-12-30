@@ -37,8 +37,12 @@
     "cut": {
       "$ref": "corpus-cut.schema.json"
     },
+    "cutBy": {
+      "const": "contributor",
+      "description": "A person corrected the cut."
+    },
     "jyutpingBy": {
-      "description": "\"entries\": the readings of the entries the sentence's words are tied to in cut, and a romanizer's for a word tied to none; \"contributor\": corrected by a person.",
+      "description": "\"entries\": the readings of the entries the sentence's words were tied to when cut was made, and a romanizer's for a word tied to none; \"contributor\": corrected by a person.",
       "enum": ["entries", "contributor"]
     },
     "pages": {

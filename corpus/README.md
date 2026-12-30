@@ -32,8 +32,8 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
   gives a sentence no id, and one text quoted on several pages is one line listing them all.
 - Wikipedia (`wikipedia/`): `text` and `pages` (the articles that hold the sentence) are Cantonese Wikipedia's, under
   CC BY-SA 4.0. Everything else was added here by machine: the English (`"by": "claude-sonnet-5.5"`), the division
-  into words (`cut`) and the `jyutping` (`"jyutpingBy": "entries"`), which is the reading of the entry each word is
-  tied to in `cut`, and a romanizer's reading (ToJyutping) for a word tied to none. The sentences were picked by
+  into words (`cut`) and the `jyutping` (`"jyutpingBy": "entries"`), which is the reading of the entry each word was
+  tied to when `cut` was made, and a romanizer's reading (ToJyutping) for a word tied to none. The sentences were picked by
   machine too: short ones (6 to 20 characters) that two model checks judged to be ordinary Cantonese a learner could
   meet. Some are more formal than speech. A line is named like a Wiktionary one, by its text's SHA-1.
 - `jyutping`: the source's own syllables for HKCanCor and Hambaanglaang (`"jyutpingBy": "corpus"`),
@@ -96,12 +96,42 @@ that does not fit:
 - **The sentence's text**, when it is not what was said (a recording says another word, a
   character is a typo): copy the old `text` into `sourceText` (once: a line that already has a
   `sourceText` keeps it), edit `text`, fix the reading to match and set `jyutpingBy` to
-  `"contributor"`, and delete the line's `cut`. On HKCanCor and Hambaanglaang, edit `words` so
+  `"contributor"`, and delete the line's `cut` (and its `cutBy`). On HKCanCor and Hambaanglaang, edit `words` so
   they spell the new text, each with its reading, and delete a Hambaanglaang line's word-by-word
   gloss, which described the words the sentence had (the check refuses a gloss beside a
   `sourceText`). A space added around the text or doubled inside it is not a change: the check
   refuses a `sourceText` that differs from `text` only that way. If the text is ever the source's
   again, delete `sourceText`.
+- **How the sentence is cut into words**: edit `cut`, and set `cutBy` to `"contributor"`. A word you changed needs no
+  `asExample` (that grade was given to the word as it was). Wiktionary's lines have no `cutBy`: there, give a changed
+  word that names a page an `asExample` yourself. As long as the words stand side by side and each character is in one
+  word, `cut` is only the words in order:
+
+  ```json
+  [
+    { "page": null, "w": "我" },
+    { "page": null, "w": "可以" },
+    { "page": null, "w": "去" }
+  ]
+  ```
+
+  A word whose characters are not side by side, or a character in more than one word, needs places. Then every word has
+  an `at`: the place of each of its characters in `text`, counted in Unicode code points from 0 (𠮶 is one). In
+  可唔可以, 可以 is said twice over and 唔 stands inside:
+
+  ```json
+  [
+    { "at": [0, 1, 2, 3], "page": null, "w": "可唔可以" },
+    { "at": [0, 3], "page": null, "w": "可以" },
+    { "at": [1], "page": null, "w": "唔" },
+    { "at": [2, 3], "page": null, "w": "可以" }
+  ]
+  ```
+
+  The check refuses an `at` where none is needed, and an `at` on only some of the words. Words are ordered by their first
+  place, then the longer first, then place by place. Every character but spaces and marks is in a word. No word takes
+  only part of a run of letters or digits (`CD`), or a letter without its accent.
+
 - Leave `author`, `title`, `url` and Tatoeba's own English as the source wrote them.
 
 ## Changes made here

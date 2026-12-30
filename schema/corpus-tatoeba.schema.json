@@ -85,6 +85,10 @@
     "cut": {
       "$ref": "corpus-cut.schema.json"
     },
+    "cutBy": {
+      "const": "contributor",
+      "description": "A person corrected the cut."
+    },
     "jyutpingBy": {
       "enum": ["picker", "tojyutping", "contributor"]
     },
