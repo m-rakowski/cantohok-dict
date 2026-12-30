@@ -35,7 +35,7 @@ A page with a `basedOn` field was first written from that dictionary's entry for
 the word: its text was copied and then edited by the contributor, and the page
 keeps the credit however much it changes later. Every download carries it too:
 the `basedOn` column of the CSV, the `basedOn` field of the JSONL, and a
-"Based on …" line in the Pleco file.
+"Adapted from …" line in the Pleco file.
 
 - `cccanto`: [CC-Canto](https://cantonese.org) (CC BY-SA 3.0)
 - `cccedict`: [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
@@ -61,7 +61,8 @@ the words.
 
 ## Example sentences from open corpora
 
-The sentences in `corpus/` come from, and keep the licenses of:
+The sentences in `corpus/` are adapted from these sources, and keep their licenses. Some of their text,
+readings and English were corrected here; `sourceText` keeps a corrected sentence as its source wrote it:
 
 - [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR), each sentence and translation credited to
   its Tatoeba user
