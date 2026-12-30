@@ -46,7 +46,7 @@ type Line = CorpusLine
 export const CUT_MAX_CHARACTERS = 30
 /** What a cut leaves out of the text: spaces and punctuation. */
 const UNCUT = /[\s\p{P}\p{S}]/u
-/** What no word takes a part of: a character with the marks on it, or a whole run of Latin letters or digits. */
+/** What no word takes a part of: a character with the accents on it, or a whole run of other letters or digits (CD, MP3). */
 const WHOLE = /[\p{Script=Han}\p{Co}]\p{M}*|(?:(?![\p{Script=Han}\p{Co}])[\p{L}\p{N}]\p{M}*)+/gu
 
 /** The order of a cut's words, by their places: first place, then the longer, then place by place. */
@@ -75,7 +75,7 @@ function placeProblems(cut: readonly CorpusCutWord[], text: readonly string[], w
   for (const { w, at = [] } of cut) {
     if (at.some((place, n) => n > 0 && place <= at[n - 1]!))
       problems.push(`cut word "${w}" has places that do not rise: ${at.join(', ')}`)
-    else if (at.map(place => text[place]).join('') !== w)
+    else if ([...w].length !== at.length || [...w].some((character, n) => text[at[n]!] !== character))
       problems.push(`cut word "${w}" is not what the sentence has at ${at.join(', ')}`)
     else if (at.some(place => UNCUT.test(text[place]!)))
       problems.push(`cut word "${w}" takes a space, a punctuation mark or a symbol`)

@@ -9,7 +9,7 @@
         "enum": ["great", "ok", "poor"]
       },
       "at": {
-        "description": "The place of each character of the word in the sentence's text, counted in characters from 0.",
+        "description": "The place of each character of the word in the sentence's text, counted in Unicode code points from 0 (𠮶 is one).",
         "items": {
           "minimum": 0,
           "type": "integer"

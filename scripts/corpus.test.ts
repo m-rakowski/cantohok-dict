@@ -574,6 +574,10 @@ test('a word whose characters are not side by side, and characters in more than 
     ]),
     [],
   )
+  // The same first place and the same length: place by place.
+  assert.deepEqual(withPlaces('可唔以可', [at('可唔', 0, 1), at('可以', 0, 2), at('可', 3)]), [])
+  // A place counts characters, so 𠮶 is one; an accent stays on its letter, and a run holds digits too.
+  assert.deepEqual(withPlaces('𠮶CD，e\u030115我', [at('𠮶我', 0, 8), at('CD', 1, 2), at('e\u030115', 4, 5, 6, 7)]), [])
 })
 
 test('a cut whose places are wrong', () => {
@@ -588,6 +592,12 @@ test('a cut whose places are wrong', () => {
   assert.deepEqual(problems([at('我', 0), at('瞓著', 1), at('唔', 2), at('著', 3)]), [
     'cut word "瞓著" is not what the sentence has at 1',
   ])
+  assert.deepEqual(problems([at('我', 0, 99), at('瞓著', 1, 3), at('唔', 2)]), [
+    'cut word "我" is not what the sentence has at 0, 99',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('瞓瞓', 1, 1), at('唔', 2), at('著', 3)]), [
+    'cut word "瞓瞓" has places that do not rise: 1, 1',
+  ])
   assert.deepEqual(problems([...SLEEP, at('。', 4)]), ['cut word "。" takes a space, a punctuation mark or a symbol'])
   assert.deepEqual(problems([at('瞓著', 1, 3), at('唔', 2)]), ['the cut leaves out "我"'])
   assert.deepEqual(problems([at('我', 0), at('瞓著', 1, 3), at('瞓著', 1, 3), at('唔', 2)]), [
@@ -597,6 +607,9 @@ test('a cut whose places are wrong', () => {
     'cut words are out of order: by first place, the longer first, then place by place',
   ])
   assert.deepEqual(problems([at('我', 0), at('瞓', 1), at('瞓著', 1, 3), at('唔', 2)]), [
+    'cut words are out of order: by first place, the longer first, then place by place',
+  ])
+  assert.deepEqual(problems([at('可以', 0, 2), at('可唔', 0, 1), at('可', 3)], '可唔以可'), [
     'cut words are out of order: by first place, the longer first, then place by place',
   ])
   assert.deepEqual(problems([at('我', 0), { w: '瞓著', page: null }, at('唔', 2)]), [
@@ -611,23 +624,28 @@ test('a cut whose places are wrong', () => {
   ])
 })
 
-test('a plain cut takes a run of Latin letters or digits whole too', () => {
-  assert.deepEqual(
+test('a plain cut takes a run of letters or digits whole too, and an accent with its letter', () => {
+  const problems = (text: string, words: string[]) =>
     withCut(
-      [
-        { w: '我C', page: null },
-        { w: 'D', page: null },
-      ],
+      words.map(w => ({ w, page: null })),
       value => {
-        value.text = '我CD'
+        value.text = text
         value.jyutping = 'ngo5'
       },
-    ),
-    [
-      'corpus/tatoeba/08.jsonl:1: cut word "我C" takes only part of "CD"',
-      'corpus/tatoeba/08.jsonl:1: cut word "D" takes only part of "CD"',
-    ],
-  )
+    ).map(problem => problem.replace('corpus/tatoeba/08.jsonl:1: ', ''))
+  assert.deepEqual(problems('我，CD', ['我', 'CD']), [])
+  assert.deepEqual(problems('我CD', ['我C', 'D']), [
+    'cut word "我C" takes only part of "CD"',
+    'cut word "D" takes only part of "CD"',
+  ])
+  assert.deepEqual(problems('我15', ['我', '1', '5']), [
+    'cut word "1" takes only part of "15"',
+    'cut word "5" takes only part of "15"',
+  ])
+  assert.deepEqual(problems('我e\u0301', ['我', 'e', '\u0301']), [
+    'cut word "e" takes only part of "e\u0301"',
+    'cut word "\u0301" takes only part of "e\u0301"',
+  ])
 })
 
 test('a cut a contributor corrected needs no asExample, and cutBy needs a cut', () => {

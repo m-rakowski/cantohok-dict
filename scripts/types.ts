@@ -163,7 +163,7 @@ export function pageNameProblem(traditional: string, partOfSpeech: string | null
 /** One word of a line's cut: the dictionary page it is in this sentence (null: none fits). */
 export interface CorpusCutWord {
   w: string
-  /** The place of each of its characters in the text, from 0. Only in a cut whose words do not stand side by side. */
+  /** The place of each of its characters in the text, counted in Unicode code points from 0. Only in a cut whose words do not stand side by side. */
   at?: number[]
   page: string | null
   asExample?: 'great' | 'ok' | 'poor'
