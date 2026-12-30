@@ -96,12 +96,39 @@ that does not fit:
 - **The sentence's text**, when it is not what was said (a recording says another word, a
   character is a typo): copy the old `text` into `sourceText` (once: a line that already has a
   `sourceText` keeps it), edit `text`, fix the reading to match and set `jyutpingBy` to
-  `"contributor"`, and delete the line's `cut`. On HKCanCor and Hambaanglaang, edit `words` so
+  `"contributor"`, and delete the line's `cut` (and its `cutBy`). On HKCanCor and Hambaanglaang, edit `words` so
   they spell the new text, each with its reading, and delete a Hambaanglaang line's word-by-word
   gloss, which described the words the sentence had (the check refuses a gloss beside a
   `sourceText`). A space added around the text or doubled inside it is not a change: the check
   refuses a `sourceText` that differs from `text` only that way. If the text is ever the source's
   again, delete `sourceText`.
+- **How the sentence is cut into words**: edit `cut`, and set `cutBy` to `"contributor"`. A word you changed has no
+  `asExample` (that grade was given to the word as it was). As long as the words stand side by side and each character is
+  in one word, `cut` is only the words in order:
+
+  ```json
+  [
+    { "page": null, "w": "我" },
+    { "page": null, "w": "可以" },
+    { "page": null, "w": "去" }
+  ]
+  ```
+
+  A word whose characters are not side by side, or a character in more than one word, needs places. Then every word
+  has an `at`: the place of each of its characters in `text`, counted from 0. In 我瞓唔著。 the word 瞓著 is around 唔:
+
+  ```json
+  [
+    { "at": [0], "page": null, "w": "我" },
+    { "at": [1, 3], "page": null, "w": "瞓著" },
+    { "at": [2], "page": null, "w": "唔" }
+  ]
+  ```
+
+  Words are ordered by their first place, then the longer first, then place by place. Every character but spaces and
+  marks is in a word, and no word takes a part of a run of Latin letters or digits (`CD`). Wiktionary's lines have no
+  `cutBy`.
+
 - Leave `author`, `title`, `url` and Tatoeba's own English as the source wrote them.
 
 ## Changes made here

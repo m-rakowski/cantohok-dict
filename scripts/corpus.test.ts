@@ -550,6 +550,127 @@ test('a line over 30 characters carries no cut', () => {
   )
 })
 
+// 瞓唔著 and 可唔可以: words whose characters are not side by side, or are in more than one word, carry their places.
+const withPlaces = (text: string, cut: unknown, change: (value: Record<string, unknown>) => void = () => {}) =>
+  withCut(cut, value => {
+    value.text = text
+    value.jyutping = [...text.matchAll(/\p{Script=Han}/gu)].map(() => 'ngo5').join(' ')
+    value.cutBy = 'contributor'
+    change(value)
+  })
+const at = (w: string, ...places: number[]) => ({ w, at: places, page: null })
+const SLEEP = [at('我', 0), at('瞓著', 1, 3), at('唔', 2)]
+
+test('a word whose characters are not side by side, and characters in more than one word, pass with their places', () => {
+  assert.deepEqual(withPlaces('我瞓唔著。', SLEEP), [])
+  assert.deepEqual(
+    withPlaces('我，可唔可以𠮶', [
+      at('我', 0),
+      { ...at('可唔可以', 2, 3, 4, 5), page: 'ppppppp1' },
+      at('可以', 2, 5),
+      at('唔', 3),
+      at('可以', 4, 5),
+      at('𠮶', 6),
+    ]),
+    [],
+  )
+})
+
+test('a cut whose places are wrong', () => {
+  const problems = (cut: unknown, text = '我瞓唔著。') =>
+    withPlaces(text, cut).map(problem => problem.replace('corpus/tatoeba/08.jsonl:1: ', ''))
+  assert.deepEqual(problems([at('我', 0), at('瞓着', 1, 3), at('唔', 2), at('著', 3)]), [
+    'cut word "瞓着" is not what the sentence has at 1, 3',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('著瞓', 3, 1), at('唔', 2)]), [
+    'cut word "著瞓" has places that do not rise: 3, 1',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('瞓著', 1), at('唔', 2), at('著', 3)]), [
+    'cut word "瞓著" is not what the sentence has at 1',
+  ])
+  assert.deepEqual(problems([...SLEEP, at('。', 4)]), ['cut word "。" takes a space, a punctuation mark or a symbol'])
+  assert.deepEqual(problems([at('瞓著', 1, 3), at('唔', 2)]), ['the cut leaves out "我"'])
+  assert.deepEqual(problems([at('我', 0), at('瞓著', 1, 3), at('瞓著', 1, 3), at('唔', 2)]), [
+    'the cut has "瞓著" at 1, 3 twice',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('唔', 2), at('瞓著', 1, 3)]), [
+    'cut words are out of order: by first place, the longer first, then place by place',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('瞓', 1), at('瞓著', 1, 3), at('唔', 2)]), [
+    'cut words are out of order: by first place, the longer first, then place by place',
+  ])
+  assert.deepEqual(problems([at('我', 0), { w: '瞓著', page: null }, at('唔', 2)]), [
+    'a cut gives every word its places (at), or none',
+  ])
+  assert.deepEqual(problems([at('我', 0), at('瞓', 1), at('唔', 2), at('著', 3)]), [
+    'a cut whose words stand side by side, each character in one, gives no places (at)',
+  ])
+  assert.deepEqual(problems([at('我C', 0, 1), at('我', 0), at('D', 2)], '我CD'), [
+    'cut word "我C" takes only part of "CD"',
+    'cut word "D" takes only part of "CD"',
+  ])
+})
+
+test('a plain cut takes a run of Latin letters or digits whole too', () => {
+  assert.deepEqual(
+    withCut(
+      [
+        { w: '我C', page: null },
+        { w: 'D', page: null },
+      ],
+      value => {
+        value.text = '我CD'
+        value.jyutping = 'ngo5'
+      },
+    ),
+    [
+      'corpus/tatoeba/08.jsonl:1: cut word "我C" takes only part of "CD"',
+      'corpus/tatoeba/08.jsonl:1: cut word "D" takes only part of "CD"',
+    ],
+  )
+})
+
+test('a cut a contributor corrected needs no asExample, and cutBy needs a cut', () => {
+  const plain = [
+    { w: '我啲龍', page: 'ppppppp1' },
+    { w: '喺邊度呀', page: 'ppppppp2', asExample: 'ok' },
+  ]
+  assert.deepEqual(
+    withCut(plain, value => {
+      value.cutBy = 'contributor'
+    }),
+    [],
+  )
+  assert.deepEqual(
+    withCut(plain, value => {
+      delete value.cut
+      value.cutBy = 'contributor'
+    }),
+    ['corpus/tatoeba/08.jsonl:1: cutBy says who corrected the cut, and the line has none'],
+  )
+  assert.deepEqual(
+    withCut(plain, value => {
+      value.cutBy = 'someone'
+    }),
+    ['corpus/tatoeba/08.jsonl:1: /cutBy must be equal to constant'],
+  )
+})
+
+test('every source but Wiktionary can say that a contributor corrected its cut', () => {
+  const withCutBy = (path: string) =>
+    checkWith(files => {
+      const [first, ...rest] = (files[path] as string).split('\n')
+      const value = JSON.parse(first as string)
+      const words = [...value.text.replace(/[\s\p{P}\p{S}]/gu, '')].join('')
+      files[path] = [canonicalLine({ ...value, cut: [{ w: words, page: null }], cutBy: 'contributor' }), ...rest].join(
+        '\n',
+      )
+    })
+  for (const path of [TATOEBA, HKCANCOR, HAMBAANGLAANG, CANTOHOK, COMMONVOICE, WIKIPEDIA])
+    assert.deepEqual(withCutBy(path), [], path)
+  assert.deepEqual(withCutBy(WIKTIONARY), [`${WIKTIONARY}:1: (root) must NOT have additional properties "cutBy"`])
+})
+
 const sorted = (value: { id: string }) => `${canonicalLine(value)}\n`
 
 test("a line may keep the source's own text beside a corrected one, on every source, our own sentences included", () => {

@@ -1,12 +1,21 @@
 {
   "$id": "corpus-cut.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "description": "A corpus line cut into words, in order. Each word names the dictionary page it is in this sentence (null: no page fits), and for a page, how good the sentence is as that page's example for a beginner.",
+  "description": "A corpus line cut into words, in order. Each word names the dictionary page it is in this sentence (null: no page fits), and for a page, how good the sentence is as that page's example for a beginner (a cut a contributor corrected may give no such grade). When the words do not stand side by side, or a character is in more than one, every word also says where its characters are.",
   "items": {
     "additionalProperties": false,
     "properties": {
       "asExample": {
         "enum": ["great", "ok", "poor"]
+      },
+      "at": {
+        "description": "The place of each character of the word in the sentence's text, counted in characters from 0.",
+        "items": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "minItems": 1,
+        "type": "array"
       },
       "page": {
         "oneOf": [

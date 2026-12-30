@@ -16,6 +16,8 @@
 //   A contributor's reading ("contributor") is counted like a generated one; on a line that has `words` it is, like
 //   the corpus's own, those words' readings.
 // - A line's `sourceText` (the text as the source wrote it, kept when `text` was corrected here) is never the text itself.
+// - A line's `cut` takes every character of the text but spaces and marks, and says where its words are (`at`) only when
+//   they do not stand side by side, each character in one word.
 // - Each source folder has a LICENSE file, and corpus/ holds nothing but README.md and the
 //   source folders. cantohok/ holds the sentences written for this dictionary; pages point to
 //   every sentence they show, here or in another source.
@@ -33,7 +35,7 @@ import wiktionarySchema from '../schema/corpus-wiktionary.schema.json' with { ty
 import wikipediaSchema from '../schema/corpus-wikipedia.schema.json' with { type: 'json' }
 import cutSchema from '../schema/corpus-cut.schema.json' with { type: 'json' }
 
-import { CORPUS_SOURCES, type CorpusLine, type CorpusSource } from './types.ts'
+import { CORPUS_SOURCES, type CorpusCutWord, type CorpusLine, type CorpusSource } from './types.ts'
 import { marksOf, normalizeSentenceText } from './sentence-text.ts'
 import { canonicalLine, compareIds, lineFile } from './lines.ts'
 export { CORPUS_SOURCES, type CorpusSource, canonicalLine, compareIds, lineFile }
@@ -43,21 +45,84 @@ type Line = CorpusLine
 /** The longest line that gets a cut: a longer one is rarely a beginner's example. */
 export const CUT_MAX_CHARACTERS = 30
 /** What a cut leaves out of the text: spaces and punctuation. */
-const UNCUT = /[\s\p{P}\p{S}]/gu
+const UNCUT = /[\s\p{P}\p{S}]/u
+/** What no word takes a part of: a character with the marks on it, or a whole run of Latin letters or digits. */
+const WHOLE = /[\p{Script=Han}\p{Co}]\p{M}*|(?:(?![\p{Script=Han}\p{Co}])[\p{L}\p{N}]\p{M}*)+/gu
 
-/** Why a line's cut is wrong, or null. `pageIds` are the pages the dictionary has. */
-export function cutProblems(line: Line, pageIds: ReadonlySet<string>): string[] {
-  if (!line.cut) return []
-  if ([...line.text].length > CUT_MAX_CHARACTERS) return [`a line over ${CUT_MAX_CHARACTERS} characters carries no cut`]
+/** The order of a cut's words, by their places: first place, then the longer, then place by place. */
+function comparePlaces(a: readonly number[], b: readonly number[]): number {
+  if (a[0] !== b[0]) return a[0]! - b[0]!
+  if (a.length !== b.length) return b.length - a.length
+  const differs = a.findIndex((place, n) => place !== b[n])
+  return differs === -1 ? 0 : a[differs]! - b[differs]!
+}
+
+/** The places of a plain cut's words: they spell the text in order, so each takes the next ones. */
+function plainPlaces(cut: readonly CorpusCutWord[], wanted: readonly number[]): number[][] {
+  let next = 0
+  return cut.map(word => wanted.slice(next, (next += [...word.w].length)))
+}
+
+/** Why a cut's words are not where it says they are, or do not take the whole text. `wanted`: the places a cut takes. */
+function placeProblems(cut: readonly CorpusCutWord[], text: readonly string[], wanted: readonly number[]): string[] {
+  const placed = cut.filter(word => word.at !== undefined)
+  if (placed.length === 0) {
+    const [spelled, whole] = [cut.map(word => word.w).join(''), wanted.map(place => text[place]).join('')]
+    return spelled === whole ? [] : [`cut spells "${spelled}", not the sentence's "${whole}"`]
+  }
+  if (placed.length < cut.length) return ['a cut gives every word its places (at), or none']
   const problems: string[] = []
-  const spelled = line.cut.map(word => word.w).join('')
-  const text = line.text.replace(UNCUT, '')
-  if (spelled !== text) problems.push(`cut spells "${spelled}", not the sentence's "${text}"`)
+  for (const { w, at = [] } of cut) {
+    if (at.some((place, n) => n > 0 && place <= at[n - 1]!))
+      problems.push(`cut word "${w}" has places that do not rise: ${at.join(', ')}`)
+    else if (at.map(place => text[place]).join('') !== w)
+      problems.push(`cut word "${w}" is not what the sentence has at ${at.join(', ')}`)
+    else if (at.some(place => UNCUT.test(text[place]!)))
+      problems.push(`cut word "${w}" takes a space, a punctuation mark or a symbol`)
+  }
+  if (problems.length > 0) return problems
+  const places = cut.map(word => word.at!)
+  const taken = new Set(places.flat())
+  const left = wanted.filter(place => !taken.has(place))
+  if (left.length > 0) return [`the cut leaves out "${left.map(place => text[place]).join('')}"`]
+  for (const [n, at] of places.entries()) {
+    const order = n === 0 ? -1 : comparePlaces(places[n - 1]!, at)
+    if (order === 0) return [`the cut has "${cut[n]!.w}" at ${at.join(', ')} twice`]
+    if (order > 0) return ['cut words are out of order: by first place, the longer first, then place by place']
+  }
+  return places.flat().every((place, n, all) => n === 0 || place > all[n - 1]!)
+    ? ['a cut whose words stand side by side, each character in one, gives no places (at)']
+    : []
+}
+
+/** Everything wrong with a line's cut. `pageIds` are the pages the dictionary has. */
+export function cutProblems(line: Line, pageIds: ReadonlySet<string>): string[] {
+  if (!line.cut) return line.cutBy === undefined ? [] : ['cutBy says who corrected the cut, and the line has none']
+  const text = [...line.text]
+  if (text.length > CUT_MAX_CHARACTERS) return [`a line over ${CUT_MAX_CHARACTERS} characters carries no cut`]
+  const wanted = text.flatMap((character, place) => (UNCUT.test(character) ? [] : [place]))
+  const problems = placeProblems(line.cut, text, wanted)
+  if (problems.length === 0) {
+    const places = line.cut.every(word => word.at) ? line.cut.map(word => word.at!) : plainPlaces(line.cut, wanted)
+    const wholes = [...line.text.matchAll(WHOLE)].map(match => {
+      const start = Array.from(line.text.slice(0, match.index)).length
+      return { text: match[0], places: [...match[0]].map((_, n) => start + n) }
+    })
+    for (const [n, word] of line.cut.entries()) {
+      const taken = new Set(places[n])
+      for (const whole of wholes) {
+        const count = whole.places.filter(place => taken.has(place)).length
+        if (count > 0 && count < whole.places.length)
+          problems.push(`cut word "${word.w}" takes only part of "${whole.text}"`)
+      }
+    }
+  }
   for (const word of line.cut) {
     if (word.page !== null && !pageIds.has(word.page)) {
       problems.push(`cut word "${word.w}" names page ${word.page}, which pages-by-id.json does not have`)
     }
-    if (word.page !== null && word.asExample === undefined)
+    // The grade is given with the cut. A person who corrects the cut gives none.
+    if (word.page !== null && word.asExample === undefined && line.cutBy === undefined)
       problems.push(`cut word "${word.w}" names a page but no asExample`)
     if (word.page === null && word.asExample !== undefined)
       problems.push(`cut word "${word.w}" names no page but has an asExample`)
