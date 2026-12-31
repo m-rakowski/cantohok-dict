@@ -28,7 +28,7 @@ folder. A page shows a sentence by pointing to its line here, so every sentence 
 - Wiktionary (`wiktionary/`): `text`, `pages`, `citation`, the `jyutping` (`"jyutpingBy": "corpus"`) and an English
   with `"by": "wiktionary"` are Wiktionary's own, under CC BY-SA 4.0, except that a changed tone is written here as it
   sounds (Wiktionary's `si6-2` is stored as `si2`), and that an editor's slips are corrected: stray marks, `[…]`
-  written as `…`, a misspelling, a source line that stops short. Where Wiktionary gives no English, the English was translated here
+  written as `…`, a misspelling, a wrong reading, a source line that stops short. Where Wiktionary gives no English, the English was translated here
   (`"by": "claude-opus-5.5"`). A line is named by the first 12 hex digits of the SHA-1 of its text, since Wiktionary
   gives a sentence no id, and one text quoted on several pages is one line listing them all.
 - Wikipedia (`wikipedia/`): `text` and `pages` (the articles that hold the sentence) are Cantonese Wikipedia's, under
