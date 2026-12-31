@@ -68,6 +68,8 @@ export interface PageFile {
   cantonesePartOfSpeech?: string
   /** Other spellings of the word, none equal to `traditional`. */
   variants?: string[]
+  /** What the noun is counted with: the page ids of its measure words, the most said first. */
+  classifiers?: string[]
   /** The open dictionary the page was first written from, credited on the page (schema/page.schema.json). */
   basedOn?: 'cccanto' | 'cccedict' | 'wiktionary'
 }

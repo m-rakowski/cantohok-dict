@@ -147,6 +147,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   百分之…), and the headword has no `+`, no `...` and no spaces.
   `pnpm run check` refuses each of these. It cannot tell a slot letter from a
   real one (A貨, 卡拉OK), so never write a slot as a letter (`A`, `N`, `V`).
+- `classifiers` lists what a noun is counted with (狗 `隻`, 蘋果 `個` and `粒`): the page ids of those measure
+  words, the one said most first. Only a page whose `cantonesePartOfSpeech` is `noun` has it. The lists were
+  first written by a language model from its knowledge, this dictionary's notes and what stands before the noun in
+  the sentences under `corpus/`, so a wrong one is a welcome fix.
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.

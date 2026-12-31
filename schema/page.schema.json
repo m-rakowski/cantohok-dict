@@ -125,6 +125,16 @@
       "const": true,
       "description": "A person has checked this page's meaning and note (on cantohok.com: Yes on the page, or an approved edit). Absent: written by AI and not checked yet."
     },
+    "classifiers": {
+      "description": "What the noun is counted with (狗: 隻), as the page ids of those measure words, the most said first. Only on a page whose cantonesePartOfSpeech is noun.",
+      "items": {
+        "pattern": "^[a-z0-9]{8}$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
     "exampleSentences": {
       "description": "The sentences the page shows, in order. May be empty.",
       "items": {
