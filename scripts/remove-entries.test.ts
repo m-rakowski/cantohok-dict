@@ -324,6 +324,59 @@ test('a removed measure word leaves every noun that listed it; a measure word pa
   }
 })
 
+test("a classifier's English leaves with it, moves to the page that replaces it, and moves with a merged noun", () => {
+  const nounPath = 'cantonese/車頭_noun_ppppppp2.json'
+  const cab = 'cantonese/的士_noun_ppppppp1.json'
+  const day = 'cantonese/星期四_noun_ppppppp3.json'
+  const measure = { cantonesePartOfSpeech: 'measure word' }
+  const both = { classifiers: ['ppppppp1', 'ppppppp3'], classifierEnglish: { ppppppp1: 'one', ppppppp3: 'three' } }
+  for (const [name, edits, into, left] of [
+    ['gone', { [cab]: measure, [day]: measure, [nounPath]: both }, undefined, { ppppppp3: 'three' }],
+    [
+      'last one gone',
+      { [cab]: measure, [nounPath]: { classifiers: ['ppppppp1'], classifierEnglish: { ppppppp1: 'one' } } },
+      undefined,
+      undefined,
+    ],
+    [
+      'replaced',
+      {
+        [cab]: measure,
+        [day]: measure,
+        [nounPath]: { classifiers: ['ppppppp1'], classifierEnglish: { ppppppp1: 'one' } },
+      },
+      'ppppppp3',
+      { ppppppp3: 'one' },
+    ],
+    [
+      'replaced by one listed already',
+      { [cab]: measure, [day]: measure, [nounPath]: both },
+      'ppppppp3',
+      { ppppppp3: 'three' },
+    ],
+    [
+      'noun merged',
+      {
+        [cab]: { cantonesePartOfSpeech: 'noun', classifiers: ['ppppppp3'], classifierEnglish: { ppppppp3: 'three' } },
+        [day]: measure,
+        [nounPath]: {},
+      },
+      'ppppppp2',
+      { ppppppp3: 'three' },
+    ],
+  ] as [string, Record<string, object>, string | undefined, object | undefined][]) {
+    const files = linkedDictionary()
+    for (const [path, fields] of Object.entries(edits))
+      files[path] =
+        `${JSON.stringify({ ...JSON.parse(files[path]!), ...(path === nounPath ? { cantonesePartOfSpeech: 'noun' } : {}), ...fields }, null, 2)}\n`
+    const root = writeTree(files)
+    assert.deepStrictEqual(checkRepo(root), [], `${name}: before`)
+    removeEntries(root, ['ppppppp1'], into ? { into } : {})
+    assert.deepStrictEqual(json(root, nounPath).classifierEnglish, left, name)
+    assert.deepStrictEqual(checkRepo(root), [], `${name}: after`)
+  }
+})
+
 test('a noun merged into another gives it its classifiers when it has none, and the report says what became of them', () => {
   const nounPath = 'cantonese/車頭_noun_ppppppp2.json'
   for (const [type, own, left, said] of [

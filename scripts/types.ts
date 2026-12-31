@@ -70,6 +70,8 @@ export interface PageFile {
   variants?: string[]
   /** What the noun is counted with: the page ids of its measure words, the most said first. */
   classifiers?: string[]
+  /** The noun counted with each of them, in English, by the measure word's page id: 條麵包 is "a loaf of bread". */
+  classifierEnglish?: Record<string, string>
   /** The open dictionary the page was first written from, credited on the page (schema/page.schema.json). */
   basedOn?: 'cccanto' | 'cccedict' | 'wiktionary'
 }

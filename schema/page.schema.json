@@ -125,6 +125,19 @@
       "const": true,
       "description": "A person has checked this page's meaning and note (on cantohok.com: Yes on the page, or an approved edit). Absent: written by AI and not checked yet."
     },
+    "classifierEnglish": {
+      "additionalProperties": {
+        "maxLength": 45,
+        "pattern": "^\\S(?:.*\\S)?$",
+        "type": "string"
+      },
+      "description": "What the noun means counted with each of its classifiers, by the classifier's page id: 條麵包 is \"a loaf of bread\". One is left out when people do not say the two together, or the noun already holds it (一張相).",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z0-9]{8}$"
+      },
+      "type": "object"
+    },
     "classifiers": {
       "description": "What the noun is counted with (狗: 隻), as the page ids of those measure words, the most said first. Only on a page whose cantonesePartOfSpeech is noun.",
       "items": {
