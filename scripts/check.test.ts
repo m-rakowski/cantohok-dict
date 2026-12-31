@@ -1483,6 +1483,37 @@ test('classifiers that are not measure word pages, or are on a page that is no n
     ])
 })
 
+test('the English of a noun with each classifier, for its own classifiers and in their order', () => {
+  const english = (classifiers: string[] | undefined, classifierEnglish: object) =>
+    checkWith(files => {
+      editPage2(page =>
+        Object.assign(page, {
+          cantonesePartOfSpeech: 'noun',
+          ...(classifiers ? { classifiers } : {}),
+          classifierEnglish,
+        }),
+      )(files)
+      const measure = JSON.parse(files[CAB_PAGE]!)
+      files[CAB_PAGE] = JSON.stringify({ ...measure, cantonesePartOfSpeech: 'measure word' }, null, 2) + '\n'
+    })
+  assert.deepEqual(english(['ppppppp1'], { ppppppp1: 'a pair of shoes' }), [])
+  assert.deepEqual(english(['ppppppp1'], { ppppppp9: 'one shoe' }), [
+    `${CAB_PAGE_2}: classifierEnglish ppppppp9 is not one of the page's classifiers`,
+  ])
+  assert.deepEqual(english(undefined, { ppppppp1: 'one shoe' }), [
+    `${CAB_PAGE_2}: classifierEnglish ppppppp1 is not one of the page's classifiers`,
+  ])
+  assert.ok(
+    english(['ppppppp1', 'ppppppp9'], { ppppppp9: 'one shoe', ppppppp1: 'a pair of shoes' }).includes(
+      `${CAB_PAGE_2}: classifierEnglish is not in the order of classifiers`,
+    ),
+  )
+  assert.deepEqual(english(['ppppppp1'], {}), [
+    `${CAB_PAGE_2}: /classifierEnglish must NOT have fewer than 1 properties`,
+  ])
+  assert.equal(english(['ppppppp1'], { ppppppp1: ' one shoe' }).length, 1)
+})
+
 test('an empty classifiers list, and one that repeats a page', () => {
   assert.deepEqual(counted([]), [`${CAB_PAGE_2}: /classifiers must NOT have fewer than 1 items`])
   const repeated = counted(['ppppppp1', 'ppppppp1'])

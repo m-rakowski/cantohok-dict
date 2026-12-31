@@ -152,6 +152,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   A noun that is itself a counted amount has none, since nothing goes in front of it: 日 (三日), 美元, 一覺, 大部分. The lists were
   first written by a language model from its knowledge, this dictionary's notes and what stands before the noun in
   the sentences under `corpus/`, so a wrong one is a welcome fix.
+- `classifierEnglish` says what the noun means with each of its `classifiers`, by the measure word's page id and in the
+  same order: 條麵包 "a loaf of bread", 塊麵包 "a slice of bread", 個麵包 "a bun". Two that mean the same have the
+  same words. Leave one out when people do not say the two together, or when the noun already holds it (一張相). Written
+  by a language model too, so a wrong one is a welcome fix.
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.
@@ -178,7 +182,7 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   ids at it. To delete English words or pages, run
   `pnpm remove-entries [--into <pageId>] <id>...`, then `pnpm format`: it also
   removes what pointed at them (a deleted page's `pages-by-id.json` lines,
-  photos, its place in nouns' `classifiers` and the sentence words that named it; the frequency rows of deleted
+  photos, its place in nouns' `classifiers` and `classifierEnglish`, and the sentence words that named it; the frequency rows of deleted
   words), so the check still passes. A deleted word's `pages-by-id.json` line
   stays while its page does, so its old link still opens that page. When
   another page took a deleted page's entries, name it with `--into`, so old

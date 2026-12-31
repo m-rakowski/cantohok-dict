@@ -22,7 +22,9 @@
 //   one of the names in the schema (noun, time word, measure word,
 //   sentence-final particle...). Its "partOfSpeech" stays the English word's.
 // - A noun ("cantonesePartOfSpeech") may list what it is counted with, "classifiers":
-//   the ids of measure word pages, each once. No other page may.
+//   the ids of measure word pages, each once. No other page may. Beside it,
+//   "classifierEnglish" may say what the noun means with each (條麵包 "a loaf of
+//   bread"): only for ids in the list, and in the list's order.
 // - A page may list other spellings of its word, "variants" (an older corpus
 //   spelling, say), each once and none equal to the page's own "traditional".
 // - A page file's name must match its "traditional", "partOfSpeech" and "id"
@@ -541,10 +543,16 @@ function checkNoteLinks(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
-/** A noun's classifiers are measure word pages, and only a noun has any. */
+/** A noun's classifiers are measure word pages, and only a noun has any; their English is for them alone, in their order. */
 function checkClassifiers(pages: CheckedPage[], errors: string[]): void {
   const byId = new Map(pages.flatMap(({ file }) => (file ? [[file.id, file] as const] : [])))
   for (const { path, file } of pages) {
+    const said = Object.keys(file?.classifierEnglish ?? {})
+    const known = (file?.classifiers ?? []).filter(id => said.includes(id))
+    for (const id of said)
+      if (!known.includes(id)) errors.push(`${path}: classifierEnglish ${id} is not one of the page's classifiers`)
+    if (known.length === said.length && known.join() !== said.join())
+      errors.push(`${path}: classifierEnglish is not in the order of classifiers`)
     if (!file?.classifiers) continue
     if (file.cantonesePartOfSpeech !== 'noun')
       errors.push(`${path}: only a noun (cantonesePartOfSpeech) has classifiers`)

@@ -171,7 +171,7 @@ function pruneNoteLinks(
     })
 }
 
-/** As with photos: a noun that has no classifiers takes those of the first noun, by id, merged into it. */
+/** As with photos: a noun that has no classifiers takes those, and their English, of the first noun, by id, merged into it. */
 function moveClassifiers(
   root: string,
   oldPages: PageFile[],
@@ -185,18 +185,18 @@ function moveClassifiers(
   return oldPages
     .filter(old => removedPageIds.has(old.id) && old.classifiers)
     .sort((a, b) => (a.id < b.id ? -1 : 1))
-    .map(({ id, classifiers }) => {
+    .map(({ id, classifiers, classifierEnglish }) => {
       if (!target || page?.cantonesePartOfSpeech !== 'noun')
         return `Dropped the classifiers of ${named(id)}: page ${into} is not a noun.`
       if (page.classifiers) return `Dropped the classifiers of ${named(id)}: page ${into} has its own.`
-      page = { ...page, classifiers }
+      page = { ...page, classifiers, ...(classifierEnglish ? { classifierEnglish } : {}) }
       beforeWrite(target.path)
       writeFileSync(join(root, target.path), `${JSON.stringify(page, null, 2)}\n`)
       return `Moved the classifiers of ${named(id)} to page ${into}.`
     })
 }
 
-/** Nouns that listed a removed measure word list `into` in its place when that is a measure word page too, else drop it. */
+/** Nouns that listed a removed measure word list `into` in its place when that is a measure word page too, else drop it; its English goes with it. */
 function pruneClassifiers(
   root: string,
   removedPageIds: ReadonlySet<string>,
@@ -211,13 +211,23 @@ function pruneClassifiers(
     const gone = page.classifiers?.filter(id => removedPageIds.has(id)) ?? []
     if (!page.classifiers || gone.length === 0) continue
     for (const id of gone) counts.set(id, (counts.get(id) ?? 0) + 1)
-    const { classifiers, ...rest } = page
+    const { classifiers, classifierEnglish = {}, ...rest } = page
     const left = [...new Set(classifiers.flatMap(id => (removedPageIds.has(id) ? (instead ?? []) : id)))]
-    beforeWrite(path)
-    writeFileSync(
-      join(root, path),
-      `${JSON.stringify(left.length > 0 ? { ...page, classifiers: left } : rest, null, 2)}\n`,
+    // The page that stands in keeps its own English when the noun listed it already.
+    const moved = gone.find(id => classifierEnglish[id])
+    const english = Object.fromEntries(
+      left.flatMap(id => {
+        const text = classifierEnglish[id] ?? (id === instead && moved ? classifierEnglish[moved] : undefined)
+        return text === undefined ? [] : [[id, text]]
+      }),
     )
+    const kept = {
+      ...rest,
+      ...(left.length > 0 ? { classifiers: left } : {}),
+      ...(Object.keys(english).length > 0 ? { classifierEnglish: english } : {}),
+    }
+    beforeWrite(path)
+    writeFileSync(join(root, path), `${JSON.stringify(kept, null, 2)}\n`)
   }
   return [...counts]
     .sort(([a], [b]) => (a < b ? -1 : 1))
