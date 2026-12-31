@@ -152,10 +152,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   A noun that is itself a counted amount has none, since nothing goes in front of it: 日 (三日), 美元, 一覺, 大部分. The lists were
   first written by a language model from its knowledge, this dictionary's notes and what stands before the noun in
   the sentences under `corpus/`, so a wrong one is a welcome fix.
-- `classifierEnglish` says what the noun means with each of its `classifiers`, by the measure word's page id and in the
-  same order: 條麵包 "a loaf of bread", 塊麵包 "a slice of bread", 個麵包 "a bun". Two that mean the same have the
-  same words. Leave one out when people do not say the two together, or when the noun already holds it (一張相). Written
-  by a language model too, so a wrong one is a welcome fix.
+- `classifierEnglish` says what the noun means with each of its `classifiers`, by the measure word's page id: 條麵包
+  "a loaf of bread", 塊麵包 "a slice of bread", 個麵包 "a bun". Two that mean the same have the same words. When you
+  add a classifier, add its English too. Leave one out when people do not say the two together, or when the noun already
+  holds it (一張相). Written by a language model too, so a wrong one is a welcome fix.
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.

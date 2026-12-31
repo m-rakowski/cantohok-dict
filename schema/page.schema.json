@@ -131,7 +131,7 @@
         "pattern": "^\\S(?:.*\\S)?$",
         "type": "string"
       },
-      "description": "What the noun means counted with each of its classifiers, by the classifier's page id, in the order of \"classifiers\": 條麵包 is \"a loaf of bread\". One is left out when people do not say the two together, or the noun already holds it (一張相).",
+      "description": "What the noun means counted with each of its classifiers, by the classifier's page id: 條麵包 is \"a loaf of bread\". One is left out when people do not say the two together, or the noun already holds it (一張相).",
       "minProperties": 1,
       "propertyNames": {
         "pattern": "^[a-z0-9]{8}$"
