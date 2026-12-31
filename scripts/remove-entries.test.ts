@@ -265,6 +265,93 @@ test('a note link to a removed page keeps its words, unlinked; with a page of th
   }
 })
 
+test('a removed measure word leaves every noun that listed it; a measure word page that replaces it takes its place', () => {
+  const nounPath = 'cantonese/車頭_noun_ppppppp2.json'
+  const withClassifiers = (classifiers: string[]) => {
+    const files = linkedDictionary()
+    const edit = (path: string, fields: object) =>
+      (files[path] = `${JSON.stringify({ ...JSON.parse(files[path]!), ...fields }, null, 2)}\n`)
+    edit('cantonese/的士_verb_ppppppp4.json', { cantonesePartOfSpeech: 'measure word' })
+    edit('cantonese/的士_noun_ppppppp1.json', { cantonesePartOfSpeech: 'measure word' })
+    edit('cantonese/星期四_noun_ppppppp3.json', { cantonesePartOfSpeech: 'measure word' })
+    edit(nounPath, { cantonesePartOfSpeech: 'noun', classifiers })
+    return writeTree(files)
+  }
+  for (const [listed, into, left, said] of [
+    [
+      ['ppppppp1', 'ppppppp3'],
+      undefined,
+      ['ppppppp3'],
+      '1 noun was counted with 的士 (page ppppppp1): it lists it no more.',
+    ],
+    [['ppppppp1'], undefined, undefined, '1 noun was counted with 的士 (page ppppppp1): it lists it no more.'],
+    [
+      ['ppppppp1'],
+      'ppppppp3',
+      ['ppppppp3'],
+      '1 noun was counted with 的士 (page ppppppp1): it lists page ppppppp3 now.',
+    ],
+    [
+      ['ppppppp1', 'ppppppp4'],
+      'ppppppp3',
+      ['ppppppp3', 'ppppppp4'],
+      '1 noun was counted with 的士 (page ppppppp1): it lists page ppppppp3 now.',
+    ],
+    [
+      ['ppppppp1', 'ppppppp3'],
+      'ppppppp2',
+      ['ppppppp3'],
+      '1 noun was counted with 的士 (page ppppppp1): it lists it no more.',
+    ],
+    [
+      ['ppppppp3', 'ppppppp1'],
+      'ppppppp3',
+      ['ppppppp3'],
+      '1 noun was counted with 的士 (page ppppppp1): it lists page ppppppp3 now.',
+    ],
+  ] as const) {
+    const root = withClassifiers([...listed])
+    assert.deepStrictEqual(checkRepo(root), [], 'before')
+    const written: string[] = []
+    const { report } = removeEntries(root, ['ppppppp1'], {
+      ...(into ? { into } : {}),
+      beforeWrite: path => written.push(path),
+    })
+    assert.ok(written.includes(nounPath), written.join('\n'))
+    assert.deepStrictEqual(json(root, nounPath).classifiers, left)
+    assert.ok(report.includes(said), report.join('\n'))
+    assert.deepStrictEqual(checkRepo(root), [], 'after')
+  }
+})
+
+test('a noun merged into another gives it its classifiers when it has none, and the report says what became of them', () => {
+  const nounPath = 'cantonese/車頭_noun_ppppppp2.json'
+  for (const [type, own, left, said] of [
+    ['noun', undefined, ['ppppppp3'], 'Moved the classifiers of 的士 (page ppppppp1) to page ppppppp2.'],
+    ['noun', ['ppppppp4'], ['ppppppp4'], 'Dropped the classifiers of 的士 (page ppppppp1): page ppppppp2 has its own.'],
+    ['verb', undefined, undefined, 'Dropped the classifiers of 的士 (page ppppppp1): page ppppppp2 is not a noun.'],
+  ] as const) {
+    const files = linkedDictionary()
+    const edit = (path: string, fields: object) =>
+      (files[path] = `${JSON.stringify({ ...JSON.parse(files[path]!), ...fields }, null, 2)}\n`)
+    edit('cantonese/星期四_noun_ppppppp3.json', { cantonesePartOfSpeech: 'measure word' })
+    edit('cantonese/的士_verb_ppppppp4.json', { cantonesePartOfSpeech: 'measure word' })
+    edit('cantonese/的士_noun_ppppppp1.json', { cantonesePartOfSpeech: 'noun', classifiers: ['ppppppp3'] })
+    edit(nounPath, { cantonesePartOfSpeech: type, ...(own ? { classifiers: own } : {}) })
+    const root = writeTree(files)
+    assert.deepStrictEqual(checkRepo(root), [], 'before')
+    const written: string[] = []
+    const { report } = removeEntries(root, ['ppppppp1'], {
+      into: 'ppppppp2',
+      beforeWrite: path => written.push(path),
+    })
+    assert.deepStrictEqual(json(root, nounPath).classifiers, left)
+    assert.ok(report.includes(said), report.join('\n'))
+    assert.equal(written.includes(nounPath), left !== own && type === 'noun' && !own)
+    assert.deepStrictEqual(checkRepo(root), [], 'after')
+  }
+})
+
 test('removing a page keeps the places of the word that named it', () => {
   const placed = (page: string | null) => [
     { at: [0], page: null, w: '我' },

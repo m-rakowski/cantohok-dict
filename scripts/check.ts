@@ -21,6 +21,8 @@
 // - A page may say what kind of word it is in Cantonese, "cantonesePartOfSpeech",
 //   one of the names in the schema (noun, time word, measure word,
 //   sentence-final particle...). Its "partOfSpeech" stays the English word's.
+// - A noun ("cantonesePartOfSpeech") may list what it is counted with, "classifiers":
+//   the ids of measure word pages, each once. No other page may.
 // - A page may list other spellings of its word, "variants" (an older corpus
 //   spelling, say), each once and none equal to the page's own "traditional".
 // - A page file's name must match its "traditional", "partOfSpeech" and "id"
@@ -539,6 +541,22 @@ function checkNoteLinks(pages: CheckedPage[], errors: string[]): void {
   }
 }
 
+/** A noun's classifiers are measure word pages, and only a noun has any. */
+function checkClassifiers(pages: CheckedPage[], errors: string[]): void {
+  const byId = new Map(pages.flatMap(({ file }) => (file ? [[file.id, file] as const] : [])))
+  for (const { path, file } of pages) {
+    if (!file?.classifiers) continue
+    if (file.cantonesePartOfSpeech !== 'noun')
+      errors.push(`${path}: only a noun (cantonesePartOfSpeech) has classifiers`)
+    for (const id of file.classifiers) {
+      const target = byId.get(id)
+      if (!target) errors.push(`${path}: classifier ${id} is not a page id`)
+      else if (target.cantonesePartOfSpeech !== 'measure word')
+        errors.push(`${path}: classifier ${id} (${target.traditional}) is not a measure word page`)
+    }
+  }
+}
+
 /** Runs every check in this file against the repo at `root` and returns the list of error messages (empty means the repo is clean). */
 export function checkRepo(root: string): string[] {
   const errors: string[] = []
@@ -547,6 +565,7 @@ export function checkRepo(root: string): string[] {
   checkPageIds(pages, errors)
   checkPageReadings(pages, errors)
   checkNoteLinks(pages, errors)
+  checkClassifiers(pages, errors)
   checkSentenceIds(pages, errors)
   checkCantohokCopies(index, errors)
   checkPageLookup(root, pages, errors)

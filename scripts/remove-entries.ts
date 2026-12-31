@@ -7,7 +7,8 @@
 //
 // An <id> is an English word's id or a page's id (the whole page). --into names the page that replaces every page
 // this removes, for a merge: their old links and sentence words go there instead of being dropped, and so do their
-// photos when it has none (only the first removed page's, by id); a note's link to a removed page opens it too when
+// photos and a noun's classifiers when it has none (only the first removed page's, by id); a noun that listed a
+// removed measure word lists the page that replaces it, or no longer lists it; a note's link to a removed page opens it too when
 // its words start with its characters, and is otherwise left as its words. One --into applies to every id in the call, words
 // included: their old links go to it too, so run unrelated deletions separately. Nothing is written unless every id
 // exists. Run `pnpm format` after it, then `pnpm check`.
@@ -124,6 +125,8 @@ export function pruneAfter(
   })
   if (removedPageIds.size > 0) report.push(...pruneCorpus(root, removedPageIds, into, named, beforeWrite))
   if (removedPageIds.size > 0) report.push(...pruneNoteLinks(root, removedPageIds, into, named, beforeWrite))
+  if (into) report.push(...moveClassifiers(root, oldPages, removedPageIds, into, named, beforeWrite))
+  if (removedPageIds.size > 0) report.push(...pruneClassifiers(root, removedPageIds, into, named, beforeWrite))
   return report
 }
 
@@ -165,6 +168,62 @@ function pruneNoteLinks(
     .map(([key, count]) => {
       const [pageId, opens] = key.split('\n') as [string, string]
       return `${plural(count, 'note link')} to ${named(pageId)}: ${opens ? `${count === 1 ? 'it opens' : 'they open'} page ${opens} now` : `${count === 1 ? 'its words stay' : 'their words stay'}, unlinked`}.`
+    })
+}
+
+/** As with photos: a noun that has no classifiers takes those of the first noun, by id, merged into it. */
+function moveClassifiers(
+  root: string,
+  oldPages: PageFile[],
+  removedPageIds: ReadonlySet<string>,
+  into: string,
+  named: (pageId: string) => string,
+  beforeWrite: (path: string) => void,
+): string[] {
+  const target = readPages(root).find(({ page }) => page.id === into)
+  let page = target?.page
+  return oldPages
+    .filter(old => removedPageIds.has(old.id) && old.classifiers)
+    .sort((a, b) => (a.id < b.id ? -1 : 1))
+    .map(({ id, classifiers }) => {
+      if (!target || page?.cantonesePartOfSpeech !== 'noun')
+        return `Dropped the classifiers of ${named(id)}: page ${into} is not a noun.`
+      if (page.classifiers) return `Dropped the classifiers of ${named(id)}: page ${into} has its own.`
+      page = { ...page, classifiers }
+      beforeWrite(target.path)
+      writeFileSync(join(root, target.path), `${JSON.stringify(page, null, 2)}\n`)
+      return `Moved the classifiers of ${named(id)} to page ${into}.`
+    })
+}
+
+/** Nouns that listed a removed measure word list `into` in its place when that is a measure word page too, else drop it. */
+function pruneClassifiers(
+  root: string,
+  removedPageIds: ReadonlySet<string>,
+  into: string | undefined,
+  named: (pageId: string) => string,
+  beforeWrite: (path: string) => void,
+): string[] {
+  const pages = readPages(root)
+  const instead = pages.find(({ page }) => page.id === into && page.cantonesePartOfSpeech === 'measure word')?.page.id
+  const counts = new Map<string, number>()
+  for (const { path, page } of pages) {
+    const gone = page.classifiers?.filter(id => removedPageIds.has(id)) ?? []
+    if (!page.classifiers || gone.length === 0) continue
+    for (const id of gone) counts.set(id, (counts.get(id) ?? 0) + 1)
+    const { classifiers, ...rest } = page
+    const left = [...new Set(classifiers.flatMap(id => (removedPageIds.has(id) ? (instead ?? []) : id)))]
+    beforeWrite(path)
+    writeFileSync(
+      join(root, path),
+      `${JSON.stringify(left.length > 0 ? { ...page, classifiers: left } : rest, null, 2)}\n`,
+    )
+  }
+  return [...counts]
+    .sort(([a], [b]) => (a < b ? -1 : 1))
+    .map(([pageId, count]) => {
+      const list = count === 1 ? 'it lists' : 'they list'
+      return `${plural(count, 'noun')} ${count === 1 ? 'was' : 'were'} counted with ${named(pageId)}: ${list} ${instead ? `page ${instead} now` : 'it no more'}.`
     })
 }
 

@@ -1459,6 +1459,37 @@ test('a page with a Cantonese part of speech and variants', () => {
   )
 })
 
+/** 車頭 as a noun counted with these page ids; 的士's page is made a measure word when `measure` is. */
+const counted = (classifiers: string[], { measure = true, type = 'noun' } = {}) =>
+  checkWith(files => {
+    editPage2(page => Object.assign(page, { cantonesePartOfSpeech: type, classifiers }))(files)
+    if (measure)
+      files[CAB_PAGE] =
+        JSON.stringify({ ...JSON.parse(files[CAB_PAGE]!), cantonesePartOfSpeech: 'measure word' }, null, 2) + '\n'
+  })
+
+test('a noun lists the pages of its measure words', () => {
+  assert.deepEqual(counted(['ppppppp1']), [])
+})
+
+test('classifiers that are not measure word pages, or are on a page that is no noun', () => {
+  assert.deepEqual(counted(['ppppppp1'], { measure: false }), [
+    `${CAB_PAGE_2}: classifier ppppppp1 (的士) is not a measure word page`,
+  ])
+  assert.deepEqual(counted(['zzzzzzz9']), [`${CAB_PAGE_2}: classifier zzzzzzz9 is not a page id`])
+  for (const type of ['verb', 'name', 'measure word'])
+    assert.deepEqual(counted(['ppppppp1'], { type }), [
+      `${CAB_PAGE_2}: only a noun (cantonesePartOfSpeech) has classifiers`,
+    ])
+})
+
+test('an empty classifiers list, and one that repeats a page', () => {
+  assert.deepEqual(counted([]), [`${CAB_PAGE_2}: /classifiers must NOT have fewer than 1 items`])
+  const repeated = counted(['ppppppp1', 'ppppppp1'])
+  assert.equal(repeated.length, 1)
+  assert.match(repeated[0]!, /: \/classifiers must NOT have duplicate items/u)
+})
+
 test('a page with a Cantonese part of speech outside the allowed list', () => {
   assert.deepEqual(checkWith(editPage2(page => (page.cantonesePartOfSpeech = 't'))), [
     `${CAB_PAGE_2}: /cantonesePartOfSpeech must be equal to one of the allowed values: noun, verb, adjective, adverb, pronoun, conjunction, preposition, measure word, particle, sentence-final particle, interjection, sound word, time word, place word, direction word, numeral, idiom, fixed expression, non-predicate adjective, descriptive word, prefix, suffix, abbreviation, name`,
