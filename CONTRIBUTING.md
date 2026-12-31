@@ -147,8 +147,9 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   百分之…), and the headword has no `+`, no `...` and no spaces.
   `pnpm run check` refuses each of these. It cannot tell a slot letter from a
   real one (A貨, 卡拉OK), so never write a slot as a letter (`A`, `N`, `V`).
-- `classifiers` lists what a noun is counted with (狗 `隻`, 蘋果 `個` and `粒`): the page ids of those measure
-  words, the one said most first. Only a page whose `cantonesePartOfSpeech` is `noun` has it. The lists were
+- `classifiers` lists what a noun is counted with (狗 `隻`, 雞蛋 `隻` and `個`): the page ids of those measure
+  words, the one said most first. Only a page whose `cantonesePartOfSpeech` is `noun` has it.
+  A noun that is itself a counted amount has none, since nothing goes in front of it: 日 (三日), 美元, 一覺, 大部分. The lists were
   first written by a language model from its knowledge, this dictionary's notes and what stands before the noun in
   the sentences under `corpus/`, so a wrong one is a welcome fix.
 - `variants` (optional) lists other spellings of the same word, such as an
@@ -177,11 +178,11 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   ids at it. To delete English words or pages, run
   `pnpm remove-entries [--into <pageId>] <id>...`, then `pnpm format`: it also
   removes what pointed at them (a deleted page's `pages-by-id.json` lines,
-  photos and the sentence words that named it; the frequency rows of deleted
+  photos, its place in nouns' `classifiers` and the sentence words that named it; the frequency rows of deleted
   words), so the check still passes. A deleted word's `pages-by-id.json` line
   stays while its page does, so its old link still opens that page. When
   another page took a deleted page's entries, name it with `--into`, so old
-  links, photos and sentence words go to it. One `--into` applies to every id
+  links, photos, classifiers and sentence words go to it. One `--into` applies to every id
   in the call, so run unrelated deletions separately.
 - The file name is made from the characters, the part of speech and the `id`,
   so the characters and the part of speech cannot hold `\ : * ? " < > |`. For a `/` in the characters, write `／` (U+FF0F, the fullwidth slash).

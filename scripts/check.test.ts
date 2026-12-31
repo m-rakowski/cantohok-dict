@@ -1477,13 +1477,17 @@ test('classifiers that are not measure word pages, or are on a page that is no n
     `${CAB_PAGE_2}: classifier ppppppp1 (的士) is not a measure word page`,
   ])
   assert.deepEqual(counted(['zzzzzzz9']), [`${CAB_PAGE_2}: classifier zzzzzzz9 is not a page id`])
-  assert.deepEqual(counted(['ppppppp1'], { type: 'verb' }), [
-    `${CAB_PAGE_2}: only a noun (cantonesePartOfSpeech) has classifiers`,
-  ])
+  for (const type of ['verb', 'name', 'measure word'])
+    assert.deepEqual(counted(['ppppppp1'], { type }), [
+      `${CAB_PAGE_2}: only a noun (cantonesePartOfSpeech) has classifiers`,
+    ])
 })
 
-test('an empty classifiers list', () => {
+test('an empty classifiers list, and one that repeats a page', () => {
   assert.deepEqual(counted([]), [`${CAB_PAGE_2}: /classifiers must NOT have fewer than 1 items`])
+  const repeated = counted(['ppppppp1', 'ppppppp1'])
+  assert.equal(repeated.length, 1)
+  assert.match(repeated[0]!, /: \/classifiers must NOT have duplicate items/u)
 })
 
 test('a page with a Cantonese part of speech outside the allowed list', () => {
