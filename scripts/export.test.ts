@@ -57,6 +57,25 @@ test('every export credits the dictionary a page was based on', () => {
   )
 })
 
+test('every export shows each reading of a page that has more than one, and Pleco still bolds the word in its sentence', () => {
+  const files = storeAllPages(validFixture())
+  const path = 'cantonese/的士_noun_ppppppp1.json'
+  files[path] = files[path].replace(
+    '"jyutping": "dik1 si2"',
+    '"jyutping": "dik1 si2",\n  "otherReadings": ["dik1 si6"]',
+  )
+  const both = loadValidRepo(writeTree(files))
+  const expected = [toCsv(repo()), toJsonl(repo()), toPleco(repo())]
+  assert.deepEqual(
+    [toCsv(both), toJsonl(both), toPleco(both)],
+    [
+      expected[0]!.replace(',的士,dik1 si2,', ',的士,dik1 si2 / dik1 si6,'),
+      expected[1]!.replace('"jyutping":"dik1 si2"', '"jyutping":"dik1 si2 / dik1 si6"'),
+      expected[2]!.replace('  dik¹ si²  ', '  dik¹ si² / dik¹ si⁶  '),
+    ],
+  )
+})
+
 test('toCsv quotes commas, quotes and newlines', () => {
   const files = validFixture()
   changeThursdayNote(files, '"This is the all-purpose word for Thursday."', '"Say \\"Thursday\\", then stop."')

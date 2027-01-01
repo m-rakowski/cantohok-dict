@@ -155,6 +155,16 @@
       },
       "type": "array"
     },
+    "otherReadings": {
+      "description": "Other ways the same word is said, the meaning unchanged: 呢 \"this\" is nei1, in jyutping, and ni1, here. Each is one whole reading, none the page's own. A reading with a meaning of its own is a page of its own.",
+      "items": {
+        "pattern": "^[^\\s/]+(?: [^\\s/]+)*$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+    },
     "variants": {
       "items": {
         "pattern": "^\\S(?:.*\\S)?$",

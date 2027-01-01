@@ -35,8 +35,9 @@
 //   refused), and no two page paths may differ only in letter case, because
 //   macOS and Windows would treat them as one file.
 // - No two pages may share an "id".
-// - A page has one reading, in its "jyutping", compared exactly as stored, and
-//   one sense. Two pages may not have the same characters, part of speech,
+// - A page has one main reading, in its "jyutping", compared exactly as stored, and
+//   one sense. It may list other ways the same word is said, "otherReadings", each
+//   one whole reading, once, and none equal to its "jyutping". Two pages may not have the same characters, part of speech,
 //   reading, English words (in any order) and meaning; they
 //   would be the same page twice. A second sense of the same word is a second
 //   page file.
@@ -280,6 +281,13 @@ function checkPages(root: string, index: CorpusIndex, errors: string[]): Checked
       else if (json.partOfSpeech === null && json.english.length > 1)
         errors.push(`${path}: a page with no English word has one entry; give each other meaning a page of its own`)
     }
+    if (isObject(json) && isFilled(json.traditional) && Array.isArray(json.otherReadings))
+      for (const reading of json.otherReadings) {
+        if (!isFilled(reading)) continue
+        if (reading === json.jyutping) errors.push(`${path}: other reading "${reading}" is the page's own reading`)
+        const shape = patternProblem(json.traditional, reading)
+        if (shape) errors.push(`${path}: other reading "${reading}": ${shape}`)
+      }
     // A spelling the page already is would make search find the page twice by one word.
     if (isObject(json) && Array.isArray(json.variants) && json.variants.includes(json.traditional))
       errors.push(`${path}: variant "${json.traditional}" is the page's own word`)
@@ -501,6 +509,7 @@ function checkSyllables(root: string, pages: CheckedPage[], errors: string[]): v
   for (const { path, file } of pages) {
     if (!file) continue
     report(path, 'reading', file.jyutping, file.traditional)
+    for (const reading of file.otherReadings ?? []) report(path, 'other reading', reading, file.traditional)
     for (const sentence of file.exampleSentences)
       report(path, 'sentence reading', sentence.jyutping, sentence.traditional)
   }

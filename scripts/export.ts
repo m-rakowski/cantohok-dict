@@ -43,6 +43,8 @@ interface ExportRow extends Row {
   pageId: string
   /** The entry's running place on its page (position in the page's English list), the last tie-break. */
   sequence: number
+  /** The page's main reading, which its sentences are lined up with; `jyutping` is every reading, as shown. */
+  mainReading: string
   /** Every sentence of the entry, in page order. CSV and JSONL show only the first (`example`); Pleco shows all. */
   examples: Example[]
   /** The dictionary the page was written from (`basedOn`): every export credits it (CC BY-SA). */
@@ -90,7 +92,8 @@ function eachRow(repo: Repo): ExportRow[] {
         partOfSpeech: page.partOfSpeech,
         meaning: page.meaning,
         traditional: page.traditional,
-        jyutping: page.jyutping,
+        jyutping: [page.jyutping, ...(page.otherReadings ?? [])].join(' / '),
+        mainReading: page.jyutping,
         // A link's words, not its code: no reader of an export draws links.
         note: notePlainText(page.note ?? ''),
         examples,
@@ -208,7 +211,7 @@ export function toPleco(repo: Repo): string {
     if (row.note) lines.push(flat(row.note))
     if (!row.checked) lines.push(AI_WRITTEN_LINE)
     if (row.basedOn) lines.push(`Adapted from ${BASED_ON_NAMES[row.basedOn]}`)
-    for (const example of row.examples) lines.push('', ...plecoSentence(example, row.traditional, row.jyutping))
+    for (const example of row.examples) lines.push('', ...plecoSentence(example, row.traditional, row.mainReading))
     return plecoEntry(row.term, lines)
   })
   return BOM + entries.join('\n') + '\n'
