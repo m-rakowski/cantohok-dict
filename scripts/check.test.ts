@@ -1554,6 +1554,47 @@ test('a page whose variant has spaces around it', () => {
   ])
 })
 
+test('a page with another reading', () => {
+  assert.deepEqual(checkWith(editPage2(page => (page.otherReadings = ['ce1 tau2']))), [])
+})
+
+test('a page with an empty list of other readings', () => {
+  assert.deepEqual(checkWith(editPage2(page => (page.otherReadings = []))), [
+    `${CAB_PAGE_2}: /otherReadings must NOT have fewer than 1 items`,
+  ])
+})
+
+test('a page that lists one other reading twice', () => {
+  const errors = checkWith(editPage2(page => (page.otherReadings = ['ce1 tau2', 'ce1 tau2'])))
+  assert.equal(errors.length, 1)
+  assert.match(errors[0]!, /\/otherReadings must NOT have duplicate items/u)
+})
+
+test('a page whose other reading is its own reading', () => {
+  assert.deepEqual(checkWith(editPage2(page => (page.otherReadings = ['ce1 tau4']))), [
+    `${CAB_PAGE_2}: other reading "ce1 tau4" is the page's own reading`,
+  ])
+})
+
+test('two readings in one string', () => {
+  const errors = checkWith(editPage2(page => (page.otherReadings = ['ce1 tau2 / ce1 tau3'])))
+  assert.equal(errors.length, 1)
+  assert.match(errors[0]!, /\/otherReadings\/0 must match pattern/u)
+})
+
+test('another reading that is not Cantonese', () => {
+  assert.deepEqual(checkWith(editPage2(page => (page.otherReadings = ['ce1 xxx9']))), [
+    `${CAB_PAGE_2}: other reading "ce1 xxx9" has "xxx9", which is not a Cantonese syllable (syllables.txt) nor in "車頭"`,
+  ])
+})
+
+test('another reading without the slot its pattern has', () => {
+  const errors = checkWith(editPage2(page => Object.assign(page, { otherReadings: ['ce1 … tau2'] })))
+  assert.deepEqual(errors, [
+    `${CAB_PAGE_2}: other reading "ce1 … tau2": the reading has 1 "…" and the headword 0: put one in the reading where the headword has it`,
+  ])
+})
+
 const AA_PAGE = 'cantonese/啊_ppppppp9.json'
 
 /** The valid fixture plus a page with no English word (啊 aa3), with `edit` applied to it and its lookup line added. */

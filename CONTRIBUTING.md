@@ -7,7 +7,7 @@ files are laid out and the steps to change them.
 
 - `cantonese/<characters>_<part of speech>_<id>.json` — one file per Cantonese
   word page, such as `cantonese/揮手_verb_vonj8c12.json`. A page has one
-  reading, in `jyutping` beside `traditional`, and one sense. It holds
+  main reading, in `jyutping` beside `traditional`, and one sense. It holds
   exactly what the site shows for that word and sense: one or more English
   words that mean the same thing, one short `meaning`, an optional `note`,
   and example sentences. The meaning, the note and the sentences are the
@@ -156,6 +156,10 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   "a loaf of bread", 塊麵包 "a slice of bread", 個麵包 "a bun". Two that mean the same have the same words. When you
   add a classifier, add its English too. Leave one out when people do not say the two together, or when the noun already
   holds it (一張相). Written by a language model too, so a wrong one is a welcome fix.
+- `otherReadings` (optional) lists the other ways people say the same word with the same meaning: 呢 "this" has
+  `"jyutping": "nei1"` and `"otherReadings": ["ni1"]`. Most words have one correct reading, so add one only when people
+  really say both. Each is one whole reading, and none is the page's own `jyutping`. A reading that means something
+  else is a page of its own.
 - `variants` (optional) lists other spellings of the same word, such as an
   older spelling, so a search for them finds this page. None may be the page's
   own `traditional`.
@@ -169,8 +173,8 @@ deoi3`). A slot at the start or end is left out (百分之 "percent", not
   crude words, slurs) or `slang` (casual street talk, fine with friends). An ordinary word has none. Entry ids are unique across all pages, are never a
   page's `id`, and each maps to its page in `pages-by-id.json`.
 - Different parts of speech are different pages: 建議 as a verb and 建議 as
-  a noun are two files. So are different readings: 片 read `pin3` and 片 read
-  `pin2` are two files, each with its own `id`. So are different senses: a
+  a noun are two files. So are readings that differ in meaning: 片 read `pin3` and 片 read
+  `pin2` are two files, each with its own `id` (one meaning said two ways is one file, see `otherReadings`). So are different senses: a
   second sense of the same word, part of speech and reading is a second page
   file with its own `id` (from `pnpm run new-id`) and a line mapping that `id`
   to itself in `pages-by-id.json`. Two pages may not have the same characters,

@@ -66,6 +66,8 @@ export interface PageFile {
   exampleSentences: Example[]
   /** What kind of word it is in Cantonese ("time word"); `partOfSpeech` is the English word's. */
   cantonesePartOfSpeech?: string
+  /** Other ways the same word is said (呢 "this": ni1 beside nei1), none equal to `jyutping`. */
+  otherReadings?: string[]
   /** Other spellings of the word, none equal to `traditional`. */
   variants?: string[]
   /** What the noun is counted with: the page ids of its measure words, the most said first. */
